@@ -1,0 +1,30 @@
+{
+  "schema": "independent-fixed-nominal-record-ambiguity-audit-v1",
+  "passed": true,
+  "reviewed_certificate_sha256": "8d6c9042127b7a7969c0a6e3dbf2fb15e73a58996cfdba71451598fd67cbd8a8",
+  "source_code_sha256": "fe676a1ded3863c83fecebb2238bd5744845bac6bdaca54931b99c1e3c389d97",
+  "source_hashes_replayed": {
+    "continuation_2026_10_13/noise_tolerance/ambiguity_certificate.py": "b223d982b418d741fa67c0273bbdac1ac7e87dee9897e75ac990f655bcca10e4",
+    "continuation_2026_10_13/noise_tolerance/ambiguity_proposal.py": "cbf0f94ba61a08263712120caaf2c8d9b8b9eaf80bced187f1dc5e4692516f8a",
+    "continuation_2026_10_13/noise_tolerance/ambiguity_proposals.json": "571e485dbdcff8994414a845d3d423edb4721773464276d232768ba40b5f6bbf",
+    "continuation_2026_10_13/noise_tolerance/ambiguity_optical_enclosures.npz": "ac7530c30035873cd745d5fa602c70f7aa11825c13a086905112ea599cc61859",
+    "continuation_2026_10_13/global_exclusion/exterior_interval_optics.py": "947b328f0ef404f91fc7ac34a3f823e6e3b06aa7527081ef3e34ab5e4ab6c3f1",
+    "continuation_2026_10_12/curvature_certificate/interval_optics.py": "48d6af8485cd9ee45f6435d6450f741fae5e436527a5bf1f5cda6319d9296f32",
+    "continuation_2026_10_12/curvature_certificate/interval_optics_enclosures.npz": "735bbc531af1d11b0698a5e1dd3f0c43008190a019fde394786ad362137402a5"
+  },
+  "two_exact_dyadic_optical_values_and_guards_recomputed": true,
+  "prior_and_strict_physical_guards_pass": true,
+  "nominal_record_and_all_400_coordinates_unchanged": true,
+  "eta_exact": "1077/500000000",
+  "two_residual_upper_exact": [
+    "151551475/70368744177664",
+    "303106129/140737488355328"
+  ],
+  "distance_coordinate": "d",
+  "distance_exact": "35219556461/17592186044416",
+  "minimax_error_lower_exact": "35219556461/35184372088832",
+  "conclusion": "Both original-prior physical systems are compatible with unchanged nominal record at eta=2.154e-6. Since their d separation exceeds .002, any one estimate has error exceeding .001 for at least one of these explanations.",
+  "local_box_scope": "The two systems have d=100+/-approximately .001001, hence lie just outside the accepted +/- .001 box. This is an original-prior information limit; not a claim of two systems separated by >.002 lying inside that same box.",
+  "separate_midpoint_record_allowance_exact": "37888051/17592186044416",
+  "midpoint_is_nominal_record": false
+}

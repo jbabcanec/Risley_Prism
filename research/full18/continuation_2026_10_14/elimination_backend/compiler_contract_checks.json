@@ -1,0 +1,136 @@
+{
+  "status": "PASS",
+  "record_sha256": "fe1a194df574aaa58dee8a1362781b439457f4333984b3f87297a4c5dc28e056",
+  "rows": [
+    {
+      "variant": "direct",
+      "prior": {
+        "full_native_prior_atoms_checked": 37,
+        "prior_endpoints_included": true,
+        "exact_decimal_glass_bounds": [
+          "13/10",
+          "9/5"
+        ]
+      },
+      "record_and_physical_branch": {
+        "all_samples_checked": 200,
+        "exact_observation_inequalities_checked": 800,
+        "strict_physical_guards_checked": 3400,
+        "positive_root_equations_checked": 1000,
+        "default_feasibility_query_restrictions": 0,
+        "measurement_allowance_exact": "1/2000000"
+      },
+      "charts": {
+        "extra_chart_constraints": 0
+      },
+      "real_variables": 11218,
+      "assertions": 15437
+    },
+    {
+      "variant": "lifted",
+      "prior": {
+        "full_native_prior_atoms_checked": 37,
+        "prior_endpoints_included": true,
+        "exact_decimal_glass_bounds": [
+          "13/10",
+          "9/5"
+        ]
+      },
+      "record_and_physical_branch": {
+        "all_samples_checked": 200,
+        "exact_observation_inequalities_checked": 800,
+        "strict_physical_guards_checked": 3400,
+        "positive_root_equations_checked": 1000,
+        "default_feasibility_query_restrictions": 0,
+        "measurement_allowance_exact": "1/2000000"
+      },
+      "charts": {
+        "exact_link_atoms_checked": 12,
+        "independent_boolean_chart_coordinates": 3,
+        "circle_chart_combinations_retained": 8,
+        "degenerate_wedge_or_speed_filter_added": false
+      },
+      "real_variables": 11221,
+      "assertions": 16025
+    }
+  ],
+  "direct_and_lifted_optical_graphs_identical": true,
+  "independent_prior_minpoly_checks": [
+    {
+      "name": "wedge",
+      "angle": "pi/10",
+      "defining_polynomial_degree": 4,
+      "minimal_polynomial": "5*x**4 - 10*x**2 + 1",
+      "isolating_interval": [
+        "8/25",
+        "33/100"
+      ],
+      "exactly_one_root_in_interval": true,
+      "positive_root_number": 1,
+      "same_native_endpoint": true
+    },
+    {
+      "name": "phase_half",
+      "angle": "pi/20",
+      "defining_polynomial_degree": 10,
+      "minimal_polynomial": "x**4 - 4*x**3 - 14*x**2 - 4*x + 1",
+      "isolating_interval": [
+        "3/20",
+        "4/25"
+      ],
+      "exactly_one_root_in_interval": true,
+      "positive_root_number": 1,
+      "same_native_endpoint": true
+    },
+    {
+      "name": "speed_step",
+      "angle": "7*pi/40",
+      "defining_polynomial_degree": 20,
+      "minimal_polynomial": "x**8 - 8*x**7 - 60*x**6 - 8*x**5 + 134*x**4 + 8*x**3 - 60*x**2 + 8*x + 1",
+      "isolating_interval": [
+        "61/100",
+        "31/50"
+      ],
+      "exactly_one_root_in_interval": true,
+      "positive_root_number": 4,
+      "same_native_endpoint": true
+    },
+    {
+      "name": "beam",
+      "angle": "5*pi/36",
+      "defining_polynomial_degree": 18,
+      "minimal_polynomial": "x**6 - 12*x**5 + 3*x**4 + 40*x**3 + 3*x**2 - 12*x + 1",
+      "isolating_interval": [
+        "23/50",
+        "47/100"
+      ],
+      "exactly_one_root_in_interval": true,
+      "positive_root_number": 3,
+      "same_native_endpoint": true
+    }
+  ],
+  "independent_physical_equation_identities": {
+    "tangential_momentum_identities": 2,
+    "outgoing_normal_equals_positive_D_times_E": true,
+    "unit_direction_invariant_modulo_radicand": true,
+    "two_segment_position_identities": 2,
+    "external_traversal_numerator_identity": true,
+    "required_strict_guards": [
+      "H>0",
+      "E>0",
+      "P>0",
+      "Zout>0",
+      "3+u.dot(p)>0",
+      "ell*P-H*u.dot(p)-3*u.dot(X)>0"
+    ],
+    "argument_scope": "symbolic whole-domain identities, not point fits"
+  },
+  "scope": "whole-record compilation contract, not completed inverse elimination",
+  "hidden_truth_read": false,
+  "near_answer_parameter_restrictions": false,
+  "all_compatible_solutions_enumerated": false,
+  "source_sha256": {
+    "check_compiler_contract.py": "31183d8f9e69e2c4838e3ef4465b853f60af30a1ec56a32f8010106efe8ae7dd",
+    "compiler.py": "e33a997d49592160b9e969585417443a5ffd7c84cc7e53979af6f47d64c50fff"
+  }
+}

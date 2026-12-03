@@ -1,0 +1,136 @@
+Exact rotor-direction and bounded material fibers in the full-vector model
+October 14, 2026. Research reduction, not a completed global inverse.
+
+All rays below are latent variables. The measured data remain the original
+timed screen positions with their original bounded errors. No ray direction,
+near-answer parameter box, material index, or rotor rate is furnished.
+
+1. Exact inverse-face direction structure
+
+For one physical prism and sample, write the incoming air ray as (X,Zprev),
+the outgoing air ray as (B,Z), and the internal axial component as
+H=sqrt(n^2-|X|^2)>0. Both air rays have unit length and positive axial parts.
+Put Delta=B-X, delta=H-Z, C=X dot B+H Z, and let u be the exit-plane slope.
+Vector Snell gives Delta=delta u. The transmitted physical branch has
+
+ delta=(P-E)/(1+|u|^2)>0,
+ P=(n^2-C)/delta,
+ R=(C-1)/delta>0.
+
+Consequently Delta points in precisely the rotor slope direction; its
+positive scale changes with incidence but its direction rotates rigidly.
+For adjacent samples, with signed rotor increment omega,
+
+ delta_k Delta_(k+1) - delta_(k+1) Rot(omega) Delta_k = 0.
+
+This is exact at finite wedge angles. It is not a recurrence for the observed
+screen coordinates. Delta=0 at one sample implies zero wedge, hence Delta=0
+at every sample of that physical prism.
+
+The inverse-face denominator is uniformly separated from zero over the
+original physical prior. Indeed
+
+ delta sqrt(1+|u|^2)=|(X,H)-(B,Z)| >= n-1,
+ delta >= (n-1)cos(18 degrees) >= .3 cos(18 degrees),
+ n^2-C >= n(n-1) >= .39.
+
+The first equality and the reverse triangle inequality prove the bound.
+Cauchy-Schwarz gives C<=n for the second. These bounds survive approach to
+an outgoing critical boundary; they do not bound axial spatial denominators
+Z away from zero. This distinction matters.
+
+2. Bounded linear lift for an entire prism's wedge and index
+
+Assume nonzero wedge. Write m_k=|Delta_k|>0 and w=|tan(a)| in (0,tan18].
+Since delta=m/w and H=Z+m/w, the index relation is equivalent to
+
+ (G-1)w^2 = m_k^2 + A_k w^2 + 2m_k Z_k w,
+ A_k=Z_k^2-Zprev_k^2=m_k^2-2B_k dot Delta_k, G=n^2.
+
+In particular the cross term -2B dot Delta must not be discarded.
+With v=(r,s,t)=(w^2,w,(G-1)w^2), every sample gives a LINEAR row
+
+ [A_k, 2m_k Z_k, -1] v = -m_k^2.
+
+The only extra material constraints are
+
+ r=s^2, 0<s<=tan18, .69r<=t<=2.24r.
+
+The two index limits are 1.3^2-1 and 1.8^2-1. Once a candidate v passes,
+w=s, G=1+t/r, and the positive index is n=sqrt(G). Reconstruct u=w Delta/m.
+Require the original outgoing-normal guard
+
+ m_k Z_k - w Delta_k dot B_k > 0
+
+and all original traversal conditions. Together with unit forward air rays,
+these equations reconstruct the actual positive H and physical Snell branch;
+they are not a squared equation with unspecified branch signs.
+
+The native signed wedge/phase at time zero is recovered from u_0. Its exact
+allowed set is |u_0|<=tan18 and |u_0,y|<=tan18 |u_0,x|. For nonzero u_0,
+the sign of u_0,x determines the signed wedge and the phase is the angle
+in [-18,18] degrees. Adjacent rigid rotations then propagate all samples.
+For zero wedge, phase remains arbitrary in its original interval.
+
+3. Complete rank cases of this conditional fiber
+
+Build the K-by-3 matrix L and right side h above. First require
+rank[L|h]=rank L; otherwise these latent rays cannot share a wedge and index.
+The constant third column -1 means rank L is at least one.
+
+Rank 3: one linear solution v. Check its parabola, prior, and physical guards.
+Rank 2: the affine solution is a line; its intersection with r=s^2 has at
+most two points. A line contained in that parabolic cylinder would have
+constant r and s and vary only t, but the -1 column forbids that null vector.
+Thus there are at most two candidates, including multiplicities/degeneracies
+handled by the actual linear or quadratic equation. Test all of them.
+Rank 1: a genuine one-parameter material family can remain. Substitute
+r=s^2 in its one row and retain the resulting t(s), all original index limits
+and physical inequalities. This includes, for example, rotationally symmetric
+constant-polar-angle ray sequences; it must not be thrown away as unlikely.
+
+Zero wedge is a separate complete branch: all Delta_k=0. Direction data alone
+then do not determine the index. Its effect on slab displacement remains in
+the spatial equations and must be retained. A mixture of zero and nonzero
+Delta within one prism is incompatible with rigid constant wedge motion.
+
+For exact polynomial implementation introduce positive m_k with
+m_k^2=|Delta_k|^2. Subtract one anchor row to eliminate t immediately:
+
+ (A_k-A_0)r + (2m_k Z_k-2m_0 Z_0)s = -m_k^2+m_0^2.
+
+This is a (K-1)-by-2 linear system in (r,s), followed by r=s^2. Rank two
+determines one candidate; rank one leaves at most two roots of its quadratic
+in s; rank zero leaves the one-parameter family. Consistency with every row
+is necessary. Recover t=A_0 r+2m_0 Z_0 s+m_0^2 afterward.
+
+All row coefficients have degree at most two in ray components and m.
+Two-row Cramer determinants D,D_r,D_s have degree at most four; the parabola
+test D_r D-D_s^2=0 has degree at most EIGHT. Remaining consistency equations
+have degree at most six. Rank tests, signs, and lower ranks must be retained.
+These are degrees in the LIFTED ray variables, not after eliminating rays.
+
+4. Computational consequence and its strict limit
+
+An alternate full-vector lifting has twelve globals: three indices, three
+signed rotor increments, two source-direction coordinates, and four geometry
+coordinates (bx,by,g,d). There are six local outgoing-air-ray coordinates at
+each time. Rotor constraints touch adjacent time blocks and screen constraints
+touch one time block. With positive damping, numerical normal equations have
+6-by-6 block-tridiagonal local structure plus a twelve-variable border. One
+Newton/Gauss-Newton linear solve therefore costs O(K) at fixed block sizes.
+Stereographic ray coordinates B=2q/(1+|q|^2), Z=(1-|q|^2)/(1+|q|^2), |q|<1
+cover all forward air rays without a square-root derivative at the disk rim.
+
+This is NOT an O(K) complete inverse, nor a global-convergence guarantee.
+The original algebraic construction removes sample auxiliaries to keep a
+fixed number of global unknowns. Retaining rays exchanges high degree for
+O(K) variables. Bounded graph width alone does not control exact elimination:
+even x_(k+1)=x_k^2 has width one and projection degree 2^K. The bounded material
+fiber above may reduce targeted elimination or propose exclusions, but it
+does not yet bound the size of the remaining optical compatible set.
+
+No numerical recovery, full-prior exclusion, or runtime improvement for the
+complete algebraic inverse is claimed by this note. The useful result is the
+explicit branch-complete, bounded material fiber conditional on latent rays,
+plus the precise reason sparse per-step complexity is insufficient.

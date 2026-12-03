@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "scope": "independent algebraic identities and exact prior endpoints",
+  "hidden_truth_read": false,
+  "supplied_parameter_neighborhood": false,
+  "measurement_record_read": false,
+  "full_inverse_or_runtime_proved": false,
+  "prior": [
+    {
+      "name": "wedge",
+      "angle": "pi/10",
+      "defining_polynomial_degree": 4,
+      "minimal_polynomial": "5*x**4 - 10*x**2 + 1",
+      "isolating_interval": [
+        "8/25",
+        "33/100"
+      ],
+      "exactly_one_root_in_interval": true,
+      "positive_root_number": 1,
+      "same_native_endpoint": true
+    },
+    {
+      "name": "phase_half",
+      "angle": "pi/20",
+      "defining_polynomial_degree": 10,
+      "minimal_polynomial": "x**4 - 4*x**3 - 14*x**2 - 4*x + 1",
+      "isolating_interval": [
+        "3/20",
+        "4/25"
+      ],
+      "exactly_one_root_in_interval": true,
+      "positive_root_number": 1,
+      "same_native_endpoint": true
+    },
+    {
+      "name": "speed_step",
+      "angle": "7*pi/40",
+      "defining_polynomial_degree": 20,
+      "minimal_polynomial": "x**8 - 8*x**7 - 60*x**6 - 8*x**5 + 134*x**4 + 8*x**3 - 60*x**2 + 8*x + 1",
+      "isolating_interval": [
+        "61/100",
+        "31/50"
+      ],
+      "exactly_one_root_in_interval": true,
+      "positive_root_number": 4,
+      "same_native_endpoint": true
+    },
+    {
+      "name": "beam",
+      "angle": "5*pi/36",
+      "defining_polynomial_degree": 18,
+      "minimal_polynomial": "x**6 - 12*x**5 + 3*x**4 + 40*x**3 + 3*x**2 - 12*x + 1",
+      "isolating_interval": [
+        "23/50",
+        "47/100"
+      ],
+      "exactly_one_root_in_interval": true,
+      "positive_root_number": 3,
+      "same_native_endpoint": true
+    }
+  ],
+  "optics": {
+    "tangential_momentum_identities": 2,
+    "outgoing_normal_equals_positive_D_times_E": true,
+    "unit_direction_invariant_modulo_radicand": true,
+    "two_segment_position_identities": 2,
+    "external_traversal_numerator_identity": true,
+    "required_strict_guards": [
+      "H>0",
+      "E>0",
+      "P>0",
+      "Zout>0",
+      "3+u.dot(p)>0",
+      "ell*P-H*u.dot(p)-3*u.dot(X)>0"
+    ],
+    "argument_scope": "symbolic whole-domain identities, not point fits"
+  },
+  "rotor_charts": {
+    "exact_rational_chart_identities": 4,
+    "circle_chart_count_per_prism": 2,
+    "required_three_prism_union_count": 8,
+    "excluded_pivot_case": "A=B=0 is impossible since A\u00b2+B\u00b2=(1+v\u00b2)^m>0",
+    "overlap_and_minus_one_retained": true
+  },
+  "source_sha256": "5c9c264861e286e96ce894a64102a315e45bdecac397edd6e70eeb0b0e8e899d"
+}

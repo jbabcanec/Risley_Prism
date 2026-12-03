@@ -1,0 +1,257 @@
+{
+  "status": "PASS",
+  "scope": "One independently checked synthetic local roundtrip. All eighteen recovered coordinates meet .001 against the held-out truth. This does not establish global uniqueness or blind full-prior recovery.",
+  "interval_precision_decimal_digits": 80,
+  "primary_audit_circuit": "Independent scalar Q-scaled rationalized Snell with exact rational input constants",
+  "second_formulation": "Unit incident-ray interval Snell",
+  "independent_formulation_overlap_checks": 800,
+  "truth_rounding_checks": 400,
+  "recovered_full_record_compatibility_checks": 400,
+  "hard_input_error_exact": {
+    "numerator": 1,
+    "denominator": 2000000
+  },
+  "max_truth_rounding_error_upper_exact": {
+    "numerator": 2885719290984026618538827773676423775287079204987469229444739134169577915181,
+    "denominator": 5789604461865809771178549250434395392663499233282028201972879200395656481996800000
+  },
+  "max_truth_rounding_error_upper": 4.984311639925137e-07,
+  "max_truth_rounding_error_at": {
+    "sample": 111,
+    "axis": "x"
+  },
+  "max_recovered_full_residual_upper_exact": {
+    "numerator": 5615268491351875344186606377274992699216755909269338458440235208981365139737,
+    "denominator": 11579208923731619542357098500868790785326998466564056403945758400791312963993600000
+  },
+  "max_recovered_full_residual_upper": 4.849440517342569e-07,
+  "max_recovered_full_residual_at": {
+    "sample": 111,
+    "axis": "x"
+  },
+  "both_points_inside_original_prior": true,
+  "both_points_strictly_physical_at_all_samples": true,
+  "all_18_native_errors_below_0_001": true,
+  "max_native_actual_error_exact": {
+    "numerator": 20989575242877,
+    "denominator": 7036874417766400000
+  },
+  "max_native_actual_error_upper": 2.9827980431032587e-06,
+  "limiting_coordinate": "g",
+  "native_error_rows": [
+    {
+      "coordinate": "N1_Hz",
+      "absolute_error_exact": {
+        "numerator": 78185350307,
+        "denominator": 450359962737049600000
+      },
+      "absolute_error_upper": 1.7360635219842992e-10
+    },
+    {
+      "coordinate": "N2_Hz",
+      "absolute_error_exact": {
+        "numerator": 6233845449,
+        "denominator": 56294995342131200000
+      },
+      "absolute_error_upper": 1.1073533999095276e-10
+    },
+    {
+      "coordinate": "N3_Hz",
+      "absolute_error_exact": {
+        "numerator": 56446917,
+        "denominator": 3518437208883200000
+      },
+      "absolute_error_upper": 1.6043178732161325e-11
+    },
+    {
+      "coordinate": "a1_deg",
+      "absolute_error_exact": {
+        "numerator": 3230654664379025561,
+        "denominator": 1717986918400000000000000
+      },
+      "absolute_error_upper": 1.8804885123268618e-06
+    },
+    {
+      "coordinate": "a2_deg",
+      "absolute_error_exact": {
+        "numerator": 10042226451908680369,
+        "denominator": 6871947673600000000000000
+      },
+      "absolute_error_upper": 1.4613362803223835e-06
+    },
+    {
+      "coordinate": "a3_deg",
+      "absolute_error_exact": {
+        "numerator": 2762584332560785497,
+        "denominator": 3435973836800000000000000
+      },
+      "absolute_error_upper": 8.040178603727795e-07
+    },
+    {
+      "coordinate": "phi1_deg",
+      "absolute_error_exact": {
+        "numerator": 9862824694992313,
+        "denominator": 14411518807585587200000
+      },
+      "absolute_error_upper": 6.843709415138784e-07
+    },
+    {
+      "coordinate": "phi2_deg",
+      "absolute_error_exact": {
+        "numerator": 13092842505376509,
+        "denominator": 115292150460684697600000
+      },
+      "absolute_error_upper": 1.1356230630671813e-07
+    },
+    {
+      "coordinate": "phi3_deg",
+      "absolute_error_exact": {
+        "numerator": 1232373029082081,
+        "denominator": 14411518807585587200000
+      },
+      "absolute_error_upper": 8.551305698837338e-08
+    },
+    {
+      "coordinate": "n1",
+      "absolute_error_exact": {
+        "numerator": 880861203237209987,
+        "denominator": 6871947673600000000000000
+      },
+      "absolute_error_upper": 1.2818217557465106e-07
+    },
+    {
+      "coordinate": "n2",
+      "absolute_error_exact": {
+        "numerator": 73596104329017389,
+        "denominator": 858993459200000000000000
+      },
+      "absolute_error_upper": 8.567714170671231e-08
+    },
+    {
+      "coordinate": "n3",
+      "absolute_error_exact": {
+        "numerator": 2451317778766413001,
+        "denominator": 27487790694400000000000000
+      },
+      "absolute_error_upper": 8.917842128599343e-08
+    },
+    {
+      "coordinate": "beta_x_deg",
+      "absolute_error_exact": {
+        "numerator": 50540410342420117,
+        "denominator": 858993459200000000000000
+      },
+      "absolute_error_upper": 5.883678135278183e-08
+    },
+    {
+      "coordinate": "beta_y_deg",
+      "absolute_error_exact": {
+        "numerator": 3888291295005041,
+        "denominator": 28823037615171174400000
+      },
+      "absolute_error_upper": 1.3490220381763013e-07
+    },
+    {
+      "coordinate": "b_x",
+      "absolute_error_exact": {
+        "numerator": 24397629897903,
+        "denominator": 14073748835532800000
+      },
+      "absolute_error_upper": 1.7335558693718412e-06
+    },
+    {
+      "coordinate": "b_y",
+      "absolute_error_exact": {
+        "numerator": 1876044067881,
+        "denominator": 7036874417766400000
+      },
+      "absolute_error_upper": 2.666018968797346e-07
+    },
+    {
+      "coordinate": "g",
+      "absolute_error_exact": {
+        "numerator": 20989575242877,
+        "denominator": 7036874417766400000
+      },
+      "absolute_error_upper": 2.9827980431032587e-06
+    },
+    {
+      "coordinate": "d",
+      "absolute_error_exact": {
+        "numerator": 37559825999,
+        "denominator": 109951162777600000
+      },
+      "absolute_error_upper": 3.4160462745603586e-07
+    }
+  ],
+  "physical_guard_minima_exact": [
+    {
+      "incoming_air_axial_scaled": {
+        "numerator": 913738563719053749862290490463788882243251692314972754339292337783579454814206995,
+        "denominator": 948568795032094272909893509191171341133987714380927500611236528192824358010355712
+      },
+      "glass_radicand_scaled": {
+        "numerator": 113944071925321377701796947253020542172338937116568230710310903813888136508233051,
+        "denominator": 59285549689505892056868344324448208820874232148807968788202283012051522375647232
+      },
+      "incoming_normal_scaled_numerator": {
+        "numerator": 319572926222959612968797251331650422303623074891279590244068472786256831562582141,
+        "denominator": 237142198758023568227473377297792835283496928595231875152809132048206089502588928
+      },
+      "exit_discriminant_scaled": {
+        "numerator": 91332709310465104282020401123526671265334598593824027328611608181974829618027757,
+        "denominator": 118571099379011784113736688648896417641748464297615937576404566024103044751294464
+      },
+      "internal_traversal_numerator": {
+        "numerator": 544903465510778653563072016831634806728038043863076119668003069627365279056445037,
+        "denominator": 237142198758023568227473377297792835283496928595231875152809132048206089502588928
+      },
+      "outgoing_axial_scaled": {
+        "numerator": 440095204320842496913290336150154425675919785887849580621078157859218369214242029,
+        "denominator": 474284397516047136454946754595585670566993857190463750305618264096412179005177856
+      },
+      "external_axial_travel": {
+        "numerator": 282759287381200862569524781861912071070657487061846584189196421679642385800224265,
+        "denominator": 118571099379011784113736688648896417641748464297615937576404566024103044751294464
+      }
+    },
+    {
+      "incoming_air_axial_scaled": {
+        "numerator": 228434641494782394494454065496410056211316376192097513314192003810211858025508925,
+        "denominator": 237142198758023568227473377297792835283496928595231875152809132048206089502588928
+      },
+      "glass_radicand_scaled": {
+        "numerator": 911552699685899367973095759571277328739103295835930258041459084616239762892605661,
+        "denominator": 474284397516047136454946754595585670566993857190463750305618264096412179005177856
+      },
+      "incoming_normal_scaled_numerator": {
+        "numerator": 319572951100056820197253740590933852818185062349901818126796762608728341091625817,
+        "denominator": 237142198758023568227473377297792835283496928595231875152809132048206089502588928
+      },
+      "exit_discriminant_scaled": {
+        "numerator": 365330846465244345883754115414168955650511332868466818449964072890687485614653287,
+        "denominator": 474284397516047136454946754595585670566993857190463750305618264096412179005177856
+      },
+      "internal_traversal_numerator": {
+        "numerator": 272451739580288145549069617554437216665127519526817788544885886588625577765172333,
+        "denominator": 118571099379011784113736688648896417641748464297615937576404566024103044751294464
+      },
+      "outgoing_axial_scaled": {
+        "numerator": 220047602942723524345891142826962976346579055369799106005862466063934545082321175,
+        "denominator": 237142198758023568227473377297792835283496928595231875152809132048206089502588928
+      },
+      "external_axial_travel": {
+        "numerator": 141379833598737685127831499918175088652536314995284308949056221611673702706977393,
+        "denominator": 59285549689505892056868344324448208820874232148807968788202283012051522375647232
+      }
+    }
+  ],
+  "source_sha256": {
+    "roundtrip_demo/truth.json": "0d51663fac13c89100785e220e85b801662b1e5e0614ff97ee5b96d00e841189",
+    "roundtrip_demo/scan_input.json": "fe1a194df574aaa58dee8a1362781b439457f4333984b3f87297a4c5dc28e056",
+    "roundtrip_demo/solver_result.json": "6640f0c836f5ffc9361c616e1d9bf9ae5f4c32b1943de0fd8fcce93f44daeb04",
+    "roundtrip_demo/comparison.json": "9a4b0bd6c7caa510af4373f71ab0888e9b9847d4db0cf7c4824f49ea06bf0505",
+    "roundtrip_demo/audit_roundtrip.py": "6b4d3a411200f505c2bd4095ec900b0d953bc6c337df07e06ac8f2243731cb49",
+    "noise_tolerance/ambiguity_unit_ray_audit.py": "4a3083d6fbb4b30ca87b7deefade4a461231f18070f65ac8d3dd1ea10aed0f42"
+  }
+}

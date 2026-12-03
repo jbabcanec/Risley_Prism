@@ -1,0 +1,26 @@
+{
+  "scope": "Independent mathematical review and separate exact scalar recomputation of boundary/cylinder deductions; no new optical campaign",
+  "passed": true,
+  "reviewed_sha256": {
+    "boundary_certificate.py": "4bafa33e46841ce81fc42c83422f73ead0ceddd10f421105de293a5a02ffc279",
+    "boundary_certificate.json": "6ae0e5e49e89da5ab0d20ef64c0f8d38674741a1ac66b49ee080a42f2abc3e0b",
+    "cylinder_certificate.py": "9ec826c5e6636dda77e5dce1f74f01569d91168992ed252c7cc531389ef9a656",
+    "cylinder_certificate.json": "be90f98fb24f6324a00776fc0b5fb48c69789c282494ddc5886b9d65bfa0b9ca",
+    "STRUCTURAL_EXCLUSIONS.md": "33c131a302ea850dc4beda29553f42c1f12662aca68f201287250feb538f2206"
+  },
+  "independent_checks": [
+    "Both authors certificate --verify commands pass against their saved JSON.",
+    "Separate Fraction computation from original C, K, w, e verifies weighted contraction and eta*row_l1(C)+K*e<=e.",
+    "Separate Fraction computation reproduces exact boundary and half-box-shell residual bounds.",
+    "Separate Fraction computation verifies all four cylinder equations (I-Kgg)v=s and 0<=v<1.",
+    "Affine geometry makes D_g Phi independent of geometry, so the locally certified Kgg extends throughout the original geometry prior.",
+    "The principal submatrix inherits a positive weighted contraction, giving the required nonnegative Neumann inverse.",
+    "Connected-set separation follows from continuity of normalized infinity-distance and exclusion of the full original boundary.",
+    "The two-by-two source transfer determinant identity and every sign in the shared-anchor LP elimination were checked algebraically by hand.",
+    "The LP lowering and positive-weight strict-row exclusion rules retain uncertainty and strictness correctly."
+  ],
+  "blocking_findings": [],
+  "wording_recommendation": "Clarify that broad rectangular interval enclosures can cross zero optical divisors; the actual admissible weak optical subset retains the proven intrinsic positive axial/normal denominator margins. The referenced manuscript snapshot may be revised after this audit.",
+  "inherited_obligations": "Optical derivative interval bounds and their arithmetic libraries are inherited from the original certificate, not independently recompiled here.",
+  "complete_exterior_exclusion": false
+}

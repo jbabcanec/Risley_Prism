@@ -1,0 +1,175 @@
+{
+  "schema": "sample-zero-upstream-critical-obstruction-v1",
+  "complete_record_compatible": false,
+  "meaning": "A one-sample optical superset still contains a prism-2 critical point; all-sample constraints are essential.",
+  "exact_construction": {
+    "n": [
+      "9/5",
+      "9/5",
+      "9/5"
+    ],
+    "beam_slopes": [
+      "2/5",
+      "0"
+    ],
+    "signed_wedge_slopes": [
+      "1/5",
+      "z1^2/(q1*sqrt(n^2-q1^2)+sqrt(n^2-1))",
+      "-8/25"
+    ],
+    "speeds": [
+      "0",
+      "0",
+      "0"
+    ],
+    "phases": [
+      "0",
+      "0",
+      "0"
+    ],
+    "source": [
+      "1",
+      "2"
+    ],
+    "gap": "2",
+    "distance": "(F_nominal_x(0)-p_exit3)*Z3/q3+u3*p_exit3"
+  },
+  "critical_identity_symbolically_verified": true,
+  "critical_prism": 2,
+  "critical_ratio_exact": "0",
+  "u2": {
+    "lower": "2532195891295173/9007199254740992",
+    "upper": "1266097945647587/4503599627370496",
+    "display_lower": 0.2811302181377121,
+    "display_upper": 0.2811302181377122
+  },
+  "distance": {
+    "lower": "914346162102827/17592186044416",
+    "upper": "7314769296822781/140737488355328",
+    "display_lower": 51.97456187618326,
+    "display_upper": 51.97456187618443
+  },
+  "final_ratio": {
+    "lower": "2964934215374271/2251799813685248",
+    "upper": "46327097115223/35184372088832",
+    "display_lower": 1.3166952929629754,
+    "display_upper": 1.3166952929629758
+  },
+  "other_strict_physical_guards": {
+    "glass1": {
+      "lower": "6985238318590513/2251799813685248",
+      "upper": "6985238318590515/2251799813685248",
+      "display_lower": 3.102068965517241,
+      "display_upper": 3.1020689655172418
+    },
+    "glass2": {
+      "lower": "6595641429834571/2251799813685248",
+      "upper": "6595641429834573/2251799813685248",
+      "display_lower": 2.929053191029572,
+      "display_upper": 2.9290531910295727
+    },
+    "glass3": {
+      "lower": "2604482684358301/1125899906842624",
+      "upper": "1302241342179151/562949953421312",
+      "display_lower": 2.313245314729696,
+      "display_upper": 2.3132453147296967
+    },
+    "P1": {
+      "lower": "3798766018631843/2251799813685248",
+      "upper": "949691504657961/562949953421312",
+      "display_lower": 1.6869909996194834,
+      "display_upper": 1.6869909996194838
+    },
+    "P2": {
+      "lower": "7001665979610805/4503599627370496",
+      "upper": "7001665979610807/4503599627370496",
+      "display_lower": 1.5546821562597135,
+      "display_upper": 1.554682156259714
+    },
+    "P3": {
+      "lower": "8237054837181831/4503599627370496",
+      "upper": "8237054837181833/4503599627370496",
+      "display_lower": 1.8289935870678578,
+      "display_upper": 1.8289935870678582
+    },
+    "Delta1": {
+      "lower": "581345618565553/1125899906842624",
+      "upper": "2325382474262213/4503599627370496",
+      "display_lower": 0.5163386327971446,
+      "display_upper": 0.5163386327971449
+    },
+    "Delta3": {
+      "lower": "986109910023551/1125899906842624",
+      "upper": "3944439640094205/4503599627370496",
+      "display_lower": 0.8758415415353502,
+      "display_upper": 0.8758415415353504
+    },
+    "incoming_axial": {
+      "lower": "8362974558186089/9007199254740992",
+      "upper": "8362974558186091/9007199254740992",
+      "display_lower": 0.9284766908852592,
+      "display_upper": 0.9284766908852594
+    },
+    "axial1": {
+      "lower": "3738403276689799/4503599627370496",
+      "upper": "467300409586225/562949953421312",
+      "display_lower": 0.8300922786230289,
+      "display_upper": 0.8300922786230291
+    },
+    "axial2": {
+      "lower": "4875393686497267/18014398509481984",
+      "upper": "4875393686497269/18014398509481984",
+      "display_lower": 0.2706387162430694,
+      "display_upper": 0.2706387162430695
+    },
+    "axial3": {
+      "lower": "3201011700272169/4503599627370496",
+      "upper": "1600505850136085/2251799813685248",
+      "display_lower": 0.7107673783473365,
+      "display_upper": 0.7107673783473367
+    },
+    "internal1": {
+      "lower": "8286623314361711/2251799813685248",
+      "upper": "8286623314361713/2251799813685248",
+      "display_lower": 3.6799999999999993,
+      "display_upper": 3.68
+    },
+    "external1": {
+      "lower": "5215032229696233/4503599627370496",
+      "upper": "5215032229696235/4503599627370496",
+      "display_lower": 1.1579697711142052,
+      "display_upper": 1.1579697711142056
+    },
+    "internal2": {
+      "lower": "619566806344859/140737488355328",
+      "upper": "2478267225379437/562949953421312",
+      "display_lower": 4.402286935664243,
+      "display_upper": 4.402286935664245
+    },
+    "external2": {
+      "lower": "2770809906322601/18014398509481984",
+      "upper": "1385404953161301/9007199254740992",
+      "display_lower": 0.15381084774294124,
+      "display_upper": 0.1538108477429413
+    },
+    "internal3": {
+      "lower": "6516482514710981/9007199254740992",
+      "upper": "6516482514710983/9007199254740992",
+      "display_lower": 0.7234748927399371,
+      "display_upper": 0.7234748927399374
+    },
+    "external3": {
+      "lower": "3826155650559247/70368744177664",
+      "upper": "7652311301118659/140737488355328",
+      "display_lower": 54.372942067846665,
+      "display_upper": 54.37294206784784
+    }
+  },
+  "first_sample_fit": "Exact by definition of distance; y=2 exactly.",
+  "full_record_residual_lower_exact": "10133822360732549/281474976710656",
+  "full_record_residual_lower_display": 36.0025693195089,
+  "strict_interpretation": "Nearby strictly transmitted traces matching sample zero follow by reducing u2 slightly and solving the same affine distance equation; strict guards and prior margins persist by continuity.",
+  "arithmetic": "mpmath.iv at90dps with outward dyadic endpoint conversion; exact symbolic critical identity and rational residual comparison.",
+  "cache_sha256": "735bbc531af1d11b0698a5e1dd3f0c43008190a019fde394786ad362137402a5",
+  "source_sha256": "66938e101ec6867869011b0152d6d51c4148d0c90be89103bd7581f153aa15ae"
+}

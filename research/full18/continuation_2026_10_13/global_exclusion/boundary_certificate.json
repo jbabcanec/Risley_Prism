@@ -1,0 +1,183 @@
+{
+  "schema": "exact-local-shell-data-separation-v1",
+  "passed": true,
+  "source_certificate": "full18/continuation_2026_10_12/curvature_certificate/passed_certificate.json",
+  "source_certificate_sha256": "28c0795fcbd34133405c3eac1162ab0338eb94d6aaa3c87dd52ead5ddcd502af",
+  "source_input_hashes_replayed": {
+    "projection_fixed_box.npz": "f59275afe5dfc2cc3cb443d3d689730390b3583d4ad7fc26eb674ed734734a01",
+    "interval_optics_enclosures.npz": "735bbc531af1d11b0698a5e1dd3f0c43008190a019fde394786ad362137402a5",
+    "center_third_enclosures.npz": "1e314528a5a9b056b0f52ba472f92a78411a9c8bdff1dcfc4672294cb25d6030",
+    "interval_optics.py": "48d6af8485cd9ee45f6435d6450f741fae5e436527a5bf1f5cda6319d9296f32",
+    "interval_third.py": "8f6c5400d6f88deaac19c9adc76d269a710f8882e74d78fc1f481a9a143ff2cb",
+    "interval_radial.py": "f3e85c1409668444c577b55d4fbbdf4e6eae70046a42f2650a106859a5d17e5f",
+    "validated_projection.py": "9af622e33d0f21196ce19f3ef1dcde38d8ab8eb5c237e8941a24fc15f5384400",
+    "taylor_certificate.py": "acde1a05e68b1c9568b93ec9ef31b6b8fc7fd9032a3e73c9aeb385d4f7c2119a",
+    "center_fourth_enclosures.npz": "b3c8380e5c7973d2ca41a1ca614531be74befe1a511752a6bc8fa7331dba3a68",
+    "interval_fourth.py": "854a4d329ccac2ba2feeea12df8c01c99bcebdb23d4dd60a0d5b7b8a2fbb1083",
+    "radial3_optics_enclosures.npz": "f9aad854fd49fdcc13f4f3c4a518544ecd3c3d9ebec569ba42a30ff4701ecb7a"
+  },
+  "source_code_sha256": "4bafa33e46841ce81fc42c83422f73ead0ceddd10f421105de293a5a02ffc279",
+  "model": "coupled full-vector Snell, original ideal k/20 clock",
+  "nominal_record": "y0=F(theta0) from the unchanged October 12 witness",
+  "proof_domain": "theta0+(1/1000)*[-1,1]^18; unchanged",
+  "noise_allowance_exact": "1/100000000",
+  "native_scale_exact": "1/1000",
+  "new_optical_evaluations": 0,
+  "new_recovery_trials": 0,
+  "q_exact": "5630571493875485/36028797018963968",
+  "maximum_normalized_uncertainty_upper_exact": "1195080250491951/9007199254740992",
+  "theorem": "For every x in the original unit cube, ||f(x)-f(0)||_inf >= eta*max_i(|x_i|/e_i).",
+  "boundary": {
+    "normalized_domain": "||x||_inf=1",
+    "residual_lower_exact": "35184372088832/466828222848418359375",
+    "residual_lower_decimal_down": "0.00000007536899091950",
+    "ratio_to_eta_exact": "9007199254740992/1195080250491951",
+    "strict_margin_above_eta_exact": "7812119004249041/119508025049195100000000",
+    "excluded_at_original_eta": true
+  },
+  "closed_half_box_shell": {
+    "normalized_domain": "1/2 <= ||x||_inf <= 1",
+    "residual_lower_exact": "17592186044416/466828222848418359375",
+    "residual_lower_decimal_down": "0.00000003768449545975",
+    "strict_margin_above_eta_exact": "661703875375709/23901605009839020000000",
+    "excluded_at_original_eta": true,
+    "note": "Derived shell exclusion inside the already certified domain; no smaller domain is substituted for its proof."
+  },
+  "closed_anisotropic_shell": {
+    "normalized_domain": "x in [-1,1]^18 and some |x_i| >= 2e_i",
+    "residual_lower_exact": "1/50000000",
+    "strict_margin_above_eta_exact": "1/100000000",
+    "excluded_at_original_eta": true
+  },
+  "per_coordinate": [
+    {
+      "coordinate": "N1_Hz",
+      "normalized_uncertainty_upper_exact": "2031263255492645/18446744073709551616",
+      "native_uncertainty_upper_exact": "406252651098529/3689348814741910323200",
+      "either_original_face_residual_lower_exact": "72057594037927936/793462209176814453125",
+      "either_original_face_residual_lower_decimal_down": "0.00009081414742194821"
+    },
+    {
+      "coordinate": "N2_Hz",
+      "normalized_uncertainty_upper_exact": "8371320732857083/147573952589676412928",
+      "native_uncertainty_upper_exact": "8371320732857083/147573952589676412928000",
+      "either_original_face_residual_lower_exact": "576460752303423488/3270047161272298046875",
+      "either_original_face_residual_lower_decimal_down": "0.00017628514937966100"
+    },
+    {
+      "coordinate": "N3_Hz",
+      "normalized_uncertainty_upper_exact": "1268478180110493/36893488147419103232",
+      "native_uncertainty_upper_exact": "1268478180110493/36893488147419103232000",
+      "either_original_face_residual_lower_exact": "144115188075855872/495499289105661328125",
+      "either_original_face_residual_lower_decimal_down": "0.00029084842550626634"
+    },
+    {
+      "coordinate": "a1_deg",
+      "normalized_uncertainty_upper_exact": "98765439394709/1125899906842624",
+      "native_uncertainty_upper_exact": "98765439394709/1125899906842624000",
+      "either_original_face_residual_lower_exact": "4398046511104/38580249763558203125",
+      "either_original_face_residual_lower_decimal_down": "0.00000011399735714666"
+    },
+    {
+      "coordinate": "a2_deg",
+      "normalized_uncertainty_upper_exact": "3459818685375623/576460752303423488",
+      "native_uncertainty_upper_exact": "3459818685375623/576460752303423488000",
+      "either_original_face_residual_lower_exact": "2251799813685248/1351491673974852734375",
+      "either_original_face_residual_lower_decimal_down": "0.00000166615885028911"
+    },
+    {
+      "coordinate": "a3_deg",
+      "normalized_uncertainty_upper_exact": "1587760905343621/144115188075855872",
+      "native_uncertainty_upper_exact": "1587760905343621/144115188075855872000",
+      "either_original_face_residual_lower_exact": "562949953421312/620219103649851953125",
+      "either_original_face_residual_lower_decimal_down": "0.00000090766303409307"
+    },
+    {
+      "coordinate": "phi1_deg",
+      "normalized_uncertainty_upper_exact": "5632155260281885/576460752303423488",
+      "native_uncertainty_upper_exact": "1126431052056377/115292150460684697600",
+      "either_original_face_residual_lower_exact": "2251799813685248/2200060648547611328125",
+      "either_original_face_residual_lower_decimal_down": "0.00000102351715402563"
+    },
+    {
+      "coordinate": "phi2_deg",
+      "normalized_uncertainty_upper_exact": "1515307736915165/1152921504606846976",
+      "native_uncertainty_upper_exact": "303061547383033/230584300921369395200",
+      "either_original_face_residual_lower_exact": "4503599627370496/591917084732486328125",
+      "either_original_face_residual_lower_decimal_down": "0.00000760849744589797"
+    },
+    {
+      "coordinate": "phi3_deg",
+      "normalized_uncertainty_upper_exact": "5897565741877947/18446744073709551616",
+      "native_uncertainty_upper_exact": "5897565741877947/18446744073709551616000",
+      "either_original_face_residual_lower_exact": "72057594037927936/2303736617921073046875",
+      "either_original_face_residual_lower_decimal_down": "0.00003127857302670033"
+    },
+    {
+      "coordinate": "n1",
+      "normalized_uncertainty_upper_exact": "8582307806178585/1152921504606846976",
+      "native_uncertainty_upper_exact": "1716461561235717/230584300921369395200",
+      "either_original_face_residual_lower_exact": "4503599627370496/3352463986788509765625",
+      "either_original_face_residual_lower_decimal_down": "0.00000134337002429210"
+    },
+    {
+      "coordinate": "n2",
+      "normalized_uncertainty_upper_exact": "1567735991155519/2305843009213693952",
+      "native_uncertainty_upper_exact": "1567735991155519/2305843009213693952000",
+      "either_original_face_residual_lower_exact": "9007199254740992/612396871545124609375",
+      "either_original_face_residual_lower_decimal_down": "0.00001470810788437754"
+    },
+    {
+      "coordinate": "n3",
+      "normalized_uncertainty_upper_exact": "5527430523904955/4611686018427387904",
+      "native_uncertainty_upper_exact": "1105486104780991/922337203685477580800",
+      "either_original_face_residual_lower_exact": "18014398509481984/2159152548400373046875",
+      "either_original_face_residual_lower_decimal_down": "0.00000834327269873919"
+    },
+    {
+      "coordinate": "beta_x_deg",
+      "normalized_uncertainty_upper_exact": "5008723080911655/576460752303423488",
+      "native_uncertainty_upper_exact": "1001744616182331/115292150460684697600",
+      "either_original_face_residual_lower_exact": "2251799813685248/1956532453481115234375",
+      "either_original_face_residual_lower_decimal_down": "0.00000115091360211213"
+    },
+    {
+      "coordinate": "beta_y_deg",
+      "normalized_uncertainty_upper_exact": "7416757703209943/4611686018427387904",
+      "native_uncertainty_upper_exact": "7416757703209943/4611686018427387904000",
+      "either_original_face_residual_lower_exact": "18014398509481984/2897170977816383984375",
+      "either_original_face_residual_lower_decimal_down": "0.00000621792729784265"
+    },
+    {
+      "coordinate": "b_x",
+      "normalized_uncertainty_upper_exact": "8614976438206467/144115188075855872",
+      "native_uncertainty_upper_exact": "8614976438206467/144115188075855872000",
+      "either_original_face_residual_lower_exact": "562949953421312/3365225171174401171875",
+      "either_original_face_residual_lower_decimal_down": "0.00000016728448314347"
+    },
+    {
+      "coordinate": "b_y",
+      "normalized_uncertainty_upper_exact": "1785785272477395/1152921504606846976",
+      "native_uncertainty_upper_exact": "357157054495479/230584300921369395200",
+      "either_original_face_residual_lower_exact": "4503599627370496/697572372061482421875",
+      "either_original_face_residual_lower_decimal_down": "0.00000645610377896898"
+    },
+    {
+      "coordinate": "g",
+      "normalized_uncertainty_upper_exact": "5738187590300131/72057594037927936",
+      "native_uncertainty_upper_exact": "5738187590300131/72057594037927936000",
+      "either_original_face_residual_lower_exact": "281474976710656/2241479527460988671875",
+      "either_original_face_residual_lower_decimal_down": "0.00000012557552869086"
+    },
+    {
+      "coordinate": "d",
+      "normalized_uncertainty_upper_exact": "1195080250491951/9007199254740992",
+      "native_uncertainty_upper_exact": "1195080250491951/9007199254740992000",
+      "either_original_face_residual_lower_exact": "35184372088832/466828222848418359375",
+      "either_original_face_residual_lower_decimal_down": "0.00000007536899091950"
+    }
+  ],
+  "connected_component_consequence": "Every connected subset of the eta-compatible set that meets this box is contained in its interior; no compatible path can cross its boundary.",
+  "global_exclusion": false,
+  "limits": "The complement of the original box remains unaudited by this result. Disconnected distant compatible components are not excluded. The optical derivative bounds are inherited from the saved interval certificate, not re-proved by this rational replay."
+}

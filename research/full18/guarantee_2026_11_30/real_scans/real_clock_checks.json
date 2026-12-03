@@ -1,0 +1,695 @@
+{
+ "E limacon_1_2": {
+  "ratio_in_note": "1 and 2",
+  "spots": 128,
+  "at_10_um": "NO",
+  "lo_mm": 0.07630091025321202,
+  "hi_mm": 0.07785807168695104,
+  "airtight_no_mm": 0.07630091025321202,
+  "tried": [
+   {
+    "tolerance_mm": 0.01,
+    "status": "NO",
+    "seconds": 0.09886810008902103,
+    "how": "first stage",
+    "programs": null,
+    "reason": null
+   },
+   {
+    "tolerance_mm": 0.02,
+    "status": "NO",
+    "seconds": 0.09480510000139475,
+    "how": "first stage",
+    "programs": null,
+    "reason": null
+   },
+   {
+    "tolerance_mm": 0.04,
+    "status": "FIT",
+    "seconds": 1.462198100052774,
+    "how": "direct search",
+    "programs": null,
+    "reason": null,
+    "error_mm": 0.07785807168695104
+   },
+   {
+    "tolerance_mm": 0.07746878132851628,
+    "status": "UNDECIDED",
+    "seconds": 18.279351599980146,
+    "how": "solver",
+    "programs": 7597,
+    "reason": null,
+    "error_lower_mm": 0.07425177439665404
+   },
+   {
+    "tolerance_mm": 0.07707949097008153,
+    "status": "UNDECIDED",
+    "seconds": 16.850198399974033,
+    "how": "solver",
+    "programs": 7475,
+    "reason": null,
+    "error_lower_mm": 0.07466456110970242
+   },
+   {
+    "tolerance_mm": 0.07630091025321202,
+    "status": "NO",
+    "seconds": 8.471504500019364,
+    "how": "solver",
+    "programs": 6864,
+    "reason": "all cells excluded"
+   },
+   {
+    "tolerance_mm": 0.07630091025321202,
+    "status": "NO",
+    "seconds": 53.382438700064085,
+    "how": "airtight solver",
+    "programs": 6864,
+    "reason": "all cells excluded"
+   }
+  ],
+  "seconds": 98.78500760009047,
+  "chart": [
+   4.906869520848581,
+   0.0,
+   9.792801733012967,
+   0.9584694810248325,
+   0.0,
+   1.4531869329190008,
+   1.3375685756789095,
+   0.0,
+   0.18057424142991652,
+   -0.02084293270031906,
+   -0.029328609407060502,
+   0.006108500421876388,
+   -0.0045715206339234865,
+   0.6161453692505726,
+   41.97142566648091
+  ],
+  "native": [
+   0.012298465186614356,
+   0.0,
+   0.02454445358311642,
+   0.9490319714122055,
+   0.0,
+   0.1236271486016558,
+   0.06773481357311557,
+   0.0,
+   0.0677348135731156,
+   0.006108678225418811,
+   -0.004571653699734543,
+   -0.35769902953423666,
+   0.2227700221693858,
+   0.6161453692505726,
+   41.97142566648091
+  ],
+  "tc": 79.5,
+  "degrees_per_row": [
+   4.427447467181168,
+   0.0,
+   8.836003289921912
+  ],
+  "speed_ratio_found": 1.9957330618645484,
+  "smallest_step_within_motor_limit_s": 0.3534401315968765
+ },
+ "M limacon_1_2": {
+  "missed_after_rows": []
+ },
+ "E trifolium_1_m2": {
+  "ratio_in_note": "1 and -2",
+  "spots": 128,
+  "at_10_um": "NO",
+  "lo_mm": 0.09848080667431533,
+  "hi_mm": 0.10258417361907847,
+  "airtight_no_mm": 0.09848080667431533,
+  "tried": [
+   {
+    "tolerance_mm": 0.01,
+    "status": "NO",
+    "seconds": 0.0681161000393331,
+    "how": "first stage",
+    "programs": null,
+    "reason": null
+   },
+   {
+    "tolerance_mm": 0.02,
+    "status": "NO",
+    "seconds": 0.0726513999979943,
+    "how": "first stage",
+    "programs": null,
+    "reason": null
+   },
+   {
+    "tolerance_mm": 0.04,
+    "status": "FIT",
+    "seconds": 1.5120175000047311,
+    "how": "direct search",
+    "programs": null,
+    "reason": null,
+    "error_mm": 0.10258417361907847
+   },
+   {
+    "tolerance_mm": 0.08,
+    "status": "FIT",
+    "seconds": 1.5863720000488684,
+    "how": "direct search",
+    "programs": null,
+    "reason": null,
+    "error_mm": 0.10258417361907847
+   },
+   {
+    "tolerance_mm": 0.10207125275098308,
+    "status": "UNDECIDED",
+    "seconds": 15.72743480000645,
+    "how": "solver",
+    "programs": 4296,
+    "reason": null
+   },
+   {
+    "tolerance_mm": 0.10155833188288768,
+    "status": "UNDECIDED",
+    "seconds": 22.655543399974704,
+    "how": "solver",
+    "programs": 4393,
+    "reason": null
+   },
+   {
+    "tolerance_mm": 0.10053249014669689,
+    "status": "UNDECIDED",
+    "seconds": 26.5241644999478,
+    "how": "solver",
+    "programs": 4879,
+    "reason": null
+   },
+   {
+    "tolerance_mm": 0.09848080667431533,
+    "status": "NO",
+    "seconds": 14.665064500062726,
+    "how": "solver",
+    "programs": 8910,
+    "reason": "every assignment of tones to slots is excluded by the linear programs"
+   },
+   {
+    "tolerance_mm": 0.09848080667431533,
+    "status": "NO",
+    "seconds": 77.78862739994656,
+    "how": "airtight solver",
+    "programs": 8910,
+    "reason": "every assignment of tones to slots is excluded by the linear programs"
+   }
+  ],
+  "seconds": 160.68239009997342,
+  "chart": [
+   0.0,
+   -4.890938948435337,
+   9.772718990504716,
+   0.0,
+   -1.0395019097534783,
+   1.4342440053787548,
+   0.0,
+   1.2737453772357281,
+   0.2761339905831359,
+   -0.03986671258605501,
+   -0.024848040797417204,
+   0.006108500415768344,
+   0.006108500415768344,
+   3.2566026103714885,
+   41.68327717661538
+  ],
+  "native": [
+   0.0,
+   -0.01225853716541985,
+   0.024494118658060834,
+   0.0,
+   2.2552767373897833,
+   0.1902019809995889,
+   0.0,
+   0.06802704200866129,
+   0.06802704200866129,
+   0.00610872835975093,
+   0.00610872835975093,
+   -0.4072248571354693,
+   -0.3922061853468315,
+   3.2566026103714885,
+   41.68327717661538
+  ],
+  "tc": 79.5,
+  "degrees_per_row": [
+   0.0,
+   -4.413073379551146,
+   8.8178827169019
+  ],
+  "speed_ratio_found": -1.998127372583768,
+  "smallest_step_within_motor_limit_s": 0.35271530867607603
+ },
+ "M trifolium_1_m2": {
+  "missed_after_rows": []
+ },
+ "E rose_1_m10": {
+  "ratio_in_note": "1 and -10",
+  "spots": 704,
+  "at_10_um": "NO",
+  "lo_mm": 0.13771420471236515,
+  "hi_mm": 0.1639454818004347,
+  "airtight_no_mm": 0.13771420471236515,
+  "tried": [
+   {
+    "tolerance_mm": 0.01,
+    "status": "NO",
+    "seconds": 1.5109725999645889,
+    "how": "first stage",
+    "programs": null,
+    "reason": null
+   },
+   {
+    "tolerance_mm": 0.02,
+    "status": "NO",
+    "seconds": 1.5419145000632852,
+    "how": "first stage",
+    "programs": null,
+    "reason": null
+   },
+   {
+    "tolerance_mm": 0.04,
+    "status": "FIT",
+    "seconds": 5.14395030005835,
+    "how": "direct search",
+    "programs": null,
+    "reason": null,
+    "error_mm": 0.1639454818004347
+   },
+   {
+    "tolerance_mm": 0.08,
+    "status": "FIT",
+    "seconds": 6.353451900067739,
+    "how": "direct search",
+    "programs": null,
+    "reason": null,
+    "error_mm": 0.1639454818004347
+   },
+   {
+    "tolerance_mm": 0.16,
+    "status": "FIT",
+    "seconds": 8.43026309995912,
+    "how": "direct search",
+    "programs": null,
+    "reason": null,
+    "error_mm": 0.1639454818004347
+   },
+   {
+    "tolerance_mm": 0.1631257543914325,
+    "status": "UNDECIDED",
+    "seconds": 92.45754830003716,
+    "how": "solver",
+    "programs": 7917,
+    "reason": null,
+    "error_lower_mm": 0.06381948146837814
+   },
+   {
+    "tolerance_mm": 0.16230602698243035,
+    "status": "UNDECIDED",
+    "seconds": 86.76568289997522,
+    "how": "solver",
+    "programs": 7794,
+    "reason": null,
+    "error_lower_mm": 0.06505262183194253
+   },
+   {
+    "tolerance_mm": 0.160666572164426,
+    "status": "UNDECIDED",
+    "seconds": 94.80366730003152,
+    "how": "solver",
+    "programs": 7461,
+    "reason": null,
+    "error_lower_mm": 0.06749535542270524
+   },
+   {
+    "tolerance_mm": 0.1573876625284173,
+    "status": "UNDECIDED",
+    "seconds": 100.68127639999148,
+    "how": "solver",
+    "programs": 6760,
+    "reason": null,
+    "error_lower_mm": 0.07276540770639613
+   },
+   {
+    "tolerance_mm": 0.15082984325639992,
+    "status": "UNDECIDED",
+    "seconds": 85.37586040003225,
+    "how": "solver",
+    "programs": 6170,
+    "reason": null,
+    "error_lower_mm": 0.13089103620817363
+   },
+   {
+    "tolerance_mm": 0.13771420471236515,
+    "status": "NO",
+    "seconds": 41.54711059993133,
+    "how": "solver",
+    "programs": 3615,
+    "reason": "every assignment of tones to slots is excluded by the linear programs"
+   },
+   {
+    "tolerance_mm": 0.13771420471236515,
+    "status": "NO",
+    "seconds": 209.12088149995543,
+    "how": "airtight solver",
+    "programs": 3615,
+    "reason": "every assignment of tones to slots is excluded by the linear programs"
+   }
+  ],
+  "seconds": 735.2592063000193,
+  "chart": [
+   0.0,
+   -5.462147642057596,
+   54.84596730681684,
+   0.0,
+   -1.0083039750872667,
+   0.43420484888920824,
+   0.0,
+   1.2224886063126934,
+   1.3776780412584753,
+   0.018660821710854814,
+   -0.02353485783854775,
+   -0.006108500415768344,
+   0.006108500415768344,
+   2.0204760025888246,
+   41.22376723061508
+  ],
+  "native": [
+   0.0,
+   -0.0024731943019380004,
+   0.024833589773929975,
+   0.0,
+   2.260475103776345,
+   1.2654794947240913,
+   0.0,
+   0.06802704200866129,
+   0.06802704200866129,
+   -0.00610872835975093,
+   0.00610872835975093,
+   0.36810962149114024,
+   -0.3729836576188332,
+   2.0204760025888246,
+   41.22376723061508
+  ],
+  "tc": 367.5,
+  "degrees_per_row": [
+   0.0,
+   -0.8903499486976801,
+   8.940092318614791
+  ],
+  "speed_ratio_found": -10.04109938085751,
+  "smallest_step_within_motor_limit_s": 0.35760369274459164
+ },
+ "M rose_1_m10": {
+  "missed_after_rows": []
+ },
+ "E rose_1_10": {
+  "ratio_in_note": "1 and 10",
+  "spots": 703,
+  "at_10_um": "NO",
+  "lo_mm": 0.16,
+  "hi_mm": 0.5005879984413301,
+  "airtight_no_mm": 0.16,
+  "tried": [
+   {
+    "tolerance_mm": 0.01,
+    "status": "NO",
+    "seconds": 1.9300785000668839,
+    "how": "first stage",
+    "programs": null,
+    "reason": null
+   },
+   {
+    "tolerance_mm": 0.02,
+    "status": "NO",
+    "seconds": 2.1653903999831527,
+    "how": "first stage",
+    "programs": null,
+    "reason": null
+   },
+   {
+    "tolerance_mm": 0.04,
+    "status": "NO",
+    "seconds": 1.9596282999264076,
+    "how": "first stage",
+    "programs": null,
+    "reason": null
+   },
+   {
+    "tolerance_mm": 0.08,
+    "status": "NO",
+    "seconds": 2.0678074999013916,
+    "how": "first stage",
+    "programs": null,
+    "reason": null
+   },
+   {
+    "tolerance_mm": 0.16,
+    "status": "NO",
+    "seconds": 1.9333007000386715,
+    "how": "first stage",
+    "programs": null,
+    "reason": null
+   },
+   {
+    "tolerance_mm": 0.32,
+    "status": "FIT",
+    "seconds": 9.89572260004934,
+    "how": "direct search",
+    "programs": null,
+    "reason": null,
+    "error_mm": 0.5005879984413301
+   },
+   {
+    "tolerance_mm": 0.49808505844912343,
+    "status": "OUT",
+    "seconds": 240.00301190000027,
+    "how": "solver",
+    "programs": 0,
+    "reason": "the time limit was reached; nothing is claimed"
+   },
+   {
+    "tolerance_mm": 0.4905762384725035,
+    "status": "OUT",
+    "seconds": 240.00229169998784,
+    "how": "solver",
+    "programs": 0,
+    "reason": "the time limit was reached; nothing is claimed"
+   },
+   {
+    "tolerance_mm": 0.4605409585660237,
+    "status": "OUT",
+    "seconds": 240.00134399998933,
+    "how": "solver",
+    "programs": 0,
+    "reason": "the time limit was reached; nothing is claimed"
+   },
+   {
+    "tolerance_mm": 0.3403998389401044,
+    "status": "OUT",
+    "seconds": 240.00186860002577,
+    "how": "solver",
+    "programs": 0,
+    "reason": "the time limit was reached; nothing is claimed"
+   },
+   {
+    "tolerance_mm": 0.16,
+    "status": "NO",
+    "seconds": 33.60170849994756,
+    "how": "airtight solver",
+    "programs": 0,
+    "reason": "no cell of rotor speeds can hold a class fit"
+   }
+  ],
+  "seconds": 1015.4211143000284,
+  "chart": [
+   -5.633929965391959,
+   -56.47019207247371,
+   0.0,
+   -0.8573180074495873,
+   1.3984043565814737,
+   0.0,
+   1.4539464084096163,
+   0.26026425778625334,
+   0.0,
+   -0.033364765881355285,
+   -0.06465886096620313,
+   0.006108500421876388,
+   0.001831153578684114,
+   5.803837760661386,
+   32.81013859993414
+  ],
+  "native": [
+   -0.002554609125429291,
+   -0.025605442181432913,
+   0.0,
+   2.103570010976193,
+   0.1840098124255026,
+   0.0,
+   0.0677348135731156,
+   0.06802704200866128,
+   0.0,
+   0.0061086246325552955,
+   0.001831190813490283,
+   -0.377634554282489,
+   -0.16786108925874227,
+   5.803837760661386,
+   32.81013859993414
+  ],
+  "tc": 367.0,
+  "degrees_per_row": [
+   -0.9196592851545448,
+   -9.217959185315848,
+   0.0
+  ],
+  "speed_ratio_found": 10.023232879953808,
+  "smallest_step_within_motor_limit_s": 0.3687183674126339
+ },
+ "M rose_1_10": {
+  "ratio_in_note": "1 and 10",
+  "missed_after_rows": [
+   255,
+   261
+  ],
+  "spots": 703,
+  "at_10_um": "NO",
+  "lo_mm": 0.16,
+  "hi_mm": 0.42048395626989904,
+  "airtight_no_mm": 0.16,
+  "tried": [
+   {
+    "tolerance_mm": 0.01,
+    "status": "NO",
+    "seconds": 1.812794999917969,
+    "how": "first stage",
+    "programs": null,
+    "reason": null
+   },
+   {
+    "tolerance_mm": 0.02,
+    "status": "NO",
+    "seconds": 1.835307199973613,
+    "how": "first stage",
+    "programs": null,
+    "reason": null
+   },
+   {
+    "tolerance_mm": 0.04,
+    "status": "NO",
+    "seconds": 1.856361599988304,
+    "how": "first stage",
+    "programs": null,
+    "reason": null
+   },
+   {
+    "tolerance_mm": 0.08,
+    "status": "NO",
+    "seconds": 1.6803151000058278,
+    "how": "first stage",
+    "programs": null,
+    "reason": null
+   },
+   {
+    "tolerance_mm": 0.16,
+    "status": "NO",
+    "seconds": 1.8391829000320286,
+    "how": "first stage",
+    "programs": null,
+    "reason": null
+   },
+   {
+    "tolerance_mm": 0.32,
+    "status": "FIT",
+    "seconds": 12.024506099987775,
+    "how": "direct search",
+    "programs": null,
+    "reason": null,
+    "error_mm": 0.42048395626989904
+   },
+   {
+    "tolerance_mm": 0.41838153648854953,
+    "status": "OUT",
+    "seconds": 240.00155459996313,
+    "how": "solver",
+    "programs": 0,
+    "reason": "the time limit was reached; nothing is claimed"
+   },
+   {
+    "tolerance_mm": 0.41207427714450107,
+    "status": "OUT",
+    "seconds": 240.00185249990318,
+    "how": "solver",
+    "programs": 0,
+    "reason": "the time limit was reached; nothing is claimed"
+   },
+   {
+    "tolerance_mm": 0.38684523976830715,
+    "status": "OUT",
+    "seconds": 240.00069639994763,
+    "how": "solver",
+    "programs": 0,
+    "reason": "the time limit was reached; nothing is claimed"
+   },
+   {
+    "tolerance_mm": 0.2859290902635313,
+    "status": "OUT",
+    "seconds": 240.001110500074,
+    "how": "solver",
+    "programs": 0,
+    "reason": "the time limit was reached; nothing is claimed"
+   },
+   {
+    "tolerance_mm": 0.16,
+    "status": "NO",
+    "seconds": 34.21781669999473,
+    "how": "airtight solver",
+    "programs": 0,
+    "reason": "no cell of rotor speeds can hold a class fit"
+   }
+  ],
+  "seconds": 1016.8815981000662,
+  "chart": [
+   -5.610817072473711,
+   -56.42331707247372,
+   0.0,
+   -0.8325278266256341,
+   1.4259522944540797,
+   0.0,
+   1.4607998628324348,
+   0.28694091041519143,
+   0.0,
+   -0.027558562136304976,
+   -0.06362035442604619,
+   0.006108500415768344,
+   0.006108500415768344,
+   4.700789144126238,
+   34.82980348631831
+  ],
+  "native": [
+   -0.0025369013405357626,
+   -0.025511505163992962,
+   0.0,
+   2.088798667842301,
+   0.19857563329864003,
+   0.0,
+   0.06773481357311559,
+   0.06802704200866129,
+   0.0,
+   0.00610872835975093,
+   0.00610872835975093,
+   -0.37069498406203083,
+   -0.40675677635177204,
+   4.700789144126238,
+   34.82980348631831
+  ],
+  "tc": 368.0,
+  "degrees_per_row": [
+   -0.9132844825928745,
+   -9.184141859037465,
+   0.0
+  ],
+  "speed_ratio_found": 10.056167638984826,
+  "smallest_step_within_motor_limit_s": 0.36736567436149864
+ }
+}

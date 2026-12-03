@@ -1,0 +1,1246 @@
+{
+  "status": "exact rotor front end; complete optical QE backend not implemented",
+  "preserves": [
+    "all original native priors",
+    "all samples",
+    "measurement allowance",
+    "signed and zero rotors",
+    "strict optical and traversal predicates"
+  ],
+  "bounds": {
+    "sample_count": 200,
+    "radix": 16,
+    "maximum_digit_sum": 19,
+    "instantaneous_compiler_degree_bound": 896,
+    "old_sample_degree_bound": 1076096,
+    "lifted_sample_degree_bound": 108416,
+    "link_degree_bound": 17,
+    "old_shared_variable_count": 18,
+    "lifted_shared_variable_count": 21,
+    "chart_sign_combinations": 8,
+    "degree_bound_ratio_exact": "1201/121",
+    "degree_bound_ratio": 9.925619834710744
+  },
+  "auxiliary_domain": "-1 <= w_j <= 1, j=1,2,3",
+  "chart_sign_cases": [
+    [
+      -1,
+      -1,
+      -1
+    ],
+    [
+      -1,
+      -1,
+      1
+    ],
+    [
+      -1,
+      1,
+      -1
+    ],
+    [
+      -1,
+      1,
+      1
+    ],
+    [
+      1,
+      -1,
+      -1
+    ],
+    [
+      1,
+      -1,
+      1
+    ],
+    [
+      1,
+      1,
+      -1
+    ],
+    [
+      1,
+      1,
+      1
+    ]
+  ],
+  "one_rotor_link_polynomials": {
+    "-1": [
+      {
+        "v_power": 1,
+        "w_power": 1,
+        "coefficient": 16
+      },
+      {
+        "v_power": 3,
+        "w_power": 1,
+        "coefficient": -560
+      },
+      {
+        "v_power": 5,
+        "w_power": 1,
+        "coefficient": 4368
+      },
+      {
+        "v_power": 7,
+        "w_power": 1,
+        "coefficient": -11440
+      },
+      {
+        "v_power": 9,
+        "w_power": 1,
+        "coefficient": 11440
+      },
+      {
+        "v_power": 11,
+        "w_power": 1,
+        "coefficient": -4368
+      },
+      {
+        "v_power": 13,
+        "w_power": 1,
+        "coefficient": 560
+      },
+      {
+        "v_power": 15,
+        "w_power": 1,
+        "coefficient": -16
+      },
+      {
+        "v_power": 0,
+        "w_power": 0,
+        "coefficient": 1
+      },
+      {
+        "v_power": 2,
+        "w_power": 0,
+        "coefficient": -120
+      },
+      {
+        "v_power": 4,
+        "w_power": 0,
+        "coefficient": 1820
+      },
+      {
+        "v_power": 6,
+        "w_power": 0,
+        "coefficient": -8008
+      },
+      {
+        "v_power": 8,
+        "w_power": 0,
+        "coefficient": 12870
+      },
+      {
+        "v_power": 10,
+        "w_power": 0,
+        "coefficient": -8008
+      },
+      {
+        "v_power": 12,
+        "w_power": 0,
+        "coefficient": 1820
+      },
+      {
+        "v_power": 14,
+        "w_power": 0,
+        "coefficient": -120
+      },
+      {
+        "v_power": 16,
+        "w_power": 0,
+        "coefficient": 1
+      }
+    ],
+    "1": [
+      {
+        "v_power": 0,
+        "w_power": 1,
+        "coefficient": 1
+      },
+      {
+        "v_power": 2,
+        "w_power": 1,
+        "coefficient": -120
+      },
+      {
+        "v_power": 4,
+        "w_power": 1,
+        "coefficient": 1820
+      },
+      {
+        "v_power": 6,
+        "w_power": 1,
+        "coefficient": -8008
+      },
+      {
+        "v_power": 8,
+        "w_power": 1,
+        "coefficient": 12870
+      },
+      {
+        "v_power": 10,
+        "w_power": 1,
+        "coefficient": -8008
+      },
+      {
+        "v_power": 12,
+        "w_power": 1,
+        "coefficient": 1820
+      },
+      {
+        "v_power": 14,
+        "w_power": 1,
+        "coefficient": -120
+      },
+      {
+        "v_power": 16,
+        "w_power": 1,
+        "coefficient": 1
+      },
+      {
+        "v_power": 1,
+        "w_power": 0,
+        "coefficient": -16
+      },
+      {
+        "v_power": 3,
+        "w_power": 0,
+        "coefficient": 560
+      },
+      {
+        "v_power": 5,
+        "w_power": 0,
+        "coefficient": -4368
+      },
+      {
+        "v_power": 7,
+        "w_power": 0,
+        "coefficient": 11440
+      },
+      {
+        "v_power": 9,
+        "w_power": 0,
+        "coefficient": -11440
+      },
+      {
+        "v_power": 11,
+        "w_power": 0,
+        "coefficient": 4368
+      },
+      {
+        "v_power": 13,
+        "w_power": 0,
+        "coefficient": -560
+      },
+      {
+        "v_power": 15,
+        "w_power": 0,
+        "coefficient": 16
+      }
+    ]
+  },
+  "samples": [
+    {
+      "k": 0,
+      "giant_power": 0,
+      "ordinary_power": 0
+    },
+    {
+      "k": 1,
+      "giant_power": 0,
+      "ordinary_power": 1
+    },
+    {
+      "k": 2,
+      "giant_power": 0,
+      "ordinary_power": 2
+    },
+    {
+      "k": 3,
+      "giant_power": 0,
+      "ordinary_power": 3
+    },
+    {
+      "k": 4,
+      "giant_power": 0,
+      "ordinary_power": 4
+    },
+    {
+      "k": 5,
+      "giant_power": 0,
+      "ordinary_power": 5
+    },
+    {
+      "k": 6,
+      "giant_power": 0,
+      "ordinary_power": 6
+    },
+    {
+      "k": 7,
+      "giant_power": 0,
+      "ordinary_power": 7
+    },
+    {
+      "k": 8,
+      "giant_power": 0,
+      "ordinary_power": 8
+    },
+    {
+      "k": 9,
+      "giant_power": 1,
+      "ordinary_power": -7
+    },
+    {
+      "k": 10,
+      "giant_power": 1,
+      "ordinary_power": -6
+    },
+    {
+      "k": 11,
+      "giant_power": 1,
+      "ordinary_power": -5
+    },
+    {
+      "k": 12,
+      "giant_power": 1,
+      "ordinary_power": -4
+    },
+    {
+      "k": 13,
+      "giant_power": 1,
+      "ordinary_power": -3
+    },
+    {
+      "k": 14,
+      "giant_power": 1,
+      "ordinary_power": -2
+    },
+    {
+      "k": 15,
+      "giant_power": 1,
+      "ordinary_power": -1
+    },
+    {
+      "k": 16,
+      "giant_power": 1,
+      "ordinary_power": 0
+    },
+    {
+      "k": 17,
+      "giant_power": 1,
+      "ordinary_power": 1
+    },
+    {
+      "k": 18,
+      "giant_power": 1,
+      "ordinary_power": 2
+    },
+    {
+      "k": 19,
+      "giant_power": 1,
+      "ordinary_power": 3
+    },
+    {
+      "k": 20,
+      "giant_power": 1,
+      "ordinary_power": 4
+    },
+    {
+      "k": 21,
+      "giant_power": 1,
+      "ordinary_power": 5
+    },
+    {
+      "k": 22,
+      "giant_power": 1,
+      "ordinary_power": 6
+    },
+    {
+      "k": 23,
+      "giant_power": 1,
+      "ordinary_power": 7
+    },
+    {
+      "k": 24,
+      "giant_power": 1,
+      "ordinary_power": 8
+    },
+    {
+      "k": 25,
+      "giant_power": 2,
+      "ordinary_power": -7
+    },
+    {
+      "k": 26,
+      "giant_power": 2,
+      "ordinary_power": -6
+    },
+    {
+      "k": 27,
+      "giant_power": 2,
+      "ordinary_power": -5
+    },
+    {
+      "k": 28,
+      "giant_power": 2,
+      "ordinary_power": -4
+    },
+    {
+      "k": 29,
+      "giant_power": 2,
+      "ordinary_power": -3
+    },
+    {
+      "k": 30,
+      "giant_power": 2,
+      "ordinary_power": -2
+    },
+    {
+      "k": 31,
+      "giant_power": 2,
+      "ordinary_power": -1
+    },
+    {
+      "k": 32,
+      "giant_power": 2,
+      "ordinary_power": 0
+    },
+    {
+      "k": 33,
+      "giant_power": 2,
+      "ordinary_power": 1
+    },
+    {
+      "k": 34,
+      "giant_power": 2,
+      "ordinary_power": 2
+    },
+    {
+      "k": 35,
+      "giant_power": 2,
+      "ordinary_power": 3
+    },
+    {
+      "k": 36,
+      "giant_power": 2,
+      "ordinary_power": 4
+    },
+    {
+      "k": 37,
+      "giant_power": 2,
+      "ordinary_power": 5
+    },
+    {
+      "k": 38,
+      "giant_power": 2,
+      "ordinary_power": 6
+    },
+    {
+      "k": 39,
+      "giant_power": 2,
+      "ordinary_power": 7
+    },
+    {
+      "k": 40,
+      "giant_power": 2,
+      "ordinary_power": 8
+    },
+    {
+      "k": 41,
+      "giant_power": 3,
+      "ordinary_power": -7
+    },
+    {
+      "k": 42,
+      "giant_power": 3,
+      "ordinary_power": -6
+    },
+    {
+      "k": 43,
+      "giant_power": 3,
+      "ordinary_power": -5
+    },
+    {
+      "k": 44,
+      "giant_power": 3,
+      "ordinary_power": -4
+    },
+    {
+      "k": 45,
+      "giant_power": 3,
+      "ordinary_power": -3
+    },
+    {
+      "k": 46,
+      "giant_power": 3,
+      "ordinary_power": -2
+    },
+    {
+      "k": 47,
+      "giant_power": 3,
+      "ordinary_power": -1
+    },
+    {
+      "k": 48,
+      "giant_power": 3,
+      "ordinary_power": 0
+    },
+    {
+      "k": 49,
+      "giant_power": 3,
+      "ordinary_power": 1
+    },
+    {
+      "k": 50,
+      "giant_power": 3,
+      "ordinary_power": 2
+    },
+    {
+      "k": 51,
+      "giant_power": 3,
+      "ordinary_power": 3
+    },
+    {
+      "k": 52,
+      "giant_power": 3,
+      "ordinary_power": 4
+    },
+    {
+      "k": 53,
+      "giant_power": 3,
+      "ordinary_power": 5
+    },
+    {
+      "k": 54,
+      "giant_power": 3,
+      "ordinary_power": 6
+    },
+    {
+      "k": 55,
+      "giant_power": 3,
+      "ordinary_power": 7
+    },
+    {
+      "k": 56,
+      "giant_power": 3,
+      "ordinary_power": 8
+    },
+    {
+      "k": 57,
+      "giant_power": 4,
+      "ordinary_power": -7
+    },
+    {
+      "k": 58,
+      "giant_power": 4,
+      "ordinary_power": -6
+    },
+    {
+      "k": 59,
+      "giant_power": 4,
+      "ordinary_power": -5
+    },
+    {
+      "k": 60,
+      "giant_power": 4,
+      "ordinary_power": -4
+    },
+    {
+      "k": 61,
+      "giant_power": 4,
+      "ordinary_power": -3
+    },
+    {
+      "k": 62,
+      "giant_power": 4,
+      "ordinary_power": -2
+    },
+    {
+      "k": 63,
+      "giant_power": 4,
+      "ordinary_power": -1
+    },
+    {
+      "k": 64,
+      "giant_power": 4,
+      "ordinary_power": 0
+    },
+    {
+      "k": 65,
+      "giant_power": 4,
+      "ordinary_power": 1
+    },
+    {
+      "k": 66,
+      "giant_power": 4,
+      "ordinary_power": 2
+    },
+    {
+      "k": 67,
+      "giant_power": 4,
+      "ordinary_power": 3
+    },
+    {
+      "k": 68,
+      "giant_power": 4,
+      "ordinary_power": 4
+    },
+    {
+      "k": 69,
+      "giant_power": 4,
+      "ordinary_power": 5
+    },
+    {
+      "k": 70,
+      "giant_power": 4,
+      "ordinary_power": 6
+    },
+    {
+      "k": 71,
+      "giant_power": 4,
+      "ordinary_power": 7
+    },
+    {
+      "k": 72,
+      "giant_power": 4,
+      "ordinary_power": 8
+    },
+    {
+      "k": 73,
+      "giant_power": 5,
+      "ordinary_power": -7
+    },
+    {
+      "k": 74,
+      "giant_power": 5,
+      "ordinary_power": -6
+    },
+    {
+      "k": 75,
+      "giant_power": 5,
+      "ordinary_power": -5
+    },
+    {
+      "k": 76,
+      "giant_power": 5,
+      "ordinary_power": -4
+    },
+    {
+      "k": 77,
+      "giant_power": 5,
+      "ordinary_power": -3
+    },
+    {
+      "k": 78,
+      "giant_power": 5,
+      "ordinary_power": -2
+    },
+    {
+      "k": 79,
+      "giant_power": 5,
+      "ordinary_power": -1
+    },
+    {
+      "k": 80,
+      "giant_power": 5,
+      "ordinary_power": 0
+    },
+    {
+      "k": 81,
+      "giant_power": 5,
+      "ordinary_power": 1
+    },
+    {
+      "k": 82,
+      "giant_power": 5,
+      "ordinary_power": 2
+    },
+    {
+      "k": 83,
+      "giant_power": 5,
+      "ordinary_power": 3
+    },
+    {
+      "k": 84,
+      "giant_power": 5,
+      "ordinary_power": 4
+    },
+    {
+      "k": 85,
+      "giant_power": 5,
+      "ordinary_power": 5
+    },
+    {
+      "k": 86,
+      "giant_power": 5,
+      "ordinary_power": 6
+    },
+    {
+      "k": 87,
+      "giant_power": 5,
+      "ordinary_power": 7
+    },
+    {
+      "k": 88,
+      "giant_power": 5,
+      "ordinary_power": 8
+    },
+    {
+      "k": 89,
+      "giant_power": 6,
+      "ordinary_power": -7
+    },
+    {
+      "k": 90,
+      "giant_power": 6,
+      "ordinary_power": -6
+    },
+    {
+      "k": 91,
+      "giant_power": 6,
+      "ordinary_power": -5
+    },
+    {
+      "k": 92,
+      "giant_power": 6,
+      "ordinary_power": -4
+    },
+    {
+      "k": 93,
+      "giant_power": 6,
+      "ordinary_power": -3
+    },
+    {
+      "k": 94,
+      "giant_power": 6,
+      "ordinary_power": -2
+    },
+    {
+      "k": 95,
+      "giant_power": 6,
+      "ordinary_power": -1
+    },
+    {
+      "k": 96,
+      "giant_power": 6,
+      "ordinary_power": 0
+    },
+    {
+      "k": 97,
+      "giant_power": 6,
+      "ordinary_power": 1
+    },
+    {
+      "k": 98,
+      "giant_power": 6,
+      "ordinary_power": 2
+    },
+    {
+      "k": 99,
+      "giant_power": 6,
+      "ordinary_power": 3
+    },
+    {
+      "k": 100,
+      "giant_power": 6,
+      "ordinary_power": 4
+    },
+    {
+      "k": 101,
+      "giant_power": 6,
+      "ordinary_power": 5
+    },
+    {
+      "k": 102,
+      "giant_power": 6,
+      "ordinary_power": 6
+    },
+    {
+      "k": 103,
+      "giant_power": 6,
+      "ordinary_power": 7
+    },
+    {
+      "k": 104,
+      "giant_power": 6,
+      "ordinary_power": 8
+    },
+    {
+      "k": 105,
+      "giant_power": 7,
+      "ordinary_power": -7
+    },
+    {
+      "k": 106,
+      "giant_power": 7,
+      "ordinary_power": -6
+    },
+    {
+      "k": 107,
+      "giant_power": 7,
+      "ordinary_power": -5
+    },
+    {
+      "k": 108,
+      "giant_power": 7,
+      "ordinary_power": -4
+    },
+    {
+      "k": 109,
+      "giant_power": 7,
+      "ordinary_power": -3
+    },
+    {
+      "k": 110,
+      "giant_power": 7,
+      "ordinary_power": -2
+    },
+    {
+      "k": 111,
+      "giant_power": 7,
+      "ordinary_power": -1
+    },
+    {
+      "k": 112,
+      "giant_power": 7,
+      "ordinary_power": 0
+    },
+    {
+      "k": 113,
+      "giant_power": 7,
+      "ordinary_power": 1
+    },
+    {
+      "k": 114,
+      "giant_power": 7,
+      "ordinary_power": 2
+    },
+    {
+      "k": 115,
+      "giant_power": 7,
+      "ordinary_power": 3
+    },
+    {
+      "k": 116,
+      "giant_power": 7,
+      "ordinary_power": 4
+    },
+    {
+      "k": 117,
+      "giant_power": 7,
+      "ordinary_power": 5
+    },
+    {
+      "k": 118,
+      "giant_power": 7,
+      "ordinary_power": 6
+    },
+    {
+      "k": 119,
+      "giant_power": 7,
+      "ordinary_power": 7
+    },
+    {
+      "k": 120,
+      "giant_power": 7,
+      "ordinary_power": 8
+    },
+    {
+      "k": 121,
+      "giant_power": 8,
+      "ordinary_power": -7
+    },
+    {
+      "k": 122,
+      "giant_power": 8,
+      "ordinary_power": -6
+    },
+    {
+      "k": 123,
+      "giant_power": 8,
+      "ordinary_power": -5
+    },
+    {
+      "k": 124,
+      "giant_power": 8,
+      "ordinary_power": -4
+    },
+    {
+      "k": 125,
+      "giant_power": 8,
+      "ordinary_power": -3
+    },
+    {
+      "k": 126,
+      "giant_power": 8,
+      "ordinary_power": -2
+    },
+    {
+      "k": 127,
+      "giant_power": 8,
+      "ordinary_power": -1
+    },
+    {
+      "k": 128,
+      "giant_power": 8,
+      "ordinary_power": 0
+    },
+    {
+      "k": 129,
+      "giant_power": 8,
+      "ordinary_power": 1
+    },
+    {
+      "k": 130,
+      "giant_power": 8,
+      "ordinary_power": 2
+    },
+    {
+      "k": 131,
+      "giant_power": 8,
+      "ordinary_power": 3
+    },
+    {
+      "k": 132,
+      "giant_power": 8,
+      "ordinary_power": 4
+    },
+    {
+      "k": 133,
+      "giant_power": 8,
+      "ordinary_power": 5
+    },
+    {
+      "k": 134,
+      "giant_power": 8,
+      "ordinary_power": 6
+    },
+    {
+      "k": 135,
+      "giant_power": 8,
+      "ordinary_power": 7
+    },
+    {
+      "k": 136,
+      "giant_power": 8,
+      "ordinary_power": 8
+    },
+    {
+      "k": 137,
+      "giant_power": 9,
+      "ordinary_power": -7
+    },
+    {
+      "k": 138,
+      "giant_power": 9,
+      "ordinary_power": -6
+    },
+    {
+      "k": 139,
+      "giant_power": 9,
+      "ordinary_power": -5
+    },
+    {
+      "k": 140,
+      "giant_power": 9,
+      "ordinary_power": -4
+    },
+    {
+      "k": 141,
+      "giant_power": 9,
+      "ordinary_power": -3
+    },
+    {
+      "k": 142,
+      "giant_power": 9,
+      "ordinary_power": -2
+    },
+    {
+      "k": 143,
+      "giant_power": 9,
+      "ordinary_power": -1
+    },
+    {
+      "k": 144,
+      "giant_power": 9,
+      "ordinary_power": 0
+    },
+    {
+      "k": 145,
+      "giant_power": 9,
+      "ordinary_power": 1
+    },
+    {
+      "k": 146,
+      "giant_power": 9,
+      "ordinary_power": 2
+    },
+    {
+      "k": 147,
+      "giant_power": 9,
+      "ordinary_power": 3
+    },
+    {
+      "k": 148,
+      "giant_power": 9,
+      "ordinary_power": 4
+    },
+    {
+      "k": 149,
+      "giant_power": 9,
+      "ordinary_power": 5
+    },
+    {
+      "k": 150,
+      "giant_power": 9,
+      "ordinary_power": 6
+    },
+    {
+      "k": 151,
+      "giant_power": 9,
+      "ordinary_power": 7
+    },
+    {
+      "k": 152,
+      "giant_power": 9,
+      "ordinary_power": 8
+    },
+    {
+      "k": 153,
+      "giant_power": 10,
+      "ordinary_power": -7
+    },
+    {
+      "k": 154,
+      "giant_power": 10,
+      "ordinary_power": -6
+    },
+    {
+      "k": 155,
+      "giant_power": 10,
+      "ordinary_power": -5
+    },
+    {
+      "k": 156,
+      "giant_power": 10,
+      "ordinary_power": -4
+    },
+    {
+      "k": 157,
+      "giant_power": 10,
+      "ordinary_power": -3
+    },
+    {
+      "k": 158,
+      "giant_power": 10,
+      "ordinary_power": -2
+    },
+    {
+      "k": 159,
+      "giant_power": 10,
+      "ordinary_power": -1
+    },
+    {
+      "k": 160,
+      "giant_power": 10,
+      "ordinary_power": 0
+    },
+    {
+      "k": 161,
+      "giant_power": 10,
+      "ordinary_power": 1
+    },
+    {
+      "k": 162,
+      "giant_power": 10,
+      "ordinary_power": 2
+    },
+    {
+      "k": 163,
+      "giant_power": 10,
+      "ordinary_power": 3
+    },
+    {
+      "k": 164,
+      "giant_power": 10,
+      "ordinary_power": 4
+    },
+    {
+      "k": 165,
+      "giant_power": 10,
+      "ordinary_power": 5
+    },
+    {
+      "k": 166,
+      "giant_power": 10,
+      "ordinary_power": 6
+    },
+    {
+      "k": 167,
+      "giant_power": 10,
+      "ordinary_power": 7
+    },
+    {
+      "k": 168,
+      "giant_power": 10,
+      "ordinary_power": 8
+    },
+    {
+      "k": 169,
+      "giant_power": 11,
+      "ordinary_power": -7
+    },
+    {
+      "k": 170,
+      "giant_power": 11,
+      "ordinary_power": -6
+    },
+    {
+      "k": 171,
+      "giant_power": 11,
+      "ordinary_power": -5
+    },
+    {
+      "k": 172,
+      "giant_power": 11,
+      "ordinary_power": -4
+    },
+    {
+      "k": 173,
+      "giant_power": 11,
+      "ordinary_power": -3
+    },
+    {
+      "k": 174,
+      "giant_power": 11,
+      "ordinary_power": -2
+    },
+    {
+      "k": 175,
+      "giant_power": 11,
+      "ordinary_power": -1
+    },
+    {
+      "k": 176,
+      "giant_power": 11,
+      "ordinary_power": 0
+    },
+    {
+      "k": 177,
+      "giant_power": 11,
+      "ordinary_power": 1
+    },
+    {
+      "k": 178,
+      "giant_power": 11,
+      "ordinary_power": 2
+    },
+    {
+      "k": 179,
+      "giant_power": 11,
+      "ordinary_power": 3
+    },
+    {
+      "k": 180,
+      "giant_power": 11,
+      "ordinary_power": 4
+    },
+    {
+      "k": 181,
+      "giant_power": 11,
+      "ordinary_power": 5
+    },
+    {
+      "k": 182,
+      "giant_power": 11,
+      "ordinary_power": 6
+    },
+    {
+      "k": 183,
+      "giant_power": 11,
+      "ordinary_power": 7
+    },
+    {
+      "k": 184,
+      "giant_power": 11,
+      "ordinary_power": 8
+    },
+    {
+      "k": 185,
+      "giant_power": 12,
+      "ordinary_power": -7
+    },
+    {
+      "k": 186,
+      "giant_power": 12,
+      "ordinary_power": -6
+    },
+    {
+      "k": 187,
+      "giant_power": 12,
+      "ordinary_power": -5
+    },
+    {
+      "k": 188,
+      "giant_power": 12,
+      "ordinary_power": -4
+    },
+    {
+      "k": 189,
+      "giant_power": 12,
+      "ordinary_power": -3
+    },
+    {
+      "k": 190,
+      "giant_power": 12,
+      "ordinary_power": -2
+    },
+    {
+      "k": 191,
+      "giant_power": 12,
+      "ordinary_power": -1
+    },
+    {
+      "k": 192,
+      "giant_power": 12,
+      "ordinary_power": 0
+    },
+    {
+      "k": 193,
+      "giant_power": 12,
+      "ordinary_power": 1
+    },
+    {
+      "k": 194,
+      "giant_power": 12,
+      "ordinary_power": 2
+    },
+    {
+      "k": 195,
+      "giant_power": 12,
+      "ordinary_power": 3
+    },
+    {
+      "k": 196,
+      "giant_power": 12,
+      "ordinary_power": 4
+    },
+    {
+      "k": 197,
+      "giant_power": 12,
+      "ordinary_power": 5
+    },
+    {
+      "k": 198,
+      "giant_power": 12,
+      "ordinary_power": 6
+    },
+    {
+      "k": 199,
+      "giant_power": 12,
+      "ordinary_power": 7
+    }
+  ],
+  "limitation": "Degree reduction is not an established QE runtime reduction."
+}

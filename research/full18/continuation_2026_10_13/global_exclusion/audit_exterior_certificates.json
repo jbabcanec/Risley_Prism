@@ -1,0 +1,31 @@
+{
+  "schema": "independent-exterior-audit-v1",
+  "global_guard": {
+    "passed": true,
+    "samples": 200,
+    "mu_exact": "567353/1000000"
+  },
+  "upstream_obstruction": {
+    "passed": true,
+    "full_record_residual_lower_exact": "10133822360732549/281474976710656",
+    "scope": "Saved guard replay and reviewed algebra; a one-sample obstruction only"
+  },
+  "neighborhood": {
+    "passed": true,
+    "signed_components_replayed": 343,
+    "native_radius_exact": "1/1000",
+    "eta_exact": "1/100000000",
+    "strict_margin_lower_exact": "8406848818882195/288230376151711744",
+    "strict_margin_lower_display": 0.029167116010205673
+  },
+  "new_optical_evaluations": 0,
+  "all_checks_pass": true,
+  "complete_exterior_exclusion": false,
+  "arithmetic_contract": "Exact Fraction replay; the saved optical enclosures remain trusted after code review under their documented interval-library contract.",
+  "source_sha256": "255c778607fd39f856a365af5ba785d12c32afd8f3cec618e421082b3e7a1c6d",
+  "audited_artifact_sha256": {
+    "data_structural_certificate.json": "3f446639b575cea6061817699438c26839fac103cb35e1826213e821988d7b0d",
+    "upstream_exposure_obstruction.json": "2a09ed6b9375029b50601cf7167a06a1612dd3b93bf849b6c98e1d906e2f41d9",
+    "closest_rival_exclusion.json": "be0b619237955e0393df661b698696b83ca3dc80f8daecf8a986e32b3f2eafa5"
+  }
+}

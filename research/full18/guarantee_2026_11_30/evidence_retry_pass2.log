@@ -1,0 +1,57 @@
+A2 7 YES joint {'gap_turns': 0.574} bracket None 5.3516 truth in boxes: True replay: True 2.0s 
+A2 15 YES joint {'gap_turns': 0.023} bracket None 9.7972 truth in boxes: False replay: True 29.0s 
+A2 32 YES separate {'gap_turns': 8.901} bracket 3.295 5.4589 truth in boxes: True replay: True 2.0s 
+A2 57 OUT joint {'gap_turns': 0.086} bracket None None truth in boxes: None replay: None 18.3s too many separate boxes after the joint stage
+A2 60 OUT joint {'gap_turns': 0.039} bracket None None truth in boxes: None replay: None 27.8s too many separate boxes after the joint stage
+A2 82 YES joint {'gap_turns': 0.194} bracket None 5.4782 truth in boxes: True replay: True 3.6s 
+A2 107 YES joint {'gap_turns': 1.48} bracket None 7.2943 truth in boxes: True replay: True 1.7s 
+A2 119 OUT joint {'gap_turns': 0.169} bracket None None truth in boxes: None replay: None 8.6s a box left the domain of the model bounds; nothing is claimed
+A2 132 YES separate {'gap_turns': 6.173} bracket 4.2534 5.432 truth in boxes: True replay: True 2.1s 
+A2 157 YES separate {'gap_turns': 8.873} bracket 4.5099 5.4174 truth in boxes: True replay: True 2.6s 
+A2 182 YES joint {'gap_turns': 1.833} bracket None 5.3919 truth in boxes: True replay: True 2.3s 
+D 1 OUT joint {'gap_turns': 0.001, 'kind': 'pair'} bracket None None truth in boxes: None replay: None 6.2s a box left the domain of the model bounds; nothing is claimed
+D 7 YES joint {'gap_turns': 0.906, 'kind': 'slow'} bracket None 5.4796 truth in boxes: True replay: True 2.1s 
+D 32 YES joint {'gap_turns': 0.763, 'kind': 'pair'} bracket None 5.4068 truth in boxes: True replay: True 3.5s 
+D 41 OUT joint {'gap_turns': 0.032, 'kind': 'pair'} bracket None None truth in boxes: None replay: None 13.2s too many separate boxes after the joint stage
+D 54 OUT joint {'gap_turns': 0.005, 'kind': 'pair'} bracket None None truth in boxes: None replay: None 28.4s too many separate boxes after the joint stage
+D 57 YES separate {'gap_turns': 2.064, 'kind': 'pair'} bracket -5714.5295 7.1242 truth in boxes: True replay: True 6.5s 
+D 58 OUT joint {'gap_turns': 0.091, 'kind': 'pair'} bracket None None truth in boxes: None replay: None 38.6s too many separate boxes after the joint stage
+D 67 OUT joint {'gap_turns': 0.005, 'kind': 'pair'} bracket 13.0227 None truth in boxes: False replay: None 22.4s a box left the domain of the model bounds; nothing is claimed
+D 68 YES joint {'gap_turns': 0.227, 'kind': 'pair'} bracket None 5.4355 truth in boxes: True replay: True 10.1s 
+D 80 YES joint {'gap_turns': 0.043, 'kind': 'pair'} bracket None 5.7546 truth in boxes: True replay: True 10.1s 
+D 82 YES joint {'gap_turns': 1.739, 'kind': 'slow'} bracket None 5.3527 truth in boxes: True replay: True 2.3s 
+D 87 YES joint {'gap_turns': 0.071, 'kind': 'pair'} bracket None 5.4151 truth in boxes: True replay: True 19.6s 
+D 99 OUT joint {'gap_turns': 0.047, 'kind': 'pair'} bracket None None truth in boxes: None replay: None 79.0s too many separate boxes after the joint stage
+D 107 YES joint {'gap_turns': 0.148, 'kind': 'slow'} bracket None 5.4698 truth in boxes: True replay: True 4.9s 
+D 132 YES joint {'gap_turns': 1.054, 'kind': 'slow'} bracket None 5.3858 truth in boxes: True replay: True 2.5s 
+D 138 OUT joint {'gap_turns': 0.011, 'kind': 'slow'} bracket None None truth in boxes: None replay: None 6.7s a box left the domain of the model bounds; nothing is claimed
+F 7 YES joint {'gap_turns': 0.851, 'kind': 'slow'} bracket None 9.3223 truth in boxes: True replay: True 2.7s 
+F 23 YES joint {'gap_turns': 0.107, 'kind': 'pair'} bracket None 9.3857 truth in boxes: True replay: True 23.3s 
+F 32 YES joint {'gap_turns': 2.013, 'kind': 'pair'} bracket None 9.3847 truth in boxes: True replay: True 3.6s 
+F 38 OUT joint {'gap_turns': 0.041, 'kind': 'pair'} bracket None None truth in boxes: None replay: None 11.0s too many separate boxes after the joint stage
+F 51 OUT joint {'gap_turns': 0.01, 'kind': 'pair'} bracket None None truth in boxes: None replay: None 18.3s a box left the domain of the model bounds; nothing is claimed
+F 57 YES joint {'gap_turns': 2.128, 'kind': 'pair'} bracket None 9.3985 truth in boxes: True replay: True 2.4s 
+E moved spot 0 gap 0.144 pair OUT -> OUT
+E moved spot 13 gap 0.119 pair OUT -> OUT
+E moved spot 24 gap 0.121 pair OUT -> OUT
+E moved spot 32 gap 0.047 pair UNDECIDED -> UNDECIDED
+E moved spot 35 gap 0.113 pair OUT -> OUT
+second pass over 17 scans that were OUT: {'YES': 5, 'NO': 0, 'UNDECIDED': 0, 'OUT': 12} | YES exactly replayed: 5 | answered scans rechecked: {'checked': 16, 'identical': 16}
+    A2 15 gap 0.023  -> YES 29.0s
+    A2 57 gap 0.086  -> OUT 18.3s
+    A2 60 gap 0.039  -> OUT 27.8s
+    A2 119 gap 0.169  -> OUT 8.6s
+    D 1 gap 0.001 pair -> OUT 6.2s
+    D 41 gap 0.032 pair -> OUT 13.2s
+    D 54 gap 0.005 pair -> OUT 28.4s
+    D 58 gap 0.091 pair -> OUT 38.6s
+    D 67 gap 0.005 pair -> OUT 22.4s
+    D 68 gap 0.227 pair -> YES 10.1s
+    D 80 gap 0.043 pair -> YES 10.1s
+    D 87 gap 0.071 pair -> YES 19.6s
+    D 99 gap 0.047 pair -> OUT 79.0s
+    D 138 gap 0.011 slow -> OUT 6.7s
+    F 23 gap 0.107 pair -> YES 23.3s
+    F 38 gap 0.041 pair -> OUT 11.0s
+    F 51 gap 0.010 pair -> OUT 18.3s
+second pass over 5 moved-spot scans of run E without NO: {'NO': 0, 'YES': 0, 'UNDECIDED': 1, 'OUT': 4}

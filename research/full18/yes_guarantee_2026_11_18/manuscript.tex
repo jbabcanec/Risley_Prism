@@ -1,0 +1,351 @@
+\documentclass[10pt]{article}
+\usepackage[margin=0.94in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\hypersetup{hidelinks,pdftitle={Finding a compatible Risley scanner from a timed workpiece}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\QQ}{\mathbb Q}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\setlength{\parindent}{1em}
+\setlength{\emergencystretch}{2em}
+\title{Finding a compatible Risley scanner from a timed workpiece}
+\author{Technical manuscript for review}
+\date{18 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+A timed workpiece specifies a sequence of acceptable screen positions for one
+scanner. We study existence over the complete orientation, speed, launch and
+geometry ranges of two catalog-informed, coupled vector-Snell models. A
+uniform travel bound and four affine geometry variables yield a finite
+witness search whenever the minimum error lies strictly below the requested
+tolerance. This remains true when a feasible beam touches a prism aperture.
+At equality a dyadic interval verifier can fail even on a moving scan recorded
+to the nearest micrometre. An algebraic decision procedure includes equality.
+On a rational clock, its mathematical dependence on the number of readings
+can be bounded in a fixed number of variables. The explicit covering count and
+the clock-degree dependence leave worst-case practical running time open.
+\end{abstract}
+
+\section{Feasibility and hardware domain}
+For rational input $(t_i,y_i)\in\QQ\times\QQ^2$, $1\le i\le N$, and rational
+$\eps\ge0$, seek any scanner whose screen hit $F_\theta(t_i)$ satisfies
+$\max_i\norm{F_\theta(t_i)-y_i}_\infty\le\eps$. Each sampled chief ray must
+cross all six clear apertures. Multiple readings at one time constrain one hit.
+There is no limit on finite $N$ and no separation requirement on times or speeds.
+An empty record accepts any admitted scanner.
+
+The three ordered elements have flat entrance faces, 3 mm vertex thickness,
+and refractive index $151509/100000$. Two or three slots carry PS810-angle wedges.
+The remaining slot of a pair holds a plane-parallel plate and may occupy any
+of the three positions. The absolute physical wedge angle lies in
+$[3^\circ53'-30'',3^\circ53'+30'']$. The speed ranges are
+$|f|\le5/72$ Hz for each active wedge in the pair and $|f|\le2$ Hz in the
+triple. Every initial orientation is allowed. The input source is 6 mm before
+the first entrance. Each launch slope lies in $[-\tan25^\circ,\tan25^\circ]$.
+The four geometry coordinates $q=(b_x,b_y,g,d)$ lie in
+$[-5,5]^2\times[2,15]\times[50,200]$ mm. The face-plane clear radius is
+$R=10.04$ mm. All parts bounds and data bands include their endpoints.
+This is a monochromatic center-ray model. The physical PS810 on-axis thickness
+is approximately 3.86 mm, and the orientation of the faces in a published
+two-prism assembly differs from this model \cite{parts,glass,stages}. The
+certificates concern the given exposures.
+
+\section{Uniform travel and a four-variable geometry problem}
+Write $w$ for incoming transverse optical momentum, $u$ for the two-component
+slope of the tilted exit plane and $x$ for a transverse entrance position.
+One stage with index $n$ and subsequent axial spacing $G$ obeys
+\begin{align*}
+ H&=\sqrt{n^2-|w|^2},& P&=H-u\cdot w,& S&=\sqrt{P^2-(1+|u|^2)(n^2-1)},\\
+ J&=(n^2-1)/(P+S),& w'&=w+Ju,& Z&=H-J,\\
+ \ell&=(3+u\cdot x)/P,& e&=x+\ell w,&
+ x'&=e+\big[(G-u\cdot e)/Z\big]\,w'.
+\end{align*}
+Here $G=g,g,d$ in physical order. The two face vectors are $(x,0)$ and
+$(e,u\cdot e)$, relative to their respective centers. Initially
+$x=b+6(t_x,t_y)$ and $w=(t_x,t_y)/\sqrt{1+t_x^2+t_y^2}$.
+For fixed wedge, rate, phase and launch settings, all directions are fixed.
+Induction in these equations makes every face vector and screen position
+affine in the same four $q$ coordinates. Thus screen bands are halfspaces in
+$q$, and each aperture imposes the convex condition $\norm{Aq+c}_2\le R$.
+The four unknowns are shared across every timestamp.
+
+\begin{proposition}
+Every scanner in the hardware box has strictly forward transmission and
+travel on every phase before imposing apertures. At fixed optics there is
+a single geometry that clears every aperture at every phase by more than
+2.349 mm.
+\end{proposition}
+\begin{proof}
+Use $r=0.0681$ at active wedges and zero at the plate. Take $Q$ bounding
+$|w|$ and $B$ bounding $|x|$. Start with
+$Q=\sqrt{2(0.47)^2/(1+2(0.47)^2)}$ and $B=\sqrt2(5+6(0.47))$. In the
+displayed ray equations use
+\[
+ H_-=\sqrt{n^2-Q^2},\quad P_-=H_--rQ,\quad
+ S_-=\sqrt{P_-^2-(1+r^2)(n^2-1)},\quad J_+=(n^2-1)/(P_-+S_-).
+\]
+At each stage $H_->J_+$ and $Q'=Q+rJ_+<1$. Therefore
+$Z\ge Z_-=\sqrt{1-(Q')^2}$. Bound the glass flight by
+$L=(3+rB)/P_-$ and the transverse exit radius by $E=B+QL$.
+Update $B\gets E+Q'(G_{\max}+rE)/Z_-$ and $Q\gets Q'$.
+Before this update the two travel numerators have lower bounds $3-rB$ and
+$G_{\min}-rE$. Outward rational evaluation of these three iterations over
+all placements gives $S>0.6858$, $Z>0.7322$, and travel numerators
+exceeding 0.2595 and 0.2053 mm, respectively. These inequalities establish
+the branch and each denominator. For the reference geometry take
+$b=-6(t_x,t_y)$, $g=2$, $d=50$. This is in the allowed box. Start the
+same position recurrence with $B=0$ and use $G=2$ between the elements.
+The largest of $B$ and $\sqrt{1+r^2}E$ over the six faces is less than
+7.691 mm. The companion code evaluates each radical outward using integer
+square roots \cite{software}.
+\end{proof}
+
+\section{A constructive covering theorem}
+Let $e_*$ be the smallest maximum component error over scanners meeting the
+sampled apertures. The admissible set is nonempty by the proposition and
+compact by its strict uniform travel bounds, continuity and the closed
+aperture inequalities. Hence $e_*$ is attained.
+
+\begin{theorem}
+Given $0<\delta\le\eps$, if $e_*\le\eps-\delta$ then a finite search returns
+a scanner satisfying all original bands and apertures. For $k=2$ or $3$
+active wedges and fixed hardware, the optical cover uses
+$O((1+T)^k\,\delta^{-(3k+2)})$ centers as $\delta\downarrow0$, where
+$T=(\max t_i-\min t_i)/2$. This counts centers before pruning. It excludes
+arithmetic and the cost of reading the workpiece.
+\end{theorem}
+\begin{proof}
+Hold optics fixed and move a fraction $\lambda$ from a feasible $q$ towards
+the reference geometry. By convexity of the face norms the new aperture
+clearance is at least $\lambda m$ with $m=2.349$ mm. The all-phase screen
+displacement between these geometries is bounded by $M=184$ mm. For this
+bound use differences $(8,8,13,150)$ in the four coordinates and fixed
+directions in the flight equations. Choose
+$\lambda=\min(1,\delta/(2M))$. The screen margin is now at least
+$h=\delta-\lambda M$ and the aperture margin at least $a=\lambda m$.
+This construction requires no a priori clearance at a face.
+
+At a freely chosen phase epoch write each active wedge as a signed slope $r$,
+phase coordinate $p=\tan(\phi/2)\in[-1,1]$, and rate
+$v=\tan(\pi f/20)$. The two signs of $r$ cover a full turn. Take the epoch at
+the midpoint of the schedule. At equal times the change in slope vector is
+bounded by $|\Delta r|+0.0681(2|\Delta p|+40T|\Delta v|)$.
+Apply product and quotient difference inequalities to each stage. For
+example $|\Delta H|\le Q|\Delta w|/H_-$, and the exit-face metric changes
+by at most $\sqrt{1+r_{\max}^2}|\Delta e|+E|\Delta u|$. The positive
+denominators in the proposition give a nonnegative linear majorant
+$\sum_j c_{ij}|\Delta\theta_j|$ for changes of the screen and each face
+radius, uniformly over $q$. Only columns for rates depend on $T$.
+The supplied recurrence computes every column and checks their joint
+bound \cite{software}.
+
+Divide the $s=3k+2$ optical coordinates (including both launch slopes) so
+the nearest center contributes at most $h/(2s)$ to the screen and
+$a/(2s)$ to each face. Endpoints given by tangents are bracketed outward;
+centers are rational and lie inside the physical range. Refine the endpoint
+brackets until their width uses at most half of each assigned coordinate
+radius. This constant fraction keeps the count uniform in $\delta$.
+On the branch containing the mixed scanner, a center admits the same $q$
+with screen margin $h/2$ and face margin $a/2$. Phase seams, coincident
+rates and hardware endpoints are included. Multiplying the axis counts
+proves the displayed order after summing the finitely many placements.
+
+At a center compute intervals for the affine coefficients over the four
+geometry bounds. Approximate by midpoint forms whose uniform errors are
+bounded by these intervals. For a required screen margin $H=h/2$ and
+face margin $A=a/2$, refine until each screen error is at most $H/4$
+and each face vector's sum of component errors is at most $A/4$.
+Inward-shift each screen band by its error plus $H/4$.
+For a face with error $e$, use safe radius $R-A/4-e$. Bound squared
+components above by linear secants on $C$ equal subintervals per axis.
+The secant error per component is at most $(R/C)^2$.
+Take $2R/C\le A/4$. A geometry satisfying the promised margins satisfies
+this rational piecewise-linear system. Every solution has positive margin
+in the original system. All required refinements are finite by the uniform
+travel bounds. The resulting rational linear feasibility problem admits
+finite exact solution, including boundary points of the geometry box.
+Check the returned chart on the original rows with increasing precision.
+
+For a block of optical centers, enlarge the screen bands by the proved
+maximum change from a central representative at equal geometry. An outward
+affine feasibility test at that representative may safely discard the block
+when its relaxation is empty. The positive guarantee survives any such
+pruning. A failed promised-margin search leaves open feasibility at smaller
+margins or at equality.
+\end{proof}
+
+\section{Exact contact and the cost of a rational clock}
+\begin{proposition}
+An outward dyadic interval test of absolute screen coordinates can miss every
+scanner compatible with a moving positive-tolerance stock workpiece, at any
+finite precision.
+\end{proposition}
+\begin{proof}
+Use a slow stock pair of slopes $679/10000$, speed coordinates $1/128$,
+zero launch slopes and phases, $b=(0,3/10)$, $g=8$, $d=100$. At time zero
+all normals lie in the $xz$ plane, so $y=b_y$. Record $y=0.290$ and $0.310$
+mm at that time with $\eps=0.010$ mm. Round the remaining coordinates to
+$0.001$ mm. At 0 and 10 s the horizontal hits exceed 8 and are below $-8$
+mm respectively; the construction verifies these inequalities and an
+all-phase aperture bound \cite{software}. Every compatible scanner must
+give $y=3/10$ at zero. The bands' intersection contains no dyadic rational.
+No outward interval with dyadic endpoints containing that hit can certify
+both bands, even with a perfect proposal. Any number of further compatible
+rows may be appended.
+\end{proof}
+
+There is also a strictly feasible obstruction to any fixed number $b$ of
+fractional bits. Put $b_y=1/3$ and move the two band edges to within
+$\eta<2^{-b}/3$ on either side. Separate their timestamps by a positive
+rational $\Delta t$ small enough that the uniform stock motion bound gives
+$L\Delta t<\min(\eta/2,2^{-b})$. The source still has positive slack.
+Acceptance by dyadic enclosures would require the two true outputs to be
+at least one grid step apart, since $1/3$ is interior to a grid cell and
+both perturbed edges lie inside it. This contradicts the motion bound.
+Checking exact equalities, adaptive precision and retaining the original
+closed bands address distinct parts of this failure.
+
+There is also a way to state a scanner exactly when its geometry is
+irrational. At proposed rational optics, take $1\le j\le4$ independent
+pinned screen components. Write their affine equations as
+$Aq_{\rm dep}=c-Bq_{\rm free}$, with $j$ dependent geometry coordinates.
+Choose rational free coordinates and prove $0\notin[\det A]$ by outward
+evaluation. Cramer's rule defines every dependent setting exactly from
+the pinned values and the Snell equations. Replay the other rows, geometry
+bounds and sampled face radii using outward enclosures of those ratios.
+The defining equalities then hold by linear algebra, including at an
+irrational setting. The certificate stores the rational optical settings,
+free geometry, defining rows and chosen columns, so it describes a scanner
+without expanding a tower of radicals into minimal polynomials. A singular
+minor or other active inequality can still defeat this acceleration.
+
+\begin{theorem}
+For the two specified profiles and any finite rational record, feasibility
+at a rational tolerance, including $e_*=\eps$, is decidable with an explicit
+algebraic witness in native slope and rotor coordinates when feasible.
+Choose $\tau$ at a supplied timestamp for
+a nonempty record, and choose zero for an empty one. With the empty maximum
+of absolute ticks taken as zero,
+take $D=\mathrm{lcm}(20,\mathrm{den}(t_i-\tau):1\le i\le N)$ and
+$K=\max(D,\max_i |D(t_i-\tau)|)$. A fixed-dimensional real-algebraic
+sampling algorithm has a bit bound of the form
+$( (N+1)K)^{O(3k+6)}\,\mathrm{poly}(B)$, for fixed hardware, where $B$ is
+the maximum bit length of input scalars and computed clock integers.
+The returned phases refer to $\tau$.
+\end{theorem}
+\begin{proof}
+Let $m=D/20$. At each active slot use $r,p$ and tick coordinate
+$z=\tan(\arctan(v)/m)$, together with the six shared launch and geometry
+coordinates. The guard $|z|\le1/m$ contains every admitted rate:
+convexity of tangent on the positive principal branch gives
+$|z|\le |v|/m$. Conversely $|m\arctan z|\le1<\pi/2$ on the guard.
+For $A_m+iB_m=(1+iz)^m$, $A_m>0$ and the speed coordinate is $B_m/A_m$.
+Impose the exact motor cap there. For tick $j=D(t_i-\tau)$ multiply the
+phase rotor by $(1+i\,\mathrm{sign}(j)z)^{2|j|}/(1+z^2)^{|j|}$.
+All denominators are positive. The cap and wedge endpoints are fixed real
+algebraic numbers, since their angles are rational multiples of $\pi$.
+
+First eliminate the local ray variables from a \emph{single} row by real
+quantifier elimination, treating its six instantaneous slope components,
+launch, geometry and band endpoints as formal inputs. Its format and
+degrees are constants independent of $N,D,K$. Substitute the rotor
+expressions and clear denominators in each copy. There are $O(N+1)$
+polynomials of degree $O(K)$ in $3k+6$ real variables. Their coefficient
+bit sizes are polynomial in $B+K$ by the binomial theorem; the field of
+fixed hardware constants has fixed degree. Sampling the realizable sign
+conditions gives the stated bound by fixed-dimensional real algebraic
+algorithms \cite{bpr}. A sample in a feasible cell gives a scanner, and
+a phase specified at the anchor defines its prediction at every absolute
+time. This bound is polynomial in the \emph{numerical} $K$; the least
+common multiple may be enormous in a binary encoding.
+\end{proof}
+
+The same argument covers the earlier coupled 18-unknown prior by keeping
+three refractive indices among the variables and choosing the original time
+origin. Its native speed cap is $\tan(3.5\pi/20)<1$, so the same tick guard
+works. The additional glass variables preserve fixed single-row format.
+Positive transmission and travel remain strict inequalities in that
+elimination. The resulting bound has exponent $O(18)$. The uniform travel
+and aperture-clearance estimates above were derived only for the stock models.
+
+The executable complete route uses a sparse real-algebraic optical graph,
+a fair enumeration of algebraic witnesses and polynomial refutations,
+and replay against the same profile. The preceding complexity bound is for
+the fixed-dimensional sampling construction. It supplies no latency bound
+for this executable proof enumeration. The fast route uses observation-only
+proposals and also checks every face and every original band.
+
+\section{Blind tests and computational scope}
+We used two controlled parameter sweeps. In both, a directed forward trace
+and separate replay of the source certify feasibility before discovery.
+The inverse receives only the time, observation and tolerance data.
+The first fixes a pair of co-rotating wedges at different phases and
+43 distinct exposures. At each time, two observations with tolerance
+$0.010$ mm constrain the coordinate to within $w$ of a rational target
+near the true hit. Adaptive high-precision evaluations of the coupled
+residual correct a promising numerical fit. All eleven tested halfwidths
+$w=10^{-j}$ mm, $j=3,6,8,10,12,14,16,24,32,64,96$, gave a verified
+scanner. These are numerical stress tests of discovery and certification.
+They carry no claim about physical positioning precision.
+
+The second sweep holds the triple scanner fixed and changes only the
+clock: $t_i=[3ci+(i\bmod 3)]/20$ s, $i=0,\ldots,42$. Each exposure again
+contributes two observations; the effective halfwidth is 0.001 mm.
+Three interleaved uniform subsequences identify signed frequencies modulo
+the inverse subsequence period. A finite proposal ranks admissible lifts
+using their phases across subsequences, then checks candidates with exact
+optical enclosures. The measurements below include all-row replay on
+success, exclude import and input-generation time, and record one run
+with Python 3.11.4, NumPy 1.26.4 and SciPy 1.10.1.
+\begin{center}
+\begin{tabular}{rrlr}
+\toprule
+Dilation $c$ & Span (s) & Blind result & Elapsed (s)\\
+\midrule
+1 & 6.3 & Verified scanner & 0.14\\
+100 & 630 & Verified scanner & 0.16\\
+3000 & 18\,900 & No witness found & 5.32\\
+\bottomrule
+\end{tabular}
+\end{center}
+On the final clock the subsequence period is 1350 s. The proposal scored
+54 combinations of candidate rate lifts and retained at most three from
+this branch. Other proposals also ran. The full blind procedure missed.
+A separately saved chart passes all 86 original observations, three speed
+bounds and six apertures at each exposure. The two files in the companion
+package allow independent reproduction of both outcomes \cite{software}.
+
+For a triple with $T=120$ s and $\delta=0.010$ mm the aperture-aware bound
+requires approximately $3.53\,10^{72}$ optical centers on \emph{one}
+signed chart before pruning. The input duration for this midpoint convention
+is 240 s. Screen clearance is $\eps-e_*$ and can be far smaller than the
+workpiece tolerance. Coefficient enclosures, exact contact pivots and
+algebraic proof search can dominate runtime at fine or irregular clocks.
+Reading all $N$ observations is necessary in the worst case: replacing
+one unchecked copy of a repeated reading with a disjoint band changes the
+answer. Even at fixed $N$ and fixed $\eps$, disjoint narrow admissible
+ranges for a measured coordinate can require arbitrarily many bits in an
+explicit standalone scanner. Neither observation proves computational
+hardness in the combined input and output length. A useful uniform time
+bound over these profiles, and validation against a physical instrument,
+remain open.
+
+\begin{thebibliography}{9}
+\bibitem{parts} Thorlabs, \emph{Round Wedge Prisms}, PS810-A specifications,
+and \emph{Risley Prism Scanner} application note, sections 5.1--5.3.
+\url{https://www.thorlabs.com/round-wedge-prisms}
+\bibitem{glass} SCHOTT, \emph{N-BK7 optical glass data sheet}, refractive
+index at 632.8 nm. Catalog references and wavelength in the accompanying hardware guide.
+\bibitem{stages} Thorlabs, PRM1Z8 rotation mount; Newport, URB100CC rotation
+stage, maximum rated velocities. \url{https://www.newport.com/p/URB100CC}
+\bibitem{bpr} S. Basu, R. Pollack and M.-F. Roy, \emph{Algorithms in Real
+Algebraic Geometry}, 2nd ed., Springer, 2006, chapters on realizable
+sign conditions and sampling. \url{https://doi.org/10.1007/3-540-33099-2}
+\bibitem{software} Companion source in the Wedge repository,
+\path{research/full18/yes_guarantee_2026_11_18/}. The accompanying README
+lists the bounds, optical model, replay code and reproducibility commands.
+\end{thebibliography}
+\end{document}

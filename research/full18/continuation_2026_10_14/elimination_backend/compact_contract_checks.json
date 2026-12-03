@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "variants": [
+    {
+      "variant": "direct",
+      "samples": 200,
+      "acyclic_unique_definitions_independently_checked": 6600,
+      "removed_definitions_become_exact_identities": 6600,
+      "all_other_assertions_independently_substituted_and_compared": 8837,
+      "observation_inequalities_preserved": 800,
+      "all_physical_prior_and_branch_predicates_preserved": true,
+      "positive_roots_tilts_intersection_variables_retained": true,
+      "input_graph_unmodified": true,
+      "default_and_giant_first_constraint_multisets_equal": true,
+      "original_real_variables": 11218,
+      "compacted_real_variables": 4618,
+      "original_assertions": 15437,
+      "compacted_assertions": 8837,
+      "record_sha256": "fe1a194df574aaa58dee8a1362781b439457f4333984b3f87297a4c5dc28e056",
+      "epsilon_exact": "1/2000000"
+    },
+    {
+      "variant": "lifted",
+      "samples": 200,
+      "acyclic_unique_definitions_independently_checked": 6600,
+      "removed_definitions_become_exact_identities": 6600,
+      "all_other_assertions_independently_substituted_and_compared": 9425,
+      "observation_inequalities_preserved": 800,
+      "all_physical_prior_and_branch_predicates_preserved": true,
+      "positive_roots_tilts_intersection_variables_retained": true,
+      "input_graph_unmodified": true,
+      "default_and_giant_first_constraint_multisets_equal": true,
+      "original_real_variables": 11221,
+      "compacted_real_variables": 4621,
+      "original_assertions": 16025,
+      "compacted_assertions": 9425,
+      "record_sha256": "fe1a194df574aaa58dee8a1362781b439457f4333984b3f87297a4c5dc28e056",
+      "epsilon_exact": "1/2000000"
+    }
+  ],
+  "scope": "exact acyclic-definition elimination and full-record contract audit",
+  "logical_equivalence": "Every retained assignment has exactly one extension to the removed helpers; every other original predicate is retained under that substitution.",
+  "full_compatible_set_computed": false,
+  "runtime_speedup_established": false,
+  "hidden_truth_or_local_parameter_box_read": false,
+  "source_sha256": {
+    "check_compact_contract.py": "0d93cbd54603eed262ba8027887d93a2c8b2147ebd77d649ad70d77130ab9b27",
+    "compiler.py": "e33a997d49592160b9e969585417443a5ffd7c84cc7e53979af6f47d64c50fff",
+    "compact.py": "30b289053516ffbcd517b3335315d35cee27d2f4b961e5d3d14751db260ccaad"
+  }
+}

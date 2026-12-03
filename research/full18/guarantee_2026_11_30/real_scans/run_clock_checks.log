@@ -1,0 +1,88 @@
+class: two PS810 wedges and one flat plate (any of the three places), wedge angle 3.8750 to 3.8917 deg, gap 0.5 to 12 mm, screen 20 to 80 mm, launch up to 0.35 deg, source offset up to 0.7 mm, speeds up to 0.5000 turns/s (180.0 deg/s)
+
+E limacon_1_2: 128 spots, clock index 16 to 143
+   tolerance 10 um: NO (0.1 s)
+   tolerance    10.00 um: NO        (first stage, 0.1 s)
+   tolerance    20.00 um: NO        (first stage, 0.1 s)
+   tolerance    40.00 um: FIT       error of the setting found 77.86 um  (direct search, 1.5 s)
+   tolerance    77.47 um: UNDECIDED (solver, 18.3 s)
+        proved on the way: no setting within 74.25 um
+   tolerance    77.08 um: UNDECIDED (solver, 16.9 s)
+        proved on the way: no setting within 74.66 um
+   tolerance    76.30 um: NO        (solver, 8.5 s)
+   tolerance    76.30 um: NO        (airtight solver, 53.4 s)
+   FOUND within 77.86 um; PROVED for every such clock: none within 76.30 um (airtight: 76.30 um); speed ratio 1.9957; the setting found is within the motor limit for steps of 0.353 s or more; 99 s in all
+
+M limacon_1_2: steps longer than 2.2 times the median (0.247 mm) after rows []
+
+E trifolium_1_m2: 128 spots, clock index 16 to 143
+   tolerance 10 um: NO (0.1 s)
+   tolerance    10.00 um: NO        (first stage, 0.1 s)
+   tolerance    20.00 um: NO        (first stage, 0.1 s)
+   tolerance    40.00 um: FIT       error of the setting found 102.58 um  (direct search, 1.5 s)
+   tolerance    80.00 um: FIT       error of the setting found 102.58 um  (direct search, 1.6 s)
+   tolerance   102.07 um: UNDECIDED (solver, 15.7 s)
+   tolerance   101.56 um: UNDECIDED (solver, 22.7 s)
+   tolerance   100.53 um: UNDECIDED (solver, 26.5 s)
+   tolerance    98.48 um: NO        (solver, 14.7 s)
+   tolerance    98.48 um: NO        (airtight solver, 77.8 s)
+   FOUND within 102.58 um; PROVED for every such clock: none within 98.48 um (airtight: 98.48 um); speed ratio -1.9981; the setting found is within the motor limit for steps of 0.353 s or more; 161 s in all
+
+M trifolium_1_m2: steps longer than 2.2 times the median (0.260 mm) after rows []
+
+E rose_1_m10: 704 spots, clock index 16 to 719
+   tolerance 10 um: NO (1.5 s)
+   tolerance    10.00 um: NO        (first stage, 1.5 s)
+   tolerance    20.00 um: NO        (first stage, 1.5 s)
+   tolerance    40.00 um: FIT       error of the setting found 163.95 um  (direct search, 5.1 s)
+   tolerance    80.00 um: FIT       error of the setting found 163.95 um  (direct search, 6.4 s)
+   tolerance   160.00 um: FIT       error of the setting found 163.95 um  (direct search, 8.4 s)
+   tolerance   163.13 um: UNDECIDED (solver, 92.5 s)
+        proved on the way: no setting within 63.82 um
+   tolerance   162.31 um: UNDECIDED (solver, 86.8 s)
+        proved on the way: no setting within 65.05 um
+   tolerance   160.67 um: UNDECIDED (solver, 94.8 s)
+        proved on the way: no setting within 67.50 um
+   tolerance   157.39 um: UNDECIDED (solver, 100.7 s)
+        proved on the way: no setting within 72.77 um
+   tolerance   150.83 um: UNDECIDED (solver, 85.4 s)
+        proved on the way: no setting within 130.89 um
+   tolerance   137.71 um: NO        (solver, 41.5 s)
+   tolerance   137.71 um: NO        (airtight solver, 209.1 s)
+   FOUND within 163.95 um; PROVED for every such clock: none within 137.71 um (airtight: 137.71 um); speed ratio -10.0411; the setting found is within the motor limit for steps of 0.358 s or more; 735 s in all
+
+M rose_1_m10: steps longer than 2.2 times the median (0.233 mm) after rows []
+
+E rose_1_10: 703 spots, clock index 16 to 718
+   tolerance 10 um: NO (1.9 s)
+   tolerance    10.00 um: NO        (first stage, 1.9 s)
+   tolerance    20.00 um: NO        (first stage, 2.2 s)
+   tolerance    40.00 um: NO        (first stage, 2.0 s)
+   tolerance    80.00 um: NO        (first stage, 2.1 s)
+   tolerance   160.00 um: NO        (first stage, 1.9 s)
+   tolerance   320.00 um: FIT       error of the setting found 500.59 um  (direct search, 9.9 s)
+   tolerance   498.09 um: OUT       (solver, 240.0 s)
+   tolerance   490.58 um: OUT       (solver, 240.0 s)
+   tolerance   460.54 um: OUT       (solver, 240.0 s)
+   tolerance   340.40 um: OUT       (solver, 240.0 s)
+   tolerance   160.00 um: NO        (airtight solver, 33.6 s)
+   FOUND within 500.59 um; PROVED for every such clock: none within 160.00 um (airtight: 160.00 um); speed ratio 10.0232; the setting found is within the motor limit for steps of 0.369 s or more; 1015 s in all
+
+M rose_1_10: steps longer than 2.2 times the median (0.243 mm) after rows [255, 261]
+
+M rose_1_10: 703 spots, clock index 16 to 720
+   tolerance 10 um: NO (1.6 s)
+   tolerance    10.00 um: NO        (first stage, 1.8 s)
+   tolerance    20.00 um: NO        (first stage, 1.8 s)
+   tolerance    40.00 um: NO        (first stage, 1.9 s)
+   tolerance    80.00 um: NO        (first stage, 1.7 s)
+   tolerance   160.00 um: NO        (first stage, 1.8 s)
+   tolerance   320.00 um: FIT       error of the setting found 420.48 um  (direct search, 12.0 s)
+   tolerance   418.38 um: OUT       (solver, 240.0 s)
+   tolerance   412.07 um: OUT       (solver, 240.0 s)
+   tolerance   386.85 um: OUT       (solver, 240.0 s)
+   tolerance   285.93 um: OUT       (solver, 240.0 s)
+   tolerance   160.00 um: NO        (airtight solver, 34.2 s)
+   FOUND within 420.48 um; PROVED for every such clock: none within 160.00 um (airtight: 160.00 um); speed ratio 10.0562; the setting found is within the motor limit for steps of 0.367 s or more; 1017 s in all
+
+DONE

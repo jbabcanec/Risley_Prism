@@ -1,0 +1,29 @@
+Part A: (scan at screen + 100 mm minus scan at screen) / 100 mm, change in mrad when one number moves
+  screen +30 mm      2.78e-14
+  gap +4 mm          4.16e-14
+  offset x +1 mm     4.16e-14
+  glass 1 +0.03      2.06
+  wedge 1 +0.2 deg   1.83
+  tilt x +0.2 deg    3.53
+
+Part B: one number forced to a wrong value, all other numbers fitted; largest error over all spots
+
+ bench: wedges 3.88 deg (elements 1 and 3), glass 1.515, screen 50 mm, gap 5 mm
+  screen forced to 100 mm (true 50)    one screen :     1.38 um   wedges [2.216, 0.0, 3.127] deg, screen 100.0 mm
+  screen forced to 100 mm (true 50)    two screens:   984.01 um   wedges [5.923, 5.366, 2.459] deg, screen 100.0 mm
+  screen forced to 150 mm (true 50)    one screen :     1.85 um   wedges [1.544, 0.078, 2.978] deg, screen 150.0 mm
+  screen forced to 150 mm (true 50)    two screens:  1463.37 um   wedges [8.079, 5.436, 1.86] deg, screen 150.0 mm
+  glass forced to 1.45 (true 1.515)    one screen :     0.00 um   wedges [4.26, 0.0, 4.135] deg, screen 53.7 mm
+  glass forced to 1.45 (true 1.515)    two screens:     0.82 um   wedges [4.436, 0.021, 4.438] deg, screen 50.0 mm
+  glass forced to 1.35 (true 1.515)    one screen :     0.00 um   wedges [5.04, 0.0, 4.908] deg, screen 58.1 mm
+  glass forced to 1.35 (true 1.515)    two screens:     2.66 um   wedges [5.69, 0.0, 5.696] deg, screen 50.0 mm
+  glass forced to 1.25 (true 1.515)    one screen :     0.00 um   wedges [6.273, 0.0, 6.322] deg, screen 63.1 mm
+  glass forced to 1.25 (true 1.515)    two screens:     5.97 um   wedges [7.924, 0.0, 7.947] deg, screen 49.9 mm
+
+ bench: wedges 15.00 deg (elements 1 and 3), glass 1.515, screen 50 mm, gap 5 mm
+  screen forced to 100 mm (true 50)    one screen :    59.22 um   wedges [8.92, 0.002, 18.0] deg, screen 100.0 mm
+  screen forced to 100 mm (true 50)    two screens:  3967.79 um   wedges [10.334, 0.148, 10.253] deg, screen 100.0 mm
+  screen forced to 150 mm (true 50)    one screen :   104.15 um   wedges [6.142, 0.0, 18.0] deg, screen 150.0 mm
+  screen forced to 150 mm (true 50)    two screens:  6227.54 um   wedges [7.862, 0.47, 7.829] deg, screen 150.0 mm
+  glass forced to 1.45 (true 1.515)    one screen :     0.03 um   wedges [16.463, 0.0, 15.489] deg, screen 55.6 mm
+  glass forced to 1.45 (true 1.515)    two screens:    54.10 um   wedges [16.918, 0.0, 17.012] deg, screen 49.9 mm

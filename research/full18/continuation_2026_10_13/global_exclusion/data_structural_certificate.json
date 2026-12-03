@@ -1,0 +1,71 @@
+{
+  "scope": "Original full physical prior; necessary global cuts only",
+  "record": "Exact October 12 nominal witness y0=F(theta0), 200 times k/20",
+  "eta_exact": "1/100000000",
+  "input_sha256": {
+    "interval_optics_enclosures.npz": "735bbc531af1d11b0698a5e1dd3f0c43008190a019fde394786ad362137402a5",
+    "theory/data_dependent_critical_margin.md": "e39dc5ab47a81799443b57dc0fe6f0360373ddabc5082d70213b818f2fcf0f0a",
+    "theory/full_prior_spectral_cover.md": "f93f86dfc4ba11d2dd58ab35df6f6533891fbb29dcad5c8bf599a4fd4d0faefc",
+    "data_structural_certificate.py": "dc8181651545300cc725897f1d9c35fe32cd756f02442296b69e5f0275a6aeb4"
+  },
+  "arithmetic_contract": "Saved nominal-record interval endpoints are exact dyadics. mpmath.iv at 90 decimal digits encloses tan(pi/10). All polynomial inequalities thereafter use exact Fraction arithmetic. This replay relies on the already certified optical enclosures and the cited mathematical theorems; it is not a formal proof of mpmath.",
+  "last_prism_global_guard": {
+    "statement": "Every compatible original-prior system has R3(k)/Z3(k)>mu for every k",
+    "mu_exact": "567353/1000000",
+    "mu_display": 0.567353,
+    "grid_step_exact": "1/1000000",
+    "grid_maximal_for_this_disk_bound": true,
+    "tan18_lower_exact": "5294984885168823831695815386285441488635813736456943397989000710704664361816074740901758589/16296287810675888690147565507275025288411747149327490005089123594835050398106693649467179008",
+    "tan18_upper_exact": "5294984885168823831695815386285441488635813736456943397989000710704664361816074740901758593/16296287810675888690147565507275025288411747149327490005089123594835050398106693649467179008",
+    "worst_sample": 0,
+    "C_mu_exact": "19930291/1000000",
+    "minimum_polynomial_slack_exact": "6433442792780339725679982775547710774608323898330483552533683515919000599671387213896346102091141488394211125780277974632734171363258660245464251293283220373040752422784982981824848452692799378566342825525537278799754927/3210532166472395939478143239062578531219689821059066076353931215251911715269214368965860923020989044938344097202257212959606587066762575600053597882477954620333998822710232298700966649099318064740779572592640000000000000000",
+    "minimum_polynomial_slack_display": 0.002003855578824226,
+    "samples_verified": 200,
+    "source_transport_determinant_lower_exact": "567353/1406250",
+    "source_transport_determinant_lower_display": 0.40345102222222223,
+    "excluded_set": "Any original-prior system with R3(k)<=mu*Z3(k) at at least one sample",
+    "proof": "Weak traversal gives 0<=B<=3+d and d-u.F=(R/Z)B. If R/Z<=mu, d>=50 implies u.F>=50-53mu>0. But u.F<=tan(18deg)*sqrt((|y0_x|+eta)^2+(|y0_y|+eta)^2), strictly below 50-53mu by the 200 exact squared inequalities."
+  },
+  "constant_record_exclusion": {
+    "excluded_native_strata": "For each prism i, a_i=0 OR N_i=0 (eight possibly overlapping strata)",
+    "proof": "Every instantaneous wedge vector is then time-independent, so the complete sampled trace is constant. Two record entries differing by D force any constant trace to have residual at least D/2.",
+    "channel_certificates": [
+      {
+        "channel": "x",
+        "high_sample": 0,
+        "low_sample": 192,
+        "record_range_lower_exact": "10133822360732549/281474976710656",
+        "constant_record_minimax_residual_lower_exact": "10133822360732549/562949953421312",
+        "constant_record_minimax_residual_lower_display": 18.001284659754454,
+        "exceeds_eta": true
+      },
+      {
+        "channel": "y",
+        "high_sample": 67,
+        "low_sample": 39,
+        "record_range_lower_exact": "26198530480633267/1125899906842624",
+        "constant_record_minimax_residual_lower_exact": "26198530480633267/2251799813685248",
+        "constant_record_minimax_residual_lower_display": 11.63448470037721,
+        "exceeds_eta": true
+      }
+    ]
+  },
+  "absolute_tail_spectral_vacuity": {
+    "nominal_record_max_abs_upper_exact": "4314051521324285/70368744177664",
+    "nominal_record_max_abs_upper_display": 61.30635940343559,
+    "formal_wedge_orders": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "imported_lower_bound_on_each_valid_full_prior_absolute_tail": 17000,
+    "statement": "A normalized-annihilator test using only a single whole-prior absolute Taylor tail retains every frequency triple for this record.",
+    "proof": "Its coefficient l1 norm is one, hence every score is <=||y0||inf<17000<tau_m<=eta+tau_m. This says nothing about sharper data-conditioned or directly filtered tails.",
+    "source_theorem": "theory/full_prior_spectral_cover.md, section 4"
+  },
+  "all_reported_cuts_verified": true,
+  "complete_exterior_exclusion": false,
+  "unresolved": "Other physical exterior branches, including upstream critical possibilities and distinct nonconstant records inside the original noise tube"
+}

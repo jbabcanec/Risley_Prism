@@ -1,0 +1,455 @@
+{
+  "schema": "fixed-record-ambiguity-v1",
+  "status": "VALIDATED_AMBIGUITY",
+  "scope": "Two strictly physical original-prior systems fit the same nominal coupled-vector record within the stated hard coordinate allowance. Their d separation exceeds .002, precluding any single estimate with .001 accuracy in every native coordinate.",
+  "nominal_record": "Preserved exact theta0 coupled record at ideal times k/20, k=0,...,199",
+  "observation_allowance": {
+    "numerator": 1077,
+    "denominator": 500000000
+  },
+  "target_native_accuracy": {
+    "numerator": 1,
+    "denominator": 1000
+  },
+  "length_units": "Native model units; no physical unit conversion asserted.",
+  "coordinate_order": [
+    "N1_Hz",
+    "N2_Hz",
+    "N3_Hz",
+    "a1_deg",
+    "a2_deg",
+    "a3_deg",
+    "phi1_deg",
+    "phi2_deg",
+    "phi3_deg",
+    "n1",
+    "n2",
+    "n3",
+    "beta_x_deg",
+    "beta_y_deg",
+    "b_x",
+    "b_y",
+    "g",
+    "d"
+  ],
+  "points": [
+    {
+      "theta_exact_dyadics": [
+        {
+          "numerator": 7205757055317887,
+          "denominator": 144115188075855872
+        },
+        {
+          "numerator": 6305039483103491,
+          "denominator": 18014398509481984
+        },
+        {
+          "numerator": 5516909544469049,
+          "denominator": 2251799813685248
+        },
+        {
+          "numerator": 201929123999907,
+          "denominator": 35184372088832
+        },
+        {
+          "numerator": 6461782422053103,
+          "denominator": 1125899906842624
+        },
+        {
+          "numerator": 6461761744336777,
+          "denominator": 1125899906842624
+        },
+        {
+          "numerator": 5650970810160043,
+          "denominator": 147573952589676412928
+        },
+        {
+          "numerator": 362234215062793,
+          "denominator": 295147905179352825856
+        },
+        {
+          "numerator": 2061594107715923,
+          "denominator": 37778931862957161709568
+        },
+        {
+          "numerator": 3282535087815759,
+          "denominator": 2251799813685248
+        },
+        {
+          "numerator": 6148671920005769,
+          "denominator": 4503599627370496
+        },
+        {
+          "numerator": 113465568057685,
+          "denominator": 70368744177664
+        },
+        {
+          "numerator": 81077579286507,
+          "denominator": 4398046511104
+        },
+        {
+          "numerator": -4956449774975197,
+          "denominator": 590295810358705651712
+        },
+        {
+          "numerator": 4504012344560707,
+          "denominator": 4503599627370496
+        },
+        {
+          "numerator": 4503629828420985,
+          "denominator": 2251799813685248
+        },
+        {
+          "numerator": 1688567811345199,
+          "denominator": 562949953421312
+        },
+        {
+          "numerator": 3518472428439661,
+          "denominator": 35184372088832
+        }
+      ],
+      "theta_float": [
+        0.04999998370418179,
+        0.35000000026560957,
+        2.450000000417529,
+        5.739170887861377,
+        5.739215700065173,
+        5.739197334563763,
+        3.829246768142306e-05,
+        1.2272972591239425e-06,
+        5.456994165939743e-08,
+        1.4577384134532063,
+        1.3652794272913147,
+        1.6124427028456267,
+        18.434907198413157,
+        -8.39655252163031e-06,
+        1.0000916416254462,
+        2.0000134119606483,
+        2.999498980474156,
+        100.001001
+      ],
+      "native_prior_containment_exact": true,
+      "physical_guard_minima": {
+        "glass_radicand_scaled": {
+          "lower": 1.922496958330693,
+          "sample": 0,
+          "prism": 2
+        },
+        "incoming_normal_scaled_numerator": {
+          "lower": 1.3477982228937975,
+          "sample": 0,
+          "prism": 2
+        },
+        "exit_discriminant_scaled": {
+          "lower": 0.7702765661370087,
+          "sample": 0,
+          "prism": 3
+        },
+        "wedge_sqrt_radicand": {
+          "lower": 0.9899998429333131,
+          "sample": 0,
+          "prism": 2
+        },
+        "incoming_air_axial_scaled": {
+          "lower": 0.9632777808851136,
+          "sample": 0,
+          "prism": 3
+        },
+        "glass_radicand_unit_incident": {
+          "lower": 1.7302481004955865,
+          "sample": 0,
+          "prism": 2
+        },
+        "incoming_glass_unit_normal_projection": {
+          "lower": 0.9318419462552299,
+          "sample": 0,
+          "prism": 2
+        },
+        "exit_discriminant_unit_ray_unnormalized_normal": {
+          "lower": 0.6932492452794662,
+          "sample": 0,
+          "prism": 3
+        },
+        "exit_snell_unit_normal_radicand": {
+          "lower": 0.6863166881604222,
+          "sample": 0,
+          "prism": 3
+        },
+        "outgoing_axial_scaled": {
+          "lower": 0.9279146752260998,
+          "sample": 0,
+          "prism": 3
+        },
+        "outgoing_axial_unit": {
+          "lower": 0.8802973675768729,
+          "sample": 0,
+          "prism": 3
+        },
+        "outgoing_normal_scaled_numerator": {
+          "lower": 0.8776540127732616,
+          "sample": 0,
+          "prism": 3
+        },
+        "outgoing_unit_ray_unnormalized_normal": {
+          "lower": 0.8326159050123084,
+          "sample": 0,
+          "prism": 3
+        },
+        "outgoing_unit_normal_projection": {
+          "lower": 0.8284423263935888,
+          "sample": 0,
+          "prism": 3
+        },
+        "internal_traversal_numerator": {
+          "lower": 2.2978199545523794,
+          "sample": 29,
+          "prism": 3
+        },
+        "internal_axial_travel": {
+          "lower": 2.2516455107614486,
+          "sample": 21,
+          "prism": 3
+        },
+        "external_axial_travel": {
+          "lower": 2.3839670385535423,
+          "sample": 3,
+          "prism": 2
+        },
+        "exit_intersection_denominator": {
+          "lower": 0.9720577087701152,
+          "sample": 0,
+          "prism": 2
+        }
+      },
+      "record_distance_upper_exact": {
+        "numerator": 151551475,
+        "denominator": 70368744177664
+      },
+      "record_distance_upper_rounded": 2.1536759930995686e-06,
+      "record_distance_argmax": 360,
+      "all_400_residual_coordinates_within_allowance": true
+    },
+    {
+      "theta_exact_dyadics": [
+        {
+          "numerator": 7205761752300351,
+          "denominator": 144115188075855872
+        },
+        {
+          "numerator": 6305039473534375,
+          "denominator": 18014398509481984
+        },
+        {
+          "numerator": 2758454771294381,
+          "denominator": 1125899906842624
+        },
+        {
+          "numerator": 3230865522168269,
+          "denominator": 562949953421312
+        },
+        {
+          "numerator": 50481879598043,
+          "denominator": 8796093022208
+        },
+        {
+          "numerator": 807712658464351,
+          "denominator": 140737488355328
+        },
+        {
+          "numerator": -5651072581256863,
+          "denominator": 147573952589676412928
+        },
+        {
+          "numerator": -5796245577940587,
+          "denominator": 4722366482869645213696
+        },
+        {
+          "numerator": -2064044967220813,
+          "denominator": 37778931862957161709568
+        },
+        {
+          "numerator": 3282533107227157,
+          "denominator": 2251799813685248
+        },
+        {
+          "numerator": 3074355893126531,
+          "denominator": 2251799813685248
+        },
+        {
+          "numerator": 7261876041342237,
+          "denominator": 4503599627370496
+        },
+        {
+          "numerator": 5188988506939727,
+          "denominator": 281474976710656
+        },
+        {
+          "numerator": 2478258795815525,
+          "denominator": 295147905179352825856
+        },
+        {
+          "numerator": 9006373811433181,
+          "denominator": 9007199254740992
+        },
+        {
+          "numerator": 4503569425909193,
+          "denominator": 2251799813685248
+        },
+        {
+          "numerator": 6756527637384063,
+          "denominator": 2251799813685248
+        },
+        {
+          "numerator": 3518401989326739,
+          "denominator": 35184372088832
+        }
+      ],
+      "theta_float": [
+        0.05000001629604477,
+        0.3499999997344169,
+        2.4499999995825137,
+        5.739170067486066,
+        5.739125253744874,
+        5.739143620533234,
+        -3.829315730919974e-05,
+        -1.2274027437231802e-06,
+        -5.463481537032659e-08,
+        1.457737533895179,
+        1.3652882793764447,
+        1.6124603966143873,
+        18.434990447743356,
+        8.39666740751407e-06,
+        0.9999083573834145,
+        1.9999865878569136,
+        3.000501019815999,
+        99.998999
+      ],
+      "native_prior_containment_exact": true,
+      "physical_guard_minima": {
+        "glass_radicand_scaled": {
+          "lower": 1.92252461990677,
+          "sample": 0,
+          "prism": 2
+        },
+        "incoming_normal_scaled_numerator": {
+          "lower": 1.347808655927846,
+          "sample": 0,
+          "prism": 2
+        },
+        "exit_discriminant_scaled": {
+          "lower": 0.7702746766872594,
+          "sample": 0,
+          "prism": 3
+        },
+        "wedge_sqrt_radicand": {
+          "lower": 0.9900000014232341,
+          "sample": 0,
+          "prism": 1
+        },
+        "incoming_air_axial_scaled": {
+          "lower": 0.9632774884241401,
+          "sample": 0,
+          "prism": 3
+        },
+        "glass_radicand_unit_incident": {
+          "lower": 1.730271319898089,
+          "sample": 0,
+          "prism": 2
+        },
+        "incoming_glass_unit_normal_projection": {
+          "lower": 0.9318428141745034,
+          "sample": 0,
+          "prism": 2
+        },
+        "exit_discriminant_unit_ray_unnormalized_normal": {
+          "lower": 0.6932468732599998,
+          "sample": 0,
+          "prism": 3
+        },
+        "exit_snell_unit_normal_radicand": {
+          "lower": 0.6863144691917721,
+          "sample": 0,
+          "prism": 3
+        },
+        "outgoing_axial_scaled": {
+          "lower": 0.927913460015122,
+          "sample": 0,
+          "prism": 3
+        },
+        "outgoing_axial_unit": {
+          "lower": 0.8802957883769004,
+          "sample": 0,
+          "prism": 3
+        },
+        "outgoing_normal_scaled_numerator": {
+          "lower": 0.8776529363519837,
+          "sample": 0,
+          "prism": 3
+        },
+        "outgoing_unit_ray_unnormalized_normal": {
+          "lower": 0.8326144805730916,
+          "sample": 0,
+          "prism": 3
+        },
+        "outgoing_unit_normal_projection": {
+          "lower": 0.8284409871510291,
+          "sample": 0,
+          "prism": 3
+        },
+        "internal_traversal_numerator": {
+          "lower": 2.297771634952886,
+          "sample": 29,
+          "prism": 3
+        },
+        "internal_axial_travel": {
+          "lower": 2.2515986926704366,
+          "sample": 21,
+          "prism": 3
+        },
+        "external_axial_travel": {
+          "lower": 2.3849575240955194,
+          "sample": 3,
+          "prism": 2
+        },
+        "exit_intersection_denominator": {
+          "lower": 0.9720582401364465,
+          "sample": 0,
+          "prism": 2
+        }
+      },
+      "record_distance_upper_exact": {
+        "numerator": 303106129,
+        "denominator": 140737488355328
+      },
+      "record_distance_upper_rounded": 2.1536985812531384e-06,
+      "record_distance_argmax": 360,
+      "all_400_residual_coordinates_within_allowance": true
+    }
+  ],
+  "separated_coordinate": "d",
+  "parameter_separation_exact": {
+    "numerator": 35219556461,
+    "denominator": 17592186044416
+  },
+  "parameter_separation_rounded": 0.0020020000000045,
+  "minimax_error_lower_exact": {
+    "numerator": 35219556461,
+    "denominator": 35184372088832
+  },
+  "nominal_compatible_set_diameter_exceeds_twice_target": true,
+  "midpoint_record_allowance_sufficient_exact": {
+    "numerator": 37888051,
+    "denominator": 17592186044416
+  },
+  "midpoint_record_allowance_sufficient_rounded": 2.153686352812656e-06,
+  "midpoint_record_scope": "Separate existence-of-an-ambiguous-record result; the primary assertion uses the unchanged nominal record.",
+  "source_sha256": {
+    "continuation_2026_10_13/noise_tolerance/ambiguity_certificate.py": "b223d982b418d741fa67c0273bbdac1ac7e87dee9897e75ac990f655bcca10e4",
+    "continuation_2026_10_13/noise_tolerance/ambiguity_proposal.py": "cbf0f94ba61a08263712120caaf2c8d9b8b9eaf80bced187f1dc5e4692516f8a",
+    "continuation_2026_10_13/noise_tolerance/ambiguity_proposals.json": "571e485dbdcff8994414a845d3d423edb4721773464276d232768ba40b5f6bbf",
+    "continuation_2026_10_13/noise_tolerance/ambiguity_optical_enclosures.npz": "ac7530c30035873cd745d5fa602c70f7aa11825c13a086905112ea599cc61859",
+    "continuation_2026_10_13/global_exclusion/exterior_interval_optics.py": "947b328f0ef404f91fc7ac34a3f823e6e3b06aa7527081ef3e34ab5e4ab6c3f1",
+    "continuation_2026_10_12/curvature_certificate/interval_optics.py": "48d6af8485cd9ee45f6435d6450f741fae5e436527a5bf1f5cda6319d9296f32",
+    "continuation_2026_10_12/curvature_certificate/interval_optics_enclosures.npz": "735bbc531af1d11b0698a5e1dd3f0c43008190a019fde394786ad362137402a5"
+  }
+}

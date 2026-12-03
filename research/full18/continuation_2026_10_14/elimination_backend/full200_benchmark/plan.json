@@ -1,0 +1,35 @@
+{
+  "record": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\research\\full18\\continuation_2026_10_13\\roundtrip_demo\\scan_input.json",
+  "record_sha256": "fe1a194df574aaa58dee8a1362781b439457f4333984b3f87297a4c5dc28e056",
+  "samples": "all",
+  "jobs": [
+    {
+      "mode": "feasibility",
+      "variant": "direct",
+      "replicate": 0
+    },
+    {
+      "mode": "feasibility",
+      "variant": "lifted",
+      "replicate": 0
+    },
+    {
+      "mode": "project_gap",
+      "variant": "direct",
+      "replicate": 0
+    },
+    {
+      "mode": "project_gap",
+      "variant": "lifted",
+      "replicate": 0
+    }
+  ],
+  "solver_timeout_ms": 15000,
+  "hard_wall_seconds": 55.0,
+  "memory_mb": 768,
+  "interpretation": "Full200 input is primary. Any explicitly selected sample subset is diagnostic only. No unresolved query is treated as exclusion.",
+  "source_sha256": {
+    "compiler.py": "05d86f94d1fac41827b0729cebd3c6ac108d7bcaef1496fb36aa04749c756ffd",
+    "benchmark.py": "6138a371626050183d39266353fd8421b47d2c4ab06da6c30dc4a877ea7b4145"
+  }
+}

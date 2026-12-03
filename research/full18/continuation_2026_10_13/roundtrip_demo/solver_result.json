@@ -1,0 +1,183 @@
+{
+  "scope": "Numerical local recovery; separate interval audit decides certified claims",
+  "coordinate_order": [
+    "N1_Hz",
+    "N2_Hz",
+    "N3_Hz",
+    "a1_deg",
+    "a2_deg",
+    "a3_deg",
+    "phi1_deg",
+    "phi2_deg",
+    "phi3_deg",
+    "n1",
+    "n2",
+    "n3",
+    "beta_x_deg",
+    "beta_y_deg",
+    "b_x",
+    "b_y",
+    "g",
+    "d"
+  ],
+  "initial_theta": [
+    0.050800000000000005,
+    0.34919999999999995,
+    2.4508,
+    5.738370477266787,
+    5.7399704772667866,
+    5.738370477266787,
+    0.0008,
+    -0.0008,
+    0.0008,
+    1.4569379737113253,
+    1.366083853270081,
+    1.6116515496597101,
+    18.43574882292201,
+    -0.0008,
+    1.0008,
+    1.9992,
+    3.0008,
+    99.9992
+  ],
+  "initial_normalized_vector": [
+    0.8,
+    -0.8,
+    0.8,
+    -0.8,
+    0.8,
+    -0.8,
+    0.8,
+    -0.8,
+    0.8,
+    -0.8,
+    0.8,
+    -0.8,
+    0.8,
+    -0.8,
+    0.8,
+    -0.8,
+    0.8,
+    -0.8
+  ],
+  "projected_candidate": [
+    0.05016999750500021,
+    0.3497700005274739,
+    2.450310000721843,
+    5.738886711757689,
+    5.739363467321098,
+    5.7390609649119515,
+    0.0002140073677689087,
+    -0.00016091719042716314,
+    0.00026785515914392336,
+    1.4578681149201544,
+    1.3651034884332311,
+    1.6125422421898625,
+    18.434730307444852,
+    0.00013999278976582324,
+    1.0002605749593994,
+    1.9997101299138236,
+    3.00032534625325,
+    99.9997907887291
+  ],
+  "recovered_theta": [
+    0.05016999982639365,
+    0.34976999988926466,
+    2.450309999983957,
+    5.738888596778278,
+    5.73935901593051,
+    5.73905967324893,
+    0.00021068437094151388,
+    -0.00016011356230630672,
+    0.0002700855130569884,
+    1.4578681018935056,
+    1.3651039389472217,
+    1.6125416388381313,
+    18.43472876408523,
+    0.00013986509779618237,
+    1.0002582664441306,
+    1.9997102666018969,
+    3.000322982798043,
+    99.99976034160463
+  ],
+  "iteration_history": [
+    {
+      "iteration": 0,
+      "projected_step_inf": 563.2085777309524,
+      "full_residual_inf": 0.4654747045418288
+    },
+    {
+      "iteration": 1,
+      "projected_step_inf": 1.1871996048209041,
+      "full_residual_inf": 0.027455514208732268
+    },
+    {
+      "iteration": 2,
+      "projected_step_inf": 0.9734134639070255,
+      "full_residual_inf": 0.00039410453371147014
+    },
+    {
+      "iteration": 3,
+      "projected_step_inf": 0.18499407801579093,
+      "full_residual_inf": 2.2736605139073163e-05
+    },
+    {
+      "iteration": 4,
+      "projected_step_inf": 0.0024178341815658533,
+      "full_residual_inf": 3.220881383469987e-05
+    },
+    {
+      "iteration": 5,
+      "projected_step_inf": 1.5627769068840558e-05,
+      "full_residual_inf": 3.171735572493617e-05
+    },
+    {
+      "iteration": 6,
+      "projected_step_inf": 1.6299546377468443e-06,
+      "full_residual_inf": 3.17198227222093e-05
+    },
+    {
+      "iteration": 7,
+      "projected_step_inf": 3.237207750472759e-08,
+      "full_residual_inf": 3.1719494003823456e-05
+    },
+    {
+      "iteration": 8,
+      "projected_step_inf": 1.650096476124574e-09,
+      "full_residual_inf": 3.171949899893889e-05
+    }
+  ],
+  "minimax_polish_history": [
+    {
+      "iteration": 0,
+      "old_residual_inf": 3.171949899893889e-05,
+      "new_residual_inf": 4.849440813359251e-07
+    }
+  ],
+  "full_residual_inf_float": 4.849440813359251e-07,
+  "full_slab_fit_float": true,
+  "guard_minima_float": {
+    "wedge_sqrt_radicand": 0.989999345164187,
+    "incoming_air_axial_scaled": 0.9632812830915589,
+    "glass_radicand_scaled": 1.921953799154984,
+    "incoming_normal_scaled_numerator": 1.347600523119651,
+    "exit_discriminant_scaled": 0.7702780196409122,
+    "outgoing_axial_scaled": 0.9279141548622345,
+    "outgoing_normal_scaled_numerator": 0.8776548408348878,
+    "internal_traversal_numerator": 2.297792134906314,
+    "external_axial_travel": 2.3847267055662176,
+    "exit_intersection_denominator": 0.9720524496396026
+  },
+  "supplied_box": "Original exact witness center +/- .001 in each native coordinate",
+  "truth_used_by_solver": false,
+  "solver_data_files_read": [
+    "scan_input.json",
+    "continuation_2026_10_13\\noise_tolerance\\projection_noise_blend_1.npz"
+  ],
+  "model_prior_information": "Original box center/formula, exact coupled physics, original sample clock; no blind box discovery",
+  "finite_iteration_claim": "Floating iterations are proposals; final point is audited independently",
+  "input_sha256": "fe1a194df574aaa58dee8a1362781b439457f4333984b3f87297a4c5dc28e056",
+  "projection_sha256": "d9687049c4898507a78a8b1e73dac11e55776500cfd1300aa6948c45735971ba",
+  "source_sha256": "6877b86040be9c34072843c472fab8a43c25aaf543346bf7280a131d778befba",
+  "elapsed_seconds": 0.12746479999623261
+}

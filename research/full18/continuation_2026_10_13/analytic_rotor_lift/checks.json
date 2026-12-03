@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "scope": "exact rotor representation and degree accounting; no full inverse execution",
+  "symbolic_link_identities": 4,
+  "symbolic_circle_atlas_identities": 4,
+  "exact_sample_rotation_checks": 1400,
+  "exact_signed_zero_wedge_tilt_checks": 4200,
+  "exact_pivot_checks": 7,
+  "exact_radix_score_checks": 990,
+  "bounds": {
+    "sample_count": 200,
+    "radix": 16,
+    "maximum_digit_sum": 19,
+    "instantaneous_compiler_degree_bound": 896,
+    "old_sample_degree_bound": 1076096,
+    "lifted_sample_degree_bound": 108416,
+    "link_degree_bound": 17,
+    "old_shared_variable_count": 18,
+    "lifted_shared_variable_count": 21,
+    "chart_sign_combinations": 8,
+    "degree_bound_ratio_exact": "1201/121",
+    "degree_bound_ratio": 9.925619834710744
+  },
+  "source_sha256": {
+    "rotor_lift.py": "fdcd7fde902bdaa259d184e067d60335deb4e958c3be55779c7fc1dcd6434b4d",
+    "check_rotor_lift.py": "352a423da040b482cf59b6fc8d107de1b4335849860b63419938adfb7a92f6fc"
+  }
+}
