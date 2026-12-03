@@ -123,6 +123,9 @@ def wedge_deg(x):
     return np.round(np.degrees(np.arctan(np.abs(x[3:6]))), 3).tolist()
 
 
+RESULTS = {"delta_mm": DELTA, "part_a_mrad": {}, "part_b": []}
+
+
 def part_a():
     x = bench(3.88)
     base = (bf.forward(shifted(x)) - bf.forward(x)) / DELTA
@@ -134,6 +137,7 @@ def part_a():
         y[k] += step
         d = (bf.forward(shifted(y)) - bf.forward(y)) / DELTA
         print("  %-18s %.3g" % (name, 1000 * np.max(abs(d - base))))
+        RESULTS["part_a_mrad"][name] = float(1000 * np.max(abs(d - base)))
 
 
 def part_b():
@@ -161,6 +165,8 @@ def part_b():
         for label, start, fixed in cases:
             for screens, data in ((1, one), (2, two)):
                 y, err = fit(start, fixed, data, screens)
+                RESULTS["part_b"].append(dict(bench_wedge_deg=wedge, case=label, screens=screens, error_um=float(1000 * err),
+                                              wedges_deg=wedge_deg(y), screen_mm=float(y[12]), x=y.tolist()))
                 print("  %-36s %s: %8.2f um   wedges %s deg, screen %.1f mm" % (
                     label, "one screen " if screens == 1 else "two screens", 1000 * err, wedge_deg(y), y[12]))
 
@@ -171,3 +177,4 @@ if __name__ == "__main__":
         ctypes.windll.kernel32.SetPriorityClass(ctypes.windll.kernel32.GetCurrentProcess(), 0x00004000)
     part_a()
     part_b()
+    (HERE / "two_screen_results.json").write_text(__import__("json").dumps(RESULTS, indent=1), encoding="utf-8")
