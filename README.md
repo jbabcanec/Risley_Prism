@@ -6,13 +6,37 @@ J. Babcanec (Benedict College) · B. Campbell (Robert Morris University)
 
 Current research: [full report](research/full18/REPORT.md) · [research guide](research/full18/README.md) · [complete inverse theorem](research/full18/theory/global_inverse_completeness.md)
 
+Repository map and timeline: [MAP.md](MAP.md) · Research log: [DIARY.md](DIARY.md) · Files kept local: [LOCAL_ONLY.md](LOCAL_ONLY.md)
+
+**Global workpiece certificates.** Every infeasible timed workpiece for this scanner has a proof that can be replayed one reading at a time. In a finite cover of the optics, each leaf uses at most five readings to rule out all four geometry settings. The cover size and the cost of proving each row remain the obstacles to a useful worst-case runtime. [Full-prior separation and scanner agreement](research/full18/global_separation_2026_11_18/README.md)
+
+**Any Refinement** accepts any finite set of timed readings and an inclusive coordinate tolerance ε. It searches for one scanner on an active subset, checks it against the whole record, and adds a reading it misses. A scanner passing every reading proves YES. A verified contradiction on any subset proves NO for the whole workpiece. Exact search guarantees a decision even at zero error or exact band contact. The open problem is the cost of finding either proof on a difficult input. [Algorithm and public entry point](research/full18/total_decision_2026_11_18/README.md)
+
+For rapid YES discovery on a small-wedge bench, the solver can estimate the rotor speeds from the workpiece, fit stock N-BK7 wedges and verify the full timed scan. The **--yes-only** option runs that search directly. [Starting hardware, measured runtimes and reproducible example](research/full18/realistic_yes_2026_11_18/README.md)
+
+Three original benchmark records have [verified scanner settings](research/full18/feasibility_2026_11_18/README.md),
+including the six-decimal scan at its original 5e-7 allowance.
+
+On the original acquisition benchmark, the numerical solver fits four shared geometry coordinates by linear
+programming and uses the three rotating Snell deflections to prove global
+timing obstructions. One 20 Hz workpiece is impossible even at ε = 10
+although every requested spot is individually reachable. A separate
+paired-exposure test brackets the global best error to within 1.84e-13.
+[Phase 2 results, stress tests and replay commands](research/full18/practical_2026_11_18/README.md)
+
+Phase 3 recovered both slow scans missed in Phase 2 and four fresh
+short-arc scans at the original tolerance. A new optical projection
+quantifies how badly a single altered reading fails near the best fit.
+The full-prior decision for that small edit on the ordinary clock
+remains open in practice. [Phase 3 experiments and proofs](research/full18/phase3_2026_11_18/README.md)
+
 Repository overview updated October 6, 2026. The imported report is the October 3 research draft, revision 13.
 
 A Risley system steers a laser through rotating wedge prisms. This project asks the inverse question: from time-stamped screen positions, what physical systems could have produced them? The unknowns include rotation, glass, geometry and the incoming beam. Physical prism order is retained.
 
 The current theorem answers that question for the **exact coupled three-dimensional vector-Snell model**, the full declared parameter box, and a finite sampled record. It constructs the entire compatible set, or proves that set empty. From that set it decides whether a requested worst-case parameter accuracy is possible for the supplied observations and error bounds.
 
-This is a complete mathematical construction with a finite exact algorithm. A practical full-prior implementation has not been demonstrated. The repository also contains a partial certificate engine and an earlier numerical solver for a different, independent-axis optical model; their results have separate scopes.
+The two-sided existence solver implements full-prior decision. Useful runtime on arbitrary workpieces and practical computation of the entire compatible set remain open. The repository also contains the earlier bounded certificate engine and a numerical solver for a different, independent-axis optical model.
 
 ## What is being recovered?
 
@@ -87,6 +111,23 @@ All guarantees here use deterministic bounded errors. Statistical sensitivity fo
 The report is a research draft for expert review. Its mathematical audits, saved computations and Lean support have distinct scopes. No physical instrument experiment is claimed. The [report's related-work discussion](research/full18/REPORT.md#11-related-work-proposed-contribution-and-validation-gap) identifies established machinery and limits the novelty claims.
 
 ## Earlier numerical package
+
+**Working-solver update, November 1, 2026:** the integrated independent-axis
+workflow now recovers all 30 standard numerical benchmark records, including
+all 28 with valid full-record physical branches. The other two are explicitly
+flagged TIR-clipped controls. A separate 12-record, 60-second-per-record test
+recovers 10 and leaves two timeouts. The new `recover18` API performs full-record
+assessment and correctly scoped local certification; it does not claim global
+accuracy. See the [working-solver guide](risley_lattice/README.md) and
+[reproducible evidence](experiments/solver_finish_2026_11_01/README.md).
+
+The subsequent `decide18` entry point attempts an actual-record recovery
+decision: `SOLVED` with a full-prior accuracy argument, `NOT_RECOVERABLE` with
+two verified indistinguishable physical systems, or `UNRESOLVED`. Automatic
+actual-record impossibility witnesses now succeed on documented development
+cases. Useful tight-tolerance global positive decisions remain unfinished;
+local fits and exhausted search budgets cannot settle them. See the
+[decision evidence and remaining gap](experiments/decision_2026_11_01/README.md).
 
 The earlier model in [`reverse_problem_v2/core.py`](reverse_problem_v2/core.py) traces the axes independently. The frequency-lattice package uses that model; it must not be described as the exact coupled vector-Snell solver.
 
