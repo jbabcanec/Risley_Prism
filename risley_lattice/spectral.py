@@ -96,7 +96,8 @@ def fft_lines(zr, dt):
             np.array([p[1] for p in pk], complex))
 
 
-def clean_lines(z, zc, t, mask, dt, max_lines=MAX_LINES, line_source=None):
+def clean_lines(z, zc, t, mask, dt, max_lines=MAX_LINES, line_source=None,
+                sharp_lines=False):
     """Grow a B=1 line model: strongest candidate line of the residual
     (novel lines first), joint refit of all line frequencies. Returns
     freqs, amps, resid. line_source(resid, dt) -> (f, c) defaults to the
@@ -124,7 +125,8 @@ def clean_lines(z, zc, t, mask, dt, max_lines=MAX_LINES, line_source=None):
             cand = fallback
         if cand is None:
             break
-        g2, K2, c2, res2 = lattice_fit(z, t, mask, lines + [cand], B=1)
+        g2, K2, c2, res2 = lattice_fit(z, t, mask, lines + [cand], B=1,
+                                      sharp=sharp_lines)
         if res is not None and res2 > 0.97 * res and res < 5e-3:
             break
         lines, res = list(g2), res2
@@ -177,8 +179,16 @@ def select_bases(lines, amps, fs, n_gen=3, n_keep=6):
 
 
 # ---------------------------------------------------------------- main
-def extract_speeds(pattern, dt, n_gen=3, verbose=False):
-    """Signed speeds (sorted by descending |N|) + diagnostics dict."""
+def extract_speeds(pattern, dt, n_gen=3, verbose=False, *, frontend='pencil'):
+    """Signed speeds + diagnostics; optional FFT-seeded CLEAN proposal.
+
+    frontend='fft' uses twelve line slots and near-unregularized B=1
+    subtraction, so ridge leakage of a strong line does not bury a weak
+    fundamental. The subsequent lattice selection/regularization is the
+    same. This is a candidate finder, not a resolution guarantee.
+    """
+    if frontend not in ('pencil', 'fft'):
+        raise ValueError("frontend must be pencil or fft")
     t = np.arange(len(pattern)) * dt
     mask = deglitch_mask(pattern)
     z = pattern[:, 0] + 1j * pattern[:, 1]
@@ -187,15 +197,20 @@ def extract_speeds(pattern, dt, n_gen=3, verbose=False):
     info = {'masked': int((~mask).sum())}
 
     max_lines = MAX_LINES if n_gen <= 3 else 2 * n_gen + 3
-    lines, amps, res_clean = clean_lines(z, zc, t, mask, dt,
-                                         max_lines=max_lines)
+    if frontend == 'fft':
+        lines, amps, res_clean = clean_lines(z, zc, t, mask, dt,
+            max_lines=max(12, max_lines), line_source=fft_lines, sharp_lines=True)
+    else:
+        lines, amps, res_clean = clean_lines(z, zc, t, mask, dt,
+                                             max_lines=max_lines)
+    info['frontend'] = frontend
     # front-end overload: a deeply non-paraxial spectrum can carry more
     # significant lattice lines than the pencil's model order (a dense comb
     # with tooth spacing = the minimal small-k lattice value), and the
     # pencil then returns cluster centroids instead of lines. res_clean
     # self-diagnoses this; retry once with capacity-free FFT-peak seeding
     # (joint GN still supplies precision). Fires on overloaded cases only.
-    if res_clean > 0.3:
+    if frontend == 'pencil' and res_clean > 0.3:
         lines2, amps2, res2 = clean_lines(z, zc, t, mask, dt,
                                           max_lines=max_lines,
                                           line_source=fft_lines)
@@ -203,6 +218,8 @@ def extract_speeds(pattern, dt, n_gen=3, verbose=False):
             lines, amps, res_clean = lines2, amps2, res2
             info['overload_retry'] = True
     info['lines'] = lines
+    info['line_amplitudes'] = np.abs(amps)
+    info['line_phases'] = np.angle(amps, deg=True)
     info['res_clean'] = float(res_clean)
     if len(lines) < n_gen:
         info['fail'] = 'rank<n'

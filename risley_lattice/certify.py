@@ -1,4 +1,13 @@
-"""Certificates: tight error bounds on success, quantitative impossibility
+"""STATISTICAL certificates -- RETIRED AS THE GUARANTEE (2026-08-12).
+
+The project's error control is now deterministic (certify_det.py:
+validated-numerics worst-case bounds, no distributions). This module is
+kept ONLY as (a) the tightness benchmark the paper reports against, and
+(b) the Fisher sensitivity scales that predict pipeline arrival and
+prescribe observation times (paper Sec. "Spectral stage: sensitivity
+scales"). Nothing here may be cited as a guarantee.
+
+Original role: tight error bounds on success, quantitative impossibility
 on failure.
 
 SUCCESS   per-parameter bound = 3 sqrt(diag s^2 (J^T J)^-1) + |Newton gap|,
