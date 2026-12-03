@@ -1,0 +1,55 @@
+{
+  "result": {
+    "schema": "directed_magnitude_integer_scan.v1",
+    "original_retained": 16813896,
+    "processed_rows": 4996,
+    "total_rows": 22750,
+    "removed": 15407606,
+    "remaining": 1406290,
+    "predicate_integer_only": true,
+    "complete_processed_row_prefix": true,
+    "all_untested_survivors_retained": true,
+    "global_recovery_proved": false,
+    "seconds": 30.0221
+  },
+  "command": [
+    "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/binaries/74ac8ef5b571d18ebd16384abb71a9393a4cb0bd41503e7301570d082e17f6df",
+    "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/pair_order/cube_1_100_qualified/cube.bin",
+    "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_tables/sin4000_i64le.bin",
+    "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_tables/rows_i64le.bin",
+    "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/scan30",
+    "30.0",
+    "22750"
+  ],
+  "build": {
+    "source_sha256": "cf16b47e57d2f919fcea0b2e6a15a4ef9650bf236e8085878349c1d4fb9e3dc1",
+    "binary_sha256": "74ac8ef5b571d18ebd16384abb71a9393a4cb0bd41503e7301570d082e17f6df",
+    "command": [
+      "g++",
+      "-std=c++17",
+      "-O3",
+      "-Wall",
+      "-Wextra",
+      "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/directed_magnitude_scan.cpp",
+      "-o",
+      "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/directed_magnitude_scan"
+    ],
+    "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n"
+  },
+  "input_hashes": {
+    "experiments/global_joint_exclusion_2026_11_01/ibex/pair_order/cube_1_100_qualified/cube.bin": "cef4c9e8ff3e566a9623e2700c15b10ca513b40419b991b161820fdc4a7c4f51",
+    "experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_tables/sin4000_i64le.bin": "ebe35b1d9d5a5f537d0989698f6558c3a4ddd06f5860816881505e2f54d8e339",
+    "experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_tables/rows_i64le.bin": "9fe0c81bae2b15845de60de9861067344f32053b7ef297c93a6ef49ac9454107",
+    "experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_tables/certificate.json": "d30084878a2f6f3fe1d9c7ae117255feb5b553651e75daf85064456a2b180b8d"
+  },
+  "output_hashes": {
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/scan30.removed.bin": "651edb4c7ada2d5e9d48f288b6dd61f19e6b7c93ed7c1294f931570e0dc78da2",
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/scan30.remaining.bin": "ad0d8d4e7d34ec5cb0ed03e7dbc1595c97e3fdd2d42667a49cbed25fd8707d6c",
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/scan30.progress.jsonl": "f3f65c4ed4f77345da4877e7ff8b205f5b3041d549a61e2f23602b8867397f96"
+  },
+  "runner_source_sha256": "069820a636617ad7b80a020bb00dc7e26b5f91b33a66f1154c3c7f6912daba40",
+  "wall_seconds": 37.428454133,
+  "proof_status": "PROPOSAL_PENDING_INDEPENDENT_INTEGER_AND_OPTICAL_REPLAY",
+  "actual_exclusions_proved": false,
+  "global_recovery_proved": false
+}

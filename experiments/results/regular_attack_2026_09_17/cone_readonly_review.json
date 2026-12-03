@@ -1,0 +1,95 @@
+{
+  "passed": true,
+  "scope": "Independent read-only mathematical review and exact scalar/provenance checks; no original controls rerun.",
+  "source_sha256": {
+    "experiments/results/regular_signed_cone_2026_09_17/regular_signed_cone_control.json": "3896962416f16cad839f083d5aea4d4be7a03fe176d6dec64f4afb1531af7a81",
+    "experiments/regular_signed_cone_control.py": "0dcfac8671c1aee396b6bb8a32b2e8e57d724336fd89acfcb811394d47c17888",
+    "paper/REGULAR_SIGNED_CONE_2026_09_17.md": "944605be8d71dcb636d24a3ed41f0b5184ec431f36f36918775e401082e6f123",
+    "experiments/regular_optical_bounds_control.py": "683319cc40f3dc53714081416be4ec2162a2fdbcbd7f56fd708a240711fff5e5",
+    "paper/RAY_TRANSFER_ELIMINATION.md": "a72b821658350b3999bbb6dd6fbcc8ddc19649bea9b8ed65d00136e67c8daaca",
+    "paper/ATTACK_PRIOR_MARGINS_2026_09_17.md": "08c64c15fb0db902cf9ada18d81eda9aa7a72c727f294cbd09232e67b2c777c1"
+  },
+  "checks": [
+    {
+      "name": "source experiments/regular_signed_cone_control.py",
+      "passed": true
+    },
+    {
+      "name": "source paper/REGULAR_SIGNED_CONE_2026_09_17.md",
+      "passed": true
+    },
+    {
+      "name": "source experiments/regular_optical_bounds_control.py",
+      "passed": true
+    },
+    {
+      "name": "source paper/RAY_TRANSFER_ELIMINATION.md",
+      "passed": true
+    },
+    {
+      "name": "source paper/ATTACK_PRIOR_MARGINS_2026_09_17.md",
+      "passed": true
+    },
+    {
+      "name": "32originalchecksallpassed",
+      "passed": true
+    },
+    {
+      "name": "5polynomialidentities",
+      "passed": true
+    },
+    {
+      "name": "projectednormalstrictbound",
+      "passed": true
+    },
+    {
+      "name": "physicalexpressionstrictbound",
+      "passed": true
+    },
+    {
+      "name": "cosinephasebound",
+      "passed": true
+    },
+    {
+      "name": "strictzerotimeoutputthreshold",
+      "passed": true
+    },
+    {
+      "name": "alltimenormaldirectionbudget",
+      "passed": true
+    },
+    {
+      "name": "noncirculartransmittedrootbound",
+      "passed": true
+    },
+    {
+      "name": "alltimepositiveverticalbudget",
+      "passed": true
+    },
+    {
+      "name": "positiveintersectionbudget",
+      "passed": true
+    }
+  ],
+  "check_count": 15,
+  "findings": [],
+  "reviewed_obligations": [
+    "Cone signs are hypotheses on tested parameter regions; mixed-sign complements remain included in the inverse.",
+    "D\u2212chi\u2265n\u22121 and monotone nonnegative air/glass slopes follow from exact Snell/root invariants.",
+    "Every gain lies in[0,1] on the cone; Kp_source\u2265\u22125 follows for either source sign, including gain zero.",
+    "Full transfer expansion keeps one common gap, both original source coordinates and the true workpiece-distance lower bound.",
+    "V\u2264x3<1 and M=sigma*y+eta give the stated physical-coordinate bound; squaring is used only after M\u2265\u22125.",
+    "Scalar reflection does not introduce independently adjustable axis rotors.",
+    "The all-time example proves h,chi,t in that order before closing its direction induction, with positive glass/intersection margins.",
+    "Original phase prior at t=0 forces the claimed positive projected normals and strict output threshold.",
+    "Wedge/beam restrictions define a full-dimensional subfamily with broad unknown nuisance priors, not hidden calibration or an evaluated scan."
+  ],
+  "original_control_count": 32,
+  "original_polynomial_identity_subset": 5,
+  "optical_evaluations": 0,
+  "optical_inverse_decisions": 0,
+  "archived_records_read": 0,
+  "observation_arrays_read": 0,
+  "existing_control_reruns": 0,
+  "proof_edits": 0
+}

@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "exact_control_count": 14,
+  "checks": [
+    "one_global_LP_budget_across_CID_children",
+    "per_pass_LP_cap_honored_before_next_CID_child",
+    "unprocessed_CID_children_retained_in_hull",
+    "closed_CID_boundaries_cover_parent",
+    "all_eighteen_unknown_ranges_retained",
+    "budget_is_not_feasibility",
+    "constraint_visit_budget_global_across_CID",
+    "partially_visited_children_preserve_exact_compatible_point",
+    "supplied_source_constraint_enters_actual_LP",
+    "LP_joint_source_correlation_updates_both_shared_unknowns",
+    "mid_proposal_source_mutation_restores_unprocessed_parent",
+    "stale_source_result_does_not_claim_old_tightening",
+    "failed_proposals_count_against_same_global_budget",
+    "failed_LP_branches_all_survive"
+  ],
+  "all_constraints_synthetic": true,
+  "optical_graphs_contracted": 0,
+  "optical_record_evaluations": 0,
+  "optical_forward_calls": 0,
+  "full18_recovery_supplied": false,
+  "source_sha256": {
+    "experiments\\joint_cell_lp_budget_review_2026_09_27.py": "f622098a41d9f410f66a27e04d98809299751c7878992dba9069951d96f0ce09",
+    "risley_lattice\\joint_cell_2026_09_27.py": "f82d83db121c857ab4418cf481848adce85178a375179256a1faf394266294ee",
+    "risley_lattice\\verified_lp_contractor_2026_09_27.py": "cf1d7f6caa6cd145427a3eaba7ff7a0fc498f4e7b78c07cff555fceea33c21f2"
+  }
+}

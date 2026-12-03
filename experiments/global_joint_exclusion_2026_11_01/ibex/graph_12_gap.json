@@ -1,0 +1,1014 @@
+{
+  "record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "candidate_sha256": "7f6615f77cc420dafb73eddd0b5d809df3a16969210e4d4f55600e46ea202497",
+  "graph_sha256": "99a3d0a186f9b570e22c1cdc816e9b2ca8a66ca9f7f60b892cbde6965bdd16c8",
+  "source_hashes": {
+    "experiments\\global_exclusion_continue_2026_11_01\\dreal\\native_smt.py": "a15bda3919d094d7fd2946f4f10fae371a686f7fb5053514304112165ec26cda",
+    "risley_lattice\\exact_native_accuracy.py": "2ae1759e065f9a25e4ff87a70b0d5a9949540228029c9d703f694d438164d190",
+    "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+    "risley_lattice\\fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+    "risley_lattice\\optical_margin_sharpening_2026_09_27.py": "d9d10709644ec87b8a4df9035f4b05f4d51de6ef7c32a08d2c5b121afde4f6c4",
+    "risley_lattice\\output_transmission_refinement_2026_09_27.py": "b3c5aaa217414fd8691f7b33a0e8061aa19968cbe1c173af1417e5ff29fc8886",
+    "risley_lattice\\output_transmission_margins_2026_09_27.py": "58bd0cbdd3db9d3155b2ec5681378a4ed36ccde3ec12b75301e28c50fd41337c"
+  },
+  "exporter_sha256": "8afca342326f2d08b42a9fd7a2c790d2a197aba29b434e69f8e103d09ccba8c2",
+  "indices": [
+    0,
+    1,
+    2,
+    10,
+    20,
+    35,
+    50,
+    75,
+    100,
+    125,
+    150,
+    199
+  ],
+  "native_unknowns": 18,
+  "nodes": 3199,
+  "constants": 20,
+  "all_original_physical_parameters_free": true,
+  "truth_read": false,
+  "exact_native_tolerance": "1/1000",
+  "pi_and_degree": "Outward interval constants; no additional decision variables; dependency is relaxed soundly",
+  "strict_physical_scope": "Closed necessary outer conditions only; survivors are not physical witnesses",
+  "global_recovery_proved": false,
+  "joint_cuts": true,
+  "joint_proof": {
+    "certificate_sha256": "21bb375cbc74be80a009aa2aafe139b034e0bbd727af87a0cbeca55883fbd8fe",
+    "source_hashes": {
+      "experiments/global_joint_exclusion_2026_11_01/algebra/joint_axis_bounds.py": "a59fb1d1ec42a276cfc1ef0b34695440dbc8df220c50d434cb6a38f238fda408",
+      "experiments/global_joint_exclusion_2026_11_01/algebra/check_joint.py": "6e1418b903d4dcbee8a7cd1c8a064ce07f6d305ecdb381fbe8fd6ed016d31d72",
+      "risley_lattice/exterior_relaxation.py": "bb1684a403d54f025643b5c87a9845f6b90a11eac113bc63ae1270c6da8394cc",
+      "risley_lattice/exact_native_accuracy.py": "2ae1759e065f9a25e4ff87a70b0d5a9949540228029c9d703f694d438164d190",
+      "risley_lattice/exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+      "paper/OPTICAL_MARGIN_SHARPENING_2026_09_27.md": "493e4de40a1dbbf0bbc363183020ecc547ced9f7a669f54f85ab7645aff6e1ff"
+    },
+    "exact_replay_passed": true,
+    "first_upper": "418713/500000",
+    "second_lower": "76699/12500000",
+    "bindings": [
+      {
+        "sample": 0,
+        "first_outgoing": [
+          "e74",
+          "e179"
+        ],
+        "second_normalized_roots": [
+          "e105",
+          "e210"
+        ],
+        "first_sum": "e2646",
+        "second_sum": "e2647"
+      },
+      {
+        "sample": 1,
+        "first_outgoing": [
+          "e299",
+          "e398"
+        ],
+        "second_normalized_roots": [
+          "e327",
+          "e426"
+        ],
+        "first_sum": "e2650",
+        "second_sum": "e2651"
+      },
+      {
+        "sample": 2,
+        "first_outgoing": [
+          "e515",
+          "e614"
+        ],
+        "second_normalized_roots": [
+          "e543",
+          "e642"
+        ],
+        "first_sum": "e2654",
+        "second_sum": "e2655"
+      },
+      {
+        "sample": 10,
+        "first_outgoing": [
+          "e731",
+          "e830"
+        ],
+        "second_normalized_roots": [
+          "e759",
+          "e858"
+        ],
+        "first_sum": "e2658",
+        "second_sum": "e2659"
+      },
+      {
+        "sample": 20,
+        "first_outgoing": [
+          "e947",
+          "e1046"
+        ],
+        "second_normalized_roots": [
+          "e975",
+          "e1074"
+        ],
+        "first_sum": "e2662",
+        "second_sum": "e2663"
+      },
+      {
+        "sample": 35,
+        "first_outgoing": [
+          "e1163",
+          "e1262"
+        ],
+        "second_normalized_roots": [
+          "e1191",
+          "e1290"
+        ],
+        "first_sum": "e2666",
+        "second_sum": "e2667"
+      },
+      {
+        "sample": 50,
+        "first_outgoing": [
+          "e1379",
+          "e1478"
+        ],
+        "second_normalized_roots": [
+          "e1407",
+          "e1506"
+        ],
+        "first_sum": "e2670",
+        "second_sum": "e2671"
+      },
+      {
+        "sample": 75,
+        "first_outgoing": [
+          "e1595",
+          "e1694"
+        ],
+        "second_normalized_roots": [
+          "e1623",
+          "e1722"
+        ],
+        "first_sum": "e2674",
+        "second_sum": "e2675"
+      },
+      {
+        "sample": 100,
+        "first_outgoing": [
+          "e1811",
+          "e1910"
+        ],
+        "second_normalized_roots": [
+          "e1839",
+          "e1938"
+        ],
+        "first_sum": "e2678",
+        "second_sum": "e2679"
+      },
+      {
+        "sample": 125,
+        "first_outgoing": [
+          "e2027",
+          "e2126"
+        ],
+        "second_normalized_roots": [
+          "e2055",
+          "e2154"
+        ],
+        "first_sum": "e2682",
+        "second_sum": "e2683"
+      },
+      {
+        "sample": 150,
+        "first_outgoing": [
+          "e2243",
+          "e2342"
+        ],
+        "second_normalized_roots": [
+          "e2271",
+          "e2370"
+        ],
+        "first_sum": "e2686",
+        "second_sum": "e2687"
+      },
+      {
+        "sample": 199,
+        "first_outgoing": [
+          "e2459",
+          "e2558"
+        ],
+        "second_normalized_roots": [
+          "e2487",
+          "e2586"
+        ],
+        "first_sum": "e2690",
+        "second_sum": "e2691"
+      }
+    ]
+  },
+  "normal_gap": true,
+  "normal_gap_proof": {
+    "certificate_sha256": "3d2ef61afee622fc1922903e514aad7f27351d98a4cb1adcb2956c1e462416a1",
+    "source_hashes": {
+      "experiments\\global_joint_exclusion_2026_11_01\\algebra\\scaling_and_branch_controls.py": "6e3617593923e30723beb88b7761a512f9a7d1731f72e2114dd14038f664ee3f"
+    },
+    "normalized_identity": "(D/norm-E)^2+2*E*(D/norm-E)=ng^2-1",
+    "lower": "D/norm-E>=ng-1",
+    "bindings": [
+      {
+        "sample": 0,
+        "axis": 0,
+        "prism": 0,
+        "D_scaled": "e81",
+        "E_normalized": "e70",
+        "norm": "e7",
+        "w_normalized": "e2693",
+        "invariant": "e2698",
+        "lower_inequality": "e2699"
+      },
+      {
+        "sample": 0,
+        "axis": 0,
+        "prism": 1,
+        "D_scaled": "e116",
+        "E_normalized": "e105",
+        "norm": "e13",
+        "w_normalized": "e2701",
+        "invariant": "e2706",
+        "lower_inequality": "e2707"
+      },
+      {
+        "sample": 0,
+        "axis": 0,
+        "prism": 2,
+        "D_scaled": "e151",
+        "E_normalized": "e140",
+        "norm": "e19",
+        "w_normalized": "e2709",
+        "invariant": "e2714",
+        "lower_inequality": "e2715"
+      },
+      {
+        "sample": 0,
+        "axis": 1,
+        "prism": 0,
+        "D_scaled": "e186",
+        "E_normalized": "e175",
+        "norm": "e7",
+        "w_normalized": "e2717",
+        "invariant": "e2721",
+        "lower_inequality": "e2722"
+      },
+      {
+        "sample": 0,
+        "axis": 1,
+        "prism": 1,
+        "D_scaled": "e221",
+        "E_normalized": "e210",
+        "norm": "e13",
+        "w_normalized": "e2724",
+        "invariant": "e2728",
+        "lower_inequality": "e2729"
+      },
+      {
+        "sample": 0,
+        "axis": 1,
+        "prism": 2,
+        "D_scaled": "e256",
+        "E_normalized": "e245",
+        "norm": "e19",
+        "w_normalized": "e2731",
+        "invariant": "e2735",
+        "lower_inequality": "e2736"
+      },
+      {
+        "sample": 1,
+        "axis": 0,
+        "prism": 0,
+        "D_scaled": "e306",
+        "E_normalized": "e295",
+        "norm": "e7",
+        "w_normalized": "e2738",
+        "invariant": "e2742",
+        "lower_inequality": "e2743"
+      },
+      {
+        "sample": 1,
+        "axis": 0,
+        "prism": 1,
+        "D_scaled": "e338",
+        "E_normalized": "e327",
+        "norm": "e13",
+        "w_normalized": "e2745",
+        "invariant": "e2749",
+        "lower_inequality": "e2750"
+      },
+      {
+        "sample": 1,
+        "axis": 0,
+        "prism": 2,
+        "D_scaled": "e373",
+        "E_normalized": "e362",
+        "norm": "e19",
+        "w_normalized": "e2752",
+        "invariant": "e2756",
+        "lower_inequality": "e2757"
+      },
+      {
+        "sample": 1,
+        "axis": 1,
+        "prism": 0,
+        "D_scaled": "e405",
+        "E_normalized": "e394",
+        "norm": "e7",
+        "w_normalized": "e2759",
+        "invariant": "e2763",
+        "lower_inequality": "e2764"
+      },
+      {
+        "sample": 1,
+        "axis": 1,
+        "prism": 1,
+        "D_scaled": "e437",
+        "E_normalized": "e426",
+        "norm": "e13",
+        "w_normalized": "e2766",
+        "invariant": "e2770",
+        "lower_inequality": "e2771"
+      },
+      {
+        "sample": 1,
+        "axis": 1,
+        "prism": 2,
+        "D_scaled": "e472",
+        "E_normalized": "e461",
+        "norm": "e19",
+        "w_normalized": "e2773",
+        "invariant": "e2777",
+        "lower_inequality": "e2778"
+      },
+      {
+        "sample": 2,
+        "axis": 0,
+        "prism": 0,
+        "D_scaled": "e522",
+        "E_normalized": "e511",
+        "norm": "e7",
+        "w_normalized": "e2780",
+        "invariant": "e2784",
+        "lower_inequality": "e2785"
+      },
+      {
+        "sample": 2,
+        "axis": 0,
+        "prism": 1,
+        "D_scaled": "e554",
+        "E_normalized": "e543",
+        "norm": "e13",
+        "w_normalized": "e2787",
+        "invariant": "e2791",
+        "lower_inequality": "e2792"
+      },
+      {
+        "sample": 2,
+        "axis": 0,
+        "prism": 2,
+        "D_scaled": "e589",
+        "E_normalized": "e578",
+        "norm": "e19",
+        "w_normalized": "e2794",
+        "invariant": "e2798",
+        "lower_inequality": "e2799"
+      },
+      {
+        "sample": 2,
+        "axis": 1,
+        "prism": 0,
+        "D_scaled": "e621",
+        "E_normalized": "e610",
+        "norm": "e7",
+        "w_normalized": "e2801",
+        "invariant": "e2805",
+        "lower_inequality": "e2806"
+      },
+      {
+        "sample": 2,
+        "axis": 1,
+        "prism": 1,
+        "D_scaled": "e653",
+        "E_normalized": "e642",
+        "norm": "e13",
+        "w_normalized": "e2808",
+        "invariant": "e2812",
+        "lower_inequality": "e2813"
+      },
+      {
+        "sample": 2,
+        "axis": 1,
+        "prism": 2,
+        "D_scaled": "e688",
+        "E_normalized": "e677",
+        "norm": "e19",
+        "w_normalized": "e2815",
+        "invariant": "e2819",
+        "lower_inequality": "e2820"
+      },
+      {
+        "sample": 10,
+        "axis": 0,
+        "prism": 0,
+        "D_scaled": "e738",
+        "E_normalized": "e727",
+        "norm": "e7",
+        "w_normalized": "e2822",
+        "invariant": "e2826",
+        "lower_inequality": "e2827"
+      },
+      {
+        "sample": 10,
+        "axis": 0,
+        "prism": 1,
+        "D_scaled": "e770",
+        "E_normalized": "e759",
+        "norm": "e13",
+        "w_normalized": "e2829",
+        "invariant": "e2833",
+        "lower_inequality": "e2834"
+      },
+      {
+        "sample": 10,
+        "axis": 0,
+        "prism": 2,
+        "D_scaled": "e805",
+        "E_normalized": "e794",
+        "norm": "e19",
+        "w_normalized": "e2836",
+        "invariant": "e2840",
+        "lower_inequality": "e2841"
+      },
+      {
+        "sample": 10,
+        "axis": 1,
+        "prism": 0,
+        "D_scaled": "e837",
+        "E_normalized": "e826",
+        "norm": "e7",
+        "w_normalized": "e2843",
+        "invariant": "e2847",
+        "lower_inequality": "e2848"
+      },
+      {
+        "sample": 10,
+        "axis": 1,
+        "prism": 1,
+        "D_scaled": "e869",
+        "E_normalized": "e858",
+        "norm": "e13",
+        "w_normalized": "e2850",
+        "invariant": "e2854",
+        "lower_inequality": "e2855"
+      },
+      {
+        "sample": 10,
+        "axis": 1,
+        "prism": 2,
+        "D_scaled": "e904",
+        "E_normalized": "e893",
+        "norm": "e19",
+        "w_normalized": "e2857",
+        "invariant": "e2861",
+        "lower_inequality": "e2862"
+      },
+      {
+        "sample": 20,
+        "axis": 0,
+        "prism": 0,
+        "D_scaled": "e954",
+        "E_normalized": "e943",
+        "norm": "e7",
+        "w_normalized": "e2864",
+        "invariant": "e2868",
+        "lower_inequality": "e2869"
+      },
+      {
+        "sample": 20,
+        "axis": 0,
+        "prism": 1,
+        "D_scaled": "e986",
+        "E_normalized": "e975",
+        "norm": "e13",
+        "w_normalized": "e2871",
+        "invariant": "e2875",
+        "lower_inequality": "e2876"
+      },
+      {
+        "sample": 20,
+        "axis": 0,
+        "prism": 2,
+        "D_scaled": "e1021",
+        "E_normalized": "e1010",
+        "norm": "e19",
+        "w_normalized": "e2878",
+        "invariant": "e2882",
+        "lower_inequality": "e2883"
+      },
+      {
+        "sample": 20,
+        "axis": 1,
+        "prism": 0,
+        "D_scaled": "e1053",
+        "E_normalized": "e1042",
+        "norm": "e7",
+        "w_normalized": "e2885",
+        "invariant": "e2889",
+        "lower_inequality": "e2890"
+      },
+      {
+        "sample": 20,
+        "axis": 1,
+        "prism": 1,
+        "D_scaled": "e1085",
+        "E_normalized": "e1074",
+        "norm": "e13",
+        "w_normalized": "e2892",
+        "invariant": "e2896",
+        "lower_inequality": "e2897"
+      },
+      {
+        "sample": 20,
+        "axis": 1,
+        "prism": 2,
+        "D_scaled": "e1120",
+        "E_normalized": "e1109",
+        "norm": "e19",
+        "w_normalized": "e2899",
+        "invariant": "e2903",
+        "lower_inequality": "e2904"
+      },
+      {
+        "sample": 35,
+        "axis": 0,
+        "prism": 0,
+        "D_scaled": "e1170",
+        "E_normalized": "e1159",
+        "norm": "e7",
+        "w_normalized": "e2906",
+        "invariant": "e2910",
+        "lower_inequality": "e2911"
+      },
+      {
+        "sample": 35,
+        "axis": 0,
+        "prism": 1,
+        "D_scaled": "e1202",
+        "E_normalized": "e1191",
+        "norm": "e13",
+        "w_normalized": "e2913",
+        "invariant": "e2917",
+        "lower_inequality": "e2918"
+      },
+      {
+        "sample": 35,
+        "axis": 0,
+        "prism": 2,
+        "D_scaled": "e1237",
+        "E_normalized": "e1226",
+        "norm": "e19",
+        "w_normalized": "e2920",
+        "invariant": "e2924",
+        "lower_inequality": "e2925"
+      },
+      {
+        "sample": 35,
+        "axis": 1,
+        "prism": 0,
+        "D_scaled": "e1269",
+        "E_normalized": "e1258",
+        "norm": "e7",
+        "w_normalized": "e2927",
+        "invariant": "e2931",
+        "lower_inequality": "e2932"
+      },
+      {
+        "sample": 35,
+        "axis": 1,
+        "prism": 1,
+        "D_scaled": "e1301",
+        "E_normalized": "e1290",
+        "norm": "e13",
+        "w_normalized": "e2934",
+        "invariant": "e2938",
+        "lower_inequality": "e2939"
+      },
+      {
+        "sample": 35,
+        "axis": 1,
+        "prism": 2,
+        "D_scaled": "e1336",
+        "E_normalized": "e1325",
+        "norm": "e19",
+        "w_normalized": "e2941",
+        "invariant": "e2945",
+        "lower_inequality": "e2946"
+      },
+      {
+        "sample": 50,
+        "axis": 0,
+        "prism": 0,
+        "D_scaled": "e1386",
+        "E_normalized": "e1375",
+        "norm": "e7",
+        "w_normalized": "e2948",
+        "invariant": "e2952",
+        "lower_inequality": "e2953"
+      },
+      {
+        "sample": 50,
+        "axis": 0,
+        "prism": 1,
+        "D_scaled": "e1418",
+        "E_normalized": "e1407",
+        "norm": "e13",
+        "w_normalized": "e2955",
+        "invariant": "e2959",
+        "lower_inequality": "e2960"
+      },
+      {
+        "sample": 50,
+        "axis": 0,
+        "prism": 2,
+        "D_scaled": "e1453",
+        "E_normalized": "e1442",
+        "norm": "e19",
+        "w_normalized": "e2962",
+        "invariant": "e2966",
+        "lower_inequality": "e2967"
+      },
+      {
+        "sample": 50,
+        "axis": 1,
+        "prism": 0,
+        "D_scaled": "e1485",
+        "E_normalized": "e1474",
+        "norm": "e7",
+        "w_normalized": "e2969",
+        "invariant": "e2973",
+        "lower_inequality": "e2974"
+      },
+      {
+        "sample": 50,
+        "axis": 1,
+        "prism": 1,
+        "D_scaled": "e1517",
+        "E_normalized": "e1506",
+        "norm": "e13",
+        "w_normalized": "e2976",
+        "invariant": "e2980",
+        "lower_inequality": "e2981"
+      },
+      {
+        "sample": 50,
+        "axis": 1,
+        "prism": 2,
+        "D_scaled": "e1552",
+        "E_normalized": "e1541",
+        "norm": "e19",
+        "w_normalized": "e2983",
+        "invariant": "e2987",
+        "lower_inequality": "e2988"
+      },
+      {
+        "sample": 75,
+        "axis": 0,
+        "prism": 0,
+        "D_scaled": "e1602",
+        "E_normalized": "e1591",
+        "norm": "e7",
+        "w_normalized": "e2990",
+        "invariant": "e2994",
+        "lower_inequality": "e2995"
+      },
+      {
+        "sample": 75,
+        "axis": 0,
+        "prism": 1,
+        "D_scaled": "e1634",
+        "E_normalized": "e1623",
+        "norm": "e13",
+        "w_normalized": "e2997",
+        "invariant": "e3001",
+        "lower_inequality": "e3002"
+      },
+      {
+        "sample": 75,
+        "axis": 0,
+        "prism": 2,
+        "D_scaled": "e1669",
+        "E_normalized": "e1658",
+        "norm": "e19",
+        "w_normalized": "e3004",
+        "invariant": "e3008",
+        "lower_inequality": "e3009"
+      },
+      {
+        "sample": 75,
+        "axis": 1,
+        "prism": 0,
+        "D_scaled": "e1701",
+        "E_normalized": "e1690",
+        "norm": "e7",
+        "w_normalized": "e3011",
+        "invariant": "e3015",
+        "lower_inequality": "e3016"
+      },
+      {
+        "sample": 75,
+        "axis": 1,
+        "prism": 1,
+        "D_scaled": "e1733",
+        "E_normalized": "e1722",
+        "norm": "e13",
+        "w_normalized": "e3018",
+        "invariant": "e3022",
+        "lower_inequality": "e3023"
+      },
+      {
+        "sample": 75,
+        "axis": 1,
+        "prism": 2,
+        "D_scaled": "e1768",
+        "E_normalized": "e1757",
+        "norm": "e19",
+        "w_normalized": "e3025",
+        "invariant": "e3029",
+        "lower_inequality": "e3030"
+      },
+      {
+        "sample": 100,
+        "axis": 0,
+        "prism": 0,
+        "D_scaled": "e1818",
+        "E_normalized": "e1807",
+        "norm": "e7",
+        "w_normalized": "e3032",
+        "invariant": "e3036",
+        "lower_inequality": "e3037"
+      },
+      {
+        "sample": 100,
+        "axis": 0,
+        "prism": 1,
+        "D_scaled": "e1850",
+        "E_normalized": "e1839",
+        "norm": "e13",
+        "w_normalized": "e3039",
+        "invariant": "e3043",
+        "lower_inequality": "e3044"
+      },
+      {
+        "sample": 100,
+        "axis": 0,
+        "prism": 2,
+        "D_scaled": "e1885",
+        "E_normalized": "e1874",
+        "norm": "e19",
+        "w_normalized": "e3046",
+        "invariant": "e3050",
+        "lower_inequality": "e3051"
+      },
+      {
+        "sample": 100,
+        "axis": 1,
+        "prism": 0,
+        "D_scaled": "e1917",
+        "E_normalized": "e1906",
+        "norm": "e7",
+        "w_normalized": "e3053",
+        "invariant": "e3057",
+        "lower_inequality": "e3058"
+      },
+      {
+        "sample": 100,
+        "axis": 1,
+        "prism": 1,
+        "D_scaled": "e1949",
+        "E_normalized": "e1938",
+        "norm": "e13",
+        "w_normalized": "e3060",
+        "invariant": "e3064",
+        "lower_inequality": "e3065"
+      },
+      {
+        "sample": 100,
+        "axis": 1,
+        "prism": 2,
+        "D_scaled": "e1984",
+        "E_normalized": "e1973",
+        "norm": "e19",
+        "w_normalized": "e3067",
+        "invariant": "e3071",
+        "lower_inequality": "e3072"
+      },
+      {
+        "sample": 125,
+        "axis": 0,
+        "prism": 0,
+        "D_scaled": "e2034",
+        "E_normalized": "e2023",
+        "norm": "e7",
+        "w_normalized": "e3074",
+        "invariant": "e3078",
+        "lower_inequality": "e3079"
+      },
+      {
+        "sample": 125,
+        "axis": 0,
+        "prism": 1,
+        "D_scaled": "e2066",
+        "E_normalized": "e2055",
+        "norm": "e13",
+        "w_normalized": "e3081",
+        "invariant": "e3085",
+        "lower_inequality": "e3086"
+      },
+      {
+        "sample": 125,
+        "axis": 0,
+        "prism": 2,
+        "D_scaled": "e2101",
+        "E_normalized": "e2090",
+        "norm": "e19",
+        "w_normalized": "e3088",
+        "invariant": "e3092",
+        "lower_inequality": "e3093"
+      },
+      {
+        "sample": 125,
+        "axis": 1,
+        "prism": 0,
+        "D_scaled": "e2133",
+        "E_normalized": "e2122",
+        "norm": "e7",
+        "w_normalized": "e3095",
+        "invariant": "e3099",
+        "lower_inequality": "e3100"
+      },
+      {
+        "sample": 125,
+        "axis": 1,
+        "prism": 1,
+        "D_scaled": "e2165",
+        "E_normalized": "e2154",
+        "norm": "e13",
+        "w_normalized": "e3102",
+        "invariant": "e3106",
+        "lower_inequality": "e3107"
+      },
+      {
+        "sample": 125,
+        "axis": 1,
+        "prism": 2,
+        "D_scaled": "e2200",
+        "E_normalized": "e2189",
+        "norm": "e19",
+        "w_normalized": "e3109",
+        "invariant": "e3113",
+        "lower_inequality": "e3114"
+      },
+      {
+        "sample": 150,
+        "axis": 0,
+        "prism": 0,
+        "D_scaled": "e2250",
+        "E_normalized": "e2239",
+        "norm": "e7",
+        "w_normalized": "e3116",
+        "invariant": "e3120",
+        "lower_inequality": "e3121"
+      },
+      {
+        "sample": 150,
+        "axis": 0,
+        "prism": 1,
+        "D_scaled": "e2282",
+        "E_normalized": "e2271",
+        "norm": "e13",
+        "w_normalized": "e3123",
+        "invariant": "e3127",
+        "lower_inequality": "e3128"
+      },
+      {
+        "sample": 150,
+        "axis": 0,
+        "prism": 2,
+        "D_scaled": "e2317",
+        "E_normalized": "e2306",
+        "norm": "e19",
+        "w_normalized": "e3130",
+        "invariant": "e3134",
+        "lower_inequality": "e3135"
+      },
+      {
+        "sample": 150,
+        "axis": 1,
+        "prism": 0,
+        "D_scaled": "e2349",
+        "E_normalized": "e2338",
+        "norm": "e7",
+        "w_normalized": "e3137",
+        "invariant": "e3141",
+        "lower_inequality": "e3142"
+      },
+      {
+        "sample": 150,
+        "axis": 1,
+        "prism": 1,
+        "D_scaled": "e2381",
+        "E_normalized": "e2370",
+        "norm": "e13",
+        "w_normalized": "e3144",
+        "invariant": "e3148",
+        "lower_inequality": "e3149"
+      },
+      {
+        "sample": 150,
+        "axis": 1,
+        "prism": 2,
+        "D_scaled": "e2416",
+        "E_normalized": "e2405",
+        "norm": "e19",
+        "w_normalized": "e3151",
+        "invariant": "e3155",
+        "lower_inequality": "e3156"
+      },
+      {
+        "sample": 199,
+        "axis": 0,
+        "prism": 0,
+        "D_scaled": "e2466",
+        "E_normalized": "e2455",
+        "norm": "e7",
+        "w_normalized": "e3158",
+        "invariant": "e3162",
+        "lower_inequality": "e3163"
+      },
+      {
+        "sample": 199,
+        "axis": 0,
+        "prism": 1,
+        "D_scaled": "e2498",
+        "E_normalized": "e2487",
+        "norm": "e13",
+        "w_normalized": "e3165",
+        "invariant": "e3169",
+        "lower_inequality": "e3170"
+      },
+      {
+        "sample": 199,
+        "axis": 0,
+        "prism": 2,
+        "D_scaled": "e2533",
+        "E_normalized": "e2522",
+        "norm": "e19",
+        "w_normalized": "e3172",
+        "invariant": "e3176",
+        "lower_inequality": "e3177"
+      },
+      {
+        "sample": 199,
+        "axis": 1,
+        "prism": 0,
+        "D_scaled": "e2565",
+        "E_normalized": "e2554",
+        "norm": "e7",
+        "w_normalized": "e3179",
+        "invariant": "e3183",
+        "lower_inequality": "e3184"
+      },
+      {
+        "sample": 199,
+        "axis": 1,
+        "prism": 1,
+        "D_scaled": "e2597",
+        "E_normalized": "e2586",
+        "norm": "e13",
+        "w_normalized": "e3186",
+        "invariant": "e3190",
+        "lower_inequality": "e3191"
+      },
+      {
+        "sample": 199,
+        "axis": 1,
+        "prism": 2,
+        "D_scaled": "e2632",
+        "E_normalized": "e2621",
+        "norm": "e19",
+        "w_normalized": "e3193",
+        "invariant": "e3197",
+        "lower_inequality": "e3198"
+      }
+    ]
+  }
+}

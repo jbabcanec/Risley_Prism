@@ -1,0 +1,52 @@
+{
+  "accepted_status": "unknown",
+  "kind": "ambiguity",
+  "separator": "outer",
+  "source_record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "query_sha256": "92f404c74b1b671b641aa6512a6c77ceac4d3594c1ff2c896ca528d71065b2f4",
+  "backend": {
+    "status": "unknown",
+    "reason": "external hard-wall limit",
+    "input_sha256": "92f404c74b1b671b641aa6512a6c77ceac4d3594c1ff2c896ca528d71065b2f4",
+    "source_hashes": {
+      "risley_lattice\\recoverability_backend.py": "c02acec85a5e4957cd0612e4d71d486c08df269f2d8037aadddee8619fb27fd7",
+      "risley_lattice\\exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+      "risley_lattice\\smt_polynomial_syntax.py": "f0d6e858cb95ec984b41f1d16c832f45debe148297e2fa2b244f7022b24b47fe"
+    },
+    "independent_unsat_proof": false,
+    "diagnostic": "",
+    "process_seconds": 300.39100000000326,
+    "hard_wall_seconds": 300,
+    "process_exit_code": 1,
+    "external_timeout": true,
+    "phase_events": [
+      {
+        "event": "phase",
+        "phase": "lifting",
+        "seconds": 0.0
+      },
+      {
+        "event": "phase",
+        "phase": "loading",
+        "seconds": 1.75
+      },
+      {
+        "event": "phase",
+        "phase": "parsing",
+        "seconds": 1.8589999999967404
+      },
+      {
+        "event": "phase",
+        "phase": "validation",
+        "seconds": 2.6869999999762513
+      },
+      {
+        "event": "phase",
+        "phase": "solving",
+        "seconds": 4.0310000000172295
+      }
+    ]
+  },
+  "interpretation": "No decision: this resource-limited result proves neither recoverability nor impossibility.",
+  "source_sha256": "219e31836e385d8e6f704219fecfc8f6352fa41d275350d86047e45bc02877ef"
+}

@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "review_type": "Independent mathematical and source review; no queries or backend calls",
+  "source_hashes": {
+    "risley_lattice/exact_native_accuracy.py": "2ae1759e065f9a25e4ff87a70b0d5a9949540228029c9d703f694d438164d190",
+    "risley_lattice/exact_smt_graph.py": "8dc49da4319524bca7f94097e69b4fc53e7ac9b65d9fe456c18ba6128b1b4930",
+    "risley_lattice/exact_recovery_queries.py": "f0fb1c16528c1d53c33f4f359a4e400297fe1f9484175d7bdc748527dd0efaa7"
+  },
+  "native_accuracy_checks": [
+    "Machin plus finite alternating series gives strict rational pi/trigonometric enclosures",
+    "Isolator lies in the monotone tangent chart; spacing greater than pi/q>3/q gives unique target root",
+    "Repeated-squaring complex auxiliary equations are uniquely determined and exact",
+    "Original chart caps are below1; hence1+x*z>0 and chart differences are belowpi/2",
+    "Native factors speed tau/20, wedge and beam tau/180, phase tau/360 are correct",
+    "Strict full-width tolerance endpoint cases are retained; only provably trivial prior-width comparisons are omitted"
+  ],
+  "optical_graph_checks": [
+    "Exact original prior cap roots isolated and shared",
+    "Rotors fixed uniquely by positive exact uniform-grid denominators",
+    "Positive roots and nonzero position denominators select the strict mathematical trace",
+    "Local transfer retains the essential squared-normal scale factor",
+    "Nested lets preserve dependency order and quantified variable binding"
+  ],
+  "quantifier_checks": [
+    "All18 competing physical variables and their trace auxiliaries are universally bound",
+    "Center variables remain existentially free and must satisfy the positive compatibility conjunct",
+    "Positive center compatibility fixes valid shared cap roots outside the competitor implication",
+    "Native tangent constants are constrained at top level",
+    "Nonempty compatibility is decided before accuracy UNSAT can mean impossibility",
+    "UNKNOWN or incomplete model extraction is not promoted to recovery or impossibility"
+  ],
+  "limits": [
+    "Solver SAT/UNSAT remains trusted backend output, not an independent proof certificate",
+    "No complete inverse decision has been run by this audit",
+    "accuracy_relation trusts supplied prior row metadata; current caller gets the validated exact original prior",
+    "Construction budgets can still stop coefficient isolation or downstream real solving"
+  ],
+  "backend_invocations": 0,
+  "optical_forward_evaluations": 0,
+  "inverse_optimizer_calls": 0,
+  "archive_records_read": 0
+}

@@ -1,0 +1,144 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "x:command_counts",
+      "passed": true
+    },
+    {
+      "check": "x:prefix_metadata",
+      "passed": true
+    },
+    {
+      "check": "x:all18_plus30_unique_auxiliaries",
+      "passed": true
+    },
+    {
+      "check": "x:four_caps_two_observations_allowance",
+      "passed": true
+    },
+    {
+      "check": "x:nested_let_body_has_exact_expected_free_variables",
+      "passed": true
+    },
+    {
+      "check": "x:no_backend_query_command_in_reusable_graph",
+      "passed": true
+    },
+    {
+      "check": "x:all18_root_branches_strictly_positive",
+      "passed": true
+    },
+    {
+      "check": "x:all18_root_equations",
+      "passed": true
+    },
+    {
+      "check": "x:six_local_position_equalities",
+      "passed": true
+    },
+    {
+      "check": "x:all_four_observation_bands",
+      "passed": true
+    },
+    {
+      "check": "z:command_counts",
+      "passed": true
+    },
+    {
+      "check": "z:prefix_metadata",
+      "passed": true
+    },
+    {
+      "check": "z:all18_plus30_unique_auxiliaries",
+      "passed": true
+    },
+    {
+      "check": "z:four_caps_two_observations_allowance",
+      "passed": true
+    },
+    {
+      "check": "z:nested_let_body_has_exact_expected_free_variables",
+      "passed": true
+    },
+    {
+      "check": "z:no_backend_query_command_in_reusable_graph",
+      "passed": true
+    },
+    {
+      "check": "z:all18_root_branches_strictly_positive",
+      "passed": true
+    },
+    {
+      "check": "z:all18_root_equations",
+      "passed": true
+    },
+    {
+      "check": "z:six_local_position_equalities",
+      "passed": true
+    },
+    {
+      "check": "z:all_four_observation_bands",
+      "passed": true
+    },
+    {
+      "check": "instances:disjoint_quantified_symbols",
+      "passed": true
+    },
+    {
+      "check": "instances:identical_shared_symbols",
+      "passed": true
+    },
+    {
+      "check": "prior:original_literal_glass_domain",
+      "passed": true
+    },
+    {
+      "check": "exact_rational_serialization",
+      "passed": true
+    },
+    {
+      "check": "reject_silent_float_allowance",
+      "passed": true
+    },
+    {
+      "check": "execution:no_solver_or_optical_package_import",
+      "passed": true
+    }
+  ],
+  "statistics": {
+    "physical_unknowns": 18,
+    "declared_real_symbols": 55,
+    "declaration_roles": {
+      "physical_unknown": 18,
+      "shared_algebraic_prior_constant": 4,
+      "free_observation_allowance": 1,
+      "sample_rotor_coordinate": 6,
+      "free_observation_coordinate": 2,
+      "positive_optical_root": 18,
+      "sample_local_position": 6
+    },
+    "named_polynomial_definitions": 457,
+    "assertions": 116,
+    "max_assertion_degree_after_define_fun_inlining": 20,
+    "max_optical_assertion_degree_after_inlining": 14,
+    "smtlib_bytes": 30303
+  },
+  "source_hashes": {
+    "risley_lattice/exact_smt_graph.py": "8dc49da4319524bca7f94097e69b4fc53e7ac9b65d9fe456c18ba6128b1b4930",
+    "risley_lattice/exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+    "risley_lattice/exact_optical_axis.py": "c8bdba1c90ba6b4f5e57b11484b4b10fc8af9240560c618e4e55fd8ca45cc2e5",
+    "paper/EXPLICIT_OPTICAL_RELATION.md": "9881d65ee6876dd2e3ab74b1fe51791d9637a45995169c8b76c3995a6df987f2",
+    "experiments/exact_smt_graph_check.py": "b102c7a81717f1f7338b3a8c2ce0be83a80f50a3280c37b86a6e2e2cc915e786"
+  },
+  "output_hashes": {
+    "sample_1.smt2": "ee0822a6c112b67375141d35076ab8b2fb516a5b116740d0a291f36e52b114e2",
+    "sample_1.graph.json": "5eb171681cb683c20650c829863b60fcfacbc9d3fb0f8b66052478bcb879d292"
+  },
+  "seconds": 0.125,
+  "backend_invocations": 0,
+  "optical_model_evaluations": 0,
+  "inverse_solver_calls": 0,
+  "archive_records_read": 0,
+  "scope": "Symbolic export, S-expression syntax/dependency and quantifier-body scope controls; no backend parser/typecheck, satisfiability result, or full optical equivalence proof."
+}

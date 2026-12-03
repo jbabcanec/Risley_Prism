@@ -1,0 +1,9 @@
+Risley.P3Native.recovery (y θ : Vec 18) (truth_in_hardware_box : θ ∈ Domain data.box)
+  (bounded_noise : ∀ (a : Fin 18), |y a - forward data.expressions θ a| ≤ 1 / 10000000) (i : Fin 18) :
+  |run data y 4 i - θ i| ≤ 1 / 1000
+'Risley.P3Native.recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+Risley.P3Native.recovery_from_200 (y : Fin 200 → Fin 2 → ℝ) (θ : Vec 18) (truth_in_hardware_box : θ ∈ Domain data.box)
+  (bounded_noise : ∀ (k : Fin 200) (a : Fin 2), |y k a - PrismChain.forwardAxis 3 (↑k) a θ| ≤ 1 / 10000000)
+  (i : Fin 18) : |run data (selectObservations y) 4 i - θ i| ≤ 1 / 1000
+'Risley.P3Native.recovery_from_200' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Risley.P3Native.native_hardware_box' depends on axioms: [propext, Classical.choice, Quot.sound]

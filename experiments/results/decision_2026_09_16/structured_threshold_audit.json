@@ -1,0 +1,66 @@
+{
+  "passed": true,
+  "seconds": 0.6570000000065193,
+  "verified_stats": {
+    "arithmetic_nodes": 119223,
+    "sign_nodes": 14945,
+    "polynomial_atoms": 9861,
+    "guards": 20,
+    "max_polynomial_degree_upper": 16896,
+    "all_polynomial_leaves_root_free": true
+  },
+  "input_hashes": {
+    "experiments/results/decision_2026_09_16/structured_threshold.polynomial.json.gz": "92601bfadbdfdb3c650ca671fa8dd6f8c05671372dfccf6a7c5fe3a8237c90fd",
+    "experiments/results/decision_2026_09_16/structured_threshold.json": "dfc558cd03c47056c301c59c5a11996305907db374c301607e948bbfecfb87dc",
+    "experiments/results/decision_2026_09_16/structured_threshold_check.json": "bd8b2e3a227ccfe1c563af117b555a4ec8ac5c4ad21b6c0a652378abcb0f0ad2",
+    "experiments/results/decision_2026_09_16/structured_threshold.supervisor.json": "45c18bfa10a1525aaaf520dbae6f8740626d0bcfee7c587df78d08e964f7eef2"
+  },
+  "source_hashes": {
+    "risley_lattice/exact_optical_predicate.py": "c0f9ced2d0af7706d983365f4de673ae2ef20d08ef864c0d873494dc36bc100c",
+    "risley_lattice/exact_optical_axis.py": "c8bdba1c90ba6b4f5e57b11484b4b10fc8af9240560c618e4e55fd8ca45cc2e5",
+    "risley_lattice/exact_sign_simplify.py": "ffe79450fb188a25473db727e9a6c97a8b5881859de871815507a5049e67c080",
+    "risley_lattice/exact_threshold_axis.py": "860a359855031e0e31fc7ffce1c9cf26e7891a16005131f49fecea5186d25e00",
+    "experiments/compile_structured_threshold.py": "18824682c5e9f2965ffe42251f44d67e7b4a61761a43ff69a5e17d3e0d3b982a",
+    "experiments/structured_threshold_check.py": "a867433a86ef26baebe71e14fe85db15c7f4174646c7cb8add850619c05801b9"
+  },
+  "additional_reviewed_polynomial_helper_hashes": {
+    "experiments/exact_optical_identity_check.py": "58314d9f65a67fca3b04d731bed0e602c5979bd041f72326fdb4d7d4dafcb0e1",
+    "risley_lattice/algebraic_graph.py": "900bbeff4c091fe035cb865296faa3db96ce4acbf8bd402cd18477255113550e"
+  },
+  "audit_source_hash": "4eb243a973bcae28fc017b158f8009d09bfd565da3f88d070166809326e0090d",
+  "source_formula_ast_checks": [
+    "K",
+    "u",
+    "vv",
+    "P",
+    "Y",
+    "Ztarget",
+    "norm",
+    "er",
+    "D",
+    "terms"
+  ],
+  "symbolic_derivation_review": {
+    "last_transfer": "C = E*P + A*D*u*L",
+    "rotation_identity": "P^2 + D^2*u^2*L^2 = r*(Y^2+Ztarget^2)",
+    "norm_identity": "(A*D*u*L)^2 - (r*H-A^2)*P^2 = r*N",
+    "positive_factors": "r>0 and D*L>0 on the original prior and sequential retained strict guards",
+    "zero_cases_preserved": true,
+    "arbitrary_sign_norm_division": false,
+    "last_root_domain_guard_retained": true
+  },
+  "retained_strict_physical_guards": [
+    "2:E_rad",
+    "3:E_rad"
+  ],
+  "accepted_literal_physical_guards": 17,
+  "threshold_guard_requires_caller_restriction": true,
+  "all_dependencies_topological_and_reachable": true,
+  "optical_builder_calls": 0,
+  "sign_compiler_calls": 0,
+  "exact_identity_reruns": 0,
+  "optical_forward_evaluations": 0,
+  "inverse_optimizer_calls": 0,
+  "archive_records_read": 0,
+  "scope": "Independent source/formula review and saved-DAG verification; not full compiler replay or a proof-assistant certificate."
+}

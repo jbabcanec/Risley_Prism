@@ -1,0 +1,349 @@
+{
+  "audit_passed": true,
+  "case": 162450,
+  "adaptive_followup": true,
+  "counted_recoveries": 1,
+  "frozen_pilot_recoveries": 2,
+  "frozen_pilot_cases": 3,
+  "original_pilot_failure_preserved": true,
+  "max_native_error": 3.968779083152185e-09,
+  "exact_native_error_vector": [
+    "0",
+    "0",
+    "715/36028797018963968",
+    "5041/281474976710656",
+    "105/4398046511104",
+    "28780059/288230376151711744",
+    "1323/1125899906842624",
+    "331/562949953421312",
+    "463363/1125899906842624",
+    "8923/4503599627370496",
+    "22467/4503599627370496",
+    "6903017/4503599627370496",
+    "139639/35184372088832",
+    "555445/562949953421312",
+    "20841/562949953421312",
+    "35011/1125899906842624",
+    "1629/1125899906842624",
+    "41093/4503599627370496"
+  ],
+  "exact_binary64_native_tolerance": "1152921504606847/1152921504606846976",
+  "native_prior_contains_estimate": true,
+  "full1600_physical_metadata_valid": true,
+  "winning_logged_stage": "order-(1, 2, 0)/all18",
+  "all5_nonidentity_permutations_logged": true,
+  "checks": [
+    {
+      "check": "frozen_pilot:preserved_two_of_three",
+      "passed": true
+    },
+    {
+      "check": "frozen_pilot:auditor_hash",
+      "passed": true
+    },
+    {
+      "check": "frozen_pilot:selection_manifest_unchanged",
+      "passed": true
+    },
+    {
+      "check": "frozen_pilot:summary_unchanged",
+      "passed": true
+    },
+    {
+      "check": "frozen_pilot:unchanged:162450.manifest.json",
+      "passed": true
+    },
+    {
+      "check": "frozen_pilot:unchanged:162450.solver.json",
+      "passed": true
+    },
+    {
+      "check": "frozen_pilot:unchanged:162450.result.json",
+      "passed": true
+    },
+    {
+      "check": "frozen_pilot:unchanged:162450.truth.json",
+      "passed": true
+    },
+    {
+      "check": "frozen_pilot:unchanged:162450.inputs.npz",
+      "passed": true
+    },
+    {
+      "check": "frozen_pilot:unchanged:316177.manifest.json",
+      "passed": true
+    },
+    {
+      "check": "frozen_pilot:unchanged:316177.solver.json",
+      "passed": true
+    },
+    {
+      "check": "frozen_pilot:unchanged:316177.result.json",
+      "passed": true
+    },
+    {
+      "check": "frozen_pilot:unchanged:316177.truth.json",
+      "passed": true
+    },
+    {
+      "check": "frozen_pilot:unchanged:316177.inputs.npz",
+      "passed": true
+    },
+    {
+      "check": "frozen_pilot:unchanged:428374.manifest.json",
+      "passed": true
+    },
+    {
+      "check": "frozen_pilot:unchanged:428374.solver.json",
+      "passed": true
+    },
+    {
+      "check": "frozen_pilot:unchanged:428374.result.json",
+      "passed": true
+    },
+    {
+      "check": "frozen_pilot:unchanged:428374.truth.json",
+      "passed": true
+    },
+    {
+      "check": "frozen_pilot:unchanged:428374.inputs.npz",
+      "passed": true
+    },
+    {
+      "check": "frozen_pilot:original_failure_remains_failure",
+      "passed": true
+    },
+    {
+      "check": "manifest:case_and_seed",
+      "passed": true
+    },
+    {
+      "check": "solver:case_and_seed",
+      "passed": true
+    },
+    {
+      "check": "result:case_and_seed",
+      "passed": true
+    },
+    {
+      "check": "followup:adaptive_scope",
+      "passed": true
+    },
+    {
+      "check": "followup:truth_assisted_diagnosis_observation_only_worker",
+      "passed": true
+    },
+    {
+      "check": "solver:all18_release_declared",
+      "passed": true
+    },
+    {
+      "check": "solver:no_accuracy_certificate_claim",
+      "passed": true
+    },
+    {
+      "check": "followup:previous_paths",
+      "passed": true
+    },
+    {
+      "check": "followup:previous_solver_hash",
+      "passed": true
+    },
+    {
+      "check": "followup:input_path",
+      "passed": true
+    },
+    {
+      "check": "followup:separate_truth_path",
+      "passed": true
+    },
+    {
+      "check": "inputs:file_hash",
+      "passed": true
+    },
+    {
+      "check": "truth:unchanged_file_hash",
+      "passed": true
+    },
+    {
+      "check": "result:manifest_path_and_hash",
+      "passed": true
+    },
+    {
+      "check": "result:solver_path_and_hash",
+      "passed": true
+    },
+    {
+      "check": "truth:case_and_seed",
+      "passed": true
+    },
+    {
+      "check": "truth:previous_independently_audited_truth_match",
+      "passed": true
+    },
+    {
+      "check": "truth:finite_native18",
+      "passed": true
+    },
+    {
+      "check": "inputs:exact_keys_no_truth",
+      "passed": true
+    },
+    {
+      "check": "x0:shape",
+      "passed": true
+    },
+    {
+      "check": "x0:finite_float64",
+      "passed": true
+    },
+    {
+      "check": "x0:byte_hash",
+      "passed": true
+    },
+    {
+      "check": "observations:shape",
+      "passed": true
+    },
+    {
+      "check": "observations:finite_float64",
+      "passed": true
+    },
+    {
+      "check": "observations:byte_hash",
+      "passed": true
+    },
+    {
+      "check": "observations:exact_frozen_pilot_reuse",
+      "passed": true
+    },
+    {
+      "check": "initial:previous_observation_selected_estimate_bytes",
+      "passed": true
+    },
+    {
+      "check": "protocol:original1600_at80",
+      "passed": true
+    },
+    {
+      "check": "protocol:native_tolerance",
+      "passed": true
+    },
+    {
+      "check": "manifest:source_hashes_present",
+      "passed": true
+    },
+    {
+      "check": "manifest:source_hash:experiments/physical_weak_order_repair.py",
+      "passed": true
+    },
+    {
+      "check": "solver:source_hashes_present",
+      "passed": true
+    },
+    {
+      "check": "solver:source_hash:experiments/physical_weak_order_repair.py",
+      "passed": true
+    },
+    {
+      "check": "solver:source_hash:risley_lattice/model.py",
+      "passed": true
+    },
+    {
+      "check": "solver:source_hash:reverse_problem_v2/core.py",
+      "passed": true
+    },
+    {
+      "check": "solver:source_hash:risley_lattice/separable.py",
+      "passed": true
+    },
+    {
+      "check": "solver:source_hash:risley_lattice/precision.py",
+      "passed": true
+    },
+    {
+      "check": "solver:source_hash:risley_lattice/solve.py",
+      "passed": true
+    },
+    {
+      "check": "solver:source_hash:risley_lattice/fmodel.py",
+      "passed": true
+    },
+    {
+      "check": "protocol:all5_nonidentity_lexical_permutations",
+      "passed": true
+    },
+    {
+      "check": "solver:exact5_permutations_logged_after_baseline",
+      "passed": true
+    },
+    {
+      "check": "solver:completed_without_timeout",
+      "passed": true
+    },
+    {
+      "check": "protocol:declared_hard_caps",
+      "passed": true
+    },
+    {
+      "check": "solver:logged_prefix_counts_within_budget",
+      "passed": true
+    },
+    {
+      "check": "baseline:previous_full_record_match",
+      "passed": true
+    },
+    {
+      "check": "selection:minimum_physically_valid_full_mse",
+      "passed": true
+    },
+    {
+      "check": "selection:winner_full_physical_metadata",
+      "passed": true
+    },
+    {
+      "check": "result:solver_estimate_match",
+      "passed": true
+    },
+    {
+      "check": "solution:finite_native18",
+      "passed": true
+    },
+    {
+      "check": "result:independent_all18_errors",
+      "passed": true
+    },
+    {
+      "check": "result:independent_max_error",
+      "passed": true
+    },
+    {
+      "check": "result:independent_recovery_flag",
+      "passed": true
+    },
+    {
+      "check": "negative_control:partial_record_rejected",
+      "passed": true
+    }
+  ],
+  "prior_saved_recoveries": 503,
+  "combined_saved_recoveries": 504,
+  "admissible_remaining": 15255,
+  "artifact_sha256": {
+    "162450.order-repair.manifest.json": "451b9757761025a283ef6f0bdca494dbce0191d7673de754f31bf24c423e7722",
+    "162450.order-repair.solver.json": "fb02500c041ae53f3e21e9bdc356e618e101dd9b8ce5a06463330494e84805e0",
+    "162450.order-repair.result.json": "3a7b97c1afd9f78a559c8d0aa47690b56142b8bf89aeb0009e2f90e20c09bfa9",
+    "162450.order-repair.inputs.npz": "aebee1522df914a8898a12309d383b3a3887ea68427f44e49e6e7b1c3bc96919",
+    "162450.truth.json": "69bebb4d6ac81f1b82a9fad525288be193f90e608821996a9e4c6c96a7cb305e",
+    "physical_weak_pilot.audit.json": "82d3a2e9715a447693816be9af5275022477a6681ec72c68ba79b059cc689ecb"
+  },
+  "script_sha256": "29e70bb3ec692c042eb20a1872d6a08ada25220cfd5f51663eb6c1a208b84aeb",
+  "seconds": 0.01600000000325963,
+  "forward_model_evaluations": 0,
+  "inverse_solver_runs": 0,
+  "physical_certificate_arithmetic_replayed": false,
+  "deterministic_accuracy_certified": false,
+  "development_diagnosis_used_truth": true,
+  "worker_received_truth": false,
+  "scope": "Adaptive numerical recovery from regenerated current-model observations; frozen pilot remains 2/3; no blind rate, noisy accuracy or global uniqueness guarantee"
+}

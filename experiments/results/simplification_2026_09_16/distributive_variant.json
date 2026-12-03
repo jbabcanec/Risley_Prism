@@ -1,0 +1,50 @@
+{
+  "complete": false,
+  "reason": "Arithmetic circuit node limit",
+  "stopped_at_guard": "threshold-comparison",
+  "seconds": 30.171999999991385,
+  "source_hashes": {
+    "risley_lattice/exact_optical_predicate.py": "c0f9ced2d0af7706d983365f4de673ae2ef20d08ef864c0d873494dc36bc100c",
+    "risley_lattice/exact_sign_simplify.py": "ffe79450fb188a25473db727e9a6c97a8b5881859de871815507a5049e67c080",
+    "risley_lattice/exact_distributive.py": "bfd16a507f128e7f70124ba910d356a32bee36ff8e8d98b797269376fcda4745",
+    "risley_lattice/exact_optical_axis.py": "c8bdba1c90ba6b4f5e57b11484b4b10fc8af9240560c618e4e55fd8ca45cc2e5",
+    "risley_lattice/exact_optical_prior_axis.py": "7026f84a0b76a38c951750725b5251e9eea96df455a4236b976ec3c2d217341a",
+    "experiments/compile_distributive_variant.py": "9be8c7692b7b8ea5556e37ff4a4d59b7e7b934798f9f12269e95343b61f5346a"
+  },
+  "all_source_hashes_unchanged": true,
+  "constructed_arithmetic_nodes": 500000,
+  "constructed_sign_nodes": 6672,
+  "square_expansion_max_terms": 4,
+  "square_expansion_stats": {
+    "expanded_squares": 1367,
+    "generated_diagonal_and_cross_terms": 8207,
+    "scalar_sum_distributions": 50784,
+    "large_squares_kept_factored": 3021
+  },
+  "completed_guards": [
+    "ng1",
+    "ng2",
+    "ng3",
+    "1:Q_rad",
+    "1:B_rad",
+    "1:E_rad",
+    "1:forward",
+    "1:intersection",
+    "2:Q_rad",
+    "2:B_rad",
+    "2:E_rad",
+    "2:forward",
+    "2:intersection",
+    "3:Q_rad",
+    "3:B_rad",
+    "3:E_rad",
+    "3:forward",
+    "3:intersection",
+    "output-denominator"
+  ],
+  "original_full18_prior_required": true,
+  "optical_forward_evaluations": 0,
+  "inverse_optimizer_calls": 0,
+  "archive_records_read": 0,
+  "observation_data_used": false
+}

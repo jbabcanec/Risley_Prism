@@ -179,4 +179,39 @@ for ci in (10, 17, 3, 26):
         row += f"  T={T:.0f}:{'OK' if e < 0.02 else f'{e:.2f}'}"
     print(row, flush=True)
 
+# A9: second-order interval AD (the certificate's Hessian enclosure):
+# midpoint parity with the first-order model, Hessian vs finite
+# differences, and containment of exact values/gradients/Hessians at
+# random interior points of a box. Coverage of the certificate rests on
+# this containment; a single violation would falsify A-arith or a bug.
+from risley_lattice import RG
+from risley_lattice.fmodel import forward_iv, forward_iv2
+tc9 = CASES[0]
+Fm1, Fr1, Jm1, Jr1, _ = forward_iv(tc9, np.zeros(N_PAR))
+Fm2, Fr2, Jm2, Jr2, Hm, Hr, _ = forward_iv2(tc9, np.zeros(N_PAR))
+parity = np.array_equal(Fm1, Fm2) and np.array_equal(Jm1, Jm2)
+fd_rel = 0.0
+for l in range(N_PAR):
+    h = 1e-6 * RG[l]
+    xp, xm = tc9.copy(), tc9.copy()
+    xp[l] += h; xm[l] -= h
+    _, _, Jp, _, _ = forward_iv(xp, np.zeros(N_PAR))
+    _, _, Jn, _, _ = forward_iv(xm, np.zeros(N_PAR))
+    fd = (Jp - Jn) / (2 * h)
+    sc = max(np.max(np.abs(Hm[:, :, l])), 1e-12)
+    fd_rel = max(fd_rel, np.max(np.abs(fd - Hm[:, :, l])) / sc)
+r9 = np.array([1e-6] * 3 + [1e-4] * 6 + [1e-3] * 5 + [1e-4] * 2 + [1e-3] * 2)
+Fb, Frb, Jb, Jrb, Hb, Hrb, _ = forward_iv2(tc9, r9 * RG)
+rng9 = np.random.default_rng(9)
+viol9 = 0
+for _ in range(40):
+    th = tc9 + RG * r9 * rng9.uniform(-1, 1, N_PAR)
+    Fp, _, Jp, _, Hp, _, _ = forward_iv2(th, np.zeros(N_PAR))
+    viol9 += int((np.abs(Fp - Fb) > Frb).any() or (np.abs(Jp - Jb) > Jrb).any()
+                 or (np.abs(Hp - Hb) > Hrb).any())
+print(f"A9 second-order interval AD:       midpoint parity {parity}, "
+      f"Hessian vs FD max rel {fd_rel:.1e}, containment violations "
+      f"{viol9}/40   {'PASS' if parity and fd_rel < 1e-5 and viol9 == 0 else 'FAIL'}",
+      flush=True)
+
 print(f"{'='*94}")

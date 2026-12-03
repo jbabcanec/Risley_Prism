@@ -1,0 +1,66 @@
+{
+  "scope": "symbolic/algebraic and polynomial controls only; no optical recovery",
+  "readout": {
+    "exact_identities": "PASS",
+    "floating_readout_max_error": 1.0125233984581428e-13,
+    "negative_controls": 3
+  },
+  "polynomial_grid": {
+    "scope": "exact polynomial-grid fixture, not optical observations",
+    "samples": 200,
+    "seconds": 10,
+    "coefficient_error": 1.6773041289219748e-14,
+    "matching_order_proposal_error": 1.8686350244934147e-09,
+    "proposals": 2,
+    "projection": [
+      {
+        "rank": 20,
+        "condition": 17.455315133828357,
+        "projection_residual_inf": 2.842170943040401e-14
+      },
+      {
+        "rank": 20,
+        "condition": 13.699831129146505,
+        "projection_residual_inf": 3.552713678800501e-14
+      }
+    ],
+    "collision_rank_negative_control": true
+  },
+  "spectral": {
+    "scope": "rational-circle cubic spectral dictionary plus frequency tangents",
+    "circle_steps": [
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        12,
+        -5,
+        13
+      ],
+      [
+        15,
+        8,
+        17
+      ]
+    ],
+    "prime": 1000000009,
+    "imaginary_unit_mod_prime": 430477711,
+    "ordinary_columns": 63,
+    "confluent_columns": 3,
+    "samples_used": 66,
+    "selected_minor_determinant_mod_prime": 905086314,
+    "exact_nonalias_and_rank": "PASS",
+    "orthogonal_witness": {
+      "speeds_hz": [
+        2.4,
+        0.7,
+        0.2
+      ],
+      "samples": 200,
+      "distinct_dft_bins": 63,
+      "gram": "200 times identity"
+    }
+  }
+}

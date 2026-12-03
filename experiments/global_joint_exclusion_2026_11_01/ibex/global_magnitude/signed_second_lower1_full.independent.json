@@ -1,0 +1,83 @@
+{
+  "schema": "independently_replayed_signed_shared_amplitude_scan.v5",
+  "status": "CERTIFIED_PARTIAL_GLOBAL_EXCLUSION",
+  "record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "scan_summary_sha256": "ec846d8a73b5f8cb068f5658b6847496b55a8a858b211b3793784b1c4d26d829",
+  "scan_input_hashes": {
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/phase_eighth_full.remaining.bin": "1a2219fcbdecd456f842d636be5f1ba4c53060d9caab9fd4c256ab770c0f8c64",
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/phase_eighth_full.json": "00faaf7e7d7e9092f807290c060b4e6eff4c2237352e030208b8dbb9329da1cb",
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/phase_eighth_full.independent.json": "66e20417e1428d7915a267d509f69eee07ea0089f26e6bb3334acfbaa0dc44d4",
+    "experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_tables_16000/sin16000_i64le.bin": "33596a4790f368291798fe1cd10ac118bcc10d76fe5fe046350bade37f4d7fa9",
+    "experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_tables/rows_i64le.bin": "9fe0c81bae2b15845de60de9861067344f32053b7ef297c93a6ef49ac9454107",
+    "experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_tables_16000/certificate.json": "22e67e2918659643783b96c6e33af4c61c6fd6ee3cab29566aba3c422a46c4d0",
+    "experiments/global_joint_exclusion_2026_11_01/algebra/directed_signed_magnitude_v5_proved/optical_certificate.json": "74b49bc6e78a2dc6b5442b06b1ac431aa451c7e1cde9c8c3873d307fba327455"
+  },
+  "scan_output_hashes": {
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/signed_second_lower1_full.trace.bin": "980adf7dd771be559bb39d6e1b0946cbcce14e625c12ea23e2ea05c62b1f9400",
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/signed_second_lower1_full.remaining.bin": "25f9a3f1626161965fed95a26fe621e0556c2e7e9c519078e63ac52ddeececd2",
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/signed_second_lower1_full.progress.jsonl": "d7ba9aa8c8ebb3268768f9a1d3bae0736ebe1c24d91ba66743e1c376da911261"
+  },
+  "predecessor_independent_certificate_sha256": "66e20417e1428d7915a267d509f69eee07ea0089f26e6bb3334acfbaa0dc44d4",
+  "optical_certificate_sha256": "74b49bc6e78a2dc6b5442b06b1ac431aa451c7e1cde9c8c3873d307fba327455",
+  "third_lower_certificate_sha256": "30e140c4be44def59482957586c1b81535af06603f257e6882df9ec70c299521",
+  "parent_upper_optical_receipt_sha256": "708f02bcb1f35b26410befa6efec9aa6261b21417b55b31c25622c788d45654b",
+  "signed_ancestor_receipt_sha256": "e1768d1560d8a51034ebdd38476766cfd211c4334443ff54bc476a0c0a1fcacb",
+  "terminal_complete_certificate_sha256": "3a6bd6c43834754f37b3811fc3d66117dd1ef59eff2536b19246c0744c2621c3",
+  "second_complete_certificate_sha256": "f9cd2270db83740b0a676e7b647265e26016cac3d83301097dfc3f0422bb3068",
+  "first_complete_arithmetic_receipt_sha256": "af2f2e3e277b51d3b8e26042eaced6f47b6797fc109968f6cbb24cc336dae3e8",
+  "new_signed_theorem_reintegrates_completed_partial_bounds_over_same_parent_domain": true,
+  "source_hashes": {
+    "experiments\\global_joint_exclusion_2026_11_01\\cover\\verify_signed_amplitude_v5.py": "504d81d3d122e73d27af80a346edd9679291130f5cd633bd637f17dca4665222",
+    "experiments\\global_joint_exclusion_2026_11_01\\cover\\verify_magnitude_phase_eighths.py": "e12d584a01b8b2697ab6594c2ca7b2f64911464967854c70cd4114e828bc98b0",
+    "experiments\\global_joint_exclusion_2026_11_01\\cover\\verify_magnitude_speed_depth2.py": "a5f26fce8247b97d444344caffdfba0dd080d7ffb8f8c330662df0353f34be45",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\directed_signed_output_magnitude_v5.py": "454f4ccf7b71e29acf7263bfbbe29ec8e76ca7a0a5bab9f8f3b44c1354cb7b3a",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\second_partial_lower_hybrid_certificate.py": "ac8e38f6685a59d4c8470ca7d0daac91caa38f8309b621f05e53e65aba4ce8f1",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\second_partial_lower_hybrid.py": "b453a863a1d9d7548f0aa71603779545eb6e0311dd94e615bdd131ed3518891f",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\directed_output_magnitude_v6.py": "a435d811ecc6133a245e2c4bcc4d85b66e6e3cf0324502fcaa7e2b19961fd198",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\completed_optical512_closure.py": "49dd03d703e57c1cb5a09d6ac112008ad0331ae39f6a794ffe3a211170a92494",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\second_partial_Q2_upper_certificate.py": "1165930a41fcb3d0caaa330d6c69dcc2a23f86b9baba4a30bcdee7df5c55e066",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\later_partial_upper_target_v2_certificate.py": "8fd36163ced1600d64f151dea1236a5a047d4c8109529ab8b15cc267863daac5",
+    "experiments\\global_joint_exclusion_2026_11_01\\ibex\\run_signed_amplitude_scan.py": "539fa23a03c2c82a5e58e535eb95ed3a11c7ee4357d8ba55617e7e9bb837571d",
+    "experiments\\global_joint_exclusion_2026_11_01\\ibex\\signed_amplitude_scan.cpp": "df7595bb5bc9b5cf415553c2053faaa1124d04e53691a8a6b7a5ccf728267078"
+  },
+  "counts": {
+    "input_phase_cells": 79734,
+    "removed_phase_cells": 17315,
+    "remaining_phase_cells": 62419,
+    "remaining_native_cells": 2568,
+    "bound_updates": 2682043
+  },
+  "partial_caps": [
+    512,
+    384,
+    256
+  ],
+  "partial_lowers": [
+    0,
+    1,
+    10
+  ],
+  "processed_steps": 68250,
+  "rows_per_pass": 22750,
+  "exact_integer_contractions_replayed": 2682043,
+  "strict_empty_labels_replayed": 17315,
+  "minimum_strict_integer_support_gap": 47073458880563,
+  "amplitude_scale": 1073741824,
+  "amplitudes_are_real_unknowns_with_outward_integer_endpoints": true,
+  "initial_amplitude_upper": 331804472,
+  "remaining_amplitude_bounds_are_necessary_outer_bounds": true,
+  "complete_removed_retained_parent_partition": true,
+  "total_original_labelled_phase_grid_cells": 89915392000000,
+  "combined_excluded_labelled_phase_grid_cells": 89915391937581,
+  "remaining_labelled_phase_grid_cells": 62419,
+  "remaining_native_grid_cells": 2568,
+  "original_prior_excluded_volume_fraction": "12845055991083/12845056000000",
+  "contracted_amplitude_volume_not_counted": true,
+  "full_original_native_prior_preserved_by_necessary_contractions": true,
+  "all18_unknown_native_parameters": true,
+  "physical_order_preserved": true,
+  "cpp_predicates_or_counts_trusted": false,
+  "remaining_cells_are_not_compatibility_witnesses": true,
+  "global_recovery_proved": false,
+  "seconds": 65.8192349000019
+}

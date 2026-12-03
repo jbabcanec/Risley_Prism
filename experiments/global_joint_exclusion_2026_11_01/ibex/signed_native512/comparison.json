@@ -1,0 +1,139 @@
+{
+  "status": "STRUCTURALLY_VALID_MATCHED_NATIVE_BATCH",
+  "selection_sha256": "c6552c15e33c4f050d7652861075fd5b29f17c069da7a3c7ec15e2a9576a76e2",
+  "source_sha256": "cb8c2de5f536159412bc2b3c0d076601bd389500f53bc34a8cf7d3d2ced5f8c9",
+  "batches": {
+    "sparse512": {
+      "requested": 512,
+      "processed": 512,
+      "excluded": 5,
+      "unresolved": 507,
+      "seconds": 14.875594471,
+      "retained_selected_volume_ratio": "42289698878749367930115902632776304373979367237950581195227576669268841923634711556000460970585159/71774678216941325444626964578465563274241050515985073232212401384007359955849380755221291991040000",
+      "retained_selected_volume_ratio_float": 0.5892008146790622,
+      "changed_native_coordinate_counts": {
+        "15": 202,
+        "14": 57,
+        "12": 53
+      },
+      "excluded_labels": [
+        {
+          "id": 464,
+          "native_key": 15594676919,
+          "phase": 327
+        },
+        {
+          "id": 387,
+          "native_key": 15845556932,
+          "phase": 293
+        },
+        {
+          "id": 308,
+          "native_key": 15594676919,
+          "phase": 326
+        },
+        {
+          "id": 306,
+          "native_key": 15594676918,
+          "phase": 327
+        },
+        {
+          "id": 300,
+          "native_key": 15594676926,
+          "phase": 325
+        }
+      ],
+      "graph_sha256": "8ccde58d166787971c5454a8a16b777ce279b8dd0833e898f3dce9b682626879",
+      "run_sha256": "650af0e9ec2f3c596608599017be8d39c1db1eee730386467af39087fd4527b0",
+      "log_sha256": "01dc5c8a183c884e870390fd42e2ada80317f9ab505a9197c1bbce0f4bf8b2d4"
+    },
+    "full200_64": {
+      "requested": 64,
+      "processed": 64,
+      "excluded": 10,
+      "unresolved": 54,
+      "seconds": 53.445098652,
+      "retained_selected_volume_ratio": "68638018866859673263314694481641740098618445208366649928418740497353523861882830309122283242141/164990045573798896071568497168317162778475699768131779144275890398012376953969786994546442240000",
+      "retained_selected_volume_ratio_float": 0.41601309114226753,
+      "changed_native_coordinate_counts": {
+        "12": 22,
+        "15": 37,
+        "14": 14,
+        "9": 1
+      },
+      "excluded_labels": [
+        {
+          "id": 63,
+          "native_key": 48015092931,
+          "phase": 155
+        },
+        {
+          "id": 59,
+          "native_key": 47884638847,
+          "phase": 236
+        },
+        {
+          "id": 48,
+          "native_key": 47889563323,
+          "phase": 412
+        },
+        {
+          "id": 34,
+          "native_key": 46703799850,
+          "phase": 423
+        },
+        {
+          "id": 51,
+          "native_key": 128838108627,
+          "phase": 252
+        },
+        {
+          "id": 42,
+          "native_key": 15772047889,
+          "phase": 142
+        },
+        {
+          "id": 22,
+          "native_key": 47884728431,
+          "phase": 228
+        },
+        {
+          "id": 17,
+          "native_key": 48015092963,
+          "phase": 91
+        },
+        {
+          "id": 8,
+          "native_key": 15772047893,
+          "phase": 143
+        },
+        {
+          "id": 6,
+          "native_key": 15772047893,
+          "phase": 158
+        }
+      ],
+      "graph_sha256": "db365b39a440df6864081849af24f5c379730be090b55e84282d6253d0462a8d",
+      "run_sha256": "6df2d129f29bc25c0845babc6d1d572a60e0aeac3cdc039be54e75ee78c6b855",
+      "log_sha256": "e39809b65d0e956d6f7635d296e2081dbdcea72b1e1c9fc81deacd06d48cdb46"
+    }
+  },
+  "matched_full_record_cells": 64,
+  "matched_sparse_retention": 0.612847224003703,
+  "matched_full_retention": 0.41601309114226753,
+  "additional_full_record_empty_ids": [
+    63,
+    59,
+    48,
+    34,
+    51,
+    42,
+    22,
+    17,
+    8,
+    6
+  ],
+  "all_unselected_and_unprocessed_labels_retained": true,
+  "new_contractor_exclusions_require_live_replay": true,
+  "global_recovery_proved": false
+}

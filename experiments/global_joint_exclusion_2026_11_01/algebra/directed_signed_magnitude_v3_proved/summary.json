@@ -1,0 +1,57 @@
+{
+  "status": "COMPLETE_SIGNED_TERMINAL_CAP_COMPOSITION",
+  "record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "optical_certificate_sha256": "5992d543ecb66c27770633445bcc5d77b9ca3841a3dd797e92d93d9e230642fe",
+  "gate_source_sha256": "812c057a20c1a53adf18157822caff8a727a29080e481d15b63dfe8fc5821240",
+  "runner_source_sha256": "23c073b780e271ecfcf6f553859f819bfca42fdcdaccc7b5fe13086e81ce3f70",
+  "ordered_partial_certificate_paths": [
+    "experiments\\global_joint_exclusion_2026_11_01\\ibex\\first_face_upper_v7\\certificate.json",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\second_partial_upper_512_v4_checkpoint_01.json",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\third_partial_upper_256_v5_checkpoint_01.json"
+  ],
+  "partial_certificate_sha256": {
+    "experiments\\global_joint_exclusion_2026_11_01\\ibex\\first_face_upper_v7\\certificate.json": "af2f2e3e277b51d3b8e26042eaced6f47b6797fc109968f6cbb24cc336dae3e8",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\second_partial_upper_512_v4_checkpoint_01.json": "d76428bd96404427401a59f8a3f47bcb4ee23e9a661f10461e087c6309ce8284",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\third_partial_upper_256_v5_checkpoint_01.json": "3a6bd6c43834754f37b3811fc3d66117dd1ef59eff2536b19246c0744c2621c3"
+  },
+  "terminal_complete_certificate_sha256": "3a6bd6c43834754f37b3811fc3d66117dd1ef59eff2536b19246c0744c2621c3",
+  "terminal_complete_controls_sha256": "5eb0dd5d52b3a111eac3f35f9aa13a2947eb18dc83e750bd805065c6b21073bb",
+  "new_terminal_fresh_complete_exact_replay_calls": 1,
+  "unchanged_first_leaf_arithmetic_repeated": false,
+  "partial_caps": [
+    "512",
+    "512",
+    "256"
+  ],
+  "controls_rejected": [
+    "changed_partial_caps",
+    "changed_global_recovery_proved",
+    "changed_terminal_complete_certificate_sha256",
+    "changed_partial_certificate_bindings",
+    "changed_partial_lowers",
+    "changed_level_path",
+    "warm_cache_changed_terminal_receipt",
+    "warm_cache_changed_terminal_controls",
+    "warm_cache_changed_ancestor_receipt",
+    "warm_cache_changed_terminal_kernel",
+    "different_record"
+  ],
+  "serialized_verify_passed": true,
+  "returned_mutation_isolated": true,
+  "cold_composition_seconds": 111.9433560000034,
+  "original_broad_priors_retained": true,
+  "unknown_native_parameters": 18,
+  "native_cells_excluded_here": 0,
+  "global_recovery_proved": false,
+  "total_seconds": 851.5665027000359,
+  "partial_lowers": [
+    "0",
+    "0",
+    "10"
+  ],
+  "stronger_upper_certificate_path": "experiments\\global_joint_exclusion_2026_11_01\\algebra\\directed_magnitude_v5_proved\\optical_certificate.json",
+  "stronger_upper_certificate_sha256": "75412a7b0dd5c83f51b0169b1423d767f9223968592baa58dad79b9ce73c64de",
+  "third_lower_certificate_path": "experiments\\global_joint_exclusion_2026_11_01\\algebra\\third_partial_lower10_v1.json",
+  "third_lower_certificate_sha256": "30e140c4be44def59482957586c1b81535af06603f257e6882df9ec70c299521",
+  "signed_ancestor_receipt_sha256": "e1768d1560d8a51034ebdd38476766cfd211c4334443ff54bc476a0c0a1fcacb"
+}

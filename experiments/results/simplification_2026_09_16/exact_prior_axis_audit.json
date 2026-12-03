@@ -1,0 +1,68 @@
+{
+  "passed": true,
+  "seconds": 0.5009167999960482,
+  "source_hashes": {
+    "risley_lattice/exact_optical_predicate.py": "c0f9ced2d0af7706d983365f4de673ae2ef20d08ef864c0d873494dc36bc100c",
+    "risley_lattice/exact_optical_prior_axis.py": "7026f84a0b76a38c951750725b5251e9eea96df455a4236b976ec3c2d217341a",
+    "risley_lattice/exact_optical_axis.py": "c8bdba1c90ba6b4f5e57b11484b4b10fc8af9240560c618e4e55fd8ca45cc2e5",
+    "experiments/compile_simplified_predicate.py": "f4cb81186903f26b17c8cac3459b1ac7b2f3fda886614828f1a0b1b284f1769e",
+    "risley_lattice/exact_sign_simplify.py": "ffe79450fb188a25473db727e9a6c97a8b5881859de871815507a5049e67c080"
+  },
+  "artifact_sha256": "00e6ac6c2ee6eaa4a4f64a3c2bcf28d39c11e3390a38cbede6a3deeeb577b53f",
+  "report_sha256": "737394f82846390429633116a795868a49688df872296b60c5e87a7853d8d97e",
+  "audit_source_sha256": "3fbca6fe91701817f842b25a57dcb98b97be840e36f2d7b7aff00f0b4206caeb",
+  "proof_note_sha256": "e2c3acd248ee03cd10e5638db039a4eb295c0ebe43728bb47fcd32defcaca8a9",
+  "structural_equivalence": {
+    "same_numerator": true,
+    "same_denominator": true,
+    "same_nine_root_radicands": true,
+    "original_comparison": "difference*denominator",
+    "new_comparison": "difference",
+    "equivalence_requires_original_prior_and_retained_exit_guards": true
+  },
+  "constant_true_guard_slots": [
+    "ng1",
+    "ng2",
+    "ng3",
+    "1:Q_rad",
+    "1:B_rad",
+    "1:E_rad",
+    "1:forward",
+    "1:intersection",
+    "2:Q_rad",
+    "2:B_rad",
+    "2:forward",
+    "2:intersection",
+    "3:Q_rad",
+    "3:B_rad",
+    "3:forward",
+    "3:intersection",
+    "output-denominator"
+  ],
+  "retained_strict_exit_guards": [
+    "2:E_rad",
+    "3:E_rad"
+  ],
+  "verified_stats": {
+    "arithmetic_nodes": 116309,
+    "sign_nodes": 15106,
+    "polynomial_atoms": 9901,
+    "guards": 20,
+    "max_polynomial_degree_upper": 17408,
+    "all_polynomial_leaves_root_free": true,
+    "structural_simplifications": {
+      "sum_common_factors": 63,
+      "root_free_products": 195,
+      "inferred_constant_signs": 10
+    }
+  },
+  "exact_rational_coefficients_checked": 233606,
+  "radial_metadata_identifies_exact_rotor_norm_polynomials": true,
+  "scope": "Structural expression equality plus saved-DAG audit; prior implications are the accompanying mathematical proof",
+  "radical_recurrence_constructions": 2,
+  "sign_compiler_invocations": 0,
+  "optical_forward_evaluations": 0,
+  "inverse_optimizer_calls": 0,
+  "archive_records_read": 0,
+  "polynomial_point_evaluations": 0
+}

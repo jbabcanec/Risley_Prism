@@ -1,0 +1,168 @@
+{
+  "passed": true,
+  "seconds": 0.0,
+  "graph_construction_excluded_from_seconds": true,
+  "exact_energy_lower": [
+    3736489,
+    62500000000
+  ],
+  "quadratic_cut": {
+    "label": "excursion:necessary_wedge_energy",
+    "relation": "ge",
+    "polynomial": [
+      {
+        "monomial": [],
+        "numerator": -3736489,
+        "denominator": 62500000000
+      },
+      {
+        "monomial": [
+          3,
+          3
+        ],
+        "numerator": 1,
+        "denominator": 1
+      },
+      {
+        "monomial": [
+          4,
+          4
+        ],
+        "numerator": 1,
+        "denominator": 1
+      },
+      {
+        "monomial": [
+          5,
+          5
+        ],
+        "numerator": 1,
+        "denominator": 1
+      }
+    ]
+  },
+  "branches": [
+    {
+      "label": "excursion:prism_1:sign_-1",
+      "relation": "gt",
+      "polynomial": [
+        {
+          "monomial": [],
+          "numerator": -1933,
+          "denominator": 250000
+        },
+        {
+          "monomial": [
+            3
+          ],
+          "numerator": -1,
+          "denominator": 1
+        }
+      ]
+    },
+    {
+      "label": "excursion:prism_1:sign_1",
+      "relation": "gt",
+      "polynomial": [
+        {
+          "monomial": [],
+          "numerator": -1933,
+          "denominator": 250000
+        },
+        {
+          "monomial": [
+            3
+          ],
+          "numerator": 1,
+          "denominator": 1
+        }
+      ]
+    },
+    {
+      "label": "excursion:prism_2:sign_-1",
+      "relation": "gt",
+      "polynomial": [
+        {
+          "monomial": [],
+          "numerator": -1933,
+          "denominator": 250000
+        },
+        {
+          "monomial": [
+            4
+          ],
+          "numerator": -1,
+          "denominator": 1
+        }
+      ]
+    },
+    {
+      "label": "excursion:prism_2:sign_1",
+      "relation": "gt",
+      "polynomial": [
+        {
+          "monomial": [],
+          "numerator": -1933,
+          "denominator": 250000
+        },
+        {
+          "monomial": [
+            4
+          ],
+          "numerator": 1,
+          "denominator": 1
+        }
+      ]
+    },
+    {
+      "label": "excursion:prism_3:sign_-1",
+      "relation": "gt",
+      "polynomial": [
+        {
+          "monomial": [],
+          "numerator": -1933,
+          "denominator": 250000
+        },
+        {
+          "monomial": [
+            5
+          ],
+          "numerator": -1,
+          "denominator": 1
+        }
+      ]
+    },
+    {
+      "label": "excursion:prism_3:sign_1",
+      "relation": "gt",
+      "polynomial": [
+        {
+          "monomial": [],
+          "numerator": -1933,
+          "denominator": 250000
+        },
+        {
+          "monomial": [
+            5
+          ],
+          "numerator": 1,
+          "denominator": 1
+        }
+      ]
+    }
+  ],
+  "branches_form_union_not_conjunction": true,
+  "controls": [
+    "six signed branch witnesses",
+    "zero-range no-exclusion",
+    "exact quadratic coefficients"
+  ],
+  "optical_evaluations": 0,
+  "solver_calls": 0,
+  "source_hashes": {
+    "risley_lattice/excursion_cuts.py": "c5f059eefe8aef1aef490e4b9557e2f1812e2bbb96f83006713955a8cab3872e",
+    "risley_lattice/scan_excursion.py": "1c5612bb562c6eca8e49c6a744bb3274627564f81d9a9dcefdf37bab23592eea",
+    "risley_lattice/reduced_transfer_graph.py": "7f49f2405f753d6d844625aceced39d50f50af57ff120e13424a8d2e61822d22"
+  },
+  "scope": "Algebraic cut compilation; proof of exclusion is the separately audited excursion theorem. No global cover or inverse recovery."
+}

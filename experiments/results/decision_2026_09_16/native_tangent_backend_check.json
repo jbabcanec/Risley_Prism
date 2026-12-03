@@ -1,0 +1,503 @@
+{
+  "passed": true,
+  "seconds": 1.2969999999913853,
+  "source_hashes": {
+    "risley_lattice/exact_native_accuracy.py": "2ae1759e065f9a25e4ff87a70b0d5a9949540228029c9d703f694d438164d190",
+    "risley_lattice/exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+    "experiments/native_tangent_backend_check.py": "88999b1cefbea879e5223b455d798067790fa6d44529fcfa34630b1ae4c0346a"
+  },
+  "all_source_hashes_unchanged": true,
+  "cases": [
+    {
+      "name": "quarter_exact_constant_model",
+      "expected": "sat",
+      "result": {
+        "logic": "QF_NRA",
+        "input_sha256": "da329e39566914189c9b1d80486d85e7a3d817744c6ee06eeefa30432e4d2cb7",
+        "independent_unsat_proof": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "archive_records_read": 0,
+        "z3_version": "Z3 5.1.0.0",
+        "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+        "status": "sat",
+        "procedure": "qfnra-nlsat",
+        "validation": {
+          "validated_ast_nodes": 42,
+          "quantifier_count": 0
+        },
+        "exact_arithmetic": true,
+        "zero_accuracy": 0,
+        "randomized_witnesses": false,
+        "timeout_ms": 1500,
+        "z3_memory_limit_mb": 256,
+        "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+        "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+        "seconds": 0.07800000000861473,
+        "model": {
+          "t_quarter": {
+            "kind": "rational",
+            "numerator": 1,
+            "denominator": 1,
+            "smt2": "1.0"
+          }
+        },
+        "model_exact_smt2": "(define-fun t_quarter_mul1_im () Real\n  2.0)\n(define-fun t_quarter_mul2_re () Real\n  (- 4.0))\n(define-fun t_quarter_mul1_re () Real\n  0.0)\n(define-fun t_quarter_mul3_im () Real\n  0.0)\n(define-fun t_quarter_mul2_im () Real\n  0.0)\n(define-fun t_quarter_mul3_re () Real\n  (- 4.0))\n(define-fun t_quarter () Real\n  1.0)",
+        "model_completion_used": true,
+        "process_seconds": 0.15599999998812564,
+        "hard_wall_seconds": 3
+      },
+      "expected_status_matched": true,
+      "input_smt2": "(set-logic QF_NRA)\n(declare-const t_quarter Real)\n(declare-const t_quarter_mul1_re Real)\n(declare-const t_quarter_mul1_im Real)\n(declare-const t_quarter_mul2_re Real)\n(declare-const t_quarter_mul2_im Real)\n(declare-const t_quarter_mul3_re Real)\n(declare-const t_quarter_mul3_im Real)\n(assert (= t_quarter_mul1_re (- (* 1 1) (* t_quarter t_quarter))))\n(assert (= t_quarter_mul1_im (+ (* 1 t_quarter) (* t_quarter 1))))\n(assert (= t_quarter_mul2_re (- (* t_quarter_mul1_re t_quarter_mul1_re) (* t_quarter_mul1_im t_quarter_mul1_im))))\n(assert (= t_quarter_mul2_im (+ (* t_quarter_mul1_re t_quarter_mul1_im) (* t_quarter_mul1_im t_quarter_mul1_re))))\n(assert (= t_quarter_mul3_re (- (* 1 t_quarter_mul2_re) (* 0 t_quarter_mul2_im))))\n(assert (= t_quarter_mul3_im (+ (* 1 t_quarter_mul2_im) (* 0 t_quarter_mul2_re))))\n(assert (> t_quarter (/ 17246411542195434589633654954383643819126833436678767090484981539322254135093008100424631262596337129968490005733522735051307812365913601073004851374414416356527155348845228873837021239799401318650853007830315271596192389920625000 17246427340457901165236164378817020709083681992227152153084314122471676479264516016063688993136192969579499631595075025332131544699238761417887631352280129078882172085983416670716851204575184074694559425772291673992041596589602521)))\n(assert (< t_quarter (/ 8948312153237293767899731821524988602150441830330421860494832448316141478438586737851689260164100240496436275648422989173837759959116885422936577987424929118081094374698186672402736984762196057074558981316609750667045687893584 8948266870456970842860206807592762671286029286303133930548170396209808668682877173396358477845956745630797771252503627988215117528260191370207722844876564894886643089829415371147628701974944478791143881895981729030609130859375)))\n(assert (= t_quarter_mul3_im 0))\n",
+      "input_sha256": "da329e39566914189c9b1d80486d85e7a3d817744c6ee06eeefa30432e4d2cb7"
+    },
+    {
+      "name": "quarter_negated_defining_fact",
+      "expected": "unsat",
+      "result": {
+        "logic": "QF_NRA",
+        "input_sha256": "98ce87b5a9914504a831b8bde7a736a66158b1f6e09c7d360ca193f1e6579033",
+        "independent_unsat_proof": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "archive_records_read": 0,
+        "z3_version": "Z3 5.1.0.0",
+        "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+        "status": "unsat",
+        "procedure": "qfnra-nlsat",
+        "validation": {
+          "validated_ast_nodes": 44,
+          "quantifier_count": 0
+        },
+        "exact_arithmetic": true,
+        "zero_accuracy": 0,
+        "randomized_witnesses": false,
+        "timeout_ms": 1500,
+        "z3_memory_limit_mb": 256,
+        "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+        "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+        "seconds": 0.07800000000861473,
+        "process_seconds": 0.15700000000651926,
+        "hard_wall_seconds": 3
+      },
+      "expected_status_matched": true,
+      "input_smt2": "(set-logic QF_NRA)\n(declare-const t_quarter Real)\n(declare-const t_quarter_mul1_re Real)\n(declare-const t_quarter_mul1_im Real)\n(declare-const t_quarter_mul2_re Real)\n(declare-const t_quarter_mul2_im Real)\n(declare-const t_quarter_mul3_re Real)\n(declare-const t_quarter_mul3_im Real)\n(assert (= t_quarter_mul1_re (- (* 1 1) (* t_quarter t_quarter))))\n(assert (= t_quarter_mul1_im (+ (* 1 t_quarter) (* t_quarter 1))))\n(assert (= t_quarter_mul2_re (- (* t_quarter_mul1_re t_quarter_mul1_re) (* t_quarter_mul1_im t_quarter_mul1_im))))\n(assert (= t_quarter_mul2_im (+ (* t_quarter_mul1_re t_quarter_mul1_im) (* t_quarter_mul1_im t_quarter_mul1_re))))\n(assert (= t_quarter_mul3_re (- (* 1 t_quarter_mul2_re) (* 0 t_quarter_mul2_im))))\n(assert (= t_quarter_mul3_im (+ (* 1 t_quarter_mul2_im) (* 0 t_quarter_mul2_re))))\n(assert (> t_quarter (/ 17246411542195434589633654954383643819126833436678767090484981539322254135093008100424631262596337129968490005733522735051307812365913601073004851374414416356527155348845228873837021239799401318650853007830315271596192389920625000 17246427340457901165236164378817020709083681992227152153084314122471676479264516016063688993136192969579499631595075025332131544699238761417887631352280129078882172085983416670716851204575184074694559425772291673992041596589602521)))\n(assert (< t_quarter (/ 8948312153237293767899731821524988602150441830330421860494832448316141478438586737851689260164100240496436275648422989173837759959116885422936577987424929118081094374698186672402736984762196057074558981316609750667045687893584 8948266870456970842860206807592762671286029286303133930548170396209808668682877173396358477845956745630797771252503627988215117528260191370207722844876564894886643089829415371147628701974944478791143881895981729030609130859375)))\n(assert (= t_quarter_mul3_im 0))\n(assert (not (= t_quarter 1)))\n",
+      "input_sha256": "98ce87b5a9914504a831b8bde7a736a66158b1f6e09c7d360ca193f1e6579033"
+    },
+    {
+      "name": "quarter_strict_at_exact_boundary",
+      "expected": "unsat",
+      "result": {
+        "logic": "QF_NRA",
+        "input_sha256": "3f70f642d948d7650ceb42fbfa09c7c39ae4bb52bee62f8530473d613ae73233",
+        "independent_unsat_proof": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "archive_records_read": 0,
+        "z3_version": "Z3 5.1.0.0",
+        "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+        "status": "unsat",
+        "procedure": "qfnra-nlsat",
+        "validation": {
+          "validated_ast_nodes": 43,
+          "quantifier_count": 0
+        },
+        "exact_arithmetic": true,
+        "zero_accuracy": 0,
+        "randomized_witnesses": false,
+        "timeout_ms": 1500,
+        "z3_memory_limit_mb": 256,
+        "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+        "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+        "seconds": 0.07800000000861473,
+        "process_seconds": 0.15599999998812564,
+        "hard_wall_seconds": 3
+      },
+      "expected_status_matched": true,
+      "input_smt2": "(set-logic QF_NRA)\n(declare-const t_quarter Real)\n(declare-const t_quarter_mul1_re Real)\n(declare-const t_quarter_mul1_im Real)\n(declare-const t_quarter_mul2_re Real)\n(declare-const t_quarter_mul2_im Real)\n(declare-const t_quarter_mul3_re Real)\n(declare-const t_quarter_mul3_im Real)\n(assert (= t_quarter_mul1_re (- (* 1 1) (* t_quarter t_quarter))))\n(assert (= t_quarter_mul1_im (+ (* 1 t_quarter) (* t_quarter 1))))\n(assert (= t_quarter_mul2_re (- (* t_quarter_mul1_re t_quarter_mul1_re) (* t_quarter_mul1_im t_quarter_mul1_im))))\n(assert (= t_quarter_mul2_im (+ (* t_quarter_mul1_re t_quarter_mul1_im) (* t_quarter_mul1_im t_quarter_mul1_re))))\n(assert (= t_quarter_mul3_re (- (* 1 t_quarter_mul2_re) (* 0 t_quarter_mul2_im))))\n(assert (= t_quarter_mul3_im (+ (* 1 t_quarter_mul2_im) (* 0 t_quarter_mul2_re))))\n(assert (> t_quarter (/ 17246411542195434589633654954383643819126833436678767090484981539322254135093008100424631262596337129968490005733522735051307812365913601073004851374414416356527155348845228873837021239799401318650853007830315271596192389920625000 17246427340457901165236164378817020709083681992227152153084314122471676479264516016063688993136192969579499631595075025332131544699238761417887631352280129078882172085983416670716851204575184074694559425772291673992041596589602521)))\n(assert (< t_quarter (/ 8948312153237293767899731821524988602150441830330421860494832448316141478438586737851689260164100240496436275648422989173837759959116885422936577987424929118081094374698186672402736984762196057074558981316609750667045687893584 8948266870456970842860206807592762671286029286303133930548170396209808668682877173396358477845956745630797771252503627988215117528260191370207722844876564894886643089829415371147628701974944478791143881895981729030609130859375)))\n(assert (= t_quarter_mul3_im 0))\n(assert (< 1 (* t_quarter t_quarter)))\n",
+      "input_sha256": "3f70f642d948d7650ceb42fbfa09c7c39ae4bb52bee62f8530473d613ae73233"
+    },
+    {
+      "name": "quarter_closed_at_exact_boundary",
+      "expected": "sat",
+      "result": {
+        "logic": "QF_NRA",
+        "input_sha256": "268547a43f8ab7fad65d8bce8f5deb705a682f561c853dec636a012dd92076a5",
+        "independent_unsat_proof": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "archive_records_read": 0,
+        "z3_version": "Z3 5.1.0.0",
+        "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+        "status": "sat",
+        "procedure": "qfnra-nlsat",
+        "validation": {
+          "validated_ast_nodes": 43,
+          "quantifier_count": 0
+        },
+        "exact_arithmetic": true,
+        "zero_accuracy": 0,
+        "randomized_witnesses": false,
+        "timeout_ms": 1500,
+        "z3_memory_limit_mb": 256,
+        "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+        "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+        "seconds": 0.07800000000861473,
+        "model": {
+          "t_quarter": {
+            "kind": "rational",
+            "numerator": 1,
+            "denominator": 1,
+            "smt2": "1.0"
+          }
+        },
+        "model_exact_smt2": "(define-fun t_quarter_mul1_im () Real\n  2.0)\n(define-fun t_quarter_mul2_re () Real\n  (- 4.0))\n(define-fun t_quarter_mul1_re () Real\n  0.0)\n(define-fun t_quarter_mul3_im () Real\n  0.0)\n(define-fun t_quarter_mul2_im () Real\n  0.0)\n(define-fun t_quarter_mul3_re () Real\n  (- 4.0))\n(define-fun t_quarter () Real\n  1.0)",
+        "model_completion_used": true,
+        "process_seconds": 0.15600000001722947,
+        "hard_wall_seconds": 3
+      },
+      "expected_status_matched": true,
+      "input_smt2": "(set-logic QF_NRA)\n(declare-const t_quarter Real)\n(declare-const t_quarter_mul1_re Real)\n(declare-const t_quarter_mul1_im Real)\n(declare-const t_quarter_mul2_re Real)\n(declare-const t_quarter_mul2_im Real)\n(declare-const t_quarter_mul3_re Real)\n(declare-const t_quarter_mul3_im Real)\n(assert (= t_quarter_mul1_re (- (* 1 1) (* t_quarter t_quarter))))\n(assert (= t_quarter_mul1_im (+ (* 1 t_quarter) (* t_quarter 1))))\n(assert (= t_quarter_mul2_re (- (* t_quarter_mul1_re t_quarter_mul1_re) (* t_quarter_mul1_im t_quarter_mul1_im))))\n(assert (= t_quarter_mul2_im (+ (* t_quarter_mul1_re t_quarter_mul1_im) (* t_quarter_mul1_im t_quarter_mul1_re))))\n(assert (= t_quarter_mul3_re (- (* 1 t_quarter_mul2_re) (* 0 t_quarter_mul2_im))))\n(assert (= t_quarter_mul3_im (+ (* 1 t_quarter_mul2_im) (* 0 t_quarter_mul2_re))))\n(assert (> t_quarter (/ 17246411542195434589633654954383643819126833436678767090484981539322254135093008100424631262596337129968490005733522735051307812365913601073004851374414416356527155348845228873837021239799401318650853007830315271596192389920625000 17246427340457901165236164378817020709083681992227152153084314122471676479264516016063688993136192969579499631595075025332131544699238761417887631352280129078882172085983416670716851204575184074694559425772291673992041596589602521)))\n(assert (< t_quarter (/ 8948312153237293767899731821524988602150441830330421860494832448316141478438586737851689260164100240496436275648422989173837759959116885422936577987424929118081094374698186672402736984762196057074558981316609750667045687893584 8948266870456970842860206807592762671286029286303133930548170396209808668682877173396358477845956745630797771252503627988215117528260191370207722844876564894886643089829415371147628701974944478791143881895981729030609130859375)))\n(assert (= t_quarter_mul3_im 0))\n(assert (<= 1 (* t_quarter t_quarter)))\n",
+      "input_sha256": "268547a43f8ab7fad65d8bce8f5deb705a682f561c853dec636a012dd92076a5"
+    },
+    {
+      "name": "sixth_exact_constant_model",
+      "expected": "sat",
+      "result": {
+        "logic": "QF_NRA",
+        "input_sha256": "15fdf97b1e5de8fd453406e295e7959917b03d25ef2c1bb4b819be3293249d9f",
+        "independent_unsat_proof": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "archive_records_read": 0,
+        "z3_version": "Z3 5.1.0.0",
+        "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+        "status": "sat",
+        "procedure": "qfnra-nlsat",
+        "validation": {
+          "validated_ast_nodes": 52,
+          "quantifier_count": 0
+        },
+        "exact_arithmetic": true,
+        "zero_accuracy": 0,
+        "randomized_witnesses": false,
+        "timeout_ms": 1500,
+        "z3_memory_limit_mb": 256,
+        "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+        "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+        "seconds": 0.0779999999795109,
+        "model": {
+          "t_sixth": {
+            "kind": "real_algebraic",
+            "polynomial_coefficients_low_to_high": [
+              [
+                -1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            "z3_root_index": 2,
+            "smt2": "(root-obj (+ (* 3 (^ x 2)) (- 1)) 2)"
+          }
+        },
+        "model_exact_smt2": "(define-fun t_sixth_mul2_im () Real\n  (root-obj (+ (* 3 (^ x 2)) (- 4)) 2))\n(define-fun t_sixth_mul4_im () Real\n  0.0)\n(define-fun t_sixth_mul3_im () Real\n  (root-obj (+ (* 27 (^ x 2)) (- 64)) 2))\n(define-fun t_sixth_mul1_re () Real\n  (/ 2.0 3.0))\n(define-fun t_sixth_mul1_im () Real\n  (root-obj (+ (* 3 (^ x 2)) (- 4)) 2))\n(define-fun t_sixth () Real\n  (root-obj (+ (* 3 (^ x 2)) (- 1)) 2))\n(define-fun t_sixth_mul3_re () Real\n  (- (/ 8.0 9.0)))\n(define-fun t_sixth_mul4_re () Real\n  (- (/ 64.0 27.0)))\n(define-fun t_sixth_mul2_re () Real\n  (/ 2.0 3.0))",
+        "model_completion_used": true,
+        "process_seconds": 0.17199999999138527,
+        "hard_wall_seconds": 3
+      },
+      "expected_status_matched": true,
+      "input_smt2": "(set-logic QF_NRA)\n(declare-const t_sixth Real)\n(declare-const t_sixth_mul1_re Real)\n(declare-const t_sixth_mul1_im Real)\n(declare-const t_sixth_mul2_re Real)\n(declare-const t_sixth_mul2_im Real)\n(declare-const t_sixth_mul3_re Real)\n(declare-const t_sixth_mul3_im Real)\n(declare-const t_sixth_mul4_re Real)\n(declare-const t_sixth_mul4_im Real)\n(assert (= t_sixth_mul1_re (- (* 1 1) (* t_sixth t_sixth))))\n(assert (= t_sixth_mul1_im (+ (* 1 t_sixth) (* t_sixth 1))))\n(assert (= t_sixth_mul2_re (- (* 1 t_sixth_mul1_re) (* 0 t_sixth_mul1_im))))\n(assert (= t_sixth_mul2_im (+ (* 1 t_sixth_mul1_im) (* 0 t_sixth_mul1_re))))\n(assert (= t_sixth_mul3_re (- (* t_sixth_mul1_re t_sixth_mul1_re) (* t_sixth_mul1_im t_sixth_mul1_im))))\n(assert (= t_sixth_mul3_im (+ (* t_sixth_mul1_re t_sixth_mul1_im) (* t_sixth_mul1_im t_sixth_mul1_re))))\n(assert (= t_sixth_mul4_re (- (* t_sixth_mul2_re t_sixth_mul3_re) (* t_sixth_mul2_im t_sixth_mul3_im))))\n(assert (= t_sixth_mul4_im (+ (* t_sixth_mul2_re t_sixth_mul3_im) (* t_sixth_mul2_im t_sixth_mul3_re))))\n(assert (> t_sixth (/ 625092063679896324519847864185527253801286013622775335488270022372865894922472538605625726588049292571841171139979827009268243472639014496254443403028182132147394983652466014823186286612368095470354185331085184398415324301109531250 1082691599148134004403823576305353585935871363929655468415158524434385208383678200003183161310117589626225292555964310781552470654296470171463823710606767599902637209053466148299039367261252417573299774845990625623252384676333501917)))\n(assert (< t_sixth (/ 124542454241539397905642768942288481057066493996583014274973384429007585232580320268198522894812273414967414428653231288175939734701842518546407805916098259735433048098746336799509699776961135349307399417127296281546239306264015008 215713821251345477686234796912888050127516229255175846132098001366337123195026015485247697197521718416379724023010573078469392388592038897441864561259652885467988352547852978134732890436426850052952675848838105328381061553955078125)))\n(assert (= t_sixth_mul4_im 0))\n",
+      "input_sha256": "15fdf97b1e5de8fd453406e295e7959917b03d25ef2c1bb4b819be3293249d9f"
+    },
+    {
+      "name": "sixth_negated_defining_fact",
+      "expected": "unsat",
+      "result": {
+        "logic": "QF_NRA",
+        "input_sha256": "f8330358af72f80cb6ed62308926cc21d3e1800ca553b4807510a1f2371e84b9",
+        "independent_unsat_proof": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "archive_records_read": 0,
+        "z3_version": "Z3 5.1.0.0",
+        "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+        "status": "unsat",
+        "procedure": "qfnra-nlsat",
+        "validation": {
+          "validated_ast_nodes": 58,
+          "quantifier_count": 0
+        },
+        "exact_arithmetic": true,
+        "zero_accuracy": 0,
+        "randomized_witnesses": false,
+        "timeout_ms": 1500,
+        "z3_memory_limit_mb": 256,
+        "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+        "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+        "seconds": 0.07800000000861473,
+        "process_seconds": 0.17199999999138527,
+        "hard_wall_seconds": 3
+      },
+      "expected_status_matched": true,
+      "input_smt2": "(set-logic QF_NRA)\n(declare-const t_sixth Real)\n(declare-const t_sixth_mul1_re Real)\n(declare-const t_sixth_mul1_im Real)\n(declare-const t_sixth_mul2_re Real)\n(declare-const t_sixth_mul2_im Real)\n(declare-const t_sixth_mul3_re Real)\n(declare-const t_sixth_mul3_im Real)\n(declare-const t_sixth_mul4_re Real)\n(declare-const t_sixth_mul4_im Real)\n(assert (= t_sixth_mul1_re (- (* 1 1) (* t_sixth t_sixth))))\n(assert (= t_sixth_mul1_im (+ (* 1 t_sixth) (* t_sixth 1))))\n(assert (= t_sixth_mul2_re (- (* 1 t_sixth_mul1_re) (* 0 t_sixth_mul1_im))))\n(assert (= t_sixth_mul2_im (+ (* 1 t_sixth_mul1_im) (* 0 t_sixth_mul1_re))))\n(assert (= t_sixth_mul3_re (- (* t_sixth_mul1_re t_sixth_mul1_re) (* t_sixth_mul1_im t_sixth_mul1_im))))\n(assert (= t_sixth_mul3_im (+ (* t_sixth_mul1_re t_sixth_mul1_im) (* t_sixth_mul1_im t_sixth_mul1_re))))\n(assert (= t_sixth_mul4_re (- (* t_sixth_mul2_re t_sixth_mul3_re) (* t_sixth_mul2_im t_sixth_mul3_im))))\n(assert (= t_sixth_mul4_im (+ (* t_sixth_mul2_re t_sixth_mul3_im) (* t_sixth_mul2_im t_sixth_mul3_re))))\n(assert (> t_sixth (/ 625092063679896324519847864185527253801286013622775335488270022372865894922472538605625726588049292571841171139979827009268243472639014496254443403028182132147394983652466014823186286612368095470354185331085184398415324301109531250 1082691599148134004403823576305353585935871363929655468415158524434385208383678200003183161310117589626225292555964310781552470654296470171463823710606767599902637209053466148299039367261252417573299774845990625623252384676333501917)))\n(assert (< t_sixth (/ 124542454241539397905642768942288481057066493996583014274973384429007585232580320268198522894812273414967414428653231288175939734701842518546407805916098259735433048098746336799509699776961135349307399417127296281546239306264015008 215713821251345477686234796912888050127516229255175846132098001366337123195026015485247697197521718416379724023010573078469392388592038897441864561259652885467988352547852978134732890436426850052952675848838105328381061553955078125)))\n(assert (= t_sixth_mul4_im 0))\n(assert (not (and (> t_sixth 0) (= (* 3 t_sixth t_sixth) 1))))\n",
+      "input_sha256": "f8330358af72f80cb6ed62308926cc21d3e1800ca553b4807510a1f2371e84b9"
+    },
+    {
+      "name": "sixth_strict_at_exact_boundary",
+      "expected": "unsat",
+      "result": {
+        "logic": "QF_NRA",
+        "input_sha256": "dbe575a978c4382ef4daaeab27d0e12286b9a6f07474a978b5d3206f4968d78c",
+        "independent_unsat_proof": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "archive_records_read": 0,
+        "z3_version": "Z3 5.1.0.0",
+        "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+        "status": "unsat",
+        "procedure": "qfnra-nlsat",
+        "validation": {
+          "validated_ast_nodes": 55,
+          "quantifier_count": 0
+        },
+        "exact_arithmetic": true,
+        "zero_accuracy": 0,
+        "randomized_witnesses": false,
+        "timeout_ms": 1500,
+        "z3_memory_limit_mb": 256,
+        "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+        "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+        "seconds": 0.07800000000861473,
+        "process_seconds": 0.15600000001722947,
+        "hard_wall_seconds": 3
+      },
+      "expected_status_matched": true,
+      "input_smt2": "(set-logic QF_NRA)\n(declare-const t_sixth Real)\n(declare-const t_sixth_mul1_re Real)\n(declare-const t_sixth_mul1_im Real)\n(declare-const t_sixth_mul2_re Real)\n(declare-const t_sixth_mul2_im Real)\n(declare-const t_sixth_mul3_re Real)\n(declare-const t_sixth_mul3_im Real)\n(declare-const t_sixth_mul4_re Real)\n(declare-const t_sixth_mul4_im Real)\n(assert (= t_sixth_mul1_re (- (* 1 1) (* t_sixth t_sixth))))\n(assert (= t_sixth_mul1_im (+ (* 1 t_sixth) (* t_sixth 1))))\n(assert (= t_sixth_mul2_re (- (* 1 t_sixth_mul1_re) (* 0 t_sixth_mul1_im))))\n(assert (= t_sixth_mul2_im (+ (* 1 t_sixth_mul1_im) (* 0 t_sixth_mul1_re))))\n(assert (= t_sixth_mul3_re (- (* t_sixth_mul1_re t_sixth_mul1_re) (* t_sixth_mul1_im t_sixth_mul1_im))))\n(assert (= t_sixth_mul3_im (+ (* t_sixth_mul1_re t_sixth_mul1_im) (* t_sixth_mul1_im t_sixth_mul1_re))))\n(assert (= t_sixth_mul4_re (- (* t_sixth_mul2_re t_sixth_mul3_re) (* t_sixth_mul2_im t_sixth_mul3_im))))\n(assert (= t_sixth_mul4_im (+ (* t_sixth_mul2_re t_sixth_mul3_im) (* t_sixth_mul2_im t_sixth_mul3_re))))\n(assert (> t_sixth (/ 625092063679896324519847864185527253801286013622775335488270022372865894922472538605625726588049292571841171139979827009268243472639014496254443403028182132147394983652466014823186286612368095470354185331085184398415324301109531250 1082691599148134004403823576305353585935871363929655468415158524434385208383678200003183161310117589626225292555964310781552470654296470171463823710606767599902637209053466148299039367261252417573299774845990625623252384676333501917)))\n(assert (< t_sixth (/ 124542454241539397905642768942288481057066493996583014274973384429007585232580320268198522894812273414967414428653231288175939734701842518546407805916098259735433048098746336799509699776961135349307399417127296281546239306264015008 215713821251345477686234796912888050127516229255175846132098001366337123195026015485247697197521718416379724023010573078469392388592038897441864561259652885467988352547852978134732890436426850052952675848838105328381061553955078125)))\n(assert (= t_sixth_mul4_im 0))\n(assert (< (/ 1 3) (* t_sixth t_sixth)))\n",
+      "input_sha256": "dbe575a978c4382ef4daaeab27d0e12286b9a6f07474a978b5d3206f4968d78c"
+    },
+    {
+      "name": "sixth_closed_at_exact_boundary",
+      "expected": "sat",
+      "result": {
+        "logic": "QF_NRA",
+        "input_sha256": "240a57bdb4d8386a03fc2f3c519764524ecd202209dd1584d9ef38a44d3d8680",
+        "independent_unsat_proof": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "archive_records_read": 0,
+        "z3_version": "Z3 5.1.0.0",
+        "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+        "status": "sat",
+        "procedure": "qfnra-nlsat",
+        "validation": {
+          "validated_ast_nodes": 55,
+          "quantifier_count": 0
+        },
+        "exact_arithmetic": true,
+        "zero_accuracy": 0,
+        "randomized_witnesses": false,
+        "timeout_ms": 1500,
+        "z3_memory_limit_mb": 256,
+        "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+        "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+        "seconds": 0.07800000000861473,
+        "model": {
+          "t_sixth": {
+            "kind": "real_algebraic",
+            "polynomial_coefficients_low_to_high": [
+              [
+                -1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            "z3_root_index": 2,
+            "smt2": "(root-obj (+ (* 3 (^ x 2)) (- 1)) 2)"
+          }
+        },
+        "model_exact_smt2": "(define-fun t_sixth_mul2_im () Real\n  (root-obj (+ (* 3 (^ x 2)) (- 4)) 2))\n(define-fun t_sixth_mul4_im () Real\n  0.0)\n(define-fun t_sixth_mul3_im () Real\n  (root-obj (+ (* 27 (^ x 2)) (- 64)) 2))\n(define-fun t_sixth_mul1_re () Real\n  (/ 2.0 3.0))\n(define-fun t_sixth_mul1_im () Real\n  (root-obj (+ (* 3 (^ x 2)) (- 4)) 2))\n(define-fun t_sixth () Real\n  (root-obj (+ (* 3 (^ x 2)) (- 1)) 2))\n(define-fun t_sixth_mul3_re () Real\n  (- (/ 8.0 9.0)))\n(define-fun t_sixth_mul4_re () Real\n  (- (/ 64.0 27.0)))\n(define-fun t_sixth_mul2_re () Real\n  (/ 2.0 3.0))",
+        "model_completion_used": true,
+        "process_seconds": 0.15599999998812564,
+        "hard_wall_seconds": 3
+      },
+      "expected_status_matched": true,
+      "input_smt2": "(set-logic QF_NRA)\n(declare-const t_sixth Real)\n(declare-const t_sixth_mul1_re Real)\n(declare-const t_sixth_mul1_im Real)\n(declare-const t_sixth_mul2_re Real)\n(declare-const t_sixth_mul2_im Real)\n(declare-const t_sixth_mul3_re Real)\n(declare-const t_sixth_mul3_im Real)\n(declare-const t_sixth_mul4_re Real)\n(declare-const t_sixth_mul4_im Real)\n(assert (= t_sixth_mul1_re (- (* 1 1) (* t_sixth t_sixth))))\n(assert (= t_sixth_mul1_im (+ (* 1 t_sixth) (* t_sixth 1))))\n(assert (= t_sixth_mul2_re (- (* 1 t_sixth_mul1_re) (* 0 t_sixth_mul1_im))))\n(assert (= t_sixth_mul2_im (+ (* 1 t_sixth_mul1_im) (* 0 t_sixth_mul1_re))))\n(assert (= t_sixth_mul3_re (- (* t_sixth_mul1_re t_sixth_mul1_re) (* t_sixth_mul1_im t_sixth_mul1_im))))\n(assert (= t_sixth_mul3_im (+ (* t_sixth_mul1_re t_sixth_mul1_im) (* t_sixth_mul1_im t_sixth_mul1_re))))\n(assert (= t_sixth_mul4_re (- (* t_sixth_mul2_re t_sixth_mul3_re) (* t_sixth_mul2_im t_sixth_mul3_im))))\n(assert (= t_sixth_mul4_im (+ (* t_sixth_mul2_re t_sixth_mul3_im) (* t_sixth_mul2_im t_sixth_mul3_re))))\n(assert (> t_sixth (/ 625092063679896324519847864185527253801286013622775335488270022372865894922472538605625726588049292571841171139979827009268243472639014496254443403028182132147394983652466014823186286612368095470354185331085184398415324301109531250 1082691599148134004403823576305353585935871363929655468415158524434385208383678200003183161310117589626225292555964310781552470654296470171463823710606767599902637209053466148299039367261252417573299774845990625623252384676333501917)))\n(assert (< t_sixth (/ 124542454241539397905642768942288481057066493996583014274973384429007585232580320268198522894812273414967414428653231288175939734701842518546407805916098259735433048098746336799509699776961135349307399417127296281546239306264015008 215713821251345477686234796912888050127516229255175846132098001366337123195026015485247697197521718416379724023010573078469392388592038897441864561259652885467988352547852978134732890436426850052952675848838105328381061553955078125)))\n(assert (= t_sixth_mul4_im 0))\n(assert (<= (/ 1 3) (* t_sixth t_sixth)))\n",
+      "input_sha256": "240a57bdb4d8386a03fc2f3c519764524ecd202209dd1584d9ef38a44d3d8680"
+    }
+  ],
+  "constant_descriptors": [
+    {
+      "symbol": "t_quarter",
+      "declarations": [
+        "t_quarter",
+        "t_quarter_mul1_re",
+        "t_quarter_mul1_im",
+        "t_quarter_mul2_re",
+        "t_quarter_mul2_im",
+        "t_quarter_mul3_re",
+        "t_quarter_mul3_im"
+      ],
+      "assertions": [
+        "(= t_quarter_mul1_re (- (* 1 1) (* t_quarter t_quarter)))",
+        "(= t_quarter_mul1_im (+ (* 1 t_quarter) (* t_quarter 1)))",
+        "(= t_quarter_mul2_re (- (* t_quarter_mul1_re t_quarter_mul1_re) (* t_quarter_mul1_im t_quarter_mul1_im)))",
+        "(= t_quarter_mul2_im (+ (* t_quarter_mul1_re t_quarter_mul1_im) (* t_quarter_mul1_im t_quarter_mul1_re)))",
+        "(= t_quarter_mul3_re (- (* 1 t_quarter_mul2_re) (* 0 t_quarter_mul2_im)))",
+        "(= t_quarter_mul3_im (+ (* 1 t_quarter_mul2_im) (* 0 t_quarter_mul2_re)))",
+        "(> t_quarter (/ 17246411542195434589633654954383643819126833436678767090484981539322254135093008100424631262596337129968490005733522735051307812365913601073004851374414416356527155348845228873837021239799401318650853007830315271596192389920625000 17246427340457901165236164378817020709083681992227152153084314122471676479264516016063688993136192969579499631595075025332131544699238761417887631352280129078882172085983416670716851204575184074694559425772291673992041596589602521))",
+        "(< t_quarter (/ 8948312153237293767899731821524988602150441830330421860494832448316141478438586737851689260164100240496436275648422989173837759959116885422936577987424929118081094374698186672402736984762196057074558981316609750667045687893584 8948266870456970842860206807592762671286029286303133930548170396209808668682877173396358477845956745630797771252503627988215117528260191370207722844876564894886643089829415371147628701974944478791143881895981729030609130859375))",
+        "(= t_quarter_mul3_im 0)"
+      ],
+      "descriptor": {
+        "angle_pi_fraction": [
+          1,
+          4
+        ],
+        "exponent": 4,
+        "desired_integer_phase": 1,
+        "isolating_interval": [
+          [
+            17246411542195434589633654954383643819126833436678767090484981539322254135093008100424631262596337129968490005733522735051307812365913601073004851374414416356527155348845228873837021239799401318650853007830315271596192389920625000,
+            17246427340457901165236164378817020709083681992227152153084314122471676479264516016063688993136192969579499631595075025332131544699238761417887631352280129078882172085983416670716851204575184074694559425772291673992041596589602521
+          ],
+          [
+            8948312153237293767899731821524988602150441830330421860494832448316141478438586737851689260164100240496436275648422989173837759959116885422936577987424929118081094374698186672402736984762196057074558981316609750667045687893584,
+            8948266870456970842860206807592762671286029286303133930548170396209808668682877173396358477845956745630797771252503627988215117528260191370207722844876564894886643089829415371147628701974944478791143881895981729030609130859375
+          ]
+        ],
+        "interval_endpoints_included": false,
+        "pi_interval": [
+          [
+            39342453409471336003195623364,
+            12523095380449039564626328125
+          ],
+          [
+            17218914588448662618112448,
+            5480950692586369095703125
+          ]
+        ],
+        "angle_interval": [
+          [
+            9835613352367834000798905841,
+            12523095380449039564626328125
+          ],
+          [
+            4304728647112165654528112,
+            5480950692586369095703125
+          ]
+        ],
+        "taylor_terms": 4,
+        "polynomial": "Imag((1+i*t)^q)",
+        "root_isolation_method": "Strict rational Taylor enclosure and spacing > pi/q > 3/q",
+        "expanded_polynomial_required": false
+      },
+      "auxiliary_variables": 6,
+      "arithmetic_degree_at_most": 2
+    },
+    {
+      "symbol": "t_sixth",
+      "declarations": [
+        "t_sixth",
+        "t_sixth_mul1_re",
+        "t_sixth_mul1_im",
+        "t_sixth_mul2_re",
+        "t_sixth_mul2_im",
+        "t_sixth_mul3_re",
+        "t_sixth_mul3_im",
+        "t_sixth_mul4_re",
+        "t_sixth_mul4_im"
+      ],
+      "assertions": [
+        "(= t_sixth_mul1_re (- (* 1 1) (* t_sixth t_sixth)))",
+        "(= t_sixth_mul1_im (+ (* 1 t_sixth) (* t_sixth 1)))",
+        "(= t_sixth_mul2_re (- (* 1 t_sixth_mul1_re) (* 0 t_sixth_mul1_im)))",
+        "(= t_sixth_mul2_im (+ (* 1 t_sixth_mul1_im) (* 0 t_sixth_mul1_re)))",
+        "(= t_sixth_mul3_re (- (* t_sixth_mul1_re t_sixth_mul1_re) (* t_sixth_mul1_im t_sixth_mul1_im)))",
+        "(= t_sixth_mul3_im (+ (* t_sixth_mul1_re t_sixth_mul1_im) (* t_sixth_mul1_im t_sixth_mul1_re)))",
+        "(= t_sixth_mul4_re (- (* t_sixth_mul2_re t_sixth_mul3_re) (* t_sixth_mul2_im t_sixth_mul3_im)))",
+        "(= t_sixth_mul4_im (+ (* t_sixth_mul2_re t_sixth_mul3_im) (* t_sixth_mul2_im t_sixth_mul3_re)))",
+        "(> t_sixth (/ 625092063679896324519847864185527253801286013622775335488270022372865894922472538605625726588049292571841171139979827009268243472639014496254443403028182132147394983652466014823186286612368095470354185331085184398415324301109531250 1082691599148134004403823576305353585935871363929655468415158524434385208383678200003183161310117589626225292555964310781552470654296470171463823710606767599902637209053466148299039367261252417573299774845990625623252384676333501917))",
+        "(< t_sixth (/ 124542454241539397905642768942288481057066493996583014274973384429007585232580320268198522894812273414967414428653231288175939734701842518546407805916098259735433048098746336799509699776961135349307399417127296281546239306264015008 215713821251345477686234796912888050127516229255175846132098001366337123195026015485247697197521718416379724023010573078469392388592038897441864561259652885467988352547852978134732890436426850052952675848838105328381061553955078125))",
+        "(= t_sixth_mul4_im 0)"
+      ],
+      "descriptor": {
+        "angle_pi_fraction": [
+          1,
+          6
+        ],
+        "exponent": 6,
+        "desired_integer_phase": 1,
+        "isolating_interval": [
+          [
+            625092063679896324519847864185527253801286013622775335488270022372865894922472538605625726588049292571841171139979827009268243472639014496254443403028182132147394983652466014823186286612368095470354185331085184398415324301109531250,
+            1082691599148134004403823576305353585935871363929655468415158524434385208383678200003183161310117589626225292555964310781552470654296470171463823710606767599902637209053466148299039367261252417573299774845990625623252384676333501917
+          ],
+          [
+            124542454241539397905642768942288481057066493996583014274973384429007585232580320268198522894812273414967414428653231288175939734701842518546407805916098259735433048098746336799509699776961135349307399417127296281546239306264015008,
+            215713821251345477686234796912888050127516229255175846132098001366337123195026015485247697197521718416379724023010573078469392388592038897441864561259652885467988352547852978134732890436426850052952675848838105328381061553955078125
+          ]
+        ],
+        "interval_endpoints_included": false,
+        "pi_interval": [
+          [
+            39342453409471336003195623364,
+            12523095380449039564626328125
+          ],
+          [
+            17218914588448662618112448,
+            5480950692586369095703125
+          ]
+        ],
+        "angle_interval": [
+          [
+            19671226704735668001597811682,
+            37569286141347118693878984375
+          ],
+          [
+            8609457294224331309056224,
+            16442852077759107287109375
+          ]
+        ],
+        "taylor_terms": 4,
+        "polynomial": "Imag((1+i*t)^q)",
+        "root_isolation_method": "Strict rational Taylor enclosure and spacing > pi/q > 3/q",
+        "expanded_polynomial_required": false
+      },
+      "auxiliary_variables": 8,
+      "arithmetic_degree_at_most": 2
+    }
+  ],
+  "exact_model_validation_errors": [],
+  "outcome_counts": {
+    "sat": 4,
+    "unsat": 4,
+    "unknown": 0,
+    "invalid": 0,
+    "unavailable": 0
+  },
+  "expected_sat": 4,
+  "expected_unsat": 4,
+  "per_query_hard_wall_seconds": 3,
+  "per_query_solver_timeout_ms": 1500,
+  "overall_hard_wall_seconds": 38,
+  "assertions_under_test": "Generated tangent circuit plus known exact defining facts and strict/closed squared-boundary comparisons.",
+  "independently_verified_unsat": false,
+  "optical_graph_builds": 0,
+  "optical_forward_evaluations": 0,
+  "inverse_optimizer_calls": 0,
+  "archive_records_read": 0
+}

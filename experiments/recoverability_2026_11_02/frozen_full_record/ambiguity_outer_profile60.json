@@ -1,0 +1,42 @@
+{
+  "status": "unknown",
+  "reason": "external hard-wall limit",
+  "input_sha256": "746bf2eae99f1dd460e3171c6e5e48f3bd615c3f8922c847fc91094c428af835",
+  "source_hashes": {
+    "risley_lattice\\recoverability_backend.py": "78992b1ba39fdc1b70213449fee2add975f92f2009b3963eeb8262f448e942c0",
+    "risley_lattice\\exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07"
+  },
+  "independent_unsat_proof": false,
+  "diagnostic": "",
+  "process_seconds": 60.06199999997625,
+  "hard_wall_seconds": 60,
+  "process_exit_code": 1,
+  "external_timeout": true,
+  "phase_events": [
+    {
+      "event": "phase",
+      "phase": "lifting",
+      "seconds": 0.01600000000325963
+    },
+    {
+      "event": "phase",
+      "phase": "loading",
+      "seconds": 3.6560000000172295
+    },
+    {
+      "event": "phase",
+      "phase": "parsing",
+      "seconds": 3.797000000020489
+    },
+    {
+      "event": "phase",
+      "phase": "validation",
+      "seconds": 6.0939999999827705
+    },
+    {
+      "event": "phase",
+      "phase": "solving",
+      "seconds": 24.01600000000326
+    }
+  ]
+}

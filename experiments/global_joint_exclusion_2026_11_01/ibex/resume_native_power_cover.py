@@ -1,0 +1,63 @@
+"""Bounded, resumable native cover stages; every unprocessed root is retained.
+
+The initial checkpoint is an existing coarse-group tree. Each new stage
+chooses the largest remaining boxes, starts fresh helper intervals, and
+keeps the other boxes explicitly. Parent native contractions persist.
+All outputs are proposals until the independent chain replay succeeds.
+"""
+from build_run import *
+import math
+GRAPH=HERE/'shared_power_subset/graph.tsv'
+POWER=HERE/'shared_power_subset/power_bindings.tsv'
+BINARY=HERE/'binaries/a2643b51df0f77c33d0dc5a7acbd0c5862c3e2c8fd5b2c3f9b3db5de532dc5dc'
+
+
+def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+
+
+def main():
+    p=argparse.ArgumentParser();p.add_argument('--seed-directory',type=Path,required=True);p.add_argument('--group',type=int,required=True)
+    p.add_argument('--output',type=Path,required=True);p.add_argument('--stages',type=int,default=3);p.add_argument('--seconds',type=float,default=45)
+    p.add_argument('--batch',type=int,default=512);p.add_argument('--boxes',type=int,default=2047);a=p.parse_args()
+    if not 1<=a.stages<=6 or not 0<a.seconds<=60 or not 1<=a.batch<=1024 or not 1<=a.boxes<=4095:raise ValueError('Bounded native continuation required')
+    if a.output.exists():raise FileExistsError(a.output)
+    directory=a.output.resolve();directory.mkdir();seed=a.seed_directory.resolve();seed_run=seed/f'group_{a.group}.json'
+    selected=json.loads((seed/'selection.json').read_text());group=next(g for g in selected['groups'] if g['id']==a.group)
+    seed_report=json.loads(seed_run.read_text());old=seed_report['result']
+    if seed_report['returncode'] or old['mode']!='cover':raise ValueError('A completed bounded seed invocation is required')
+    frontier={r['id']:r['box'] for r in old['frontier']};next_id=old['next_id'];covered=old['accuracy_covered'];root=group['box']
+    union=seed/f'group_{a.group}.union.tsv';build=json.loads(BINARY.with_suffix('.json').read_text());widths=[float(b)-float(v) for v,b in root]
+    pins={str(p.resolve()):sha(p) for p in (GRAPH,GRAPH.with_suffix('.json'),POWER,BINARY,BINARY.with_suffix('.cpp'),BINARY.with_suffix('.json'),seed_run,seed/'selection.json',union,Path(__file__))}
+    def score(item):return math.prod((b-a)/w for (a,b),w in zip(item[1],widths))
+    def limits():resource.setrlimit(resource.RLIMIT_AS,(2*1024**3,2*1024**3))
+    summaries=[];initial_volume=sum(score(r) for r in frontier.items());started=time.perf_counter()
+    for stage in range(1,a.stages+1):
+        if not frontier:break
+        chosen=sorted(frontier.items(),key=lambda r:(-score(r),r[0]))[:a.batch];chosen_ids=[i for i,_ in chosen]
+        request=directory/f'stage_{stage:03}.tsv';log=directory/f'stage_{stage:03}.cover.jsonl';output=directory/f'stage_{stage:03}.json'
+        request.write_text('RISLEY_IBEX_FRONTIER_V1 '+str(next_id)+' '+str(len(chosen))+'\n'+''.join(str(i)+' '+' '.join(float(v).hex() for pair in box for v in pair)+'\n' for i,box in chosen),encoding='utf8',newline='\n')
+        command=[str(BINARY),str(GRAPH),'cover','1',str(a.seconds),str(a.boxes),str(log),str(request),'dag_hc4','2','volume','physics',str(union),str(POWER)]
+        process=subprocess.run(command,env=env,capture_output=True,text=True,timeout=a.seconds+15,preexec_fn=limits)
+        if process.returncode:raise RuntimeError('Native stage failed '+str(process.returncode)+': '+process.stderr[-1200:])
+        result=json.loads(process.stdout)
+        for i in chosen_ids:del frontier[i]
+        for r in result['frontier']:
+            if r['id'] in frontier:raise ValueError('Repeated retained native ID')
+            frontier[r['id']]=r['box']
+        report=dict(stage=stage,selected_root_ids=chosen_ids,input_next_id=next_id,command=command,stdout=process.stdout,stderr=process.stderr,
+            returncode=0,status='completed',result=result,graph_sha256=sha(GRAPH),binary_sha256=sha(BINARY),source_sha256=build['source_sha256'],build_manifest=build,
+            resume_sha256=sha(request),union_sha256=sha(union),power_binding_sha256=sha(POWER),all_unselected_roots_retained=True,global_recovery_proved=False)
+        output.write_text(json.dumps(report,indent=2)+'\n');next_id=result['next_id'];covered+=result['accuracy_covered']
+        row=dict(stage=stage,visited=result['visited'],excluded_leaves=result['excluded'],power_verified_empty=result['power_verified_empty'],
+            frontier_count=len(frontier),native_frontier_volume_relative_to_group_hull=sum(score(r) for r in frontier.items()),run_sha256=sha(output))
+        summaries.append(row);print(json.dumps(row),flush=True)
+    if any(sha(Path(p))!=value for p,value in pins.items()):raise ValueError('Continuation input changed')
+    final=dict(schema='resumable_original_native_group_cover.v1',seed_directory=str(seed),seed_group=a.group,seed_report_sha256=sha(seed_run),
+        input_and_source_hashes=pins,stages=summaries,initial_native_frontier_volume_relative_to_group_hull=initial_volume,
+        next_id=next_id,frontier=[dict(id=i,box=b) for i,b in sorted(frontier.items())],accuracy_covered_leaves=covered,
+        original18_parameters_still_unknown=True,original_group_union_preserved=True,helper_restart_only_widens=True,
+        all_unselected_roots_retained=True,global_recovery_proved=False,independent_chain_replay_required=True,seconds=time.perf_counter()-started)
+    (directory/'checkpoint.json').write_text(json.dumps(final,indent=2)+'\n')
+
+
+if __name__=='__main__':main()

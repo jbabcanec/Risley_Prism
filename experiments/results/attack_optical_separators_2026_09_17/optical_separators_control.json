@@ -1,0 +1,264 @@
+{
+  "passed": true,
+  "scope": "Exact scalar and polynomial proof controls only; no optical evaluations, model imports, physical parameter vectors, or archived observations.",
+  "check_count": 48,
+  "polynomial_check_count": 8,
+  "checks": [
+    {
+      "name": "normal transmitted-root identity",
+      "kind": "polynomial",
+      "passed": true
+    },
+    {
+      "name": "normal reverse-root identity",
+      "kind": "polynomial",
+      "passed": true
+    },
+    {
+      "name": "positive deflection factor",
+      "kind": "polynomial",
+      "passed": true
+    },
+    {
+      "name": "lateral deflection factor",
+      "kind": "polynomial",
+      "passed": true
+    },
+    {
+      "name": "tangential deflection identity",
+      "kind": "polynomial",
+      "passed": true
+    },
+    {
+      "name": "gain identity after positive denominator clearing",
+      "kind": "polynomial",
+      "passed": true
+    },
+    {
+      "name": "slope difference follows from Snell residual",
+      "kind": "polynomial",
+      "passed": true
+    },
+    {
+      "name": "glass and reverse roots exceed 4/5",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "normal c exceeds 16/17 from wedge prior",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "normal s below 1/3 from wedge prior",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "reciprocal c bound",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "intersection prior bound",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "first gain cap",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "first flat position cap",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "second flat position cap",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "third flat position cap",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "second offset cap",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "third offset cap",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "linear momentum lower bound coefficient",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "square root chord squared slack",
+      "kind": "polynomial",
+      "passed": true
+    },
+    {
+      "name": "last source coefficient constant",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "observation amplitude within general margin threshold",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "positive last output coefficient",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "last exact root margin",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "last root margin exceeds 1/25",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "last critical output threshold",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "second critical threshold gives 47/50 horizontal",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "horizontal threshold lies in unit interval",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "second slope exceeds 11/4",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "second root to gain factor",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "second source coefficient constant",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "signed third position lower bound exact",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "signed third position lower bound positive",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "last glass slope lower bound",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "last glass slope exceeds 1/2",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "last incoming deflection square root radicand",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "last incoming deflection root upper 31/20",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "last deflection threshold exact",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "u at most 2/3 would force larger t",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "incompatible last u threshold",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "last output slope exceeds 8/9",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "positive last face output contradiction",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "negative last face slope difference positive",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "negative last face combined output coefficient",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "negative last face exact output lower",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "negative last face contradiction exceeds 50",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "negative last face strict rational slack",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "all conditioned margins positive",
+      "kind": "rational",
+      "passed": true
+    }
+  ],
+  "constants": {
+    "conditioned_absolute_output_bound": "50",
+    "first_root_lower_bound": "1/5",
+    "second_root_lower_bound": "3/3250",
+    "third_root_lower_bound": "1/25",
+    "third_root_stronger_fraction": "6144000/144367141",
+    "second_root_contradiction_slack": "3626383/18720000"
+  },
+  "source_sha256": {
+    "experiments\\attack_optical_separators_control.py": "19f2ff774f272e984a1c44cef2aeb9150b22b8fc2e7bff2053c67f38792dbd34",
+    "paper\\ATTACK_OPTICAL_SEPARATORS_2026_09_17.md": "ee65f237f867e38d7b4baffb73233ae5e189e4fddd57f98fe2320d31359fd467",
+    "paper\\ATTACK_PRIOR_MARGINS_2026_09_17.md": "08c64c15fb0db902cf9ada18d81eda9aa7a72c727f294cbd09232e67b2c777c1",
+    "paper\\ATTACK_STATE_CONTRACTION_2026_09_17.md": "86377754f4f84647a2e28e3da85094d363a7d677173c3a25fcf5fbdcc16b7f8e",
+    "paper\\RAY_TRANSFER_ELIMINATION.md": "a72b821658350b3999bbb6dd6fbcc8ddc19649bea9b8ed65d00136e67c8daaca",
+    "paper\\ATTACK_RAY_COORDINATES_2026_09_17.md": "47268f7ac99490ae742cc22473862abcae7ead45922261f4481b99ad5d019d3a"
+  }
+}

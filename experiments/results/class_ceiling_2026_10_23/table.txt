@@ -1,0 +1,12 @@
+failures loaded: 18402
+class                                   prior%  N_class   fail   rate%  phys imp1e-5 imp1e-7 open@1e-5 basin-only
+C0 full box                             100.00   669574  18402  97.252  2643    6701     200      9058       1078
+C1 |ax|<=10                              17.21   115256   1659  98.561     0    1337     137       322        221
+C2 C1 + no exact collision               17.10   114497   1131  99.012     0     833      75       298        221
+C3 C2 + min|ax|>=0.5                     14.67    98238    573  99.417     0     336      11       237         73
+C4 C3 + sep>=0.02 Hz                     14.16    94801     79  99.917     0      65       5        14         32
+C5 C3 + sep>=0.05 Hz                     13.41    89768     70  99.922     0      62       5         8         31
+C6 C2 + min|ax|>=1 + sep>=0.05           11.40    76309     31  99.959     0      25       0         6         10
+C2 C1 + no exact collision: ceiling at eta=1e-5 if all search failures rescued = 99.272%  (hard=833)
+C3 C2 + min|ax|>=0.5: ceiling at eta=1e-5 if all search failures rescued = 99.658%  (hard=336)
+C4 C3 + sep>=0.02 Hz: ceiling at eta=1e-5 if all search failures rescued = 99.931%  (hard=65)

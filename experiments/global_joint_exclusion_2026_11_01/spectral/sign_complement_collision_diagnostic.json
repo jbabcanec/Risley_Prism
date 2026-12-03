@@ -1,0 +1,5938 @@
+{
+  "format": "exact_sign_complement_collision_diagnostic.v1",
+  "status": "pass",
+  "record_file_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "frozen_grid_proof_file_sha256": "a98c658f84ed810442c50d4319fe3a9c665921101d24fd4ba64a3b3b299f9955",
+  "diagnostic_source_sha256": "b5b6be6bb71f47a1bdeaaf06d23657e6647ceaf64311ea9a060965026e80f04c",
+  "source_hashes": {
+    "experiments\\global_joint_exclusion_2026_11_01\\spectral\\sampled_sign_cones.py": "d94c0c542887fd86514440d8a0c4712a73aae559438879d854deda3cf0bb9f39",
+    "experiments\\global_joint_exclusion_2026_11_01\\spectral\\fourier_cell.py": "39ffe7cf3a0f68304d8b8f7c2d6e7f75a49449d3cad3f7b83de945a42425ce60",
+    "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+    "risley_lattice\\fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+    "paper\\REGULAR_SIGNED_CONE_2026_09_17.md": "944605be8d71dcb636d24a3ed41f0b5184ec431f36f36918775e401082e6f123",
+    "paper\\RAY_TRANSFER_ELIMINATION.md": "a72b821658350b3999bbb6dd6fbcc8ddc19649bea9b8ed65d00136e67c8daaca"
+  },
+  "certificate_binding": "014db91c2aec16e235859e800d18005cea857a094fb27c3372540eb37170faab",
+  "speed_step": {
+    "numerator": 1,
+    "denominator": 100
+  },
+  "ordered_axes_preserved": true,
+  "full_native_phases": true,
+  "interval_touch_definition": "Closed speed cell intersects |Ni|<=delta or |Ni-Nj|<=delta or |Ni+Nj|<=delta; equality counts as touching",
+  "interpretation": "Counts of entire retained grid cells touching families; not exact band-intersection volume, feasible volume, or probability",
+  "exact_geometry_control_assertions": 1464,
+  "all32_frozen_mask_hashes_reproduced": true,
+  "total_retained_grid_sign_cells": 780057217,
+  "threshold_reports": [
+    {
+      "threshold": {
+        "numerator": 1,
+        "denominator": 20
+      },
+      "total": {
+        "retained_cells": 780057217,
+        "near_zero_any": 187272461,
+        "same_speed_collision_any": 156177307,
+        "opposite_speed_collision_any": 98410376,
+        "any_signed_collision": 246041311,
+        "zero_or_signed_collision": 412475395,
+        "outside_all_three": 367581822,
+        "zero_by_ordered_axis": [
+          64447054,
+          64447054,
+          64447054
+        ],
+        "same_collision_by_ordered_pair": [
+          53414935,
+          53414935,
+          53414935
+        ],
+        "opposite_collision_by_ordered_pair": [
+          34197662,
+          34197662,
+          34197662
+        ],
+        "ordered_pair_labels": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "mutually_exclusive_touch_categories": {
+          "none": 367581822,
+          "zero_only": 166434084,
+          "same_only": 138874790,
+          "opposite_only": 81605424,
+          "zero_and_same_only": 8756145,
+          "zero_and_opposite_only": 8258580,
+          "same_and_opposite_only": 4722720,
+          "all_three": 3823652
+        },
+        "fraction_retained_touching_any": {
+          "numerator": 412475395,
+          "denominator": 780057217
+        },
+        "fraction_retained_outside_all": {
+          "numerator": 367581822,
+          "denominator": 780057217
+        }
+      },
+      "per_beam_sign": [
+        {
+          "beam_signs": [
+            -1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 63761303,
+            "near_zero_any": 32834393,
+            "same_speed_collision_any": 31916537,
+            "opposite_speed_collision_any": 3451579,
+            "any_signed_collision": 33834305,
+            "zero_or_signed_collision": 62593445,
+            "outside_all_three": 1167858,
+            "zero_by_ordered_axis": [
+              11390743,
+              11390743,
+              11390743
+            ],
+            "same_collision_by_ordered_pair": [
+              10956523,
+              10956523,
+              10956523
+            ],
+            "opposite_collision_by_ordered_pair": [
+              1347258,
+              1347258,
+              1347258
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 1167858,
+              "zero_only": 28759140,
+              "same_only": 28642656,
+              "opposite_only": 443760,
+              "zero_and_same_only": 1740070,
+              "zero_and_opposite_only": 1474008,
+              "same_and_opposite_only": 672636,
+              "all_three": 861175
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 62593445,
+              "denominator": 63761303
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 1167858,
+              "denominator": 63761303
+            }
+          }
+        },
+        {
+          "beam_signs": [
+            -1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 230868656,
+            "near_zero_any": 52293008,
+            "same_speed_collision_any": 40023608,
+            "opposite_speed_collision_any": 39623478,
+            "any_signed_collision": 77115344,
+            "zero_or_signed_collision": 123578240,
+            "outside_all_three": 107290416,
+            "zero_by_ordered_axis": [
+              17969880,
+              17969880,
+              17969880
+            ],
+            "same_collision_by_ordered_pair": [
+              13678528,
+              13678528,
+              13678528
+            ],
+            "opposite_collision_by_ordered_pair": [
+              13678528,
+              13678528,
+              13678528
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 107290416,
+              "zero_only": 46462896,
+              "same_only": 35066844,
+              "opposite_only": 34672740,
+              "zero_and_same_only": 2425022,
+              "zero_and_opposite_only": 2418996,
+              "same_and_opposite_only": 1545648,
+              "all_three": 986094
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 7723640,
+              "denominator": 14429291
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 6705651,
+              "denominator": 14429291
+            }
+          }
+        },
+        {
+          "beam_signs": [
+            1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 71647506,
+            "near_zero_any": 38606604,
+            "same_speed_collision_any": 32897070,
+            "opposite_speed_collision_any": 4410289,
+            "any_signed_collision": 35669238,
+            "zero_or_signed_collision": 69813606,
+            "outside_all_three": 1833900,
+            "zero_by_ordered_axis": [
+              13339255,
+              13339255,
+              13339255
+            ],
+            "same_collision_by_ordered_pair": [
+              11285788,
+              11285788,
+              11285788
+            ],
+            "opposite_collision_by_ordered_pair": [
+              1677780,
+              1677780,
+              1677780
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 1833900,
+              "zero_only": 34144368,
+              "same_only": 29378934,
+              "opposite_only": 1111284,
+              "zero_and_same_only": 1880015,
+              "zero_and_opposite_only": 1660884,
+              "same_and_opposite_only": 716784,
+              "all_three": 921337
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 11635601,
+              "denominator": 11941251
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 305650,
+              "denominator": 11941251
+            }
+          }
+        },
+        {
+          "beam_signs": [
+            1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 413779752,
+            "near_zero_any": 63538456,
+            "same_speed_collision_any": 51340092,
+            "opposite_speed_collision_any": 50925030,
+            "any_signed_collision": 99422424,
+            "zero_or_signed_collision": 156490104,
+            "outside_all_three": 257289648,
+            "zero_by_ordered_axis": [
+              21747176,
+              21747176,
+              21747176
+            ],
+            "same_collision_by_ordered_pair": [
+              17494096,
+              17494096,
+              17494096
+            ],
+            "opposite_collision_by_ordered_pair": [
+              17494096,
+              17494096,
+              17494096
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 257289648,
+              "zero_only": 57067680,
+              "same_only": 45786356,
+              "opposite_only": 45377640,
+              "zero_and_same_only": 2711038,
+              "zero_and_opposite_only": 2704692,
+              "same_and_opposite_only": 1787652,
+              "all_three": 1055046
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 6520421,
+              "denominator": 17240823
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 10720402,
+              "denominator": 17240823
+            }
+          }
+        }
+      ],
+      "per_wedge_sign": [
+        {
+          "wedge_signs": [
+            -1,
+            -1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 59289208,
+            "near_zero_any": 23959072,
+            "same_speed_collision_any": 1897726,
+            "opposite_speed_collision_any": 2047534,
+            "any_signed_collision": 3600772,
+            "zero_or_signed_collision": 25677088,
+            "outside_all_three": 33612120,
+            "zero_by_ordered_axis": [
+              8164903,
+              8164903,
+              8164903
+            ],
+            "same_collision_by_ordered_pair": [
+              637466,
+              637466,
+              637466
+            ],
+            "opposite_collision_by_ordered_pair": [
+              688782,
+              688782,
+              688782
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 33612120,
+              "zero_only": 22076316,
+              "same_only": 816120,
+              "opposite_only": 894942,
+              "zero_and_same_only": 737118,
+              "zero_and_opposite_only": 808104,
+              "same_and_opposite_only": 6954,
+              "all_three": 337534
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 3209636,
+              "denominator": 7411151
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 4201515,
+              "denominator": 7411151
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            -1,
+            -1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 104107690,
+            "near_zero_any": 24321934,
+            "same_speed_collision_any": 25186448,
+            "opposite_speed_collision_any": 15444470,
+            "any_signed_collision": 39325128,
+            "zero_or_signed_collision": 60775222,
+            "outside_all_three": 43332468,
+            "zero_by_ordered_axis": [
+              8899458,
+              8899458,
+              7369496
+            ],
+            "same_collision_by_ordered_pair": [
+              1231040,
+              12313604,
+              12313604
+            ],
+            "opposite_collision_by_ordered_pair": [
+              1363250,
+              7384635,
+              7384635
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 43332468,
+              "zero_only": 21450094,
+              "same_only": 22655231,
+              "opposite_only": 13016822,
+              "zero_and_same_only": 1225427,
+              "zero_and_opposite_only": 1121858,
+              "same_and_opposite_only": 781235,
+              "all_three": 524555
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 30387611,
+              "denominator": 52053845
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 21666234,
+              "denominator": 52053845
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            -1,
+            1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 104107690,
+            "near_zero_any": 24321934,
+            "same_speed_collision_any": 25186448,
+            "opposite_speed_collision_any": 15444470,
+            "any_signed_collision": 39325128,
+            "zero_or_signed_collision": 60775222,
+            "outside_all_three": 43332468,
+            "zero_by_ordered_axis": [
+              8899458,
+              7369496,
+              8899458
+            ],
+            "same_collision_by_ordered_pair": [
+              12313604,
+              1231040,
+              12313604
+            ],
+            "opposite_collision_by_ordered_pair": [
+              7384635,
+              1363250,
+              7384635
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 43332468,
+              "zero_only": 21450094,
+              "same_only": 22655231,
+              "opposite_only": 13016822,
+              "zero_and_same_only": 1225427,
+              "zero_and_opposite_only": 1121858,
+              "same_and_opposite_only": 781235,
+              "all_three": 524555
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 30387611,
+              "denominator": 52053845
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 21666234,
+              "denominator": 52053845
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            -1,
+            1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 106384810,
+            "near_zero_any": 22999348,
+            "same_speed_collision_any": 25264476,
+            "opposite_speed_collision_any": 15537778,
+            "any_signed_collision": 39497602,
+            "zero_or_signed_collision": 59658838,
+            "outside_all_three": 46725972,
+            "zero_by_ordered_axis": [
+              8870666,
+              7480097,
+              7480097
+            ],
+            "same_collision_by_ordered_pair": [
+              12318291,
+              12318291,
+              1299276
+            ],
+            "opposite_collision_by_ordered_pair": [
+              7386905,
+              7386905,
+              1451710
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 46725972,
+              "zero_only": 20161236,
+              "same_only": 22750905,
+              "opposite_only": 13127678,
+              "zero_and_same_only": 1208919,
+              "zero_and_opposite_only": 1105448,
+              "same_and_opposite_only": 780907,
+              "all_three": 523745
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 29829419,
+              "denominator": 53192405
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 23362986,
+              "denominator": 53192405
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            -1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 104107690,
+            "near_zero_any": 24321934,
+            "same_speed_collision_any": 25186448,
+            "opposite_speed_collision_any": 15444470,
+            "any_signed_collision": 39325128,
+            "zero_or_signed_collision": 60775222,
+            "outside_all_three": 43332468,
+            "zero_by_ordered_axis": [
+              7369496,
+              8899458,
+              8899458
+            ],
+            "same_collision_by_ordered_pair": [
+              12313604,
+              12313604,
+              1231040
+            ],
+            "opposite_collision_by_ordered_pair": [
+              7384635,
+              7384635,
+              1363250
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 43332468,
+              "zero_only": 21450094,
+              "same_only": 22655231,
+              "opposite_only": 13016822,
+              "zero_and_same_only": 1225427,
+              "zero_and_opposite_only": 1121858,
+              "same_and_opposite_only": 781235,
+              "all_three": 524555
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 30387611,
+              "denominator": 52053845
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 21666234,
+              "denominator": 52053845
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            -1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 106384810,
+            "near_zero_any": 22999348,
+            "same_speed_collision_any": 25264476,
+            "opposite_speed_collision_any": 15537778,
+            "any_signed_collision": 39497602,
+            "zero_or_signed_collision": 59658838,
+            "outside_all_three": 46725972,
+            "zero_by_ordered_axis": [
+              7480097,
+              8870666,
+              7480097
+            ],
+            "same_collision_by_ordered_pair": [
+              12318291,
+              1299276,
+              12318291
+            ],
+            "opposite_collision_by_ordered_pair": [
+              7386905,
+              1451710,
+              7386905
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 46725972,
+              "zero_only": 20161236,
+              "same_only": 22750905,
+              "opposite_only": 13127678,
+              "zero_and_same_only": 1208919,
+              "zero_and_opposite_only": 1105448,
+              "same_and_opposite_only": 780907,
+              "all_three": 523745
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 29829419,
+              "denominator": 53192405
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 23362986,
+              "denominator": 53192405
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 106384810,
+            "near_zero_any": 22999348,
+            "same_speed_collision_any": 25264476,
+            "opposite_speed_collision_any": 15537778,
+            "any_signed_collision": 39497602,
+            "zero_or_signed_collision": 59658838,
+            "outside_all_three": 46725972,
+            "zero_by_ordered_axis": [
+              7480097,
+              7480097,
+              8870666
+            ],
+            "same_collision_by_ordered_pair": [
+              1299276,
+              12318291,
+              12318291
+            ],
+            "opposite_collision_by_ordered_pair": [
+              1451710,
+              7386905,
+              7386905
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 46725972,
+              "zero_only": 20161236,
+              "same_only": 22750905,
+              "opposite_only": 13127678,
+              "zero_and_same_only": 1208919,
+              "zero_and_opposite_only": 1105448,
+              "same_and_opposite_only": 780907,
+              "all_three": 523745
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 29829419,
+              "denominator": 53192405
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 23362986,
+              "denominator": 53192405
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 89290509,
+            "near_zero_any": 21349543,
+            "same_speed_collision_any": 2926809,
+            "opposite_speed_collision_any": 3416098,
+            "any_signed_collision": 5972349,
+            "zero_or_signed_collision": 25496127,
+            "outside_all_three": 63794382,
+            "zero_by_ordered_axis": [
+              7282879,
+              7282879,
+              7282879
+            ],
+            "same_collision_by_ordered_pair": [
+              983363,
+              983363,
+              983363
+            ],
+            "opposite_collision_by_ordered_pair": [
+              1150840,
+              1150840,
+              1150840
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 63794382,
+              "zero_only": 19523778,
+              "same_only": 1840262,
+              "opposite_only": 2276982,
+              "zero_and_same_only": 715989,
+              "zero_and_opposite_only": 768558,
+              "same_and_opposite_only": 29340,
+              "all_three": 341218
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 8498709,
+              "denominator": 29763503
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 21264794,
+              "denominator": 29763503
+            }
+          }
+        }
+      ],
+      "per_joint_sign_orthant": [
+        {
+          "wedge_signs": [
+            -1,
+            -1,
+            -1
+          ],
+          "beam_signs": [
+            -1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 0,
+            "near_zero_any": 0,
+            "same_speed_collision_any": 0,
+            "opposite_speed_collision_any": 0,
+            "any_signed_collision": 0,
+            "zero_or_signed_collision": 0,
+            "outside_all_three": 0,
+            "zero_by_ordered_axis": [
+              0,
+              0,
+              0
+            ],
+            "same_collision_by_ordered_pair": [
+              0,
+              0,
+              0
+            ],
+            "opposite_collision_by_ordered_pair": [
+              0,
+              0,
+              0
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 0,
+              "zero_only": 0,
+              "same_only": 0,
+              "opposite_only": 0,
+              "zero_and_same_only": 0,
+              "zero_and_opposite_only": 0,
+              "same_and_opposite_only": 0,
+              "all_three": 0
+            },
+            "fraction_retained_touching_any": null,
+            "fraction_retained_outside_all": null
+          }
+        },
+        {
+          "wedge_signs": [
+            -1,
+            -1,
+            -1
+          ],
+          "beam_signs": [
+            -1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 0,
+            "near_zero_any": 0,
+            "same_speed_collision_any": 0,
+            "opposite_speed_collision_any": 0,
+            "any_signed_collision": 0,
+            "zero_or_signed_collision": 0,
+            "outside_all_three": 0,
+            "zero_by_ordered_axis": [
+              0,
+              0,
+              0
+            ],
+            "same_collision_by_ordered_pair": [
+              0,
+              0,
+              0
+            ],
+            "opposite_collision_by_ordered_pair": [
+              0,
+              0,
+              0
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 0,
+              "zero_only": 0,
+              "same_only": 0,
+              "opposite_only": 0,
+              "zero_and_same_only": 0,
+              "zero_and_opposite_only": 0,
+              "same_and_opposite_only": 0,
+              "all_three": 0
+            },
+            "fraction_retained_touching_any": null,
+            "fraction_retained_outside_all": null
+          }
+        },
+        {
+          "wedge_signs": [
+            -1,
+            -1,
+            -1
+          ],
+          "beam_signs": [
+            1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 9518256,
+            "near_zero_any": 9042792,
+            "same_speed_collision_any": 490962,
+            "opposite_speed_collision_any": 642160,
+            "any_signed_collision": 972924,
+            "zero_or_signed_collision": 9249048,
+            "outside_all_three": 269208,
+            "zero_by_ordered_axis": [
+              3095255,
+              3095255,
+              3095255
+            ],
+            "same_collision_by_ordered_pair": [
+              165542,
+              165542,
+              165542
+            ],
+            "opposite_collision_by_ordered_pair": [
+              216858,
+              216858,
+              216858
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 269208,
+              "zero_only": 8276124,
+              "same_only": 62268,
+              "opposite_only": 141690,
+              "zero_and_same_only": 268496,
+              "zero_and_opposite_only": 340272,
+              "same_and_opposite_only": 2298,
+              "all_three": 157900
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 128459,
+              "denominator": 132198
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 3739,
+              "denominator": 132198
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            -1,
+            -1,
+            -1
+          ],
+          "beam_signs": [
+            1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 49770952,
+            "near_zero_any": 14916280,
+            "same_speed_collision_any": 1406764,
+            "opposite_speed_collision_any": 1405374,
+            "any_signed_collision": 2627848,
+            "zero_or_signed_collision": 16428040,
+            "outside_all_three": 33342912,
+            "zero_by_ordered_axis": [
+              5069648,
+              5069648,
+              5069648
+            ],
+            "same_collision_by_ordered_pair": [
+              471924,
+              471924,
+              471924
+            ],
+            "opposite_collision_by_ordered_pair": [
+              471924,
+              471924,
+              471924
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 33342912,
+              "zero_only": 13800192,
+              "same_only": 753852,
+              "opposite_only": 753252,
+              "zero_and_same_only": 468622,
+              "zero_and_opposite_only": 467832,
+              "same_and_opposite_only": 4656,
+              "all_three": 179634
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 2053505,
+              "denominator": 6221369
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 4167864,
+              "denominator": 6221369
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            -1,
+            -1,
+            1
+          ],
+          "beam_signs": [
+            -1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 8204677,
+            "near_zero_any": 3051403,
+            "same_speed_collision_any": 5223011,
+            "opposite_speed_collision_any": 460653,
+            "any_signed_collision": 5479815,
+            "zero_or_signed_collision": 8002599,
+            "outside_all_three": 202078,
+            "zero_by_ordered_axis": [
+              283587,
+              283587,
+              2633390
+            ],
+            "same_collision_by_ordered_pair": [
+              139277,
+              2620861,
+              2620861
+            ],
+            "opposite_collision_by_ordered_pair": [
+              192226,
+              182648,
+              182648
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 202078,
+              "zero_only": 2522784,
+              "same_only": 4774299,
+              "opposite_only": 65228,
+              "zero_and_same_only": 244863,
+              "zero_and_opposite_only": 191576,
+              "same_and_opposite_only": 111669,
+              "all_three": 92180
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 8002599,
+              "denominator": 8204677
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 202078,
+              "denominator": 8204677
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            -1,
+            -1,
+            1
+          ],
+          "beam_signs": [
+            -1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 32857712,
+            "near_zero_any": 4878600,
+            "same_speed_collision_any": 6451268,
+            "opposite_speed_collision_any": 6384808,
+            "any_signed_collision": 12473456,
+            "zero_or_signed_collision": 16592736,
+            "outside_all_three": 16264976,
+            "zero_by_ordered_axis": [
+              449544,
+              449544,
+              4160768
+            ],
+            "same_collision_by_ordered_pair": [
+              386776,
+              3115776,
+              3115776
+            ],
+            "opposite_collision_by_ordered_pair": [
+              386776,
+              3115776,
+              3115776
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 16264976,
+              "zero_only": 4119280,
+              "same_only": 5761568,
+              "opposite_only": 5696028,
+              "zero_and_same_only": 327080,
+              "zero_and_opposite_only": 326160,
+              "same_and_opposite_only": 256540,
+              "all_three": 106080
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 1037046,
+              "denominator": 2053607
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 1016561,
+              "denominator": 2053607
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            -1,
+            -1,
+            1
+          ],
+          "beam_signs": [
+            1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 11439053,
+            "near_zero_any": 6198475,
+            "same_speed_collision_any": 5415609,
+            "opposite_speed_collision_any": 571021,
+            "any_signed_collision": 5716505,
+            "zero_or_signed_collision": 11266087,
+            "outside_all_three": 172966,
+            "zero_by_ordered_axis": [
+              3097543,
+              3097543,
+              237202
+            ],
+            "same_collision_by_ordered_pair": [
+              176959,
+              2698871,
+              2698871
+            ],
+            "opposite_collision_by_ordered_pair": [
+              256220,
+              208115,
+              208115
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 172966,
+              "zero_only": 5549582,
+              "same_only": 4872876,
+              "opposite_only": 76754,
+              "zero_and_same_only": 272608,
+              "zero_and_opposite_only": 224142,
+              "same_and_opposite_only": 117982,
+              "all_three": 152143
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 11266087,
+              "denominator": 11439053
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 172966,
+              "denominator": 11439053
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            -1,
+            -1,
+            1
+          ],
+          "beam_signs": [
+            1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 51606248,
+            "near_zero_any": 10193456,
+            "same_speed_collision_any": 8096560,
+            "opposite_speed_collision_any": 8027988,
+            "any_signed_collision": 15655352,
+            "zero_or_signed_collision": 24913800,
+            "outside_all_three": 26692448,
+            "zero_by_ordered_axis": [
+              5068784,
+              5068784,
+              338136
+            ],
+            "same_collision_by_ordered_pair": [
+              528028,
+              3878096,
+              3878096
+            ],
+            "opposite_collision_by_ordered_pair": [
+              528028,
+              3878096,
+              3878096
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 26692448,
+              "zero_only": 9258448,
+              "same_only": 7246488,
+              "opposite_only": 7178812,
+              "zero_and_same_only": 380876,
+              "zero_and_opposite_only": 379980,
+              "same_and_opposite_only": 295044,
+              "all_three": 174152
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 3114225,
+              "denominator": 6450781
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 3336556,
+              "denominator": 6450781
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            -1,
+            1,
+            -1
+          ],
+          "beam_signs": [
+            -1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 8204677,
+            "near_zero_any": 3051403,
+            "same_speed_collision_any": 5223011,
+            "opposite_speed_collision_any": 460653,
+            "any_signed_collision": 5479815,
+            "zero_or_signed_collision": 8002599,
+            "outside_all_three": 202078,
+            "zero_by_ordered_axis": [
+              283587,
+              2633390,
+              283587
+            ],
+            "same_collision_by_ordered_pair": [
+              2620861,
+              139277,
+              2620861
+            ],
+            "opposite_collision_by_ordered_pair": [
+              182648,
+              192226,
+              182648
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 202078,
+              "zero_only": 2522784,
+              "same_only": 4774299,
+              "opposite_only": 65228,
+              "zero_and_same_only": 244863,
+              "zero_and_opposite_only": 191576,
+              "same_and_opposite_only": 111669,
+              "all_three": 92180
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 8002599,
+              "denominator": 8204677
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 202078,
+              "denominator": 8204677
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            -1,
+            1,
+            -1
+          ],
+          "beam_signs": [
+            -1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 32857712,
+            "near_zero_any": 4878600,
+            "same_speed_collision_any": 6451268,
+            "opposite_speed_collision_any": 6384808,
+            "any_signed_collision": 12473456,
+            "zero_or_signed_collision": 16592736,
+            "outside_all_three": 16264976,
+            "zero_by_ordered_axis": [
+              449544,
+              4160768,
+              449544
+            ],
+            "same_collision_by_ordered_pair": [
+              3115776,
+              386776,
+              3115776
+            ],
+            "opposite_collision_by_ordered_pair": [
+              3115776,
+              386776,
+              3115776
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 16264976,
+              "zero_only": 4119280,
+              "same_only": 5761568,
+              "opposite_only": 5696028,
+              "zero_and_same_only": 327080,
+              "zero_and_opposite_only": 326160,
+              "same_and_opposite_only": 256540,
+              "all_three": 106080
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 1037046,
+              "denominator": 2053607
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 1016561,
+              "denominator": 2053607
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            -1,
+            1,
+            -1
+          ],
+          "beam_signs": [
+            1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 11439053,
+            "near_zero_any": 6198475,
+            "same_speed_collision_any": 5415609,
+            "opposite_speed_collision_any": 571021,
+            "any_signed_collision": 5716505,
+            "zero_or_signed_collision": 11266087,
+            "outside_all_three": 172966,
+            "zero_by_ordered_axis": [
+              3097543,
+              237202,
+              3097543
+            ],
+            "same_collision_by_ordered_pair": [
+              2698871,
+              176959,
+              2698871
+            ],
+            "opposite_collision_by_ordered_pair": [
+              208115,
+              256220,
+              208115
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 172966,
+              "zero_only": 5549582,
+              "same_only": 4872876,
+              "opposite_only": 76754,
+              "zero_and_same_only": 272608,
+              "zero_and_opposite_only": 224142,
+              "same_and_opposite_only": 117982,
+              "all_three": 152143
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 11266087,
+              "denominator": 11439053
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 172966,
+              "denominator": 11439053
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            -1,
+            1,
+            -1
+          ],
+          "beam_signs": [
+            1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 51606248,
+            "near_zero_any": 10193456,
+            "same_speed_collision_any": 8096560,
+            "opposite_speed_collision_any": 8027988,
+            "any_signed_collision": 15655352,
+            "zero_or_signed_collision": 24913800,
+            "outside_all_three": 26692448,
+            "zero_by_ordered_axis": [
+              5068784,
+              338136,
+              5068784
+            ],
+            "same_collision_by_ordered_pair": [
+              3878096,
+              528028,
+              3878096
+            ],
+            "opposite_collision_by_ordered_pair": [
+              3878096,
+              528028,
+              3878096
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 26692448,
+              "zero_only": 9258448,
+              "same_only": 7246488,
+              "opposite_only": 7178812,
+              "zero_and_same_only": 380876,
+              "zero_and_opposite_only": 379980,
+              "same_and_opposite_only": 295044,
+              "all_three": 174152
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 3114225,
+              "denominator": 6450781
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 3336556,
+              "denominator": 6450781
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            -1,
+            1,
+            1
+          ],
+          "beam_signs": [
+            -1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 10396337,
+            "near_zero_any": 5337623,
+            "same_speed_collision_any": 5272423,
+            "opposite_speed_collision_any": 499072,
+            "any_signed_collision": 5517679,
+            "zero_or_signed_collision": 10263597,
+            "outside_all_three": 132740,
+            "zero_by_ordered_axis": [
+              279884,
+              2639830,
+              2639830
+            ],
+            "same_collision_by_ordered_pair": [
+              2632351,
+              2632351,
+              165647
+            ],
+            "opposite_collision_by_ordered_pair": [
+              186642,
+              186642,
+              222680
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 132740,
+              "zero_only": 4745918,
+              "same_only": 4767571,
+              "opposite_only": 46854,
+              "zero_and_same_only": 251036,
+              "zero_and_opposite_only": 198402,
+              "same_and_opposite_only": 111549,
+              "all_three": 142267
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 10263597,
+              "denominator": 10396337
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 132740,
+              "denominator": 10396337
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            -1,
+            1,
+            1
+          ],
+          "beam_signs": [
+            -1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 33896128,
+            "near_zero_any": 8483832,
+            "same_speed_collision_any": 6515056,
+            "opposite_speed_collision_any": 6448630,
+            "any_signed_collision": 12544608,
+            "zero_or_signed_collision": 20194912,
+            "outside_all_three": 13701216,
+            "zero_by_ordered_axis": [
+              428536,
+              4161760,
+              4161760
+            ],
+            "same_collision_by_ordered_pair": [
+              3118108,
+              3118108,
+              445696
+            ],
+            "opposite_collision_by_ordered_pair": [
+              3118108,
+              3118108,
+              445696
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 13701216,
+              "zero_only": 7650304,
+              "same_only": 5760176,
+              "opposite_only": 5694580,
+              "zero_and_same_only": 335802,
+              "zero_and_opposite_only": 334972,
+              "same_and_opposite_only": 256324,
+              "all_three": 162754
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 631091,
+              "denominator": 1059254
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 428163,
+              "denominator": 1059254
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            -1,
+            1,
+            1
+          ],
+          "beam_signs": [
+            1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 8856753,
+            "near_zero_any": 3479349,
+            "same_speed_collision_any": 5371693,
+            "opposite_speed_collision_any": 553388,
+            "any_signed_collision": 5705307,
+            "zero_or_signed_collision": 8609313,
+            "outside_all_three": 247440,
+            "zero_by_ordered_axis": [
+              3093590,
+              270195,
+              270195
+            ],
+            "same_collision_by_ordered_pair": [
+              2689484,
+              2689484,
+              151749
+            ],
+            "opposite_collision_by_ordered_pair": [
+              203807,
+              203807,
+              247150
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 247440,
+              "zero_only": 2904006,
+              "same_only": 4890594,
+              "opposite_only": 121340,
+              "zero_and_same_only": 261325,
+              "zero_and_opposite_only": 212274,
+              "same_and_opposite_only": 118030,
+              "all_three": 101744
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 2869771,
+              "denominator": 2952251
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 82480,
+              "denominator": 2952251
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            -1,
+            1,
+            1
+          ],
+          "beam_signs": [
+            1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 53235592,
+            "near_zero_any": 5698544,
+            "same_speed_collision_any": 8105304,
+            "opposite_speed_collision_any": 8036688,
+            "any_signed_collision": 15730008,
+            "zero_or_signed_collision": 20591016,
+            "outside_all_three": 32644576,
+            "zero_by_ordered_axis": [
+              5068656,
+              408312,
+              408312
+            ],
+            "same_collision_by_ordered_pair": [
+              3878348,
+              3878348,
+              536184
+            ],
+            "opposite_collision_by_ordered_pair": [
+              3878348,
+              3878348,
+              536184
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 32644576,
+              "zero_only": 4861008,
+              "same_only": 7332564,
+              "opposite_only": 7264904,
+              "zero_and_same_only": 360756,
+              "zero_and_opposite_only": 359800,
+              "same_and_opposite_only": 295004,
+              "all_three": 116980
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 2573877,
+              "denominator": 6654449
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 4080572,
+              "denominator": 6654449
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            -1,
+            -1
+          ],
+          "beam_signs": [
+            -1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 8204677,
+            "near_zero_any": 3051403,
+            "same_speed_collision_any": 5223011,
+            "opposite_speed_collision_any": 460653,
+            "any_signed_collision": 5479815,
+            "zero_or_signed_collision": 8002599,
+            "outside_all_three": 202078,
+            "zero_by_ordered_axis": [
+              2633390,
+              283587,
+              283587
+            ],
+            "same_collision_by_ordered_pair": [
+              2620861,
+              2620861,
+              139277
+            ],
+            "opposite_collision_by_ordered_pair": [
+              182648,
+              182648,
+              192226
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 202078,
+              "zero_only": 2522784,
+              "same_only": 4774299,
+              "opposite_only": 65228,
+              "zero_and_same_only": 244863,
+              "zero_and_opposite_only": 191576,
+              "same_and_opposite_only": 111669,
+              "all_three": 92180
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 8002599,
+              "denominator": 8204677
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 202078,
+              "denominator": 8204677
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            -1,
+            -1
+          ],
+          "beam_signs": [
+            -1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 32857712,
+            "near_zero_any": 4878600,
+            "same_speed_collision_any": 6451268,
+            "opposite_speed_collision_any": 6384808,
+            "any_signed_collision": 12473456,
+            "zero_or_signed_collision": 16592736,
+            "outside_all_three": 16264976,
+            "zero_by_ordered_axis": [
+              4160768,
+              449544,
+              449544
+            ],
+            "same_collision_by_ordered_pair": [
+              3115776,
+              3115776,
+              386776
+            ],
+            "opposite_collision_by_ordered_pair": [
+              3115776,
+              3115776,
+              386776
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 16264976,
+              "zero_only": 4119280,
+              "same_only": 5761568,
+              "opposite_only": 5696028,
+              "zero_and_same_only": 327080,
+              "zero_and_opposite_only": 326160,
+              "same_and_opposite_only": 256540,
+              "all_three": 106080
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 1037046,
+              "denominator": 2053607
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 1016561,
+              "denominator": 2053607
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            -1,
+            -1
+          ],
+          "beam_signs": [
+            1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 11439053,
+            "near_zero_any": 6198475,
+            "same_speed_collision_any": 5415609,
+            "opposite_speed_collision_any": 571021,
+            "any_signed_collision": 5716505,
+            "zero_or_signed_collision": 11266087,
+            "outside_all_three": 172966,
+            "zero_by_ordered_axis": [
+              237202,
+              3097543,
+              3097543
+            ],
+            "same_collision_by_ordered_pair": [
+              2698871,
+              2698871,
+              176959
+            ],
+            "opposite_collision_by_ordered_pair": [
+              208115,
+              208115,
+              256220
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 172966,
+              "zero_only": 5549582,
+              "same_only": 4872876,
+              "opposite_only": 76754,
+              "zero_and_same_only": 272608,
+              "zero_and_opposite_only": 224142,
+              "same_and_opposite_only": 117982,
+              "all_three": 152143
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 11266087,
+              "denominator": 11439053
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 172966,
+              "denominator": 11439053
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            -1,
+            -1
+          ],
+          "beam_signs": [
+            1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 51606248,
+            "near_zero_any": 10193456,
+            "same_speed_collision_any": 8096560,
+            "opposite_speed_collision_any": 8027988,
+            "any_signed_collision": 15655352,
+            "zero_or_signed_collision": 24913800,
+            "outside_all_three": 26692448,
+            "zero_by_ordered_axis": [
+              338136,
+              5068784,
+              5068784
+            ],
+            "same_collision_by_ordered_pair": [
+              3878096,
+              3878096,
+              528028
+            ],
+            "opposite_collision_by_ordered_pair": [
+              3878096,
+              3878096,
+              528028
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 26692448,
+              "zero_only": 9258448,
+              "same_only": 7246488,
+              "opposite_only": 7178812,
+              "zero_and_same_only": 380876,
+              "zero_and_opposite_only": 379980,
+              "same_and_opposite_only": 295044,
+              "all_three": 174152
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 3114225,
+              "denominator": 6450781
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 3336556,
+              "denominator": 6450781
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            -1,
+            1
+          ],
+          "beam_signs": [
+            -1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 10396337,
+            "near_zero_any": 5337623,
+            "same_speed_collision_any": 5272423,
+            "opposite_speed_collision_any": 499072,
+            "any_signed_collision": 5517679,
+            "zero_or_signed_collision": 10263597,
+            "outside_all_three": 132740,
+            "zero_by_ordered_axis": [
+              2639830,
+              279884,
+              2639830
+            ],
+            "same_collision_by_ordered_pair": [
+              2632351,
+              165647,
+              2632351
+            ],
+            "opposite_collision_by_ordered_pair": [
+              186642,
+              222680,
+              186642
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 132740,
+              "zero_only": 4745918,
+              "same_only": 4767571,
+              "opposite_only": 46854,
+              "zero_and_same_only": 251036,
+              "zero_and_opposite_only": 198402,
+              "same_and_opposite_only": 111549,
+              "all_three": 142267
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 10263597,
+              "denominator": 10396337
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 132740,
+              "denominator": 10396337
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            -1,
+            1
+          ],
+          "beam_signs": [
+            -1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 33896128,
+            "near_zero_any": 8483832,
+            "same_speed_collision_any": 6515056,
+            "opposite_speed_collision_any": 6448630,
+            "any_signed_collision": 12544608,
+            "zero_or_signed_collision": 20194912,
+            "outside_all_three": 13701216,
+            "zero_by_ordered_axis": [
+              4161760,
+              428536,
+              4161760
+            ],
+            "same_collision_by_ordered_pair": [
+              3118108,
+              445696,
+              3118108
+            ],
+            "opposite_collision_by_ordered_pair": [
+              3118108,
+              445696,
+              3118108
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 13701216,
+              "zero_only": 7650304,
+              "same_only": 5760176,
+              "opposite_only": 5694580,
+              "zero_and_same_only": 335802,
+              "zero_and_opposite_only": 334972,
+              "same_and_opposite_only": 256324,
+              "all_three": 162754
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 631091,
+              "denominator": 1059254
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 428163,
+              "denominator": 1059254
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            -1,
+            1
+          ],
+          "beam_signs": [
+            1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 8856753,
+            "near_zero_any": 3479349,
+            "same_speed_collision_any": 5371693,
+            "opposite_speed_collision_any": 553388,
+            "any_signed_collision": 5705307,
+            "zero_or_signed_collision": 8609313,
+            "outside_all_three": 247440,
+            "zero_by_ordered_axis": [
+              270195,
+              3093590,
+              270195
+            ],
+            "same_collision_by_ordered_pair": [
+              2689484,
+              151749,
+              2689484
+            ],
+            "opposite_collision_by_ordered_pair": [
+              203807,
+              247150,
+              203807
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 247440,
+              "zero_only": 2904006,
+              "same_only": 4890594,
+              "opposite_only": 121340,
+              "zero_and_same_only": 261325,
+              "zero_and_opposite_only": 212274,
+              "same_and_opposite_only": 118030,
+              "all_three": 101744
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 2869771,
+              "denominator": 2952251
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 82480,
+              "denominator": 2952251
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            -1,
+            1
+          ],
+          "beam_signs": [
+            1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 53235592,
+            "near_zero_any": 5698544,
+            "same_speed_collision_any": 8105304,
+            "opposite_speed_collision_any": 8036688,
+            "any_signed_collision": 15730008,
+            "zero_or_signed_collision": 20591016,
+            "outside_all_three": 32644576,
+            "zero_by_ordered_axis": [
+              408312,
+              5068656,
+              408312
+            ],
+            "same_collision_by_ordered_pair": [
+              3878348,
+              536184,
+              3878348
+            ],
+            "opposite_collision_by_ordered_pair": [
+              3878348,
+              536184,
+              3878348
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 32644576,
+              "zero_only": 4861008,
+              "same_only": 7332564,
+              "opposite_only": 7264904,
+              "zero_and_same_only": 360756,
+              "zero_and_opposite_only": 359800,
+              "same_and_opposite_only": 295004,
+              "all_three": 116980
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 2573877,
+              "denominator": 6654449
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 4080572,
+              "denominator": 6654449
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            1,
+            -1
+          ],
+          "beam_signs": [
+            -1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 10396337,
+            "near_zero_any": 5337623,
+            "same_speed_collision_any": 5272423,
+            "opposite_speed_collision_any": 499072,
+            "any_signed_collision": 5517679,
+            "zero_or_signed_collision": 10263597,
+            "outside_all_three": 132740,
+            "zero_by_ordered_axis": [
+              2639830,
+              2639830,
+              279884
+            ],
+            "same_collision_by_ordered_pair": [
+              165647,
+              2632351,
+              2632351
+            ],
+            "opposite_collision_by_ordered_pair": [
+              222680,
+              186642,
+              186642
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 132740,
+              "zero_only": 4745918,
+              "same_only": 4767571,
+              "opposite_only": 46854,
+              "zero_and_same_only": 251036,
+              "zero_and_opposite_only": 198402,
+              "same_and_opposite_only": 111549,
+              "all_three": 142267
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 10263597,
+              "denominator": 10396337
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 132740,
+              "denominator": 10396337
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            1,
+            -1
+          ],
+          "beam_signs": [
+            -1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 33896128,
+            "near_zero_any": 8483832,
+            "same_speed_collision_any": 6515056,
+            "opposite_speed_collision_any": 6448630,
+            "any_signed_collision": 12544608,
+            "zero_or_signed_collision": 20194912,
+            "outside_all_three": 13701216,
+            "zero_by_ordered_axis": [
+              4161760,
+              4161760,
+              428536
+            ],
+            "same_collision_by_ordered_pair": [
+              445696,
+              3118108,
+              3118108
+            ],
+            "opposite_collision_by_ordered_pair": [
+              445696,
+              3118108,
+              3118108
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 13701216,
+              "zero_only": 7650304,
+              "same_only": 5760176,
+              "opposite_only": 5694580,
+              "zero_and_same_only": 335802,
+              "zero_and_opposite_only": 334972,
+              "same_and_opposite_only": 256324,
+              "all_three": 162754
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 631091,
+              "denominator": 1059254
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 428163,
+              "denominator": 1059254
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            1,
+            -1
+          ],
+          "beam_signs": [
+            1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 8856753,
+            "near_zero_any": 3479349,
+            "same_speed_collision_any": 5371693,
+            "opposite_speed_collision_any": 553388,
+            "any_signed_collision": 5705307,
+            "zero_or_signed_collision": 8609313,
+            "outside_all_three": 247440,
+            "zero_by_ordered_axis": [
+              270195,
+              270195,
+              3093590
+            ],
+            "same_collision_by_ordered_pair": [
+              151749,
+              2689484,
+              2689484
+            ],
+            "opposite_collision_by_ordered_pair": [
+              247150,
+              203807,
+              203807
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 247440,
+              "zero_only": 2904006,
+              "same_only": 4890594,
+              "opposite_only": 121340,
+              "zero_and_same_only": 261325,
+              "zero_and_opposite_only": 212274,
+              "same_and_opposite_only": 118030,
+              "all_three": 101744
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 2869771,
+              "denominator": 2952251
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 82480,
+              "denominator": 2952251
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            1,
+            -1
+          ],
+          "beam_signs": [
+            1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 53235592,
+            "near_zero_any": 5698544,
+            "same_speed_collision_any": 8105304,
+            "opposite_speed_collision_any": 8036688,
+            "any_signed_collision": 15730008,
+            "zero_or_signed_collision": 20591016,
+            "outside_all_three": 32644576,
+            "zero_by_ordered_axis": [
+              408312,
+              408312,
+              5068656
+            ],
+            "same_collision_by_ordered_pair": [
+              536184,
+              3878348,
+              3878348
+            ],
+            "opposite_collision_by_ordered_pair": [
+              536184,
+              3878348,
+              3878348
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 32644576,
+              "zero_only": 4861008,
+              "same_only": 7332564,
+              "opposite_only": 7264904,
+              "zero_and_same_only": 360756,
+              "zero_and_opposite_only": 359800,
+              "same_and_opposite_only": 295004,
+              "all_three": 116980
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 2573877,
+              "denominator": 6654449
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 4080572,
+              "denominator": 6654449
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            1,
+            1
+          ],
+          "beam_signs": [
+            -1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 7958261,
+            "near_zero_any": 7667315,
+            "same_speed_collision_any": 430235,
+            "opposite_speed_collision_any": 572404,
+            "any_signed_collision": 841823,
+            "zero_or_signed_collision": 7794857,
+            "outside_all_three": 163404,
+            "zero_by_ordered_axis": [
+              2630635,
+              2630635,
+              2630635
+            ],
+            "same_collision_by_ordered_pair": [
+              145175,
+              145175,
+              145175
+            ],
+            "opposite_collision_by_ordered_pair": [
+              193772,
+              193772,
+              193772
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 163404,
+              "zero_only": 6953034,
+              "same_only": 17046,
+              "opposite_only": 107514,
+              "zero_and_same_only": 252373,
+              "zero_and_opposite_only": 304074,
+              "same_and_opposite_only": 2982,
+              "all_three": 157834
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 458521,
+              "denominator": 468133
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 9612,
+              "denominator": 468133
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            1,
+            1
+          ],
+          "beam_signs": [
+            -1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 30607136,
+            "near_zero_any": 12205712,
+            "same_speed_collision_any": 1124636,
+            "opposite_speed_collision_any": 1123164,
+            "any_signed_collision": 2061152,
+            "zero_or_signed_collision": 13215296,
+            "outside_all_three": 17391840,
+            "zero_by_ordered_axis": [
+              4157968,
+              4157968,
+              4157968
+            ],
+            "same_collision_by_ordered_pair": [
+              378288,
+              378288,
+              378288
+            ],
+            "opposite_collision_by_ordered_pair": [
+              378288,
+              378288,
+              378288
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 17391840,
+              "zero_only": 11154144,
+              "same_only": 501612,
+              "opposite_only": 500916,
+              "zero_and_same_only": 436376,
+              "zero_and_opposite_only": 435600,
+              "same_and_opposite_only": 7056,
+              "all_three": 179592
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 412978,
+              "denominator": 956473
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 543495,
+              "denominator": 956473
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            1,
+            1
+          ],
+          "beam_signs": [
+            1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 1241832,
+            "near_zero_any": 530340,
+            "same_speed_collision_any": 44202,
+            "opposite_speed_collision_any": 394902,
+            "any_signed_collision": 430878,
+            "zero_or_signed_collision": 938358,
+            "outside_all_three": 303474,
+            "zero_by_ordered_axis": [
+              177732,
+              177732,
+              177732
+            ],
+            "same_collision_by_ordered_pair": [
+              14828,
+              14828,
+              14828
+            ],
+            "opposite_collision_by_ordered_pair": [
+              133708,
+              133708,
+              133708
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 303474,
+              "zero_only": 507480,
+              "same_only": 26256,
+              "opposite_only": 375312,
+              "zero_and_same_only": 9720,
+              "zero_and_opposite_only": 11364,
+              "same_and_opposite_only": 6450,
+              "all_three": 1776
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 156393,
+              "denominator": 206972
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 50579,
+              "denominator": 206972
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            1,
+            1
+          ],
+          "beam_signs": [
+            1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 49483280,
+            "near_zero_any": 946176,
+            "same_speed_collision_any": 1327736,
+            "opposite_speed_collision_any": 1325628,
+            "any_signed_collision": 2638496,
+            "zero_or_signed_collision": 3547616,
+            "outside_all_three": 45935664,
+            "zero_by_ordered_axis": [
+              316544,
+              316544,
+              316544
+            ],
+            "same_collision_by_ordered_pair": [
+              445072,
+              445072,
+              445072
+            ],
+            "opposite_collision_by_ordered_pair": [
+              445072,
+              445072,
+              445072
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 45935664,
+              "zero_only": 909120,
+              "same_only": 1295348,
+              "opposite_only": 1293240,
+              "zero_and_same_only": 17520,
+              "zero_and_opposite_only": 17520,
+              "same_and_opposite_only": 12852,
+              "all_three": 2016
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 221726,
+              "denominator": 3092705
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 2870979,
+              "denominator": 3092705
+            }
+          }
+        }
+      ]
+    },
+    {
+      "threshold": {
+        "numerator": 1,
+        "denominator": 10
+      },
+      "total": {
+        "retained_cells": 780057217,
+        "near_zero_any": 222046655,
+        "same_speed_collision_any": 183900697,
+        "opposite_speed_collision_any": 125886125,
+        "any_signed_collision": 289999867,
+        "zero_or_signed_collision": 465537637,
+        "outside_all_three": 314519580,
+        "zero_by_ordered_axis": [
+          79225506,
+          79225506,
+          79225506
+        ],
+        "same_collision_by_ordered_pair": [
+          64342677,
+          64342677,
+          64342677
+        ],
+        "opposite_collision_by_ordered_pair": [
+          45114288,
+          45114288,
+          45114288
+        ],
+        "ordered_pair_labels": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "mutually_exclusive_touch_categories": {
+          "none": 314519580,
+          "zero_only": 175537770,
+          "same_only": 144919964,
+          "opposite_only": 88978152,
+          "zero_and_same_only": 19193778,
+          "zero_and_opposite_only": 17121018,
+          "same_and_opposite_only": 9592866,
+          "all_three": 10194089
+        },
+        "fraction_retained_touching_any": {
+          "numerator": 465537637,
+          "denominator": 780057217
+        },
+        "fraction_retained_outside_all": {
+          "numerator": 314519580,
+          "denominator": 780057217
+        }
+      },
+      "per_beam_sign": [
+        {
+          "beam_signs": [
+            -1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 63761303,
+            "near_zero_any": 34663739,
+            "same_speed_collision_any": 33816053,
+            "opposite_speed_collision_any": 5819690,
+            "any_signed_collision": 36405719,
+            "zero_or_signed_collision": 63489407,
+            "outside_all_three": 271896,
+            "zero_by_ordered_axis": [
+              12559908,
+              12559908,
+              12559908
+            ],
+            "same_collision_by_ordered_pair": [
+              11939389,
+              11939389,
+              11939389
+            ],
+            "opposite_collision_by_ordered_pair": [
+              2321303,
+              2321303,
+              2321303
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 271896,
+              "zero_only": 27083688,
+              "same_only": 27371892,
+              "opposite_only": 365604,
+              "zero_and_same_only": 3214137,
+              "zero_and_opposite_only": 2224062,
+              "same_and_opposite_only": 1088172,
+              "all_three": 2141852
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 63489407,
+              "denominator": 63761303
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 271896,
+              "denominator": 63761303
+            }
+          }
+        },
+        {
+          "beam_signs": [
+            -1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 230868656,
+            "near_zero_any": 61064384,
+            "same_speed_collision_any": 48611168,
+            "opposite_speed_collision_any": 47675048,
+            "any_signed_collision": 90185744,
+            "zero_or_signed_collision": 137246768,
+            "outside_all_three": 93621888,
+            "zero_by_ordered_axis": [
+              21817344,
+              21817344,
+              21817344
+            ],
+            "same_collision_by_ordered_pair": [
+              16977956,
+              16977956,
+              16977956
+            ],
+            "opposite_collision_by_ordered_pair": [
+              16977956,
+              16977956,
+              16977956
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 93621888,
+              "zero_only": 47061024,
+              "same_only": 36887424,
+              "opposite_only": 35981376,
+              "zero_and_same_only": 5623272,
+              "zero_and_opposite_only": 5593200,
+              "same_and_opposite_only": 3313584,
+              "all_three": 2786888
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 8577923,
+              "denominator": 14429291
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 5851368,
+              "denominator": 14429291
+            }
+          }
+        },
+        {
+          "beam_signs": [
+            1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 71647506,
+            "near_zero_any": 40987836,
+            "same_speed_collision_any": 35051280,
+            "opposite_speed_collision_any": 7041339,
+            "any_signed_collision": 38648844,
+            "zero_or_signed_collision": 71144526,
+            "outside_all_three": 502980,
+            "zero_by_ordered_axis": [
+              14767990,
+              14767990,
+              14767990
+            ],
+            "same_collision_by_ordered_pair": [
+              12364348,
+              12364348,
+              12364348
+            ],
+            "opposite_collision_by_ordered_pair": [
+              2754045,
+              2754045,
+              2754045
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 502980,
+              "zero_only": 32495682,
+              "same_only": 27992400,
+              "opposite_only": 1003332,
+              "zero_and_same_only": 3615105,
+              "zero_and_opposite_only": 2594232,
+              "same_and_opposite_only": 1160958,
+              "all_three": 2282817
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 11857421,
+              "denominator": 11941251
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 83830,
+              "denominator": 11941251
+            }
+          }
+        },
+        {
+          "beam_signs": [
+            1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 413779752,
+            "near_zero_any": 85330696,
+            "same_speed_collision_any": 66422196,
+            "opposite_speed_collision_any": 65350048,
+            "any_signed_collision": 124759560,
+            "zero_or_signed_collision": 193656936,
+            "outside_all_three": 220122816,
+            "zero_by_ordered_axis": [
+              30080264,
+              30080264,
+              30080264
+            ],
+            "same_collision_by_ordered_pair": [
+              23060984,
+              23060984,
+              23060984
+            ],
+            "opposite_collision_by_ordered_pair": [
+              23060984,
+              23060984,
+              23060984
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 220122816,
+              "zero_only": 68897376,
+              "same_only": 52668248,
+              "opposite_only": 51627840,
+              "zero_and_same_only": 6741264,
+              "zero_and_opposite_only": 6709524,
+              "same_and_opposite_only": 4030152,
+              "all_three": 2982532
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 8069039,
+              "denominator": 17240823
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 9171784,
+              "denominator": 17240823
+            }
+          }
+        }
+      ],
+      "per_wedge_sign": [
+        {
+          "wedge_signs": [
+            -1,
+            -1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 59289208,
+            "near_zero_any": 26318944,
+            "same_speed_collision_any": 4864174,
+            "opposite_speed_collision_any": 4943467,
+            "any_signed_collision": 8740522,
+            "zero_or_signed_collision": 30605620,
+            "outside_all_three": 28683588,
+            "zero_by_ordered_axis": [
+              9188541,
+              9188541,
+              9188541
+            ],
+            "same_collision_by_ordered_pair": [
+              1652546,
+              1652546,
+              1652546
+            ],
+            "opposite_collision_by_ordered_pair": [
+              1682543,
+              1682543,
+              1682543
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 28683588,
+              "zero_only": 21865098,
+              "same_only": 2050554,
+              "opposite_only": 2165370,
+              "zero_and_same_only": 1746501,
+              "zero_and_opposite_only": 1710978,
+              "same_and_opposite_only": 70752,
+              "all_three": 996367
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 7651405,
+              "denominator": 14822302
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 7170897,
+              "denominator": 14822302
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            -1,
+            -1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 104107690,
+            "near_zero_any": 28984243,
+            "same_speed_collision_any": 28546682,
+            "opposite_speed_collision_any": 18810719,
+            "any_signed_collision": 44414934,
+            "zero_or_signed_collision": 67039774,
+            "outside_all_three": 37067916,
+            "zero_by_ordered_axis": [
+              10937182,
+              10937182,
+              9306369
+            ],
+            "same_collision_by_ordered_pair": [
+              2953738,
+              13537278,
+              13537278
+            ],
+            "opposite_collision_by_ordered_pair": [
+              3026902,
+              8656393,
+              8656393
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 37067916,
+              "zero_only": 22624840,
+              "same_only": 22944337,
+              "opposite_only": 13554034,
+              "zero_and_same_only": 2659878,
+              "zero_and_opposite_only": 2314218,
+              "same_and_opposite_only": 1557160,
+              "all_three": 1385307
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 33519887,
+              "denominator": 52053845
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 18533958,
+              "denominator": 52053845
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            -1,
+            1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 104107690,
+            "near_zero_any": 28984243,
+            "same_speed_collision_any": 28546682,
+            "opposite_speed_collision_any": 18810719,
+            "any_signed_collision": 44414934,
+            "zero_or_signed_collision": 67039774,
+            "outside_all_three": 37067916,
+            "zero_by_ordered_axis": [
+              10937182,
+              9306369,
+              10937182
+            ],
+            "same_collision_by_ordered_pair": [
+              13537278,
+              2953738,
+              13537278
+            ],
+            "opposite_collision_by_ordered_pair": [
+              8656393,
+              3026902,
+              8656393
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 37067916,
+              "zero_only": 22624840,
+              "same_only": 22944337,
+              "opposite_only": 13554034,
+              "zero_and_same_only": 2659878,
+              "zero_and_opposite_only": 2314218,
+              "same_and_opposite_only": 1557160,
+              "all_three": 1385307
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 33519887,
+              "denominator": 52053845
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 18533958,
+              "denominator": 52053845
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            -1,
+            1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 106384810,
+            "near_zero_any": 27598159,
+            "same_speed_collision_any": 28733940,
+            "opposite_speed_collision_any": 19010622,
+            "any_signed_collision": 44826444,
+            "zero_or_signed_collision": 66122972,
+            "outside_all_three": 40261838,
+            "zero_by_ordered_axis": [
+              10839260,
+              9467343,
+              9467343
+            ],
+            "same_collision_by_ordered_pair": [
+              13547613,
+              13547613,
+              3118254
+            ],
+            "opposite_collision_by_ordered_pair": [
+              8665813,
+              8665813,
+              3206154
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 40261838,
+              "zero_only": 21296528,
+              "same_only": 23178939,
+              "opposite_only": 13790202,
+              "zero_and_same_only": 2636883,
+              "zero_and_opposite_only": 2302302,
+              "same_and_opposite_only": 1555672,
+              "all_three": 1362446
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 33061486,
+              "denominator": 53192405
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 20130919,
+              "denominator": 53192405
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            -1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 104107690,
+            "near_zero_any": 28984243,
+            "same_speed_collision_any": 28546682,
+            "opposite_speed_collision_any": 18810719,
+            "any_signed_collision": 44414934,
+            "zero_or_signed_collision": 67039774,
+            "outside_all_three": 37067916,
+            "zero_by_ordered_axis": [
+              9306369,
+              10937182,
+              10937182
+            ],
+            "same_collision_by_ordered_pair": [
+              13537278,
+              13537278,
+              2953738
+            ],
+            "opposite_collision_by_ordered_pair": [
+              8656393,
+              8656393,
+              3026902
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 37067916,
+              "zero_only": 22624840,
+              "same_only": 22944337,
+              "opposite_only": 13554034,
+              "zero_and_same_only": 2659878,
+              "zero_and_opposite_only": 2314218,
+              "same_and_opposite_only": 1557160,
+              "all_three": 1385307
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 33519887,
+              "denominator": 52053845
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 18533958,
+              "denominator": 52053845
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            -1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 106384810,
+            "near_zero_any": 27598159,
+            "same_speed_collision_any": 28733940,
+            "opposite_speed_collision_any": 19010622,
+            "any_signed_collision": 44826444,
+            "zero_or_signed_collision": 66122972,
+            "outside_all_three": 40261838,
+            "zero_by_ordered_axis": [
+              9467343,
+              10839260,
+              9467343
+            ],
+            "same_collision_by_ordered_pair": [
+              13547613,
+              3118254,
+              13547613
+            ],
+            "opposite_collision_by_ordered_pair": [
+              8665813,
+              3206154,
+              8665813
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 40261838,
+              "zero_only": 21296528,
+              "same_only": 23178939,
+              "opposite_only": 13790202,
+              "zero_and_same_only": 2636883,
+              "zero_and_opposite_only": 2302302,
+              "same_and_opposite_only": 1555672,
+              "all_three": 1362446
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 33061486,
+              "denominator": 53192405
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 20130919,
+              "denominator": 53192405
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 106384810,
+            "near_zero_any": 27598159,
+            "same_speed_collision_any": 28733940,
+            "opposite_speed_collision_any": 19010622,
+            "any_signed_collision": 44826444,
+            "zero_or_signed_collision": 66122972,
+            "outside_all_three": 40261838,
+            "zero_by_ordered_axis": [
+              9467343,
+              9467343,
+              10839260
+            ],
+            "same_collision_by_ordered_pair": [
+              3118254,
+              13547613,
+              13547613
+            ],
+            "opposite_collision_by_ordered_pair": [
+              3206154,
+              8665813,
+              8665813
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 40261838,
+              "zero_only": 21296528,
+              "same_only": 23178939,
+              "opposite_only": 13790202,
+              "zero_and_same_only": 2636883,
+              "zero_and_opposite_only": 2302302,
+              "same_and_opposite_only": 1555672,
+              "all_three": 1362446
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 33061486,
+              "denominator": 53192405
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 20130919,
+              "denominator": 53192405
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 89290509,
+            "near_zero_any": 25980505,
+            "same_speed_collision_any": 7194657,
+            "opposite_speed_collision_any": 7478635,
+            "any_signed_collision": 13535211,
+            "zero_or_signed_collision": 35443779,
+            "outside_all_three": 53846730,
+            "zero_by_ordered_axis": [
+              9082286,
+              9082286,
+              9082286
+            ],
+            "same_collision_by_ordered_pair": [
+              2448357,
+              2448357,
+              2448357
+            ],
+            "opposite_collision_by_ordered_pair": [
+              2554277,
+              2554277,
+              2554277
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 53846730,
+              "zero_only": 21908568,
+              "same_only": 4499582,
+              "opposite_only": 4780074,
+              "zero_and_same_only": 1556994,
+              "zero_and_opposite_only": 1560480,
+              "same_and_opposite_only": 183618,
+              "all_three": 954463
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 1687799,
+              "denominator": 4251929
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 2564130,
+              "denominator": 4251929
+            }
+          }
+        }
+      ],
+      "per_joint_sign_orthant": [
+        {
+          "wedge_signs": [
+            -1,
+            -1,
+            -1
+          ],
+          "beam_signs": [
+            -1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 0,
+            "near_zero_any": 0,
+            "same_speed_collision_any": 0,
+            "opposite_speed_collision_any": 0,
+            "any_signed_collision": 0,
+            "zero_or_signed_collision": 0,
+            "outside_all_three": 0,
+            "zero_by_ordered_axis": [
+              0,
+              0,
+              0
+            ],
+            "same_collision_by_ordered_pair": [
+              0,
+              0,
+              0
+            ],
+            "opposite_collision_by_ordered_pair": [
+              0,
+              0,
+              0
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 0,
+              "zero_only": 0,
+              "same_only": 0,
+              "opposite_only": 0,
+              "zero_and_same_only": 0,
+              "zero_and_opposite_only": 0,
+              "same_and_opposite_only": 0,
+              "all_three": 0
+            },
+            "fraction_retained_touching_any": null,
+            "fraction_retained_outside_all": null
+          }
+        },
+        {
+          "wedge_signs": [
+            -1,
+            -1,
+            -1
+          ],
+          "beam_signs": [
+            -1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 0,
+            "near_zero_any": 0,
+            "same_speed_collision_any": 0,
+            "opposite_speed_collision_any": 0,
+            "any_signed_collision": 0,
+            "zero_or_signed_collision": 0,
+            "outside_all_three": 0,
+            "zero_by_ordered_axis": [
+              0,
+              0,
+              0
+            ],
+            "same_collision_by_ordered_pair": [
+              0,
+              0,
+              0
+            ],
+            "opposite_collision_by_ordered_pair": [
+              0,
+              0,
+              0
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 0,
+              "zero_only": 0,
+              "same_only": 0,
+              "opposite_only": 0,
+              "zero_and_same_only": 0,
+              "zero_and_opposite_only": 0,
+              "same_and_opposite_only": 0,
+              "all_three": 0
+            },
+            "fraction_retained_touching_any": null,
+            "fraction_retained_outside_all": null
+          }
+        },
+        {
+          "wedge_signs": [
+            -1,
+            -1,
+            -1
+          ],
+          "beam_signs": [
+            1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 9518256,
+            "near_zero_any": 9278760,
+            "same_speed_collision_any": 1008162,
+            "opposite_speed_collision_any": 1092729,
+            "any_signed_collision": 1665234,
+            "zero_or_signed_collision": 9436956,
+            "outside_all_three": 81300,
+            "zero_by_ordered_axis": [
+              3266637,
+              3266637,
+              3266637
+            ],
+            "same_collision_by_ordered_pair": [
+              344102,
+              344102,
+              344102
+            ],
+            "opposite_collision_by_ordered_pair": [
+              374099,
+              374099,
+              374099
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 81300,
+              "zero_only": 7771722,
+              "same_only": 19962,
+              "opposite_only": 135834,
+              "zero_and_same_only": 552543,
+              "zero_and_opposite_only": 521238,
+              "same_and_opposite_only": 2400,
+              "all_three": 433257
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 786413,
+              "denominator": 793188
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 6775,
+              "denominator": 793188
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            -1,
+            -1,
+            -1
+          ],
+          "beam_signs": [
+            1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 49770952,
+            "near_zero_any": 17040184,
+            "same_speed_collision_any": 3856012,
+            "opposite_speed_collision_any": 3850738,
+            "any_signed_collision": 7075288,
+            "zero_or_signed_collision": 21168664,
+            "outside_all_three": 28602288,
+            "zero_by_ordered_axis": [
+              5921904,
+              5921904,
+              5921904
+            ],
+            "same_collision_by_ordered_pair": [
+              1308444,
+              1308444,
+              1308444
+            ],
+            "opposite_collision_by_ordered_pair": [
+              1308444,
+              1308444,
+              1308444
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 28602288,
+              "zero_only": 14093376,
+              "same_only": 2030592,
+              "opposite_only": 2029536,
+              "zero_and_same_only": 1193958,
+              "zero_and_opposite_only": 1189740,
+              "same_and_opposite_only": 68352,
+              "all_three": 563110
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 240553,
+              "denominator": 565579
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 325026,
+              "denominator": 565579
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            -1,
+            -1,
+            1
+          ],
+          "beam_signs": [
+            -1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 8204677,
+            "near_zero_any": 3384201,
+            "same_speed_collision_any": 5416053,
+            "opposite_speed_collision_any": 757725,
+            "any_signed_collision": 5765347,
+            "zero_or_signed_collision": 8163705,
+            "outside_all_three": 40972,
+            "zero_by_ordered_axis": [
+              483178,
+              483178,
+              2760164
+            ],
+            "same_collision_by_ordered_pair": [
+              280301,
+              2732613,
+              2732613
+            ],
+            "opposite_collision_by_ordered_pair": [
+              308416,
+              317489,
+              317489
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 40972,
+              "zero_only": 2398358,
+              "same_only": 4551572,
+              "opposite_only": 48148,
+              "zero_and_same_only": 456050,
+              "zero_and_opposite_only": 301146,
+              "same_and_opposite_only": 179784,
+              "all_three": 228647
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 8163705,
+              "denominator": 8204677
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 40972,
+              "denominator": 8204677
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            -1,
+            -1,
+            1
+          ],
+          "beam_signs": [
+            -1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 32857712,
+            "near_zero_any": 6497344,
+            "same_speed_collision_any": 7615244,
+            "opposite_speed_collision_any": 7460116,
+            "any_signed_collision": 14227872,
+            "zero_or_signed_collision": 18729104,
+            "outside_all_three": 14128608,
+            "zero_by_ordered_axis": [
+              1212008,
+              1212008,
+              4579440
+            ],
+            "same_collision_by_ordered_pair": [
+              894196,
+              3550560,
+              3550560
+            ],
+            "opposite_collision_by_ordered_pair": [
+              894196,
+              3550560,
+              3550560
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 14128608,
+              "zero_only": 4501232,
+              "same_only": 5917158,
+              "opposite_only": 5766916,
+              "zero_and_same_only": 850598,
+              "zero_and_opposite_only": 845712,
+              "same_and_opposite_only": 547686,
+              "all_three": 299802
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 1170569,
+              "denominator": 2053607
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 883038,
+              "denominator": 2053607
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            -1,
+            -1,
+            1
+          ],
+          "beam_signs": [
+            1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 11439053,
+            "near_zero_any": 6494794,
+            "same_speed_collision_any": 5717193,
+            "opposite_speed_collision_any": 970736,
+            "any_signed_collision": 6125691,
+            "zero_or_signed_collision": 11401501,
+            "outside_all_three": 37552,
+            "zero_by_ordered_axis": [
+              3292580,
+              3292580,
+              453101
+            ],
+            "same_collision_by_ordered_pair": [
+              386749,
+              2833001,
+              2833001
+            ],
+            "opposite_collision_by_ordered_pair": [
+              431798,
+              367240,
+              367240
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 37552,
+              "zero_only": 5275810,
+              "same_only": 4641015,
+              "opposite_only": 76086,
+              "zero_and_same_only": 513940,
+              "zero_and_opposite_only": 332412,
+              "same_and_opposite_only": 189606,
+              "all_three": 372632
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 11401501,
+              "denominator": 11439053
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 37552,
+              "denominator": 11439053
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            -1,
+            -1,
+            1
+          ],
+          "beam_signs": [
+            1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 51606248,
+            "near_zero_any": 12607904,
+            "same_speed_collision_any": 9798192,
+            "opposite_speed_collision_any": 9622142,
+            "any_signed_collision": 18296024,
+            "zero_or_signed_collision": 28745464,
+            "outside_all_three": 22860784,
+            "zero_by_ordered_axis": [
+              5949416,
+              5949416,
+              1513664
+            ],
+            "same_collision_by_ordered_pair": [
+              1392492,
+              4421104,
+              4421104
+            ],
+            "opposite_collision_by_ordered_pair": [
+              1392492,
+              4421104,
+              4421104
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 22860784,
+              "zero_only": 10449440,
+              "same_only": 7834592,
+              "opposite_only": 7662884,
+              "zero_and_same_only": 839290,
+              "zero_and_opposite_only": 834948,
+              "same_and_opposite_only": 640084,
+              "all_three": 484226
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 3593183,
+              "denominator": 6450781
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 2857598,
+              "denominator": 6450781
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            -1,
+            1,
+            -1
+          ],
+          "beam_signs": [
+            -1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 8204677,
+            "near_zero_any": 3384201,
+            "same_speed_collision_any": 5416053,
+            "opposite_speed_collision_any": 757725,
+            "any_signed_collision": 5765347,
+            "zero_or_signed_collision": 8163705,
+            "outside_all_three": 40972,
+            "zero_by_ordered_axis": [
+              483178,
+              2760164,
+              483178
+            ],
+            "same_collision_by_ordered_pair": [
+              2732613,
+              280301,
+              2732613
+            ],
+            "opposite_collision_by_ordered_pair": [
+              317489,
+              308416,
+              317489
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 40972,
+              "zero_only": 2398358,
+              "same_only": 4551572,
+              "opposite_only": 48148,
+              "zero_and_same_only": 456050,
+              "zero_and_opposite_only": 301146,
+              "same_and_opposite_only": 179784,
+              "all_three": 228647
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 8163705,
+              "denominator": 8204677
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 40972,
+              "denominator": 8204677
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            -1,
+            1,
+            -1
+          ],
+          "beam_signs": [
+            -1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 32857712,
+            "near_zero_any": 6497344,
+            "same_speed_collision_any": 7615244,
+            "opposite_speed_collision_any": 7460116,
+            "any_signed_collision": 14227872,
+            "zero_or_signed_collision": 18729104,
+            "outside_all_three": 14128608,
+            "zero_by_ordered_axis": [
+              1212008,
+              4579440,
+              1212008
+            ],
+            "same_collision_by_ordered_pair": [
+              3550560,
+              894196,
+              3550560
+            ],
+            "opposite_collision_by_ordered_pair": [
+              3550560,
+              894196,
+              3550560
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 14128608,
+              "zero_only": 4501232,
+              "same_only": 5917158,
+              "opposite_only": 5766916,
+              "zero_and_same_only": 850598,
+              "zero_and_opposite_only": 845712,
+              "same_and_opposite_only": 547686,
+              "all_three": 299802
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 1170569,
+              "denominator": 2053607
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 883038,
+              "denominator": 2053607
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            -1,
+            1,
+            -1
+          ],
+          "beam_signs": [
+            1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 11439053,
+            "near_zero_any": 6494794,
+            "same_speed_collision_any": 5717193,
+            "opposite_speed_collision_any": 970736,
+            "any_signed_collision": 6125691,
+            "zero_or_signed_collision": 11401501,
+            "outside_all_three": 37552,
+            "zero_by_ordered_axis": [
+              3292580,
+              453101,
+              3292580
+            ],
+            "same_collision_by_ordered_pair": [
+              2833001,
+              386749,
+              2833001
+            ],
+            "opposite_collision_by_ordered_pair": [
+              367240,
+              431798,
+              367240
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 37552,
+              "zero_only": 5275810,
+              "same_only": 4641015,
+              "opposite_only": 76086,
+              "zero_and_same_only": 513940,
+              "zero_and_opposite_only": 332412,
+              "same_and_opposite_only": 189606,
+              "all_three": 372632
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 11401501,
+              "denominator": 11439053
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 37552,
+              "denominator": 11439053
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            -1,
+            1,
+            -1
+          ],
+          "beam_signs": [
+            1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 51606248,
+            "near_zero_any": 12607904,
+            "same_speed_collision_any": 9798192,
+            "opposite_speed_collision_any": 9622142,
+            "any_signed_collision": 18296024,
+            "zero_or_signed_collision": 28745464,
+            "outside_all_three": 22860784,
+            "zero_by_ordered_axis": [
+              5949416,
+              1513664,
+              5949416
+            ],
+            "same_collision_by_ordered_pair": [
+              4421104,
+              1392492,
+              4421104
+            ],
+            "opposite_collision_by_ordered_pair": [
+              4421104,
+              1392492,
+              4421104
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 22860784,
+              "zero_only": 10449440,
+              "same_only": 7834592,
+              "opposite_only": 7662884,
+              "zero_and_same_only": 839290,
+              "zero_and_opposite_only": 834948,
+              "same_and_opposite_only": 640084,
+              "all_three": 484226
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 3593183,
+              "denominator": 6450781
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 2857598,
+              "denominator": 6450781
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            -1,
+            1,
+            1
+          ],
+          "beam_signs": [
+            -1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 10396337,
+            "near_zero_any": 5587851,
+            "same_speed_collision_any": 5561093,
+            "opposite_speed_collision_any": 874282,
+            "any_signed_collision": 5903083,
+            "zero_or_signed_collision": 10360705,
+            "outside_all_three": 35632,
+            "zero_by_ordered_axis": [
+              503776,
+              2791087,
+              2791087
+            ],
+            "same_collision_by_ordered_pair": [
+              2767676,
+              2767676,
+              355343
+            ],
+            "opposite_collision_by_ordered_pair": [
+              341646,
+              341646,
+              376454
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 35632,
+              "zero_only": 4457622,
+              "same_only": 4552300,
+              "opposite_only": 40572,
+              "zero_and_same_only": 476501,
+              "zero_and_opposite_only": 301418,
+              "same_and_opposite_only": 179982,
+              "all_three": 352310
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 10360705,
+              "denominator": 10396337
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 35632,
+              "denominator": 10396337
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            -1,
+            1,
+            1
+          ],
+          "beam_signs": [
+            -1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 33896128,
+            "near_zero_any": 9537424,
+            "same_speed_collision_any": 7730888,
+            "opposite_speed_collision_any": 7576280,
+            "any_signed_collision": 14304048,
+            "zero_or_signed_collision": 21886768,
+            "outside_all_three": 12009360,
+            "zero_by_ordered_axis": [
+              1116488,
+              4573096,
+              4573096
+            ],
+            "same_collision_by_ordered_pair": [
+              3547356,
+              3547356,
+              1014280
+            ],
+            "opposite_collision_by_ordered_pair": [
+              3547356,
+              3547356,
+              1014280
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 12009360,
+              "zero_only": 7582720,
+              "same_only": 5976686,
+              "opposite_only": 5826352,
+              "zero_and_same_only": 751082,
+              "zero_and_opposite_only": 746808,
+              "same_and_opposite_only": 546306,
+              "all_three": 456814
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 1367923,
+              "denominator": 2118508
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 750585,
+              "denominator": 2118508
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            -1,
+            1,
+            1
+          ],
+          "beam_signs": [
+            1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 8856753,
+            "near_zero_any": 3830788,
+            "same_speed_collision_any": 5567299,
+            "opposite_speed_collision_any": 861904,
+            "any_signed_collision": 6000361,
+            "zero_or_signed_collision": 8776867,
+            "outside_all_three": 79886,
+            "zero_by_ordered_axis": [
+              3270804,
+              469120,
+              469120
+            ],
+            "same_collision_by_ordered_pair": [
+              2787393,
+              2787393,
+              327303
+            ],
+            "opposite_collision_by_ordered_pair": [
+              331623,
+              331623,
+              394092
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 79886,
+              "zero_only": 2776506,
+              "same_only": 4655501,
+              "opposite_only": 100542,
+              "zero_and_same_only": 482956,
+              "zero_and_opposite_only": 332520,
+              "same_and_opposite_only": 190036,
+              "all_three": 238806
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 8776867,
+              "denominator": 8856753
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 79886,
+              "denominator": 8856753
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            -1,
+            1,
+            1
+          ],
+          "beam_signs": [
+            1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 53235592,
+            "near_zero_any": 8642096,
+            "same_speed_collision_any": 9874660,
+            "opposite_speed_collision_any": 9698156,
+            "any_signed_collision": 18618952,
+            "zero_or_signed_collision": 25098632,
+            "outside_all_three": 28136960,
+            "zero_by_ordered_axis": [
+              5948192,
+              1634040,
+              1634040
+            ],
+            "same_collision_by_ordered_pair": [
+              4445188,
+              4445188,
+              1421328
+            ],
+            "opposite_collision_by_ordered_pair": [
+              4445188,
+              4445188,
+              1421328
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 28136960,
+              "zero_only": 6479680,
+              "same_only": 7994452,
+              "opposite_only": 7822736,
+              "zero_and_same_only": 926344,
+              "zero_and_opposite_only": 921556,
+              "same_and_opposite_only": 639348,
+              "all_three": 314516
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 3137329,
+              "denominator": 6654449
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 3517120,
+              "denominator": 6654449
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            -1,
+            -1
+          ],
+          "beam_signs": [
+            -1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 8204677,
+            "near_zero_any": 3384201,
+            "same_speed_collision_any": 5416053,
+            "opposite_speed_collision_any": 757725,
+            "any_signed_collision": 5765347,
+            "zero_or_signed_collision": 8163705,
+            "outside_all_three": 40972,
+            "zero_by_ordered_axis": [
+              2760164,
+              483178,
+              483178
+            ],
+            "same_collision_by_ordered_pair": [
+              2732613,
+              2732613,
+              280301
+            ],
+            "opposite_collision_by_ordered_pair": [
+              317489,
+              317489,
+              308416
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 40972,
+              "zero_only": 2398358,
+              "same_only": 4551572,
+              "opposite_only": 48148,
+              "zero_and_same_only": 456050,
+              "zero_and_opposite_only": 301146,
+              "same_and_opposite_only": 179784,
+              "all_three": 228647
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 8163705,
+              "denominator": 8204677
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 40972,
+              "denominator": 8204677
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            -1,
+            -1
+          ],
+          "beam_signs": [
+            -1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 32857712,
+            "near_zero_any": 6497344,
+            "same_speed_collision_any": 7615244,
+            "opposite_speed_collision_any": 7460116,
+            "any_signed_collision": 14227872,
+            "zero_or_signed_collision": 18729104,
+            "outside_all_three": 14128608,
+            "zero_by_ordered_axis": [
+              4579440,
+              1212008,
+              1212008
+            ],
+            "same_collision_by_ordered_pair": [
+              3550560,
+              3550560,
+              894196
+            ],
+            "opposite_collision_by_ordered_pair": [
+              3550560,
+              3550560,
+              894196
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 14128608,
+              "zero_only": 4501232,
+              "same_only": 5917158,
+              "opposite_only": 5766916,
+              "zero_and_same_only": 850598,
+              "zero_and_opposite_only": 845712,
+              "same_and_opposite_only": 547686,
+              "all_three": 299802
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 1170569,
+              "denominator": 2053607
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 883038,
+              "denominator": 2053607
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            -1,
+            -1
+          ],
+          "beam_signs": [
+            1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 11439053,
+            "near_zero_any": 6494794,
+            "same_speed_collision_any": 5717193,
+            "opposite_speed_collision_any": 970736,
+            "any_signed_collision": 6125691,
+            "zero_or_signed_collision": 11401501,
+            "outside_all_three": 37552,
+            "zero_by_ordered_axis": [
+              453101,
+              3292580,
+              3292580
+            ],
+            "same_collision_by_ordered_pair": [
+              2833001,
+              2833001,
+              386749
+            ],
+            "opposite_collision_by_ordered_pair": [
+              367240,
+              367240,
+              431798
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 37552,
+              "zero_only": 5275810,
+              "same_only": 4641015,
+              "opposite_only": 76086,
+              "zero_and_same_only": 513940,
+              "zero_and_opposite_only": 332412,
+              "same_and_opposite_only": 189606,
+              "all_three": 372632
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 11401501,
+              "denominator": 11439053
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 37552,
+              "denominator": 11439053
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            -1,
+            -1
+          ],
+          "beam_signs": [
+            1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 51606248,
+            "near_zero_any": 12607904,
+            "same_speed_collision_any": 9798192,
+            "opposite_speed_collision_any": 9622142,
+            "any_signed_collision": 18296024,
+            "zero_or_signed_collision": 28745464,
+            "outside_all_three": 22860784,
+            "zero_by_ordered_axis": [
+              1513664,
+              5949416,
+              5949416
+            ],
+            "same_collision_by_ordered_pair": [
+              4421104,
+              4421104,
+              1392492
+            ],
+            "opposite_collision_by_ordered_pair": [
+              4421104,
+              4421104,
+              1392492
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 22860784,
+              "zero_only": 10449440,
+              "same_only": 7834592,
+              "opposite_only": 7662884,
+              "zero_and_same_only": 839290,
+              "zero_and_opposite_only": 834948,
+              "same_and_opposite_only": 640084,
+              "all_three": 484226
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 3593183,
+              "denominator": 6450781
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 2857598,
+              "denominator": 6450781
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            -1,
+            1
+          ],
+          "beam_signs": [
+            -1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 10396337,
+            "near_zero_any": 5587851,
+            "same_speed_collision_any": 5561093,
+            "opposite_speed_collision_any": 874282,
+            "any_signed_collision": 5903083,
+            "zero_or_signed_collision": 10360705,
+            "outside_all_three": 35632,
+            "zero_by_ordered_axis": [
+              2791087,
+              503776,
+              2791087
+            ],
+            "same_collision_by_ordered_pair": [
+              2767676,
+              355343,
+              2767676
+            ],
+            "opposite_collision_by_ordered_pair": [
+              341646,
+              376454,
+              341646
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 35632,
+              "zero_only": 4457622,
+              "same_only": 4552300,
+              "opposite_only": 40572,
+              "zero_and_same_only": 476501,
+              "zero_and_opposite_only": 301418,
+              "same_and_opposite_only": 179982,
+              "all_three": 352310
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 10360705,
+              "denominator": 10396337
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 35632,
+              "denominator": 10396337
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            -1,
+            1
+          ],
+          "beam_signs": [
+            -1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 33896128,
+            "near_zero_any": 9537424,
+            "same_speed_collision_any": 7730888,
+            "opposite_speed_collision_any": 7576280,
+            "any_signed_collision": 14304048,
+            "zero_or_signed_collision": 21886768,
+            "outside_all_three": 12009360,
+            "zero_by_ordered_axis": [
+              4573096,
+              1116488,
+              4573096
+            ],
+            "same_collision_by_ordered_pair": [
+              3547356,
+              1014280,
+              3547356
+            ],
+            "opposite_collision_by_ordered_pair": [
+              3547356,
+              1014280,
+              3547356
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 12009360,
+              "zero_only": 7582720,
+              "same_only": 5976686,
+              "opposite_only": 5826352,
+              "zero_and_same_only": 751082,
+              "zero_and_opposite_only": 746808,
+              "same_and_opposite_only": 546306,
+              "all_three": 456814
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 1367923,
+              "denominator": 2118508
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 750585,
+              "denominator": 2118508
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            -1,
+            1
+          ],
+          "beam_signs": [
+            1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 8856753,
+            "near_zero_any": 3830788,
+            "same_speed_collision_any": 5567299,
+            "opposite_speed_collision_any": 861904,
+            "any_signed_collision": 6000361,
+            "zero_or_signed_collision": 8776867,
+            "outside_all_three": 79886,
+            "zero_by_ordered_axis": [
+              469120,
+              3270804,
+              469120
+            ],
+            "same_collision_by_ordered_pair": [
+              2787393,
+              327303,
+              2787393
+            ],
+            "opposite_collision_by_ordered_pair": [
+              331623,
+              394092,
+              331623
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 79886,
+              "zero_only": 2776506,
+              "same_only": 4655501,
+              "opposite_only": 100542,
+              "zero_and_same_only": 482956,
+              "zero_and_opposite_only": 332520,
+              "same_and_opposite_only": 190036,
+              "all_three": 238806
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 8776867,
+              "denominator": 8856753
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 79886,
+              "denominator": 8856753
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            -1,
+            1
+          ],
+          "beam_signs": [
+            1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 53235592,
+            "near_zero_any": 8642096,
+            "same_speed_collision_any": 9874660,
+            "opposite_speed_collision_any": 9698156,
+            "any_signed_collision": 18618952,
+            "zero_or_signed_collision": 25098632,
+            "outside_all_three": 28136960,
+            "zero_by_ordered_axis": [
+              1634040,
+              5948192,
+              1634040
+            ],
+            "same_collision_by_ordered_pair": [
+              4445188,
+              1421328,
+              4445188
+            ],
+            "opposite_collision_by_ordered_pair": [
+              4445188,
+              1421328,
+              4445188
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 28136960,
+              "zero_only": 6479680,
+              "same_only": 7994452,
+              "opposite_only": 7822736,
+              "zero_and_same_only": 926344,
+              "zero_and_opposite_only": 921556,
+              "same_and_opposite_only": 639348,
+              "all_three": 314516
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 3137329,
+              "denominator": 6654449
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 3517120,
+              "denominator": 6654449
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            1,
+            -1
+          ],
+          "beam_signs": [
+            -1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 10396337,
+            "near_zero_any": 5587851,
+            "same_speed_collision_any": 5561093,
+            "opposite_speed_collision_any": 874282,
+            "any_signed_collision": 5903083,
+            "zero_or_signed_collision": 10360705,
+            "outside_all_three": 35632,
+            "zero_by_ordered_axis": [
+              2791087,
+              2791087,
+              503776
+            ],
+            "same_collision_by_ordered_pair": [
+              355343,
+              2767676,
+              2767676
+            ],
+            "opposite_collision_by_ordered_pair": [
+              376454,
+              341646,
+              341646
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 35632,
+              "zero_only": 4457622,
+              "same_only": 4552300,
+              "opposite_only": 40572,
+              "zero_and_same_only": 476501,
+              "zero_and_opposite_only": 301418,
+              "same_and_opposite_only": 179982,
+              "all_three": 352310
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 10360705,
+              "denominator": 10396337
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 35632,
+              "denominator": 10396337
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            1,
+            -1
+          ],
+          "beam_signs": [
+            -1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 33896128,
+            "near_zero_any": 9537424,
+            "same_speed_collision_any": 7730888,
+            "opposite_speed_collision_any": 7576280,
+            "any_signed_collision": 14304048,
+            "zero_or_signed_collision": 21886768,
+            "outside_all_three": 12009360,
+            "zero_by_ordered_axis": [
+              4573096,
+              4573096,
+              1116488
+            ],
+            "same_collision_by_ordered_pair": [
+              1014280,
+              3547356,
+              3547356
+            ],
+            "opposite_collision_by_ordered_pair": [
+              1014280,
+              3547356,
+              3547356
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 12009360,
+              "zero_only": 7582720,
+              "same_only": 5976686,
+              "opposite_only": 5826352,
+              "zero_and_same_only": 751082,
+              "zero_and_opposite_only": 746808,
+              "same_and_opposite_only": 546306,
+              "all_three": 456814
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 1367923,
+              "denominator": 2118508
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 750585,
+              "denominator": 2118508
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            1,
+            -1
+          ],
+          "beam_signs": [
+            1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 8856753,
+            "near_zero_any": 3830788,
+            "same_speed_collision_any": 5567299,
+            "opposite_speed_collision_any": 861904,
+            "any_signed_collision": 6000361,
+            "zero_or_signed_collision": 8776867,
+            "outside_all_three": 79886,
+            "zero_by_ordered_axis": [
+              469120,
+              469120,
+              3270804
+            ],
+            "same_collision_by_ordered_pair": [
+              327303,
+              2787393,
+              2787393
+            ],
+            "opposite_collision_by_ordered_pair": [
+              394092,
+              331623,
+              331623
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 79886,
+              "zero_only": 2776506,
+              "same_only": 4655501,
+              "opposite_only": 100542,
+              "zero_and_same_only": 482956,
+              "zero_and_opposite_only": 332520,
+              "same_and_opposite_only": 190036,
+              "all_three": 238806
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 8776867,
+              "denominator": 8856753
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 79886,
+              "denominator": 8856753
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            1,
+            -1
+          ],
+          "beam_signs": [
+            1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 53235592,
+            "near_zero_any": 8642096,
+            "same_speed_collision_any": 9874660,
+            "opposite_speed_collision_any": 9698156,
+            "any_signed_collision": 18618952,
+            "zero_or_signed_collision": 25098632,
+            "outside_all_three": 28136960,
+            "zero_by_ordered_axis": [
+              1634040,
+              1634040,
+              5948192
+            ],
+            "same_collision_by_ordered_pair": [
+              1421328,
+              4445188,
+              4445188
+            ],
+            "opposite_collision_by_ordered_pair": [
+              1421328,
+              4445188,
+              4445188
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 28136960,
+              "zero_only": 6479680,
+              "same_only": 7994452,
+              "opposite_only": 7822736,
+              "zero_and_same_only": 926344,
+              "zero_and_opposite_only": 921556,
+              "same_and_opposite_only": 639348,
+              "all_three": 314516
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 3137329,
+              "denominator": 6654449
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 3517120,
+              "denominator": 6654449
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            1,
+            1
+          ],
+          "beam_signs": [
+            -1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 7958261,
+            "near_zero_any": 7747583,
+            "same_speed_collision_any": 884615,
+            "opposite_speed_collision_any": 923669,
+            "any_signed_collision": 1400429,
+            "zero_or_signed_collision": 7916177,
+            "outside_all_three": 42084,
+            "zero_by_ordered_axis": [
+              2747438,
+              2747438,
+              2747438
+            ],
+            "same_collision_by_ordered_pair": [
+              303167,
+              303167,
+              303167
+            ],
+            "opposite_collision_by_ordered_pair": [
+              318163,
+              318163,
+              318163
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 42084,
+              "zero_only": 6515748,
+              "same_only": 60276,
+              "opposite_only": 99444,
+              "zero_and_same_only": 416484,
+              "zero_and_opposite_only": 416370,
+              "same_and_opposite_only": 8874,
+              "all_three": 398981
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 7916177,
+              "denominator": 7958261
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 42084,
+              "denominator": 7958261
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            1,
+            1
+          ],
+          "beam_signs": [
+            -1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 30607136,
+            "near_zero_any": 12960080,
+            "same_speed_collision_any": 2572772,
+            "opposite_speed_collision_any": 2565860,
+            "any_signed_collision": 4589984,
+            "zero_or_signed_collision": 15399152,
+            "outside_all_three": 15207984,
+            "zero_by_ordered_axis": [
+              4551208,
+              4551208,
+              4551208
+            ],
+            "same_collision_by_ordered_pair": [
+              873648,
+              873648,
+              873648
+            ],
+            "opposite_collision_by_ordered_pair": [
+              873648,
+              873648,
+              873648
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 15207984,
+              "zero_only": 10809168,
+              "same_only": 1205892,
+              "opposite_only": 1201572,
+              "zero_and_same_only": 818232,
+              "zero_and_opposite_only": 815640,
+              "same_and_opposite_only": 31608,
+              "all_three": 517040
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 962447,
+              "denominator": 1912946
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 950499,
+              "denominator": 1912946
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            1,
+            1
+          ],
+          "beam_signs": [
+            1,
+            -1
+          ],
+          "counts": {
+            "retained_cells": 1241832,
+            "near_zero_any": 732330,
+            "same_speed_collision_any": 189642,
+            "opposite_speed_collision_any": 450690,
+            "any_signed_collision": 605454,
+            "zero_or_signed_collision": 1172466,
+            "outside_all_three": 69366,
+            "zero_by_ordered_axis": [
+              254048,
+              254048,
+              254048
+            ],
+            "same_collision_by_ordered_pair": [
+              65406,
+              65406,
+              65406
+            ],
+            "opposite_collision_by_ordered_pair": [
+              156330,
+              156330,
+              156330
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 69366,
+              "zero_only": 567012,
+              "same_only": 82890,
+              "opposite_only": 337614,
+              "zero_and_same_only": 71874,
+              "zero_and_opposite_only": 78198,
+              "same_and_opposite_only": 19632,
+              "all_three": 15246
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 195411,
+              "denominator": 206972
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 11561,
+              "denominator": 206972
+            }
+          }
+        },
+        {
+          "wedge_signs": [
+            1,
+            1,
+            1
+          ],
+          "beam_signs": [
+            1,
+            1
+          ],
+          "counts": {
+            "retained_cells": 49483280,
+            "near_zero_any": 4540512,
+            "same_speed_collision_any": 3547628,
+            "opposite_speed_collision_any": 3538416,
+            "any_signed_collision": 6939344,
+            "zero_or_signed_collision": 10955984,
+            "outside_all_three": 38527296,
+            "zero_by_ordered_axis": [
+              1529592,
+              1529592,
+              1529592
+            ],
+            "same_collision_by_ordered_pair": [
+              1206136,
+              1206136,
+              1206136
+            ],
+            "opposite_collision_by_ordered_pair": [
+              1206136,
+              1206136,
+              1206136
+            ],
+            "ordered_pair_labels": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "mutually_exclusive_touch_categories": {
+              "none": 38527296,
+              "zero_only": 4016640,
+              "same_only": 3150524,
+              "opposite_only": 3141444,
+              "zero_and_same_only": 250404,
+              "zero_and_opposite_only": 250272,
+              "same_and_opposite_only": 123504,
+              "all_three": 23196
+            },
+            "fraction_retained_touching_any": {
+              "numerator": 684749,
+              "denominator": 3092705
+            },
+            "fraction_retained_outside_all": {
+              "numerator": 2407956,
+              "denominator": 3092705
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "runtime_seconds": 105.24891809996916,
+  "python": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+  "candidate_or_generator_read": false,
+  "new_exclusions_claimed": false,
+  "global_recovery_proved": false
+}

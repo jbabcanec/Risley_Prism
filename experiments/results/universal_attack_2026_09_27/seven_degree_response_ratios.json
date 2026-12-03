@@ -1,0 +1,167 @@
+{
+  "status": "PASS",
+  "checks": 75,
+  "check_names": [
+    "rotation gives incoming sine q*c-T*s",
+    "rotation gives glass face-normal T",
+    "outgoing ray is unit",
+    "R*v+q*b equals face cosine",
+    "q*v-R*b equals face sine",
+    "outgoing sine differs by s*Delta",
+    "source/angular reciprocity",
+    "wedge direction derivative",
+    "root-free wedge/source factor eta",
+    "exact wedge contact identity",
+    "exact incoming contact identity",
+    "correlated denominator H",
+    "SOS proving T squared >= B squared R squared",
+    "p1 Bernstein reconstruction quarter 0",
+    "p1 all Bernstein coefficients positive quarter 0",
+    "p1 Bernstein reconstruction quarter 1",
+    "p1 all Bernstein coefficients positive quarter 1",
+    "p1 Bernstein reconstruction quarter 2",
+    "p1 all Bernstein coefficients positive quarter 2",
+    "p1 Bernstein reconstruction quarter 3",
+    "p1 all Bernstein coefficients positive quarter 3",
+    "p2 Bernstein reconstruction quarter 0",
+    "p2 all Bernstein coefficients positive quarter 0",
+    "p2 Bernstein reconstruction quarter 1",
+    "p2 all Bernstein coefficients positive quarter 1",
+    "p2 Bernstein reconstruction quarter 2",
+    "p2 all Bernstein coefficients positive quarter 2",
+    "p2 Bernstein reconstruction quarter 3",
+    "p2 all Bernstein coefficients positive quarter 3",
+    "first global Bernstein coefficient floor",
+    "second global Bernstein coefficient floor",
+    "glass-normal uniform lower comparison",
+    "wedge contact strict uniform cap",
+    "incoming contact strict uniform cap",
+    "native lower binary64 endpoint exceeds rational proof floor",
+    "native upper binary64 endpoint below rational proof cap",
+    "stage 1 glass-root comparison",
+    "stage 2 glass-root comparison",
+    "stage 3 glass-root comparison",
+    "stage one outgoing sine coarsening",
+    "stage two outgoing sine coarsening",
+    "stage one vertical lower comparison",
+    "stage two vertical lower comparison",
+    "stage one slope upper comparison",
+    "stage two slope upper comparison",
+    "initial signed source-position envelope",
+    "first contact-position majorant",
+    "second contact-position majorant",
+    "third contact-position majorant",
+    "A2 is affine on the complete native geometry rectangle",
+    "B2 is affine on the complete native geometry rectangle",
+    "l1 is affine on the complete native geometry rectangle",
+    "l2 is affine on the complete native geometry rectangle",
+    "l3 is affine on the complete native geometry rectangle",
+    "A2 exact minimum and strict positive margin",
+    "B2 exact minimum and strict positive margin",
+    "l1 exact minimum and strict positive margin",
+    "l2 exact minimum and strict positive margin",
+    "l3 exact minimum and strict positive margin",
+    "normalized lever 1 uniform bound on all geometry corners",
+    "normalized lever 2 uniform bound on all geometry corners",
+    "normalized lever 3 uniform bound on all geometry corners",
+    "eta denominator cap",
+    "eta uniform lower floor",
+    "actual response ratio 1 exceeds one fiftieth",
+    "actual response ratio 2 exceeds one fiftieth",
+    "actual response ratio 3 exceeds one fiftieth",
+    "exact backward angular lever recurrence",
+    "exact wedge response with canceled downstream source gain",
+    "angular ratio cancellation prism 1",
+    "log source-gain chain prism 1",
+    "angular ratio cancellation prism 2",
+    "log source-gain chain prism 2",
+    "angular ratio cancellation prism 3",
+    "log source-gain chain prism 3"
+  ],
+  "scope": "Free identities and rational prior-wide inequalities only; no optical numerical evaluation.",
+  "optical_states": 0,
+  "optical_records": 0,
+  "optical_expression_evaluations": 0,
+  "optical_derivative_boxes": 0,
+  "optical_forward_calls": 0,
+  "new_result": "Each actual effective-sine response F_sj/(d F_p) exceeds 1/50 on the seven-degree domain.",
+  "joint_covariance_proved": false,
+  "seven_degree_inverse_proved": false,
+  "bernstein_coefficients": {
+    "p1": [
+      [
+        "8349/102400",
+        "3509/38400",
+        "24697/307200",
+        "3287/51200"
+      ],
+      [
+        "3287/51200",
+        "14747/307200",
+        "681/25600",
+        "1599/102400"
+      ],
+      [
+        "1599/102400",
+        "237/51200",
+        "1247/307200",
+        "189/6400"
+      ],
+      [
+        "189/6400",
+        "16897/307200",
+        "16361/153600",
+        "20449/102400"
+      ]
+    ],
+    "p2": [
+      [
+        "69/625",
+        "101/2500",
+        "181/15000",
+        "391/40000"
+      ],
+      [
+        "391/40000",
+        "449/60000",
+        "937/30000",
+        "327/5000"
+      ],
+      [
+        "327/5000",
+        "2987/30000",
+        "2883/20000",
+        "7341/40000"
+      ],
+      [
+        "7341/40000",
+        "2229/10000",
+        "482/1875",
+        "169/625"
+      ]
+    ]
+  },
+  "affine_envelope_minima": {
+    "A2": "254441107/6236160",
+    "B2": "401794577/31570560",
+    "l1": "565155915749/129313013760",
+    "l2": "20816729/3157056",
+    "l3": "1249903/71680"
+  },
+  "response_ratio_floors": [
+    "96/4375",
+    "1152/48125",
+    "26112/529375"
+  ],
+  "sources": {
+    "paper/SEVEN_DEGREE_RESPONSE_RATIOS_2026_09_27.md": "35f7692324afc5e08c452fbf4048838e012ceaaf1781e11e2495b3fc22533c74",
+    "experiments/seven_degree_response_ratios_2026_09_27.py": "f56a6d2c185ebd139ca0409586f464a05c7aaee37b28d759ae6407bd0ab34157",
+    "paper/SEVEN_DEGREE_RESEARCH_2026_09_27.md": "db0da101694964ff7e5c12c11ff597c83e65ed2efbb4aff6180193b7de154f3b",
+    "paper/SEVEN_DEGREE_SOURCE_COVARIANCE_2026_09_27.md": "60d2e3f6d0be341e253c8773698415845c909d6c7c6f137e19afb99442140a80",
+    "paper/EXACT_MONOTONE_WEDGE_BRANCH_2026_09_22.md": "26616e27cf22bb03da9e4692ef28a875ec5f3b127dfe1fc46817fecbeb4cbb68",
+    "paper/ATTACK_STATE_CONTRACTION_2026_09_17.md": "86377754f4f84647a2e28e3da85094d363a7d677173c3a25fcf5fbdcc16b7f8e",
+    "paper/RAY_TRANSFER_ELIMINATION.md": "a72b821658350b3999bbb6dd6fbcc8ddc19649bea9b8ed65d00136e67c8daaca",
+    "paper/UNIVERSAL_TRANSFER_GAIN_INDEPENDENT_AUDIT_2026_09_27.md": "01e4d05bd9550b7ba827db7c29054391d09c9b692af1bea55ec4cd866688c2f0",
+    "paper/SOURCE_NORMALIZED_RESPONSE_2026_09_27.md": "8f2fba7a83d708c117b9ed3370d3ac53a6aee5434ba9450e44e357ac09e0d8cf"
+  }
+}

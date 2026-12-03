@@ -1,0 +1,55 @@
+{
+  "status": "COMPLETED_COORDINATE_BOUND_ONLY",
+  "receipt_recovered_from_saved_exact_dual_after_relative_path_output_error": true,
+  "lp_sha256": "708879609efd3d44ed1d7025b269a0662869eaa736df3b93c5a2e6d478150b3a",
+  "source_hashes": {
+    "risley_lattice/algebraic_graph.py": "900bbeff4c091fe035cb865296faa3db96ce4acbf8bd402cd18477255113550e",
+    "risley_lattice/exact_native_accuracy.py": "2ae1759e065f9a25e4ff87a70b0d5a9949540228029c9d703f694d438164d190",
+    "risley_lattice/exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+    "risley_lattice/global_cover_bound.py": "18ad0b77d551fee4593801d474f9f11b11160ad93817dd942c49c4fe98073477",
+    "risley_lattice/global_positive_lp.py": "5c51ef66a37a40f3970e011d9c95ed4662a7fc49a81d12fa4cdcdea4c0764ffc",
+    "risley_lattice/model.py": "4422748bd8b979c75503191f1fe44ec336b457a24bd48ecb50bcc6af78b34d8e",
+    "risley_lattice/optical_margin_sharpening_2026_09_27.py": "d9d10709644ec87b8a4df9035f4b05f4d51de6ef7c32a08d2c5b121afde4f6c4",
+    "risley_lattice/poly_dual.py": "78702e7026a3a4e91b4f84c7273378eb86b5a8b63068fc93a1c5393a65e92a35",
+    "risley_lattice/polynomial_lp.py": "6a1f75318f308a1eee5227d69f64f50264c752c285d54f16bfa0dee12cac0cfb",
+    "risley_lattice/recoverability_prior_cuts.py": "196ffd14b8776e4ae84362422bfee780896b24eff380e14f2249c2dd39d88e11",
+    "risley_lattice/reduced_transfer_graph.py": "7f49f2405f753d6d844625aceced39d50f50af57ff120e13424a8d2e61822d22",
+    "risley_lattice/rotor_taylor_overlay.py": "8e7d2885e873baa0335a640b94f794008f713371c69eea7b8ed16db94a619d55",
+    "risley_lattice/shared_factor_minors.py": "9f4e7fa8f38bd1bd33f0652dce33931d3161e20e7496dd7a32e063e0cad9967e",
+    "risley_lattice/validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3"
+  },
+  "component_index": 0,
+  "global_components_required": 6,
+  "coordinate": 12,
+  "coordinate_name": "d_W",
+  "sense": "upper",
+  "normalized_exact_bound": {
+    "numerator": "1",
+    "denominator": "1"
+  },
+  "transformed_exact_bound": [
+    200,
+    1
+  ],
+  "transformed_display": 200.0,
+  "prior_transformed_interval": [
+    50,
+    200
+  ],
+  "verified": true,
+  "exact_normalized_box_correction": {
+    "numerator": "0",
+    "denominator": "1"
+  },
+  "solver_status_observed_in_console": "Optimal",
+  "ipm_iterations_observed_in_console": 22,
+  "solver_seconds_observed_in_console": 10.54,
+  "solver_time_cutoff": null,
+  "solver_iteration_cutoff": null,
+  "dual_evidence_path": "experiments\\global_positive_lp_2026_11_02\\component0_distance_upper.dual.json.gz",
+  "dual_evidence_sha256": "f91e59993b5998f1038c80d700f43d4f6b37732d225c2262f54e04250ad5ac48",
+  "full18_positive_accuracy_proved": false,
+  "physical_existence_proved": false,
+  "candidate_or_truth_read": false,
+  "observations_included": 200
+}

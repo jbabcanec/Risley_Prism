@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "groups": [
+    "18/36 free native parameters, shared caps, exact doubled tolerances and three angular constants",
+    "every observation and common allowance bind both copies; all formulas parse as polynomial QF_NRA",
+    "rational inner/outer tangent cuts replay exact isolators and preserve one-sided decision scope",
+    "seven bounded exact boundary-predicate decisions; no optical case was solved",
+    "sixteen exact-input, clock, sample-coverage and separator validation controls"
+  ],
+  "count": 5,
+  "parsing": [
+    {
+      "validated_ast_nodes": 1396,
+      "quantifier_count": 0
+    },
+    {
+      "validated_ast_nodes": 3394,
+      "quantifier_count": 0
+    },
+    {
+      "validated_ast_nodes": 2683,
+      "quantifier_count": 0
+    },
+    {
+      "validated_ast_nodes": 2684,
+      "quantifier_count": 0
+    }
+  ],
+  "boundary_controls": [
+    {
+      "name": "distance_closed_edge",
+      "expected": "unsat",
+      "status": "unsat",
+      "query_sha256": "b374c41607b0beef6f6a5d6fc73361ccd848112b80844c3278a33f69e44eacef"
+    },
+    {
+      "name": "distance_strict_outside",
+      "expected": "sat",
+      "status": "sat",
+      "query_sha256": "ae39c045f06c3a887e9265623fd6fd7a31b9a0b2c410c8fcb424da16dd4d446b"
+    },
+    {
+      "name": "beam_closed_edge",
+      "expected": "unsat",
+      "status": "unsat",
+      "query_sha256": "b75a85deccd705908c1031ce1c5a794f5a18a2f7f4ee350dba657c48581927ca"
+    },
+    {
+      "name": "beam_strict_outside",
+      "expected": "sat",
+      "status": "sat",
+      "query_sha256": "8fef7ee0fbe66319b591e383c06f948adad1c3646c731738fb601d3c390b0e90"
+    },
+    {
+      "name": "outer_edge_is_not_ambiguity",
+      "expected": "sat",
+      "status": "sat",
+      "query_sha256": "422ae353fa68f2b317f24409e9ea3a44e094d21e944bd171e2d665dee2d28570"
+    },
+    {
+      "name": "inner_excludes_exact_edge",
+      "expected": "unsat",
+      "status": "unsat",
+      "query_sha256": "5b0da140bfb07b4541ad7ea24b06931012f2d128625a8806e8ca6eefa8a4b998"
+    },
+    {
+      "name": "inner_accepts_strict_outside",
+      "expected": "sat",
+      "status": "sat",
+      "query_sha256": "3a561f283e7bac0f7b8d8b4d976cb44583eeb504fd13b98afe958a0dc5a8b28a"
+    }
+  ],
+  "no_optical_case_solves": true,
+  "no_candidate_or_truth_input": true,
+  "source_sha256": "5b1d17b484a3a50d9fe47ef8ab70bd4183fce14d7b411817019d30246f2e548b",
+  "test_source_sha256": "9cba4d2484b2411f1c16b303d093a5dd69e0d7792b311cfc380ba457e674eed7",
+  "seconds": 3.969000000040978
+}

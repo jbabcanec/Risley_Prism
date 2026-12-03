@@ -1,0 +1,214 @@
+{
+  "status": "PASS",
+  "check_count": 62,
+  "checks": [
+    "endpoint integral retains common G-weighted ratios",
+    "matching orthant has a coefficientwise nonnegative response surplus",
+    "opposite orthant reverses every wedge term",
+    "nonnegative source change retains gain and aligned-response slack",
+    "negative source change gives the same nonnegative absolute-output gap",
+    "identical endpoints retain equality rather than false strictness",
+    "physical source coordinate conversion preserves d",
+    "strict scalar gain and ratio constants combine correctly",
+    "coincident identical rotor columns are not sign complete",
+    "independent exact sign table X",
+    "all eight strict orthants X",
+    "selected angles stay at least pi/16 from a zero X",
+    "selected rows lie in original200 samples X",
+    "independent exact sign table Y",
+    "all eight strict orthants Y",
+    "selected angles stay at least pi/16 from a zero Y",
+    "selected rows lie in original200 samples Y",
+    "first radical comparison has positive operands",
+    "sqrt2 rational upper bound has strict square slack",
+    "cos(pi/8) comparison squares to the same rational threshold",
+    "sin(pi/16) half-angle floor follows exactly",
+    "base frequency and exact sample step give angle pi*k/16",
+    "higher rotor angles are powers two and four",
+    "large perturbation box remains inside all native speed priors",
+    "phase perturbation lies inside native phase prior",
+    "larger-box worst selected phase error exact",
+    "larger-box radian coefficient exact",
+    "larger-box error below one-sixteenth radian by pi upper bound",
+    "strict trig Lipschitz perturbation retains tau1/8",
+    "repeated selection has96 distinct original rows",
+    "repeated selection is six full odd residue periods",
+    "every orthant appears twice per32-index period X",
+    "every orthant has12 distinct robust rows X",
+    "every repeated-row rotor keeps the analytic magnitude floor X",
+    "every orthant appears twice per32-index period Y",
+    "every orthant has12 distinct robust rows Y",
+    "every repeated-row rotor keeps the analytic magnitude floor Y",
+    "smaller-box worst repeated phase error exact",
+    "smaller-box error below one-sixteenth radian",
+    "smaller speed box is a subset of larger native box",
+    "RMS co-Lipschitz multiplicity factor squared",
+    "exact RMS inverse constant squared",
+    "rational RMS inverse factor eleven is outward",
+    "joint wedge coefficient at tau1/8 is d/400",
+    "native distance gives a uniform physical-coordinate wedge floor",
+    "same-record candidate RMS triangle bound",
+    "same-record compatibility doubles RMS before inverse bound",
+    "single-row RMS conversion differs from old two-time noise factor",
+    "native speed bound converts timing error to at most1260degrees persecond",
+    "large design survives declared one-ten-thousandth-second clock error",
+    "RMS design survives declared one-ten-thousandth-second clock error",
+    "seven-degree radian upper bound",
+    "seven-degree cosine has rational lower bound",
+    "degree conversion from pi greater than three",
+    "sup degree discrepancy coefficient",
+    "RMS degree discrepancy coefficient",
+    "sup same-record compatible angle diameter at declared allowance",
+    "RMS same-record compatible angle diameter at declared allowance",
+    "same-record compatible source diameter",
+    "author report is final PASS50",
+    "all author report source hashes match current files",
+    "author scope keeps supplied fiber and open full18 problem"
+  ],
+  "source_sha256": {
+    "paper/SEVEN_DEGREE_SIGN_DESIGN_2026_09_27.md": "17f592b94a6293bfad8815c938c1ea5e433df3965aafe8002034eb8f2e2e6762",
+    "experiments/seven_degree_sign_design_2026_09_27.py": "3fbf1718c477df73d3e9bdc3f0bbb5b0576415dc387c50c9a3717671220f0348",
+    "paper/SEVEN_DEGREE_SIGN_DESIGN_INDEPENDENT_AUDIT_2026_09_27.md": "fe946dd523e5c2cc10815d24fe9b8011f11c93303560034aa1736cf4cae4931e",
+    "experiments/seven_degree_sign_design_independent_audit_2026_09_27.py": "4d2c70474412152d9306cdfe4ada3edf793f5a7cc0897baad3a47c26abfc73c8",
+    "paper/SEVEN_DEGREE_RESPONSE_RATIOS_2026_09_27.md": "35f7692324afc5e08c452fbf4048838e012ceaaf1781e11e2495b3fc22533c74",
+    "paper/SEVEN_DEGREE_GAIN_REFINEMENT_2026_09_27.md": "08a8fc8284e01debf6affc13dc575ed1dfef515059960a10ea15694bc1d8ddea",
+    "reverse_problem_v2/core.py": "7e25bc358413cabc991b970624fc9125f63b8266b0b922e104d69930dfa2c4a6",
+    "risley_lattice/model.py": "4422748bd8b979c75503191f1fe44ec336b457a24bd48ecb50bcc6af78b34d8e",
+    "experiments/results/universal_attack_2026_09_27/seven_degree_sign_design.json": "4d1478b53a5ab7b9e8d13f2e7a497993749b20d8469f2fc115a48f4939f05844"
+  },
+  "base_speeds": [
+    "5/8",
+    "5/4",
+    "5/2"
+  ],
+  "X_selected_indices": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11,
+    13,
+    15
+  ],
+  "Y_selected_indices": [
+    1,
+    5,
+    9,
+    13,
+    17,
+    21,
+    25,
+    29
+  ],
+  "X_sign_table": [
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      -1
+    ],
+    [
+      1,
+      -1,
+      -1
+    ],
+    [
+      1,
+      -1,
+      1
+    ],
+    [
+      -1,
+      -1,
+      1
+    ],
+    [
+      -1,
+      -1,
+      -1
+    ],
+    [
+      -1,
+      1,
+      -1
+    ],
+    [
+      -1,
+      1,
+      1
+    ]
+  ],
+  "Y_sign_table": [
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      -1
+    ],
+    [
+      1,
+      -1,
+      1
+    ],
+    [
+      1,
+      -1,
+      -1
+    ],
+    [
+      -1,
+      1,
+      1
+    ],
+    [
+      -1,
+      1,
+      -1
+    ],
+    [
+      -1,
+      -1,
+      1
+    ],
+    [
+      -1,
+      -1,
+      -1
+    ]
+  ],
+  "robust_sign_margin": "1/8",
+  "sup_speed_radius": "1/250",
+  "RMS_speed_radius": "1/2000",
+  "phase_radius_degrees": "1",
+  "repeated_selected_count": 96,
+  "rows_per_orthant": 12,
+  "original_sample_count": 200,
+  "RMS_multiplicity_squared": "3/50",
+  "RMS_inverse_constant_squared": "3200/27",
+  "same_record_compatible_diameter_multiplier_squared": "12800/27",
+  "declared_clock_error_seconds": "1/10000",
+  "source_to_degree_conversion": "7680/127",
+  "sup_degree_discrepancy_coefficient": "163840/127",
+  "RMS_degree_discrepancy_coefficient": "675840/127",
+  "fixed_outer_hardware_and_rotors_required": true,
+  "conditional_seven_degree_joint_inner_injectivity": true,
+  "covers_entire_old_separated_rotor_class": false,
+  "full18_recovery_proved": false,
+  "iterative_solver_executed": false,
+  "numerical_trigonometric_evaluations": 0,
+  "optical_records": 0,
+  "optical_states": 0,
+  "optical_expression_evaluations": 0,
+  "optical_derivative_boxes": 0,
+  "optical_forward_calls": 0,
+  "clock_scope": "Exact k/20 grid or externally bounded clock errors at most 1/10000 second; no stored clock was evaluated."
+}

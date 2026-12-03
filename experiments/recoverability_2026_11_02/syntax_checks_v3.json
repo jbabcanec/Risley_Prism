@@ -1,0 +1,564 @@
+{
+  "status": "PASS",
+  "syntactic_controls": 50,
+  "results": [
+    {
+      "expected": true,
+      "typed_accept": true,
+      "frozen_accept": true,
+      "formula": "(assert (= x 1))"
+    },
+    {
+      "expected": true,
+      "typed_accept": true,
+      "frozen_accept": true,
+      "formula": "(assert (and (> x 0) (<= y 3)))"
+    },
+    {
+      "expected": true,
+      "typed_accept": true,
+      "frozen_accept": true,
+      "formula": "(assert (= (+ (* x x) (* x y) (- y)) (/ 1 2)))"
+    },
+    {
+      "expected": true,
+      "typed_accept": true,
+      "frozen_accept": true,
+      "formula": "(assert (= (^ x 4) 3))"
+    },
+    {
+      "expected": true,
+      "typed_accept": true,
+      "frozen_accept": true,
+      "formula": "(assert (= (^ x 0) 1))"
+    },
+    {
+      "expected": true,
+      "typed_accept": true,
+      "frozen_accept": true,
+      "formula": "(assert (= (/ x (- (/ 2 1))) y))"
+    },
+    {
+      "expected": true,
+      "typed_accept": true,
+      "frozen_accept": true,
+      "formula": "(assert (= (/ x (+ (/ 1 2) (/ 1 3))) y))"
+    },
+    {
+      "expected": true,
+      "typed_accept": true,
+      "frozen_accept": true,
+      "formula": "(assert (= (ite b x y) 2))"
+    },
+    {
+      "expected": true,
+      "typed_accept": true,
+      "frozen_accept": true,
+      "formula": "(assert (ite b (> x 1) (< y 2)))"
+    },
+    {
+      "expected": true,
+      "typed_accept": true,
+      "frozen_accept": true,
+      "formula": "(assert (=> b (or (= x 0) (= x 1))))"
+    },
+    {
+      "expected": true,
+      "typed_accept": true,
+      "frozen_accept": true,
+      "formula": "(assert (xor b (> x 0)))"
+    },
+    {
+      "expected": true,
+      "typed_accept": true,
+      "frozen_accept": true,
+      "formula": "(assert (distinct x y 2))"
+    },
+    {
+      "expected": true,
+      "typed_accept": true,
+      "frozen_accept": true,
+      "formula": "(assert (= (to_real 2) x))"
+    },
+    {
+      "expected": true,
+      "typed_accept": true,
+      "frozen_accept": true,
+      "formula": "(define-fun q () Real (* x x))(define-fun r () Real (+ q 1))(assert (= r 3))"
+    },
+    {
+      "expected": true,
+      "typed_accept": true,
+      "frozen_accept": true,
+      "formula": "(define-fun q () Bool (> x y))(assert (and q b))"
+    },
+    {
+      "expected": true,
+      "typed_accept": true,
+      "frozen_accept": true,
+      "formula": "(assert (! (> x 0) :named positive_guard))"
+    },
+    {
+      "expected": true,
+      "typed_accept": true,
+      "frozen_accept": true,
+      "formula": "(assert (= b true))"
+    },
+    {
+      "expected": true,
+      "typed_accept": true,
+      "frozen_accept": true,
+      "formula": "(assert (< x y 4))"
+    },
+    {
+      "expected": false,
+      "typed_accept": false,
+      "frozen_accept": false,
+      "formula": "(assert (and))"
+    },
+    {
+      "expected": false,
+      "typed_accept": false,
+      "frozen_accept": false,
+      "formula": "(assert (or))"
+    },
+    {
+      "expected": false,
+      "typed_accept": false,
+      "frozen_accept": false,
+      "formula": "(assert (= (/ x y) 2))"
+    },
+    {
+      "expected": false,
+      "typed_accept": false,
+      "frozen_accept": false,
+      "formula": "(assert (= (/ x 0) 2))"
+    },
+    {
+      "expected": false,
+      "typed_accept": false,
+      "frozen_accept": false,
+      "formula": "(assert (= (/ x (- 1 1)) 2))"
+    },
+    {
+      "expected": false,
+      "typed_accept": false,
+      "frozen_accept": false,
+      "formula": "(assert (= (^ x (- 1)) 2))"
+    },
+    {
+      "expected": false,
+      "typed_accept": false,
+      "frozen_accept": false,
+      "formula": "(assert (= (^ x (/ 1 2)) 2))"
+    },
+    {
+      "expected": false,
+      "typed_accept": false,
+      "frozen_accept": false,
+      "formula": "(assert (= (^ x y) 2))"
+    },
+    {
+      "expected": false,
+      "typed_accept": false,
+      "frozen_accept": false,
+      "formula": "(assert (forall ((z Real)) (= z x)))"
+    },
+    {
+      "expected": false,
+      "typed_accept": false,
+      "frozen_accept": false,
+      "formula": "(assert (exists ((z Real)) (= z x)))"
+    },
+    {
+      "expected": false,
+      "typed_accept": false,
+      "frozen_accept": false,
+      "formula": "(declare-const n Int)(assert (= n 2))"
+    },
+    {
+      "expected": false,
+      "typed_accept": false,
+      "frozen_accept": false,
+      "formula": "(declare-const s String)(assert (= s \"x\"))"
+    },
+    {
+      "expected": false,
+      "typed_accept": false,
+      "frozen_accept": false,
+      "formula": "(declare-fun f (Real) Real)(assert (= (f x) 2))"
+    },
+    {
+      "expected": false,
+      "typed_accept": false,
+      "frozen_accept": false,
+      "formula": "(assert (= unknown_symbol x))"
+    },
+    {
+      "expected": false,
+      "typed_accept": false,
+      "frozen_accept": false,
+      "formula": "(assert (= (sin x) 0))"
+    },
+    {
+      "expected": false,
+      "typed_accept": false,
+      "frozen_accept": false,
+      "formula": "(assert (= (div x y) 0))"
+    },
+    {
+      "expected": false,
+      "typed_accept": false,
+      "frozen_accept": true,
+      "formula": "(assert (= (+ b x) 0))"
+    },
+    {
+      "expected": false,
+      "typed_accept": false,
+      "frozen_accept": false,
+      "formula": "(assert (< b true))"
+    },
+    {
+      "expected": false,
+      "typed_accept": false,
+      "frozen_accept": false,
+      "formula": "(assert x)"
+    },
+    {
+      "expected": false,
+      "typed_accept": false,
+      "frozen_accept": true,
+      "formula": "(assert (= x b))"
+    },
+    {
+      "expected": false,
+      "typed_accept": false,
+      "frozen_accept": false,
+      "formula": "(assert (= (ite x 1 2) y))"
+    },
+    {
+      "expected": false,
+      "typed_accept": false,
+      "frozen_accept": true,
+      "formula": "(assert (= (ite b x false) y))"
+    },
+    {
+      "expected": false,
+      "typed_accept": false,
+      "frozen_accept": true,
+      "formula": "(assert (= (/ x 2 3) y))"
+    },
+    {
+      "expected": false,
+      "typed_accept": false,
+      "frozen_accept": false,
+      "formula": "(assert (= (^ x) y))"
+    },
+    {
+      "expected": false,
+      "typed_accept": false,
+      "frozen_accept": false,
+      "formula": "(assert (= (-) y))"
+    },
+    {
+      "expected": false,
+      "typed_accept": false,
+      "frozen_accept": false,
+      "formula": "(assert (not b b))"
+    },
+    {
+      "expected": false,
+      "typed_accept": false,
+      "frozen_accept": false,
+      "formula": "(define-fun z () Real (+ z 1))(assert (> z 0))"
+    },
+    {
+      "expected": false,
+      "typed_accept": false,
+      "frozen_accept": false,
+      "formula": "(define-fun z () Real (+ w 1))(define-fun w () Real 2)(assert (> z 0))"
+    },
+    {
+      "expected": false,
+      "typed_accept": false,
+      "frozen_accept": false,
+      "formula": "(define-fun x () Real 2)(assert (> x 0))"
+    },
+    {
+      "expected": false,
+      "typed_accept": false,
+      "frozen_accept": false,
+      "formula": "(define-fun z () Real b)(assert (> z 0))"
+    },
+    {
+      "expected": false,
+      "typed_accept": false,
+      "frozen_accept": false,
+      "formula": "(set-option :nlsat.zero_accuracy 2)(assert (= x 0))"
+    },
+    {
+      "expected": false,
+      "typed_accept": false,
+      "frozen_accept": false,
+      "formula": "(check-sat)"
+    }
+  ],
+  "exact_solver_controls": [
+    {
+      "target": 2,
+      "result": {
+        "status": "sat",
+        "logic": "QF_NRA",
+        "independent_unsat_proof": false,
+        "source_hashes": {
+          "risley_lattice\\recoverability_backend.py": "c843b52e87b52c4fe944bca9cd211a8c55490b84cee9a720bf77421fdc0f0e32",
+          "risley_lattice\\exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+          "risley_lattice\\smt_polynomial_syntax.py": "f0d6e858cb95ec984b41f1d16c832f45debe148297e2fa2b244f7022b24b47fe"
+        },
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "archive_records_read": 0,
+        "input_sha256": "3be3195a627c952a66caba4e64feb04a7bc4bf2ecec8acd82f33206529831237",
+        "submitted_sha256": "44e74a2db2c84d766a7d281eb545e75fbd4e34e919aa8230355723bbbf87c895",
+        "lifting": {
+          "schema": "exact_acyclic_definition_lifting.v1",
+          "original_sha256": "3be3195a627c952a66caba4e64feb04a7bc4bf2ecec8acd82f33206529831237",
+          "lifted_sha256": "44e74a2db2c84d766a7d281eb545e75fbd4e34e919aa8230355723bbbf87c895",
+          "lifted_real_definitions": 1,
+          "lifted": [
+            {
+              "name": "a",
+              "dependencies": [
+                "x"
+              ],
+              "body_sha256": "6a8c009ca6541c484d0303cd733607b8af6d3202cc588b6ba7c170083d3bea91"
+            }
+          ],
+          "original_assertion_count": 1,
+          "resulting_assertion_count": 2,
+          "original_assertions_sha256": "3734e463afe8e9df898413e741bfb8333669ae26ded82da252d1ec0522f68e9e",
+          "original_assertions_preserved": true,
+          "original_prior_and_guards_preserved": true,
+          "unique_extension_for_every_original_assignment": true,
+          "acyclic_prior_symbol_dependencies_checked": true,
+          "approximation_introduced": false
+        },
+        "mode": "bounded",
+        "solver_timeout_ms": 2000,
+        "solver_timeout_disabled": false,
+        "z3_memory_limit_mb": 256,
+        "memory_limit_scope": "Z3 allocations only; process overhead is not an OS quota",
+        "guaranteed_completion_or_wall_time": false,
+        "z3_version": "Z3 5.1.0.0",
+        "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+        "z3_library_sha256": {
+          ".codex-deps\\z3_exact\\z3\\lib\\libz3.dll": "f4ea9e799e13b64dc748415c5f7ec34fa0d885cb32e243ec991c973329bca1fb"
+        },
+        "python_version": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+        "python_executable": "C:\\Users\\josep\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "validation": {
+          "validation_method": "typed_exact_polynomial_syntax",
+          "validated_syntax_nodes": 8,
+          "quantifier_count": 0,
+          "assertions": 2,
+          "definitions": 0,
+          "constant_rational_divisions": 0,
+          "nonnegative_integer_powers": 0,
+          "all_unknowns_real_or_boolean": true,
+          "no_variable_division": true,
+          "constant_fold_bit_budget": 65536,
+          "declared_real_constants": 2,
+          "declared_boolean_constants": 0
+        },
+        "procedure": "simplify/tseitin-cnf/nlsat-no-inline",
+        "zero_accuracy": 0,
+        "inline_vars": false,
+        "solve_eqs_preprocessing": false,
+        "exact_arithmetic": true,
+        "randomized_witnesses": false,
+        "proof_status": "Trusted exact Z3 decision; UNSAT has no independently replayed proof object",
+        "all_assertions_true_in_model": true,
+        "exact_assertions_checked": 2,
+        "model_completion_used": true,
+        "model": {
+          "x": {
+            "kind": "real_algebraic",
+            "polynomial_coefficients_low_to_high": [
+              [
+                -2,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "z3_root_index": 1,
+            "smt2": "(root-obj (+ (^ x 2) (- 2)) 1)"
+          }
+        },
+        "seconds": 0.0940000000409782,
+        "process_seconds": 0.3130000000237487,
+        "hard_wall_seconds": 5,
+        "process_exit_code": 0,
+        "external_timeout": false,
+        "phase_events": [
+          {
+            "event": "phase",
+            "phase": "lifting",
+            "seconds": 0.0
+          },
+          {
+            "event": "phase",
+            "phase": "loading",
+            "seconds": 0.0
+          },
+          {
+            "event": "phase",
+            "phase": "parsing",
+            "seconds": 0.0940000000409782
+          },
+          {
+            "event": "phase",
+            "phase": "validation",
+            "seconds": 0.0940000000409782
+          },
+          {
+            "event": "phase",
+            "phase": "solving",
+            "seconds": 0.0940000000409782
+          },
+          {
+            "event": "phase",
+            "phase": "checking_exact_model",
+            "seconds": 0.0940000000409782
+          },
+          {
+            "event": "phase",
+            "phase": "serializing_model",
+            "seconds": 0.0940000000409782
+          }
+        ]
+      }
+    },
+    {
+      "target": -1,
+      "result": {
+        "status": "unsat",
+        "logic": "QF_NRA",
+        "independent_unsat_proof": false,
+        "source_hashes": {
+          "risley_lattice\\recoverability_backend.py": "c843b52e87b52c4fe944bca9cd211a8c55490b84cee9a720bf77421fdc0f0e32",
+          "risley_lattice\\exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+          "risley_lattice\\smt_polynomial_syntax.py": "f0d6e858cb95ec984b41f1d16c832f45debe148297e2fa2b244f7022b24b47fe"
+        },
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "archive_records_read": 0,
+        "input_sha256": "53049a051715df507666397764065746473aa13dbac4d6e470bd4aad967b3593",
+        "submitted_sha256": "61e64c39634528244a85b4d81e3f13c93457cfd2b3749a4db84ac44dd8777bc7",
+        "lifting": {
+          "schema": "exact_acyclic_definition_lifting.v1",
+          "original_sha256": "53049a051715df507666397764065746473aa13dbac4d6e470bd4aad967b3593",
+          "lifted_sha256": "61e64c39634528244a85b4d81e3f13c93457cfd2b3749a4db84ac44dd8777bc7",
+          "lifted_real_definitions": 1,
+          "lifted": [
+            {
+              "name": "a",
+              "dependencies": [
+                "x"
+              ],
+              "body_sha256": "6a8c009ca6541c484d0303cd733607b8af6d3202cc588b6ba7c170083d3bea91"
+            }
+          ],
+          "original_assertion_count": 1,
+          "resulting_assertion_count": 2,
+          "original_assertions_sha256": "d04e0a8f3957e5b7b00ee7e4b942b6609e6f5ee4b082f9ebb8c88aa28abf2f34",
+          "original_assertions_preserved": true,
+          "original_prior_and_guards_preserved": true,
+          "unique_extension_for_every_original_assignment": true,
+          "acyclic_prior_symbol_dependencies_checked": true,
+          "approximation_introduced": false
+        },
+        "mode": "bounded",
+        "solver_timeout_ms": 2000,
+        "solver_timeout_disabled": false,
+        "z3_memory_limit_mb": 256,
+        "memory_limit_scope": "Z3 allocations only; process overhead is not an OS quota",
+        "guaranteed_completion_or_wall_time": false,
+        "z3_version": "Z3 5.1.0.0",
+        "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+        "z3_library_sha256": {
+          ".codex-deps\\z3_exact\\z3\\lib\\libz3.dll": "f4ea9e799e13b64dc748415c5f7ec34fa0d885cb32e243ec991c973329bca1fb"
+        },
+        "python_version": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+        "python_executable": "C:\\Users\\josep\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "validation": {
+          "validation_method": "typed_exact_polynomial_syntax",
+          "validated_syntax_nodes": 8,
+          "quantifier_count": 0,
+          "assertions": 2,
+          "definitions": 0,
+          "constant_rational_divisions": 0,
+          "nonnegative_integer_powers": 0,
+          "all_unknowns_real_or_boolean": true,
+          "no_variable_division": true,
+          "constant_fold_bit_budget": 65536,
+          "declared_real_constants": 2,
+          "declared_boolean_constants": 0
+        },
+        "procedure": "simplify/tseitin-cnf/nlsat-no-inline",
+        "zero_accuracy": 0,
+        "inline_vars": false,
+        "solve_eqs_preprocessing": false,
+        "exact_arithmetic": true,
+        "randomized_witnesses": false,
+        "proof_status": "Trusted exact Z3 decision; UNSAT has no independently replayed proof object",
+        "seconds": 0.09399999998277053,
+        "process_seconds": 0.2970000000204891,
+        "hard_wall_seconds": 5,
+        "process_exit_code": 0,
+        "external_timeout": false,
+        "phase_events": [
+          {
+            "event": "phase",
+            "phase": "lifting",
+            "seconds": 0.0
+          },
+          {
+            "event": "phase",
+            "phase": "loading",
+            "seconds": 0.0
+          },
+          {
+            "event": "phase",
+            "phase": "parsing",
+            "seconds": 0.09399999998277053
+          },
+          {
+            "event": "phase",
+            "phase": "validation",
+            "seconds": 0.09399999998277053
+          },
+          {
+            "event": "phase",
+            "phase": "solving",
+            "seconds": 0.09399999998277053
+          }
+        ]
+      }
+    }
+  ],
+  "optical_instances_run": 0,
+  "source_hashes": {
+    "risley_lattice\\recoverability_backend.py": "c843b52e87b52c4fe944bca9cd211a8c55490b84cee9a720bf77421fdc0f0e32",
+    "risley_lattice\\exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+    "risley_lattice\\smt_polynomial_syntax.py": "f0d6e858cb95ec984b41f1d16c832f45debe148297e2fa2b244f7022b24b47fe",
+    "experiments\\recoverability_2026_11_02\\check_syntax.py": "19831582f630394743906624a8df6ea8125f1a93250fc369bdacc29937f12344"
+  },
+  "seconds": 0.875
+}

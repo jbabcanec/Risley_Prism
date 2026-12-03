@@ -1,0 +1,146 @@
+{
+  "settings": {
+    "samples": 200,
+    "dt": 0.05,
+    "noise": 0.0,
+    "completion_seconds": 10.0,
+    "frontend": "pencil",
+    "parameter_names": [
+      "N1",
+      "N2",
+      "ax1",
+      "ax2",
+      "ay1",
+      "ay2",
+      "n1",
+      "n2",
+      "d",
+      "gap",
+      "beta_x",
+      "beta_y",
+      "px",
+      "py"
+    ],
+    "certified": false,
+    "noise_model": "sine_sqrt5_sqrt7_v1",
+    "generator": "canonical_core"
+  },
+  "results": [
+    {
+      "name": "experiments\\results\\poc2_2026_09_29\\scans\\moderate.csv",
+      "fit": {
+        "status": "candidate_fit",
+        "certified": false,
+        "theta": [
+          1.4142135623730951,
+          -1.732050807568877,
+          7.000000000014013,
+          -5.0000000000234595,
+          7.000000000000093,
+          -11.000000000001569,
+          1.4599999999980262,
+          1.6699999999896173,
+          137.0000000014811,
+          6.9999999988514245,
+          3.9999999999936757,
+          -5.999999999990806,
+          1.1999999999923823,
+          -2.099999999988222
+        ],
+        "spectral_seconds": 0.10014039999805391,
+        "attempts": [
+          {
+            "tag": "basis=0/order=(0, 1),d0=125,n0=1.55",
+            "mse": 0.00019085265608628202,
+            "physical": true
+          },
+          {
+            "tag": "basis=0/order=(0, 1),d0=80,n0=1.4",
+            "mse": 0.0009203012779482664,
+            "physical": true
+          },
+          {
+            "tag": "basis=0/order=(0, 1),d0=180,n0=1.7",
+            "mse": 0.00021422443887020388,
+            "physical": true
+          },
+          {
+            "tag": "basis=0/order=(1, 0),d0=125,n0=1.55",
+            "mse": 1.7077691588115738e-24,
+            "physical": true
+          },
+          {
+            "tag": "basis=0/order=(1, 0),d0=80,n0=1.4",
+            "mse": 0.00012154295262538877,
+            "physical": true
+          },
+          {
+            "tag": "basis=0/order=(1, 0),d0=180,n0=1.7",
+            "mse": 4.055222297824602e-05,
+            "physical": true
+          },
+          {
+            "tag": "polish/basis=0/order=(1, 0),d0=125,n0=1.55",
+            "mse": 1.7077691588115738e-24,
+            "physical": true
+          }
+        ],
+        "spectral_speeds": [
+          -1.7320506072207262,
+          1.41421376745313
+        ],
+        "sampling_dt": 0.05,
+        "sample_count": 200,
+        "eta": 0.0,
+        "method": "basis=0/order=(1, 0),d0=125,n0=1.55",
+        "seconds": 0.3967093999963254,
+        "rms": 1.6495660515327319e-12,
+        "max_residual": 2.1517454484865084e-11,
+        "hard_band_compatible": false,
+        "numerical_fit_tolerance": 1e-08,
+        "model_parity": 2.48236986521988e-11,
+        "compatibility_verification": {
+          "scope": "candidate_compatibility_only",
+          "parameter_accuracy_certified": false,
+          "arithmetic_assumptions": [
+            "ivx:A-fp",
+            "ivx:A-libm"
+          ],
+          "eta": 1e-08,
+          "verified": true,
+          "residual_upper": 5.55178800447739e-11,
+          "max_enclosure_radius": 4.92664035952362e-11,
+          "margins": {
+            "tir": 0.9077454232417755,
+            "forward": 0.9754625996834094,
+            "face": 1.432664563393342,
+            "graze": 0.9798241561886873
+          }
+        },
+        "alternative": {
+          "theta": [
+            1.4142136629430249,
+            -1.7320514107867668,
+            5.645026500538512,
+            -4.779752042015059,
+            6.999467912603128,
+            -10.999330027085655,
+            1.5907795381886025,
+            1.7727849342837796,
+            124.17908334481398,
+            15.0,
+            4.1357003544472555,
+            -6.149913386242502,
+            1.2043141731633025,
+            -2.2468074102113555
+          ],
+          "smooth_rms": 0.006368062733535689,
+          "max_residual": 0.015750171451685446,
+          "hard_band_compatible": false,
+          "numerical_fit": false,
+          "method": "basis=0/order=(1, 0),d0=180,n0=1.7"
+        }
+      }
+    }
+  ]
+}

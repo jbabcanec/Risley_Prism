@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "Independent signed-position target envelope",
+      "passed": true,
+      "target_coordinate_absolute_upper": "2699/9"
+    },
+    {
+      "name": "Final outgoing sine cap follows before position propagation",
+      "passed": true
+    },
+    {
+      "name": "Exponential-series chain-rule majorants fit every advertised path derivative",
+      "passed": true,
+      "exact_bounds": [
+        "7",
+        "1040",
+        "68969",
+        "35474337/8",
+        "4744654573/16"
+      ]
+    },
+    {
+      "name": "Independent square-series objective fourth derivative",
+      "passed": true,
+      "exact_bound": "62161200000000"
+    },
+    {
+      "name": "Per-axis RMS noise gives the advertised mixed-curvature envelope",
+      "passed": true,
+      "sum_squared_times": "26467/4",
+      "factor_per_K_eta": "79376/441"
+    },
+    {
+      "name": "RMS coordinate errors are small enough for the residual envelope",
+      "passed": true
+    },
+    {
+      "name": "Deterministic phase-pair gap survives either noise convention",
+      "passed": true
+    },
+    {
+      "name": "Rational direction has extra curvature reserve",
+      "passed": true
+    },
+    {
+      "name": "Finite-precision trial comparison can retain the stated decrease",
+      "passed": true,
+      "existence_decrease_with_reserve": "17/9600000000000000",
+      "trial_difference_interval_width": "1/4800000000000000",
+      "selected_trial_certified_decrease_lower": "1/640000000000000"
+    },
+    {
+      "name": "Weaker quarter-curvature bound alone needs its comparison loss stated",
+      "passed": true
+    }
+  ],
+  "source_sha256": {
+    "experiments\\finite_saddle_escape_independent_audit_2026_09_27.py": "17ca80af587f9c5b67701c3df3bacf704249d51370359d92ae8637e5e78ea0e1",
+    "experiments\\finite_saddle_escape_control_2026_09_27.py": "567d58aa467e7ed858309ba2bea8e5ad1a551616eaf10022ef0f3b633259bb45",
+    "paper\\FINITE_FEASIBLE_SADDLE_ESCAPE_2026_09_27.md": "6db2750568c677d885eb7ea333e695452bc98bfc4fc2fc0dfa30e27a042512ff",
+    "paper\\FINITE_SADDLE_ESCAPE_INDEPENDENT_AUDIT_2026_09_27.md": "80c2db298ec02d638901132eb37822313b7e6d252ccece252e0c698cb97e4f10"
+  },
+  "optical_records_evaluated": 0,
+  "optical_forward_calls": 0,
+  "full18_recovery_proved": false
+}

@@ -1,0 +1,141 @@
+{
+  "record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "certificate": {
+    "format": "native_t0_sharp_rotor_glass_amplitude_v1",
+    "model": "independent_axis",
+    "clock": "ideal_k_over_20",
+    "record_binding": "b2bab4f3670832c2430aa52d04cd54393ddb191ff104b667be42129683f509bc",
+    "sample": 0,
+    "axis": 1,
+    "sign": 1,
+    "source_hashes": {
+      "experiments\\global_joint_exclusion_2026_11_01\\algebra\\zero_time_rotor_cut.py": "f884eced32ffe6aaf0d0bac8b656576b17b8b0090a90fe80c0eca446edd9c8f0",
+      "experiments\\global_joint_exclusion_2026_11_01\\algebra\\zero_time_beam_bound.py": "84bb13bb0439c874a043c738a1af866738ab5a2f0f35add5b7d80fdc980c853b",
+      "experiments\\global_joint_exclusion_2026_11_01\\algebra\\native_signed_cone.py": "36dea253464a7a2bb4092f0fa2771c7f6bc52e86298a143c40c7f53f06d6e297",
+      "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3",
+      "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+      "risley_lattice\\fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+      "paper\\RAY_TRANSFER_ELIMINATION.md": "a72b821658350b3999bbb6dd6fbcc8ddc19649bea9b8ed65d00136e67c8daaca",
+      "paper\\OPTICAL_SHARED_CUT_2026_09_27.md": "6e7f14d81d24e0a45a7afc66ba5807d2e54ab6f1da0c6cb6669d5aef7eb606f1"
+    },
+    "prior_envelope_proof_binding": "08a9ce5af3267b1b65c9aa3338a42642edb3e69dfc4171622e73498226de333b",
+    "original_prior": [
+      [
+        "-7/2",
+        "7/2"
+      ],
+      [
+        "-7/2",
+        "7/2"
+      ],
+      [
+        "-7/2",
+        "7/2"
+      ],
+      [
+        "-18",
+        "18"
+      ],
+      [
+        "-18",
+        "18"
+      ],
+      [
+        "-18",
+        "18"
+      ],
+      [
+        "-18",
+        "18"
+      ],
+      [
+        "-18",
+        "18"
+      ],
+      [
+        "-18",
+        "18"
+      ],
+      [
+        "5854679515581645/4503599627370496",
+        "8106479329266893/4503599627370496"
+      ],
+      [
+        "5854679515581645/4503599627370496",
+        "8106479329266893/4503599627370496"
+      ],
+      [
+        "5854679515581645/4503599627370496",
+        "8106479329266893/4503599627370496"
+      ],
+      [
+        "50",
+        "200"
+      ],
+      [
+        "2",
+        "15"
+      ],
+      [
+        "-25",
+        "25"
+      ],
+      [
+        "-25",
+        "25"
+      ],
+      [
+        "-5",
+        "5"
+      ],
+      [
+        "-5",
+        "5"
+      ]
+    ],
+    "stage_exit_root_lowers": [
+      "4301542865131143967030315389115691845/5316911983139663491615228241121378304",
+      "252487274897249264936100718254524070429/340282366920938463463374607431768211456",
+      "222764218601872143679589670530404517209/340282366920938463463374607431768211456"
+    ],
+    "stage_normal_gap_caps": [
+      "303634480753184319557094361331510958653/340282366920938463463374607431768211456",
+      "19747049182380662955491318656307419431/21267647932558653966460912964485513216",
+      "333111826016791897080696294701635046267/340282366920938463463374607431768211456"
+    ],
+    "variable_glass_coefficient": "delta_i(n)=(n^2-1)/(sqrt(n^2-1+e_i^2)+e_i)",
+    "projected_sine": "sin(ax_i)*sin(ay_i) at t=0",
+    "Z": "sin(beam_y)+sum delta_i(ng_i)*max(projected_sine_i,0)",
+    "threshold": "9/50",
+    "strict_necessary_relation": "Z>9/50",
+    "closed_outer_relation": "Z>=9/50",
+    "per_stage_gain_caps": [
+      "1093/1000",
+      "1117/1000",
+      "1149/1000"
+    ],
+    "source_coefficient": "1402792269/200000000",
+    "air_coefficient": "122451624307/500000000",
+    "glass_coefficient": "11505675807/1000000000",
+    "hypothetical_output_upper": "18183705435460002668876181984176582605653/340282366920938463463374607431768211456",
+    "actual_output_lower": "16361931045205966628305379/302231454903657293676544",
+    "exact_gap": "238191204102832693607613595426983068843/340282366920938463463374607431768211456",
+    "all18_native_parameters_free": true,
+    "no_optical_state_unknowns": true,
+    "only_zero_time": true,
+    "candidate_read": false,
+    "truth_read": false,
+    "global_recovery_proved": false
+  },
+  "exact_and_serialized_replay_passed": true,
+  "candidate_interval_control": {
+    "interval": [
+      "106689684542016204242017711651826504025/340282366920938463463374607431768211456",
+      "6668105283876012765126106978239156505/21267647932558653966460912964485513216"
+    ],
+    "threshold": "9/50",
+    "retained_strictly": true
+  },
+  "candidate_used_only_for_retention": true,
+  "candidate_sha256": "7f6615f77cc420dafb73eddd0b5d809df3a16969210e4d4f55600e46ea202497"
+}

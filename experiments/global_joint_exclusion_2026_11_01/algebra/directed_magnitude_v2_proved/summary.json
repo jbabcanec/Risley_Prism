@@ -1,0 +1,44 @@
+{
+  "status": "COMPLETE_STRONGER_DIRECTED_OPTICAL_BOUND",
+  "record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "partial_certificate_sha256": {
+    "experiments\\global_joint_exclusion_2026_11_01\\ibex\\first_face_upper_v4\\certificate.json": "e2debc8b8d9d3f1ddbd1c07084f4762d0b61dcccd51e2dba917113d722a5ddec",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\second_partial_upper_768_v3_certificate.json": "ad062c18ecdcd3c213d94c743f38ea919b1bb9e087f673905c3c56bf19e2bc27",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\third_partial_upper_512_v2_checkpoint_01.json": "2176c003ecec31c59a96c98970e2396bbfa31e5222a69b1b33165877c9b226d3"
+  },
+  "ordered_partial_certificate_paths": [
+    "experiments\\global_joint_exclusion_2026_11_01\\ibex\\first_face_upper_v4\\certificate.json",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\second_partial_upper_768_v3_certificate.json",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\third_partial_upper_512_v2_checkpoint_01.json"
+  ],
+  "optical_certificate_sha256": "8db1afa2360a0ee32098b31fb657a79101a00ecd5a93b3b8394ef22ed3bfab41",
+  "gate_source_sha256": "3429964ffe68c4148944cc52e4f395334dae244d2838648aa2d684d81f63ce14",
+  "runner_source_sha256": "e9b2d0154efac9dad3583bc08eeeb37292414366b2f34f15590b1295befa0d3b",
+  "partial_caps": [
+    "1024",
+    "768",
+    "512"
+  ],
+  "composition_verification_seconds": 197.27154319995316,
+  "positive_order_receipt_sha256": "e1ebf85cddb6abe9b4296ee822592596aca7af1ece5ace861f443b233dadb030",
+  "previous_complete_positive_replay_reused_with_current_transitive_bindings": true,
+  "complete_positive_verifier_invoked": false,
+  "new_upper_caps_verified_by_strict_adapters": true,
+  "controls_rejected": [
+    "global_promotion",
+    "changed_cap",
+    "changed_strip",
+    "changed_prior",
+    "changed_qualification",
+    "incomplete_face_0",
+    "incomplete_face_1",
+    "incomplete_face_2",
+    "missing_face",
+    "changed_positive_receipt_on_warm_cache"
+  ],
+  "returned_mutation_isolated": true,
+  "unknown_native_parameters": 18,
+  "original_broad_priors_retained": true,
+  "native_cells_excluded_here": 0,
+  "global_recovery_proved": false
+}

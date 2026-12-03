@@ -1,0 +1,144 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "first c > 9/10",
+      "passed": true
+    },
+    {
+      "name": "first B > 6/5",
+      "passed": true
+    },
+    {
+      "name": "absolute sx < 1/6",
+      "passed": true
+    },
+    {
+      "name": "positive h_x",
+      "passed": true
+    },
+    {
+      "name": "positive h_phi",
+      "passed": true
+    },
+    {
+      "name": "sqrt153805 upper",
+      "passed": true
+    },
+    {
+      "name": "H square bound identity",
+      "passed": true
+    },
+    {
+      "name": "H upper 979/1000",
+      "passed": true
+    },
+    {
+      "name": "chi1 > 1/5",
+      "passed": true
+    },
+    {
+      "name": "H in decreasing T interval",
+      "passed": true
+    },
+    {
+      "name": "sqrt41559 lower",
+      "passed": true
+    },
+    {
+      "name": "sqrt10 upper",
+      "passed": true
+    },
+    {
+      "name": "z1 rational identity",
+      "passed": true
+    },
+    {
+      "name": "z1 > 1/2",
+      "passed": true
+    },
+    {
+      "name": "B > threshold r",
+      "passed": true
+    },
+    {
+      "name": "threshold derivative x positive",
+      "passed": true
+    },
+    {
+      "name": "threshold derivative t positive",
+      "passed": true
+    },
+    {
+      "name": "sqrt25261 upper",
+      "passed": true
+    },
+    {
+      "name": "sqrt429 upper",
+      "passed": true
+    },
+    {
+      "name": "stage2 certificate",
+      "passed": true
+    },
+    {
+      "name": "stage3 B upper",
+      "passed": true
+    },
+    {
+      "name": "stage3 X upper",
+      "passed": true
+    },
+    {
+      "name": "stage3 certificate",
+      "passed": true
+    },
+    {
+      "name": "strictly improved position bound 1",
+      "passed": true
+    },
+    {
+      "name": "strictly improved position bound 2",
+      "passed": true
+    },
+    {
+      "name": "strictly improved position bound 3",
+      "passed": true
+    }
+  ],
+  "scope": "Exact scalar inequalities and prior-only bound recurrence; no optical evaluations.",
+  "sources": {
+    "experiments\\attack_prior_margins_control.py": "9e742ab00c9ad08dfd0ac6c12d2b59a857fa940bbb258fd0a236fe267c4c9952",
+    "paper\\ATTACK_PRIOR_MARGINS_2026_09_17.md": "08c64c15fb0db902cf9ada18d81eda9aa7a72c727f294cbd09232e67b2c777c1"
+  },
+  "new_position_bounds": [
+    {
+      "exit": "141/7",
+      "following_flat": "445/7"
+    },
+    {
+      "exit": "5655/49",
+      "following_flat": "37095/49"
+    },
+    {
+      "exit": "447345/343",
+      "following_flat": "96241945/343"
+    }
+  ],
+  "previous_position_bounds": [
+    {
+      "exit": "141/7",
+      "following_flat": "2551/21"
+    },
+    {
+      "exit": "10519/49",
+      "following_flat": "1049477/147"
+    },
+    {
+      "exit": "4200113/343",
+      "following_flat": "102088792723/1029"
+    }
+  ],
+  "second_exit_threshold_slack": "7/2400",
+  "third_exit_threshold_slack": "151/3960000"
+}

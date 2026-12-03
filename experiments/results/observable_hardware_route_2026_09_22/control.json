@@ -1,0 +1,255 @@
+{
+  "scope": "Exact flat Taylor observable chart over original hardware prior",
+  "free_dimension": 7,
+  "eliminated_dimension": 5,
+  "global_gain_lower": "160/13",
+  "tangent_outer": "7/15",
+  "upstream_position_outer": "4981/200",
+  "exact_fixtures": [
+    {
+      "index": 0,
+      "shape": [
+        "1/4",
+        "-1/5",
+        "3/10",
+        "20849/14872",
+        "773/507",
+        "28961/17576",
+        "50",
+        "2",
+        "-5",
+        "5",
+        "5/13",
+        "-5/13"
+      ],
+      "roundtrip_exact": true,
+      "exact_cubic_identities": true,
+      "zero_wedges": 0,
+      "full_prior_interval_fiber_contains_truth": true,
+      "coefficient_interval_radius": "1/100000"
+    },
+    {
+      "index": 1,
+      "shape": [
+        "-3/10",
+        "1/4",
+        "1/5",
+        "20849/14872",
+        "773/507",
+        "28961/17576",
+        "200",
+        "15",
+        "5",
+        "-5",
+        "-5/13",
+        "5/13"
+      ],
+      "roundtrip_exact": true,
+      "exact_cubic_identities": true,
+      "zero_wedges": 0,
+      "full_prior_interval_fiber_contains_truth": true,
+      "coefficient_interval_radius": "1/100000"
+    },
+    {
+      "index": 2,
+      "shape": [
+        "1/5",
+        "2/9",
+        "-1/7",
+        "20849/14872",
+        "773/507",
+        "28961/17576",
+        "100",
+        "6",
+        "0",
+        "0",
+        "5/13",
+        "0"
+      ],
+      "roundtrip_exact": true,
+      "exact_cubic_identities": true,
+      "zero_wedges": 0,
+      "full_prior_interval_fiber_contains_truth": true,
+      "coefficient_interval_radius": "1/100000"
+    },
+    {
+      "index": 3,
+      "shape": [
+        "0",
+        "1/5",
+        "-1/4",
+        "20849/14872",
+        "773/507",
+        "28961/17576",
+        "50",
+        "15",
+        "5",
+        "5",
+        "0",
+        "5/13"
+      ],
+      "roundtrip_exact": true,
+      "exact_cubic_identities": true,
+      "zero_wedges": 1,
+      "full_prior_interval_fiber_contains_truth": true,
+      "coefficient_interval_radius": "1/100000"
+    },
+    {
+      "index": 4,
+      "shape": [
+        "1/4",
+        "0",
+        "0",
+        "20849/14872",
+        "773/507",
+        "28961/17576",
+        "200",
+        "2",
+        "-5",
+        "-5",
+        "0",
+        "0"
+      ],
+      "roundtrip_exact": true,
+      "exact_cubic_identities": true,
+      "zero_wedges": 2,
+      "full_prior_interval_fiber_contains_truth": true,
+      "coefficient_interval_radius": "1/100000"
+    },
+    {
+      "index": 5,
+      "shape": [
+        "1/5",
+        "2/9",
+        "-1/7",
+        "20849/14872",
+        "773/507",
+        "28961/17576",
+        "100",
+        "6",
+        "2",
+        "3",
+        "0",
+        "0"
+      ],
+      "roundtrip_exact": true,
+      "exact_cubic_identities": true,
+      "zero_wedges": 0,
+      "full_prior_interval_fiber_contains_truth": true,
+      "coefficient_interval_radius": "1/100000"
+    },
+    {
+      "index": 6,
+      "shape": [
+        "0",
+        "0",
+        "0",
+        "20849/14872",
+        "773/507",
+        "28961/17576",
+        "100",
+        "6",
+        "2",
+        "-2",
+        "5/13",
+        "5/13"
+      ],
+      "roundtrip_exact": true,
+      "exact_cubic_identities": true,
+      "zero_wedges": 3,
+      "full_prior_interval_fiber_contains_truth": true,
+      "coefficient_interval_radius": "1/100000"
+    }
+  ],
+  "last_pure_normal_rank5_minor": "-a**8*d**2*(Cx - Cy)*(Cx + Cy)*(n - 2)*(n - 1)**4*(3*n + 1)/2",
+  "interval_fiber_uses_no_local_center": true,
+  "impossible_constant_box_excluded": true,
+  "global_beam_monotonicity": {
+    "slope_times_distance_strict_lower": "3/20",
+    "slope_full_prior_lower": "3/4000",
+    "negative_constant_derivative_times_distance_squared_strict_upper": "5",
+    "slope_bernstein": {
+      "degree": [
+        5,
+        8,
+        3
+      ],
+      "coefficient_count": 216,
+      "minimum_coefficient": "4237934976157/142382812500000"
+    },
+    "constant_negative_bernstein": {
+      "degree": [
+        3,
+        4,
+        1
+      ],
+      "coefficient_count": 40,
+      "minimum_coefficient": "7475983/4218750"
+    },
+    "constant_lower_bernstein": {
+      "degree": [
+        4,
+        6,
+        3
+      ],
+      "coefficient_count": 140,
+      "minimum_coefficient": "36007067/84375000"
+    },
+    "distance_along_fixed_ratio_positive_bernstein": {
+      "degree": [
+        10,
+        10,
+        2
+      ],
+      "coefficient_count": 363,
+      "minimum_coefficient": "21229980147148357/421875000000000"
+    },
+    "distance_along_fixed_ratio_slope_bernstein": {
+      "degree": [
+        10,
+        12,
+        5
+      ],
+      "coefficient_count": 858,
+      "minimum_coefficient": "2029720783688122291/50118750000000000"
+    },
+    "negative_cubic_ratio_distance_slope_times_distance_cubed_strict_lower": "2",
+    "connectedness_of_admissible_distance_root_branch_proved": false,
+    "reduced_domain": {
+      "k": [
+        "13/10",
+        "2"
+      ],
+      "t": [
+        "0",
+        "7/15"
+      ],
+      "w": [
+        "-1/2",
+        "1/2"
+      ]
+    },
+    "negative_t_domain_by_exact_simultaneous_sign_symmetry": true
+  },
+  "symbolic_snell_last_coefficients": {
+    "generic_last_interface_symbolic_trace_verified": true,
+    "formal_degree": 3,
+    "independent_parameters": [
+      "k",
+      "t",
+      "d",
+      "C"
+    ],
+    "wedge_coefficient_homogeneity": "Order j coefficient multiplies A3^j"
+  },
+  "nonzero_last_wedge_beam_roots_isolated_without_local_start": true,
+  "nonzero_last_wedge_remaining_free_dimension": 5,
+  "rank5_requires": "A3 nonzero and Cx squared unequal Cy squared; normal beam",
+  "finite_record_coefficient_extraction_proved": false,
+  "broad_noisy_compatibility_solver_proved": false,
+  "optical_record_evaluations": 0,
+  "source_sha256": {
+    "risley_lattice/observable_hardware_route.py": "abd14613f8f0fef25229537fb5919380ba8718f210a79fedc2139f954a6ca526",
+    "experiments/observable_hardware_route_control.py": "1cf1bbeb47cdedb26efbd2560b2caf6eb4ee11c87de23813ff5708d512b0de55"
+  }
+}

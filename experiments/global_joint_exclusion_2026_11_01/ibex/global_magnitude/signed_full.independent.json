@@ -1,0 +1,71 @@
+{
+  "schema": "independently_replayed_signed_shared_amplitude_scan.v1",
+  "status": "CERTIFIED_PARTIAL_GLOBAL_EXCLUSION",
+  "record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "scan_summary_sha256": "ebf7d7daebb0dbf7b7902542ceb3b5d8cf2dcd40f0e1cd47ca59561e30c25a82",
+  "scan_input_hashes": {
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/phase_eighth_full.remaining.bin": "1a2219fcbdecd456f842d636be5f1ba4c53060d9caab9fd4c256ab770c0f8c64",
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/phase_eighth_full.json": "00faaf7e7d7e9092f807290c060b4e6eff4c2237352e030208b8dbb9329da1cb",
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/phase_eighth_full.independent.json": "66e20417e1428d7915a267d509f69eee07ea0089f26e6bb3334acfbaa0dc44d4",
+    "experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_tables_16000/sin16000_i64le.bin": "33596a4790f368291798fe1cd10ac118bcc10d76fe5fe046350bade37f4d7fa9",
+    "experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_tables/rows_i64le.bin": "9fe0c81bae2b15845de60de9861067344f32053b7ef297c93a6ef49ac9454107",
+    "experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_tables_16000/certificate.json": "22e67e2918659643783b96c6e33af4c61c6fd6ee3cab29566aba3c422a46c4d0",
+    "experiments/global_joint_exclusion_2026_11_01/algebra/directed_signed_magnitude_proved/optical_certificate.json": "c5f09cdf06b1e9ba00d77b20cad9ec065288ed15d0f73a16fc65619e05f72111"
+  },
+  "scan_output_hashes": {
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/signed_full.trace.bin": "1dfd8036ecee9cd40bdc857ed1c20c3d86e7103f53e49ae4bd43e03d421f8b31",
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/signed_full.remaining.bin": "946df4fbd39ee524d20cd5e8ee1c5a4d439e971896af42d866d2499f460c04ca",
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/signed_full.progress.jsonl": "64b5408caf94e813fdd9ae40bb344e4a6ff93de0446b42bac538cd997733dfa9"
+  },
+  "predecessor_independent_certificate_sha256": "66e20417e1428d7915a267d509f69eee07ea0089f26e6bb3334acfbaa0dc44d4",
+  "optical_certificate_sha256": "c5f09cdf06b1e9ba00d77b20cad9ec065288ed15d0f73a16fc65619e05f72111",
+  "third_lower_certificate_sha256": "30e140c4be44def59482957586c1b81535af06603f257e6882df9ec70c299521",
+  "source_hashes": {
+    "experiments\\global_joint_exclusion_2026_11_01\\cover\\verify_signed_amplitude.py": "e674f9b20c487c66a0c7a57806d5d379508b9e454a5fbb8ea29c5583d6825064",
+    "experiments\\global_joint_exclusion_2026_11_01\\cover\\verify_magnitude_phase_eighths.py": "e12d584a01b8b2697ab6594c2ca7b2f64911464967854c70cd4114e828bc98b0",
+    "experiments\\global_joint_exclusion_2026_11_01\\cover\\verify_magnitude_speed_depth2.py": "a5f26fce8247b97d444344caffdfba0dd080d7ffb8f8c330662df0353f34be45",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\directed_signed_output_magnitude.py": "aaaf7c81c65f0b4a03d5b55cc3bcd3959e765125b7d6c5c62badb1fd323a77b6",
+    "experiments\\global_joint_exclusion_2026_11_01\\ibex\\run_signed_amplitude_scan.py": "539fa23a03c2c82a5e58e535eb95ed3a11c7ee4357d8ba55617e7e9bb837571d",
+    "experiments\\global_joint_exclusion_2026_11_01\\ibex\\signed_amplitude_scan.cpp": "df7595bb5bc9b5cf415553c2053faaa1124d04e53691a8a6b7a5ccf728267078"
+  },
+  "counts": {
+    "input_phase_cells": 79734,
+    "removed_phase_cells": 919,
+    "remaining_phase_cells": 78815,
+    "remaining_native_cells": 3451,
+    "bound_updates": 2147252
+  },
+  "partial_caps": [
+    1024,
+    512,
+    512
+  ],
+  "partial_lowers": [
+    0,
+    0,
+    10
+  ],
+  "processed_steps": 68250,
+  "rows_per_pass": 22750,
+  "exact_integer_contractions_replayed": 2147252,
+  "strict_empty_labels_replayed": 919,
+  "minimum_strict_integer_support_gap": 6592719337744,
+  "amplitude_scale": 1073741824,
+  "amplitudes_are_real_unknowns_with_outward_integer_endpoints": true,
+  "initial_amplitude_upper": 331804472,
+  "remaining_amplitude_bounds_are_necessary_outer_bounds": true,
+  "complete_removed_retained_parent_partition": true,
+  "total_original_labelled_phase_grid_cells": 89915392000000,
+  "combined_excluded_labelled_phase_grid_cells": 89915391921185,
+  "remaining_labelled_phase_grid_cells": 78815,
+  "remaining_native_grid_cells": 3451,
+  "original_prior_excluded_volume_fraction": "17983078384237/17983078400000",
+  "contracted_amplitude_volume_not_counted": true,
+  "full_original_native_prior_preserved_by_necessary_contractions": true,
+  "all18_unknown_native_parameters": true,
+  "physical_order_preserved": true,
+  "cpp_predicates_or_counts_trusted": false,
+  "remaining_cells_are_not_compatibility_witnesses": true,
+  "global_recovery_proved": false,
+  "seconds": 62.822358300036285
+}

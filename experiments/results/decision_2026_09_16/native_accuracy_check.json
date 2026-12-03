@@ -1,0 +1,57 @@
+{
+  "passed": true,
+  "seconds": 0.046999999991385266,
+  "root_isolation_checks": [
+    {
+      "angle": [
+        1,
+        4
+      ],
+      "exact_sturm_roots_in_interval": 1,
+      "terms": 4,
+      "spacing_condition": true
+    },
+    {
+      "angle": [
+        1,
+        6
+      ],
+      "exact_sturm_roots_in_interval": 1,
+      "terms": 4,
+      "spacing_condition": true
+    },
+    {
+      "angle": [
+        1,
+        10
+      ],
+      "exact_sturm_roots_in_interval": 1,
+      "terms": 4,
+      "spacing_condition": true
+    },
+    {
+      "angle": [
+        7,
+        20
+      ],
+      "exact_sturm_roots_in_interval": 1,
+      "terms": 4,
+      "spacing_condition": true
+    }
+  ],
+  "tiny_angle_exponent": 180000000,
+  "tiny_angle_auxiliary_variables": 76,
+  "all18_coordinate_comparisons": true,
+  "strict_vs_closed_full_width_handled": true,
+  "rejected_invalid_inputs": 7,
+  "source_hashes": {
+    "risley_lattice/exact_native_accuracy.py": "2ae1759e065f9a25e4ff87a70b0d5a9949540228029c9d703f694d438164d190",
+    "risley_lattice/exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+    "experiments/exact_native_accuracy_check.py": "3481ece38a57d99cd3ccb1195d8cde9cfe23b40fcd7d4fa7848eac880e4fe196"
+  },
+  "optical_forward_evaluations": 0,
+  "inverse_optimizer_calls": 0,
+  "archive_records_read": 0,
+  "symbolic_optical_records_solved": 0,
+  "scope": "Exact isolating intervals, small independent Sturm counts, and algebraic interface controls; no full inverse decision"
+}

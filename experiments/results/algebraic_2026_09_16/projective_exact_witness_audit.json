@@ -1,0 +1,101 @@
+{
+  "passed": true,
+  "audit_type": "Independent read-only source review and exact arithmetic checks of saved certificate fields",
+  "saved_at_utc": "2026-09-16T18:39:53.090878+00:00",
+  "model_evaluations": 0,
+  "solver_runs": 0,
+  "source_files_changed": false,
+  "existing_result_records_changed": false,
+  "witness_result_file": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\results\\algebraic_2026_09_16\\projective_exact_witness.json",
+  "witness_result_sha256": "03091824291879a30be9fbcece5a7517dbc1c02cfef4df21f96f86468ae2129f",
+  "source_hash_checks": {
+    "experiments\\projective_exact_witness.py": {
+      "recorded_sha256": "f7b4ef60d58f84b8a42478e19b25e1836e5cf3a923921d13d4281e0257c1d237",
+      "observed_sha256": "f7b4ef60d58f84b8a42478e19b25e1836e5cf3a923921d13d4281e0257c1d237",
+      "matches": true
+    },
+    "risley_lattice\\projective_graph.py": {
+      "recorded_sha256": "c0f00b4cfa9cc12b8babda0e6ce285af838ecb3356f3fc28e69e4c0c0db8a87a",
+      "observed_sha256": "c0f00b4cfa9cc12b8babda0e6ce285af838ecb3356f3fc28e69e4c0c0db8a87a",
+      "matches": true
+    },
+    "risley_lattice\\algebraic_graph.py": {
+      "recorded_sha256": "900bbeff4c091fe035cb865296faa3db96ce4acbf8bd402cd18477255113550e",
+      "observed_sha256": "900bbeff4c091fe035cb865296faa3db96ce4acbf8bd402cd18477255113550e",
+      "matches": true
+    },
+    "risley_lattice\\model.py": {
+      "recorded_sha256": "4422748bd8b979c75503191f1fe44ec336b457a24bd48ecb50bcc6af78b34d8e",
+      "observed_sha256": "4422748bd8b979c75503191f1fe44ec336b457a24bd48ecb50bcc6af78b34d8e",
+      "matches": true
+    },
+    "experiments\\results\\algebraic_2026_09_16\\projective_global_m10.json": {
+      "recorded_sha256": "c74348734cd6f1655505510aa908afbe1be49e32a44f67e6ee4a7d7baa9b0df7",
+      "observed_sha256": "c74348734cd6f1655505510aa908afbe1be49e32a44f67e6ee4a7d7baa9b0df7",
+      "matches": true
+    }
+  },
+  "dyadic_fraction_bits": 80,
+  "source_review_checks": {
+    "outward_floor_and_ceiling_for_positive_and_negative_inputs": true,
+    "addition_multiplication_square_and_nonzero_denominator_division_enclose_exact_results": true,
+    "integer_isqrt_lower_and_upper_squared_endpoint_checks_sound": true,
+    "positive_radicands_and_nonzero_ratio_denominators_enforced": true,
+    "exact_transformed_seed_membership_via_inner_angular_bounds_atan_x_le_x_and_pi_gt_3": true,
+    "topological_operation_composition_defines_an_exact_algebraic_point": true,
+    "cross_normalization_certifies_finite_positive_scale_intersections": true,
+    "rotor_snell_and_cross_product_identities_supply_the_equation_argument": true,
+    "equality_interval_zero_containment_used_only_as_consistency_control": true
+  },
+  "saved_exact_checks": {
+    "transformed_parameters_in_proved_original_prior": 18,
+    "strict_positive_branch_guards": 429,
+    "positive_root_bounds": 187,
+    "reported_nonzero_ratio_denominators": 145,
+    "finite_nongrazing_intersections": 120,
+    "outputs_inside_hard_allowance": 20,
+    "exact_maximum_absolute_error_upper": {
+      "numerator": "17804599111",
+      "denominator": "1208925819614629174706176"
+    },
+    "maximum_error_decimal_for_display_only": 1.4727619198898072e-14,
+    "eta": {
+      "numerator": "1",
+      "denominator": "1000000"
+    },
+    "all_recorded_source_hashes_match": true
+  },
+  "global_study_comparison": {
+    "reports": {
+      "projective_global_m10": {
+        "file": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\results\\algebraic_2026_09_16\\projective_global_m10.json",
+        "sha256": "c74348734cd6f1655505510aa908afbe1be49e32a44f67e6ee4a7d7baa9b0df7"
+      },
+      "optical_global_m10": {
+        "file": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\results\\algebraic_2026_09_16\\optical_global_m10.json",
+        "sha256": "c64bcd9b8940510b273d1351acd218f9168d819f2ee1aa8d3bc4b5819f423ce3"
+      }
+    },
+    "observations_identical_as_exact_stored_binary64_rationals": true,
+    "samples": 10,
+    "ideal_dt": [
+      1,
+      20
+    ],
+    "grid_identical": true,
+    "eta": {
+      "numerator": "1",
+      "denominator": "1000000"
+    },
+    "eta_identical": true,
+    "single_exact_point_establishes_compatibility_for_both_studies": true
+  },
+  "proof_scope": "One exact transformed rational parameter point defines, by exact algebraic operation composition and the established model identities, a strictly transmitted finite trace on ideal times k/20 whose outputs satisfy both saved observation problems. Equality intervals containing zero are not used as an existence theorem.",
+  "native_coordinate_scope": "The physical native angles and speeds are the inverse-atan image of the recorded exact transformed point; they need not equal the displayed native generation theta.",
+  "assumptions": "Python integer, Fraction and integer-isqrt correctness; mathematical rotor/Snell/cross-product identities and real trigonometric prior bounds. No floating-point or libm accuracy assumption is used in the enclosure proof.",
+  "limitations": [
+    "One forward compatibility witness, not inverse recovery or uniqueness.",
+    "No population classification or all-case solver claim.",
+    "Complete graph/model equivalence and the real prior facts are mathematical arguments, not fully formalized by this script."
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "seconds": 0.39000000001396984,
+  "z3_version": "Z3 5.1.0.0",
+  "parsed_queries": {
+    "feasibility": {
+      "validated_ast_nodes": 688,
+      "quantifier_count": 0,
+      "declared_constants": 55,
+      "assertions": 116
+    },
+    "accuracy": {
+      "validated_ast_nodes": 2400,
+      "quantifier_count": 1,
+      "universally_quantified_variables": 48,
+      "all18_estimate_variables_free": true,
+      "no_free_truth_variable_leak": true,
+      "declared_constants": 276,
+      "assertions": 228
+    }
+  },
+  "output_hashes": {
+    "full18_feasibility_symbolic.smt2": "f95eabdb0cd9db262604d34ba63574f1c53a0b290f8e7ae3cc5f2ec9f97e1b46",
+    "full18_accuracy_symbolic.smt2": "e11a928c1c99433ee2cdecb9c87faa3173d5a3adb9346e7281d960f0d7eac3e0",
+    "recovery_queries.metadata.json": "ba1fadc8bf5fea90ddef0c4ba7efea661d06745686436e6fbf37c9b0a7adc5a9"
+  },
+  "source_hashes": {
+    "risley_lattice/exact_recovery_queries.py": "f0fb1c16528c1d53c33f4f359a4e400297fe1f9484175d7bdc748527dd0efaa7",
+    "risley_lattice/exact_native_accuracy.py": "2ae1759e065f9a25e4ff87a70b0d5a9949540228029c9d703f694d438164d190",
+    "risley_lattice/exact_smt_graph.py": "8dc49da4319524bca7f94097e69b4fc53e7ac9b65d9fe456c18ba6128b1b4930",
+    "risley_lattice/exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+    "experiments/export_exact_recovery_queries.py": "7e2d9a3f0e8175e408a0c492787ace81cbc5f3fe1c18964d6f70a5996b277da1"
+  },
+  "all18_physical_unknowns": true,
+  "quantifier_scope_checked": true,
+  "solver_check_calls": 0,
+  "optical_forward_evaluations": 0,
+  "archive_records_read": 0,
+  "observation_values_supplied": false,
+  "inverse_decisions_performed": 0,
+  "scope": "Full optical syntax/type/scope check only; no satisfiability or inverse query was executed"
+}

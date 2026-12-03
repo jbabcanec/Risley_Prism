@@ -1,0 +1,92 @@
+{
+  "status": "EXACT_SUPPORTING_ARITHMETIC_PASSED_NOT_LEAN_FORMALIZED",
+  "scope": "Universal analytic majorants and algebraic bookkeeping; no recovery experiment.",
+  "strip": {
+    "strip_half_width_radians": "1/20",
+    "complex_response_bound": 800,
+    "rows_are_rounded_up": [
+      {
+        "dq": "0.02298782",
+        "dR": "0.01642215",
+        "da_out": "0.04818128",
+        "dv": "0.03883396",
+        "dh": "0.01052617",
+        "abs_position": "4.90087511"
+      },
+      {
+        "dq": "0.07571279",
+        "dR": "0.08278652",
+        "da_out": "0.12403897",
+        "dv": "0.12533419",
+        "dh": "0.03828510",
+        "abs_position": "17.45416140"
+      },
+      {
+        "dq": "0.16728237",
+        "dR": "0.28172419",
+        "da_out": "0.28221217",
+        "dv": "0.35788605",
+        "dh": "0.10880385",
+        "abs_position": "382.56661393"
+      }
+    ]
+  },
+  "tail": {
+    "prefactor": 169444800,
+    "ratio": "20/21",
+    "cutoffs": [
+      {
+        "tail_target": "1e-3",
+        "cutoff_q": 529,
+        "cube_lattice_points": 1187648379
+      },
+      {
+        "tail_target": "1e-5",
+        "cutoff_q": 624,
+        "cube_lattice_points": 1948441249
+      },
+      {
+        "tail_target": "1e-8",
+        "cutoff_q": 765,
+        "cube_lattice_points": 3588604291
+      },
+      {
+        "tail_target": "1e-12",
+        "cutoff_q": 954,
+        "cube_lattice_points": 6956932429
+      }
+    ]
+  },
+  "last_prism_jpt": {
+    "dimension": 211,
+    "even_degree_bound": 6,
+    "actual_graph_degree": 6,
+    "actual_graph_norm": 9352799,
+    "formula": "eta_JPT(a,m) = (16 H 6^211)^(-211*12^211)/2",
+    "H": "2^26 (a+1)^2 (m+1)",
+    "example_log10_inverse_eta_between": [
+      "10^232",
+      "2*10^232"
+    ]
+  },
+  "fixed_three_prism_design": {
+    "common_denominator": 960000,
+    "distinct_states": 15361,
+    "graph_dimension": 2027677,
+    "constraint_budget": 10000000,
+    "design_is_explicit": true,
+    "minimization_executed": false,
+    "noise_formula": "Delta=(16 H 6^N)^(-N*12^N), epsilon_shape=Delta/4",
+    "H": "2^50 * 960000^2 * (a+1)^2 * (m+1)",
+    "N": 2027677
+  },
+  "three_prism_design_reduction": {
+    "states": 25,
+    "bad_selection_dimension_bound": 74,
+    "selection_space_dimension": 75,
+    "graph_dimension": 3325,
+    "constraint_budget": 100000,
+    "node_list_constructed": false,
+    "certificate_search_executed": false
+  }
+}

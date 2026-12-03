@@ -1,0 +1,42 @@
+{
+  "source_sha256": "91903a371726214f964b6c7f0e5623bf07392bddb8042a53ce3e1a417bb10309",
+  "graph_sha256": "8f2776aa1c788b0cc22f4d3e47aa7968aba3fd29bc17abe1d5ee291724e5b93b",
+  "record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "exact_oracle_artifact_sha256": "d251a9b54a30f20e01ded433b97bde87ad9c5fd2baf5e4f53589bba602d96390",
+  "guarded_oracle_replay_sha256": "a61df83205184b0592fc8a55aa882ac8efd882de7ed465ca9cfa87b5e5821b06",
+  "all255_exact_oracle_boxes_equal": true,
+  "parity": [
+    {
+      "path": "t0cell_probe_255.json",
+      "sha256": "02533994b89836f11a2a1920c402fef80f5eb6c8825b3a91117ab4077b3d2c8b",
+      "exact_boxes": 255,
+      "seconds": 0.179225294,
+      "binary_sha256": "04d7ca150b247776f7daed8ddafbfc0cf0846969e662feac20268fcc2e003e38"
+    },
+    {
+      "path": "t0beam_probe_255.json",
+      "sha256": "c9333e3974c28c5e280e1593b2e2f43a3a12fe0e5dcbade6acd2c9daf93e25ae",
+      "exact_boxes": 255,
+      "seconds": 0.02347666,
+      "binary_sha256": "960c2108d935395948adbcf29bcf4a1eeee9bdc3f5278db34abff11c75593bdc"
+    }
+  ],
+  "canonical_graph_bytes_equal": true,
+  "actual_y0_band_outward": true,
+  "binding_tamper_controls_rejected": [
+    "model",
+    "clock",
+    "eta",
+    "observation"
+  ],
+  "peer_readonly_audit": {
+    "auditor": "/root/recent_research",
+    "result": "passed",
+    "strong_cpp_sha256": "291adc63d0c55bd32f90fec656e1fa3846e42a7853a5238057c03de8ea0a808b",
+    "export_graph_sha256": "16745ff7d4fd5101c8901f9e1db853765eeeb45c1c7c17032d49df15b5d9c938",
+    "scope": "Endpoint corners, gain signs, affine products, same binary64 comparison cube, closed shaving and record binding"
+  },
+  "original_full_prior_unchanged": true,
+  "truth_read": false,
+  "global_recovery_proved": false
+}

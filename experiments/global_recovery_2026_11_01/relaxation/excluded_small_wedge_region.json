@@ -1,0 +1,215 @@
+{
+  "record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "eta": "3022314549036573/302231454903657293676544",
+  "query_sha256": "0a2d0a893139f698b033a43d6d1eb3e11c8e09b38b82d4c41040b7d3bb9a68ba",
+  "backend": {
+    "logic": "QF_NRA",
+    "input_sha256": "0a2d0a893139f698b033a43d6d1eb3e11c8e09b38b82d4c41040b7d3bb9a68ba",
+    "independent_unsat_proof": false,
+    "optical_forward_evaluations": 0,
+    "inverse_optimizer_calls": 0,
+    "archive_records_read": 0,
+    "z3_version": "Z3 5.1.0.0",
+    "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+    "status": "unsat",
+    "procedure": "qfnra-nlsat",
+    "validation": {
+      "validated_ast_nodes": 5847,
+      "quantifier_count": 0
+    },
+    "exact_arithmetic": true,
+    "zero_accuracy": 0,
+    "randomized_witnesses": false,
+    "timeout_ms": 3000,
+    "z3_memory_limit_mb": 512,
+    "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+    "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+    "seconds": 0.6560000000172295,
+    "process_seconds": 0.9220000000204891,
+    "hard_wall_seconds": 6
+  },
+  "excluded_region": {
+    "transformed_wedge_absolute_upper": "8333/500000",
+    "coordinates": [
+      3,
+      4,
+      5
+    ],
+    "remaining_fifteen_coordinates": "entire original broad prior"
+  },
+  "all_region_points_imply_selected_native_exterior": true,
+  "proof_source": "Existing scan-excursion theorem, exactly replayed by record_cuts.py",
+  "new_optical_exclusion_theorem": false,
+  "positive_control": true,
+  "complete_native_coordinate_side_excluded": false,
+  "global_recovery_proved": false,
+  "cuts": {
+    "bindings": [
+      {
+        "axis": "x",
+        "sample": 0,
+        "prism": 2,
+        "scaled_root": "relaxed_E_x_0_2",
+        "normalized_lower": "764272085864569612838289117/19189416483371012109822328832",
+        "scale_squared": "(* (+ 1 (* relaxed_b_x relaxed_b_x)) (+ 1 (* relaxed_a1 relaxed_a1)) (+ 1 (* relaxed_a1 relaxed_a1)))"
+      },
+      {
+        "axis": "x",
+        "sample": 0,
+        "prism": 3,
+        "scaled_root": "relaxed_E_x_0_3",
+        "normalized_lower": "43865605715115279531882979/504352471186502108219757143",
+        "scale_squared": "(* (* (+ 1 (* relaxed_b_x relaxed_b_x)) (+ 1 (* relaxed_a1 relaxed_a1)) (+ 1 (* relaxed_a1 relaxed_a1))) (+ 1 (* relaxed_a2 relaxed_a2)) (+ 1 (* relaxed_a2 relaxed_a2)))"
+      },
+      {
+        "axis": "y",
+        "sample": 0,
+        "prism": 3,
+        "scaled_root": "relaxed_E_y_0_3",
+        "normalized_lower": "5794557436859599665020615/109806185355790790368019371",
+        "scale_squared": "(* (* (+ 1 (* relaxed_b_y relaxed_b_y)) (+ 1 (* relaxed_a1 relaxed_a1)) (+ 1 (* relaxed_a1 relaxed_a1))) (+ 1 (* relaxed_a2 relaxed_a2)) (+ 1 (* relaxed_a2 relaxed_a2)))"
+      },
+      {
+        "axis": "x",
+        "sample": 1,
+        "prism": 2,
+        "scaled_root": "relaxed_E_x_1_2",
+        "normalized_lower": "757470993965033660483026653/19189416483371012109822328832",
+        "scale_squared": "(* (+ 1 (* relaxed_b_x relaxed_b_x)) (+ 1 (* relaxed_a1 relaxed_a1)) (+ 1 (* relaxed_a1 relaxed_a1)))"
+      },
+      {
+        "axis": "x",
+        "sample": 1,
+        "prism": 3,
+        "scaled_root": "relaxed_E_x_1_3",
+        "normalized_lower": "43757651875440105684974051/504676332705527629760483927",
+        "scale_squared": "(* (* (+ 1 (* relaxed_b_x relaxed_b_x)) (+ 1 (* relaxed_a1 relaxed_a1)) (+ 1 (* relaxed_a1 relaxed_a1))) (+ 1 (* relaxed_a2 relaxed_a2)) (+ 1 (* relaxed_a2 relaxed_a2)))"
+      },
+      {
+        "axis": "y",
+        "sample": 1,
+        "prism": 3,
+        "scaled_root": "relaxed_E_y_1_3",
+        "normalized_lower": "29163204014458971672263139/548459676288471031798616663",
+        "scale_squared": "(* (* (+ 1 (* relaxed_b_y relaxed_b_y)) (+ 1 (* relaxed_a1 relaxed_a1)) (+ 1 (* relaxed_a1 relaxed_a1))) (+ 1 (* relaxed_a2 relaxed_a2)) (+ 1 (* relaxed_a2 relaxed_a2)))"
+      },
+      {
+        "axis": "x",
+        "sample": 2,
+        "prism": 2,
+        "scaled_root": "relaxed_E_x_2_2",
+        "normalized_lower": "678624144532247532559318749/19189416483371012109822328832",
+        "scale_squared": "(* (+ 1 (* relaxed_b_x relaxed_b_x)) (+ 1 (* relaxed_a1 relaxed_a1)) (+ 1 (* relaxed_a1 relaxed_a1)))"
+      },
+      {
+        "axis": "x",
+        "sample": 2,
+        "prism": 3,
+        "scaled_root": "relaxed_E_x_2_3",
+        "normalized_lower": "42506114582856198892534243/508430944583279350137803351",
+        "scale_squared": "(* (* (+ 1 (* relaxed_b_x relaxed_b_x)) (+ 1 (* relaxed_a1 relaxed_a1)) (+ 1 (* relaxed_a1 relaxed_a1))) (+ 1 (* relaxed_a2 relaxed_a2)) (+ 1 (* relaxed_a2 relaxed_a2)))"
+      },
+      {
+        "axis": "y",
+        "sample": 2,
+        "prism": 3,
+        "scaled_root": "relaxed_E_y_2_3",
+        "normalized_lower": "29725058035875135606995427/546774114224222539994419799",
+        "scale_squared": "(* (* (+ 1 (* relaxed_b_y relaxed_b_y)) (+ 1 (* relaxed_a1 relaxed_a1)) (+ 1 (* relaxed_a1 relaxed_a1))) (+ 1 (* relaxed_a2 relaxed_a2)) (+ 1 (* relaxed_a2 relaxed_a2)))"
+      },
+      {
+        "axis": "x",
+        "sample": 50,
+        "prism": 2,
+        "scaled_root": "relaxed_E_x_50_2",
+        "normalized_lower": "825637191847864436483604189/19189416483371012109822328832",
+        "scale_squared": "(* (+ 1 (* relaxed_b_x relaxed_b_x)) (+ 1 (* relaxed_a1 relaxed_a1)) (+ 1 (* relaxed_a1 relaxed_a1)))"
+      },
+      {
+        "axis": "x",
+        "sample": 50,
+        "prism": 3,
+        "scaled_root": "relaxed_E_x_50_3",
+        "normalized_lower": "44839655016437419589745123/501430323282535688046170711",
+        "scale_squared": "(* (* (+ 1 (* relaxed_b_x relaxed_b_x)) (+ 1 (* relaxed_a1 relaxed_a1)) (+ 1 (* relaxed_a1 relaxed_a1))) (+ 1 (* relaxed_a2 relaxed_a2)) (+ 1 (* relaxed_a2 relaxed_a2)))"
+      },
+      {
+        "axis": "y",
+        "sample": 50,
+        "prism": 3,
+        "scaled_root": "relaxed_E_y_50_3",
+        "normalized_lower": "552597804652250635535797/9904920919349574399127265",
+        "scale_squared": "(* (* (+ 1 (* relaxed_b_y relaxed_b_y)) (+ 1 (* relaxed_a1 relaxed_a1)) (+ 1 (* relaxed_a1 relaxed_a1))) (+ 1 (* relaxed_a2 relaxed_a2)) (+ 1 (* relaxed_a2 relaxed_a2)))"
+      },
+      {
+        "axis": "x",
+        "sample": 100,
+        "prism": 2,
+        "scaled_root": "relaxed_E_x_100_2",
+        "normalized_lower": "739962933129299118086602461/19189416483371012109822328832",
+        "scale_squared": "(* (+ 1 (* relaxed_b_x relaxed_b_x)) (+ 1 (* relaxed_a1 relaxed_a1)) (+ 1 (* relaxed_a1 relaxed_a1)))"
+      },
+      {
+        "axis": "x",
+        "sample": 100,
+        "prism": 3,
+        "scaled_root": "relaxed_E_x_100_3",
+        "normalized_lower": "736944849964216334613113/8567966947257316196421781",
+        "scale_squared": "(* (* (+ 1 (* relaxed_b_x relaxed_b_x)) (+ 1 (* relaxed_a1 relaxed_a1)) (+ 1 (* relaxed_a1 relaxed_a1))) (+ 1 (* relaxed_a2 relaxed_a2)) (+ 1 (* relaxed_a2 relaxed_a2)))"
+      },
+      {
+        "axis": "y",
+        "sample": 100,
+        "prism": 3,
+        "scaled_root": "relaxed_E_y_100_3",
+        "normalized_lower": "29685110680743987179403747/546893956289615985277194839",
+        "scale_squared": "(* (* (+ 1 (* relaxed_b_y relaxed_b_y)) (+ 1 (* relaxed_a1 relaxed_a1)) (+ 1 (* relaxed_a1 relaxed_a1))) (+ 1 (* relaxed_a2 relaxed_a2)) (+ 1 (* relaxed_a2 relaxed_a2)))"
+      },
+      {
+        "axis": "x",
+        "sample": 199,
+        "prism": 2,
+        "scaled_root": "relaxed_E_x_199_2",
+        "normalized_lower": "753445483512934009613500125/19189416483371012109822328832",
+        "scale_squared": "(* (+ 1 (* relaxed_b_x relaxed_b_x)) (+ 1 (* relaxed_a1 relaxed_a1)) (+ 1 (* relaxed_a1 relaxed_a1)))"
+      },
+      {
+        "axis": "x",
+        "sample": 199,
+        "prism": 3,
+        "scaled_root": "relaxed_E_x_199_3",
+        "normalized_lower": "8738750976827387324710599/100973604735887427388949419",
+        "scale_squared": "(* (* (+ 1 (* relaxed_b_x relaxed_b_x)) (+ 1 (* relaxed_a1 relaxed_a1)) (+ 1 (* relaxed_a1 relaxed_a1))) (+ 1 (* relaxed_a2 relaxed_a2)) (+ 1 (* relaxed_a2 relaxed_a2)))"
+      },
+      {
+        "axis": "y",
+        "sample": 199,
+        "prism": 3,
+        "scaled_root": "relaxed_E_y_199_3",
+        "normalized_lower": "30638271023065407477496291/544034475262651724382917207",
+        "scale_squared": "(* (* (+ 1 (* relaxed_b_y relaxed_b_y)) (+ 1 (* relaxed_a1 relaxed_a1)) (+ 1 (* relaxed_a1 relaxed_a1))) (+ 1 (* relaxed_a2 relaxed_a2)) (+ 1 (* relaxed_a2 relaxed_a2)))"
+      }
+    ],
+    "original_equations_removed": 0,
+    "full_original_prior_retained": true,
+    "candidate_box_used": false,
+    "certificate_recomputed": true,
+    "collective_cut_added": true,
+    "collective_source": "full_record"
+  },
+  "source_hashes": {
+    "risley_lattice/exterior_relaxation.py": "4dc430ced725095ca2f25e4353cc4c4780246e18d40abb16a6f38f83b1d1def0",
+    "risley_lattice/global_decision.py": "0a3898ac9ebcf085bf632469a57327637e9e9eb11aecf954293c75c2db9589b4",
+    "risley_lattice/exact_native_accuracy.py": "2ae1759e065f9a25e4ff87a70b0d5a9949540228029c9d703f694d438164d190",
+    "risley_lattice/exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+    "risley_lattice/exact_smt_graph.py": "8dc49da4319524bca7f94097e69b4fc53e7ac9b65d9fe456c18ba6128b1b4930",
+    "risley_lattice/exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+    "risley_lattice\\scan_excursion.py": "1c5612bb562c6eca8e49c6a744bb3274627564f81d9a9dcefdf37bab23592eea",
+    "risley_lattice\\output_transmission_margins_2026_09_27.py": "58bd0cbdd3db9d3155b2ec5681378a4ed36ccde3ec12b75301e28c50fd41337c",
+    "paper\\SCAN_EXCURSION_BOUND.md": "595b9c084b7384873cd88a5de0388e2392fb91ab4d382314ccf3de4a04a05930",
+    "paper\\OUTPUT_TRANSMISSION_MARGINS_2026_09_27.md": "30884c4f809b1ca6ea787353f455471e2b85c5259253317c51f8f951716c5a4b",
+    "experiments\\global_recovery_2026_11_01\\discovery\\record_cuts.py": "66b554fde573f54beca3d396b8447ae408b157d91055603b819ef37595a85c29",
+    "experiments\\global_recovery_2026_11_01\\discovery\\record_cuts.json": "61a2868058c8fbf626605351b9f77e74e54c7ba36835676b68e87aa072a7e556"
+  },
+  "truth_file_read": false
+}

@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "certificates": [
+    {
+      "status": "PASS",
+      "certificate_sha256": "f349f813a8c169ea2d7e2184f5314e6cc57c65f49ad7e53749a2b4f4f08c0357",
+      "gate_sha256": "a435d811ecc6133a245e2c4bcc4d85b66e6e3cf0324502fcaa7e2b19961fd198",
+      "complete_dependency_closure_checked": true,
+      "all_completed_pointwise_leaf_replays_forbidden": true,
+      "global_recovery_proved": false
+    },
+    {
+      "status": "PASS",
+      "certificate_sha256": "82a7415e77c5cfef4a266c24e88cc23107559cc0c52396e3ce80e8c8d18b05bc",
+      "gate_sha256": "851180f2d354b50b905be41a282080f67488d3c5fb5525dddd5e58ed90766135",
+      "complete_dependency_closure_checked": true,
+      "all_completed_pointwise_leaf_replays_forbidden": true,
+      "global_recovery_proved": false
+    }
+  ],
+  "closure_files": 112,
+  "negative_controls": [
+    "directed_output_magnitude_v6:global_recovery_proved",
+    "directed_output_magnitude_v6:partial_caps",
+    "directed_output_magnitude_v6:original_prior",
+    "directed_output_magnitude_v6:output_strip_abs_upper",
+    "directed_signed_output_magnitude_v4:global_recovery_proved",
+    "directed_signed_output_magnitude_v4:partial_caps",
+    "directed_signed_output_magnitude_v4:original_prior",
+    "directed_signed_output_magnitude_v4:output_strip_abs_upper",
+    "warm_descendant_mutation:algebra/later_partial_lower_v1.py",
+    "warm_descendant_mutation:algebra/record_order_certificate.py",
+    "warm_descendant_mutation:ibex/first_face_upper_v7/cover60.jsonl",
+    "warm_descendant_mutation:algebra/second_partial_Q2.py",
+    "warm_descendant_mutation:algebra/upstream_two_prism_position.py"
+  ],
+  "source_sha256": "bdbf3f7e19f786eb8f85d44143123f7e9a1a4d05636b585370743566288a2be0",
+  "serialized_proofs_verified": true,
+  "returned_cache_mutations_isolated": true,
+  "second_and_third_and_first_completed_leaves_not_repeated": true,
+  "seconds": 82.38520619994961,
+  "global_recovery_proved": false
+}

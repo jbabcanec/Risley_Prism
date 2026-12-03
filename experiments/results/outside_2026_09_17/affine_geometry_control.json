@@ -1,0 +1,2425 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-09-17T02:02:08.005540+00:00",
+  "scope": "Exact symbolic and synthetic algebra only; no optical imports, evaluations, decisions, observations, or archives.",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "random_seed": 20260917,
+  "source_sha256": {
+    "experiments/outside_affine_geometry_control.py": "c1cf8b0676909243b1089668b83968c4ef0425a67961c3fad3d33d3a0767cf24",
+    "paper/OUTSIDE_GLOBAL_GEOMETRY_2026_09_17.md": "8db2c7d138e6a80b678e39408e8bc3e38a8993fd7ed72bca95810615385693c7"
+  },
+  "expected_counts": {
+    "polynomial_identities": 1,
+    "rational_bound_controls": 9,
+    "synthetic_minimax_controls": 100,
+    "total": 110
+  },
+  "completed_counts": {
+    "polynomial_identities": 1,
+    "rational_bound_controls": 9,
+    "synthetic_minimax_controls": 100,
+    "total": 110,
+    "passed": 110,
+    "failures": 0
+  },
+  "historical_failed_attempts": [
+    {
+      "status": "preserved, not re-executed",
+      "context": "Initial interactive control command before this standard-library script existed.",
+      "exception_type": "ModuleNotFoundError",
+      "message": "No module named 'sympy'",
+      "assertions_executed": 0,
+      "resolution": "Use exact polynomial dictionaries and fractions from the Python standard library."
+    }
+  ],
+  "elapsed_seconds": 0.03001419999054633,
+  "results": [
+    {
+      "id": "compensated_gain_mixed_derivative_identity",
+      "identity": "(n-s)^2 - (1-s)*(n^2-s) - s*(n-1)^2 = 0",
+      "variables": [
+        "n",
+        "s=x_0^2"
+      ],
+      "expanded_residual": [],
+      "passed": true
+    },
+    {
+      "id": "incident_momentum_square_bracket",
+      "relation": "strictly increasing chain",
+      "exact_values": [
+        "1369/10000",
+        "4/29",
+        "9/64"
+      ],
+      "passed": true
+    },
+    {
+      "id": "second_entry_root_square_bracket",
+      "relation": "strictly increasing chain",
+      "exact_values": [
+        "1936/625",
+        "2249/725",
+        "31329/10000"
+      ],
+      "passed": true
+    },
+    {
+      "id": "second_exit_root_lower_square",
+      "relation": "strictly increasing chain",
+      "exact_values": [
+        "1/4",
+        "67291/250000"
+      ],
+      "passed": true
+    },
+    {
+      "id": "second_exit_root_upper_square",
+      "relation": "strictly increasing chain",
+      "exact_values": [
+        "70899/250000",
+        "729/2500"
+      ],
+      "passed": true
+    },
+    {
+      "id": "second_outgoing_momentum_lower",
+      "relation": "strictly increasing chain",
+      "exact_values": [
+        "2/3",
+        "368/545"
+      ],
+      "passed": true
+    },
+    {
+      "id": "second_outgoing_momentum_upper",
+      "relation": "strictly increasing chain",
+      "exact_values": [
+        "378/545",
+        "7/10"
+      ],
+      "passed": true
+    },
+    {
+      "id": "third_entry_root_lower_square",
+      "relation": "strictly increasing chain",
+      "exact_values": [
+        "1089/400",
+        "11/4"
+      ],
+      "passed": true
+    },
+    {
+      "id": "third_exit_crosses_critical_square",
+      "relation": "strictly increasing chain",
+      "exact_values": [
+        "109/100",
+        "485809/360000"
+      ],
+      "passed": true
+    },
+    {
+      "id": "beam_tangent_prior_sufficient_bound",
+      "relation": "strictly increasing chain",
+      "exact_values": [
+        "2/5",
+        "5/12"
+      ],
+      "passed": true
+    },
+    {
+      "id": "source_minimax_000",
+      "case": 0,
+      "positive_source_coefficients": [
+        "1/1000000000000"
+      ],
+      "scalar_targets": [
+        "33/7"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 2,
+      "direct_exact_minimum": "6599999999993/1400000000000",
+      "projected_exact_minimum": "6599999999993/1400000000000",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_001",
+      "case": 1,
+      "positive_source_coefficients": [
+        "1",
+        "9/4"
+      ],
+      "scalar_targets": [
+        "-25",
+        "-3/5"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 3,
+      "direct_exact_minimum": "22",
+      "projected_exact_minimum": "22",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_002",
+      "case": 2,
+      "positive_source_coefficients": [
+        "6/13",
+        "1",
+        "4/11"
+      ],
+      "scalar_targets": [
+        "-23/7",
+        "11/6",
+        "0"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 7,
+      "direct_exact_minimum": "376/133",
+      "projected_exact_minimum": "376/133",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_003",
+      "case": 3,
+      "positive_source_coefficients": [
+        "1/2",
+        "1/3",
+        "10/13",
+        "2/5"
+      ],
+      "scalar_targets": [
+        "-47/4",
+        "43",
+        "13/5",
+        "17/2"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 3,
+      "direct_exact_minimum": "124/3",
+      "projected_exact_minimum": "124/3",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_004",
+      "case": 4,
+      "positive_source_coefficients": [
+        "5/3",
+        "5/4",
+        "4/7",
+        "2",
+        "1/7"
+      ],
+      "scalar_targets": [
+        "7",
+        "-23/3",
+        "6",
+        "42",
+        "11/2"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 9,
+      "direct_exact_minimum": "32",
+      "projected_exact_minimum": "32",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_005",
+      "case": 5,
+      "positive_source_coefficients": [
+        "1/2",
+        "1/5",
+        "1/9",
+        "5/2",
+        "9/4",
+        "1"
+      ],
+      "scalar_targets": [
+        "-17/3",
+        "-15",
+        "-3",
+        "-36/7",
+        "-20",
+        "-2/7"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 11,
+      "direct_exact_minimum": "72/5",
+      "projected_exact_minimum": "72/5",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_006",
+      "case": 6,
+      "positive_source_coefficients": [
+        "1/2"
+      ],
+      "scalar_targets": [
+        "7/3"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 3,
+      "direct_exact_minimum": "0",
+      "projected_exact_minimum": "0",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_007",
+      "case": 7,
+      "positive_source_coefficients": [
+        "2/3",
+        "4/11"
+      ],
+      "scalar_targets": [
+        "-38/5",
+        "-2/5"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 3,
+      "direct_exact_minimum": "28/5",
+      "projected_exact_minimum": "28/5",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_008",
+      "case": 8,
+      "positive_source_coefficients": [
+        "8/13",
+        "10/9",
+        "1/9"
+      ],
+      "scalar_targets": [
+        "22",
+        "13/7",
+        "0"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 6,
+      "direct_exact_minimum": "246/13",
+      "projected_exact_minimum": "246/13",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_009",
+      "case": 9,
+      "positive_source_coefficients": [
+        "3/7",
+        "5/13",
+        "3/8",
+        "8/3"
+      ],
+      "scalar_targets": [
+        "33/7",
+        "-1/3",
+        "-7",
+        "7"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 10,
+      "direct_exact_minimum": "7",
+      "projected_exact_minimum": "7",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_010",
+      "case": 10,
+      "positive_source_coefficients": [
+        "1/1000000000000",
+        "1/5",
+        "5/2",
+        "11/5",
+        "1"
+      ],
+      "scalar_targets": [
+        "-40",
+        "6",
+        "-43/6",
+        "-17/5",
+        "2"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 10,
+      "direct_exact_minimum": "39999999999997/1000000000000",
+      "projected_exact_minimum": "39999999999997/1000000000000",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_011",
+      "case": 11,
+      "positive_source_coefficients": [
+        "11/13",
+        "10/3",
+        "11/5",
+        "11/12",
+        "11/6",
+        "9/8"
+      ],
+      "scalar_targets": [
+        "-13/2",
+        "-1/7",
+        "2",
+        "38/5",
+        "-20/7",
+        "26/5"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 25,
+      "direct_exact_minimum": "1757/250",
+      "projected_exact_minimum": "1757/250",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_012",
+      "case": 12,
+      "positive_source_coefficients": [
+        "11/2"
+      ],
+      "scalar_targets": [
+        "-41/2"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 2,
+      "direct_exact_minimum": "4",
+      "projected_exact_minimum": "4",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_013",
+      "case": 13,
+      "positive_source_coefficients": [
+        "1",
+        "2"
+      ],
+      "scalar_targets": [
+        "-16/3",
+        "-14/3"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 4,
+      "direct_exact_minimum": "7/3",
+      "projected_exact_minimum": "7/3",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_014",
+      "case": 14,
+      "positive_source_coefficients": [
+        "2",
+        "4/5",
+        "1/2"
+      ],
+      "scalar_targets": [
+        "9/2",
+        "-9",
+        "-16"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 4,
+      "direct_exact_minimum": "29/2",
+      "projected_exact_minimum": "29/2",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_015",
+      "case": 15,
+      "positive_source_coefficients": [
+        "1/2",
+        "7/9",
+        "8",
+        "3"
+      ],
+      "scalar_targets": [
+        "-29/4",
+        "47/3",
+        "3",
+        "-49/6"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 12,
+      "direct_exact_minimum": "2881/204",
+      "projected_exact_minimum": "2881/204",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_016",
+      "case": 16,
+      "positive_source_coefficients": [
+        "2/13",
+        "9/2",
+        "11/12",
+        "1/5",
+        "1/4"
+      ],
+      "scalar_targets": [
+        "-15/4",
+        "-38/7",
+        "46/5",
+        "7/2",
+        "21/2"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 11,
+      "direct_exact_minimum": "1361/133",
+      "projected_exact_minimum": "1361/133",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_017",
+      "case": 17,
+      "positive_source_coefficients": [
+        "3/5",
+        "9/7",
+        "5/12",
+        "8/11",
+        "10",
+        "9"
+      ],
+      "scalar_targets": [
+        "1",
+        "-39/4",
+        "19/5",
+        "10",
+        "8/7",
+        "-6"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 24,
+      "direct_exact_minimum": "1536/155",
+      "projected_exact_minimum": "1536/155",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_018",
+      "case": 18,
+      "positive_source_coefficients": [
+        "9/4"
+      ],
+      "scalar_targets": [
+        "-20"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 2,
+      "direct_exact_minimum": "53/4",
+      "projected_exact_minimum": "53/4",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_019",
+      "case": 19,
+      "positive_source_coefficients": [
+        "5/6",
+        "4/3"
+      ],
+      "scalar_targets": [
+        "31",
+        "-5"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 2,
+      "direct_exact_minimum": "161/6",
+      "projected_exact_minimum": "161/6",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_020",
+      "case": 20,
+      "positive_source_coefficients": [
+        "1/1000000000000",
+        "2/3",
+        "7/6"
+      ],
+      "scalar_targets": [
+        "3/7",
+        "-21",
+        "16/5"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 5,
+      "direct_exact_minimum": "19",
+      "projected_exact_minimum": "19",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_021",
+      "case": 21,
+      "positive_source_coefficients": [
+        "5/13",
+        "8/7",
+        "2",
+        "7/9"
+      ],
+      "scalar_targets": [
+        "9",
+        "3/5",
+        "-7",
+        "29/7"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 7,
+      "direct_exact_minimum": "269/31",
+      "projected_exact_minimum": "269/31",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_022",
+      "case": 22,
+      "positive_source_coefficients": [
+        "4/3",
+        "1/2",
+        "2/7",
+        "6/5",
+        "7/8"
+      ],
+      "scalar_targets": [
+        "-47/4",
+        "-10/3",
+        "-25/7",
+        "-8/3",
+        "-26/3"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 6,
+      "direct_exact_minimum": "31/4",
+      "projected_exact_minimum": "31/4",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_023",
+      "case": 23,
+      "positive_source_coefficients": [
+        "4/7",
+        "1/4",
+        "11/10",
+        "1/9",
+        "4/13",
+        "1/4"
+      ],
+      "scalar_targets": [
+        "-8",
+        "-48",
+        "-13",
+        "-4",
+        "16",
+        "-41"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 3,
+      "direct_exact_minimum": "189/4",
+      "projected_exact_minimum": "189/4",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_024",
+      "case": 24,
+      "positive_source_coefficients": [
+        "1/3"
+      ],
+      "scalar_targets": [
+        "4"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 2,
+      "direct_exact_minimum": "7/3",
+      "projected_exact_minimum": "7/3",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_025",
+      "case": 25,
+      "positive_source_coefficients": [
+        "3",
+        "8/5"
+      ],
+      "scalar_targets": [
+        "17/7",
+        "4"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 6,
+      "direct_exact_minimum": "284/161",
+      "projected_exact_minimum": "284/161",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_026",
+      "case": 26,
+      "positive_source_coefficients": [
+        "11/8",
+        "3/2",
+        "7/4"
+      ],
+      "scalar_targets": [
+        "28/5",
+        "23/4",
+        "12"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 6,
+      "direct_exact_minimum": "13/4",
+      "projected_exact_minimum": "13/4",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_027",
+      "case": 27,
+      "positive_source_coefficients": [
+        "1/12",
+        "9/4",
+        "2/13",
+        "10/7"
+      ],
+      "scalar_targets": [
+        "11/2",
+        "-13/4",
+        "-47/2",
+        "12"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 6,
+      "direct_exact_minimum": "599/26",
+      "projected_exact_minimum": "599/26",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_028",
+      "case": 28,
+      "positive_source_coefficients": [
+        "2/7",
+        "1/4",
+        "10/9",
+        "11/8",
+        "7/6"
+      ],
+      "scalar_targets": [
+        "-4",
+        "14",
+        "16",
+        "-13/2",
+        "15"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 8,
+      "direct_exact_minimum": "167/13",
+      "projected_exact_minimum": "167/13",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_029",
+      "case": 29,
+      "positive_source_coefficients": [
+        "1/2",
+        "2",
+        "1/2",
+        "3/2",
+        "1/2",
+        "3/7"
+      ],
+      "scalar_targets": [
+        "-13",
+        "11/3",
+        "0",
+        "-37/2",
+        "-32/7",
+        "-35"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 7,
+      "direct_exact_minimum": "236/7",
+      "projected_exact_minimum": "236/7",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_030",
+      "case": 30,
+      "positive_source_coefficients": [
+        "1/1000000000000"
+      ],
+      "scalar_targets": [
+        "9/2"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 2,
+      "direct_exact_minimum": "899999999999/200000000000",
+      "projected_exact_minimum": "899999999999/200000000000",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_031",
+      "case": 31,
+      "positive_source_coefficients": [
+        "2/9",
+        "1"
+      ],
+      "scalar_targets": [
+        "-21/5",
+        "-4/3"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 4,
+      "direct_exact_minimum": "53/15",
+      "projected_exact_minimum": "53/15",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_032",
+      "case": 32,
+      "positive_source_coefficients": [
+        "5/11",
+        "11/3",
+        "7/10"
+      ],
+      "scalar_targets": [
+        "-5/2",
+        "22/7",
+        "-20"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 5,
+      "direct_exact_minimum": "179/10",
+      "projected_exact_minimum": "179/10",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_033",
+      "case": 33,
+      "positive_source_coefficients": [
+        "1/2",
+        "7/2",
+        "3/8",
+        "11/6"
+      ],
+      "scalar_targets": [
+        "29/5",
+        "13/2",
+        "41/6",
+        "-19/2"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 10,
+      "direct_exact_minimum": "271/32",
+      "projected_exact_minimum": "271/32",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_034",
+      "case": 34,
+      "positive_source_coefficients": [
+        "11/2",
+        "11/8",
+        "6/11",
+        "11/3",
+        "7/12"
+      ],
+      "scalar_targets": [
+        "-8",
+        "40/3",
+        "5",
+        "13",
+        "14"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 14,
+      "direct_exact_minimum": "980/73",
+      "projected_exact_minimum": "980/73",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_035",
+      "case": 35,
+      "positive_source_coefficients": [
+        "11/10",
+        "11",
+        "7/13",
+        "1",
+        "7/10",
+        "1/2"
+      ],
+      "scalar_targets": [
+        "7/6",
+        "-37/4",
+        "1/2",
+        "25/2",
+        "17/6",
+        "8"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 20,
+      "direct_exact_minimum": "587/48",
+      "projected_exact_minimum": "587/48",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_036",
+      "case": 36,
+      "positive_source_coefficients": [
+        "1/11"
+      ],
+      "scalar_targets": [
+        "-22/3"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 2,
+      "direct_exact_minimum": "233/33",
+      "projected_exact_minimum": "233/33",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_037",
+      "case": 37,
+      "positive_source_coefficients": [
+        "11/12",
+        "5/12"
+      ],
+      "scalar_targets": [
+        "32/7",
+        "9"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 3,
+      "direct_exact_minimum": "83/12",
+      "projected_exact_minimum": "83/12",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_038",
+      "case": 38,
+      "positive_source_coefficients": [
+        "1/6",
+        "2",
+        "1/8"
+      ],
+      "scalar_targets": [
+        "12/7",
+        "-11/4",
+        "13/3"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 6,
+      "direct_exact_minimum": "865/204",
+      "projected_exact_minimum": "865/204",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_039",
+      "case": 39,
+      "positive_source_coefficients": [
+        "9/13",
+        "11/5",
+        "1/6",
+        "5"
+      ],
+      "scalar_targets": [
+        "5/3",
+        "2/7",
+        "-28",
+        "-15"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 9,
+      "direct_exact_minimum": "55/2",
+      "projected_exact_minimum": "55/2",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_040",
+      "case": 40,
+      "positive_source_coefficients": [
+        "1/1000000000000",
+        "8/7",
+        "10/9",
+        "1/4",
+        "5"
+      ],
+      "scalar_targets": [
+        "-6",
+        "15/4",
+        "-39/4",
+        "-43/5",
+        "-12"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 11,
+      "direct_exact_minimum": "157/20",
+      "projected_exact_minimum": "157/20",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_041",
+      "case": 41,
+      "positive_source_coefficients": [
+        "8/7",
+        "8/9",
+        "2/13",
+        "6",
+        "4/13",
+        "4/3"
+      ],
+      "scalar_targets": [
+        "26/5",
+        "1/2",
+        "39",
+        "-10/3",
+        "41",
+        "17/4"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 15,
+      "direct_exact_minimum": "513/13",
+      "projected_exact_minimum": "513/13",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_042",
+      "case": 42,
+      "positive_source_coefficients": [
+        "11/12"
+      ],
+      "scalar_targets": [
+        "-45/4"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 2,
+      "direct_exact_minimum": "17/2",
+      "projected_exact_minimum": "17/2",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_043",
+      "case": 43,
+      "positive_source_coefficients": [
+        "5/3",
+        "1/3"
+      ],
+      "scalar_targets": [
+        "-20",
+        "-3"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 2,
+      "direct_exact_minimum": "15",
+      "projected_exact_minimum": "15",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_044",
+      "case": 44,
+      "positive_source_coefficients": [
+        "1",
+        "3/2",
+        "2/3"
+      ],
+      "scalar_targets": [
+        "10",
+        "-29/4",
+        "7/3"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 5,
+      "direct_exact_minimum": "89/10",
+      "projected_exact_minimum": "89/10",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_045",
+      "case": 45,
+      "positive_source_coefficients": [
+        "1/3",
+        "5",
+        "8/7",
+        "3"
+      ],
+      "scalar_targets": [
+        "36/7",
+        "17/3",
+        "47",
+        "5"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 10,
+      "direct_exact_minimum": "289/7",
+      "projected_exact_minimum": "289/7",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_046",
+      "case": 46,
+      "positive_source_coefficients": [
+        "10/9",
+        "10/3",
+        "2",
+        "9/13",
+        "11/12"
+      ],
+      "scalar_targets": [
+        "-7/4",
+        "17",
+        "9",
+        "-10/7",
+        "10"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 15,
+      "direct_exact_minimum": "1831/292",
+      "projected_exact_minimum": "1831/292",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_047",
+      "case": 47,
+      "positive_source_coefficients": [
+        "7/2",
+        "9/11",
+        "2/11",
+        "10/9",
+        "1/11",
+        "1/2"
+      ],
+      "scalar_targets": [
+        "-17",
+        "34/7",
+        "5",
+        "-20/7",
+        "-2/3",
+        "-11/6"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 15,
+      "direct_exact_minimum": "136/19",
+      "projected_exact_minimum": "136/19",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_048",
+      "case": 48,
+      "positive_source_coefficients": [
+        "6/5"
+      ],
+      "scalar_targets": [
+        "28/5"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 3,
+      "direct_exact_minimum": "0",
+      "projected_exact_minimum": "0",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_049",
+      "case": 49,
+      "positive_source_coefficients": [
+        "7/6",
+        "4/13"
+      ],
+      "scalar_targets": [
+        "-11/3",
+        "36/7"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 3,
+      "direct_exact_minimum": "556/115",
+      "projected_exact_minimum": "556/115",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_050",
+      "case": 50,
+      "positive_source_coefficients": [
+        "1/1000000000000",
+        "9/5",
+        "3/4"
+      ],
+      "scalar_targets": [
+        "-34/3",
+        "-26/7",
+        "49"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 4,
+      "direct_exact_minimum": "181/4",
+      "projected_exact_minimum": "181/4",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_051",
+      "case": 51,
+      "positive_source_coefficients": [
+        "11/7",
+        "5/13",
+        "10",
+        "8/11"
+      ],
+      "scalar_targets": [
+        "-10",
+        "-23/3",
+        "49/2",
+        "15/2"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 12,
+      "direct_exact_minimum": "1939/162",
+      "projected_exact_minimum": "1939/162",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_052",
+      "case": 52,
+      "positive_source_coefficients": [
+        "11/2",
+        "9/2",
+        "9/13",
+        "1/2",
+        "9/7"
+      ],
+      "scalar_targets": [
+        "10",
+        "10",
+        "4",
+        "28",
+        "48/7"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 15,
+      "direct_exact_minimum": "51/2",
+      "projected_exact_minimum": "51/2",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_053",
+      "case": 53,
+      "positive_source_coefficients": [
+        "3/10",
+        "9/11",
+        "7/4",
+        "5/3",
+        "9/7",
+        "5/6"
+      ],
+      "scalar_targets": [
+        "31/4",
+        "23/2",
+        "13/3",
+        "-13/2",
+        "29/2",
+        "-41/4"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 13,
+      "direct_exact_minimum": "1061/89",
+      "projected_exact_minimum": "1061/89",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_054",
+      "case": 54,
+      "positive_source_coefficients": [
+        "11/6"
+      ],
+      "scalar_targets": [
+        "-16/5"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 3,
+      "direct_exact_minimum": "0",
+      "projected_exact_minimum": "0",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_055",
+      "case": 55,
+      "positive_source_coefficients": [
+        "1/2",
+        "7/5"
+      ],
+      "scalar_targets": [
+        "-7/5",
+        "-12/5"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 6,
+      "direct_exact_minimum": "2/5",
+      "projected_exact_minimum": "2/5",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_056",
+      "case": 56,
+      "positive_source_coefficients": [
+        "1/7",
+        "3/5",
+        "10/13"
+      ],
+      "scalar_targets": [
+        "14",
+        "38/3",
+        "-43/3"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 5,
+      "direct_exact_minimum": "3499/249",
+      "projected_exact_minimum": "3499/249",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_057",
+      "case": 57,
+      "positive_source_coefficients": [
+        "2",
+        "7/3",
+        "11/5",
+        "7/6"
+      ],
+      "scalar_targets": [
+        "9",
+        "2",
+        "-40/3",
+        "9"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 10,
+      "direct_exact_minimum": "697/63",
+      "projected_exact_minimum": "697/63",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_058",
+      "case": 58,
+      "positive_source_coefficients": [
+        "7/3",
+        "3/5",
+        "5/6",
+        "1",
+        "2/11"
+      ],
+      "scalar_targets": [
+        "15",
+        "-2",
+        "-25/4",
+        "-13/2",
+        "-41/2"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 7,
+      "direct_exact_minimum": "3337/166",
+      "projected_exact_minimum": "3337/166",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_059",
+      "case": 59,
+      "positive_source_coefficients": [
+        "7",
+        "3",
+        "3/8",
+        "6/7",
+        "3/7",
+        "1/2"
+      ],
+      "scalar_targets": [
+        "-33/4",
+        "41/6",
+        "48/5",
+        "4",
+        "-4",
+        "42/5"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 24,
+      "direct_exact_minimum": "11247/1180",
+      "projected_exact_minimum": "11247/1180",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_060",
+      "case": 60,
+      "positive_source_coefficients": [
+        "1/1000000000000"
+      ],
+      "scalar_targets": [
+        "37/2"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 2,
+      "direct_exact_minimum": "3699999999999/200000000000",
+      "projected_exact_minimum": "3699999999999/200000000000",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_061",
+      "case": 61,
+      "positive_source_coefficients": [
+        "2/3",
+        "8/9"
+      ],
+      "scalar_targets": [
+        "19/2",
+        "28"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 2,
+      "direct_exact_minimum": "212/9",
+      "projected_exact_minimum": "212/9",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_062",
+      "case": 62,
+      "positive_source_coefficients": [
+        "4/5",
+        "9/10",
+        "8/3"
+      ],
+      "scalar_targets": [
+        "-4",
+        "17/3",
+        "-1"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 7,
+      "direct_exact_minimum": "244/51",
+      "projected_exact_minimum": "244/51",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_063",
+      "case": 63,
+      "positive_source_coefficients": [
+        "7/5",
+        "11/12",
+        "5/4",
+        "4"
+      ],
+      "scalar_targets": [
+        "23/3",
+        "-2/3",
+        "27",
+        "-37/2"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 6,
+      "direct_exact_minimum": "1049/42",
+      "projected_exact_minimum": "1049/42",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_064",
+      "case": 64,
+      "positive_source_coefficients": [
+        "11/12",
+        "4/13",
+        "5/12",
+        "1/2",
+        "4/11"
+      ],
+      "scalar_targets": [
+        "33/4",
+        "16/5",
+        "-29/6",
+        "43/7",
+        "-37/4"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 6,
+      "direct_exact_minimum": "6061/676",
+      "projected_exact_minimum": "6061/676",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_065",
+      "case": 65,
+      "positive_source_coefficients": [
+        "5/13",
+        "7/8",
+        "11/2",
+        "10/3",
+        "1/10",
+        "2/3"
+      ],
+      "scalar_targets": [
+        "-29/7",
+        "3",
+        "31/5",
+        "14/3",
+        "1",
+        "19/2"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 26,
+      "direct_exact_minimum": "2887/370",
+      "projected_exact_minimum": "2887/370",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_066",
+      "case": 66,
+      "positive_source_coefficients": [
+        "7/10"
+      ],
+      "scalar_targets": [
+        "-11"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 2,
+      "direct_exact_minimum": "89/10",
+      "projected_exact_minimum": "89/10",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_067",
+      "case": 67,
+      "positive_source_coefficients": [
+        "2/11",
+        "11/7"
+      ],
+      "scalar_targets": [
+        "-13/4",
+        "2"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 5,
+      "direct_exact_minimum": "337/108",
+      "projected_exact_minimum": "337/108",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_068",
+      "case": 68,
+      "positive_source_coefficients": [
+        "11/9",
+        "3/2",
+        "6"
+      ],
+      "scalar_targets": [
+        "2",
+        "-1",
+        "-30"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 5,
+      "direct_exact_minimum": "12",
+      "projected_exact_minimum": "12",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_069",
+      "case": 69,
+      "positive_source_coefficients": [
+        "6/7",
+        "8/9",
+        "9/11",
+        "1/12"
+      ],
+      "scalar_targets": [
+        "-26/7",
+        "-3/2",
+        "-35",
+        "-26/7"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 6,
+      "direct_exact_minimum": "358/11",
+      "projected_exact_minimum": "358/11",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_070",
+      "case": 70,
+      "positive_source_coefficients": [
+        "1/1000000000000",
+        "1",
+        "1",
+        "8",
+        "1/12"
+      ],
+      "scalar_targets": [
+        "-37/4",
+        "-32/7",
+        "6/7",
+        "-48",
+        "19/2"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 7,
+      "direct_exact_minimum": "24",
+      "projected_exact_minimum": "24",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_071",
+      "case": 71,
+      "positive_source_coefficients": [
+        "7/6",
+        "8/13",
+        "2/3",
+        "1/4",
+        "7/3",
+        "5/7"
+      ],
+      "scalar_targets": [
+        "46/7",
+        "12/5",
+        "-9/2",
+        "-38/3",
+        "37/5",
+        "31/3"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 15,
+      "direct_exact_minimum": "5653/465",
+      "projected_exact_minimum": "5653/465",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_072",
+      "case": 72,
+      "positive_source_coefficients": [
+        "4/13"
+      ],
+      "scalar_targets": [
+        "22/7"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 2,
+      "direct_exact_minimum": "146/91",
+      "projected_exact_minimum": "146/91",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_073",
+      "case": 73,
+      "positive_source_coefficients": [
+        "3",
+        "7/13"
+      ],
+      "scalar_targets": [
+        "-47/2",
+        "-22"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 3,
+      "direct_exact_minimum": "265/13",
+      "projected_exact_minimum": "265/13",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_074",
+      "case": 74,
+      "positive_source_coefficients": [
+        "1/4",
+        "6",
+        "7/10"
+      ],
+      "scalar_targets": [
+        "-48",
+        "1",
+        "-5"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 5,
+      "direct_exact_minimum": "189/4",
+      "projected_exact_minimum": "189/4",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_075",
+      "case": 75,
+      "positive_source_coefficients": [
+        "2/3",
+        "4",
+        "1/4",
+        "1"
+      ],
+      "scalar_targets": [
+        "7",
+        "-14/5",
+        "9/2",
+        "-4/3"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 12,
+      "direct_exact_minimum": "32/5",
+      "projected_exact_minimum": "32/5",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_076",
+      "case": 76,
+      "positive_source_coefficients": [
+        "5/11",
+        "1/2",
+        "11",
+        "7/3",
+        "5/6"
+      ],
+      "scalar_targets": [
+        "-1/5",
+        "-43/3",
+        "-5/2",
+        "49/3",
+        "-15/7"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 16,
+      "direct_exact_minimum": "749/51",
+      "projected_exact_minimum": "749/51",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_077",
+      "case": 77,
+      "positive_source_coefficients": [
+        "1/4",
+        "5/3",
+        "5",
+        "2/5",
+        "1/8",
+        "1/4"
+      ],
+      "scalar_targets": [
+        "44/5",
+        "-4",
+        "35/2",
+        "-3",
+        "31/5",
+        "46/5"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 15,
+      "direct_exact_minimum": "196/23",
+      "projected_exact_minimum": "196/23",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_078",
+      "case": 78,
+      "positive_source_coefficients": [
+        "1/2"
+      ],
+      "scalar_targets": [
+        "38/7"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 2,
+      "direct_exact_minimum": "41/14",
+      "projected_exact_minimum": "41/14",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_079",
+      "case": 79,
+      "positive_source_coefficients": [
+        "1/6",
+        "7/4"
+      ],
+      "scalar_targets": [
+        "-7",
+        "-4"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 4,
+      "direct_exact_minimum": "13/2",
+      "projected_exact_minimum": "13/2",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_080",
+      "case": 80,
+      "positive_source_coefficients": [
+        "1/1000000000000",
+        "6",
+        "8/7"
+      ],
+      "scalar_targets": [
+        "7",
+        "18/5",
+        "-11/2"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 8,
+      "direct_exact_minimum": "37333333333359/5333333333338",
+      "projected_exact_minimum": "37333333333359/5333333333338",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_081",
+      "case": 81,
+      "positive_source_coefficients": [
+        "8/7",
+        "1",
+        "5/8",
+        "2/3"
+      ],
+      "scalar_targets": [
+        "7/2",
+        "38/7",
+        "-5/4",
+        "25"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 7,
+      "direct_exact_minimum": "65/3",
+      "projected_exact_minimum": "65/3",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_082",
+      "case": 82,
+      "positive_source_coefficients": [
+        "5/11",
+        "5/11",
+        "6/5",
+        "1/12",
+        "2/7"
+      ],
+      "scalar_targets": [
+        "25/4",
+        "-38/7",
+        "-29/5",
+        "-36/5",
+        "-11/5"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 8,
+      "direct_exact_minimum": "2003/284",
+      "projected_exact_minimum": "2003/284",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_083",
+      "case": 83,
+      "positive_source_coefficients": [
+        "6/11",
+        "4/11",
+        "9/11",
+        "2/3",
+        "8/9",
+        "1"
+      ],
+      "scalar_targets": [
+        "-17/4",
+        "6",
+        "9/2",
+        "-37/4",
+        "23/3",
+        "27/4"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 10,
+      "direct_exact_minimum": "60/7",
+      "projected_exact_minimum": "60/7",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_084",
+      "case": 84,
+      "positive_source_coefficients": [
+        "5/6"
+      ],
+      "scalar_targets": [
+        "17"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 2,
+      "direct_exact_minimum": "77/6",
+      "projected_exact_minimum": "77/6",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_085",
+      "case": 85,
+      "positive_source_coefficients": [
+        "1/13",
+        "8/13"
+      ],
+      "scalar_targets": [
+        "5/2",
+        "49/2"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 2,
+      "direct_exact_minimum": "557/26",
+      "projected_exact_minimum": "557/26",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_086",
+      "case": 86,
+      "positive_source_coefficients": [
+        "11/7",
+        "1/13",
+        "1/11"
+      ],
+      "scalar_targets": [
+        "-47",
+        "-25/3",
+        "25/3"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 3,
+      "direct_exact_minimum": "296/7",
+      "projected_exact_minimum": "296/7",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_087",
+      "case": 87,
+      "positive_source_coefficients": [
+        "11/8",
+        "4/3",
+        "5/4",
+        "1/3"
+      ],
+      "scalar_targets": [
+        "-43",
+        "-22/3",
+        "-3/2",
+        "-13/3"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 4,
+      "direct_exact_minimum": "311/8",
+      "projected_exact_minimum": "311/8",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_088",
+      "case": 88,
+      "positive_source_coefficients": [
+        "9/4",
+        "1",
+        "5/12",
+        "11/5",
+        "1/5"
+      ],
+      "scalar_targets": [
+        "-24/5",
+        "-45/2",
+        "-35/2",
+        "-7/3",
+        "31/7"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 7,
+      "direct_exact_minimum": "39/2",
+      "projected_exact_minimum": "39/2",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_089",
+      "case": 89,
+      "positive_source_coefficients": [
+        "2/3",
+        "1/13",
+        "4/11",
+        "6/13",
+        "4/9",
+        "9/13"
+      ],
+      "scalar_targets": [
+        "7",
+        "-45/4",
+        "28/5",
+        "-31/4",
+        "-8",
+        "22"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 7,
+      "direct_exact_minimum": "241/13",
+      "projected_exact_minimum": "241/13",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_090",
+      "case": 90,
+      "positive_source_coefficients": [
+        "1/1000000000000"
+      ],
+      "scalar_targets": [
+        "39/5"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 2,
+      "direct_exact_minimum": "1559999999999/200000000000",
+      "projected_exact_minimum": "1559999999999/200000000000",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_091",
+      "case": 91,
+      "positive_source_coefficients": [
+        "1/6",
+        "4/3"
+      ],
+      "scalar_targets": [
+        "13/4",
+        "5/3"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 5,
+      "direct_exact_minimum": "73/27",
+      "projected_exact_minimum": "73/27",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_092",
+      "case": 92,
+      "positive_source_coefficients": [
+        "4",
+        "3/5",
+        "3"
+      ],
+      "scalar_targets": [
+        "-20/3",
+        "6",
+        "20"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 5,
+      "direct_exact_minimum": "100/7",
+      "projected_exact_minimum": "100/7",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_093",
+      "case": 93,
+      "positive_source_coefficients": [
+        "9/11",
+        "9/7",
+        "7/9",
+        "7/10"
+      ],
+      "scalar_targets": [
+        "-19/6",
+        "12/5",
+        "2",
+        "-31/7"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 10,
+      "direct_exact_minimum": "18066/4865",
+      "projected_exact_minimum": "18066/4865",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_094",
+      "case": 94,
+      "positive_source_coefficients": [
+        "5/12",
+        "4/5",
+        "4/11",
+        "1/11",
+        "3/2"
+      ],
+      "scalar_targets": [
+        "-14/5",
+        "4",
+        "9",
+        "-49",
+        "11/2"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 7,
+      "direct_exact_minimum": "536/11",
+      "projected_exact_minimum": "536/11",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_095",
+      "case": 95,
+      "positive_source_coefficients": [
+        "4/3",
+        "4/5",
+        "6/7",
+        "3/7",
+        "9/5",
+        "1/2"
+      ],
+      "scalar_targets": [
+        "-17/5",
+        "-21/2",
+        "0",
+        "29/7",
+        "42",
+        "18"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 7,
+      "direct_exact_minimum": "33",
+      "projected_exact_minimum": "33",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_096",
+      "case": 96,
+      "positive_source_coefficients": [
+        "11/8"
+      ],
+      "scalar_targets": [
+        "9"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 2,
+      "direct_exact_minimum": "17/8",
+      "projected_exact_minimum": "17/8",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_097",
+      "case": 97,
+      "positive_source_coefficients": [
+        "11/5",
+        "1/5"
+      ],
+      "scalar_targets": [
+        "22",
+        "-8"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 2,
+      "direct_exact_minimum": "11",
+      "projected_exact_minimum": "11",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_098",
+      "case": 98,
+      "positive_source_coefficients": [
+        "11/12",
+        "2/7",
+        "2/3"
+      ],
+      "scalar_targets": [
+        "-16/3",
+        "17/3",
+        "-5/6"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 4,
+      "direct_exact_minimum": "1693/303",
+      "projected_exact_minimum": "1693/303",
+      "passed": true
+    },
+    {
+      "id": "source_minimax_099",
+      "case": 99,
+      "positive_source_coefficients": [
+        "11/10",
+        "7/12",
+        "1/2",
+        "9/8"
+      ],
+      "scalar_targets": [
+        "39/4",
+        "38",
+        "13/3",
+        "-37/4"
+      ],
+      "source_prior": [
+        "-3",
+        "5"
+      ],
+      "enumerated_candidate_count": 3,
+      "direct_exact_minimum": "421/12",
+      "projected_exact_minimum": "421/12",
+      "passed": true
+    }
+  ],
+  "failures": [],
+  "passed": true
+}

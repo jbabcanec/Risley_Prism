@@ -1,0 +1,1835 @@
+{
+  "status": "PASS",
+  "checks": [
+    "linear_shared replay",
+    "linear_shared deterministic",
+    "linear_shared declarations",
+    "linear_shared exact feasible-set equivalence",
+    "quadratic_boundary replay",
+    "quadratic_boundary deterministic",
+    "quadratic_boundary declarations",
+    "quadratic_boundary exact feasible-set equivalence",
+    "shared_helper_two_branches replay",
+    "shared_helper_two_branches deterministic",
+    "shared_helper_two_branches declarations",
+    "shared_helper_two_branches exact feasible-set equivalence",
+    "constant_power replay",
+    "constant_power deterministic",
+    "constant_power declarations",
+    "constant_power exact feasible-set equivalence",
+    "constant_division replay",
+    "constant_division deterministic",
+    "constant_division declarations",
+    "constant_division exact feasible-set equivalence",
+    "strict_root_branch replay",
+    "strict_root_branch deterministic",
+    "strict_root_branch declarations",
+    "strict_root_branch exact feasible-set equivalence",
+    "boolean_definition_root replay",
+    "boolean_definition_root deterministic",
+    "boolean_definition_root declarations",
+    "boolean_definition_root exact feasible-set equivalence",
+    "piecewise_real replay",
+    "piecewise_real deterministic",
+    "piecewise_real declarations",
+    "piecewise_real exact feasible-set equivalence",
+    "named_assertion replay",
+    "named_assertion deterministic",
+    "named_assertion declarations",
+    "named_assertion exact feasible-set equivalence",
+    "quoted_symbols replay",
+    "quoted_symbols deterministic",
+    "quoted_symbols declarations",
+    "quoted_symbols exact feasible-set equivalence",
+    "unused_total_definition replay",
+    "unused_total_definition deterministic",
+    "unused_total_definition declarations",
+    "unused_total_definition exact feasible-set equivalence",
+    "large_original replay",
+    "large_original deterministic",
+    "large_original declarations",
+    "large_original exact feasible-set equivalence",
+    "high_original_degree replay",
+    "high_original_degree deterministic",
+    "high_original_degree declarations",
+    "high_original_degree exact feasible-set equivalence",
+    "boolean_conditional replay",
+    "boolean_conditional deterministic",
+    "boolean_conditional declarations",
+    "boolean_conditional exact feasible-set equivalence",
+    "explicit helper survives",
+    "unused original variables survive",
+    "no backend invocation in compiler",
+    "zero tolerance relaxations",
+    "input source binding",
+    "output source binding",
+    "changed output rejected",
+    "forged accounting rejected",
+    "mutated source binding rejected",
+    "changed input rejected",
+    "invalid policy {'max_degree': True}",
+    "invalid policy {'max_degree': 0}",
+    "invalid policy {'max_nodes': 0}",
+    "invalid policy {'max_nodes': 1.5}",
+    "invalid policy {'preserve_symbols': 'x'}",
+    "invalid policy {'preserve_symbols': ['absent']}",
+    "adversarial grammar 0",
+    "adversarial grammar 1",
+    "adversarial grammar 2",
+    "adversarial grammar 3",
+    "adversarial grammar 4",
+    "adversarial grammar 5",
+    "adversarial grammar 6",
+    "adversarial grammar 7",
+    "adversarial grammar 8",
+    "adversarial grammar 9",
+    "adversarial grammar 10",
+    "adversarial grammar 11",
+    "adversarial grammar 12",
+    "adversarial grammar 13",
+    "adversarial grammar 14",
+    "adversarial grammar 15",
+    "adversarial grammar 16",
+    "adversarial grammar 17",
+    "adversarial grammar 18",
+    "bounded repeated-square degree",
+    "bounded repeated-square nodes",
+    "repeated-square helpers retained",
+    "bounded repeated-square output",
+    "positive square root original exact decision",
+    "positive square root original exact model",
+    "positive square root reduced exact decision",
+    "positive square root reduced exact model",
+    "negative square original exact decision",
+    "negative square reduced exact decision",
+    "strict boundary retained original exact decision",
+    "strict boundary retained reduced exact decision",
+    "closed boundary retained original exact decision",
+    "closed boundary retained original exact model",
+    "closed boundary retained reduced exact decision",
+    "closed boundary retained reduced exact model"
+  ],
+  "check_count": 107,
+  "exact_equivalence_controls": [
+    {
+      "name": "linear_shared",
+      "xor_status": "unsat",
+      "audit": {
+        "schema": "exact_bounded_circuit_substitution.v1",
+        "input_sha256": "a250bd36b94626eb6df1dc818bb77170c91611dc2ae7a35d3d2fde57cc112285",
+        "output_sha256": "cac6627c27ed1e86dd1754a7c61aa9fd99a50ab6efb5c0fbeb807a816bbe9fd9",
+        "source_hashes": {
+          "risley_lattice\\recoverability_backend.py": "c02acec85a5e4957cd0612e4d71d486c08df269f2d8037aadddee8619fb27fd7",
+          "risley_lattice\\exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+          "risley_lattice\\smt_polynomial_syntax.py": "f0d6e858cb95ec984b41f1d16c832f45debe148297e2fa2b244f7022b24b47fe",
+          "risley_lattice\\recoverability_circuit.py": "a922d9fb824cbd3589892351485ff0fa69bd866aa2cd7164abdfe410c9c4bd6b"
+        },
+        "policy": {
+          "max_degree": 2,
+          "max_nodes": 32,
+          "preserve_symbols": [],
+          "occurrence_order": "original command order, then left-to-right original leaves",
+          "degree_scope": "local syntactic polynomial degree; retained nonconstant Real helpers have degree one",
+          "node_scope": "operators and leaves; expression annotations include their attribute tokens"
+        },
+        "input_bytes": 206,
+        "output_bytes": 152,
+        "original_declared_constants": 3,
+        "original_declared_constants_sha256": "ff4edf0803a63137b9251cd9a08f6ce40d5905afd055e43bd090573da3ee46a5",
+        "original_real_definitions": 3,
+        "retained_real_definitions": 0,
+        "removed_real_definitions": 3,
+        "boolean_definitions_preserved": 0,
+        "resulting_lifted_real_variables": 2,
+        "substitution_occurrences": 5,
+        "rewrite_trace_sha256": "a08d780a0011b10d08670fdb9bea764c8f55a995b1a03b14028a8d540533a2f9",
+        "removed_names_sha256": "147c0b70870d0286839302bdadbaa4fbaa40ed02a1568cc883d319be01c18a0f",
+        "original_expressions_over_policy_budget": 0,
+        "max_retained_definition_nodes": 0,
+        "max_retained_definition_local_degree": 0,
+        "original_assertion_count": 2,
+        "resulting_assertion_count": 2,
+        "original_assertions_sha256": "24e743948aceba849ff775baaab21e92b15b8419a93b3dbd4b33e30ebfda9181",
+        "resulting_assertions_sha256": "8631479882d7cc88fa1477d3ca2678176af050b37082458fbf932768e9773308",
+        "input_validated_nodes": 15,
+        "output_validated_nodes": 16,
+        "all_original_declared_variables_retained": true,
+        "every_original_assertion_retained_by_exact_substitution": true,
+        "original_prior_and_guards_preserved": true,
+        "unique_extension_for_removed_helpers": true,
+        "same_feasible_set_on_original_declared_variables": true,
+        "approximation_introduced": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "solver_calls": 0
+      }
+    },
+    {
+      "name": "quadratic_boundary",
+      "xor_status": "unsat",
+      "audit": {
+        "schema": "exact_bounded_circuit_substitution.v1",
+        "input_sha256": "8385b2bfcead922858468951fb1bf5a1caea008e3b2e92e5ab27a53044e731cf",
+        "output_sha256": "8c5f6aa8fb46327287f010573566363be66017d958fdd48c9d8aa2c6595a893f",
+        "source_hashes": {
+          "risley_lattice\\recoverability_backend.py": "c02acec85a5e4957cd0612e4d71d486c08df269f2d8037aadddee8619fb27fd7",
+          "risley_lattice\\exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+          "risley_lattice\\smt_polynomial_syntax.py": "f0d6e858cb95ec984b41f1d16c832f45debe148297e2fa2b244f7022b24b47fe",
+          "risley_lattice\\recoverability_circuit.py": "a922d9fb824cbd3589892351485ff0fa69bd866aa2cd7164abdfe410c9c4bd6b"
+        },
+        "policy": {
+          "max_degree": 2,
+          "max_nodes": 32,
+          "preserve_symbols": [],
+          "occurrence_order": "original command order, then left-to-right original leaves",
+          "degree_scope": "local syntactic polynomial degree; retained nonconstant Real helpers have degree one",
+          "node_scope": "operators and leaves; expression annotations include their attribute tokens"
+        },
+        "input_bytes": 176,
+        "output_bytes": 159,
+        "original_declared_constants": 3,
+        "original_declared_constants_sha256": "ff4edf0803a63137b9251cd9a08f6ce40d5905afd055e43bd090573da3ee46a5",
+        "original_real_definitions": 2,
+        "retained_real_definitions": 1,
+        "removed_real_definitions": 1,
+        "boolean_definitions_preserved": 0,
+        "resulting_lifted_real_variables": 3,
+        "substitution_occurrences": 1,
+        "rewrite_trace_sha256": "87e670ad158f5c7f38c714b4aacc03d5a743ccfa314ce6b5db5a904840e07ae2",
+        "removed_names_sha256": "2e7d2c03a9507ae265ecf5b5356885a53393a2029d241394997265a1a25aefc6",
+        "original_expressions_over_policy_budget": 0,
+        "max_retained_definition_nodes": 3,
+        "max_retained_definition_local_degree": 2,
+        "original_assertion_count": 2,
+        "resulting_assertion_count": 2,
+        "original_assertions_sha256": "324b4d7b1c4aaa978aa14381f06e864f6e6d71b157bdf09175c3ffa83a86377b",
+        "resulting_assertions_sha256": "a3d84140543c6cc5610a3b5414a998a8387cdd03b99ac5f08c3bcce3cd853454",
+        "input_validated_nodes": 12,
+        "output_validated_nodes": 11,
+        "all_original_declared_variables_retained": true,
+        "every_original_assertion_retained_by_exact_substitution": true,
+        "original_prior_and_guards_preserved": true,
+        "unique_extension_for_removed_helpers": true,
+        "same_feasible_set_on_original_declared_variables": true,
+        "approximation_introduced": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "solver_calls": 0
+      }
+    },
+    {
+      "name": "shared_helper_two_branches",
+      "xor_status": "unsat",
+      "audit": {
+        "schema": "exact_bounded_circuit_substitution.v1",
+        "input_sha256": "b5ebbca2b4e16d7bcb8cbf207d633468710c46a2a00c6292fc7468be302dcee9",
+        "output_sha256": "e6c5cd7fc5fbc36df035a9edcb8b6bc9ec95c00a976be2ffa2fe400c36bf6469",
+        "source_hashes": {
+          "risley_lattice\\recoverability_backend.py": "c02acec85a5e4957cd0612e4d71d486c08df269f2d8037aadddee8619fb27fd7",
+          "risley_lattice\\exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+          "risley_lattice\\smt_polynomial_syntax.py": "f0d6e858cb95ec984b41f1d16c832f45debe148297e2fa2b244f7022b24b47fe",
+          "risley_lattice\\recoverability_circuit.py": "a922d9fb824cbd3589892351485ff0fa69bd866aa2cd7164abdfe410c9c4bd6b"
+        },
+        "policy": {
+          "max_degree": 2,
+          "max_nodes": 32,
+          "preserve_symbols": [],
+          "occurrence_order": "original command order, then left-to-right original leaves",
+          "degree_scope": "local syntactic polynomial degree; retained nonconstant Real helpers have degree one",
+          "node_scope": "operators and leaves; expression annotations include their attribute tokens"
+        },
+        "input_bytes": 206,
+        "output_bytes": 220,
+        "original_declared_constants": 3,
+        "original_declared_constants_sha256": "ff4edf0803a63137b9251cd9a08f6ce40d5905afd055e43bd090573da3ee46a5",
+        "original_real_definitions": 3,
+        "retained_real_definitions": 2,
+        "removed_real_definitions": 1,
+        "boolean_definitions_preserved": 0,
+        "resulting_lifted_real_variables": 4,
+        "substitution_occurrences": 4,
+        "rewrite_trace_sha256": "d5f048d06f8b8949cedbd8470bd93ed59cefea49148f806fcf37813fc6e44753",
+        "removed_names_sha256": "18ac3e7343f016890c510e93f935261169d9e3f565436429830faf0934f4f8e4",
+        "original_expressions_over_policy_budget": 0,
+        "max_retained_definition_nodes": 7,
+        "max_retained_definition_local_degree": 2,
+        "original_assertion_count": 2,
+        "resulting_assertion_count": 2,
+        "original_assertions_sha256": "6c8fa45f3527d3e903501ca737bf84a0bb0cec1bd91e1c498e7c9e45e16a8d52",
+        "resulting_assertions_sha256": "4c534355970e30e783b5067cdbbdfe9e89ed50f4d9ba49d6ddf7be6c6db5fa7d",
+        "input_validated_nodes": 15,
+        "output_validated_nodes": 24,
+        "all_original_declared_variables_retained": true,
+        "every_original_assertion_retained_by_exact_substitution": true,
+        "original_prior_and_guards_preserved": true,
+        "unique_extension_for_removed_helpers": true,
+        "same_feasible_set_on_original_declared_variables": true,
+        "approximation_introduced": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "solver_calls": 0
+      }
+    },
+    {
+      "name": "constant_power",
+      "xor_status": "unsat",
+      "audit": {
+        "schema": "exact_bounded_circuit_substitution.v1",
+        "input_sha256": "2f134b39da3ecd7dff731a9bdab8346cce43fb206720467ed4bbcb660f866acc",
+        "output_sha256": "da640dc94fca07a02fa98f26d4e4845df1ecfe7729ce4f4c675a106c19afe0df",
+        "source_hashes": {
+          "risley_lattice\\recoverability_backend.py": "c02acec85a5e4957cd0612e4d71d486c08df269f2d8037aadddee8619fb27fd7",
+          "risley_lattice\\exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+          "risley_lattice\\smt_polynomial_syntax.py": "f0d6e858cb95ec984b41f1d16c832f45debe148297e2fa2b244f7022b24b47fe",
+          "risley_lattice\\recoverability_circuit.py": "a922d9fb824cbd3589892351485ff0fa69bd866aa2cd7164abdfe410c9c4bd6b"
+        },
+        "policy": {
+          "max_degree": 2,
+          "max_nodes": 32,
+          "preserve_symbols": [],
+          "occurrence_order": "original command order, then left-to-right original leaves",
+          "degree_scope": "local syntactic polynomial degree; retained nonconstant Real helpers have degree one",
+          "node_scope": "operators and leaves; expression annotations include their attribute tokens"
+        },
+        "input_bytes": 160,
+        "output_bytes": 117,
+        "original_declared_constants": 3,
+        "original_declared_constants_sha256": "ff4edf0803a63137b9251cd9a08f6ce40d5905afd055e43bd090573da3ee46a5",
+        "original_real_definitions": 2,
+        "retained_real_definitions": 0,
+        "removed_real_definitions": 2,
+        "boolean_definitions_preserved": 0,
+        "resulting_lifted_real_variables": 2,
+        "substitution_occurrences": 2,
+        "rewrite_trace_sha256": "83a0ba169c7beb23b31c3f8346c1b643a89c5fc0704d93078d302bec39f06d27",
+        "removed_names_sha256": "91c6f5bf552f514ab366140ff649738c352100bfe5de7376515a9985121bb59e",
+        "original_expressions_over_policy_budget": 0,
+        "max_retained_definition_nodes": 0,
+        "max_retained_definition_local_degree": 0,
+        "original_assertion_count": 1,
+        "resulting_assertion_count": 1,
+        "original_assertions_sha256": "3734e463afe8e9df898413e741bfb8333669ae26ded82da252d1ec0522f68e9e",
+        "resulting_assertions_sha256": "cdb938c469c69075205b7a8b26b6593fa86da1794398b71ffb56db971978f2de",
+        "input_validated_nodes": 9,
+        "output_validated_nodes": 7,
+        "all_original_declared_variables_retained": true,
+        "every_original_assertion_retained_by_exact_substitution": true,
+        "original_prior_and_guards_preserved": true,
+        "unique_extension_for_removed_helpers": true,
+        "same_feasible_set_on_original_declared_variables": true,
+        "approximation_introduced": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "solver_calls": 0
+      }
+    },
+    {
+      "name": "constant_division",
+      "xor_status": "unsat",
+      "audit": {
+        "schema": "exact_bounded_circuit_substitution.v1",
+        "input_sha256": "bad63a194ba7f10a788617b1a21d9ede825d06848f7e37dcfc041f3b067ed8f6",
+        "output_sha256": "534b92d1a5000a92c000a2f4e91bc794a7433cf1e198be6f068f01cb2f701a7d",
+        "source_hashes": {
+          "risley_lattice\\recoverability_backend.py": "c02acec85a5e4957cd0612e4d71d486c08df269f2d8037aadddee8619fb27fd7",
+          "risley_lattice\\exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+          "risley_lattice\\smt_polynomial_syntax.py": "f0d6e858cb95ec984b41f1d16c832f45debe148297e2fa2b244f7022b24b47fe",
+          "risley_lattice\\recoverability_circuit.py": "a922d9fb824cbd3589892351485ff0fa69bd866aa2cd7164abdfe410c9c4bd6b"
+        },
+        "policy": {
+          "max_degree": 2,
+          "max_nodes": 32,
+          "preserve_symbols": [],
+          "occurrence_order": "original command order, then left-to-right original leaves",
+          "degree_scope": "local syntactic polynomial degree; retained nonconstant Real helpers have degree one",
+          "node_scope": "operators and leaves; expression annotations include their attribute tokens"
+        },
+        "input_bytes": 172,
+        "output_bytes": 129,
+        "original_declared_constants": 3,
+        "original_declared_constants_sha256": "ff4edf0803a63137b9251cd9a08f6ce40d5905afd055e43bd090573da3ee46a5",
+        "original_real_definitions": 2,
+        "retained_real_definitions": 0,
+        "removed_real_definitions": 2,
+        "boolean_definitions_preserved": 0,
+        "resulting_lifted_real_variables": 2,
+        "substitution_occurrences": 2,
+        "rewrite_trace_sha256": "e5156f72c3591ee04954448ba725db1b62f34e6c27022ebbf2148a60d91afbdb",
+        "removed_names_sha256": "4b411edcf983108b728ee7f7a9ac36b84543c8f026fdef4a4ec821b282f96bc2",
+        "original_expressions_over_policy_budget": 0,
+        "max_retained_definition_nodes": 0,
+        "max_retained_definition_local_degree": 0,
+        "original_assertion_count": 1,
+        "resulting_assertion_count": 1,
+        "original_assertions_sha256": "832a86bf3b8b51922dc29ca9536bc6495ed65226ca4a8558c9d4cd386c678520",
+        "resulting_assertions_sha256": "72f3b8765973053ae0e5e7ad5b35f01f081cb09d464e5d80f4d35a00164a6599",
+        "input_validated_nodes": 13,
+        "output_validated_nodes": 11,
+        "all_original_declared_variables_retained": true,
+        "every_original_assertion_retained_by_exact_substitution": true,
+        "original_prior_and_guards_preserved": true,
+        "unique_extension_for_removed_helpers": true,
+        "same_feasible_set_on_original_declared_variables": true,
+        "approximation_introduced": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "solver_calls": 0
+      }
+    },
+    {
+      "name": "strict_root_branch",
+      "xor_status": "unsat",
+      "audit": {
+        "schema": "exact_bounded_circuit_substitution.v1",
+        "input_sha256": "a00125a8bf5b5173a24e5139e97156f28b0670d416d059a9ba644073af0cdd5a",
+        "output_sha256": "71a659bbb534dfd5737d172f15e9a5dbfbb6ed4c1d3b9de241a63453eb1a7d6f",
+        "source_hashes": {
+          "risley_lattice\\recoverability_backend.py": "c02acec85a5e4957cd0612e4d71d486c08df269f2d8037aadddee8619fb27fd7",
+          "risley_lattice\\exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+          "risley_lattice\\smt_polynomial_syntax.py": "f0d6e858cb95ec984b41f1d16c832f45debe148297e2fa2b244f7022b24b47fe",
+          "risley_lattice\\recoverability_circuit.py": "a922d9fb824cbd3589892351485ff0fa69bd866aa2cd7164abdfe410c9c4bd6b"
+        },
+        "policy": {
+          "max_degree": 2,
+          "max_nodes": 32,
+          "preserve_symbols": [],
+          "occurrence_order": "original command order, then left-to-right original leaves",
+          "degree_scope": "local syntactic polynomial degree; retained nonconstant Real helpers have degree one",
+          "node_scope": "operators and leaves; expression annotations include their attribute tokens"
+        },
+        "input_bytes": 192,
+        "output_bytes": 151,
+        "original_declared_constants": 3,
+        "original_declared_constants_sha256": "ff4edf0803a63137b9251cd9a08f6ce40d5905afd055e43bd090573da3ee46a5",
+        "original_real_definitions": 2,
+        "retained_real_definitions": 0,
+        "removed_real_definitions": 2,
+        "boolean_definitions_preserved": 0,
+        "resulting_lifted_real_variables": 2,
+        "substitution_occurrences": 2,
+        "rewrite_trace_sha256": "d11caac4cf9a87018caeab4d73a148c8e3c3fc8170194cfd0c0d8ffeb9e71fbb",
+        "removed_names_sha256": "9e58d7137c654f526a7a7c9cbab79c2e859b4dfbb579d1d6dd3aa4113a8a909b",
+        "original_expressions_over_policy_budget": 0,
+        "max_retained_definition_nodes": 0,
+        "max_retained_definition_local_degree": 0,
+        "original_assertion_count": 3,
+        "resulting_assertion_count": 3,
+        "original_assertions_sha256": "01e5dc889f958e2375b27f298adeb141aed5e81402aaff5e628d53e030fcf031",
+        "resulting_assertions_sha256": "7a2a204739055098a47d3575f15e5a8eb5eb736dae4d78cb9b6ae669adeb1dce",
+        "input_validated_nodes": 15,
+        "output_validated_nodes": 13,
+        "all_original_declared_variables_retained": true,
+        "every_original_assertion_retained_by_exact_substitution": true,
+        "original_prior_and_guards_preserved": true,
+        "unique_extension_for_removed_helpers": true,
+        "same_feasible_set_on_original_declared_variables": true,
+        "approximation_introduced": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "solver_calls": 0
+      }
+    },
+    {
+      "name": "boolean_definition_root",
+      "xor_status": "unsat",
+      "audit": {
+        "schema": "exact_bounded_circuit_substitution.v1",
+        "input_sha256": "2c92ffa8a59ff0d264172f02286ed97012a23b2926d6d530446df483554860b2",
+        "output_sha256": "5fb02104b2691eeed0b24c07115b254338c12f9f3954d226de73f08f9a8d2555",
+        "source_hashes": {
+          "risley_lattice\\recoverability_backend.py": "c02acec85a5e4957cd0612e4d71d486c08df269f2d8037aadddee8619fb27fd7",
+          "risley_lattice\\exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+          "risley_lattice\\smt_polynomial_syntax.py": "f0d6e858cb95ec984b41f1d16c832f45debe148297e2fa2b244f7022b24b47fe",
+          "risley_lattice\\recoverability_circuit.py": "a922d9fb824cbd3589892351485ff0fa69bd866aa2cd7164abdfe410c9c4bd6b"
+        },
+        "policy": {
+          "max_degree": 2,
+          "max_nodes": 32,
+          "preserve_symbols": [],
+          "occurrence_order": "original command order, then left-to-right original leaves",
+          "degree_scope": "local syntactic polynomial degree; retained nonconstant Real helpers have degree one",
+          "node_scope": "operators and leaves; expression annotations include their attribute tokens"
+        },
+        "input_bytes": 170,
+        "output_bytes": 152,
+        "original_declared_constants": 3,
+        "original_declared_constants_sha256": "ff4edf0803a63137b9251cd9a08f6ce40d5905afd055e43bd090573da3ee46a5",
+        "original_real_definitions": 1,
+        "retained_real_definitions": 0,
+        "removed_real_definitions": 1,
+        "boolean_definitions_preserved": 1,
+        "resulting_lifted_real_variables": 2,
+        "substitution_occurrences": 1,
+        "rewrite_trace_sha256": "7e60f19952ec8352b133c0bf75e199e20ba0d78508063718824347d66a468b8f",
+        "removed_names_sha256": "ca978112ca1bbdcafac231b39a23dc4da786eff8147c4e72b9807785afee48bb",
+        "original_expressions_over_policy_budget": 0,
+        "max_retained_definition_nodes": 0,
+        "max_retained_definition_local_degree": 0,
+        "original_assertion_count": 1,
+        "resulting_assertion_count": 1,
+        "original_assertions_sha256": "4113186644f0b8040598baf82c710f106116b49b05345857b5d17d5898bcfede",
+        "resulting_assertions_sha256": "4113186644f0b8040598baf82c710f106116b49b05345857b5d17d5898bcfede",
+        "input_validated_nodes": 9,
+        "output_validated_nodes": 8,
+        "all_original_declared_variables_retained": true,
+        "every_original_assertion_retained_by_exact_substitution": true,
+        "original_prior_and_guards_preserved": true,
+        "unique_extension_for_removed_helpers": true,
+        "same_feasible_set_on_original_declared_variables": true,
+        "approximation_introduced": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "solver_calls": 0
+      }
+    },
+    {
+      "name": "piecewise_real",
+      "xor_status": "unsat",
+      "audit": {
+        "schema": "exact_bounded_circuit_substitution.v1",
+        "input_sha256": "792eaa1844c2e8164c5f6f7d11ea8ac497f89aaec7997eec700a4d4bf6d97dee",
+        "output_sha256": "4cece4b46cbac155d5e67ab208aa4584c4fb25956f0cf225398e5a6d37590cec",
+        "source_hashes": {
+          "risley_lattice\\recoverability_backend.py": "c02acec85a5e4957cd0612e4d71d486c08df269f2d8037aadddee8619fb27fd7",
+          "risley_lattice\\exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+          "risley_lattice\\smt_polynomial_syntax.py": "f0d6e858cb95ec984b41f1d16c832f45debe148297e2fa2b244f7022b24b47fe",
+          "risley_lattice\\recoverability_circuit.py": "a922d9fb824cbd3589892351485ff0fa69bd866aa2cd7164abdfe410c9c4bd6b"
+        },
+        "policy": {
+          "max_degree": 2,
+          "max_nodes": 32,
+          "preserve_symbols": [],
+          "occurrence_order": "original command order, then left-to-right original leaves",
+          "degree_scope": "local syntactic polynomial degree; retained nonconstant Real helpers have degree one",
+          "node_scope": "operators and leaves; expression annotations include their attribute tokens"
+        },
+        "input_bytes": 164,
+        "output_bytes": 146,
+        "original_declared_constants": 3,
+        "original_declared_constants_sha256": "ff4edf0803a63137b9251cd9a08f6ce40d5905afd055e43bd090573da3ee46a5",
+        "original_real_definitions": 2,
+        "retained_real_definitions": 1,
+        "removed_real_definitions": 1,
+        "boolean_definitions_preserved": 0,
+        "resulting_lifted_real_variables": 3,
+        "substitution_occurrences": 1,
+        "rewrite_trace_sha256": "87e670ad158f5c7f38c714b4aacc03d5a743ccfa314ce6b5db5a904840e07ae2",
+        "removed_names_sha256": "2e7d2c03a9507ae265ecf5b5356885a53393a2029d241394997265a1a25aefc6",
+        "original_expressions_over_policy_budget": 0,
+        "max_retained_definition_nodes": 4,
+        "max_retained_definition_local_degree": 1,
+        "original_assertion_count": 1,
+        "resulting_assertion_count": 1,
+        "original_assertions_sha256": "8a820c29b4dac3a9f0c39806d4b75b7c65db9541f751930c9b13de85c8e6ed7d",
+        "resulting_assertions_sha256": "9d4cc57d0da2f1372228ea7b0aeed0b7c2350f3acda3831584dc4e36dfb3da2b",
+        "input_validated_nodes": 10,
+        "output_validated_nodes": 9,
+        "all_original_declared_variables_retained": true,
+        "every_original_assertion_retained_by_exact_substitution": true,
+        "original_prior_and_guards_preserved": true,
+        "unique_extension_for_removed_helpers": true,
+        "same_feasible_set_on_original_declared_variables": true,
+        "approximation_introduced": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "solver_calls": 0
+      }
+    },
+    {
+      "name": "named_assertion",
+      "xor_status": "unsat",
+      "audit": {
+        "schema": "exact_bounded_circuit_substitution.v1",
+        "input_sha256": "d2c511cc0ea2e5acfbfff72486d42d55bfd186250c61aee0de00fd2abe1c108d",
+        "output_sha256": "130a5407656c6decf532763110c7ebeab2411caf89e8ab697b6dce2b70dcc412",
+        "source_hashes": {
+          "risley_lattice\\recoverability_backend.py": "c02acec85a5e4957cd0612e4d71d486c08df269f2d8037aadddee8619fb27fd7",
+          "risley_lattice\\exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+          "risley_lattice\\smt_polynomial_syntax.py": "f0d6e858cb95ec984b41f1d16c832f45debe148297e2fa2b244f7022b24b47fe",
+          "risley_lattice\\recoverability_circuit.py": "a922d9fb824cbd3589892351485ff0fa69bd866aa2cd7164abdfe410c9c4bd6b"
+        },
+        "policy": {
+          "max_degree": 2,
+          "max_nodes": 32,
+          "preserve_symbols": [],
+          "occurrence_order": "original command order, then left-to-right original leaves",
+          "degree_scope": "local syntactic polynomial degree; retained nonconstant Real helpers have degree one",
+          "node_scope": "operators and leaves; expression annotations include their attribute tokens"
+        },
+        "input_bytes": 156,
+        "output_bytes": 137,
+        "original_declared_constants": 3,
+        "original_declared_constants_sha256": "ff4edf0803a63137b9251cd9a08f6ce40d5905afd055e43bd090573da3ee46a5",
+        "original_real_definitions": 1,
+        "retained_real_definitions": 0,
+        "removed_real_definitions": 1,
+        "boolean_definitions_preserved": 0,
+        "resulting_lifted_real_variables": 2,
+        "substitution_occurrences": 1,
+        "rewrite_trace_sha256": "a332adb614db6459deb47cc9e27e535ab6cf58ee44820d1312a05cfee833e70c",
+        "removed_names_sha256": "ca978112ca1bbdcafac231b39a23dc4da786eff8147c4e72b9807785afee48bb",
+        "original_expressions_over_policy_budget": 0,
+        "max_retained_definition_nodes": 0,
+        "max_retained_definition_local_degree": 0,
+        "original_assertion_count": 1,
+        "resulting_assertion_count": 1,
+        "original_assertions_sha256": "61b7d3951392389f480e28f410c507cdefaab0fae93d8d77a647ba45278c83d0",
+        "resulting_assertions_sha256": "a3de05f885b0b204eae0315b5b2026e33aacf8bdc07df31fac20424aa8351709",
+        "input_validated_nodes": 7,
+        "output_validated_nodes": 6,
+        "all_original_declared_variables_retained": true,
+        "every_original_assertion_retained_by_exact_substitution": true,
+        "original_prior_and_guards_preserved": true,
+        "unique_extension_for_removed_helpers": true,
+        "same_feasible_set_on_original_declared_variables": true,
+        "approximation_introduced": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "solver_calls": 0
+      }
+    },
+    {
+      "name": "quoted_symbols",
+      "xor_status": "unsat",
+      "audit": {
+        "schema": "exact_bounded_circuit_substitution.v1",
+        "input_sha256": "ceb670a0967461059900bf63dcf1440e4d01958a76d9368f667eba68f61022e9",
+        "output_sha256": "bfbc5ccbe14a8f26c472b15d4e8b09c4e52de65aa1ad669c9cd7da75093a029e",
+        "source_hashes": {
+          "risley_lattice\\recoverability_backend.py": "c02acec85a5e4957cd0612e4d71d486c08df269f2d8037aadddee8619fb27fd7",
+          "risley_lattice\\exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+          "risley_lattice\\smt_polynomial_syntax.py": "f0d6e858cb95ec984b41f1d16c832f45debe148297e2fa2b244f7022b24b47fe",
+          "risley_lattice\\recoverability_circuit.py": "a922d9fb824cbd3589892351485ff0fa69bd866aa2cd7164abdfe410c9c4bd6b"
+        },
+        "policy": {
+          "max_degree": 2,
+          "max_nodes": 32,
+          "preserve_symbols": [],
+          "occurrence_order": "original command order, then left-to-right original leaves",
+          "degree_scope": "local syntactic polynomial degree; retained nonconstant Real helpers have degree one",
+          "node_scope": "operators and leaves; expression annotations include their attribute tokens"
+        },
+        "input_bytes": 154,
+        "output_bytes": 111,
+        "original_declared_constants": 3,
+        "original_declared_constants_sha256": "ff4edf0803a63137b9251cd9a08f6ce40d5905afd055e43bd090573da3ee46a5",
+        "original_real_definitions": 1,
+        "retained_real_definitions": 0,
+        "removed_real_definitions": 1,
+        "boolean_definitions_preserved": 0,
+        "resulting_lifted_real_variables": 2,
+        "substitution_occurrences": 1,
+        "rewrite_trace_sha256": "d75d3f39e8ad936cf5e6bb3e1c006ea1e1dacbc9d675323ff2bdee21a8d17a0e",
+        "removed_names_sha256": "14eb1563d115f5ab20e886e044882d6240a30106c919e08607c8f57f5c559f0b",
+        "original_expressions_over_policy_budget": 0,
+        "max_retained_definition_nodes": 0,
+        "max_retained_definition_local_degree": 0,
+        "original_assertion_count": 1,
+        "resulting_assertion_count": 1,
+        "original_assertions_sha256": "b844b75dea69c963ee6f77dbddc39bf870d4bce2fe84ee5de9b263ce192ed8a7",
+        "resulting_assertions_sha256": "54a82ddbb38c0fb122f175bef58205506d9cef10a2fe6c23c2662d47db309001",
+        "input_validated_nodes": 6,
+        "output_validated_nodes": 5,
+        "all_original_declared_variables_retained": true,
+        "every_original_assertion_retained_by_exact_substitution": true,
+        "original_prior_and_guards_preserved": true,
+        "unique_extension_for_removed_helpers": true,
+        "same_feasible_set_on_original_declared_variables": true,
+        "approximation_introduced": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "solver_calls": 0
+      }
+    },
+    {
+      "name": "unused_total_definition",
+      "xor_status": "unsat",
+      "audit": {
+        "schema": "exact_bounded_circuit_substitution.v1",
+        "input_sha256": "3b4b861222ca5a9a82e61136047158301e807f1e930c16882cbe55461d8cfa35",
+        "output_sha256": "c46c2e84d823ec6594c10432774bda1ef71efd8082810ab2d7c25e38e47c2fb9",
+        "source_hashes": {
+          "risley_lattice\\recoverability_backend.py": "c02acec85a5e4957cd0612e4d71d486c08df269f2d8037aadddee8619fb27fd7",
+          "risley_lattice\\exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+          "risley_lattice\\smt_polynomial_syntax.py": "f0d6e858cb95ec984b41f1d16c832f45debe148297e2fa2b244f7022b24b47fe",
+          "risley_lattice\\recoverability_circuit.py": "a922d9fb824cbd3589892351485ff0fa69bd866aa2cd7164abdfe410c9c4bd6b"
+        },
+        "policy": {
+          "max_degree": 2,
+          "max_nodes": 32,
+          "preserve_symbols": [],
+          "occurrence_order": "original command order, then left-to-right original leaves",
+          "degree_scope": "local syntactic polynomial degree; retained nonconstant Real helpers have degree one",
+          "node_scope": "operators and leaves; expression annotations include their attribute tokens"
+        },
+        "input_bytes": 145,
+        "output_bytes": 105,
+        "original_declared_constants": 3,
+        "original_declared_constants_sha256": "ff4edf0803a63137b9251cd9a08f6ce40d5905afd055e43bd090573da3ee46a5",
+        "original_real_definitions": 1,
+        "retained_real_definitions": 0,
+        "removed_real_definitions": 1,
+        "boolean_definitions_preserved": 0,
+        "resulting_lifted_real_variables": 2,
+        "substitution_occurrences": 0,
+        "rewrite_trace_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "removed_names_sha256": "febe1d741b49e5a9c31526728d8c5134a803adfc4c04c4f052673722ed85597e",
+        "original_expressions_over_policy_budget": 0,
+        "max_retained_definition_nodes": 0,
+        "max_retained_definition_local_degree": 0,
+        "original_assertion_count": 1,
+        "resulting_assertion_count": 1,
+        "original_assertions_sha256": "1f5fd55ebc70c042743d2daf185fa2be3b41843797407a00cc555fa1da50f67f",
+        "resulting_assertions_sha256": "1f5fd55ebc70c042743d2daf185fa2be3b41843797407a00cc555fa1da50f67f",
+        "input_validated_nodes": 9,
+        "output_validated_nodes": 3,
+        "all_original_declared_variables_retained": true,
+        "every_original_assertion_retained_by_exact_substitution": true,
+        "original_prior_and_guards_preserved": true,
+        "unique_extension_for_removed_helpers": true,
+        "same_feasible_set_on_original_declared_variables": true,
+        "approximation_introduced": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "solver_calls": 0
+      }
+    },
+    {
+      "name": "large_original",
+      "xor_status": "unsat",
+      "audit": {
+        "schema": "exact_bounded_circuit_substitution.v1",
+        "input_sha256": "0c3866948ac8611eff7c6226d8a68ed55c6d30178bb4ca906e71167c972a7fce",
+        "output_sha256": "757e479619d0fcd5be7e58aa9c633d16e7b098b48998b74d62491759c71c7121",
+        "source_hashes": {
+          "risley_lattice\\recoverability_backend.py": "c02acec85a5e4957cd0612e4d71d486c08df269f2d8037aadddee8619fb27fd7",
+          "risley_lattice\\exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+          "risley_lattice\\smt_polynomial_syntax.py": "f0d6e858cb95ec984b41f1d16c832f45debe148297e2fa2b244f7022b24b47fe",
+          "risley_lattice\\recoverability_circuit.py": "a922d9fb824cbd3589892351485ff0fa69bd866aa2cd7164abdfe410c9c4bd6b"
+        },
+        "policy": {
+          "max_degree": 2,
+          "max_nodes": 32,
+          "preserve_symbols": [],
+          "occurrence_order": "original command order, then left-to-right original leaves",
+          "degree_scope": "local syntactic polynomial degree; retained nonconstant Real helpers have degree one",
+          "node_scope": "operators and leaves; expression annotations include their attribute tokens"
+        },
+        "input_bytes": 194,
+        "output_bytes": 200,
+        "original_declared_constants": 3,
+        "original_declared_constants_sha256": "ff4edf0803a63137b9251cd9a08f6ce40d5905afd055e43bd090573da3ee46a5",
+        "original_real_definitions": 1,
+        "retained_real_definitions": 1,
+        "removed_real_definitions": 0,
+        "boolean_definitions_preserved": 0,
+        "resulting_lifted_real_variables": 3,
+        "substitution_occurrences": 0,
+        "rewrite_trace_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "removed_names_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "original_expressions_over_policy_budget": 1,
+        "max_retained_definition_nodes": 35,
+        "max_retained_definition_local_degree": 1,
+        "original_assertion_count": 1,
+        "resulting_assertion_count": 1,
+        "original_assertions_sha256": "832a86bf3b8b51922dc29ca9536bc6495ed65226ca4a8558c9d4cd386c678520",
+        "resulting_assertions_sha256": "832a86bf3b8b51922dc29ca9536bc6495ed65226ca4a8558c9d4cd386c678520",
+        "input_validated_nodes": 38,
+        "output_validated_nodes": 38,
+        "all_original_declared_variables_retained": true,
+        "every_original_assertion_retained_by_exact_substitution": true,
+        "original_prior_and_guards_preserved": true,
+        "unique_extension_for_removed_helpers": true,
+        "same_feasible_set_on_original_declared_variables": true,
+        "approximation_introduced": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "solver_calls": 0
+      }
+    },
+    {
+      "name": "high_original_degree",
+      "xor_status": "unsat",
+      "audit": {
+        "schema": "exact_bounded_circuit_substitution.v1",
+        "input_sha256": "a433e0ffc2f4f2a7e7f48159f1c848d70566be09ceea6779d449fd32c1634141",
+        "output_sha256": "5a83d06b4dfdef2e679a51f1ac50a10fd70c7e6b86346cded852bf2d281b25f4",
+        "source_hashes": {
+          "risley_lattice\\recoverability_backend.py": "c02acec85a5e4957cd0612e4d71d486c08df269f2d8037aadddee8619fb27fd7",
+          "risley_lattice\\exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+          "risley_lattice\\smt_polynomial_syntax.py": "f0d6e858cb95ec984b41f1d16c832f45debe148297e2fa2b244f7022b24b47fe",
+          "risley_lattice\\recoverability_circuit.py": "a922d9fb824cbd3589892351485ff0fa69bd866aa2cd7164abdfe410c9c4bd6b"
+        },
+        "policy": {
+          "max_degree": 2,
+          "max_nodes": 32,
+          "preserve_symbols": [],
+          "occurrence_order": "original command order, then left-to-right original leaves",
+          "degree_scope": "local syntactic polynomial degree; retained nonconstant Real helpers have degree one",
+          "node_scope": "operators and leaves; expression annotations include their attribute tokens"
+        },
+        "input_bytes": 131,
+        "output_bytes": 137,
+        "original_declared_constants": 3,
+        "original_declared_constants_sha256": "ff4edf0803a63137b9251cd9a08f6ce40d5905afd055e43bd090573da3ee46a5",
+        "original_real_definitions": 1,
+        "retained_real_definitions": 1,
+        "removed_real_definitions": 0,
+        "boolean_definitions_preserved": 0,
+        "resulting_lifted_real_variables": 3,
+        "substitution_occurrences": 0,
+        "rewrite_trace_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "removed_names_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "original_expressions_over_policy_budget": 1,
+        "max_retained_definition_nodes": 3,
+        "max_retained_definition_local_degree": 10,
+        "original_assertion_count": 1,
+        "resulting_assertion_count": 1,
+        "original_assertions_sha256": "8b61e5db190a038257aa7899d747c1069a3314403cd120b4971a61821de07365",
+        "resulting_assertions_sha256": "8b61e5db190a038257aa7899d747c1069a3314403cd120b4971a61821de07365",
+        "input_validated_nodes": 6,
+        "output_validated_nodes": 6,
+        "all_original_declared_variables_retained": true,
+        "every_original_assertion_retained_by_exact_substitution": true,
+        "original_prior_and_guards_preserved": true,
+        "unique_extension_for_removed_helpers": true,
+        "same_feasible_set_on_original_declared_variables": true,
+        "approximation_introduced": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "solver_calls": 0
+      }
+    },
+    {
+      "name": "boolean_conditional",
+      "xor_status": "unsat",
+      "audit": {
+        "schema": "exact_bounded_circuit_substitution.v1",
+        "input_sha256": "ea1bfc1b4a0a61edefbc74ba5237c51cc17376c984f76bb4e42b214ee057eba8",
+        "output_sha256": "24c3caac0f8b30bac9871af490daa978f1f9358514cc0bf4b93229df1e171248",
+        "source_hashes": {
+          "risley_lattice\\recoverability_backend.py": "c02acec85a5e4957cd0612e4d71d486c08df269f2d8037aadddee8619fb27fd7",
+          "risley_lattice\\exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+          "risley_lattice\\smt_polynomial_syntax.py": "f0d6e858cb95ec984b41f1d16c832f45debe148297e2fa2b244f7022b24b47fe",
+          "risley_lattice\\recoverability_circuit.py": "a922d9fb824cbd3589892351485ff0fa69bd866aa2cd7164abdfe410c9c4bd6b"
+        },
+        "policy": {
+          "max_degree": 2,
+          "max_nodes": 32,
+          "preserve_symbols": [],
+          "occurrence_order": "original command order, then left-to-right original leaves",
+          "degree_scope": "local syntactic polynomial degree; retained nonconstant Real helpers have degree one",
+          "node_scope": "operators and leaves; expression annotations include their attribute tokens"
+        },
+        "input_bytes": 146,
+        "output_bytes": 133,
+        "original_declared_constants": 3,
+        "original_declared_constants_sha256": "ff4edf0803a63137b9251cd9a08f6ce40d5905afd055e43bd090573da3ee46a5",
+        "original_real_definitions": 1,
+        "retained_real_definitions": 0,
+        "removed_real_definitions": 1,
+        "boolean_definitions_preserved": 0,
+        "resulting_lifted_real_variables": 2,
+        "substitution_occurrences": 2,
+        "rewrite_trace_sha256": "a43f57d62488ba7d8f06c4fd6649fc9fdcde25bac83c8a1d75e994974e0fecfc",
+        "removed_names_sha256": "ca978112ca1bbdcafac231b39a23dc4da786eff8147c4e72b9807785afee48bb",
+        "original_expressions_over_policy_budget": 0,
+        "max_retained_definition_nodes": 0,
+        "max_retained_definition_local_degree": 0,
+        "original_assertion_count": 1,
+        "resulting_assertion_count": 1,
+        "original_assertions_sha256": "088c2d5b277f66a03fcac72c8b9c577bc037279a6ba301eaba78299b68726721",
+        "resulting_assertions_sha256": "b11e6741182d30b4784f72993930d6f543d912046c81e6de5c454725bbc7bca6",
+        "input_validated_nodes": 11,
+        "output_validated_nodes": 12,
+        "all_original_declared_variables_retained": true,
+        "every_original_assertion_retained_by_exact_substitution": true,
+        "original_prior_and_guards_preserved": true,
+        "unique_extension_for_removed_helpers": true,
+        "same_feasible_set_on_original_declared_variables": true,
+        "approximation_introduced": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "solver_calls": 0
+      }
+    }
+  ],
+  "exact_decision_controls": [
+    {
+      "name": "positive square root",
+      "expected": "sat",
+      "pair": [
+        {
+          "label": "original",
+          "result": {
+            "status": "sat",
+            "logic": "QF_NRA",
+            "independent_unsat_proof": false,
+            "source_hashes": {
+              "risley_lattice\\recoverability_backend.py": "c02acec85a5e4957cd0612e4d71d486c08df269f2d8037aadddee8619fb27fd7",
+              "risley_lattice\\exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+              "risley_lattice\\smt_polynomial_syntax.py": "f0d6e858cb95ec984b41f1d16c832f45debe148297e2fa2b244f7022b24b47fe"
+            },
+            "optical_forward_evaluations": 0,
+            "inverse_optimizer_calls": 0,
+            "archive_records_read": 0,
+            "input_sha256": "4bb54cae8958025f4aaa8522cdbfb7b7f28ada759e353059e0a6f4e7468fceea",
+            "submitted_sha256": "634fc38a181f4d716137b6a50fd02c4a9ae273732f42e3ecdd2a0d9dce7386d4",
+            "lifting": {
+              "schema": "exact_acyclic_definition_lifting.v1",
+              "original_sha256": "4bb54cae8958025f4aaa8522cdbfb7b7f28ada759e353059e0a6f4e7468fceea",
+              "lifted_sha256": "634fc38a181f4d716137b6a50fd02c4a9ae273732f42e3ecdd2a0d9dce7386d4",
+              "lifted_real_definitions": 1,
+              "lifted": [
+                {
+                  "name": "a",
+                  "dependencies": [
+                    "x"
+                  ],
+                  "body_sha256": "6a8c009ca6541c484d0303cd733607b8af6d3202cc588b6ba7c170083d3bea91"
+                }
+              ],
+              "original_assertion_count": 2,
+              "resulting_assertion_count": 3,
+              "original_assertions_sha256": "bc3dcb6b1e3a6b41c2713ab6a1eb106e70200543e5baaa290d1c7c2783635e29",
+              "original_assertions_preserved": true,
+              "original_prior_and_guards_preserved": true,
+              "unique_extension_for_every_original_assignment": true,
+              "acyclic_prior_symbol_dependencies_checked": true,
+              "approximation_introduced": false
+            },
+            "mode": "bounded",
+            "solver_timeout_ms": 3000,
+            "solver_timeout_disabled": false,
+            "z3_memory_limit_mb": 256,
+            "memory_limit_scope": "Z3 allocations only; process overhead is not an OS quota",
+            "guaranteed_completion_or_wall_time": false,
+            "z3_version": "Z3 5.1.0.0",
+            "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+            "z3_library_sha256": {
+              ".codex-deps\\z3_exact\\z3\\lib\\libz3.dll": "f4ea9e799e13b64dc748415c5f7ec34fa0d885cb32e243ec991c973329bca1fb"
+            },
+            "python_version": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+            "python_executable": "C:\\Users\\josep\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+            "validation": {
+              "validation_method": "typed_exact_polynomial_syntax",
+              "validated_syntax_nodes": 11,
+              "quantifier_count": 0,
+              "assertions": 3,
+              "definitions": 0,
+              "constant_rational_divisions": 0,
+              "nonnegative_integer_powers": 0,
+              "all_unknowns_real_or_boolean": true,
+              "no_variable_division": true,
+              "constant_fold_bit_budget": 65536,
+              "declared_real_constants": 3,
+              "declared_boolean_constants": 1
+            },
+            "procedure": "simplify/tseitin-cnf/nlsat-no-inline",
+            "zero_accuracy": 0,
+            "inline_vars": false,
+            "solve_eqs_preprocessing": false,
+            "exact_arithmetic": true,
+            "randomized_witnesses": false,
+            "proof_status": "Trusted exact Z3 decision; UNSAT has no independently replayed proof object",
+            "all_assertions_true_in_model": true,
+            "exact_assertions_checked": 3,
+            "model_completion_used": true,
+            "model": {
+              "x": {
+                "kind": "real_algebraic",
+                "polynomial_coefficients_low_to_high": [
+                  [
+                    -2,
+                    1
+                  ],
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "z3_root_index": 2,
+                "smt2": "(root-obj (+ (^ x 2) (- 2)) 2)"
+              }
+            },
+            "seconds": 0.10899999999674037,
+            "process_seconds": 0.32800000003771856,
+            "hard_wall_seconds": 6,
+            "process_exit_code": 0,
+            "external_timeout": false,
+            "phase_events": [
+              {
+                "event": "phase",
+                "phase": "lifting",
+                "seconds": 0.0
+              },
+              {
+                "event": "phase",
+                "phase": "loading",
+                "seconds": 0.0
+              },
+              {
+                "event": "phase",
+                "phase": "parsing",
+                "seconds": 0.10899999999674037
+              },
+              {
+                "event": "phase",
+                "phase": "validation",
+                "seconds": 0.10899999999674037
+              },
+              {
+                "event": "phase",
+                "phase": "solving",
+                "seconds": 0.10899999999674037
+              },
+              {
+                "event": "phase",
+                "phase": "checking_exact_model",
+                "seconds": 0.10899999999674037
+              },
+              {
+                "event": "phase",
+                "phase": "serializing_model",
+                "seconds": 0.10899999999674037
+              }
+            ]
+          }
+        },
+        {
+          "label": "reduced",
+          "result": {
+            "status": "sat",
+            "logic": "QF_NRA",
+            "independent_unsat_proof": false,
+            "source_hashes": {
+              "risley_lattice\\recoverability_backend.py": "c02acec85a5e4957cd0612e4d71d486c08df269f2d8037aadddee8619fb27fd7",
+              "risley_lattice\\exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+              "risley_lattice\\smt_polynomial_syntax.py": "f0d6e858cb95ec984b41f1d16c832f45debe148297e2fa2b244f7022b24b47fe"
+            },
+            "optical_forward_evaluations": 0,
+            "inverse_optimizer_calls": 0,
+            "archive_records_read": 0,
+            "input_sha256": "cee30a8901890be9de8151a36920f30ef51e090abb595ce59785a144a313a0b9",
+            "submitted_sha256": "cee30a8901890be9de8151a36920f30ef51e090abb595ce59785a144a313a0b9",
+            "lifting": {
+              "schema": "exact_acyclic_definition_lifting.v1",
+              "original_sha256": "cee30a8901890be9de8151a36920f30ef51e090abb595ce59785a144a313a0b9",
+              "lifted_sha256": "cee30a8901890be9de8151a36920f30ef51e090abb595ce59785a144a313a0b9",
+              "lifted_real_definitions": 0,
+              "lifted": [],
+              "original_assertion_count": 2,
+              "resulting_assertion_count": 2,
+              "original_assertions_sha256": "96b0cf24020132fd556ee4d85e038001f0ff22c876589ce531c26e94db058d73",
+              "original_assertions_preserved": true,
+              "original_prior_and_guards_preserved": true,
+              "unique_extension_for_every_original_assignment": true,
+              "acyclic_prior_symbol_dependencies_checked": true,
+              "approximation_introduced": false
+            },
+            "mode": "bounded",
+            "solver_timeout_ms": 3000,
+            "solver_timeout_disabled": false,
+            "z3_memory_limit_mb": 256,
+            "memory_limit_scope": "Z3 allocations only; process overhead is not an OS quota",
+            "guaranteed_completion_or_wall_time": false,
+            "z3_version": "Z3 5.1.0.0",
+            "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+            "z3_library_sha256": {
+              ".codex-deps\\z3_exact\\z3\\lib\\libz3.dll": "f4ea9e799e13b64dc748415c5f7ec34fa0d885cb32e243ec991c973329bca1fb"
+            },
+            "python_version": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+            "python_executable": "C:\\Users\\josep\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+            "validation": {
+              "validation_method": "typed_exact_polynomial_syntax",
+              "validated_syntax_nodes": 8,
+              "quantifier_count": 0,
+              "assertions": 2,
+              "definitions": 0,
+              "constant_rational_divisions": 0,
+              "nonnegative_integer_powers": 0,
+              "all_unknowns_real_or_boolean": true,
+              "no_variable_division": true,
+              "constant_fold_bit_budget": 65536,
+              "declared_real_constants": 2,
+              "declared_boolean_constants": 1
+            },
+            "procedure": "simplify/tseitin-cnf/nlsat-no-inline",
+            "zero_accuracy": 0,
+            "inline_vars": false,
+            "solve_eqs_preprocessing": false,
+            "exact_arithmetic": true,
+            "randomized_witnesses": false,
+            "proof_status": "Trusted exact Z3 decision; UNSAT has no independently replayed proof object",
+            "all_assertions_true_in_model": true,
+            "exact_assertions_checked": 2,
+            "model_completion_used": true,
+            "model": {
+              "x": {
+                "kind": "real_algebraic",
+                "polynomial_coefficients_low_to_high": [
+                  [
+                    -2,
+                    1
+                  ],
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "z3_root_index": 2,
+                "smt2": "(root-obj (+ (^ x 2) (- 2)) 2)"
+              }
+            },
+            "seconds": 0.10899999999674037,
+            "process_seconds": 0.3279999999795109,
+            "hard_wall_seconds": 6,
+            "process_exit_code": 0,
+            "external_timeout": false,
+            "phase_events": [
+              {
+                "event": "phase",
+                "phase": "lifting",
+                "seconds": 0.0
+              },
+              {
+                "event": "phase",
+                "phase": "loading",
+                "seconds": 0.0
+              },
+              {
+                "event": "phase",
+                "phase": "parsing",
+                "seconds": 0.09399999998277053
+              },
+              {
+                "event": "phase",
+                "phase": "validation",
+                "seconds": 0.10899999999674037
+              },
+              {
+                "event": "phase",
+                "phase": "solving",
+                "seconds": 0.10899999999674037
+              },
+              {
+                "event": "phase",
+                "phase": "checking_exact_model",
+                "seconds": 0.10899999999674037
+              },
+              {
+                "event": "phase",
+                "phase": "serializing_model",
+                "seconds": 0.10899999999674037
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "negative square",
+      "expected": "unsat",
+      "pair": [
+        {
+          "label": "original",
+          "result": {
+            "status": "unsat",
+            "logic": "QF_NRA",
+            "independent_unsat_proof": false,
+            "source_hashes": {
+              "risley_lattice\\recoverability_backend.py": "c02acec85a5e4957cd0612e4d71d486c08df269f2d8037aadddee8619fb27fd7",
+              "risley_lattice\\exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+              "risley_lattice\\smt_polynomial_syntax.py": "f0d6e858cb95ec984b41f1d16c832f45debe148297e2fa2b244f7022b24b47fe"
+            },
+            "optical_forward_evaluations": 0,
+            "inverse_optimizer_calls": 0,
+            "archive_records_read": 0,
+            "input_sha256": "abcc73c11a9ba11eb757b0465f12395f2c96cc4f4770ca954449bba992f6f263",
+            "submitted_sha256": "94d3fb115bb42e9a46519d71cc92e44433bd85e395363d0b60bb1a726e0f9846",
+            "lifting": {
+              "schema": "exact_acyclic_definition_lifting.v1",
+              "original_sha256": "abcc73c11a9ba11eb757b0465f12395f2c96cc4f4770ca954449bba992f6f263",
+              "lifted_sha256": "94d3fb115bb42e9a46519d71cc92e44433bd85e395363d0b60bb1a726e0f9846",
+              "lifted_real_definitions": 1,
+              "lifted": [
+                {
+                  "name": "a",
+                  "dependencies": [
+                    "x"
+                  ],
+                  "body_sha256": "6a8c009ca6541c484d0303cd733607b8af6d3202cc588b6ba7c170083d3bea91"
+                }
+              ],
+              "original_assertion_count": 1,
+              "resulting_assertion_count": 2,
+              "original_assertions_sha256": "5e9782bbf7d35d1b12cb64586b5f298e20314110351e67f3a6acade8b5dc2444",
+              "original_assertions_preserved": true,
+              "original_prior_and_guards_preserved": true,
+              "unique_extension_for_every_original_assignment": true,
+              "acyclic_prior_symbol_dependencies_checked": true,
+              "approximation_introduced": false
+            },
+            "mode": "bounded",
+            "solver_timeout_ms": 3000,
+            "solver_timeout_disabled": false,
+            "z3_memory_limit_mb": 256,
+            "memory_limit_scope": "Z3 allocations only; process overhead is not an OS quota",
+            "guaranteed_completion_or_wall_time": false,
+            "z3_version": "Z3 5.1.0.0",
+            "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+            "z3_library_sha256": {
+              ".codex-deps\\z3_exact\\z3\\lib\\libz3.dll": "f4ea9e799e13b64dc748415c5f7ec34fa0d885cb32e243ec991c973329bca1fb"
+            },
+            "python_version": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+            "python_executable": "C:\\Users\\josep\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+            "validation": {
+              "validation_method": "typed_exact_polynomial_syntax",
+              "validated_syntax_nodes": 9,
+              "quantifier_count": 0,
+              "assertions": 2,
+              "definitions": 0,
+              "constant_rational_divisions": 0,
+              "nonnegative_integer_powers": 0,
+              "all_unknowns_real_or_boolean": true,
+              "no_variable_division": true,
+              "constant_fold_bit_budget": 65536,
+              "declared_real_constants": 3,
+              "declared_boolean_constants": 1
+            },
+            "procedure": "simplify/tseitin-cnf/nlsat-no-inline",
+            "zero_accuracy": 0,
+            "inline_vars": false,
+            "solve_eqs_preprocessing": false,
+            "exact_arithmetic": true,
+            "randomized_witnesses": false,
+            "proof_status": "Trusted exact Z3 decision; UNSAT has no independently replayed proof object",
+            "seconds": 0.10899999999674037,
+            "process_seconds": 0.3279999999795109,
+            "hard_wall_seconds": 6,
+            "process_exit_code": 0,
+            "external_timeout": false,
+            "phase_events": [
+              {
+                "event": "phase",
+                "phase": "lifting",
+                "seconds": 0.0
+              },
+              {
+                "event": "phase",
+                "phase": "loading",
+                "seconds": 0.0
+              },
+              {
+                "event": "phase",
+                "phase": "parsing",
+                "seconds": 0.0940000000409782
+              },
+              {
+                "event": "phase",
+                "phase": "validation",
+                "seconds": 0.10899999999674037
+              },
+              {
+                "event": "phase",
+                "phase": "solving",
+                "seconds": 0.10899999999674037
+              }
+            ]
+          }
+        },
+        {
+          "label": "reduced",
+          "result": {
+            "status": "unsat",
+            "logic": "QF_NRA",
+            "independent_unsat_proof": false,
+            "source_hashes": {
+              "risley_lattice\\recoverability_backend.py": "c02acec85a5e4957cd0612e4d71d486c08df269f2d8037aadddee8619fb27fd7",
+              "risley_lattice\\exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+              "risley_lattice\\smt_polynomial_syntax.py": "f0d6e858cb95ec984b41f1d16c832f45debe148297e2fa2b244f7022b24b47fe"
+            },
+            "optical_forward_evaluations": 0,
+            "inverse_optimizer_calls": 0,
+            "archive_records_read": 0,
+            "input_sha256": "d919aa813eaa9e7a730b8138c4a730fa49ada96fee11e05ec2405980c95902c0",
+            "submitted_sha256": "d919aa813eaa9e7a730b8138c4a730fa49ada96fee11e05ec2405980c95902c0",
+            "lifting": {
+              "schema": "exact_acyclic_definition_lifting.v1",
+              "original_sha256": "d919aa813eaa9e7a730b8138c4a730fa49ada96fee11e05ec2405980c95902c0",
+              "lifted_sha256": "d919aa813eaa9e7a730b8138c4a730fa49ada96fee11e05ec2405980c95902c0",
+              "lifted_real_definitions": 0,
+              "lifted": [],
+              "original_assertion_count": 1,
+              "resulting_assertion_count": 1,
+              "original_assertions_sha256": "121895038915b0ecb899ea123a7d3055bc3be2f67083d17650267bcf8570c972",
+              "original_assertions_preserved": true,
+              "original_prior_and_guards_preserved": true,
+              "unique_extension_for_every_original_assignment": true,
+              "acyclic_prior_symbol_dependencies_checked": true,
+              "approximation_introduced": false
+            },
+            "mode": "bounded",
+            "solver_timeout_ms": 3000,
+            "solver_timeout_disabled": false,
+            "z3_memory_limit_mb": 256,
+            "memory_limit_scope": "Z3 allocations only; process overhead is not an OS quota",
+            "guaranteed_completion_or_wall_time": false,
+            "z3_version": "Z3 5.1.0.0",
+            "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+            "z3_library_sha256": {
+              ".codex-deps\\z3_exact\\z3\\lib\\libz3.dll": "f4ea9e799e13b64dc748415c5f7ec34fa0d885cb32e243ec991c973329bca1fb"
+            },
+            "python_version": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+            "python_executable": "C:\\Users\\josep\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+            "validation": {
+              "validation_method": "typed_exact_polynomial_syntax",
+              "validated_syntax_nodes": 6,
+              "quantifier_count": 0,
+              "assertions": 1,
+              "definitions": 0,
+              "constant_rational_divisions": 0,
+              "nonnegative_integer_powers": 0,
+              "all_unknowns_real_or_boolean": true,
+              "no_variable_division": true,
+              "constant_fold_bit_budget": 65536,
+              "declared_real_constants": 2,
+              "declared_boolean_constants": 1
+            },
+            "procedure": "simplify/tseitin-cnf/nlsat-no-inline",
+            "zero_accuracy": 0,
+            "inline_vars": false,
+            "solve_eqs_preprocessing": false,
+            "exact_arithmetic": true,
+            "randomized_witnesses": false,
+            "proof_status": "Trusted exact Z3 decision; UNSAT has no independently replayed proof object",
+            "seconds": 0.10999999998603016,
+            "process_seconds": 0.32800000003771856,
+            "hard_wall_seconds": 6,
+            "process_exit_code": 0,
+            "external_timeout": false,
+            "phase_events": [
+              {
+                "event": "phase",
+                "phase": "lifting",
+                "seconds": 0.0
+              },
+              {
+                "event": "phase",
+                "phase": "loading",
+                "seconds": 0.0
+              },
+              {
+                "event": "phase",
+                "phase": "parsing",
+                "seconds": 0.09399999998277053
+              },
+              {
+                "event": "phase",
+                "phase": "validation",
+                "seconds": 0.10999999998603016
+              },
+              {
+                "event": "phase",
+                "phase": "solving",
+                "seconds": 0.10999999998603016
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "strict boundary retained",
+      "expected": "unsat",
+      "pair": [
+        {
+          "label": "original",
+          "result": {
+            "status": "unsat",
+            "logic": "QF_NRA",
+            "independent_unsat_proof": false,
+            "source_hashes": {
+              "risley_lattice\\recoverability_backend.py": "c02acec85a5e4957cd0612e4d71d486c08df269f2d8037aadddee8619fb27fd7",
+              "risley_lattice\\exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+              "risley_lattice\\smt_polynomial_syntax.py": "f0d6e858cb95ec984b41f1d16c832f45debe148297e2fa2b244f7022b24b47fe"
+            },
+            "optical_forward_evaluations": 0,
+            "inverse_optimizer_calls": 0,
+            "archive_records_read": 0,
+            "input_sha256": "c592dcfbf30e99a10dcd3683c08ca3078b5b94bf03c93c54a764ce2e61944ed6",
+            "submitted_sha256": "1aa444dbd8008b828d978554eb6481a18980c83b697078bbd1cd07c0fae72843",
+            "lifting": {
+              "schema": "exact_acyclic_definition_lifting.v1",
+              "original_sha256": "c592dcfbf30e99a10dcd3683c08ca3078b5b94bf03c93c54a764ce2e61944ed6",
+              "lifted_sha256": "1aa444dbd8008b828d978554eb6481a18980c83b697078bbd1cd07c0fae72843",
+              "lifted_real_definitions": 1,
+              "lifted": [
+                {
+                  "name": "a",
+                  "dependencies": [
+                    "x"
+                  ],
+                  "body_sha256": "3438b1b78124f5b326131b0a4478872bea0b6aa0c3faaddf7199aeb753c971ba"
+                }
+              ],
+              "original_assertion_count": 2,
+              "resulting_assertion_count": 3,
+              "original_assertions_sha256": "976870e66bd3ebf8224562a0450e1c2730eb813ff486283c5d4ee93a7f4ce80c",
+              "original_assertions_preserved": true,
+              "original_prior_and_guards_preserved": true,
+              "unique_extension_for_every_original_assignment": true,
+              "acyclic_prior_symbol_dependencies_checked": true,
+              "approximation_introduced": false
+            },
+            "mode": "bounded",
+            "solver_timeout_ms": 3000,
+            "solver_timeout_disabled": false,
+            "z3_memory_limit_mb": 256,
+            "memory_limit_scope": "Z3 allocations only; process overhead is not an OS quota",
+            "guaranteed_completion_or_wall_time": false,
+            "z3_version": "Z3 5.1.0.0",
+            "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+            "z3_library_sha256": {
+              ".codex-deps\\z3_exact\\z3\\lib\\libz3.dll": "f4ea9e799e13b64dc748415c5f7ec34fa0d885cb32e243ec991c973329bca1fb"
+            },
+            "python_version": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+            "python_executable": "C:\\Users\\josep\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+            "validation": {
+              "validation_method": "typed_exact_polynomial_syntax",
+              "validated_syntax_nodes": 11,
+              "quantifier_count": 0,
+              "assertions": 3,
+              "definitions": 0,
+              "constant_rational_divisions": 0,
+              "nonnegative_integer_powers": 0,
+              "all_unknowns_real_or_boolean": true,
+              "no_variable_division": true,
+              "constant_fold_bit_budget": 65536,
+              "declared_real_constants": 3,
+              "declared_boolean_constants": 1
+            },
+            "procedure": "simplify/tseitin-cnf/nlsat-no-inline",
+            "zero_accuracy": 0,
+            "inline_vars": false,
+            "solve_eqs_preprocessing": false,
+            "exact_arithmetic": true,
+            "randomized_witnesses": false,
+            "proof_status": "Trusted exact Z3 decision; UNSAT has no independently replayed proof object",
+            "seconds": 0.10999999998603016,
+            "process_seconds": 0.3279999999795109,
+            "hard_wall_seconds": 6,
+            "process_exit_code": 0,
+            "external_timeout": false,
+            "phase_events": [
+              {
+                "event": "phase",
+                "phase": "lifting",
+                "seconds": 0.0
+              },
+              {
+                "event": "phase",
+                "phase": "loading",
+                "seconds": 0.0
+              },
+              {
+                "event": "phase",
+                "phase": "parsing",
+                "seconds": 0.10999999998603016
+              },
+              {
+                "event": "phase",
+                "phase": "validation",
+                "seconds": 0.10999999998603016
+              },
+              {
+                "event": "phase",
+                "phase": "solving",
+                "seconds": 0.10999999998603016
+              }
+            ]
+          }
+        },
+        {
+          "label": "reduced",
+          "result": {
+            "status": "unsat",
+            "logic": "QF_NRA",
+            "independent_unsat_proof": false,
+            "source_hashes": {
+              "risley_lattice\\recoverability_backend.py": "c02acec85a5e4957cd0612e4d71d486c08df269f2d8037aadddee8619fb27fd7",
+              "risley_lattice\\exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+              "risley_lattice\\smt_polynomial_syntax.py": "f0d6e858cb95ec984b41f1d16c832f45debe148297e2fa2b244f7022b24b47fe"
+            },
+            "optical_forward_evaluations": 0,
+            "inverse_optimizer_calls": 0,
+            "archive_records_read": 0,
+            "input_sha256": "7ceb6dc3a3c9569e5f3d02b00c9aad2c0e581f8468e131534db714831cf2bdce",
+            "submitted_sha256": "7ceb6dc3a3c9569e5f3d02b00c9aad2c0e581f8468e131534db714831cf2bdce",
+            "lifting": {
+              "schema": "exact_acyclic_definition_lifting.v1",
+              "original_sha256": "7ceb6dc3a3c9569e5f3d02b00c9aad2c0e581f8468e131534db714831cf2bdce",
+              "lifted_sha256": "7ceb6dc3a3c9569e5f3d02b00c9aad2c0e581f8468e131534db714831cf2bdce",
+              "lifted_real_definitions": 0,
+              "lifted": [],
+              "original_assertion_count": 2,
+              "resulting_assertion_count": 2,
+              "original_assertions_sha256": "adf7f31a8e177db4e4f99f454df563ae6c2580ff2d5d389b166a18a8874dbc54",
+              "original_assertions_preserved": true,
+              "original_prior_and_guards_preserved": true,
+              "unique_extension_for_every_original_assignment": true,
+              "acyclic_prior_symbol_dependencies_checked": true,
+              "approximation_introduced": false
+            },
+            "mode": "bounded",
+            "solver_timeout_ms": 3000,
+            "solver_timeout_disabled": false,
+            "z3_memory_limit_mb": 256,
+            "memory_limit_scope": "Z3 allocations only; process overhead is not an OS quota",
+            "guaranteed_completion_or_wall_time": false,
+            "z3_version": "Z3 5.1.0.0",
+            "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+            "z3_library_sha256": {
+              ".codex-deps\\z3_exact\\z3\\lib\\libz3.dll": "f4ea9e799e13b64dc748415c5f7ec34fa0d885cb32e243ec991c973329bca1fb"
+            },
+            "python_version": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+            "python_executable": "C:\\Users\\josep\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+            "validation": {
+              "validation_method": "typed_exact_polynomial_syntax",
+              "validated_syntax_nodes": 8,
+              "quantifier_count": 0,
+              "assertions": 2,
+              "definitions": 0,
+              "constant_rational_divisions": 0,
+              "nonnegative_integer_powers": 0,
+              "all_unknowns_real_or_boolean": true,
+              "no_variable_division": true,
+              "constant_fold_bit_budget": 65536,
+              "declared_real_constants": 2,
+              "declared_boolean_constants": 1
+            },
+            "procedure": "simplify/tseitin-cnf/nlsat-no-inline",
+            "zero_accuracy": 0,
+            "inline_vars": false,
+            "solve_eqs_preprocessing": false,
+            "exact_arithmetic": true,
+            "randomized_witnesses": false,
+            "proof_status": "Trusted exact Z3 decision; UNSAT has no independently replayed proof object",
+            "seconds": 0.11000000004423782,
+            "process_seconds": 0.3279999999795109,
+            "hard_wall_seconds": 6,
+            "process_exit_code": 0,
+            "external_timeout": false,
+            "phase_events": [
+              {
+                "event": "phase",
+                "phase": "lifting",
+                "seconds": 0.0
+              },
+              {
+                "event": "phase",
+                "phase": "loading",
+                "seconds": 0.0
+              },
+              {
+                "event": "phase",
+                "phase": "parsing",
+                "seconds": 0.11000000004423782
+              },
+              {
+                "event": "phase",
+                "phase": "validation",
+                "seconds": 0.11000000004423782
+              },
+              {
+                "event": "phase",
+                "phase": "solving",
+                "seconds": 0.11000000004423782
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "closed boundary retained",
+      "expected": "sat",
+      "pair": [
+        {
+          "label": "original",
+          "result": {
+            "status": "sat",
+            "logic": "QF_NRA",
+            "independent_unsat_proof": false,
+            "source_hashes": {
+              "risley_lattice\\recoverability_backend.py": "c02acec85a5e4957cd0612e4d71d486c08df269f2d8037aadddee8619fb27fd7",
+              "risley_lattice\\exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+              "risley_lattice\\smt_polynomial_syntax.py": "f0d6e858cb95ec984b41f1d16c832f45debe148297e2fa2b244f7022b24b47fe"
+            },
+            "optical_forward_evaluations": 0,
+            "inverse_optimizer_calls": 0,
+            "archive_records_read": 0,
+            "input_sha256": "41360e3ede8ac2c0c7e12a360fe41c12588b31f452719c906402e15d4d920a36",
+            "submitted_sha256": "622244fe51b22f5732a085e4fce67f8c75176b9e4255c637270fa918d3bba2db",
+            "lifting": {
+              "schema": "exact_acyclic_definition_lifting.v1",
+              "original_sha256": "41360e3ede8ac2c0c7e12a360fe41c12588b31f452719c906402e15d4d920a36",
+              "lifted_sha256": "622244fe51b22f5732a085e4fce67f8c75176b9e4255c637270fa918d3bba2db",
+              "lifted_real_definitions": 1,
+              "lifted": [
+                {
+                  "name": "a",
+                  "dependencies": [
+                    "x"
+                  ],
+                  "body_sha256": "3438b1b78124f5b326131b0a4478872bea0b6aa0c3faaddf7199aeb753c971ba"
+                }
+              ],
+              "original_assertion_count": 2,
+              "resulting_assertion_count": 3,
+              "original_assertions_sha256": "d86b3b31f242e02a67b74eb2009ae327e7a362afc0a4d2f6cadd1942341b6b6d",
+              "original_assertions_preserved": true,
+              "original_prior_and_guards_preserved": true,
+              "unique_extension_for_every_original_assignment": true,
+              "acyclic_prior_symbol_dependencies_checked": true,
+              "approximation_introduced": false
+            },
+            "mode": "bounded",
+            "solver_timeout_ms": 3000,
+            "solver_timeout_disabled": false,
+            "z3_memory_limit_mb": 256,
+            "memory_limit_scope": "Z3 allocations only; process overhead is not an OS quota",
+            "guaranteed_completion_or_wall_time": false,
+            "z3_version": "Z3 5.1.0.0",
+            "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+            "z3_library_sha256": {
+              ".codex-deps\\z3_exact\\z3\\lib\\libz3.dll": "f4ea9e799e13b64dc748415c5f7ec34fa0d885cb32e243ec991c973329bca1fb"
+            },
+            "python_version": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+            "python_executable": "C:\\Users\\josep\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+            "validation": {
+              "validation_method": "typed_exact_polynomial_syntax",
+              "validated_syntax_nodes": 11,
+              "quantifier_count": 0,
+              "assertions": 3,
+              "definitions": 0,
+              "constant_rational_divisions": 0,
+              "nonnegative_integer_powers": 0,
+              "all_unknowns_real_or_boolean": true,
+              "no_variable_division": true,
+              "constant_fold_bit_budget": 65536,
+              "declared_real_constants": 3,
+              "declared_boolean_constants": 1
+            },
+            "procedure": "simplify/tseitin-cnf/nlsat-no-inline",
+            "zero_accuracy": 0,
+            "inline_vars": false,
+            "solve_eqs_preprocessing": false,
+            "exact_arithmetic": true,
+            "randomized_witnesses": false,
+            "proof_status": "Trusted exact Z3 decision; UNSAT has no independently replayed proof object",
+            "all_assertions_true_in_model": true,
+            "exact_assertions_checked": 3,
+            "model_completion_used": true,
+            "model": {
+              "x": {
+                "kind": "rational",
+                "numerator": 1,
+                "denominator": 1,
+                "smt2": "1.0"
+              }
+            },
+            "seconds": 0.10899999999674037,
+            "process_seconds": 0.32900000002700835,
+            "hard_wall_seconds": 6,
+            "process_exit_code": 0,
+            "external_timeout": false,
+            "phase_events": [
+              {
+                "event": "phase",
+                "phase": "lifting",
+                "seconds": 0.0
+              },
+              {
+                "event": "phase",
+                "phase": "loading",
+                "seconds": 0.0
+              },
+              {
+                "event": "phase",
+                "phase": "parsing",
+                "seconds": 0.10899999999674037
+              },
+              {
+                "event": "phase",
+                "phase": "validation",
+                "seconds": 0.10899999999674037
+              },
+              {
+                "event": "phase",
+                "phase": "solving",
+                "seconds": 0.10899999999674037
+              },
+              {
+                "event": "phase",
+                "phase": "checking_exact_model",
+                "seconds": 0.10899999999674037
+              },
+              {
+                "event": "phase",
+                "phase": "serializing_model",
+                "seconds": 0.10899999999674037
+              }
+            ]
+          }
+        },
+        {
+          "label": "reduced",
+          "result": {
+            "status": "sat",
+            "logic": "QF_NRA",
+            "independent_unsat_proof": false,
+            "source_hashes": {
+              "risley_lattice\\recoverability_backend.py": "c02acec85a5e4957cd0612e4d71d486c08df269f2d8037aadddee8619fb27fd7",
+              "risley_lattice\\exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+              "risley_lattice\\smt_polynomial_syntax.py": "f0d6e858cb95ec984b41f1d16c832f45debe148297e2fa2b244f7022b24b47fe"
+            },
+            "optical_forward_evaluations": 0,
+            "inverse_optimizer_calls": 0,
+            "archive_records_read": 0,
+            "input_sha256": "69e9c1bde6efc7644e58778bb887570e3dbc53407bf96c7a9191e0f69078a0a6",
+            "submitted_sha256": "69e9c1bde6efc7644e58778bb887570e3dbc53407bf96c7a9191e0f69078a0a6",
+            "lifting": {
+              "schema": "exact_acyclic_definition_lifting.v1",
+              "original_sha256": "69e9c1bde6efc7644e58778bb887570e3dbc53407bf96c7a9191e0f69078a0a6",
+              "lifted_sha256": "69e9c1bde6efc7644e58778bb887570e3dbc53407bf96c7a9191e0f69078a0a6",
+              "lifted_real_definitions": 0,
+              "lifted": [],
+              "original_assertion_count": 2,
+              "resulting_assertion_count": 2,
+              "original_assertions_sha256": "d005fa3be09d42ef7eddbc0bf4ec1abc39a6b491ed601708b331cbac1647ddda",
+              "original_assertions_preserved": true,
+              "original_prior_and_guards_preserved": true,
+              "unique_extension_for_every_original_assignment": true,
+              "acyclic_prior_symbol_dependencies_checked": true,
+              "approximation_introduced": false
+            },
+            "mode": "bounded",
+            "solver_timeout_ms": 3000,
+            "solver_timeout_disabled": false,
+            "z3_memory_limit_mb": 256,
+            "memory_limit_scope": "Z3 allocations only; process overhead is not an OS quota",
+            "guaranteed_completion_or_wall_time": false,
+            "z3_version": "Z3 5.1.0.0",
+            "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+            "z3_library_sha256": {
+              ".codex-deps\\z3_exact\\z3\\lib\\libz3.dll": "f4ea9e799e13b64dc748415c5f7ec34fa0d885cb32e243ec991c973329bca1fb"
+            },
+            "python_version": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+            "python_executable": "C:\\Users\\josep\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+            "validation": {
+              "validation_method": "typed_exact_polynomial_syntax",
+              "validated_syntax_nodes": 8,
+              "quantifier_count": 0,
+              "assertions": 2,
+              "definitions": 0,
+              "constant_rational_divisions": 0,
+              "nonnegative_integer_powers": 0,
+              "all_unknowns_real_or_boolean": true,
+              "no_variable_division": true,
+              "constant_fold_bit_budget": 65536,
+              "declared_real_constants": 2,
+              "declared_boolean_constants": 1
+            },
+            "procedure": "simplify/tseitin-cnf/nlsat-no-inline",
+            "zero_accuracy": 0,
+            "inline_vars": false,
+            "solve_eqs_preprocessing": false,
+            "exact_arithmetic": true,
+            "randomized_witnesses": false,
+            "proof_status": "Trusted exact Z3 decision; UNSAT has no independently replayed proof object",
+            "all_assertions_true_in_model": true,
+            "exact_assertions_checked": 2,
+            "model_completion_used": true,
+            "model": {
+              "x": {
+                "kind": "rational",
+                "numerator": 1,
+                "denominator": 1,
+                "smt2": "1.0"
+              }
+            },
+            "seconds": 0.10899999999674037,
+            "process_seconds": 0.3279999999795109,
+            "hard_wall_seconds": 6,
+            "process_exit_code": 0,
+            "external_timeout": false,
+            "phase_events": [
+              {
+                "event": "phase",
+                "phase": "lifting",
+                "seconds": 0.0
+              },
+              {
+                "event": "phase",
+                "phase": "loading",
+                "seconds": 0.0
+              },
+              {
+                "event": "phase",
+                "phase": "parsing",
+                "seconds": 0.09299999999348074
+              },
+              {
+                "event": "phase",
+                "phase": "validation",
+                "seconds": 0.10899999999674037
+              },
+              {
+                "event": "phase",
+                "phase": "solving",
+                "seconds": 0.10899999999674037
+              },
+              {
+                "event": "phase",
+                "phase": "checking_exact_model",
+                "seconds": 0.10899999999674037
+              },
+              {
+                "event": "phase",
+                "phase": "serializing_model",
+                "seconds": 0.10899999999674037
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "optical_solver_calls": 0,
+  "source_hashes": {
+    "risley_lattice\\recoverability_backend.py": "c02acec85a5e4957cd0612e4d71d486c08df269f2d8037aadddee8619fb27fd7",
+    "risley_lattice\\exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+    "risley_lattice\\smt_polynomial_syntax.py": "f0d6e858cb95ec984b41f1d16c832f45debe148297e2fa2b244f7022b24b47fe",
+    "risley_lattice\\recoverability_circuit.py": "a922d9fb824cbd3589892351485ff0fa69bd866aa2cd7164abdfe410c9c4bd6b",
+    "experiments\\recoverability_2026_11_02\\check_circuit.py": "d426eecca7175a083cd2e90aa7e81c7373a19aa9671f4a54a9577c5305f748b5"
+  },
+  "runtime": {
+    "z3_version": "Z3 5.1.0.0",
+    "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+    "z3_library_sha256": {
+      ".codex-deps\\z3_exact\\z3\\lib\\libz3.dll": "f4ea9e799e13b64dc748415c5f7ec34fa0d885cb32e243ec991c973329bca1fb"
+    },
+    "python_version": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+    "python_executable": "C:\\Users\\josep\\AppData\\Local\\Programs\\Python\\Python311\\python.exe"
+  },
+  "seconds": 2.9369999999762513
+}

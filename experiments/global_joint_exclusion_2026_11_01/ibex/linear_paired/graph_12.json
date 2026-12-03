@@ -1,0 +1,6521 @@
+{
+  "record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "candidate_sha256": "7f6615f77cc420dafb73eddd0b5d809df3a16969210e4d4f55600e46ea202497",
+  "graph_sha256": "08f9424e3fca30dd3ba7ff4738e105d442ef55b3ea242c2a4a5f8ba1ea592216",
+  "source_hashes": {
+    "experiments\\global_exclusion_continue_2026_11_01\\dreal\\native_smt.py": "a15bda3919d094d7fd2946f4f10fae371a686f7fb5053514304112165ec26cda",
+    "risley_lattice\\exact_native_accuracy.py": "2ae1759e065f9a25e4ff87a70b0d5a9949540228029c9d703f694d438164d190",
+    "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+    "risley_lattice\\fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+    "risley_lattice\\optical_margin_sharpening_2026_09_27.py": "d9d10709644ec87b8a4df9035f4b05f4d51de6ef7c32a08d2c5b121afde4f6c4",
+    "risley_lattice\\output_transmission_refinement_2026_09_27.py": "b3c5aaa217414fd8691f7b33a0e8061aa19968cbe1c173af1417e5ff29fc8886",
+    "risley_lattice\\output_transmission_margins_2026_09_27.py": "58bd0cbdd3db9d3155b2ec5681378a4ed36ccde3ec12b75301e28c50fd41337c"
+  },
+  "exporter_sha256": "34ec136e2dcbd8f3d74fc8f31924ecd45c1b6c91b0ebabbf828f0e1c49dda644",
+  "indices": [
+    0,
+    1,
+    2,
+    10,
+    20,
+    35,
+    50,
+    75,
+    100,
+    125,
+    150,
+    199
+  ],
+  "native_unknowns": 18,
+  "nodes": 10794,
+  "constants": 214,
+  "all_original_physical_parameters_free": true,
+  "truth_read": false,
+  "exact_native_tolerance": "1/1000",
+  "pi_and_degree": "Outward interval constants; no additional decision variables; dependency is relaxed soundly",
+  "strict_physical_scope": "Closed necessary outer conditions only; survivors are not physical witnesses",
+  "global_recovery_proved": false,
+  "joint_cuts": true,
+  "joint_proof": {
+    "certificate_sha256": "21bb375cbc74be80a009aa2aafe139b034e0bbd727af87a0cbeca55883fbd8fe",
+    "source_hashes": {
+      "experiments/global_joint_exclusion_2026_11_01/algebra/joint_axis_bounds.py": "a59fb1d1ec42a276cfc1ef0b34695440dbc8df220c50d434cb6a38f238fda408",
+      "experiments/global_joint_exclusion_2026_11_01/algebra/check_joint.py": "6e1418b903d4dcbee8a7cd1c8a064ce07f6d305ecdb381fbe8fd6ed016d31d72",
+      "risley_lattice/exterior_relaxation.py": "bb1684a403d54f025643b5c87a9845f6b90a11eac113bc63ae1270c6da8394cc",
+      "risley_lattice/exact_native_accuracy.py": "2ae1759e065f9a25e4ff87a70b0d5a9949540228029c9d703f694d438164d190",
+      "risley_lattice/exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+      "paper/OPTICAL_MARGIN_SHARPENING_2026_09_27.md": "493e4de40a1dbbf0bbc363183020ecc547ced9f7a669f54f85ab7645aff6e1ff"
+    },
+    "exact_replay_passed": true,
+    "first_upper": "418713/500000",
+    "second_lower": "76699/12500000",
+    "bindings": [
+      {
+        "sample": 0,
+        "first_outgoing": [
+          "e74",
+          "e179"
+        ],
+        "second_normalized_roots": [
+          "e105",
+          "e210"
+        ],
+        "first_sum": "e2646",
+        "second_sum": "e2647"
+      },
+      {
+        "sample": 1,
+        "first_outgoing": [
+          "e299",
+          "e398"
+        ],
+        "second_normalized_roots": [
+          "e327",
+          "e426"
+        ],
+        "first_sum": "e2650",
+        "second_sum": "e2651"
+      },
+      {
+        "sample": 2,
+        "first_outgoing": [
+          "e515",
+          "e614"
+        ],
+        "second_normalized_roots": [
+          "e543",
+          "e642"
+        ],
+        "first_sum": "e2654",
+        "second_sum": "e2655"
+      },
+      {
+        "sample": 10,
+        "first_outgoing": [
+          "e731",
+          "e830"
+        ],
+        "second_normalized_roots": [
+          "e759",
+          "e858"
+        ],
+        "first_sum": "e2658",
+        "second_sum": "e2659"
+      },
+      {
+        "sample": 20,
+        "first_outgoing": [
+          "e947",
+          "e1046"
+        ],
+        "second_normalized_roots": [
+          "e975",
+          "e1074"
+        ],
+        "first_sum": "e2662",
+        "second_sum": "e2663"
+      },
+      {
+        "sample": 35,
+        "first_outgoing": [
+          "e1163",
+          "e1262"
+        ],
+        "second_normalized_roots": [
+          "e1191",
+          "e1290"
+        ],
+        "first_sum": "e2666",
+        "second_sum": "e2667"
+      },
+      {
+        "sample": 50,
+        "first_outgoing": [
+          "e1379",
+          "e1478"
+        ],
+        "second_normalized_roots": [
+          "e1407",
+          "e1506"
+        ],
+        "first_sum": "e2670",
+        "second_sum": "e2671"
+      },
+      {
+        "sample": 75,
+        "first_outgoing": [
+          "e1595",
+          "e1694"
+        ],
+        "second_normalized_roots": [
+          "e1623",
+          "e1722"
+        ],
+        "first_sum": "e2674",
+        "second_sum": "e2675"
+      },
+      {
+        "sample": 100,
+        "first_outgoing": [
+          "e1811",
+          "e1910"
+        ],
+        "second_normalized_roots": [
+          "e1839",
+          "e1938"
+        ],
+        "first_sum": "e2678",
+        "second_sum": "e2679"
+      },
+      {
+        "sample": 125,
+        "first_outgoing": [
+          "e2027",
+          "e2126"
+        ],
+        "second_normalized_roots": [
+          "e2055",
+          "e2154"
+        ],
+        "first_sum": "e2682",
+        "second_sum": "e2683"
+      },
+      {
+        "sample": 150,
+        "first_outgoing": [
+          "e2243",
+          "e2342"
+        ],
+        "second_normalized_roots": [
+          "e2271",
+          "e2370"
+        ],
+        "first_sum": "e2686",
+        "second_sum": "e2687"
+      },
+      {
+        "sample": 199,
+        "first_outgoing": [
+          "e2459",
+          "e2558"
+        ],
+        "second_normalized_roots": [
+          "e2487",
+          "e2586"
+        ],
+        "first_sum": "e2690",
+        "second_sum": "e2691"
+      }
+    ]
+  },
+  "critical_second": true,
+  "critical_second_proof": {
+    "certificate_sha256": "8fb5a7d2b2adee5413b4aa15645002812c086362572a8b5ebb6dc0d674dba799",
+    "source_hashes": {
+      "experiments\\global_joint_exclusion_2026_11_01\\spectral\\critical_second_margin.py": "b055bb48ed9ce0e484f7c9d034122eccfeb6ee1050ced60d5ee74786163cba28",
+      "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3",
+      "risley_lattice\\optical_margin_sharpening_2026_09_27.py": "d9d10709644ec87b8a4df9035f4b05f4d51de6ef7c32a08d2c5b121afde4f6c4",
+      "risley_lattice\\fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+      "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+      "paper\\OPTICAL_MARGIN_SHARPENING_2026_09_27.md": "493e4de40a1dbbf0bbc363183020ecc547ced9f7a669f54f85ab7645aff6e1ff",
+      "experiments\\global_joint_exclusion_2026_11_01\\spectral\\fourier_cell.py": "39ffe7cf3a0f68304d8b8f7c2d6e7f75a49449d3cad3f7b83de945a42425ce60"
+    },
+    "exact_record_replay_passed": true,
+    "unit_exit_lower": "1/6",
+    "vertical_lower": "1/6",
+    "horizontal_abs_upper": "493007/500000",
+    "direction_derivation": "outx=(E/Dn)*incoming+(1-E/Dn)*c*q; Dn>E>=0, incoming_abs<=43/50, q^2=1-E^2, outz>0",
+    "third_exit_root_changed": false,
+    "qualified_port_bindings": [
+      {
+        "sample": 0,
+        "axis": 0,
+        "second_exit": "e105",
+        "second_outgoing_x": "e109",
+        "second_outgoing_z": "e113"
+      },
+      {
+        "sample": 1,
+        "axis": 0,
+        "second_exit": "e327",
+        "second_outgoing_x": "e331",
+        "second_outgoing_z": "e335"
+      },
+      {
+        "sample": 2,
+        "axis": 0,
+        "second_exit": "e543",
+        "second_outgoing_x": "e547",
+        "second_outgoing_z": "e551"
+      },
+      {
+        "sample": 10,
+        "axis": 0,
+        "second_exit": "e759",
+        "second_outgoing_x": "e763",
+        "second_outgoing_z": "e767"
+      },
+      {
+        "sample": 20,
+        "axis": 0,
+        "second_exit": "e975",
+        "second_outgoing_x": "e979",
+        "second_outgoing_z": "e983"
+      },
+      {
+        "sample": 35,
+        "axis": 0,
+        "second_exit": "e1191",
+        "second_outgoing_x": "e1195",
+        "second_outgoing_z": "e1199"
+      },
+      {
+        "sample": 50,
+        "axis": 0,
+        "second_exit": "e1407",
+        "second_outgoing_x": "e1411",
+        "second_outgoing_z": "e1415"
+      },
+      {
+        "sample": 75,
+        "axis": 0,
+        "second_exit": "e1623",
+        "second_outgoing_x": "e1627",
+        "second_outgoing_z": "e1631"
+      },
+      {
+        "sample": 100,
+        "axis": 0,
+        "second_exit": "e1839",
+        "second_outgoing_x": "e1843",
+        "second_outgoing_z": "e1847"
+      },
+      {
+        "sample": 125,
+        "axis": 0,
+        "second_exit": "e2055",
+        "second_outgoing_x": "e2059",
+        "second_outgoing_z": "e2063"
+      },
+      {
+        "sample": 150,
+        "axis": 0,
+        "second_exit": "e2271",
+        "second_outgoing_x": "e2275",
+        "second_outgoing_z": "e2279"
+      },
+      {
+        "sample": 199,
+        "axis": 0,
+        "second_exit": "e2487",
+        "second_outgoing_x": "e2491",
+        "second_outgoing_z": "e2495"
+      },
+      {
+        "sample": 10,
+        "axis": 1,
+        "second_exit": "e858",
+        "second_outgoing_x": "e862",
+        "second_outgoing_z": "e866"
+      },
+      {
+        "sample": 20,
+        "axis": 1,
+        "second_exit": "e1074",
+        "second_outgoing_x": "e1078",
+        "second_outgoing_z": "e1082"
+      },
+      {
+        "sample": 125,
+        "axis": 1,
+        "second_exit": "e2154",
+        "second_outgoing_x": "e2158",
+        "second_outgoing_z": "e2162"
+      }
+    ]
+  },
+  "rotor_amplitude": true,
+  "rotor_amplitude_proof": {
+    "certificate_sha256": "250a8326a462140fd8cba75d50dd800278fbeea1389fa2b2239d4d14574574fb",
+    "source_hashes": {
+      "experiments\\global_joint_exclusion_2026_11_01\\algebra\\rotor_amplitude_cuts.py": "943482c839ed0b025cf1ccf4651b2f3ab4b63d7ac8612badd37cfc11d2d2c0b8",
+      "experiments\\global_joint_exclusion_2026_11_01\\algebra\\amplitude_tradeoff.py": "b31e9f0d77a25518f18cb2b8152c738cc44319ec6b825ba39bd377d2da818006",
+      "experiments\\global_joint_exclusion_2026_11_01\\algebra\\native_signed_cone.py": "36dea253464a7a2bb4092f0fa2771c7f6bc52e86298a143c40c7f53f06d6e297",
+      "experiments\\global_joint_exclusion_2026_11_01\\algebra\\screen_step.py": "628b28ce3b4d0e22169dd8ae1074c9759e17a7d8c4ffeb45d55f90af22597d07",
+      "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3",
+      "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+      "risley_lattice\\fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+      "paper\\RAY_TRANSFER_ELIMINATION.md": "a72b821658350b3999bbb6dd6fbcc8ddc19649bea9b8ed65d00136e67c8daaca",
+      "paper\\OPTICAL_SHARED_CUT_2026_09_27.md": "6e7f14d81d24e0a45a7afc66ba5807d2e54ab6f1da0c6cb6669d5aef7eb606f1",
+      "paper\\UNIVERSAL_TRANSFER_GAIN_INDEPENDENT_AUDIT_2026_09_27.md": "01e4d05bd9550b7ba827db7c29054391d09c9b692af1bea55ec4cd866688c2f0",
+      "experiments\\composed_optical_modulus_algebra_2026_09_27.py": "845fa4c67d7ebcf7e570176b4c026025912e100aae0a871d1d60d5444411faa2"
+    },
+    "exact_record_replay_passed": true,
+    "all_record_samples_considered": true,
+    "qualified_port_count": 295,
+    "optical_sample_count": 12,
+    "no_additional_decision_variables": true,
+    "projected_sines": "sin(ax_i)*cos/sin(pi*N_i*k/10+ay_i*degree)",
+    "positive_part": "(s+abs(s))/2",
+    "ordered_signed_prefixes": false,
+    "physical_prism_order": null,
+    "closed_outer_relations": true,
+    "bindings": [
+      {
+        "sample": 0,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "599/4096",
+        "sum_node": "e2718"
+      },
+      {
+        "sample": 1,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "295/2048",
+        "sum_node": "e2734"
+      },
+      {
+        "sample": 2,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "563/4096",
+        "sum_node": "e2750"
+      },
+      {
+        "sample": 3,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "39/4096",
+        "sum_node": "e2775"
+      },
+      {
+        "sample": 3,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "249/2048",
+        "sum_node": "e2794"
+      },
+      {
+        "sample": 4,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "65/2048",
+        "sum_node": "e2819"
+      },
+      {
+        "sample": 4,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "99/1024",
+        "sum_node": "e2838"
+      },
+      {
+        "sample": 5,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "189/4096",
+        "sum_node": "e2863"
+      },
+      {
+        "sample": 5,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "143/2048",
+        "sum_node": "e2882"
+      },
+      {
+        "sample": 6,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "51/1024",
+        "sum_node": "e2907"
+      },
+      {
+        "sample": 6,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "101/2048",
+        "sum_node": "e2926"
+      },
+      {
+        "sample": 7,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "185/4096",
+        "sum_node": "e2951"
+      },
+      {
+        "sample": 7,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "169/4096",
+        "sum_node": "e2970"
+      },
+      {
+        "sample": 8,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "79/2048",
+        "sum_node": "e2995"
+      },
+      {
+        "sample": 8,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "197/4096",
+        "sum_node": "e3014"
+      },
+      {
+        "sample": 9,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "37/1024",
+        "sum_node": "e3039"
+      },
+      {
+        "sample": 9,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "275/4096",
+        "sum_node": "e3058"
+      },
+      {
+        "sample": 10,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "21/512",
+        "sum_node": "e3074"
+      },
+      {
+        "sample": 10,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "187/2048",
+        "sum_node": "e3090"
+      },
+      {
+        "sample": 11,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "53/1024",
+        "sum_node": "e3115"
+      },
+      {
+        "sample": 11,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "229/2048",
+        "sum_node": "e3134"
+      },
+      {
+        "sample": 12,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "127/2048",
+        "sum_node": "e3159"
+      },
+      {
+        "sample": 12,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "31/256",
+        "sum_node": "e3178"
+      },
+      {
+        "sample": 13,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "261/4096",
+        "sum_node": "e3203"
+      },
+      {
+        "sample": 13,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "241/2048",
+        "sum_node": "e3222"
+      },
+      {
+        "sample": 14,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "213/4096",
+        "sum_node": "e3247"
+      },
+      {
+        "sample": 14,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "437/4096",
+        "sum_node": "e3266"
+      },
+      {
+        "sample": 15,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "111/4096",
+        "sum_node": "e3291"
+      },
+      {
+        "sample": 15,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "391/4096",
+        "sum_node": "e3310"
+      },
+      {
+        "sample": 16,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "367/4096",
+        "sum_node": "e3335"
+      },
+      {
+        "sample": 17,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "187/2048",
+        "sum_node": "e3360"
+      },
+      {
+        "sample": 18,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "401/4096",
+        "sum_node": "e3385"
+      },
+      {
+        "sample": 19,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "211/2048",
+        "sum_node": "e3410"
+      },
+      {
+        "sample": 20,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "409/4096",
+        "sum_node": "e3426"
+      },
+      {
+        "sample": 21,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "43/512",
+        "sum_node": "e3451"
+      },
+      {
+        "sample": 22,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "59/1024",
+        "sum_node": "e3476"
+      },
+      {
+        "sample": 23,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "119/4096",
+        "sum_node": "e3501"
+      },
+      {
+        "sample": 24,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "27/4096",
+        "sum_node": "e3526"
+      },
+      {
+        "sample": 26,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "11/4096",
+        "sum_node": "e3551"
+      },
+      {
+        "sample": 27,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "83/4096",
+        "sum_node": "e3576"
+      },
+      {
+        "sample": 28,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "11/256",
+        "sum_node": "e3601"
+      },
+      {
+        "sample": 29,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "1/16",
+        "sum_node": "e3626"
+      },
+      {
+        "sample": 30,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "75/1024",
+        "sum_node": "e3651"
+      },
+      {
+        "sample": 31,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "309/4096",
+        "sum_node": "e3676"
+      },
+      {
+        "sample": 32,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "307/4096",
+        "sum_node": "e3701"
+      },
+      {
+        "sample": 33,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "321/4096",
+        "sum_node": "e3726"
+      },
+      {
+        "sample": 34,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "369/4096",
+        "sum_node": "e3751"
+      },
+      {
+        "sample": 35,
+        "axis": 0,
+        "sign": -1,
+        "threshold": "5/2048",
+        "sum_node": "e3771"
+      },
+      {
+        "sample": 35,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "453/4096",
+        "sum_node": "e3787"
+      },
+      {
+        "sample": 36,
+        "axis": 0,
+        "sign": -1,
+        "threshold": "3/128",
+        "sum_node": "e3815"
+      },
+      {
+        "sample": 36,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "555/4096",
+        "sum_node": "e3834"
+      },
+      {
+        "sample": 37,
+        "axis": 0,
+        "sign": -1,
+        "threshold": "69/2048",
+        "sum_node": "e3862"
+      },
+      {
+        "sample": 37,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "321/2048",
+        "sum_node": "e3881"
+      },
+      {
+        "sample": 38,
+        "axis": 0,
+        "sign": -1,
+        "threshold": "141/4096",
+        "sum_node": "e3909"
+      },
+      {
+        "sample": 38,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "677/4096",
+        "sum_node": "e3928"
+      },
+      {
+        "sample": 39,
+        "axis": 0,
+        "sign": -1,
+        "threshold": "129/4096",
+        "sum_node": "e3956"
+      },
+      {
+        "sample": 39,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "643/4096",
+        "sum_node": "e3975"
+      },
+      {
+        "sample": 40,
+        "axis": 0,
+        "sign": -1,
+        "threshold": "129/4096",
+        "sum_node": "e4003"
+      },
+      {
+        "sample": 40,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "555/4096",
+        "sum_node": "e4022"
+      },
+      {
+        "sample": 41,
+        "axis": 0,
+        "sign": -1,
+        "threshold": "79/2048",
+        "sum_node": "e4050"
+      },
+      {
+        "sample": 41,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "451/4096",
+        "sum_node": "e4069"
+      },
+      {
+        "sample": 42,
+        "axis": 0,
+        "sign": -1,
+        "threshold": "53/1024",
+        "sum_node": "e4097"
+      },
+      {
+        "sample": 42,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "369/4096",
+        "sum_node": "e4116"
+      },
+      {
+        "sample": 43,
+        "axis": 0,
+        "sign": -1,
+        "threshold": "67/1024",
+        "sum_node": "e4144"
+      },
+      {
+        "sample": 43,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "333/4096",
+        "sum_node": "e4163"
+      },
+      {
+        "sample": 44,
+        "axis": 0,
+        "sign": -1,
+        "threshold": "295/4096",
+        "sum_node": "e4191"
+      },
+      {
+        "sample": 44,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "175/2048",
+        "sum_node": "e4210"
+      },
+      {
+        "sample": 45,
+        "axis": 0,
+        "sign": -1,
+        "threshold": "67/1024",
+        "sum_node": "e4238"
+      },
+      {
+        "sample": 45,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "407/4096",
+        "sum_node": "e4257"
+      },
+      {
+        "sample": 46,
+        "axis": 0,
+        "sign": -1,
+        "threshold": "185/4096",
+        "sum_node": "e4285"
+      },
+      {
+        "sample": 46,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "477/4096",
+        "sum_node": "e4304"
+      },
+      {
+        "sample": 47,
+        "axis": 0,
+        "sign": -1,
+        "threshold": "67/4096",
+        "sum_node": "e4332"
+      },
+      {
+        "sample": 47,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "33/256",
+        "sum_node": "e4351"
+      },
+      {
+        "sample": 48,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "545/4096",
+        "sum_node": "e4376"
+      },
+      {
+        "sample": 49,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "67/512",
+        "sum_node": "e4401"
+      },
+      {
+        "sample": 50,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "133/1024",
+        "sum_node": "e4417"
+      },
+      {
+        "sample": 51,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "35/256",
+        "sum_node": "e4442"
+      },
+      {
+        "sample": 52,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "5/32",
+        "sum_node": "e4467"
+      },
+      {
+        "sample": 53,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "385/2048",
+        "sum_node": "e4492"
+      },
+      {
+        "sample": 54,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "29/128",
+        "sum_node": "e4517"
+      },
+      {
+        "sample": 55,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "1075/4096",
+        "sum_node": "e4542"
+      },
+      {
+        "sample": 56,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "581/2048",
+        "sum_node": "e4567"
+      },
+      {
+        "sample": 57,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "1159/4096",
+        "sum_node": "e4592"
+      },
+      {
+        "sample": 58,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "541/2048",
+        "sum_node": "e4617"
+      },
+      {
+        "sample": 59,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "245/1024",
+        "sum_node": "e4642"
+      },
+      {
+        "sample": 60,
+        "axis": 0,
+        "sign": -1,
+        "threshold": "33/4096",
+        "sum_node": "e4670"
+      },
+      {
+        "sample": 60,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "447/2048",
+        "sum_node": "e4689"
+      },
+      {
+        "sample": 61,
+        "axis": 0,
+        "sign": -1,
+        "threshold": "101/4096",
+        "sum_node": "e4717"
+      },
+      {
+        "sample": 61,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "851/4096",
+        "sum_node": "e4736"
+      },
+      {
+        "sample": 62,
+        "axis": 0,
+        "sign": -1,
+        "threshold": "17/512",
+        "sum_node": "e4764"
+      },
+      {
+        "sample": 62,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "213/1024",
+        "sum_node": "e4783"
+      },
+      {
+        "sample": 63,
+        "axis": 0,
+        "sign": -1,
+        "threshold": "113/4096",
+        "sum_node": "e4811"
+      },
+      {
+        "sample": 63,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "439/2048",
+        "sum_node": "e4830"
+      },
+      {
+        "sample": 64,
+        "axis": 0,
+        "sign": -1,
+        "threshold": "29/4096",
+        "sum_node": "e4858"
+      },
+      {
+        "sample": 64,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "449/2048",
+        "sum_node": "e4877"
+      },
+      {
+        "sample": 65,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "55/256",
+        "sum_node": "e4902"
+      },
+      {
+        "sample": 66,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "409/2048",
+        "sum_node": "e4927"
+      },
+      {
+        "sample": 67,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "735/4096",
+        "sum_node": "e4952"
+      },
+      {
+        "sample": 68,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "167/1024",
+        "sum_node": "e4977"
+      },
+      {
+        "sample": 69,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "0",
+        "sum_node": "e5002"
+      },
+      {
+        "sample": 69,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "325/2048",
+        "sum_node": "e5021"
+      },
+      {
+        "sample": 70,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "695/4096",
+        "sum_node": "e5046"
+      },
+      {
+        "sample": 71,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "399/2048",
+        "sum_node": "e5071"
+      },
+      {
+        "sample": 72,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "25/4096",
+        "sum_node": "e5096"
+      },
+      {
+        "sample": 72,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "467/2048",
+        "sum_node": "e5115"
+      },
+      {
+        "sample": 73,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "5/256",
+        "sum_node": "e5140"
+      },
+      {
+        "sample": 73,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "265/1024",
+        "sum_node": "e5159"
+      },
+      {
+        "sample": 74,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "143/4096",
+        "sum_node": "e5184"
+      },
+      {
+        "sample": 74,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "1129/4096",
+        "sum_node": "e5203"
+      },
+      {
+        "sample": 75,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "185/4096",
+        "sum_node": "e5219"
+      },
+      {
+        "sample": 75,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "1121/4096",
+        "sum_node": "e5235"
+      },
+      {
+        "sample": 76,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "181/4096",
+        "sum_node": "e5260"
+      },
+      {
+        "sample": 76,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "527/2048",
+        "sum_node": "e5279"
+      },
+      {
+        "sample": 77,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "123/4096",
+        "sum_node": "e5304"
+      },
+      {
+        "sample": 77,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "969/4096",
+        "sum_node": "e5323"
+      },
+      {
+        "sample": 78,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "29/4096",
+        "sum_node": "e5348"
+      },
+      {
+        "sample": 78,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "451/2048",
+        "sum_node": "e5367"
+      },
+      {
+        "sample": 79,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "217/1024",
+        "sum_node": "e5392"
+      },
+      {
+        "sample": 80,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "27/128",
+        "sum_node": "e5417"
+      },
+      {
+        "sample": 81,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "27/128",
+        "sum_node": "e5442"
+      },
+      {
+        "sample": 82,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "419/2048",
+        "sum_node": "e5467"
+      },
+      {
+        "sample": 83,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "761/4096",
+        "sum_node": "e5492"
+      },
+      {
+        "sample": 84,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "13/1024",
+        "sum_node": "e5517"
+      },
+      {
+        "sample": 84,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "319/2048",
+        "sum_node": "e5536"
+      },
+      {
+        "sample": 85,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "111/4096",
+        "sum_node": "e5561"
+      },
+      {
+        "sample": 85,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "499/4096",
+        "sum_node": "e5580"
+      },
+      {
+        "sample": 86,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "133/4096",
+        "sum_node": "e5605"
+      },
+      {
+        "sample": 86,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "191/2048",
+        "sum_node": "e5624"
+      },
+      {
+        "sample": 87,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "127/4096",
+        "sum_node": "e5649"
+      },
+      {
+        "sample": 87,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "79/1024",
+        "sum_node": "e5668"
+      },
+      {
+        "sample": 88,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "59/2048",
+        "sum_node": "e5693"
+      },
+      {
+        "sample": 88,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "39/512",
+        "sum_node": "e5712"
+      },
+      {
+        "sample": 89,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "131/4096",
+        "sum_node": "e5737"
+      },
+      {
+        "sample": 89,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "181/2048",
+        "sum_node": "e5756"
+      },
+      {
+        "sample": 90,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "181/4096",
+        "sum_node": "e5781"
+      },
+      {
+        "sample": 90,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "441/4096",
+        "sum_node": "e5800"
+      },
+      {
+        "sample": 91,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "65/1024",
+        "sum_node": "e5825"
+      },
+      {
+        "sample": 91,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "513/4096",
+        "sum_node": "e5844"
+      },
+      {
+        "sample": 92,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "343/4096",
+        "sum_node": "e5869"
+      },
+      {
+        "sample": 92,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "137/1024",
+        "sum_node": "e5888"
+      },
+      {
+        "sample": 93,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "393/4096",
+        "sum_node": "e5913"
+      },
+      {
+        "sample": 93,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "537/4096",
+        "sum_node": "e5932"
+      },
+      {
+        "sample": 94,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "383/4096",
+        "sum_node": "e5957"
+      },
+      {
+        "sample": 94,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "499/4096",
+        "sum_node": "e5976"
+      },
+      {
+        "sample": 95,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "153/2048",
+        "sum_node": "e6001"
+      },
+      {
+        "sample": 95,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "465/4096",
+        "sum_node": "e6020"
+      },
+      {
+        "sample": 96,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "187/4096",
+        "sum_node": "e6045"
+      },
+      {
+        "sample": 96,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "57/512",
+        "sum_node": "e6064"
+      },
+      {
+        "sample": 97,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "61/4096",
+        "sum_node": "e6089"
+      },
+      {
+        "sample": 97,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "15/128",
+        "sum_node": "e6108"
+      },
+      {
+        "sample": 98,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "263/2048",
+        "sum_node": "e6133"
+      },
+      {
+        "sample": 99,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "283/2048",
+        "sum_node": "e6158"
+      },
+      {
+        "sample": 100,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "565/4096",
+        "sum_node": "e6174"
+      },
+      {
+        "sample": 101,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "503/4096",
+        "sum_node": "e6199"
+      },
+      {
+        "sample": 102,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "387/4096",
+        "sum_node": "e6224"
+      },
+      {
+        "sample": 103,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "63/1024",
+        "sum_node": "e6249"
+      },
+      {
+        "sample": 104,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "133/4096",
+        "sum_node": "e6274"
+      },
+      {
+        "sample": 105,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "59/4096",
+        "sum_node": "e6299"
+      },
+      {
+        "sample": 106,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "43/4096",
+        "sum_node": "e6324"
+      },
+      {
+        "sample": 107,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "75/4096",
+        "sum_node": "e6349"
+      },
+      {
+        "sample": 108,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "131/4096",
+        "sum_node": "e6374"
+      },
+      {
+        "sample": 109,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "179/4096",
+        "sum_node": "e6399"
+      },
+      {
+        "sample": 110,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "49/1024",
+        "sum_node": "e6424"
+      },
+      {
+        "sample": 111,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "3/256",
+        "sum_node": "e6449"
+      },
+      {
+        "sample": 111,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "23/512",
+        "sum_node": "e6468"
+      },
+      {
+        "sample": 112,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "55/4096",
+        "sum_node": "e6493"
+      },
+      {
+        "sample": 112,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "165/4096",
+        "sum_node": "e6512"
+      },
+      {
+        "sample": 113,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "1/2048",
+        "sum_node": "e6537"
+      },
+      {
+        "sample": 113,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "167/4096",
+        "sum_node": "e6556"
+      },
+      {
+        "sample": 114,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "105/2048",
+        "sum_node": "e6581"
+      },
+      {
+        "sample": 115,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "297/4096",
+        "sum_node": "e6606"
+      },
+      {
+        "sample": 116,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "205/2048",
+        "sum_node": "e6631"
+      },
+      {
+        "sample": 117,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "517/4096",
+        "sum_node": "e6656"
+      },
+      {
+        "sample": 118,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "579/4096",
+        "sum_node": "e6681"
+      },
+      {
+        "sample": 119,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "571/4096",
+        "sum_node": "e6706"
+      },
+      {
+        "sample": 120,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "251/2048",
+        "sum_node": "e6731"
+      },
+      {
+        "sample": 121,
+        "axis": 0,
+        "sign": -1,
+        "threshold": "1/128",
+        "sum_node": "e6759"
+      },
+      {
+        "sample": 121,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "405/4096",
+        "sum_node": "e6778"
+      },
+      {
+        "sample": 122,
+        "axis": 0,
+        "sign": -1,
+        "threshold": "59/2048",
+        "sum_node": "e6806"
+      },
+      {
+        "sample": 122,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "5/64",
+        "sum_node": "e6825"
+      },
+      {
+        "sample": 123,
+        "axis": 0,
+        "sign": -1,
+        "threshold": "211/4096",
+        "sum_node": "e6853"
+      },
+      {
+        "sample": 123,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "273/4096",
+        "sum_node": "e6872"
+      },
+      {
+        "sample": 124,
+        "axis": 0,
+        "sign": -1,
+        "threshold": "139/2048",
+        "sum_node": "e6900"
+      },
+      {
+        "sample": 124,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "17/256",
+        "sum_node": "e6919"
+      },
+      {
+        "sample": 125,
+        "axis": 0,
+        "sign": -1,
+        "threshold": "145/2048",
+        "sum_node": "e6938"
+      },
+      {
+        "sample": 125,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "307/4096",
+        "sum_node": "e6954"
+      },
+      {
+        "sample": 126,
+        "axis": 0,
+        "sign": -1,
+        "threshold": "239/4096",
+        "sum_node": "e6982"
+      },
+      {
+        "sample": 126,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "351/4096",
+        "sum_node": "e7001"
+      },
+      {
+        "sample": 127,
+        "axis": 0,
+        "sign": -1,
+        "threshold": "71/2048",
+        "sum_node": "e7029"
+      },
+      {
+        "sample": 127,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "47/512",
+        "sum_node": "e7048"
+      },
+      {
+        "sample": 128,
+        "axis": 0,
+        "sign": -1,
+        "threshold": "33/4096",
+        "sum_node": "e7076"
+      },
+      {
+        "sample": 128,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "23/256",
+        "sum_node": "e7095"
+      },
+      {
+        "sample": 129,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "335/4096",
+        "sum_node": "e7120"
+      },
+      {
+        "sample": 130,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "307/4096",
+        "sum_node": "e7145"
+      },
+      {
+        "sample": 131,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "315/4096",
+        "sum_node": "e7170"
+      },
+      {
+        "sample": 132,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "377/4096",
+        "sum_node": "e7195"
+      },
+      {
+        "sample": 133,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "493/4096",
+        "sum_node": "e7220"
+      },
+      {
+        "sample": 134,
+        "axis": 0,
+        "sign": -1,
+        "threshold": "1/512",
+        "sum_node": "e7248"
+      },
+      {
+        "sample": 134,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "161/1024",
+        "sum_node": "e7267"
+      },
+      {
+        "sample": 135,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "797/4096",
+        "sum_node": "e7292"
+      },
+      {
+        "sample": 136,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "227/1024",
+        "sum_node": "e7317"
+      },
+      {
+        "sample": 137,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "949/4096",
+        "sum_node": "e7342"
+      },
+      {
+        "sample": 138,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "463/2048",
+        "sum_node": "e7367"
+      },
+      {
+        "sample": 139,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "871/4096",
+        "sum_node": "e7392"
+      },
+      {
+        "sample": 140,
+        "axis": 0,
+        "sign": -1,
+        "threshold": "5/256",
+        "sum_node": "e7420"
+      },
+      {
+        "sample": 140,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "823/4096",
+        "sum_node": "e7439"
+      },
+      {
+        "sample": 141,
+        "axis": 0,
+        "sign": -1,
+        "threshold": "89/2048",
+        "sum_node": "e7467"
+      },
+      {
+        "sample": 141,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "101/512",
+        "sum_node": "e7486"
+      },
+      {
+        "sample": 142,
+        "axis": 0,
+        "sign": -1,
+        "threshold": "249/4096",
+        "sum_node": "e7514"
+      },
+      {
+        "sample": 142,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "207/1024",
+        "sum_node": "e7533"
+      },
+      {
+        "sample": 143,
+        "axis": 0,
+        "sign": -1,
+        "threshold": "263/4096",
+        "sum_node": "e7561"
+      },
+      {
+        "sample": 143,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "433/2048",
+        "sum_node": "e7580"
+      },
+      {
+        "sample": 144,
+        "axis": 0,
+        "sign": -1,
+        "threshold": "213/4096",
+        "sum_node": "e7608"
+      },
+      {
+        "sample": 144,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "893/4096",
+        "sum_node": "e7627"
+      },
+      {
+        "sample": 145,
+        "axis": 0,
+        "sign": -1,
+        "threshold": "29/1024",
+        "sum_node": "e7655"
+      },
+      {
+        "sample": 145,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "439/2048",
+        "sum_node": "e7674"
+      },
+      {
+        "sample": 146,
+        "axis": 0,
+        "sign": -1,
+        "threshold": "7/4096",
+        "sum_node": "e7702"
+      },
+      {
+        "sample": 146,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "203/1024",
+        "sum_node": "e7721"
+      },
+      {
+        "sample": 147,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "717/4096",
+        "sum_node": "e7746"
+      },
+      {
+        "sample": 148,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "317/2048",
+        "sum_node": "e7771"
+      },
+      {
+        "sample": 149,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "597/4096",
+        "sum_node": "e7796"
+      },
+      {
+        "sample": 150,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "39/256",
+        "sum_node": "e7812"
+      },
+      {
+        "sample": 151,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "715/4096",
+        "sum_node": "e7837"
+      },
+      {
+        "sample": 152,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "847/4096",
+        "sum_node": "e7862"
+      },
+      {
+        "sample": 153,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "491/2048",
+        "sum_node": "e7887"
+      },
+      {
+        "sample": 154,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "11/4096",
+        "sum_node": "e7912"
+      },
+      {
+        "sample": 154,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "539/2048",
+        "sum_node": "e7931"
+      },
+      {
+        "sample": 155,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "81/4096",
+        "sum_node": "e7956"
+      },
+      {
+        "sample": 155,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "277/1024",
+        "sum_node": "e7975"
+      },
+      {
+        "sample": 156,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "103/4096",
+        "sum_node": "e8000"
+      },
+      {
+        "sample": 156,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "543/2048",
+        "sum_node": "e8019"
+      },
+      {
+        "sample": 157,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "67/4096",
+        "sum_node": "e8044"
+      },
+      {
+        "sample": 157,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "523/2048",
+        "sum_node": "e8063"
+      },
+      {
+        "sample": 158,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "511/2048",
+        "sum_node": "e8088"
+      },
+      {
+        "sample": 159,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "129/512",
+        "sum_node": "e8113"
+      },
+      {
+        "sample": 160,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "535/2048",
+        "sum_node": "e8138"
+      },
+      {
+        "sample": 161,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "277/1024",
+        "sum_node": "e8163"
+      },
+      {
+        "sample": 162,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "277/1024",
+        "sum_node": "e8188"
+      },
+      {
+        "sample": 163,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "1041/4096",
+        "sum_node": "e8213"
+      },
+      {
+        "sample": 164,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "909/4096",
+        "sum_node": "e8238"
+      },
+      {
+        "sample": 165,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "749/4096",
+        "sum_node": "e8263"
+      },
+      {
+        "sample": 166,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "303/2048",
+        "sum_node": "e8288"
+      },
+      {
+        "sample": 167,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "255/2048",
+        "sum_node": "e8313"
+      },
+      {
+        "sample": 168,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "119/1024",
+        "sum_node": "e8338"
+      },
+      {
+        "sample": 169,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "3/2048",
+        "sum_node": "e8363"
+      },
+      {
+        "sample": 169,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "125/1024",
+        "sum_node": "e8382"
+      },
+      {
+        "sample": 170,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "9/512",
+        "sum_node": "e8407"
+      },
+      {
+        "sample": 170,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "557/4096",
+        "sum_node": "e8426"
+      },
+      {
+        "sample": 171,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "11/256",
+        "sum_node": "e8451"
+      },
+      {
+        "sample": 171,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "153/1024",
+        "sum_node": "e8470"
+      },
+      {
+        "sample": 172,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "293/4096",
+        "sum_node": "e8495"
+      },
+      {
+        "sample": 172,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "159/1024",
+        "sum_node": "e8514"
+      },
+      {
+        "sample": 173,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "97/1024",
+        "sum_node": "e8539"
+      },
+      {
+        "sample": 173,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "619/4096",
+        "sum_node": "e8558"
+      },
+      {
+        "sample": 174,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "425/4096",
+        "sum_node": "e8583"
+      },
+      {
+        "sample": 174,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "579/4096",
+        "sum_node": "e8602"
+      },
+      {
+        "sample": 175,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "393/4096",
+        "sum_node": "e8627"
+      },
+      {
+        "sample": 175,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "137/1024",
+        "sum_node": "e8646"
+      },
+      {
+        "sample": 176,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "307/4096",
+        "sum_node": "e8671"
+      },
+      {
+        "sample": 176,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "137/1024",
+        "sum_node": "e8690"
+      },
+      {
+        "sample": 177,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "51/1024",
+        "sum_node": "e8715"
+      },
+      {
+        "sample": 177,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "589/4096",
+        "sum_node": "e8734"
+      },
+      {
+        "sample": 178,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "117/4096",
+        "sum_node": "e8759"
+      },
+      {
+        "sample": 178,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "659/4096",
+        "sum_node": "e8778"
+      },
+      {
+        "sample": 179,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "17/1024",
+        "sum_node": "e8803"
+      },
+      {
+        "sample": 179,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "727/4096",
+        "sum_node": "e8822"
+      },
+      {
+        "sample": 180,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "29/2048",
+        "sum_node": "e8847"
+      },
+      {
+        "sample": 180,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "377/2048",
+        "sum_node": "e8866"
+      },
+      {
+        "sample": 181,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "67/4096",
+        "sum_node": "e8891"
+      },
+      {
+        "sample": 181,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "89/512",
+        "sum_node": "e8910"
+      },
+      {
+        "sample": 182,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "17/1024",
+        "sum_node": "e8935"
+      },
+      {
+        "sample": 182,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "151/1024",
+        "sum_node": "e8954"
+      },
+      {
+        "sample": 183,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "41/4096",
+        "sum_node": "e8979"
+      },
+      {
+        "sample": 183,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "29/256",
+        "sum_node": "e8998"
+      },
+      {
+        "sample": 184,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "331/4096",
+        "sum_node": "e9023"
+      },
+      {
+        "sample": 185,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "235/4096",
+        "sum_node": "e9048"
+      },
+      {
+        "sample": 186,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "95/2048",
+        "sum_node": "e9073"
+      },
+      {
+        "sample": 187,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "95/2048",
+        "sum_node": "e9098"
+      },
+      {
+        "sample": 188,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "53/1024",
+        "sum_node": "e9123"
+      },
+      {
+        "sample": 189,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "113/2048",
+        "sum_node": "e9148"
+      },
+      {
+        "sample": 190,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "13/1024",
+        "sum_node": "e9173"
+      },
+      {
+        "sample": 190,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "211/4096",
+        "sum_node": "e9192"
+      },
+      {
+        "sample": 191,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "133/4096",
+        "sum_node": "e9217"
+      },
+      {
+        "sample": 191,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "21/512",
+        "sum_node": "e9236"
+      },
+      {
+        "sample": 192,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "83/2048",
+        "sum_node": "e9261"
+      },
+      {
+        "sample": 192,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "15/512",
+        "sum_node": "e9280"
+      },
+      {
+        "sample": 193,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "141/4096",
+        "sum_node": "e9305"
+      },
+      {
+        "sample": 193,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "49/2048",
+        "sum_node": "e9324"
+      },
+      {
+        "sample": 194,
+        "axis": 0,
+        "sign": 1,
+        "threshold": "19/1024",
+        "sum_node": "e9349"
+      },
+      {
+        "sample": 194,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "121/4096",
+        "sum_node": "e9368"
+      },
+      {
+        "sample": 195,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "49/1024",
+        "sum_node": "e9393"
+      },
+      {
+        "sample": 196,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "307/4096",
+        "sum_node": "e9418"
+      },
+      {
+        "sample": 197,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "211/2048",
+        "sum_node": "e9443"
+      },
+      {
+        "sample": 198,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "503/4096",
+        "sum_node": "e9468"
+      },
+      {
+        "sample": 199,
+        "axis": 1,
+        "sign": 1,
+        "threshold": "65/512",
+        "sum_node": "e9484"
+      }
+    ]
+  },
+  "actual_port_caps": true,
+  "actual_port_caps_proof": {
+    "terminal_certificate_sha256": "b24af9448e90d190299215fcaa7c9fb5b24942a8486e01c626dea9870f60bf4b",
+    "qualification_certificate_sha256": "490d7bfdf5a8add34b99fd8343ecf0154a88c630637f3fa1287ccb0fef955024",
+    "source_hashes": {
+      "experiments\\global_joint_exclusion_2026_11_01\\algebra\\native_gain_cap.py": "0065cec7a28ee9952832241b1e5a0793966648a430b450debed9797bef9c2172",
+      "experiments\\global_joint_exclusion_2026_11_01\\algebra\\native_direction_caps.py": "ce778ac3248cced6e1bc142b23a5cae72ebc93e98cf3b43b8a3b9ffd34cf2866",
+      "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+      "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3",
+      "risley_lattice\\fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+      "paper\\RAY_TRANSFER_ELIMINATION.md": "a72b821658350b3999bbb6dd6fbcc8ddc19649bea9b8ed65d00136e67c8daaca",
+      "paper\\OPTICAL_SHARED_CUT_2026_09_27.md": "6e7f14d81d24e0a45a7afc66ba5807d2e54ab6f1da0c6cb6669d5aef7eb606f1",
+      "experiments\\global_joint_exclusion_2026_11_01\\algebra\\native_stage_gain_caps.py": "da9026868121011f3b50b64f4078a0a1239c479410e6b69bc50d43549c1ee6e3",
+      "experiments\\global_joint_exclusion_2026_11_01\\algebra\\terminal_exit_margin.py": "c6370b3553505b9b134e1eb3fa3623ad7774da8ca536cdb382714b4a4fc3f6c6",
+      "experiments\\global_joint_exclusion_2026_11_01\\spectral\\critical_second_margin.py": "b055bb48ed9ce0e484f7c9d034122eccfeb6ee1050ced60d5ee74786163cba28",
+      "risley_lattice\\optical_margin_sharpening_2026_09_27.py": "d9d10709644ec87b8a4df9035f4b05f4d51de6ef7c32a08d2c5b121afde4f6c4",
+      "paper\\OPTICAL_MARGIN_SHARPENING_2026_09_27.md": "493e4de40a1dbbf0bbc363183020ecc547ced9f7a669f54f85ab7645aff6e1ff",
+      "experiments\\global_joint_exclusion_2026_11_01\\algebra\\comparison_direction_caps.py": "64a542a648ac4b57196e662934c933dc5eaee170ff73da8ec8e4cae958d90021",
+      "experiments\\global_joint_exclusion_2026_11_01\\algebra\\qualified_order_ports.py": "89cfef487a08100eb3719317207461d52e2415c5999e3ea8c0167c7439c48e33",
+      "experiments\\global_joint_exclusion_2026_11_01\\ibex\\actual_port_caps.py": "bfaa1a6a17b73e95fa7452a5b8117660bce01debf72bf5904580378dd2aed588"
+    },
+    "actual_record_proofs_replayed": true,
+    "terminal_bindings": [
+      {
+        "sample": 0,
+        "axis": 0,
+        "third_normal_root": "e140",
+        "closed_lower": "2/5"
+      },
+      {
+        "sample": 1,
+        "axis": 0,
+        "third_normal_root": "e362",
+        "closed_lower": "2/5"
+      },
+      {
+        "sample": 2,
+        "axis": 0,
+        "third_normal_root": "e578",
+        "closed_lower": "2/5"
+      },
+      {
+        "sample": 10,
+        "axis": 0,
+        "third_normal_root": "e794",
+        "closed_lower": "2/5"
+      },
+      {
+        "sample": 20,
+        "axis": 0,
+        "third_normal_root": "e1010",
+        "closed_lower": "2/5"
+      },
+      {
+        "sample": 35,
+        "axis": 0,
+        "third_normal_root": "e1226",
+        "closed_lower": "2/5"
+      },
+      {
+        "sample": 50,
+        "axis": 0,
+        "third_normal_root": "e1442",
+        "closed_lower": "2/5"
+      },
+      {
+        "sample": 75,
+        "axis": 0,
+        "third_normal_root": "e1658",
+        "closed_lower": "2/5"
+      },
+      {
+        "sample": 100,
+        "axis": 0,
+        "third_normal_root": "e1874",
+        "closed_lower": "2/5"
+      },
+      {
+        "sample": 125,
+        "axis": 0,
+        "third_normal_root": "e2090",
+        "closed_lower": "2/5"
+      },
+      {
+        "sample": 150,
+        "axis": 0,
+        "third_normal_root": "e2306",
+        "closed_lower": "2/5"
+      },
+      {
+        "sample": 199,
+        "axis": 0,
+        "third_normal_root": "e2522",
+        "closed_lower": "2/5"
+      },
+      {
+        "sample": 0,
+        "axis": 1,
+        "third_normal_root": "e245",
+        "closed_lower": "7/50"
+      },
+      {
+        "sample": 1,
+        "axis": 1,
+        "third_normal_root": "e461",
+        "closed_lower": "7/50"
+      },
+      {
+        "sample": 2,
+        "axis": 1,
+        "third_normal_root": "e677",
+        "closed_lower": "7/50"
+      },
+      {
+        "sample": 10,
+        "axis": 1,
+        "third_normal_root": "e893",
+        "closed_lower": "7/50"
+      },
+      {
+        "sample": 20,
+        "axis": 1,
+        "third_normal_root": "e1109",
+        "closed_lower": "7/50"
+      },
+      {
+        "sample": 35,
+        "axis": 1,
+        "third_normal_root": "e1325",
+        "closed_lower": "7/50"
+      },
+      {
+        "sample": 50,
+        "axis": 1,
+        "third_normal_root": "e1541",
+        "closed_lower": "7/50"
+      },
+      {
+        "sample": 75,
+        "axis": 1,
+        "third_normal_root": "e1757",
+        "closed_lower": "7/50"
+      },
+      {
+        "sample": 100,
+        "axis": 1,
+        "third_normal_root": "e1973",
+        "closed_lower": "7/50"
+      },
+      {
+        "sample": 125,
+        "axis": 1,
+        "third_normal_root": "e2189",
+        "closed_lower": "7/50"
+      },
+      {
+        "sample": 150,
+        "axis": 1,
+        "third_normal_root": "e2405",
+        "closed_lower": "7/50"
+      },
+      {
+        "sample": 199,
+        "axis": 1,
+        "third_normal_root": "e2621",
+        "closed_lower": "7/50"
+      }
+    ],
+    "qualified_bindings": [
+      {
+        "sample": 0,
+        "axis": 0,
+        "prism": 0,
+        "normal_root": "e70",
+        "horizontal": "e74",
+        "vertical": "e78",
+        "normal_floor": "0",
+        "horizontal_cap": "4/5",
+        "vertical_floor": "3/5"
+      },
+      {
+        "sample": 0,
+        "axis": 0,
+        "prism": 1,
+        "normal_root": "e105",
+        "horizontal": "e109",
+        "vertical": "e113",
+        "normal_floor": "1/6",
+        "horizontal_cap": "24/25",
+        "vertical_floor": "7/25"
+      },
+      {
+        "sample": 0,
+        "axis": 0,
+        "prism": 2,
+        "normal_root": "e140",
+        "horizontal": "e144",
+        "vertical": "e148",
+        "normal_floor": "2/5",
+        "horizontal_cap": "15/16",
+        "vertical_floor": "7/20"
+      },
+      {
+        "sample": 1,
+        "axis": 0,
+        "prism": 0,
+        "normal_root": "e295",
+        "horizontal": "e299",
+        "vertical": "e303",
+        "normal_floor": "0",
+        "horizontal_cap": "4/5",
+        "vertical_floor": "3/5"
+      },
+      {
+        "sample": 1,
+        "axis": 0,
+        "prism": 1,
+        "normal_root": "e327",
+        "horizontal": "e331",
+        "vertical": "e335",
+        "normal_floor": "1/6",
+        "horizontal_cap": "24/25",
+        "vertical_floor": "7/25"
+      },
+      {
+        "sample": 1,
+        "axis": 0,
+        "prism": 2,
+        "normal_root": "e362",
+        "horizontal": "e366",
+        "vertical": "e370",
+        "normal_floor": "2/5",
+        "horizontal_cap": "15/16",
+        "vertical_floor": "7/20"
+      },
+      {
+        "sample": 2,
+        "axis": 0,
+        "prism": 0,
+        "normal_root": "e511",
+        "horizontal": "e515",
+        "vertical": "e519",
+        "normal_floor": "0",
+        "horizontal_cap": "4/5",
+        "vertical_floor": "3/5"
+      },
+      {
+        "sample": 2,
+        "axis": 0,
+        "prism": 1,
+        "normal_root": "e543",
+        "horizontal": "e547",
+        "vertical": "e551",
+        "normal_floor": "1/6",
+        "horizontal_cap": "24/25",
+        "vertical_floor": "7/25"
+      },
+      {
+        "sample": 2,
+        "axis": 0,
+        "prism": 2,
+        "normal_root": "e578",
+        "horizontal": "e582",
+        "vertical": "e586",
+        "normal_floor": "2/5",
+        "horizontal_cap": "15/16",
+        "vertical_floor": "7/20"
+      },
+      {
+        "sample": 10,
+        "axis": 0,
+        "prism": 0,
+        "normal_root": "e727",
+        "horizontal": "e731",
+        "vertical": "e735",
+        "normal_floor": "0",
+        "horizontal_cap": "4/5",
+        "vertical_floor": "3/5"
+      },
+      {
+        "sample": 10,
+        "axis": 0,
+        "prism": 1,
+        "normal_root": "e759",
+        "horizontal": "e763",
+        "vertical": "e767",
+        "normal_floor": "1/6",
+        "horizontal_cap": "24/25",
+        "vertical_floor": "7/25"
+      },
+      {
+        "sample": 10,
+        "axis": 0,
+        "prism": 2,
+        "normal_root": "e794",
+        "horizontal": "e798",
+        "vertical": "e802",
+        "normal_floor": "2/5",
+        "horizontal_cap": "15/16",
+        "vertical_floor": "7/20"
+      },
+      {
+        "sample": 20,
+        "axis": 0,
+        "prism": 0,
+        "normal_root": "e943",
+        "horizontal": "e947",
+        "vertical": "e951",
+        "normal_floor": "0",
+        "horizontal_cap": "4/5",
+        "vertical_floor": "3/5"
+      },
+      {
+        "sample": 20,
+        "axis": 0,
+        "prism": 1,
+        "normal_root": "e975",
+        "horizontal": "e979",
+        "vertical": "e983",
+        "normal_floor": "1/6",
+        "horizontal_cap": "24/25",
+        "vertical_floor": "7/25"
+      },
+      {
+        "sample": 20,
+        "axis": 0,
+        "prism": 2,
+        "normal_root": "e1010",
+        "horizontal": "e1014",
+        "vertical": "e1018",
+        "normal_floor": "2/5",
+        "horizontal_cap": "15/16",
+        "vertical_floor": "7/20"
+      },
+      {
+        "sample": 35,
+        "axis": 0,
+        "prism": 0,
+        "normal_root": "e1159",
+        "horizontal": "e1163",
+        "vertical": "e1167",
+        "normal_floor": "0",
+        "horizontal_cap": "4/5",
+        "vertical_floor": "3/5"
+      },
+      {
+        "sample": 35,
+        "axis": 0,
+        "prism": 1,
+        "normal_root": "e1191",
+        "horizontal": "e1195",
+        "vertical": "e1199",
+        "normal_floor": "1/6",
+        "horizontal_cap": "24/25",
+        "vertical_floor": "7/25"
+      },
+      {
+        "sample": 35,
+        "axis": 0,
+        "prism": 2,
+        "normal_root": "e1226",
+        "horizontal": "e1230",
+        "vertical": "e1234",
+        "normal_floor": "2/5",
+        "horizontal_cap": "15/16",
+        "vertical_floor": "7/20"
+      },
+      {
+        "sample": 50,
+        "axis": 0,
+        "prism": 0,
+        "normal_root": "e1375",
+        "horizontal": "e1379",
+        "vertical": "e1383",
+        "normal_floor": "0",
+        "horizontal_cap": "4/5",
+        "vertical_floor": "3/5"
+      },
+      {
+        "sample": 50,
+        "axis": 0,
+        "prism": 1,
+        "normal_root": "e1407",
+        "horizontal": "e1411",
+        "vertical": "e1415",
+        "normal_floor": "1/6",
+        "horizontal_cap": "24/25",
+        "vertical_floor": "7/25"
+      },
+      {
+        "sample": 50,
+        "axis": 0,
+        "prism": 2,
+        "normal_root": "e1442",
+        "horizontal": "e1446",
+        "vertical": "e1450",
+        "normal_floor": "2/5",
+        "horizontal_cap": "15/16",
+        "vertical_floor": "7/20"
+      },
+      {
+        "sample": 75,
+        "axis": 0,
+        "prism": 0,
+        "normal_root": "e1591",
+        "horizontal": "e1595",
+        "vertical": "e1599",
+        "normal_floor": "0",
+        "horizontal_cap": "4/5",
+        "vertical_floor": "3/5"
+      },
+      {
+        "sample": 75,
+        "axis": 0,
+        "prism": 1,
+        "normal_root": "e1623",
+        "horizontal": "e1627",
+        "vertical": "e1631",
+        "normal_floor": "1/6",
+        "horizontal_cap": "24/25",
+        "vertical_floor": "7/25"
+      },
+      {
+        "sample": 75,
+        "axis": 0,
+        "prism": 2,
+        "normal_root": "e1658",
+        "horizontal": "e1662",
+        "vertical": "e1666",
+        "normal_floor": "2/5",
+        "horizontal_cap": "15/16",
+        "vertical_floor": "7/20"
+      },
+      {
+        "sample": 100,
+        "axis": 0,
+        "prism": 0,
+        "normal_root": "e1807",
+        "horizontal": "e1811",
+        "vertical": "e1815",
+        "normal_floor": "0",
+        "horizontal_cap": "4/5",
+        "vertical_floor": "3/5"
+      },
+      {
+        "sample": 100,
+        "axis": 0,
+        "prism": 1,
+        "normal_root": "e1839",
+        "horizontal": "e1843",
+        "vertical": "e1847",
+        "normal_floor": "1/6",
+        "horizontal_cap": "24/25",
+        "vertical_floor": "7/25"
+      },
+      {
+        "sample": 100,
+        "axis": 0,
+        "prism": 2,
+        "normal_root": "e1874",
+        "horizontal": "e1878",
+        "vertical": "e1882",
+        "normal_floor": "2/5",
+        "horizontal_cap": "15/16",
+        "vertical_floor": "7/20"
+      },
+      {
+        "sample": 125,
+        "axis": 0,
+        "prism": 0,
+        "normal_root": "e2023",
+        "horizontal": "e2027",
+        "vertical": "e2031",
+        "normal_floor": "0",
+        "horizontal_cap": "4/5",
+        "vertical_floor": "3/5"
+      },
+      {
+        "sample": 125,
+        "axis": 0,
+        "prism": 1,
+        "normal_root": "e2055",
+        "horizontal": "e2059",
+        "vertical": "e2063",
+        "normal_floor": "1/6",
+        "horizontal_cap": "24/25",
+        "vertical_floor": "7/25"
+      },
+      {
+        "sample": 125,
+        "axis": 0,
+        "prism": 2,
+        "normal_root": "e2090",
+        "horizontal": "e2094",
+        "vertical": "e2098",
+        "normal_floor": "2/5",
+        "horizontal_cap": "15/16",
+        "vertical_floor": "7/20"
+      },
+      {
+        "sample": 150,
+        "axis": 0,
+        "prism": 0,
+        "normal_root": "e2239",
+        "horizontal": "e2243",
+        "vertical": "e2247",
+        "normal_floor": "0",
+        "horizontal_cap": "4/5",
+        "vertical_floor": "3/5"
+      },
+      {
+        "sample": 150,
+        "axis": 0,
+        "prism": 1,
+        "normal_root": "e2271",
+        "horizontal": "e2275",
+        "vertical": "e2279",
+        "normal_floor": "1/6",
+        "horizontal_cap": "24/25",
+        "vertical_floor": "7/25"
+      },
+      {
+        "sample": 150,
+        "axis": 0,
+        "prism": 2,
+        "normal_root": "e2306",
+        "horizontal": "e2310",
+        "vertical": "e2314",
+        "normal_floor": "2/5",
+        "horizontal_cap": "15/16",
+        "vertical_floor": "7/20"
+      },
+      {
+        "sample": 199,
+        "axis": 0,
+        "prism": 0,
+        "normal_root": "e2455",
+        "horizontal": "e2459",
+        "vertical": "e2463",
+        "normal_floor": "0",
+        "horizontal_cap": "4/5",
+        "vertical_floor": "3/5"
+      },
+      {
+        "sample": 199,
+        "axis": 0,
+        "prism": 1,
+        "normal_root": "e2487",
+        "horizontal": "e2491",
+        "vertical": "e2495",
+        "normal_floor": "1/6",
+        "horizontal_cap": "24/25",
+        "vertical_floor": "7/25"
+      },
+      {
+        "sample": 199,
+        "axis": 0,
+        "prism": 2,
+        "normal_root": "e2522",
+        "horizontal": "e2526",
+        "vertical": "e2530",
+        "normal_floor": "2/5",
+        "horizontal_cap": "15/16",
+        "vertical_floor": "7/20"
+      },
+      {
+        "sample": 10,
+        "axis": 1,
+        "prism": 0,
+        "normal_root": "e826",
+        "horizontal": "e830",
+        "vertical": "e834",
+        "normal_floor": "0",
+        "horizontal_cap": "4/5",
+        "vertical_floor": "3/5"
+      },
+      {
+        "sample": 10,
+        "axis": 1,
+        "prism": 1,
+        "normal_root": "e858",
+        "horizontal": "e862",
+        "vertical": "e866",
+        "normal_floor": "1/6",
+        "horizontal_cap": "24/25",
+        "vertical_floor": "7/25"
+      },
+      {
+        "sample": 10,
+        "axis": 1,
+        "prism": 2,
+        "normal_root": "e893",
+        "horizontal": "e897",
+        "vertical": "e901",
+        "normal_floor": "2/5",
+        "horizontal_cap": "15/16",
+        "vertical_floor": "7/20"
+      },
+      {
+        "sample": 20,
+        "axis": 1,
+        "prism": 0,
+        "normal_root": "e1042",
+        "horizontal": "e1046",
+        "vertical": "e1050",
+        "normal_floor": "0",
+        "horizontal_cap": "4/5",
+        "vertical_floor": "3/5"
+      },
+      {
+        "sample": 20,
+        "axis": 1,
+        "prism": 1,
+        "normal_root": "e1074",
+        "horizontal": "e1078",
+        "vertical": "e1082",
+        "normal_floor": "1/6",
+        "horizontal_cap": "24/25",
+        "vertical_floor": "7/25"
+      },
+      {
+        "sample": 20,
+        "axis": 1,
+        "prism": 2,
+        "normal_root": "e1109",
+        "horizontal": "e1113",
+        "vertical": "e1117",
+        "normal_floor": "2/5",
+        "horizontal_cap": "15/16",
+        "vertical_floor": "7/20"
+      },
+      {
+        "sample": 125,
+        "axis": 1,
+        "prism": 0,
+        "normal_root": "e2122",
+        "horizontal": "e2126",
+        "vertical": "e2130",
+        "normal_floor": "0",
+        "horizontal_cap": "4/5",
+        "vertical_floor": "3/5"
+      },
+      {
+        "sample": 125,
+        "axis": 1,
+        "prism": 1,
+        "normal_root": "e2154",
+        "horizontal": "e2158",
+        "vertical": "e2162",
+        "normal_floor": "1/6",
+        "horizontal_cap": "24/25",
+        "vertical_floor": "7/25"
+      },
+      {
+        "sample": 125,
+        "axis": 1,
+        "prism": 2,
+        "normal_root": "e2189",
+        "horizontal": "e2193",
+        "vertical": "e2197",
+        "normal_floor": "2/5",
+        "horizontal_cap": "15/16",
+        "vertical_floor": "7/20"
+      }
+    ],
+    "no_native_prior_header_changed": true,
+    "no_unqualified_comparison_cap_applied": true
+  },
+  "paired_rotors": true,
+  "paired_rotor_proof": [
+    {
+      "schema": "exact_paired_native_rotor_constraints.v1",
+      "ordered_pair": [
+        0,
+        1
+      ],
+      "sigma": 1,
+      "sample_indices": [
+        0,
+        1,
+        2,
+        10,
+        20,
+        35,
+        50,
+        75,
+        100,
+        125,
+        150,
+        199
+      ],
+      "unit_circle_relations": true,
+      "bindings": [
+        {
+          "sample": 0,
+          "first_rotor": {
+            "cos": "e40",
+            "cos_phase": "e39",
+            "sin": "e42",
+            "sin_phase": "e39"
+          },
+          "second_rotor": {
+            "cos": "e47",
+            "cos_phase": "e46",
+            "sin": "e49",
+            "sin_phase": "e46"
+          },
+          "relative_phase": "e9489",
+          "relative_cosine": "e9490",
+          "relative_sine": "e9491",
+          "cosine_equality_zero_node": "e9498",
+          "sine_equality_zero_node": "e9499",
+          "unit_circle_one_nodes": [
+            "e9502",
+            "e9505",
+            "e9508"
+          ]
+        },
+        {
+          "sample": 1,
+          "first_rotor": {
+            "cos": "e270",
+            "cos_phase": "e269",
+            "sin": "e272",
+            "sin_phase": "e269"
+          },
+          "second_rotor": {
+            "cos": "e276",
+            "cos_phase": "e275",
+            "sin": "e278",
+            "sin_phase": "e275"
+          },
+          "relative_phase": "e9510",
+          "relative_cosine": "e9511",
+          "relative_sine": "e9512",
+          "cosine_equality_zero_node": "e9519",
+          "sine_equality_zero_node": "e9520",
+          "unit_circle_one_nodes": [
+            "e9523",
+            "e9526",
+            "e9529"
+          ]
+        },
+        {
+          "sample": 2,
+          "first_rotor": {
+            "cos": "e486",
+            "cos_phase": "e485",
+            "sin": "e488",
+            "sin_phase": "e485"
+          },
+          "second_rotor": {
+            "cos": "e492",
+            "cos_phase": "e491",
+            "sin": "e494",
+            "sin_phase": "e491"
+          },
+          "relative_phase": "e9531",
+          "relative_cosine": "e9532",
+          "relative_sine": "e9533",
+          "cosine_equality_zero_node": "e9540",
+          "sine_equality_zero_node": "e9541",
+          "unit_circle_one_nodes": [
+            "e9544",
+            "e9547",
+            "e9550"
+          ]
+        },
+        {
+          "sample": 10,
+          "first_rotor": {
+            "cos": "e702",
+            "cos_phase": "e701",
+            "sin": "e704",
+            "sin_phase": "e701"
+          },
+          "second_rotor": {
+            "cos": "e708",
+            "cos_phase": "e707",
+            "sin": "e710",
+            "sin_phase": "e707"
+          },
+          "relative_phase": "e9552",
+          "relative_cosine": "e9553",
+          "relative_sine": "e9554",
+          "cosine_equality_zero_node": "e9561",
+          "sine_equality_zero_node": "e9562",
+          "unit_circle_one_nodes": [
+            "e9565",
+            "e9568",
+            "e9571"
+          ]
+        },
+        {
+          "sample": 20,
+          "first_rotor": {
+            "cos": "e918",
+            "cos_phase": "e917",
+            "sin": "e920",
+            "sin_phase": "e917"
+          },
+          "second_rotor": {
+            "cos": "e924",
+            "cos_phase": "e923",
+            "sin": "e926",
+            "sin_phase": "e923"
+          },
+          "relative_phase": "e9573",
+          "relative_cosine": "e9574",
+          "relative_sine": "e9575",
+          "cosine_equality_zero_node": "e9582",
+          "sine_equality_zero_node": "e9583",
+          "unit_circle_one_nodes": [
+            "e9586",
+            "e9589",
+            "e9592"
+          ]
+        },
+        {
+          "sample": 35,
+          "first_rotor": {
+            "cos": "e1134",
+            "cos_phase": "e1133",
+            "sin": "e1136",
+            "sin_phase": "e1133"
+          },
+          "second_rotor": {
+            "cos": "e1140",
+            "cos_phase": "e1139",
+            "sin": "e1142",
+            "sin_phase": "e1139"
+          },
+          "relative_phase": "e9594",
+          "relative_cosine": "e9595",
+          "relative_sine": "e9596",
+          "cosine_equality_zero_node": "e9603",
+          "sine_equality_zero_node": "e9604",
+          "unit_circle_one_nodes": [
+            "e9607",
+            "e9610",
+            "e9613"
+          ]
+        },
+        {
+          "sample": 50,
+          "first_rotor": {
+            "cos": "e1350",
+            "cos_phase": "e1349",
+            "sin": "e1352",
+            "sin_phase": "e1349"
+          },
+          "second_rotor": {
+            "cos": "e1356",
+            "cos_phase": "e1355",
+            "sin": "e1358",
+            "sin_phase": "e1355"
+          },
+          "relative_phase": "e9615",
+          "relative_cosine": "e9616",
+          "relative_sine": "e9617",
+          "cosine_equality_zero_node": "e9624",
+          "sine_equality_zero_node": "e9625",
+          "unit_circle_one_nodes": [
+            "e9628",
+            "e9631",
+            "e9634"
+          ]
+        },
+        {
+          "sample": 75,
+          "first_rotor": {
+            "cos": "e1566",
+            "cos_phase": "e1565",
+            "sin": "e1568",
+            "sin_phase": "e1565"
+          },
+          "second_rotor": {
+            "cos": "e1572",
+            "cos_phase": "e1571",
+            "sin": "e1574",
+            "sin_phase": "e1571"
+          },
+          "relative_phase": "e9636",
+          "relative_cosine": "e9637",
+          "relative_sine": "e9638",
+          "cosine_equality_zero_node": "e9645",
+          "sine_equality_zero_node": "e9646",
+          "unit_circle_one_nodes": [
+            "e9649",
+            "e9652",
+            "e9655"
+          ]
+        },
+        {
+          "sample": 100,
+          "first_rotor": {
+            "cos": "e1782",
+            "cos_phase": "e1781",
+            "sin": "e1784",
+            "sin_phase": "e1781"
+          },
+          "second_rotor": {
+            "cos": "e1788",
+            "cos_phase": "e1787",
+            "sin": "e1790",
+            "sin_phase": "e1787"
+          },
+          "relative_phase": "e9657",
+          "relative_cosine": "e9658",
+          "relative_sine": "e9659",
+          "cosine_equality_zero_node": "e9666",
+          "sine_equality_zero_node": "e9667",
+          "unit_circle_one_nodes": [
+            "e9670",
+            "e9673",
+            "e9676"
+          ]
+        },
+        {
+          "sample": 125,
+          "first_rotor": {
+            "cos": "e1998",
+            "cos_phase": "e1997",
+            "sin": "e2000",
+            "sin_phase": "e1997"
+          },
+          "second_rotor": {
+            "cos": "e2004",
+            "cos_phase": "e2003",
+            "sin": "e2006",
+            "sin_phase": "e2003"
+          },
+          "relative_phase": "e9678",
+          "relative_cosine": "e9679",
+          "relative_sine": "e9680",
+          "cosine_equality_zero_node": "e9687",
+          "sine_equality_zero_node": "e9688",
+          "unit_circle_one_nodes": [
+            "e9691",
+            "e9694",
+            "e9697"
+          ]
+        },
+        {
+          "sample": 150,
+          "first_rotor": {
+            "cos": "e2214",
+            "cos_phase": "e2213",
+            "sin": "e2216",
+            "sin_phase": "e2213"
+          },
+          "second_rotor": {
+            "cos": "e2220",
+            "cos_phase": "e2219",
+            "sin": "e2222",
+            "sin_phase": "e2219"
+          },
+          "relative_phase": "e9699",
+          "relative_cosine": "e9700",
+          "relative_sine": "e9701",
+          "cosine_equality_zero_node": "e9708",
+          "sine_equality_zero_node": "e9709",
+          "unit_circle_one_nodes": [
+            "e9712",
+            "e9715",
+            "e9718"
+          ]
+        },
+        {
+          "sample": 199,
+          "first_rotor": {
+            "cos": "e2430",
+            "cos_phase": "e2429",
+            "sin": "e2432",
+            "sin_phase": "e2429"
+          },
+          "second_rotor": {
+            "cos": "e2436",
+            "cos_phase": "e2435",
+            "sin": "e2438",
+            "sin_phase": "e2435"
+          },
+          "relative_phase": "e9720",
+          "relative_cosine": "e9721",
+          "relative_sine": "e9722",
+          "cosine_equality_zero_node": "e9729",
+          "sine_equality_zero_node": "e9730",
+          "unit_circle_one_nodes": [
+            "e9733",
+            "e9736",
+            "e9739"
+          ]
+        }
+      ],
+      "new_nodes": [
+        "e9485",
+        "e9486",
+        "e9487",
+        "e9488",
+        "e9489",
+        "e9490",
+        "e9491",
+        "e9492",
+        "e9493",
+        "e9494",
+        "e9495",
+        "e9496",
+        "e9497",
+        "e9498",
+        "e9499",
+        "e9500",
+        "e9501",
+        "e9502",
+        "e9503",
+        "e9504",
+        "e9505",
+        "e9506",
+        "e9507",
+        "e9508",
+        "e9509",
+        "e9510",
+        "e9511",
+        "e9512",
+        "e9513",
+        "e9514",
+        "e9515",
+        "e9516",
+        "e9517",
+        "e9518",
+        "e9519",
+        "e9520",
+        "e9521",
+        "e9522",
+        "e9523",
+        "e9524",
+        "e9525",
+        "e9526",
+        "e9527",
+        "e9528",
+        "e9529",
+        "e9530",
+        "e9531",
+        "e9532",
+        "e9533",
+        "e9534",
+        "e9535",
+        "e9536",
+        "e9537",
+        "e9538",
+        "e9539",
+        "e9540",
+        "e9541",
+        "e9542",
+        "e9543",
+        "e9544",
+        "e9545",
+        "e9546",
+        "e9547",
+        "e9548",
+        "e9549",
+        "e9550",
+        "e9551",
+        "e9552",
+        "e9553",
+        "e9554",
+        "e9555",
+        "e9556",
+        "e9557",
+        "e9558",
+        "e9559",
+        "e9560",
+        "e9561",
+        "e9562",
+        "e9563",
+        "e9564",
+        "e9565",
+        "e9566",
+        "e9567",
+        "e9568",
+        "e9569",
+        "e9570",
+        "e9571",
+        "e9572",
+        "e9573",
+        "e9574",
+        "e9575",
+        "e9576",
+        "e9577",
+        "e9578",
+        "e9579",
+        "e9580",
+        "e9581",
+        "e9582",
+        "e9583",
+        "e9584",
+        "e9585",
+        "e9586",
+        "e9587",
+        "e9588",
+        "e9589",
+        "e9590",
+        "e9591",
+        "e9592",
+        "e9593",
+        "e9594",
+        "e9595",
+        "e9596",
+        "e9597",
+        "e9598",
+        "e9599",
+        "e9600",
+        "e9601",
+        "e9602",
+        "e9603",
+        "e9604",
+        "e9605",
+        "e9606",
+        "e9607",
+        "e9608",
+        "e9609",
+        "e9610",
+        "e9611",
+        "e9612",
+        "e9613",
+        "e9614",
+        "e9615",
+        "e9616",
+        "e9617",
+        "e9618",
+        "e9619",
+        "e9620",
+        "e9621",
+        "e9622",
+        "e9623",
+        "e9624",
+        "e9625",
+        "e9626",
+        "e9627",
+        "e9628",
+        "e9629",
+        "e9630",
+        "e9631",
+        "e9632",
+        "e9633",
+        "e9634",
+        "e9635",
+        "e9636",
+        "e9637",
+        "e9638",
+        "e9639",
+        "e9640",
+        "e9641",
+        "e9642",
+        "e9643",
+        "e9644",
+        "e9645",
+        "e9646",
+        "e9647",
+        "e9648",
+        "e9649",
+        "e9650",
+        "e9651",
+        "e9652",
+        "e9653",
+        "e9654",
+        "e9655",
+        "e9656",
+        "e9657",
+        "e9658",
+        "e9659",
+        "e9660",
+        "e9661",
+        "e9662",
+        "e9663",
+        "e9664",
+        "e9665",
+        "e9666",
+        "e9667",
+        "e9668",
+        "e9669",
+        "e9670",
+        "e9671",
+        "e9672",
+        "e9673",
+        "e9674",
+        "e9675",
+        "e9676",
+        "e9677",
+        "e9678",
+        "e9679",
+        "e9680",
+        "e9681",
+        "e9682",
+        "e9683",
+        "e9684",
+        "e9685",
+        "e9686",
+        "e9687",
+        "e9688",
+        "e9689",
+        "e9690",
+        "e9691",
+        "e9692",
+        "e9693",
+        "e9694",
+        "e9695",
+        "e9696",
+        "e9697",
+        "e9698",
+        "e9699",
+        "e9700",
+        "e9701",
+        "e9702",
+        "e9703",
+        "e9704",
+        "e9705",
+        "e9706",
+        "e9707",
+        "e9708",
+        "e9709",
+        "e9710",
+        "e9711",
+        "e9712",
+        "e9713",
+        "e9714",
+        "e9715",
+        "e9716",
+        "e9717",
+        "e9718",
+        "e9719",
+        "e9720",
+        "e9721",
+        "e9722",
+        "e9723",
+        "e9724",
+        "e9725",
+        "e9726",
+        "e9727",
+        "e9728",
+        "e9729",
+        "e9730",
+        "e9731",
+        "e9732",
+        "e9733",
+        "e9734",
+        "e9735",
+        "e9736",
+        "e9737",
+        "e9738",
+        "e9739"
+      ],
+      "source_hashes": {
+        "experiments\\global_exclusion_continue_2026_11_01\\dreal\\native_smt.py": "a15bda3919d094d7fd2946f4f10fae371a686f7fb5053514304112165ec26cda",
+        "risley_lattice\\exact_native_accuracy.py": "2ae1759e065f9a25e4ff87a70b0d5a9949540228029c9d703f694d438164d190",
+        "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+        "risley_lattice\\fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+        "risley_lattice\\optical_margin_sharpening_2026_09_27.py": "d9d10709644ec87b8a4df9035f4b05f4d51de6ef7c32a08d2c5b121afde4f6c4",
+        "risley_lattice\\output_transmission_refinement_2026_09_27.py": "b3c5aaa217414fd8691f7b33a0e8061aa19968cbe1c173af1417e5ff29fc8886",
+        "risley_lattice\\output_transmission_margins_2026_09_27.py": "58bd0cbdd3db9d3155b2ec5681378a4ed36ccde3ec12b75301e28c50fd41337c",
+        "experiments\\global_joint_exclusion_2026_11_01\\ibex\\paired_rotor_constraints.py": "e88577e051d77952fe2e6f252caec826526f3f9757a27aabccb0fb6ae15155ff"
+      },
+      "original_header_binding": "c793cc8590707e0aa8f58ab6dbf3a1ec34deba45ac0c339445a812672203a9b6",
+      "record_sha256": "f73a2ac14ee3ab211e06db0ddf72d26c848ece2416f61aa5f52450f6f13d6148",
+      "exact_identity": "theta_j=sigma*theta_i+delta; cosine/sine addition",
+      "valid_with_independent_pi_and_degree_outer_constants": true,
+      "original_native_prior_unchanged": true,
+      "no_extra_decision_variables": true,
+      "near_collision_assumption_added": false,
+      "conditional_optical_margins_added": false,
+      "candidate_or_truth_read": false,
+      "global_recovery_proved": false
+    },
+    {
+      "schema": "exact_paired_native_rotor_constraints.v1",
+      "ordered_pair": [
+        0,
+        1
+      ],
+      "sigma": -1,
+      "sample_indices": [
+        0,
+        1,
+        2,
+        10,
+        20,
+        35,
+        50,
+        75,
+        100,
+        125,
+        150,
+        199
+      ],
+      "unit_circle_relations": true,
+      "bindings": [
+        {
+          "sample": 0,
+          "first_rotor": {
+            "cos": "e40",
+            "cos_phase": "e39",
+            "sin": "e42",
+            "sin_phase": "e39"
+          },
+          "second_rotor": {
+            "cos": "e47",
+            "cos_phase": "e46",
+            "sin": "e49",
+            "sin_phase": "e46"
+          },
+          "relative_phase": "e9744",
+          "relative_cosine": "e9745",
+          "relative_sine": "e9746",
+          "cosine_equality_zero_node": "e9755",
+          "sine_equality_zero_node": "e9756",
+          "unit_circle_one_nodes": [
+            "e9502",
+            "e9505",
+            "e9759"
+          ]
+        },
+        {
+          "sample": 1,
+          "first_rotor": {
+            "cos": "e270",
+            "cos_phase": "e269",
+            "sin": "e272",
+            "sin_phase": "e269"
+          },
+          "second_rotor": {
+            "cos": "e276",
+            "cos_phase": "e275",
+            "sin": "e278",
+            "sin_phase": "e275"
+          },
+          "relative_phase": "e9761",
+          "relative_cosine": "e9762",
+          "relative_sine": "e9763",
+          "cosine_equality_zero_node": "e9772",
+          "sine_equality_zero_node": "e9773",
+          "unit_circle_one_nodes": [
+            "e9523",
+            "e9526",
+            "e9776"
+          ]
+        },
+        {
+          "sample": 2,
+          "first_rotor": {
+            "cos": "e486",
+            "cos_phase": "e485",
+            "sin": "e488",
+            "sin_phase": "e485"
+          },
+          "second_rotor": {
+            "cos": "e492",
+            "cos_phase": "e491",
+            "sin": "e494",
+            "sin_phase": "e491"
+          },
+          "relative_phase": "e9778",
+          "relative_cosine": "e9779",
+          "relative_sine": "e9780",
+          "cosine_equality_zero_node": "e9789",
+          "sine_equality_zero_node": "e9790",
+          "unit_circle_one_nodes": [
+            "e9544",
+            "e9547",
+            "e9793"
+          ]
+        },
+        {
+          "sample": 10,
+          "first_rotor": {
+            "cos": "e702",
+            "cos_phase": "e701",
+            "sin": "e704",
+            "sin_phase": "e701"
+          },
+          "second_rotor": {
+            "cos": "e708",
+            "cos_phase": "e707",
+            "sin": "e710",
+            "sin_phase": "e707"
+          },
+          "relative_phase": "e9795",
+          "relative_cosine": "e9796",
+          "relative_sine": "e9797",
+          "cosine_equality_zero_node": "e9806",
+          "sine_equality_zero_node": "e9807",
+          "unit_circle_one_nodes": [
+            "e9565",
+            "e9568",
+            "e9810"
+          ]
+        },
+        {
+          "sample": 20,
+          "first_rotor": {
+            "cos": "e918",
+            "cos_phase": "e917",
+            "sin": "e920",
+            "sin_phase": "e917"
+          },
+          "second_rotor": {
+            "cos": "e924",
+            "cos_phase": "e923",
+            "sin": "e926",
+            "sin_phase": "e923"
+          },
+          "relative_phase": "e9812",
+          "relative_cosine": "e9813",
+          "relative_sine": "e9814",
+          "cosine_equality_zero_node": "e9823",
+          "sine_equality_zero_node": "e9824",
+          "unit_circle_one_nodes": [
+            "e9586",
+            "e9589",
+            "e9827"
+          ]
+        },
+        {
+          "sample": 35,
+          "first_rotor": {
+            "cos": "e1134",
+            "cos_phase": "e1133",
+            "sin": "e1136",
+            "sin_phase": "e1133"
+          },
+          "second_rotor": {
+            "cos": "e1140",
+            "cos_phase": "e1139",
+            "sin": "e1142",
+            "sin_phase": "e1139"
+          },
+          "relative_phase": "e9829",
+          "relative_cosine": "e9830",
+          "relative_sine": "e9831",
+          "cosine_equality_zero_node": "e9840",
+          "sine_equality_zero_node": "e9841",
+          "unit_circle_one_nodes": [
+            "e9607",
+            "e9610",
+            "e9844"
+          ]
+        },
+        {
+          "sample": 50,
+          "first_rotor": {
+            "cos": "e1350",
+            "cos_phase": "e1349",
+            "sin": "e1352",
+            "sin_phase": "e1349"
+          },
+          "second_rotor": {
+            "cos": "e1356",
+            "cos_phase": "e1355",
+            "sin": "e1358",
+            "sin_phase": "e1355"
+          },
+          "relative_phase": "e9846",
+          "relative_cosine": "e9847",
+          "relative_sine": "e9848",
+          "cosine_equality_zero_node": "e9857",
+          "sine_equality_zero_node": "e9858",
+          "unit_circle_one_nodes": [
+            "e9628",
+            "e9631",
+            "e9861"
+          ]
+        },
+        {
+          "sample": 75,
+          "first_rotor": {
+            "cos": "e1566",
+            "cos_phase": "e1565",
+            "sin": "e1568",
+            "sin_phase": "e1565"
+          },
+          "second_rotor": {
+            "cos": "e1572",
+            "cos_phase": "e1571",
+            "sin": "e1574",
+            "sin_phase": "e1571"
+          },
+          "relative_phase": "e9863",
+          "relative_cosine": "e9864",
+          "relative_sine": "e9865",
+          "cosine_equality_zero_node": "e9874",
+          "sine_equality_zero_node": "e9875",
+          "unit_circle_one_nodes": [
+            "e9649",
+            "e9652",
+            "e9878"
+          ]
+        },
+        {
+          "sample": 100,
+          "first_rotor": {
+            "cos": "e1782",
+            "cos_phase": "e1781",
+            "sin": "e1784",
+            "sin_phase": "e1781"
+          },
+          "second_rotor": {
+            "cos": "e1788",
+            "cos_phase": "e1787",
+            "sin": "e1790",
+            "sin_phase": "e1787"
+          },
+          "relative_phase": "e9880",
+          "relative_cosine": "e9881",
+          "relative_sine": "e9882",
+          "cosine_equality_zero_node": "e9891",
+          "sine_equality_zero_node": "e9892",
+          "unit_circle_one_nodes": [
+            "e9670",
+            "e9673",
+            "e9895"
+          ]
+        },
+        {
+          "sample": 125,
+          "first_rotor": {
+            "cos": "e1998",
+            "cos_phase": "e1997",
+            "sin": "e2000",
+            "sin_phase": "e1997"
+          },
+          "second_rotor": {
+            "cos": "e2004",
+            "cos_phase": "e2003",
+            "sin": "e2006",
+            "sin_phase": "e2003"
+          },
+          "relative_phase": "e9897",
+          "relative_cosine": "e9898",
+          "relative_sine": "e9899",
+          "cosine_equality_zero_node": "e9908",
+          "sine_equality_zero_node": "e9909",
+          "unit_circle_one_nodes": [
+            "e9691",
+            "e9694",
+            "e9912"
+          ]
+        },
+        {
+          "sample": 150,
+          "first_rotor": {
+            "cos": "e2214",
+            "cos_phase": "e2213",
+            "sin": "e2216",
+            "sin_phase": "e2213"
+          },
+          "second_rotor": {
+            "cos": "e2220",
+            "cos_phase": "e2219",
+            "sin": "e2222",
+            "sin_phase": "e2219"
+          },
+          "relative_phase": "e9914",
+          "relative_cosine": "e9915",
+          "relative_sine": "e9916",
+          "cosine_equality_zero_node": "e9925",
+          "sine_equality_zero_node": "e9926",
+          "unit_circle_one_nodes": [
+            "e9712",
+            "e9715",
+            "e9929"
+          ]
+        },
+        {
+          "sample": 199,
+          "first_rotor": {
+            "cos": "e2430",
+            "cos_phase": "e2429",
+            "sin": "e2432",
+            "sin_phase": "e2429"
+          },
+          "second_rotor": {
+            "cos": "e2436",
+            "cos_phase": "e2435",
+            "sin": "e2438",
+            "sin_phase": "e2435"
+          },
+          "relative_phase": "e9931",
+          "relative_cosine": "e9932",
+          "relative_sine": "e9933",
+          "cosine_equality_zero_node": "e9942",
+          "sine_equality_zero_node": "e9943",
+          "unit_circle_one_nodes": [
+            "e9733",
+            "e9736",
+            "e9946"
+          ]
+        }
+      ],
+      "new_nodes": [
+        "e9740",
+        "e9741",
+        "e9742",
+        "e9743",
+        "e9744",
+        "e9745",
+        "e9746",
+        "e9747",
+        "e9748",
+        "e9749",
+        "e9750",
+        "e9751",
+        "e9752",
+        "e9753",
+        "e9754",
+        "e9755",
+        "e9756",
+        "e9757",
+        "e9758",
+        "e9759",
+        "e9760",
+        "e9761",
+        "e9762",
+        "e9763",
+        "e9764",
+        "e9765",
+        "e9766",
+        "e9767",
+        "e9768",
+        "e9769",
+        "e9770",
+        "e9771",
+        "e9772",
+        "e9773",
+        "e9774",
+        "e9775",
+        "e9776",
+        "e9777",
+        "e9778",
+        "e9779",
+        "e9780",
+        "e9781",
+        "e9782",
+        "e9783",
+        "e9784",
+        "e9785",
+        "e9786",
+        "e9787",
+        "e9788",
+        "e9789",
+        "e9790",
+        "e9791",
+        "e9792",
+        "e9793",
+        "e9794",
+        "e9795",
+        "e9796",
+        "e9797",
+        "e9798",
+        "e9799",
+        "e9800",
+        "e9801",
+        "e9802",
+        "e9803",
+        "e9804",
+        "e9805",
+        "e9806",
+        "e9807",
+        "e9808",
+        "e9809",
+        "e9810",
+        "e9811",
+        "e9812",
+        "e9813",
+        "e9814",
+        "e9815",
+        "e9816",
+        "e9817",
+        "e9818",
+        "e9819",
+        "e9820",
+        "e9821",
+        "e9822",
+        "e9823",
+        "e9824",
+        "e9825",
+        "e9826",
+        "e9827",
+        "e9828",
+        "e9829",
+        "e9830",
+        "e9831",
+        "e9832",
+        "e9833",
+        "e9834",
+        "e9835",
+        "e9836",
+        "e9837",
+        "e9838",
+        "e9839",
+        "e9840",
+        "e9841",
+        "e9842",
+        "e9843",
+        "e9844",
+        "e9845",
+        "e9846",
+        "e9847",
+        "e9848",
+        "e9849",
+        "e9850",
+        "e9851",
+        "e9852",
+        "e9853",
+        "e9854",
+        "e9855",
+        "e9856",
+        "e9857",
+        "e9858",
+        "e9859",
+        "e9860",
+        "e9861",
+        "e9862",
+        "e9863",
+        "e9864",
+        "e9865",
+        "e9866",
+        "e9867",
+        "e9868",
+        "e9869",
+        "e9870",
+        "e9871",
+        "e9872",
+        "e9873",
+        "e9874",
+        "e9875",
+        "e9876",
+        "e9877",
+        "e9878",
+        "e9879",
+        "e9880",
+        "e9881",
+        "e9882",
+        "e9883",
+        "e9884",
+        "e9885",
+        "e9886",
+        "e9887",
+        "e9888",
+        "e9889",
+        "e9890",
+        "e9891",
+        "e9892",
+        "e9893",
+        "e9894",
+        "e9895",
+        "e9896",
+        "e9897",
+        "e9898",
+        "e9899",
+        "e9900",
+        "e9901",
+        "e9902",
+        "e9903",
+        "e9904",
+        "e9905",
+        "e9906",
+        "e9907",
+        "e9908",
+        "e9909",
+        "e9910",
+        "e9911",
+        "e9912",
+        "e9913",
+        "e9914",
+        "e9915",
+        "e9916",
+        "e9917",
+        "e9918",
+        "e9919",
+        "e9920",
+        "e9921",
+        "e9922",
+        "e9923",
+        "e9924",
+        "e9925",
+        "e9926",
+        "e9927",
+        "e9928",
+        "e9929",
+        "e9930",
+        "e9931",
+        "e9932",
+        "e9933",
+        "e9934",
+        "e9935",
+        "e9936",
+        "e9937",
+        "e9938",
+        "e9939",
+        "e9940",
+        "e9941",
+        "e9942",
+        "e9943",
+        "e9944",
+        "e9945",
+        "e9946"
+      ],
+      "source_hashes": {
+        "experiments\\global_exclusion_continue_2026_11_01\\dreal\\native_smt.py": "a15bda3919d094d7fd2946f4f10fae371a686f7fb5053514304112165ec26cda",
+        "risley_lattice\\exact_native_accuracy.py": "2ae1759e065f9a25e4ff87a70b0d5a9949540228029c9d703f694d438164d190",
+        "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+        "risley_lattice\\fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+        "risley_lattice\\optical_margin_sharpening_2026_09_27.py": "d9d10709644ec87b8a4df9035f4b05f4d51de6ef7c32a08d2c5b121afde4f6c4",
+        "risley_lattice\\output_transmission_refinement_2026_09_27.py": "b3c5aaa217414fd8691f7b33a0e8061aa19968cbe1c173af1417e5ff29fc8886",
+        "risley_lattice\\output_transmission_margins_2026_09_27.py": "58bd0cbdd3db9d3155b2ec5681378a4ed36ccde3ec12b75301e28c50fd41337c",
+        "experiments\\global_joint_exclusion_2026_11_01\\ibex\\paired_rotor_constraints.py": "e88577e051d77952fe2e6f252caec826526f3f9757a27aabccb0fb6ae15155ff"
+      },
+      "original_header_binding": "c793cc8590707e0aa8f58ab6dbf3a1ec34deba45ac0c339445a812672203a9b6",
+      "record_sha256": "f73a2ac14ee3ab211e06db0ddf72d26c848ece2416f61aa5f52450f6f13d6148",
+      "exact_identity": "theta_j=sigma*theta_i+delta; cosine/sine addition",
+      "valid_with_independent_pi_and_degree_outer_constants": true,
+      "original_native_prior_unchanged": true,
+      "no_extra_decision_variables": true,
+      "near_collision_assumption_added": false,
+      "conditional_optical_margins_added": false,
+      "candidate_or_truth_read": false,
+      "global_recovery_proved": false
+    },
+    {
+      "schema": "exact_paired_native_rotor_constraints.v1",
+      "ordered_pair": [
+        0,
+        2
+      ],
+      "sigma": 1,
+      "sample_indices": [
+        0,
+        1,
+        2,
+        10,
+        20,
+        35,
+        50,
+        75,
+        100,
+        125,
+        150,
+        199
+      ],
+      "unit_circle_relations": true,
+      "bindings": [
+        {
+          "sample": 0,
+          "first_rotor": {
+            "cos": "e40",
+            "cos_phase": "e39",
+            "sin": "e42",
+            "sin_phase": "e39"
+          },
+          "second_rotor": {
+            "cos": "e54",
+            "cos_phase": "e53",
+            "sin": "e56",
+            "sin_phase": "e53"
+          },
+          "relative_phase": "e9951",
+          "relative_cosine": "e9952",
+          "relative_sine": "e9953",
+          "cosine_equality_zero_node": "e9960",
+          "sine_equality_zero_node": "e9961",
+          "unit_circle_one_nodes": [
+            "e9502",
+            "e9964",
+            "e9967"
+          ]
+        },
+        {
+          "sample": 1,
+          "first_rotor": {
+            "cos": "e270",
+            "cos_phase": "e269",
+            "sin": "e272",
+            "sin_phase": "e269"
+          },
+          "second_rotor": {
+            "cos": "e282",
+            "cos_phase": "e281",
+            "sin": "e284",
+            "sin_phase": "e281"
+          },
+          "relative_phase": "e9969",
+          "relative_cosine": "e9970",
+          "relative_sine": "e9971",
+          "cosine_equality_zero_node": "e9978",
+          "sine_equality_zero_node": "e9979",
+          "unit_circle_one_nodes": [
+            "e9523",
+            "e9982",
+            "e9985"
+          ]
+        },
+        {
+          "sample": 2,
+          "first_rotor": {
+            "cos": "e486",
+            "cos_phase": "e485",
+            "sin": "e488",
+            "sin_phase": "e485"
+          },
+          "second_rotor": {
+            "cos": "e498",
+            "cos_phase": "e497",
+            "sin": "e500",
+            "sin_phase": "e497"
+          },
+          "relative_phase": "e9987",
+          "relative_cosine": "e9988",
+          "relative_sine": "e9989",
+          "cosine_equality_zero_node": "e9996",
+          "sine_equality_zero_node": "e9997",
+          "unit_circle_one_nodes": [
+            "e9544",
+            "e10000",
+            "e10003"
+          ]
+        },
+        {
+          "sample": 10,
+          "first_rotor": {
+            "cos": "e702",
+            "cos_phase": "e701",
+            "sin": "e704",
+            "sin_phase": "e701"
+          },
+          "second_rotor": {
+            "cos": "e714",
+            "cos_phase": "e713",
+            "sin": "e716",
+            "sin_phase": "e713"
+          },
+          "relative_phase": "e10005",
+          "relative_cosine": "e10006",
+          "relative_sine": "e10007",
+          "cosine_equality_zero_node": "e10014",
+          "sine_equality_zero_node": "e10015",
+          "unit_circle_one_nodes": [
+            "e9565",
+            "e10018",
+            "e10021"
+          ]
+        },
+        {
+          "sample": 20,
+          "first_rotor": {
+            "cos": "e918",
+            "cos_phase": "e917",
+            "sin": "e920",
+            "sin_phase": "e917"
+          },
+          "second_rotor": {
+            "cos": "e930",
+            "cos_phase": "e929",
+            "sin": "e932",
+            "sin_phase": "e929"
+          },
+          "relative_phase": "e10023",
+          "relative_cosine": "e10024",
+          "relative_sine": "e10025",
+          "cosine_equality_zero_node": "e10032",
+          "sine_equality_zero_node": "e10033",
+          "unit_circle_one_nodes": [
+            "e9586",
+            "e10036",
+            "e10039"
+          ]
+        },
+        {
+          "sample": 35,
+          "first_rotor": {
+            "cos": "e1134",
+            "cos_phase": "e1133",
+            "sin": "e1136",
+            "sin_phase": "e1133"
+          },
+          "second_rotor": {
+            "cos": "e1146",
+            "cos_phase": "e1145",
+            "sin": "e1148",
+            "sin_phase": "e1145"
+          },
+          "relative_phase": "e10041",
+          "relative_cosine": "e10042",
+          "relative_sine": "e10043",
+          "cosine_equality_zero_node": "e10050",
+          "sine_equality_zero_node": "e10051",
+          "unit_circle_one_nodes": [
+            "e9607",
+            "e10054",
+            "e10057"
+          ]
+        },
+        {
+          "sample": 50,
+          "first_rotor": {
+            "cos": "e1350",
+            "cos_phase": "e1349",
+            "sin": "e1352",
+            "sin_phase": "e1349"
+          },
+          "second_rotor": {
+            "cos": "e1362",
+            "cos_phase": "e1361",
+            "sin": "e1364",
+            "sin_phase": "e1361"
+          },
+          "relative_phase": "e10059",
+          "relative_cosine": "e10060",
+          "relative_sine": "e10061",
+          "cosine_equality_zero_node": "e10068",
+          "sine_equality_zero_node": "e10069",
+          "unit_circle_one_nodes": [
+            "e9628",
+            "e10072",
+            "e10075"
+          ]
+        },
+        {
+          "sample": 75,
+          "first_rotor": {
+            "cos": "e1566",
+            "cos_phase": "e1565",
+            "sin": "e1568",
+            "sin_phase": "e1565"
+          },
+          "second_rotor": {
+            "cos": "e1578",
+            "cos_phase": "e1577",
+            "sin": "e1580",
+            "sin_phase": "e1577"
+          },
+          "relative_phase": "e10077",
+          "relative_cosine": "e10078",
+          "relative_sine": "e10079",
+          "cosine_equality_zero_node": "e10086",
+          "sine_equality_zero_node": "e10087",
+          "unit_circle_one_nodes": [
+            "e9649",
+            "e10090",
+            "e10093"
+          ]
+        },
+        {
+          "sample": 100,
+          "first_rotor": {
+            "cos": "e1782",
+            "cos_phase": "e1781",
+            "sin": "e1784",
+            "sin_phase": "e1781"
+          },
+          "second_rotor": {
+            "cos": "e1794",
+            "cos_phase": "e1793",
+            "sin": "e1796",
+            "sin_phase": "e1793"
+          },
+          "relative_phase": "e10095",
+          "relative_cosine": "e10096",
+          "relative_sine": "e10097",
+          "cosine_equality_zero_node": "e10104",
+          "sine_equality_zero_node": "e10105",
+          "unit_circle_one_nodes": [
+            "e9670",
+            "e10108",
+            "e10111"
+          ]
+        },
+        {
+          "sample": 125,
+          "first_rotor": {
+            "cos": "e1998",
+            "cos_phase": "e1997",
+            "sin": "e2000",
+            "sin_phase": "e1997"
+          },
+          "second_rotor": {
+            "cos": "e2010",
+            "cos_phase": "e2009",
+            "sin": "e2012",
+            "sin_phase": "e2009"
+          },
+          "relative_phase": "e10113",
+          "relative_cosine": "e10114",
+          "relative_sine": "e10115",
+          "cosine_equality_zero_node": "e10122",
+          "sine_equality_zero_node": "e10123",
+          "unit_circle_one_nodes": [
+            "e9691",
+            "e10126",
+            "e10129"
+          ]
+        },
+        {
+          "sample": 150,
+          "first_rotor": {
+            "cos": "e2214",
+            "cos_phase": "e2213",
+            "sin": "e2216",
+            "sin_phase": "e2213"
+          },
+          "second_rotor": {
+            "cos": "e2226",
+            "cos_phase": "e2225",
+            "sin": "e2228",
+            "sin_phase": "e2225"
+          },
+          "relative_phase": "e10131",
+          "relative_cosine": "e10132",
+          "relative_sine": "e10133",
+          "cosine_equality_zero_node": "e10140",
+          "sine_equality_zero_node": "e10141",
+          "unit_circle_one_nodes": [
+            "e9712",
+            "e10144",
+            "e10147"
+          ]
+        },
+        {
+          "sample": 199,
+          "first_rotor": {
+            "cos": "e2430",
+            "cos_phase": "e2429",
+            "sin": "e2432",
+            "sin_phase": "e2429"
+          },
+          "second_rotor": {
+            "cos": "e2442",
+            "cos_phase": "e2441",
+            "sin": "e2444",
+            "sin_phase": "e2441"
+          },
+          "relative_phase": "e10149",
+          "relative_cosine": "e10150",
+          "relative_sine": "e10151",
+          "cosine_equality_zero_node": "e10158",
+          "sine_equality_zero_node": "e10159",
+          "unit_circle_one_nodes": [
+            "e9733",
+            "e10162",
+            "e10165"
+          ]
+        }
+      ],
+      "new_nodes": [
+        "e9947",
+        "e9948",
+        "e9949",
+        "e9950",
+        "e9951",
+        "e9952",
+        "e9953",
+        "e9954",
+        "e9955",
+        "e9956",
+        "e9957",
+        "e9958",
+        "e9959",
+        "e9960",
+        "e9961",
+        "e9962",
+        "e9963",
+        "e9964",
+        "e9965",
+        "e9966",
+        "e9967",
+        "e9968",
+        "e9969",
+        "e9970",
+        "e9971",
+        "e9972",
+        "e9973",
+        "e9974",
+        "e9975",
+        "e9976",
+        "e9977",
+        "e9978",
+        "e9979",
+        "e9980",
+        "e9981",
+        "e9982",
+        "e9983",
+        "e9984",
+        "e9985",
+        "e9986",
+        "e9987",
+        "e9988",
+        "e9989",
+        "e9990",
+        "e9991",
+        "e9992",
+        "e9993",
+        "e9994",
+        "e9995",
+        "e9996",
+        "e9997",
+        "e9998",
+        "e9999",
+        "e10000",
+        "e10001",
+        "e10002",
+        "e10003",
+        "e10004",
+        "e10005",
+        "e10006",
+        "e10007",
+        "e10008",
+        "e10009",
+        "e10010",
+        "e10011",
+        "e10012",
+        "e10013",
+        "e10014",
+        "e10015",
+        "e10016",
+        "e10017",
+        "e10018",
+        "e10019",
+        "e10020",
+        "e10021",
+        "e10022",
+        "e10023",
+        "e10024",
+        "e10025",
+        "e10026",
+        "e10027",
+        "e10028",
+        "e10029",
+        "e10030",
+        "e10031",
+        "e10032",
+        "e10033",
+        "e10034",
+        "e10035",
+        "e10036",
+        "e10037",
+        "e10038",
+        "e10039",
+        "e10040",
+        "e10041",
+        "e10042",
+        "e10043",
+        "e10044",
+        "e10045",
+        "e10046",
+        "e10047",
+        "e10048",
+        "e10049",
+        "e10050",
+        "e10051",
+        "e10052",
+        "e10053",
+        "e10054",
+        "e10055",
+        "e10056",
+        "e10057",
+        "e10058",
+        "e10059",
+        "e10060",
+        "e10061",
+        "e10062",
+        "e10063",
+        "e10064",
+        "e10065",
+        "e10066",
+        "e10067",
+        "e10068",
+        "e10069",
+        "e10070",
+        "e10071",
+        "e10072",
+        "e10073",
+        "e10074",
+        "e10075",
+        "e10076",
+        "e10077",
+        "e10078",
+        "e10079",
+        "e10080",
+        "e10081",
+        "e10082",
+        "e10083",
+        "e10084",
+        "e10085",
+        "e10086",
+        "e10087",
+        "e10088",
+        "e10089",
+        "e10090",
+        "e10091",
+        "e10092",
+        "e10093",
+        "e10094",
+        "e10095",
+        "e10096",
+        "e10097",
+        "e10098",
+        "e10099",
+        "e10100",
+        "e10101",
+        "e10102",
+        "e10103",
+        "e10104",
+        "e10105",
+        "e10106",
+        "e10107",
+        "e10108",
+        "e10109",
+        "e10110",
+        "e10111",
+        "e10112",
+        "e10113",
+        "e10114",
+        "e10115",
+        "e10116",
+        "e10117",
+        "e10118",
+        "e10119",
+        "e10120",
+        "e10121",
+        "e10122",
+        "e10123",
+        "e10124",
+        "e10125",
+        "e10126",
+        "e10127",
+        "e10128",
+        "e10129",
+        "e10130",
+        "e10131",
+        "e10132",
+        "e10133",
+        "e10134",
+        "e10135",
+        "e10136",
+        "e10137",
+        "e10138",
+        "e10139",
+        "e10140",
+        "e10141",
+        "e10142",
+        "e10143",
+        "e10144",
+        "e10145",
+        "e10146",
+        "e10147",
+        "e10148",
+        "e10149",
+        "e10150",
+        "e10151",
+        "e10152",
+        "e10153",
+        "e10154",
+        "e10155",
+        "e10156",
+        "e10157",
+        "e10158",
+        "e10159",
+        "e10160",
+        "e10161",
+        "e10162",
+        "e10163",
+        "e10164",
+        "e10165"
+      ],
+      "source_hashes": {
+        "experiments\\global_exclusion_continue_2026_11_01\\dreal\\native_smt.py": "a15bda3919d094d7fd2946f4f10fae371a686f7fb5053514304112165ec26cda",
+        "risley_lattice\\exact_native_accuracy.py": "2ae1759e065f9a25e4ff87a70b0d5a9949540228029c9d703f694d438164d190",
+        "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+        "risley_lattice\\fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+        "risley_lattice\\optical_margin_sharpening_2026_09_27.py": "d9d10709644ec87b8a4df9035f4b05f4d51de6ef7c32a08d2c5b121afde4f6c4",
+        "risley_lattice\\output_transmission_refinement_2026_09_27.py": "b3c5aaa217414fd8691f7b33a0e8061aa19968cbe1c173af1417e5ff29fc8886",
+        "risley_lattice\\output_transmission_margins_2026_09_27.py": "58bd0cbdd3db9d3155b2ec5681378a4ed36ccde3ec12b75301e28c50fd41337c",
+        "experiments\\global_joint_exclusion_2026_11_01\\ibex\\paired_rotor_constraints.py": "e88577e051d77952fe2e6f252caec826526f3f9757a27aabccb0fb6ae15155ff"
+      },
+      "original_header_binding": "c793cc8590707e0aa8f58ab6dbf3a1ec34deba45ac0c339445a812672203a9b6",
+      "record_sha256": "f73a2ac14ee3ab211e06db0ddf72d26c848ece2416f61aa5f52450f6f13d6148",
+      "exact_identity": "theta_j=sigma*theta_i+delta; cosine/sine addition",
+      "valid_with_independent_pi_and_degree_outer_constants": true,
+      "original_native_prior_unchanged": true,
+      "no_extra_decision_variables": true,
+      "near_collision_assumption_added": false,
+      "conditional_optical_margins_added": false,
+      "candidate_or_truth_read": false,
+      "global_recovery_proved": false
+    },
+    {
+      "schema": "exact_paired_native_rotor_constraints.v1",
+      "ordered_pair": [
+        0,
+        2
+      ],
+      "sigma": -1,
+      "sample_indices": [
+        0,
+        1,
+        2,
+        10,
+        20,
+        35,
+        50,
+        75,
+        100,
+        125,
+        150,
+        199
+      ],
+      "unit_circle_relations": true,
+      "bindings": [
+        {
+          "sample": 0,
+          "first_rotor": {
+            "cos": "e40",
+            "cos_phase": "e39",
+            "sin": "e42",
+            "sin_phase": "e39"
+          },
+          "second_rotor": {
+            "cos": "e54",
+            "cos_phase": "e53",
+            "sin": "e56",
+            "sin_phase": "e53"
+          },
+          "relative_phase": "e10170",
+          "relative_cosine": "e10171",
+          "relative_sine": "e10172",
+          "cosine_equality_zero_node": "e10181",
+          "sine_equality_zero_node": "e10182",
+          "unit_circle_one_nodes": [
+            "e9502",
+            "e9964",
+            "e10185"
+          ]
+        },
+        {
+          "sample": 1,
+          "first_rotor": {
+            "cos": "e270",
+            "cos_phase": "e269",
+            "sin": "e272",
+            "sin_phase": "e269"
+          },
+          "second_rotor": {
+            "cos": "e282",
+            "cos_phase": "e281",
+            "sin": "e284",
+            "sin_phase": "e281"
+          },
+          "relative_phase": "e10187",
+          "relative_cosine": "e10188",
+          "relative_sine": "e10189",
+          "cosine_equality_zero_node": "e10198",
+          "sine_equality_zero_node": "e10199",
+          "unit_circle_one_nodes": [
+            "e9523",
+            "e9982",
+            "e10202"
+          ]
+        },
+        {
+          "sample": 2,
+          "first_rotor": {
+            "cos": "e486",
+            "cos_phase": "e485",
+            "sin": "e488",
+            "sin_phase": "e485"
+          },
+          "second_rotor": {
+            "cos": "e498",
+            "cos_phase": "e497",
+            "sin": "e500",
+            "sin_phase": "e497"
+          },
+          "relative_phase": "e10204",
+          "relative_cosine": "e10205",
+          "relative_sine": "e10206",
+          "cosine_equality_zero_node": "e10215",
+          "sine_equality_zero_node": "e10216",
+          "unit_circle_one_nodes": [
+            "e9544",
+            "e10000",
+            "e10219"
+          ]
+        },
+        {
+          "sample": 10,
+          "first_rotor": {
+            "cos": "e702",
+            "cos_phase": "e701",
+            "sin": "e704",
+            "sin_phase": "e701"
+          },
+          "second_rotor": {
+            "cos": "e714",
+            "cos_phase": "e713",
+            "sin": "e716",
+            "sin_phase": "e713"
+          },
+          "relative_phase": "e10221",
+          "relative_cosine": "e10222",
+          "relative_sine": "e10223",
+          "cosine_equality_zero_node": "e10232",
+          "sine_equality_zero_node": "e10233",
+          "unit_circle_one_nodes": [
+            "e9565",
+            "e10018",
+            "e10236"
+          ]
+        },
+        {
+          "sample": 20,
+          "first_rotor": {
+            "cos": "e918",
+            "cos_phase": "e917",
+            "sin": "e920",
+            "sin_phase": "e917"
+          },
+          "second_rotor": {
+            "cos": "e930",
+            "cos_phase": "e929",
+            "sin": "e932",
+            "sin_phase": "e929"
+          },
+          "relative_phase": "e10238",
+          "relative_cosine": "e10239",
+          "relative_sine": "e10240",
+          "cosine_equality_zero_node": "e10249",
+          "sine_equality_zero_node": "e10250",
+          "unit_circle_one_nodes": [
+            "e9586",
+            "e10036",
+            "e10253"
+          ]
+        },
+        {
+          "sample": 35,
+          "first_rotor": {
+            "cos": "e1134",
+            "cos_phase": "e1133",
+            "sin": "e1136",
+            "sin_phase": "e1133"
+          },
+          "second_rotor": {
+            "cos": "e1146",
+            "cos_phase": "e1145",
+            "sin": "e1148",
+            "sin_phase": "e1145"
+          },
+          "relative_phase": "e10255",
+          "relative_cosine": "e10256",
+          "relative_sine": "e10257",
+          "cosine_equality_zero_node": "e10266",
+          "sine_equality_zero_node": "e10267",
+          "unit_circle_one_nodes": [
+            "e9607",
+            "e10054",
+            "e10270"
+          ]
+        },
+        {
+          "sample": 50,
+          "first_rotor": {
+            "cos": "e1350",
+            "cos_phase": "e1349",
+            "sin": "e1352",
+            "sin_phase": "e1349"
+          },
+          "second_rotor": {
+            "cos": "e1362",
+            "cos_phase": "e1361",
+            "sin": "e1364",
+            "sin_phase": "e1361"
+          },
+          "relative_phase": "e10272",
+          "relative_cosine": "e10273",
+          "relative_sine": "e10274",
+          "cosine_equality_zero_node": "e10283",
+          "sine_equality_zero_node": "e10284",
+          "unit_circle_one_nodes": [
+            "e9628",
+            "e10072",
+            "e10287"
+          ]
+        },
+        {
+          "sample": 75,
+          "first_rotor": {
+            "cos": "e1566",
+            "cos_phase": "e1565",
+            "sin": "e1568",
+            "sin_phase": "e1565"
+          },
+          "second_rotor": {
+            "cos": "e1578",
+            "cos_phase": "e1577",
+            "sin": "e1580",
+            "sin_phase": "e1577"
+          },
+          "relative_phase": "e10289",
+          "relative_cosine": "e10290",
+          "relative_sine": "e10291",
+          "cosine_equality_zero_node": "e10300",
+          "sine_equality_zero_node": "e10301",
+          "unit_circle_one_nodes": [
+            "e9649",
+            "e10090",
+            "e10304"
+          ]
+        },
+        {
+          "sample": 100,
+          "first_rotor": {
+            "cos": "e1782",
+            "cos_phase": "e1781",
+            "sin": "e1784",
+            "sin_phase": "e1781"
+          },
+          "second_rotor": {
+            "cos": "e1794",
+            "cos_phase": "e1793",
+            "sin": "e1796",
+            "sin_phase": "e1793"
+          },
+          "relative_phase": "e10306",
+          "relative_cosine": "e10307",
+          "relative_sine": "e10308",
+          "cosine_equality_zero_node": "e10317",
+          "sine_equality_zero_node": "e10318",
+          "unit_circle_one_nodes": [
+            "e9670",
+            "e10108",
+            "e10321"
+          ]
+        },
+        {
+          "sample": 125,
+          "first_rotor": {
+            "cos": "e1998",
+            "cos_phase": "e1997",
+            "sin": "e2000",
+            "sin_phase": "e1997"
+          },
+          "second_rotor": {
+            "cos": "e2010",
+            "cos_phase": "e2009",
+            "sin": "e2012",
+            "sin_phase": "e2009"
+          },
+          "relative_phase": "e10323",
+          "relative_cosine": "e10324",
+          "relative_sine": "e10325",
+          "cosine_equality_zero_node": "e10334",
+          "sine_equality_zero_node": "e10335",
+          "unit_circle_one_nodes": [
+            "e9691",
+            "e10126",
+            "e10338"
+          ]
+        },
+        {
+          "sample": 150,
+          "first_rotor": {
+            "cos": "e2214",
+            "cos_phase": "e2213",
+            "sin": "e2216",
+            "sin_phase": "e2213"
+          },
+          "second_rotor": {
+            "cos": "e2226",
+            "cos_phase": "e2225",
+            "sin": "e2228",
+            "sin_phase": "e2225"
+          },
+          "relative_phase": "e10340",
+          "relative_cosine": "e10341",
+          "relative_sine": "e10342",
+          "cosine_equality_zero_node": "e10351",
+          "sine_equality_zero_node": "e10352",
+          "unit_circle_one_nodes": [
+            "e9712",
+            "e10144",
+            "e10355"
+          ]
+        },
+        {
+          "sample": 199,
+          "first_rotor": {
+            "cos": "e2430",
+            "cos_phase": "e2429",
+            "sin": "e2432",
+            "sin_phase": "e2429"
+          },
+          "second_rotor": {
+            "cos": "e2442",
+            "cos_phase": "e2441",
+            "sin": "e2444",
+            "sin_phase": "e2441"
+          },
+          "relative_phase": "e10357",
+          "relative_cosine": "e10358",
+          "relative_sine": "e10359",
+          "cosine_equality_zero_node": "e10368",
+          "sine_equality_zero_node": "e10369",
+          "unit_circle_one_nodes": [
+            "e9733",
+            "e10162",
+            "e10372"
+          ]
+        }
+      ],
+      "new_nodes": [
+        "e10166",
+        "e10167",
+        "e10168",
+        "e10169",
+        "e10170",
+        "e10171",
+        "e10172",
+        "e10173",
+        "e10174",
+        "e10175",
+        "e10176",
+        "e10177",
+        "e10178",
+        "e10179",
+        "e10180",
+        "e10181",
+        "e10182",
+        "e10183",
+        "e10184",
+        "e10185",
+        "e10186",
+        "e10187",
+        "e10188",
+        "e10189",
+        "e10190",
+        "e10191",
+        "e10192",
+        "e10193",
+        "e10194",
+        "e10195",
+        "e10196",
+        "e10197",
+        "e10198",
+        "e10199",
+        "e10200",
+        "e10201",
+        "e10202",
+        "e10203",
+        "e10204",
+        "e10205",
+        "e10206",
+        "e10207",
+        "e10208",
+        "e10209",
+        "e10210",
+        "e10211",
+        "e10212",
+        "e10213",
+        "e10214",
+        "e10215",
+        "e10216",
+        "e10217",
+        "e10218",
+        "e10219",
+        "e10220",
+        "e10221",
+        "e10222",
+        "e10223",
+        "e10224",
+        "e10225",
+        "e10226",
+        "e10227",
+        "e10228",
+        "e10229",
+        "e10230",
+        "e10231",
+        "e10232",
+        "e10233",
+        "e10234",
+        "e10235",
+        "e10236",
+        "e10237",
+        "e10238",
+        "e10239",
+        "e10240",
+        "e10241",
+        "e10242",
+        "e10243",
+        "e10244",
+        "e10245",
+        "e10246",
+        "e10247",
+        "e10248",
+        "e10249",
+        "e10250",
+        "e10251",
+        "e10252",
+        "e10253",
+        "e10254",
+        "e10255",
+        "e10256",
+        "e10257",
+        "e10258",
+        "e10259",
+        "e10260",
+        "e10261",
+        "e10262",
+        "e10263",
+        "e10264",
+        "e10265",
+        "e10266",
+        "e10267",
+        "e10268",
+        "e10269",
+        "e10270",
+        "e10271",
+        "e10272",
+        "e10273",
+        "e10274",
+        "e10275",
+        "e10276",
+        "e10277",
+        "e10278",
+        "e10279",
+        "e10280",
+        "e10281",
+        "e10282",
+        "e10283",
+        "e10284",
+        "e10285",
+        "e10286",
+        "e10287",
+        "e10288",
+        "e10289",
+        "e10290",
+        "e10291",
+        "e10292",
+        "e10293",
+        "e10294",
+        "e10295",
+        "e10296",
+        "e10297",
+        "e10298",
+        "e10299",
+        "e10300",
+        "e10301",
+        "e10302",
+        "e10303",
+        "e10304",
+        "e10305",
+        "e10306",
+        "e10307",
+        "e10308",
+        "e10309",
+        "e10310",
+        "e10311",
+        "e10312",
+        "e10313",
+        "e10314",
+        "e10315",
+        "e10316",
+        "e10317",
+        "e10318",
+        "e10319",
+        "e10320",
+        "e10321",
+        "e10322",
+        "e10323",
+        "e10324",
+        "e10325",
+        "e10326",
+        "e10327",
+        "e10328",
+        "e10329",
+        "e10330",
+        "e10331",
+        "e10332",
+        "e10333",
+        "e10334",
+        "e10335",
+        "e10336",
+        "e10337",
+        "e10338",
+        "e10339",
+        "e10340",
+        "e10341",
+        "e10342",
+        "e10343",
+        "e10344",
+        "e10345",
+        "e10346",
+        "e10347",
+        "e10348",
+        "e10349",
+        "e10350",
+        "e10351",
+        "e10352",
+        "e10353",
+        "e10354",
+        "e10355",
+        "e10356",
+        "e10357",
+        "e10358",
+        "e10359",
+        "e10360",
+        "e10361",
+        "e10362",
+        "e10363",
+        "e10364",
+        "e10365",
+        "e10366",
+        "e10367",
+        "e10368",
+        "e10369",
+        "e10370",
+        "e10371",
+        "e10372"
+      ],
+      "source_hashes": {
+        "experiments\\global_exclusion_continue_2026_11_01\\dreal\\native_smt.py": "a15bda3919d094d7fd2946f4f10fae371a686f7fb5053514304112165ec26cda",
+        "risley_lattice\\exact_native_accuracy.py": "2ae1759e065f9a25e4ff87a70b0d5a9949540228029c9d703f694d438164d190",
+        "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+        "risley_lattice\\fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+        "risley_lattice\\optical_margin_sharpening_2026_09_27.py": "d9d10709644ec87b8a4df9035f4b05f4d51de6ef7c32a08d2c5b121afde4f6c4",
+        "risley_lattice\\output_transmission_refinement_2026_09_27.py": "b3c5aaa217414fd8691f7b33a0e8061aa19968cbe1c173af1417e5ff29fc8886",
+        "risley_lattice\\output_transmission_margins_2026_09_27.py": "58bd0cbdd3db9d3155b2ec5681378a4ed36ccde3ec12b75301e28c50fd41337c",
+        "experiments\\global_joint_exclusion_2026_11_01\\ibex\\paired_rotor_constraints.py": "e88577e051d77952fe2e6f252caec826526f3f9757a27aabccb0fb6ae15155ff"
+      },
+      "original_header_binding": "c793cc8590707e0aa8f58ab6dbf3a1ec34deba45ac0c339445a812672203a9b6",
+      "record_sha256": "f73a2ac14ee3ab211e06db0ddf72d26c848ece2416f61aa5f52450f6f13d6148",
+      "exact_identity": "theta_j=sigma*theta_i+delta; cosine/sine addition",
+      "valid_with_independent_pi_and_degree_outer_constants": true,
+      "original_native_prior_unchanged": true,
+      "no_extra_decision_variables": true,
+      "near_collision_assumption_added": false,
+      "conditional_optical_margins_added": false,
+      "candidate_or_truth_read": false,
+      "global_recovery_proved": false
+    },
+    {
+      "schema": "exact_paired_native_rotor_constraints.v1",
+      "ordered_pair": [
+        1,
+        2
+      ],
+      "sigma": 1,
+      "sample_indices": [
+        0,
+        1,
+        2,
+        10,
+        20,
+        35,
+        50,
+        75,
+        100,
+        125,
+        150,
+        199
+      ],
+      "unit_circle_relations": true,
+      "bindings": [
+        {
+          "sample": 0,
+          "first_rotor": {
+            "cos": "e47",
+            "cos_phase": "e46",
+            "sin": "e49",
+            "sin_phase": "e46"
+          },
+          "second_rotor": {
+            "cos": "e54",
+            "cos_phase": "e53",
+            "sin": "e56",
+            "sin_phase": "e53"
+          },
+          "relative_phase": "e10377",
+          "relative_cosine": "e10378",
+          "relative_sine": "e10379",
+          "cosine_equality_zero_node": "e10386",
+          "sine_equality_zero_node": "e10387",
+          "unit_circle_one_nodes": [
+            "e9505",
+            "e9964",
+            "e10390"
+          ]
+        },
+        {
+          "sample": 1,
+          "first_rotor": {
+            "cos": "e276",
+            "cos_phase": "e275",
+            "sin": "e278",
+            "sin_phase": "e275"
+          },
+          "second_rotor": {
+            "cos": "e282",
+            "cos_phase": "e281",
+            "sin": "e284",
+            "sin_phase": "e281"
+          },
+          "relative_phase": "e10392",
+          "relative_cosine": "e10393",
+          "relative_sine": "e10394",
+          "cosine_equality_zero_node": "e10401",
+          "sine_equality_zero_node": "e10402",
+          "unit_circle_one_nodes": [
+            "e9526",
+            "e9982",
+            "e10405"
+          ]
+        },
+        {
+          "sample": 2,
+          "first_rotor": {
+            "cos": "e492",
+            "cos_phase": "e491",
+            "sin": "e494",
+            "sin_phase": "e491"
+          },
+          "second_rotor": {
+            "cos": "e498",
+            "cos_phase": "e497",
+            "sin": "e500",
+            "sin_phase": "e497"
+          },
+          "relative_phase": "e10407",
+          "relative_cosine": "e10408",
+          "relative_sine": "e10409",
+          "cosine_equality_zero_node": "e10416",
+          "sine_equality_zero_node": "e10417",
+          "unit_circle_one_nodes": [
+            "e9547",
+            "e10000",
+            "e10420"
+          ]
+        },
+        {
+          "sample": 10,
+          "first_rotor": {
+            "cos": "e708",
+            "cos_phase": "e707",
+            "sin": "e710",
+            "sin_phase": "e707"
+          },
+          "second_rotor": {
+            "cos": "e714",
+            "cos_phase": "e713",
+            "sin": "e716",
+            "sin_phase": "e713"
+          },
+          "relative_phase": "e10422",
+          "relative_cosine": "e10423",
+          "relative_sine": "e10424",
+          "cosine_equality_zero_node": "e10431",
+          "sine_equality_zero_node": "e10432",
+          "unit_circle_one_nodes": [
+            "e9568",
+            "e10018",
+            "e10435"
+          ]
+        },
+        {
+          "sample": 20,
+          "first_rotor": {
+            "cos": "e924",
+            "cos_phase": "e923",
+            "sin": "e926",
+            "sin_phase": "e923"
+          },
+          "second_rotor": {
+            "cos": "e930",
+            "cos_phase": "e929",
+            "sin": "e932",
+            "sin_phase": "e929"
+          },
+          "relative_phase": "e10437",
+          "relative_cosine": "e10438",
+          "relative_sine": "e10439",
+          "cosine_equality_zero_node": "e10446",
+          "sine_equality_zero_node": "e10447",
+          "unit_circle_one_nodes": [
+            "e9589",
+            "e10036",
+            "e10450"
+          ]
+        },
+        {
+          "sample": 35,
+          "first_rotor": {
+            "cos": "e1140",
+            "cos_phase": "e1139",
+            "sin": "e1142",
+            "sin_phase": "e1139"
+          },
+          "second_rotor": {
+            "cos": "e1146",
+            "cos_phase": "e1145",
+            "sin": "e1148",
+            "sin_phase": "e1145"
+          },
+          "relative_phase": "e10452",
+          "relative_cosine": "e10453",
+          "relative_sine": "e10454",
+          "cosine_equality_zero_node": "e10461",
+          "sine_equality_zero_node": "e10462",
+          "unit_circle_one_nodes": [
+            "e9610",
+            "e10054",
+            "e10465"
+          ]
+        },
+        {
+          "sample": 50,
+          "first_rotor": {
+            "cos": "e1356",
+            "cos_phase": "e1355",
+            "sin": "e1358",
+            "sin_phase": "e1355"
+          },
+          "second_rotor": {
+            "cos": "e1362",
+            "cos_phase": "e1361",
+            "sin": "e1364",
+            "sin_phase": "e1361"
+          },
+          "relative_phase": "e10467",
+          "relative_cosine": "e10468",
+          "relative_sine": "e10469",
+          "cosine_equality_zero_node": "e10476",
+          "sine_equality_zero_node": "e10477",
+          "unit_circle_one_nodes": [
+            "e9631",
+            "e10072",
+            "e10480"
+          ]
+        },
+        {
+          "sample": 75,
+          "first_rotor": {
+            "cos": "e1572",
+            "cos_phase": "e1571",
+            "sin": "e1574",
+            "sin_phase": "e1571"
+          },
+          "second_rotor": {
+            "cos": "e1578",
+            "cos_phase": "e1577",
+            "sin": "e1580",
+            "sin_phase": "e1577"
+          },
+          "relative_phase": "e10482",
+          "relative_cosine": "e10483",
+          "relative_sine": "e10484",
+          "cosine_equality_zero_node": "e10491",
+          "sine_equality_zero_node": "e10492",
+          "unit_circle_one_nodes": [
+            "e9652",
+            "e10090",
+            "e10495"
+          ]
+        },
+        {
+          "sample": 100,
+          "first_rotor": {
+            "cos": "e1788",
+            "cos_phase": "e1787",
+            "sin": "e1790",
+            "sin_phase": "e1787"
+          },
+          "second_rotor": {
+            "cos": "e1794",
+            "cos_phase": "e1793",
+            "sin": "e1796",
+            "sin_phase": "e1793"
+          },
+          "relative_phase": "e10497",
+          "relative_cosine": "e10498",
+          "relative_sine": "e10499",
+          "cosine_equality_zero_node": "e10506",
+          "sine_equality_zero_node": "e10507",
+          "unit_circle_one_nodes": [
+            "e9673",
+            "e10108",
+            "e10510"
+          ]
+        },
+        {
+          "sample": 125,
+          "first_rotor": {
+            "cos": "e2004",
+            "cos_phase": "e2003",
+            "sin": "e2006",
+            "sin_phase": "e2003"
+          },
+          "second_rotor": {
+            "cos": "e2010",
+            "cos_phase": "e2009",
+            "sin": "e2012",
+            "sin_phase": "e2009"
+          },
+          "relative_phase": "e10512",
+          "relative_cosine": "e10513",
+          "relative_sine": "e10514",
+          "cosine_equality_zero_node": "e10521",
+          "sine_equality_zero_node": "e10522",
+          "unit_circle_one_nodes": [
+            "e9694",
+            "e10126",
+            "e10525"
+          ]
+        },
+        {
+          "sample": 150,
+          "first_rotor": {
+            "cos": "e2220",
+            "cos_phase": "e2219",
+            "sin": "e2222",
+            "sin_phase": "e2219"
+          },
+          "second_rotor": {
+            "cos": "e2226",
+            "cos_phase": "e2225",
+            "sin": "e2228",
+            "sin_phase": "e2225"
+          },
+          "relative_phase": "e10527",
+          "relative_cosine": "e10528",
+          "relative_sine": "e10529",
+          "cosine_equality_zero_node": "e10536",
+          "sine_equality_zero_node": "e10537",
+          "unit_circle_one_nodes": [
+            "e9715",
+            "e10144",
+            "e10540"
+          ]
+        },
+        {
+          "sample": 199,
+          "first_rotor": {
+            "cos": "e2436",
+            "cos_phase": "e2435",
+            "sin": "e2438",
+            "sin_phase": "e2435"
+          },
+          "second_rotor": {
+            "cos": "e2442",
+            "cos_phase": "e2441",
+            "sin": "e2444",
+            "sin_phase": "e2441"
+          },
+          "relative_phase": "e10542",
+          "relative_cosine": "e10543",
+          "relative_sine": "e10544",
+          "cosine_equality_zero_node": "e10551",
+          "sine_equality_zero_node": "e10552",
+          "unit_circle_one_nodes": [
+            "e9736",
+            "e10162",
+            "e10555"
+          ]
+        }
+      ],
+      "new_nodes": [
+        "e10373",
+        "e10374",
+        "e10375",
+        "e10376",
+        "e10377",
+        "e10378",
+        "e10379",
+        "e10380",
+        "e10381",
+        "e10382",
+        "e10383",
+        "e10384",
+        "e10385",
+        "e10386",
+        "e10387",
+        "e10388",
+        "e10389",
+        "e10390",
+        "e10391",
+        "e10392",
+        "e10393",
+        "e10394",
+        "e10395",
+        "e10396",
+        "e10397",
+        "e10398",
+        "e10399",
+        "e10400",
+        "e10401",
+        "e10402",
+        "e10403",
+        "e10404",
+        "e10405",
+        "e10406",
+        "e10407",
+        "e10408",
+        "e10409",
+        "e10410",
+        "e10411",
+        "e10412",
+        "e10413",
+        "e10414",
+        "e10415",
+        "e10416",
+        "e10417",
+        "e10418",
+        "e10419",
+        "e10420",
+        "e10421",
+        "e10422",
+        "e10423",
+        "e10424",
+        "e10425",
+        "e10426",
+        "e10427",
+        "e10428",
+        "e10429",
+        "e10430",
+        "e10431",
+        "e10432",
+        "e10433",
+        "e10434",
+        "e10435",
+        "e10436",
+        "e10437",
+        "e10438",
+        "e10439",
+        "e10440",
+        "e10441",
+        "e10442",
+        "e10443",
+        "e10444",
+        "e10445",
+        "e10446",
+        "e10447",
+        "e10448",
+        "e10449",
+        "e10450",
+        "e10451",
+        "e10452",
+        "e10453",
+        "e10454",
+        "e10455",
+        "e10456",
+        "e10457",
+        "e10458",
+        "e10459",
+        "e10460",
+        "e10461",
+        "e10462",
+        "e10463",
+        "e10464",
+        "e10465",
+        "e10466",
+        "e10467",
+        "e10468",
+        "e10469",
+        "e10470",
+        "e10471",
+        "e10472",
+        "e10473",
+        "e10474",
+        "e10475",
+        "e10476",
+        "e10477",
+        "e10478",
+        "e10479",
+        "e10480",
+        "e10481",
+        "e10482",
+        "e10483",
+        "e10484",
+        "e10485",
+        "e10486",
+        "e10487",
+        "e10488",
+        "e10489",
+        "e10490",
+        "e10491",
+        "e10492",
+        "e10493",
+        "e10494",
+        "e10495",
+        "e10496",
+        "e10497",
+        "e10498",
+        "e10499",
+        "e10500",
+        "e10501",
+        "e10502",
+        "e10503",
+        "e10504",
+        "e10505",
+        "e10506",
+        "e10507",
+        "e10508",
+        "e10509",
+        "e10510",
+        "e10511",
+        "e10512",
+        "e10513",
+        "e10514",
+        "e10515",
+        "e10516",
+        "e10517",
+        "e10518",
+        "e10519",
+        "e10520",
+        "e10521",
+        "e10522",
+        "e10523",
+        "e10524",
+        "e10525",
+        "e10526",
+        "e10527",
+        "e10528",
+        "e10529",
+        "e10530",
+        "e10531",
+        "e10532",
+        "e10533",
+        "e10534",
+        "e10535",
+        "e10536",
+        "e10537",
+        "e10538",
+        "e10539",
+        "e10540",
+        "e10541",
+        "e10542",
+        "e10543",
+        "e10544",
+        "e10545",
+        "e10546",
+        "e10547",
+        "e10548",
+        "e10549",
+        "e10550",
+        "e10551",
+        "e10552",
+        "e10553",
+        "e10554",
+        "e10555"
+      ],
+      "source_hashes": {
+        "experiments\\global_exclusion_continue_2026_11_01\\dreal\\native_smt.py": "a15bda3919d094d7fd2946f4f10fae371a686f7fb5053514304112165ec26cda",
+        "risley_lattice\\exact_native_accuracy.py": "2ae1759e065f9a25e4ff87a70b0d5a9949540228029c9d703f694d438164d190",
+        "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+        "risley_lattice\\fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+        "risley_lattice\\optical_margin_sharpening_2026_09_27.py": "d9d10709644ec87b8a4df9035f4b05f4d51de6ef7c32a08d2c5b121afde4f6c4",
+        "risley_lattice\\output_transmission_refinement_2026_09_27.py": "b3c5aaa217414fd8691f7b33a0e8061aa19968cbe1c173af1417e5ff29fc8886",
+        "risley_lattice\\output_transmission_margins_2026_09_27.py": "58bd0cbdd3db9d3155b2ec5681378a4ed36ccde3ec12b75301e28c50fd41337c",
+        "experiments\\global_joint_exclusion_2026_11_01\\ibex\\paired_rotor_constraints.py": "e88577e051d77952fe2e6f252caec826526f3f9757a27aabccb0fb6ae15155ff"
+      },
+      "original_header_binding": "c793cc8590707e0aa8f58ab6dbf3a1ec34deba45ac0c339445a812672203a9b6",
+      "record_sha256": "f73a2ac14ee3ab211e06db0ddf72d26c848ece2416f61aa5f52450f6f13d6148",
+      "exact_identity": "theta_j=sigma*theta_i+delta; cosine/sine addition",
+      "valid_with_independent_pi_and_degree_outer_constants": true,
+      "original_native_prior_unchanged": true,
+      "no_extra_decision_variables": true,
+      "near_collision_assumption_added": false,
+      "conditional_optical_margins_added": false,
+      "candidate_or_truth_read": false,
+      "global_recovery_proved": false
+    },
+    {
+      "schema": "exact_paired_native_rotor_constraints.v1",
+      "ordered_pair": [
+        1,
+        2
+      ],
+      "sigma": -1,
+      "sample_indices": [
+        0,
+        1,
+        2,
+        10,
+        20,
+        35,
+        50,
+        75,
+        100,
+        125,
+        150,
+        199
+      ],
+      "unit_circle_relations": true,
+      "bindings": [
+        {
+          "sample": 0,
+          "first_rotor": {
+            "cos": "e47",
+            "cos_phase": "e46",
+            "sin": "e49",
+            "sin_phase": "e46"
+          },
+          "second_rotor": {
+            "cos": "e54",
+            "cos_phase": "e53",
+            "sin": "e56",
+            "sin_phase": "e53"
+          },
+          "relative_phase": "e10560",
+          "relative_cosine": "e10561",
+          "relative_sine": "e10562",
+          "cosine_equality_zero_node": "e10571",
+          "sine_equality_zero_node": "e10572",
+          "unit_circle_one_nodes": [
+            "e9505",
+            "e9964",
+            "e10575"
+          ]
+        },
+        {
+          "sample": 1,
+          "first_rotor": {
+            "cos": "e276",
+            "cos_phase": "e275",
+            "sin": "e278",
+            "sin_phase": "e275"
+          },
+          "second_rotor": {
+            "cos": "e282",
+            "cos_phase": "e281",
+            "sin": "e284",
+            "sin_phase": "e281"
+          },
+          "relative_phase": "e10577",
+          "relative_cosine": "e10578",
+          "relative_sine": "e10579",
+          "cosine_equality_zero_node": "e10588",
+          "sine_equality_zero_node": "e10589",
+          "unit_circle_one_nodes": [
+            "e9526",
+            "e9982",
+            "e10592"
+          ]
+        },
+        {
+          "sample": 2,
+          "first_rotor": {
+            "cos": "e492",
+            "cos_phase": "e491",
+            "sin": "e494",
+            "sin_phase": "e491"
+          },
+          "second_rotor": {
+            "cos": "e498",
+            "cos_phase": "e497",
+            "sin": "e500",
+            "sin_phase": "e497"
+          },
+          "relative_phase": "e10594",
+          "relative_cosine": "e10595",
+          "relative_sine": "e10596",
+          "cosine_equality_zero_node": "e10605",
+          "sine_equality_zero_node": "e10606",
+          "unit_circle_one_nodes": [
+            "e9547",
+            "e10000",
+            "e10609"
+          ]
+        },
+        {
+          "sample": 10,
+          "first_rotor": {
+            "cos": "e708",
+            "cos_phase": "e707",
+            "sin": "e710",
+            "sin_phase": "e707"
+          },
+          "second_rotor": {
+            "cos": "e714",
+            "cos_phase": "e713",
+            "sin": "e716",
+            "sin_phase": "e713"
+          },
+          "relative_phase": "e10611",
+          "relative_cosine": "e10612",
+          "relative_sine": "e10613",
+          "cosine_equality_zero_node": "e10622",
+          "sine_equality_zero_node": "e10623",
+          "unit_circle_one_nodes": [
+            "e9568",
+            "e10018",
+            "e10626"
+          ]
+        },
+        {
+          "sample": 20,
+          "first_rotor": {
+            "cos": "e924",
+            "cos_phase": "e923",
+            "sin": "e926",
+            "sin_phase": "e923"
+          },
+          "second_rotor": {
+            "cos": "e930",
+            "cos_phase": "e929",
+            "sin": "e932",
+            "sin_phase": "e929"
+          },
+          "relative_phase": "e10628",
+          "relative_cosine": "e10629",
+          "relative_sine": "e10630",
+          "cosine_equality_zero_node": "e10639",
+          "sine_equality_zero_node": "e10640",
+          "unit_circle_one_nodes": [
+            "e9589",
+            "e10036",
+            "e10643"
+          ]
+        },
+        {
+          "sample": 35,
+          "first_rotor": {
+            "cos": "e1140",
+            "cos_phase": "e1139",
+            "sin": "e1142",
+            "sin_phase": "e1139"
+          },
+          "second_rotor": {
+            "cos": "e1146",
+            "cos_phase": "e1145",
+            "sin": "e1148",
+            "sin_phase": "e1145"
+          },
+          "relative_phase": "e10645",
+          "relative_cosine": "e10646",
+          "relative_sine": "e10647",
+          "cosine_equality_zero_node": "e10656",
+          "sine_equality_zero_node": "e10657",
+          "unit_circle_one_nodes": [
+            "e9610",
+            "e10054",
+            "e10660"
+          ]
+        },
+        {
+          "sample": 50,
+          "first_rotor": {
+            "cos": "e1356",
+            "cos_phase": "e1355",
+            "sin": "e1358",
+            "sin_phase": "e1355"
+          },
+          "second_rotor": {
+            "cos": "e1362",
+            "cos_phase": "e1361",
+            "sin": "e1364",
+            "sin_phase": "e1361"
+          },
+          "relative_phase": "e10662",
+          "relative_cosine": "e10663",
+          "relative_sine": "e10664",
+          "cosine_equality_zero_node": "e10673",
+          "sine_equality_zero_node": "e10674",
+          "unit_circle_one_nodes": [
+            "e9631",
+            "e10072",
+            "e10677"
+          ]
+        },
+        {
+          "sample": 75,
+          "first_rotor": {
+            "cos": "e1572",
+            "cos_phase": "e1571",
+            "sin": "e1574",
+            "sin_phase": "e1571"
+          },
+          "second_rotor": {
+            "cos": "e1578",
+            "cos_phase": "e1577",
+            "sin": "e1580",
+            "sin_phase": "e1577"
+          },
+          "relative_phase": "e10679",
+          "relative_cosine": "e10680",
+          "relative_sine": "e10681",
+          "cosine_equality_zero_node": "e10690",
+          "sine_equality_zero_node": "e10691",
+          "unit_circle_one_nodes": [
+            "e9652",
+            "e10090",
+            "e10694"
+          ]
+        },
+        {
+          "sample": 100,
+          "first_rotor": {
+            "cos": "e1788",
+            "cos_phase": "e1787",
+            "sin": "e1790",
+            "sin_phase": "e1787"
+          },
+          "second_rotor": {
+            "cos": "e1794",
+            "cos_phase": "e1793",
+            "sin": "e1796",
+            "sin_phase": "e1793"
+          },
+          "relative_phase": "e10696",
+          "relative_cosine": "e10697",
+          "relative_sine": "e10698",
+          "cosine_equality_zero_node": "e10707",
+          "sine_equality_zero_node": "e10708",
+          "unit_circle_one_nodes": [
+            "e9673",
+            "e10108",
+            "e10711"
+          ]
+        },
+        {
+          "sample": 125,
+          "first_rotor": {
+            "cos": "e2004",
+            "cos_phase": "e2003",
+            "sin": "e2006",
+            "sin_phase": "e2003"
+          },
+          "second_rotor": {
+            "cos": "e2010",
+            "cos_phase": "e2009",
+            "sin": "e2012",
+            "sin_phase": "e2009"
+          },
+          "relative_phase": "e10713",
+          "relative_cosine": "e10714",
+          "relative_sine": "e10715",
+          "cosine_equality_zero_node": "e10724",
+          "sine_equality_zero_node": "e10725",
+          "unit_circle_one_nodes": [
+            "e9694",
+            "e10126",
+            "e10728"
+          ]
+        },
+        {
+          "sample": 150,
+          "first_rotor": {
+            "cos": "e2220",
+            "cos_phase": "e2219",
+            "sin": "e2222",
+            "sin_phase": "e2219"
+          },
+          "second_rotor": {
+            "cos": "e2226",
+            "cos_phase": "e2225",
+            "sin": "e2228",
+            "sin_phase": "e2225"
+          },
+          "relative_phase": "e10730",
+          "relative_cosine": "e10731",
+          "relative_sine": "e10732",
+          "cosine_equality_zero_node": "e10741",
+          "sine_equality_zero_node": "e10742",
+          "unit_circle_one_nodes": [
+            "e9715",
+            "e10144",
+            "e10745"
+          ]
+        },
+        {
+          "sample": 199,
+          "first_rotor": {
+            "cos": "e2436",
+            "cos_phase": "e2435",
+            "sin": "e2438",
+            "sin_phase": "e2435"
+          },
+          "second_rotor": {
+            "cos": "e2442",
+            "cos_phase": "e2441",
+            "sin": "e2444",
+            "sin_phase": "e2441"
+          },
+          "relative_phase": "e10747",
+          "relative_cosine": "e10748",
+          "relative_sine": "e10749",
+          "cosine_equality_zero_node": "e10758",
+          "sine_equality_zero_node": "e10759",
+          "unit_circle_one_nodes": [
+            "e9736",
+            "e10162",
+            "e10762"
+          ]
+        }
+      ],
+      "new_nodes": [
+        "e10556",
+        "e10557",
+        "e10558",
+        "e10559",
+        "e10560",
+        "e10561",
+        "e10562",
+        "e10563",
+        "e10564",
+        "e10565",
+        "e10566",
+        "e10567",
+        "e10568",
+        "e10569",
+        "e10570",
+        "e10571",
+        "e10572",
+        "e10573",
+        "e10574",
+        "e10575",
+        "e10576",
+        "e10577",
+        "e10578",
+        "e10579",
+        "e10580",
+        "e10581",
+        "e10582",
+        "e10583",
+        "e10584",
+        "e10585",
+        "e10586",
+        "e10587",
+        "e10588",
+        "e10589",
+        "e10590",
+        "e10591",
+        "e10592",
+        "e10593",
+        "e10594",
+        "e10595",
+        "e10596",
+        "e10597",
+        "e10598",
+        "e10599",
+        "e10600",
+        "e10601",
+        "e10602",
+        "e10603",
+        "e10604",
+        "e10605",
+        "e10606",
+        "e10607",
+        "e10608",
+        "e10609",
+        "e10610",
+        "e10611",
+        "e10612",
+        "e10613",
+        "e10614",
+        "e10615",
+        "e10616",
+        "e10617",
+        "e10618",
+        "e10619",
+        "e10620",
+        "e10621",
+        "e10622",
+        "e10623",
+        "e10624",
+        "e10625",
+        "e10626",
+        "e10627",
+        "e10628",
+        "e10629",
+        "e10630",
+        "e10631",
+        "e10632",
+        "e10633",
+        "e10634",
+        "e10635",
+        "e10636",
+        "e10637",
+        "e10638",
+        "e10639",
+        "e10640",
+        "e10641",
+        "e10642",
+        "e10643",
+        "e10644",
+        "e10645",
+        "e10646",
+        "e10647",
+        "e10648",
+        "e10649",
+        "e10650",
+        "e10651",
+        "e10652",
+        "e10653",
+        "e10654",
+        "e10655",
+        "e10656",
+        "e10657",
+        "e10658",
+        "e10659",
+        "e10660",
+        "e10661",
+        "e10662",
+        "e10663",
+        "e10664",
+        "e10665",
+        "e10666",
+        "e10667",
+        "e10668",
+        "e10669",
+        "e10670",
+        "e10671",
+        "e10672",
+        "e10673",
+        "e10674",
+        "e10675",
+        "e10676",
+        "e10677",
+        "e10678",
+        "e10679",
+        "e10680",
+        "e10681",
+        "e10682",
+        "e10683",
+        "e10684",
+        "e10685",
+        "e10686",
+        "e10687",
+        "e10688",
+        "e10689",
+        "e10690",
+        "e10691",
+        "e10692",
+        "e10693",
+        "e10694",
+        "e10695",
+        "e10696",
+        "e10697",
+        "e10698",
+        "e10699",
+        "e10700",
+        "e10701",
+        "e10702",
+        "e10703",
+        "e10704",
+        "e10705",
+        "e10706",
+        "e10707",
+        "e10708",
+        "e10709",
+        "e10710",
+        "e10711",
+        "e10712",
+        "e10713",
+        "e10714",
+        "e10715",
+        "e10716",
+        "e10717",
+        "e10718",
+        "e10719",
+        "e10720",
+        "e10721",
+        "e10722",
+        "e10723",
+        "e10724",
+        "e10725",
+        "e10726",
+        "e10727",
+        "e10728",
+        "e10729",
+        "e10730",
+        "e10731",
+        "e10732",
+        "e10733",
+        "e10734",
+        "e10735",
+        "e10736",
+        "e10737",
+        "e10738",
+        "e10739",
+        "e10740",
+        "e10741",
+        "e10742",
+        "e10743",
+        "e10744",
+        "e10745",
+        "e10746",
+        "e10747",
+        "e10748",
+        "e10749",
+        "e10750",
+        "e10751",
+        "e10752",
+        "e10753",
+        "e10754",
+        "e10755",
+        "e10756",
+        "e10757",
+        "e10758",
+        "e10759",
+        "e10760",
+        "e10761",
+        "e10762"
+      ],
+      "source_hashes": {
+        "experiments\\global_exclusion_continue_2026_11_01\\dreal\\native_smt.py": "a15bda3919d094d7fd2946f4f10fae371a686f7fb5053514304112165ec26cda",
+        "risley_lattice\\exact_native_accuracy.py": "2ae1759e065f9a25e4ff87a70b0d5a9949540228029c9d703f694d438164d190",
+        "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+        "risley_lattice\\fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+        "risley_lattice\\optical_margin_sharpening_2026_09_27.py": "d9d10709644ec87b8a4df9035f4b05f4d51de6ef7c32a08d2c5b121afde4f6c4",
+        "risley_lattice\\output_transmission_refinement_2026_09_27.py": "b3c5aaa217414fd8691f7b33a0e8061aa19968cbe1c173af1417e5ff29fc8886",
+        "risley_lattice\\output_transmission_margins_2026_09_27.py": "58bd0cbdd3db9d3155b2ec5681378a4ed36ccde3ec12b75301e28c50fd41337c",
+        "experiments\\global_joint_exclusion_2026_11_01\\ibex\\paired_rotor_constraints.py": "e88577e051d77952fe2e6f252caec826526f3f9757a27aabccb0fb6ae15155ff"
+      },
+      "original_header_binding": "c793cc8590707e0aa8f58ab6dbf3a1ec34deba45ac0c339445a812672203a9b6",
+      "record_sha256": "f73a2ac14ee3ab211e06db0ddf72d26c848ece2416f61aa5f52450f6f13d6148",
+      "exact_identity": "theta_j=sigma*theta_i+delta; cosine/sine addition",
+      "valid_with_independent_pi_and_degree_outer_constants": true,
+      "original_native_prior_unchanged": true,
+      "no_extra_decision_variables": true,
+      "near_collision_assumption_added": false,
+      "conditional_optical_margins_added": false,
+      "candidate_or_truth_read": false,
+      "global_recovery_proved": false
+    }
+  ],
+  "zero_time_rotor": true,
+  "zero_time_rotor_proof": {
+    "certificate_sha256": "ce713d470e53d5bd8dbf223bbaa08c0d0bbe0ff0091cf110f0f2cc6afb0f5aca",
+    "source_hashes": {
+      "experiments\\global_joint_exclusion_2026_11_01\\algebra\\zero_time_rotor_cut.py": "f884eced32ffe6aaf0d0bac8b656576b17b8b0090a90fe80c0eca446edd9c8f0",
+      "experiments\\global_joint_exclusion_2026_11_01\\algebra\\zero_time_beam_bound.py": "84bb13bb0439c874a043c738a1af866738ab5a2f0f35add5b7d80fdc980c853b",
+      "experiments\\global_joint_exclusion_2026_11_01\\algebra\\native_signed_cone.py": "36dea253464a7a2bb4092f0fa2771c7f6bc52e86298a143c40c7f53f06d6e297",
+      "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3",
+      "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+      "risley_lattice\\fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+      "paper\\RAY_TRANSFER_ELIMINATION.md": "a72b821658350b3999bbb6dd6fbcc8ddc19649bea9b8ed65d00136e67c8daaca",
+      "paper\\OPTICAL_SHARED_CUT_2026_09_27.md": "6e7f14d81d24e0a45a7afc66ba5807d2e54ab6f1da0c6cb6669d5aef7eb606f1"
+    },
+    "exact_record_replay_passed": true,
+    "sample": 0,
+    "axis": 1,
+    "sign": 1,
+    "threshold": "9/50",
+    "sum_node": "e10793",
+    "glass_coefficient_nodes": [
+      "e10766",
+      "e10776",
+      "e10786"
+    ],
+    "stage_unit_root_lowers": [
+      "4301542865131143967030315389115691845/5316911983139663491615228241121378304",
+      "252487274897249264936100718254524070429/340282366920938463463374607431768211456",
+      "222764218601872143679589670530404517209/340282366920938463463374607431768211456"
+    ],
+    "no_later_time_application": true,
+    "no_additional_decision_variables": true
+  },
+  "zero_time_cell": true,
+  "zero_time_cell_proof": {
+    "source_hashes": {
+      "experiments\\global_joint_exclusion_2026_11_01\\algebra\\zero_time_cell.py": "89080be566bc5077cf3c88fea12c6c64cfd2860acb914fb464a67e74c83d0e10",
+      "experiments\\global_joint_exclusion_2026_11_01\\algebra\\zero_time_beam_bound.py": "84bb13bb0439c874a043c738a1af866738ab5a2f0f35add5b7d80fdc980c853b",
+      "experiments\\global_joint_exclusion_2026_11_01\\algebra\\native_signed_cone.py": "36dea253464a7a2bb4092f0fa2771c7f6bc52e86298a143c40c7f53f06d6e297",
+      "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3",
+      "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+      "risley_lattice\\fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+      "paper\\RAY_TRANSFER_ELIMINATION.md": "a72b821658350b3999bbb6dd6fbcc8ddc19649bea9b8ed65d00136e67c8daaca",
+      "experiments\\global_joint_exclusion_2026_11_01\\algebra\\zero_time_cell_guarded.py": "d903a018f984fa89ef5429084911dfa28451c845226ea9c0dc29fcabad687e77"
+    },
+    "certificate_sha256": "11d08332cc51cfd92eaca7dc8c311f245a6f3c1949c5e405d7b56d7234f7a9e0",
+    "exact_record_replay_passed": true,
+    "sample": 0,
+    "axis": 1,
+    "model": "independent_axis",
+    "clock": "ideal_k_over_20",
+    "exact_eta": "3022314549036573/302231454903657293676544",
+    "exact_output_band": [
+      "16361931045205966628305379/302231454903657293676544",
+      "16361931051250595726378525/302231454903657293676544"
+    ],
+    "comparison_cube": "Runtime validates all endpoint corners in |x|<=.7, |s|<=.1, 1.3<=n<=1.801",
+    "input_prior_unchanged": true,
+    "no_additional_decision_variables": true
+  }
+}

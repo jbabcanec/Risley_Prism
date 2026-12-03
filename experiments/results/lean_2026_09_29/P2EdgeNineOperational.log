@@ -1,0 +1,9 @@
+Risley.P2EdgeNineOperational.recovery (y : Vec 18) (θ : Vec 14) (truth_in_hardware_box : θ ∈ Domain data.box)
+  (bounded_noise : ∀ (a : Fin 18), |y a - forward data.expressions θ a| ≤ 1 / 20000000) (i : Fin 14) :
+  |run data y 20 i - θ i| ≤ 1 / 1000
+'Risley.P2EdgeNineOperational.recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+Risley.P2EdgeNineOperational.recovery_from_200 (y : Fin 200 → Fin 2 → ℝ) (θ : Vec 14)
+  (truth_in_hardware_box : θ ∈ Domain data.box)
+  (bounded_noise : ∀ (k : Fin 200) (a : Fin 2), |y k a - PrismChain.forwardAxis 2 (↑k) a θ| ≤ 1 / 20000000)
+  (i : Fin 14) : |run data (P2EdgeNine.selectObservations y) 20 i - θ i| ≤ 1 / 1000
+'Risley.P2EdgeNineOperational.recovery_from_200' depends on axioms: [propext, Classical.choice, Quot.sound]

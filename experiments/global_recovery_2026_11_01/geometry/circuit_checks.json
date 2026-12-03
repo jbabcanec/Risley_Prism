@@ -1,0 +1,143 @@
+{
+  "status": "PASS",
+  "seconds": 0.4369999999762513,
+  "record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "record_path": "experiments\\global_recovery_2026_11_01\\discovery\\record.json",
+  "generation_truth_read": false,
+  "sample_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "exact_rational_noise_corners_checked": 32,
+  "impossible_affine_control_excluded": true,
+  "rank_degenerate_circuit_retained": true,
+  "corrupted_cut_rejected": true,
+  "source_fingerprint": "6fe222524c01ea036e6bdfa4b18684bdd2a5f4397ebc250e5f44920638f8696f",
+  "extended_fingerprint": "0a6723dd8fd062fc99ac0826e558efc0775ba146da4ff8d9fe4ef4676432ffa9",
+  "circuit_rows": [
+    [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        0,
+        7
+      ]
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        7
+      ]
+    ]
+  ],
+  "exact_identity_checks": [
+    {
+      "rows": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          7
+        ]
+      ],
+      "cofactor_count": 5,
+      "identically_zero_cofactors": 0,
+      "four_columns_cancel_exactly": true,
+      "output_equations_replay_exactly": true,
+      "projected_expression_has_no_affine_coordinates": true
+    },
+    {
+      "rows": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          7
+        ]
+      ],
+      "cofactor_count": 5,
+      "identically_zero_cofactors": 0,
+      "four_columns_cancel_exactly": true,
+      "output_equations_replay_exactly": true,
+      "projected_expression_has_no_affine_coordinates": true
+    }
+  ],
+  "added_variables": 172,
+  "added_equalities": 172,
+  "added_inequalities": 14,
+  "actual_record_contractor_run": false,
+  "physical_parameters_fixed": 0,
+  "full18_recovery": false,
+  "whole_prior_exclusion_proved": false,
+  "scope": "Exact outer-circuit construction/checks; no global optical exclusion claimed",
+  "source_hashes": {
+    "risley_lattice/reduced_transfer_graph.py": "7f49f2405f753d6d844625aceced39d50f50af57ff120e13424a8d2e61822d22",
+    "risley_lattice/output_geometry_bridge_2026_09_27.py": "9456060211c8361b484db4b62fc7c8738aee944576641e95e81c8ecb03330567",
+    "experiments/global_recovery_2026_11_01/geometry/division_free_circuits.py": "8ffc2047b975105b9055754d6eeccaba2a1dcf9e237e759a56bdb0cc2f73975e",
+    "experiments/global_recovery_2026_11_01/geometry/check_circuits.py": "26f7738596b8fe19dc7a87688a737e39fe837139119a89db3b09e4f6291d8cd8"
+  }
+}

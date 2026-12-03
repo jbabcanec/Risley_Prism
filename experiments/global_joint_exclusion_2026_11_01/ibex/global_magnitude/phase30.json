@@ -1,0 +1,64 @@
+{
+  "result": {
+    "schema": "directed_magnitude_integer_phase_scan.v1",
+    "input_native_cells": 933453,
+    "input_phase_cells": 7467624,
+    "processed_rows": 3016,
+    "total_rows": 22750,
+    "removed_phase_cells": 3387637,
+    "remaining_phase_cells": 4079987,
+    "remaining_native_cells": 691735,
+    "fully_removed_native_cells": 241718,
+    "phase_half_count": 2,
+    "phase_cell_count_per_native": 8,
+    "phase_index_bit_order": "ay1,ay2,ay3;0=[-18,0],1=[0,18]",
+    "predicate_integer_only": true,
+    "complete_processed_row_prefix": true,
+    "all_untested_survivors_retained": true,
+    "global_recovery_proved": false,
+    "seconds": 30.2521
+  },
+  "command": [
+    "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/binaries/dba152912eb124be1c8d5b483f1e4942788c44bac158d5f9bc2f5e478aceb69a",
+    "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/scan60.remaining.bin",
+    "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_tables/sin4000_i64le.bin",
+    "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_tables/rows_i64le.bin",
+    "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/phase30",
+    "30.0",
+    "22750"
+  ],
+  "build": {
+    "source_sha256": "b97a1bcc0e559e7d30d41c334c3d687767713ee4738a05f7c67ac52153775600",
+    "binary_sha256": "dba152912eb124be1c8d5b483f1e4942788c44bac158d5f9bc2f5e478aceb69a",
+    "command": [
+      "g++",
+      "-std=c++17",
+      "-O3",
+      "-Wall",
+      "-Wextra",
+      "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/directed_magnitude_phase_scan.cpp",
+      "-o",
+      "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/directed_magnitude_phase_scan"
+    ],
+    "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n"
+  },
+  "input_hashes": {
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/scan60.remaining.bin": "4e9ef80c6e53cb4954952b04c3ec301e0daf27ee53d84a25ad768270bd7e666f",
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/scan60.json": "2eb266c5db66a3e60e3717b30fab8fc96d7e1fffe32459d5abcb0fc9930ee50e",
+    "experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_tables/sin4000_i64le.bin": "ebe35b1d9d5a5f537d0989698f6558c3a4ddd06f5860816881505e2f54d8e339",
+    "experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_tables/rows_i64le.bin": "9fe0c81bae2b15845de60de9861067344f32053b7ef297c93a6ef49ac9454107",
+    "experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_tables/certificate.json": "d30084878a2f6f3fe1d9c7ae117255feb5b553651e75daf85064456a2b180b8d",
+    "experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_proved/optical_certificate.json": "050c39d17bd9d1da08e686a2733b80da46d61ba47ecfd286c63c292b8061c49c"
+  },
+  "output_hashes": {
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/phase30.removed.bin": "b01ae0cb6f07e9df614b787d6140c35d3d04e3e7960e2393f0958357012ba3b5",
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/phase30.remaining.bin": "6b477d06fab0c50e0478e06676d4e57a6af6413f7cf377de6683df089770e427",
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/phase30.progress.jsonl": "08af0a9634d0fb78eca5f0e181273218be6d826b01d61f26fce167b4f25c3a97"
+  },
+  "runner_source_sha256": "0fb531cad24c5552ab653f0a88b0253213ab9a568020c3bf90ebb09e5e1c8de0",
+  "wall_seconds": 30.505416715,
+  "proof_status": "PROPOSAL_PENDING_INDEPENDENT_PHASE_PARTITION_REPLAY",
+  "predecessor_complete_native_proof_required": true,
+  "actual_exclusions_proved": false,
+  "global_recovery_proved": false
+}

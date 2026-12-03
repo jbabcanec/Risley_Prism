@@ -1,0 +1,91 @@
+{
+  "assertions": [
+    "(assert (or (> (* cutcheck_a1 cutcheck_a1) (/ 69438889 250000000000)) (> (* cutcheck_a2 cutcheck_a2) (/ 69438889 250000000000)) (> (* cutcheck_a3 cutcheck_a3) (/ 69438889 250000000000))))",
+    "(assert (>= (* cutcheck_E_x_0_2 cutcheck_E_x_0_2) (* (/ 584111821231780067010604598008147027959753851680639689 368233704972271101080372056166088691502179878083938484224) (* (+ 1 (* cutcheck_b_x cutcheck_b_x)) (+ 1 (* cutcheck_a1 cutcheck_a1)) (+ 1 (* cutcheck_a1 cutcheck_a1))))))",
+    "(assert (>= (* cutcheck_E_x_0_3 cutcheck_E_x_0_3) (* (/ 1924191364753954274210190346037721128771785349914441 254371415191931439289470888554314710883408089899522449) (* (* (+ 1 (* cutcheck_b_x cutcheck_b_x)) (+ 1 (* cutcheck_a1 cutcheck_a1)) (+ 1 (* cutcheck_a1 cutcheck_a1))) (+ 1 (* cutcheck_a2 cutcheck_a2)) (+ 1 (* cutcheck_a2 cutcheck_a2))))))",
+    "(assert (>= (* cutcheck_E_y_0_3 cutcheck_E_y_0_3) (* (/ 33576895889064893358595539067189833519188374978225 12057398342390283823480992781919175622224437431235641) (* (* (+ 1 (* cutcheck_b_y cutcheck_b_y)) (+ 1 (* cutcheck_a1 cutcheck_a1)) (+ 1 (* cutcheck_a1 cutcheck_a1))) (+ 1 (* cutcheck_a2 cutcheck_a2)) (+ 1 (* cutcheck_a2 cutcheck_a2))))))",
+    "(assert (>= (* cutcheck_E_x_1_2 cutcheck_E_x_1_2) (* (/ 573762306698376060100296082852022415877594707508382409 368233704972271101080372056166088691502179878083938484224) (* (+ 1 (* cutcheck_b_x cutcheck_b_x)) (+ 1 (* cutcheck_a1 cutcheck_a1)) (+ 1 (* cutcheck_a1 cutcheck_a1))))))",
+    "(assert (>= (* cutcheck_E_x_1_3 cutcheck_E_x_1_3) (* (/ 1914732097652206998327799577146937728620160543350601 254698200793100417122119370002078013396173969225341329) (* (* (+ 1 (* cutcheck_b_x cutcheck_b_x)) (+ 1 (* cutcheck_a1 cutcheck_a1)) (+ 1 (* cutcheck_a1 cutcheck_a1))) (+ 1 (* cutcheck_a2 cutcheck_a2)) (+ 1 (* cutcheck_a2 cutcheck_a2))))))",
+    "(assert (>= (* cutcheck_E_y_1_3 cutcheck_E_y_1_3) (* (/ 850492468388955881225923990494019914277666058133321 300808016514454433354525520661320881936567680421255569) (* (* (+ 1 (* cutcheck_b_y cutcheck_b_y)) (+ 1 (* cutcheck_a1 cutcheck_a1)) (+ 1 (* cutcheck_a1 cutcheck_a1))) (+ 1 (* cutcheck_a2 cutcheck_a2)) (+ 1 (* cutcheck_a2 cutcheck_a2))))))",
+    "(assert (>= (* cutcheck_E_x_2_2 cutcheck_E_x_2_2) (* (/ 460530729542124788641647066442034783825992398982925001 368233704972271101080372056166088691502179878083938484224) (* (+ 1 (* cutcheck_b_x cutcheck_b_x)) (+ 1 (* cutcheck_a1 cutcheck_a1)) (+ 1 (* cutcheck_a1 cutcheck_a1))))))",
+    "(assert (>= (* cutcheck_E_x_2_3 cutcheck_E_x_2_3) (* (/ 1806769776930900411186817151176839716193602927583049 258502025409845677552754575967764886017193463546829201) (* (* (+ 1 (* cutcheck_b_x cutcheck_b_x)) (+ 1 (* cutcheck_a1 cutcheck_a1)) (+ 1 (* cutcheck_a1 cutcheck_a1))) (+ 1 (* cutcheck_a2 cutcheck_a2)) (+ 1 (* cutcheck_a2 cutcheck_a2))))))",
+    "(assert (>= (* cutcheck_E_y_2_3 cutcheck_E_y_2_3) (* (/ 883579075236144974638633901439843144458738398912329 298961931985683157338832648526115358316170058643200401) (* (* (+ 1 (* cutcheck_b_y cutcheck_b_y)) (+ 1 (* cutcheck_a1 cutcheck_a1)) (+ 1 (* cutcheck_a1 cutcheck_a1))) (+ 1 (* cutcheck_a2 cutcheck_a2)) (+ 1 (* cutcheck_a2 cutcheck_a2))))))"
+  ],
+  "bindings": [
+    {
+      "axis": "x",
+      "sample": 0,
+      "prism": 2,
+      "scaled_root": "cutcheck_E_x_0_2",
+      "normalized_lower": "764272085864569612838289117/19189416483371012109822328832",
+      "scale_squared": "(* (+ 1 (* cutcheck_b_x cutcheck_b_x)) (+ 1 (* cutcheck_a1 cutcheck_a1)) (+ 1 (* cutcheck_a1 cutcheck_a1)))"
+    },
+    {
+      "axis": "x",
+      "sample": 0,
+      "prism": 3,
+      "scaled_root": "cutcheck_E_x_0_3",
+      "normalized_lower": "43865605715115279531882979/504352471186502108219757143",
+      "scale_squared": "(* (* (+ 1 (* cutcheck_b_x cutcheck_b_x)) (+ 1 (* cutcheck_a1 cutcheck_a1)) (+ 1 (* cutcheck_a1 cutcheck_a1))) (+ 1 (* cutcheck_a2 cutcheck_a2)) (+ 1 (* cutcheck_a2 cutcheck_a2)))"
+    },
+    {
+      "axis": "y",
+      "sample": 0,
+      "prism": 3,
+      "scaled_root": "cutcheck_E_y_0_3",
+      "normalized_lower": "5794557436859599665020615/109806185355790790368019371",
+      "scale_squared": "(* (* (+ 1 (* cutcheck_b_y cutcheck_b_y)) (+ 1 (* cutcheck_a1 cutcheck_a1)) (+ 1 (* cutcheck_a1 cutcheck_a1))) (+ 1 (* cutcheck_a2 cutcheck_a2)) (+ 1 (* cutcheck_a2 cutcheck_a2)))"
+    },
+    {
+      "axis": "x",
+      "sample": 1,
+      "prism": 2,
+      "scaled_root": "cutcheck_E_x_1_2",
+      "normalized_lower": "757470993965033660483026653/19189416483371012109822328832",
+      "scale_squared": "(* (+ 1 (* cutcheck_b_x cutcheck_b_x)) (+ 1 (* cutcheck_a1 cutcheck_a1)) (+ 1 (* cutcheck_a1 cutcheck_a1)))"
+    },
+    {
+      "axis": "x",
+      "sample": 1,
+      "prism": 3,
+      "scaled_root": "cutcheck_E_x_1_3",
+      "normalized_lower": "43757651875440105684974051/504676332705527629760483927",
+      "scale_squared": "(* (* (+ 1 (* cutcheck_b_x cutcheck_b_x)) (+ 1 (* cutcheck_a1 cutcheck_a1)) (+ 1 (* cutcheck_a1 cutcheck_a1))) (+ 1 (* cutcheck_a2 cutcheck_a2)) (+ 1 (* cutcheck_a2 cutcheck_a2)))"
+    },
+    {
+      "axis": "y",
+      "sample": 1,
+      "prism": 3,
+      "scaled_root": "cutcheck_E_y_1_3",
+      "normalized_lower": "29163204014458971672263139/548459676288471031798616663",
+      "scale_squared": "(* (* (+ 1 (* cutcheck_b_y cutcheck_b_y)) (+ 1 (* cutcheck_a1 cutcheck_a1)) (+ 1 (* cutcheck_a1 cutcheck_a1))) (+ 1 (* cutcheck_a2 cutcheck_a2)) (+ 1 (* cutcheck_a2 cutcheck_a2)))"
+    },
+    {
+      "axis": "x",
+      "sample": 2,
+      "prism": 2,
+      "scaled_root": "cutcheck_E_x_2_2",
+      "normalized_lower": "678624144532247532559318749/19189416483371012109822328832",
+      "scale_squared": "(* (+ 1 (* cutcheck_b_x cutcheck_b_x)) (+ 1 (* cutcheck_a1 cutcheck_a1)) (+ 1 (* cutcheck_a1 cutcheck_a1)))"
+    },
+    {
+      "axis": "x",
+      "sample": 2,
+      "prism": 3,
+      "scaled_root": "cutcheck_E_x_2_3",
+      "normalized_lower": "42506114582856198892534243/508430944583279350137803351",
+      "scale_squared": "(* (* (+ 1 (* cutcheck_b_x cutcheck_b_x)) (+ 1 (* cutcheck_a1 cutcheck_a1)) (+ 1 (* cutcheck_a1 cutcheck_a1))) (+ 1 (* cutcheck_a2 cutcheck_a2)) (+ 1 (* cutcheck_a2 cutcheck_a2)))"
+    },
+    {
+      "axis": "y",
+      "sample": 2,
+      "prism": 3,
+      "scaled_root": "cutcheck_E_y_2_3",
+      "normalized_lower": "29725058035875135606995427/546774114224222539994419799",
+      "scale_squared": "(* (* (+ 1 (* cutcheck_b_y cutcheck_b_y)) (+ 1 (* cutcheck_a1 cutcheck_a1)) (+ 1 (* cutcheck_a1 cutcheck_a1))) (+ 1 (* cutcheck_a2 cutcheck_a2)) (+ 1 (* cutcheck_a2 cutcheck_a2)))"
+    }
+  ],
+  "original_equations_removed": 0,
+  "full_original_prior_retained": true,
+  "candidate_box_used": false
+}

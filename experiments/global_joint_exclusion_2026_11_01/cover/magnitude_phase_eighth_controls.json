@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "source_sha256": "e12d584a01b8b2697ab6594c2ca7b2f64911464967854c70cd4114e828bc98b0",
+  "table_receipt_dependency": {
+    "mode": "pinned_full_depth2_arithmetic_receipt_with_current_bytes_and_sources",
+    "completed_predecessor_receipt_sha256": "924863029d1c5bc7309eb1120142ebe57cb82eadad9ad06eaf01af582731a9d7",
+    "sine_entries": 16000,
+    "sine_precision_bits": 256,
+    "observation_rows": 22750,
+    "sine_sha256": "33596a4790f368291798fe1cd10ac118bcc10d76fe5fe046350bade37f4d7fa9",
+    "rows_sha256": "9fe0c81bae2b15845de60de9861067344f32053b7ef297c93a6ef49ac9454107",
+    "table_metadata_sha256": "22e67e2918659643783b96c6e33af4c61c6fd6ee3cab29566aba3c422a46c4d0",
+    "source_hashes": {
+      "experiments\\global_joint_exclusion_2026_11_01\\algebra\\directed_magnitude_fixed_tables.py": "5818b310368ce3329a2959bbbdd3865560cc94a447cebb4e11fcb833c395ca65",
+      "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3",
+      "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+      "experiments\\global_joint_exclusion_2026_11_01\\algebra\\directed_magnitude_fixed_tables_8000.py": "5e774c3668c7f00d93928cd1a2a44138c64dcdd4ae69b61c01eb6cc58f24e370",
+      "experiments\\global_joint_exclusion_2026_11_01\\algebra\\directed_magnitude_fixed_tables_16000.py": "70f4d5e93d62c164db91d1cd0bb566eae08af088d67eff88c612ae566f1ad66e"
+    }
+  },
+  "exact_scalar_primitive_comparisons": 800,
+  "all512_parent_quarter_mappings": true,
+  "all64_closed_quarter_cells_covered_by8_children": true,
+  "high_uint64_keys_and_phase511": true,
+  "tamper_controls": [
+    "missing_child",
+    "duplicate_child",
+    "absent_parent_quarter",
+    "phase512",
+    "unordered_survivors",
+    "out_of_domain_key",
+    "changed_reused_sine_bytes"
+  ],
+  "actual_exclusions_proved": false,
+  "global_recovery_proved": false,
+  "seconds": 0.13566039997385815
+}

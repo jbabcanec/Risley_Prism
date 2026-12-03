@@ -1,0 +1,185 @@
+{
+  "schema": "pointwise_native_transfer_gain_lowers.v1",
+  "record_binding": "b2bab4f3670832c2430aa52d04cd54393ddb191ff104b667be42129683f509bc",
+  "source_hashes": {
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\native_gain_cap.py": "0065cec7a28ee9952832241b1e5a0793966648a430b450debed9797bef9c2172",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\native_direction_caps.py": "ce778ac3248cced6e1bc142b23a5cae72ebc93e98cf3b43b8a3b9ffd34cf2866",
+    "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+    "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3",
+    "risley_lattice\\fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+    "paper\\RAY_TRANSFER_ELIMINATION.md": "a72b821658350b3999bbb6dd6fbcc8ddc19649bea9b8ed65d00136e67c8daaca",
+    "paper\\OPTICAL_SHARED_CUT_2026_09_27.md": "6e7f14d81d24e0a45a7afc66ba5807d2e54ab6f1da0c6cb6669d5aef7eb606f1",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\native_stage_gain_caps.py": "da9026868121011f3b50b64f4078a0a1239c479410e6b69bc50d43549c1ee6e3",
+    "experiments\\global_joint_exclusion_2026_11_01\\spectral\\critical_second_margin.py": "b055bb48ed9ce0e484f7c9d034122eccfeb6ee1050ced60d5ee74786163cba28",
+    "risley_lattice\\optical_margin_sharpening_2026_09_27.py": "d9d10709644ec87b8a4df9035f4b05f4d51de6ef7c32a08d2c5b121afde4f6c4",
+    "paper\\OPTICAL_MARGIN_SHARPENING_2026_09_27.md": "493e4de40a1dbbf0bbc363183020ecc547ced9f7a669f54f85ab7645aff6e1ff",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\pointwise_partial_upper.py": "7cf800f236a713d74cfccdc63bf6f3b0a16cdd0bc58c9f8118c733276eb6ba64",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\terminal_exit_margin.py": "c6370b3553505b9b134e1eb3fa3623ad7774da8ca536cdb382714b4a4fc3f6c6",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\comparison_direction_caps.py": "64a542a648ac4b57196e662934c933dc5eaee170ff73da8ec8e4cae958d90021",
+    "experiments\\global_joint_exclusion_2026_11_01\\spectral\\first_face_air_chart_probe.py": "d8688d05d80d94e0117336257d2ef25e59d0f4e9602ac4bcea4d1c6d8efeb208",
+    "experiments\\global_joint_exclusion_2026_11_01\\spectral\\first_face_x_capped_probe.py": "cc6f3377467cc1673acf9e60a9d8d3f7b9993d239deb92cf2f09db50bb31b593",
+    "experiments\\global_joint_exclusion_2026_11_01\\spectral\\first_face_x_order_probe.py": "fa7d3786498f2deee18a0d463ed5628828e6b95385c8bfeeb7328a0fec72293f",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\first_face_monotonicity.py": "2376a3bad4f695c799d21efc666ad5b254ba8834385c7eaa1376514255f87307",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\pointwise_partial_upper_certificate.py": "4fea96342cd2501ff5eb02537137f9e879c85d5aedab775ed60c2db7ad8c2a54",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\pointwise_gain_lowers.py": "d5dd768c3d0bd6ce1684db83395e2ad6283d75c4a17605062744e2c3214e9f57"
+  },
+  "original_prior": [
+    [
+      "-7/2",
+      "7/2"
+    ],
+    [
+      "-7/2",
+      "7/2"
+    ],
+    [
+      "-7/2",
+      "7/2"
+    ],
+    [
+      "-18",
+      "18"
+    ],
+    [
+      "-18",
+      "18"
+    ],
+    [
+      "-18",
+      "18"
+    ],
+    [
+      "-18",
+      "18"
+    ],
+    [
+      "-18",
+      "18"
+    ],
+    [
+      "-18",
+      "18"
+    ],
+    [
+      "5854679515581645/4503599627370496",
+      "8106479329266893/4503599627370496"
+    ],
+    [
+      "5854679515581645/4503599627370496",
+      "8106479329266893/4503599627370496"
+    ],
+    [
+      "5854679515581645/4503599627370496",
+      "8106479329266893/4503599627370496"
+    ],
+    [
+      "50",
+      "200"
+    ],
+    [
+      "2",
+      "15"
+    ],
+    [
+      "-25",
+      "25"
+    ],
+    [
+      "-25",
+      "25"
+    ],
+    [
+      "-5",
+      "5"
+    ],
+    [
+      "-5",
+      "5"
+    ]
+  ],
+  "output_strip_abs_upper": "12712472393356214437168669/302231454903657293676544",
+  "scope": "Every physical scalar state on the original native prior with abs(output)<=R",
+  "generic_strip_foundation_binding": "36dfe5810531c3d4444f260fa177279ea70a98b9d6321df597dde91ca833d5dd",
+  "second_root_contradiction_threshold": "1062977513105331802124130760879759635194463546812116668605023585814325913008652408542498605791669460001049091915605941/24874188946832841310369392384133261880777942997255469194258175000216046960634984293979392649948346640994380510396416",
+  "third_root_contradiction_threshold": "424178828439217973070733167816254618615012471337986990672001314890992793303090819/8684406692798714656767823875651593088995248849923042302959318800593484722995200",
+  "normal_root_closed_lowers": [
+    "3/10",
+    "1/6",
+    "2/5"
+  ],
+  "lower_gain_bounds": [
+    "59/100",
+    "41/100",
+    "17/25"
+  ],
+  "native_tangent_upper": "13/40",
+  "proved_native_tangent_upper": "105153034264701436582868184942006166571/323627762440496938636822228795364081596",
+  "native_normal_D_strict_lower": "13923705804277754803833578291845252876454298742847169584523920469688919134507/28948022309329048855892746252171976963317496166410141009864396001978282409984",
+  "first_normal_root_squared_gap": "59286647179793387157268095644255486914114187204067149198178956576818119/2760698538716225514973902344910810180980443588868154622065009689519718400",
+  "endpoint_proofs": [
+    {
+      "physical_prism": 1,
+      "closed_gain_lower": "59/100",
+      "normal_root_lower": "3/10",
+      "index_upper": "8106479329266893/4503599627370496",
+      "normal_tangential_interval": [
+        "162304344678414060188730259825080145037/170141183460469231731687303715884105728",
+        "324608689356828120377460519650160290075/340282366920938463463374607431768211456"
+      ],
+      "normal_D_interval": [
+        "519418490162746087285379825434314591903/340282366920938463463374607431768211456",
+        "519418490162746087285379825434314591905/340282366920938463463374607431768211456"
+      ],
+      "transfer_gain_lower_interval": [
+        "201332456454887051352223102557266670235/340282366920938463463374607431768211456",
+        "50333114113721762838055775639316667561/85070591730234615865843651857942052864"
+      ]
+    },
+    {
+      "physical_prism": 2,
+      "closed_gain_lower": "41/100",
+      "normal_root_lower": "1/6",
+      "index_upper": "8106479329266893/4503599627370496",
+      "normal_tangential_interval": [
+        "41940367322630199704809627219004745567/42535295865117307932921825928971026432",
+        "167761469290520798819238508876018982269/170141183460469231731687303715884105728"
+      ],
+      "normal_D_interval": [
+        "256218035477036178657701397965989059337/170141183460469231731687303715884105728",
+        "512436070954072357315402795931978118675/340282366920938463463374607431768211456"
+      ],
+      "transfer_gain_lower_interval": [
+        "70600786347136550974039664693960312663/170141183460469231731687303715884105728",
+        "141201572694273101948079329387920625333/340282366920938463463374607431768211456"
+      ]
+    },
+    {
+      "physical_prism": 3,
+      "closed_gain_lower": "17/25",
+      "normal_root_lower": "2/5",
+      "index_upper": "8106479329266893/4503599627370496",
+      "normal_tangential_interval": [
+        "77968485203696886108823682430952895147/85070591730234615865843651857942052864",
+        "155936970407393772217647364861905790295/170141183460469231731687303715884105728"
+      ],
+      "normal_D_interval": [
+        "527163176037134528083120188110847047801/340282366920938463463374607431768211456",
+        "263581588018567264041560094055423523901/170141183460469231731687303715884105728"
+      ],
+      "transfer_gain_lower_interval": [
+        "116271179372200242444459226842075820771/170141183460469231731687303715884105728",
+        "14533897421525030305557403355259477597/21267647932558653966460912964485513216"
+      ]
+    }
+  ],
+  "bits": 128,
+  "negative_mq_branch_gain_at_least_one": true,
+  "positive_mq_branch_endpoint_monotonicity": true,
+  "incoming_component_cap_not_used_in_gain_comparison": true,
+  "all18_unknown_native_parameters": true,
+  "original_broad_prior_retained": true,
+  "helper_gain_lower_bounds_proved": true,
+  "first_partial_upper_proved_here": false,
+  "candidate_or_truth_read": false,
+  "global_recovery_proved": false
+}

@@ -1,0 +1,221 @@
+{
+  "status": "UNRESOLVED",
+  "requested_global_recovery_achieved": false,
+  "model": "independent_axis",
+  "clock": "ideal_k_over_20",
+  "native_tolerance": [
+    1,
+    1000
+  ],
+  "all18_physical_parameters_unknown": true,
+  "original_broad_priors": true,
+  "observation_record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "frozen_solver_hashes_verified": {
+    "solve.py": "40136ea33bf4b6c205b1dec3d694f38ac3795b410ea7e32bd55a591460fb2557",
+    "recover.py": "e9669b085072599e0dfcbfd0152493f83a557e166439cb5de57682667843e46f",
+    "certify_det2.py": "9386d7a5ba0309ec286ea3b5f485cdd67fa95821a998942e1b8d2eda0022d094",
+    "spectral.py": "2dd26815eda35a6dcb4d0c2b2f8ef5622c7d45ca679162d7a2b75eb4f58aa42a"
+  },
+  "paper_edited_by_this_continuation": false,
+  "imported_coupled_model_results_used_as_independent_axis_proof": false,
+  "anchored_exclusion_runs": [
+    {
+      "artifact": "side_0_lower_samples_0-1-2-50-100-199_anchor_0-0_lifted_cuts.json",
+      "query_sha256": "80235a6c0a906abf494247f47257432bb863ef76bffc5acc4049a122eb3ac647",
+      "status": "unknown",
+      "geometry_mode": "source_only",
+      "sample_indices": [
+        0,
+        1,
+        2,
+        50,
+        100,
+        199
+      ],
+      "timeout_ms": 5000,
+      "original_native_side_excluded": false
+    },
+    {
+      "artifact": "side_0_lower_samples_0-1-2-50-100-199_anchor_0-0_lifted_cuts_nonsingular.json",
+      "query_sha256": "4a5dcce072e850dd21033b33353a23962e3f25dd5ef4d995281a64fa089c5476",
+      "status": "unknown",
+      "geometry_mode": "nonsingular",
+      "sample_indices": [
+        0,
+        1,
+        2,
+        50,
+        100,
+        199
+      ],
+      "timeout_ms": 5000,
+      "original_native_side_excluded": false
+    },
+    {
+      "artifact": "side_0_lower_samples_0-1-2-50-100-199_anchor_0-0_lifted_cuts_singular.json",
+      "query_sha256": "37a2c1b7e3c36f5edc64673f4b1ff3b38de2431c16895e421d84771b2b9e2529",
+      "status": "unknown",
+      "geometry_mode": "singular",
+      "sample_indices": [
+        0,
+        1,
+        2,
+        50,
+        100,
+        199
+      ],
+      "timeout_ms": 5000,
+      "original_native_side_excluded": false
+    },
+    {
+      "artifact": "side_12_upper_samples_0-1-2-50-100-199_anchor_0-0_inline_cuts.json",
+      "query_sha256": "e9b16fce8e97fadc128fa4ca459ba4db3c59b42dd9bf3dde78698216d173b92c",
+      "status": "unknown",
+      "geometry_mode": "source_only",
+      "sample_indices": [
+        0,
+        1,
+        2,
+        50,
+        100,
+        199
+      ],
+      "timeout_ms": 5000,
+      "original_native_side_excluded": false
+    },
+    {
+      "artifact": "side_12_upper_samples_0-1-2-50-100-199_anchor_0-0_lifted_cuts.json",
+      "query_sha256": "22a4cf8e994459ab040a1f6af5a502d924e016448e7cd67fea93971347452497",
+      "status": "unknown",
+      "geometry_mode": "source_only",
+      "sample_indices": [
+        0,
+        1,
+        2,
+        50,
+        100,
+        199
+      ],
+      "timeout_ms": 5000,
+      "original_native_side_excluded": false
+    },
+    {
+      "artifact": "side_16_lower_samples_0-1-2-50-100-199_anchor_100-100_lifted_cuts.json",
+      "query_sha256": "593dbdddecf2553d763d91cabf332cb66dc09ad1e43a8162885d845169c6ec53",
+      "status": "unknown",
+      "geometry_mode": "source_only",
+      "sample_indices": [
+        0,
+        1,
+        2,
+        50,
+        100,
+        199
+      ],
+      "timeout_ms": 5000,
+      "original_native_side_excluded": false
+    }
+  ],
+  "backend_runs": [
+    {
+      "artifact": "dreal\\native_candidate_1_v2.result.json",
+      "query": "native_candidate_1_v2.smt2",
+      "status": "TIMEOUT_UNRESOLVED",
+      "seconds": 15.028945511000018,
+      "wall_limit_seconds": 15
+    },
+    {
+      "artifact": "dreal\\native_candidate_1_v3.result.json",
+      "query": "native_candidate_1_v3.smt2",
+      "status": "DELTA_SAT_UNRESOLVED",
+      "seconds": 3.1471196280000413,
+      "wall_limit_seconds": 15
+    },
+    {
+      "artifact": "dreal\\native_candidate_1_v4_result.json",
+      "query": "native_candidate_1_v4.smt2",
+      "status": "DELTA_SAT_UNRESOLVED",
+      "seconds": 3.9389656870000636,
+      "wall_limit_seconds": 20.0
+    },
+    {
+      "artifact": "dreal\\native_candidate_6_v2_parse_only.result.json",
+      "query": "native_candidate_6_v2_parse_only.smt2",
+      "status": "ERROR_UNRESOLVED",
+      "seconds": 0.6692507869999531,
+      "wall_limit_seconds": 10
+    },
+    {
+      "artifact": "dreal\\native_candidate_6_v2_result.json",
+      "query": "native_candidate_6_v2.smt2",
+      "status": "TIMEOUT_UNRESOLVED",
+      "seconds": 30.046116077999983,
+      "wall_limit_seconds": 30.0
+    },
+    {
+      "artifact": "dreal\\native_candidate_6_v3_parse_only.result.json",
+      "query": "native_candidate_6_v3_parse_only.smt2",
+      "status": "ERROR_UNRESOLVED",
+      "seconds": 0.09245249100001729,
+      "wall_limit_seconds": 10
+    },
+    {
+      "artifact": "dreal\\native_candidate_6_v3_result.json",
+      "query": "native_candidate_6_v3.smt2",
+      "status": "TIMEOUT_UNRESOLVED",
+      "seconds": 30.087620305999963,
+      "wall_limit_seconds": 30.0
+    },
+    {
+      "artifact": "dreal\\native_candidate_6_v3_worklist_result.json",
+      "query": "native_candidate_6_v3.smt2",
+      "status": "TIMEOUT_UNRESOLVED",
+      "seconds": 45.053190683000025,
+      "wall_limit_seconds": 45.0
+    },
+    {
+      "artifact": "dreal\\native_candidate_6_v4_result.json",
+      "query": "native_candidate_6_v4.smt2",
+      "status": "TIMEOUT_UNRESOLVED",
+      "seconds": 45.091058257999975,
+      "wall_limit_seconds": 45.0
+    },
+    {
+      "artifact": "dreal\\native_union_12_v2_result.json",
+      "query": "native_union_12_v2.smt2",
+      "status": "TIMEOUT_UNRESOLVED",
+      "seconds": 60.058641504000036,
+      "wall_limit_seconds": 60.0
+    },
+    {
+      "artifact": "dreal\\native_union_12_v4_polytope_result.json",
+      "query": "native_union_12_v4.smt2",
+      "status": "TIMEOUT_UNRESOLVED",
+      "seconds": 90.13709658599993,
+      "wall_limit_seconds": 90.0
+    }
+  ],
+  "backend_global_exterior_runs": [
+    {
+      "artifact": "dreal\\native_union_12_v2_result.json",
+      "query": "native_union_12_v2.smt2",
+      "status": "TIMEOUT_UNRESOLVED",
+      "seconds": 60.058641504000036,
+      "wall_limit_seconds": 60.0
+    },
+    {
+      "artifact": "dreal\\native_union_12_v4_polytope_result.json",
+      "query": "native_union_12_v4.smt2",
+      "status": "TIMEOUT_UNRESOLVED",
+      "seconds": 90.13709658599993,
+      "wall_limit_seconds": 90.0
+    }
+  ],
+  "adversarial_trials": 19,
+  "adversarial_distant_actual_compatible_witness_found": false,
+  "speed_lag_cuts_replayed": 199,
+  "speed_cut_tamper_controls": 11,
+  "conditional_local_bound_maximum": 3.5857817133689414e-06,
+  "local_scope": "Only the explicit small membership box in local_feasibility.json; not the whole native .001 neighborhood or original prior",
+  "remaining_obligation": "Exclude every original-prior physical competitor outside the exact native accuracy window; partial region cuts and local compatibility do not discharge this obligation."
+}

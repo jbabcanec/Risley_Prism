@@ -1,0 +1,191 @@
+{
+  "case": "false_accept371451",
+  "cohort": "development",
+  "source": {
+    "path": "experiments\\solver_finish_2026_11_01\\agent_completion\\false_accept371451.jsonl",
+    "sha256": "750497764cffbd7401f7c5491ac5d948b07b36146e3468adbcdc98ea28363d5a",
+    "method": "initial"
+  },
+  "truth_usage": "observation generation and scoring only",
+  "decision": "extend only after evaluation cap and full_mse > 1e-20",
+  "stages": [
+    {
+      "budget": 250,
+      "seconds": 3.7659839000261854,
+      "full_mse": 3.3250550095040745e-15,
+      "detail": {
+        "accepted": true,
+        "nfev": 250,
+        "message": "The maximum number of function evaluations is exceeded.",
+        "prefix_points": 200,
+        "baseline_mse": 1.688406073972104e-14,
+        "proposal_mse": 3.3250550095040745e-15,
+        "accuracy_certified": false
+      },
+      "max_native_error": 0.0343705031708732,
+      "parameters": [
+        3.436470075662353,
+        -2.5052975944188143,
+        1.4435513455687445,
+        -0.020202121254122584,
+        2.6900496912727543,
+        -10.070149329184645,
+        -2.1934034447440127,
+        14.034334757626238,
+        -12.927329912077653,
+        1.7539200497613794,
+        1.7702277530379689,
+        1.330193190262132,
+        109.16382403815642,
+        3.495867169968844,
+        -5.252841449771418,
+        -4.988190363494771,
+        4.754825023687601,
+        4.989223339426292
+      ]
+    },
+    {
+      "budget": 750,
+      "seconds": 6.3614431000023615,
+      "full_mse": 5.905213611968279e-25,
+      "detail": {
+        "accepted": true,
+        "nfev": 349,
+        "message": "`xtol` termination condition is satisfied.",
+        "prefix_points": 200,
+        "baseline_mse": 3.3250550095040745e-15,
+        "proposal_mse": 5.905213611968279e-25,
+        "accuracy_certified": false
+      },
+      "max_native_error": 9.231504249918032e-08,
+      "parameters": [
+        3.4364700762736886,
+        -2.505297594397518,
+        1.443551345566612,
+        -0.021165416512240447,
+        2.6900510387214016,
+        -10.070150708481524,
+        -2.193403885510589,
+        14.034334697934966,
+        -12.92732990146123,
+        1.7195496389055487,
+        1.7702272987376466,
+        1.3301929435040267,
+        109.16389095225739,
+        3.495810193876508,
+        -5.252840848600633,
+        -4.988189769379112,
+        4.757962560170722,
+        4.992201935899636
+      ]
+    }
+  ],
+  "total_nfev": 599,
+  "recovered": true,
+  "final_physical_assessments": [
+    {
+      "model": "independent_axis",
+      "parameters": [
+        3.4364700762736886,
+        -2.505297594397518,
+        1.443551345566612,
+        -0.021165416512240447,
+        2.6900510387214016,
+        -10.070150708481524,
+        -2.193403885510589,
+        14.034334697934966,
+        -12.92732990146123,
+        1.7195496389055487,
+        1.7702272987376466,
+        1.3301929435040267,
+        109.16389095225739,
+        3.495810193876508,
+        -5.252840848600633,
+        -4.988189769379112,
+        4.757962560170722,
+        4.992201935899636
+      ],
+      "grid": {
+        "n_samples": 200,
+        "time_limit": 10.0,
+        "dt": 0.05,
+        "all_samples": true
+      },
+      "numerical_fit": {
+        "full_mse": 5.905213611968279e-25,
+        "full_max_residual": 8.15081335758805e-12
+      },
+      "compatibility": {
+        "status": "proved_compatible",
+        "eta": 1e-08,
+        "residual_upper": 4.39717415149466e-11,
+        "residual_lower": 3.639153007794043e-11
+      },
+      "physical_branch": {
+        "status": "certified",
+        "margins": {
+          "tir": 0.8733057588645339,
+          "fwd": 0.9822028528535985,
+          "graze": 0.9829922698297098
+        },
+        "scope": "sampled TIR, forward-ray and nongrazing conditions of fmodel"
+      },
+      "local_certificate": {
+        "status": "not_requested"
+      },
+      "global_accuracy": "unresolved"
+    },
+    {
+      "model": "independent_axis",
+      "parameters": [
+        3.4364700762736886,
+        -2.505297594397518,
+        1.443551345566612,
+        -0.021165416512240447,
+        2.6900510387214016,
+        -10.070150708481524,
+        -2.193403885510589,
+        14.034334697934966,
+        -12.92732990146123,
+        1.7195496389055487,
+        1.7702272987376466,
+        1.3301929435040267,
+        109.16389095225739,
+        3.495810193876508,
+        -5.252840848600633,
+        -4.988189769379112,
+        4.757962560170722,
+        4.992201935899636
+      ],
+      "grid": {
+        "n_samples": 200,
+        "time_limit": 10.0,
+        "dt": 0.05,
+        "all_samples": true
+      },
+      "numerical_fit": {
+        "full_mse": 5.905213611968279e-25,
+        "full_max_residual": 8.15081335758805e-12
+      },
+      "compatibility": {
+        "status": "proved_compatible",
+        "eta": 1e-07,
+        "residual_upper": 4.39717415149466e-11,
+        "residual_lower": 3.639153007794043e-11
+      },
+      "physical_branch": {
+        "status": "certified",
+        "margins": {
+          "tir": 0.8733057588645339,
+          "fwd": 0.9822028528535985,
+          "graze": 0.9829922698297098
+        },
+        "scope": "sampled TIR, forward-ray and nongrazing conditions of fmodel"
+      },
+      "local_certificate": {
+        "status": "not_requested"
+      },
+      "global_accuracy": "unresolved"
+    }
+  ]
+}

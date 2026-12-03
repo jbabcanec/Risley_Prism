@@ -1,0 +1,702 @@
+{
+  "passed": true,
+  "controls": 21,
+  "polynomial_decisions": 12,
+  "invalid_input_rejections": 9,
+  "source_hashes": {
+    "risley_lattice/exact_real_backend.py": "7f38c21f3f794f300a22875b4900755665874a1217a51dbec7158195f05b669d",
+    "experiments/exact_real_backend_check.py": "e96cf9b76532f236399948634526297191b392ebcb969acb6081e7f920725c06"
+  },
+  "seconds": 3.3280000000086147,
+  "cases": [
+    {
+      "name": "positive_sqrt_two_exact_algebraic_model",
+      "expected": "sat",
+      "result": {
+        "logic": "QF_NRA",
+        "input_sha256": "576a849bada8658e4cfeadd7aaa40cf151fcfa50a95d02abd80a3ae8fd862723",
+        "independent_unsat_proof": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "archive_records_read": 0,
+        "z3_version": "Z3 5.1.0.0",
+        "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+        "status": "sat",
+        "procedure": "qfnra-nlsat",
+        "validation": {
+          "validated_ast_nodes": 8,
+          "quantifier_count": 0
+        },
+        "exact_arithmetic": true,
+        "zero_accuracy": 0,
+        "randomized_witnesses": false,
+        "timeout_ms": 2000,
+        "z3_memory_limit_mb": 256,
+        "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+        "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+        "seconds": 0.07899999999790452,
+        "model": {
+          "x": {
+            "kind": "real_algebraic",
+            "polynomial_coefficients_low_to_high": [
+              [
+                -2,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "z3_root_index": 2,
+            "smt2": "(root-obj (+ (^ x 2) (- 2)) 2)"
+          }
+        },
+        "model_exact_smt2": "(define-fun x () Real\n  (root-obj (+ (^ x 2) (- 2)) 2))",
+        "model_completion_used": true,
+        "process_seconds": 0.15600000001722947,
+        "hard_wall_seconds": 5
+      },
+      "input_smt2": "(declare-const x Real)(assert (= (* x x) 2))(assert (> x 0))"
+    },
+    {
+      "name": "negative_square_impossible",
+      "expected": "unsat",
+      "result": {
+        "logic": "QF_NRA",
+        "input_sha256": "bb3a2e4fadbec5f01b0a00bf3e9c3517b47bc89b66ad25a115d8708637448b3d",
+        "independent_unsat_proof": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "archive_records_read": 0,
+        "z3_version": "Z3 5.1.0.0",
+        "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+        "status": "unsat",
+        "procedure": "qfnra-nlsat",
+        "validation": {
+          "validated_ast_nodes": 5,
+          "quantifier_count": 0
+        },
+        "exact_arithmetic": true,
+        "zero_accuracy": 0,
+        "randomized_witnesses": false,
+        "timeout_ms": 2000,
+        "z3_memory_limit_mb": 256,
+        "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+        "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+        "seconds": 0.0629999999946449,
+        "process_seconds": 0.15599999998812564,
+        "hard_wall_seconds": 5
+      },
+      "input_smt2": "(declare-const x Real)(assert (< (* x x) 0))"
+    },
+    {
+      "name": "strict_positive_excludes_zero",
+      "expected": "unsat",
+      "result": {
+        "logic": "QF_NRA",
+        "input_sha256": "1436f0f6b23522f96d738218578f04d556f30f11b830c6116701130d0122067e",
+        "independent_unsat_proof": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "archive_records_read": 0,
+        "z3_version": "Z3 5.1.0.0",
+        "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+        "status": "unsat",
+        "procedure": "qfnra-nlsat",
+        "validation": {
+          "validated_ast_nodes": 6,
+          "quantifier_count": 0
+        },
+        "exact_arithmetic": true,
+        "zero_accuracy": 0,
+        "randomized_witnesses": false,
+        "timeout_ms": 2000,
+        "z3_memory_limit_mb": 256,
+        "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+        "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+        "seconds": 0.062000000005355105,
+        "process_seconds": 0.15700000000651926,
+        "hard_wall_seconds": 5
+      },
+      "input_smt2": "(declare-const x Real)(assert (= (* x x) 0))(assert (> x 0))"
+    },
+    {
+      "name": "closed_positive_includes_zero",
+      "expected": "sat",
+      "result": {
+        "logic": "QF_NRA",
+        "input_sha256": "38dce33f9458799ad5e2f82e76c3efbac9ff91aee40bd36ddc258b983383be80",
+        "independent_unsat_proof": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "archive_records_read": 0,
+        "z3_version": "Z3 5.1.0.0",
+        "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+        "status": "sat",
+        "procedure": "qfnra-nlsat",
+        "validation": {
+          "validated_ast_nodes": 6,
+          "quantifier_count": 0
+        },
+        "exact_arithmetic": true,
+        "zero_accuracy": 0,
+        "randomized_witnesses": false,
+        "timeout_ms": 2000,
+        "z3_memory_limit_mb": 256,
+        "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+        "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+        "seconds": 0.07800000000861473,
+        "model": {
+          "x": {
+            "kind": "rational",
+            "numerator": 0,
+            "denominator": 1,
+            "smt2": "0.0"
+          }
+        },
+        "model_exact_smt2": "(define-fun x () Real\n  0.0)",
+        "model_completion_used": true,
+        "process_seconds": 0.15599999998812564,
+        "hard_wall_seconds": 5
+      },
+      "input_smt2": "(declare-const x Real)(assert (= (* x x) 0))(assert (>= x 0))"
+    },
+    {
+      "name": "exact_rational_constant_division",
+      "expected": "sat",
+      "result": {
+        "logic": "QF_NRA",
+        "input_sha256": "e4393805ce5e57b8e2c7546a86d3ac22b84e35e4ab08d19339e110ebcc26982c",
+        "independent_unsat_proof": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "archive_records_read": 0,
+        "z3_version": "Z3 5.1.0.0",
+        "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+        "status": "sat",
+        "procedure": "qfnra-nlsat",
+        "validation": {
+          "validated_ast_nodes": 7,
+          "quantifier_count": 0
+        },
+        "exact_arithmetic": true,
+        "zero_accuracy": 0,
+        "randomized_witnesses": false,
+        "timeout_ms": 2000,
+        "z3_memory_limit_mb": 256,
+        "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+        "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+        "seconds": 0.0629999999946449,
+        "model": {
+          "x": {
+            "kind": "rational",
+            "numerator": 1,
+            "denominator": 3,
+            "smt2": "(/ 1.0 3.0)"
+          }
+        },
+        "model_exact_smt2": "(define-fun x () Real\n  (/ 1.0 3.0))",
+        "model_completion_used": true,
+        "process_seconds": 0.14000000001396984,
+        "hard_wall_seconds": 5
+      },
+      "input_smt2": "(declare-const x Real)(assert (= x (/ 1 3)))"
+    },
+    {
+      "name": "rational_bounded_noise_band",
+      "expected": "sat",
+      "result": {
+        "logic": "QF_NRA",
+        "input_sha256": "d41143a61afc654983709f1334ccd4b0342bb81a73da45e11dc753fb11f6bb52",
+        "independent_unsat_proof": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "archive_records_read": 0,
+        "z3_version": "Z3 5.1.0.0",
+        "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+        "status": "sat",
+        "procedure": "qfnra-nlsat",
+        "validation": {
+          "validated_ast_nodes": 15,
+          "quantifier_count": 0
+        },
+        "exact_arithmetic": true,
+        "zero_accuracy": 0,
+        "randomized_witnesses": false,
+        "timeout_ms": 2000,
+        "z3_memory_limit_mb": 256,
+        "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+        "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+        "seconds": 0.062000000005355105,
+        "model": {
+          "x": {
+            "kind": "rational",
+            "numerator": 1,
+            "denominator": 1,
+            "smt2": "1.0"
+          }
+        },
+        "model_exact_smt2": "(define-fun x () Real\n  1.0)",
+        "model_completion_used": true,
+        "process_seconds": 0.15600000001722947,
+        "hard_wall_seconds": 5
+      },
+      "input_smt2": "(declare-const x Real)(assert (> x 0))(assert (<= (/ 9 10) (* x x)))(assert (<= (* x x) (/ 11 10)))"
+    },
+    {
+      "name": "counterexample_outside_candidate_accuracy",
+      "expected": "sat",
+      "result": {
+        "logic": "QF_NRA",
+        "input_sha256": "e3a6bd5599fed529b430e1cfb5a3a1efd06389fa90c8d6d856f4e0cc3b212ebf",
+        "independent_unsat_proof": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "archive_records_read": 0,
+        "z3_version": "Z3 5.1.0.0",
+        "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+        "status": "sat",
+        "procedure": "qfnra-nlsat",
+        "validation": {
+          "validated_ast_nodes": 16,
+          "quantifier_count": 0
+        },
+        "exact_arithmetic": true,
+        "zero_accuracy": 0,
+        "randomized_witnesses": false,
+        "timeout_ms": 2000,
+        "z3_memory_limit_mb": 256,
+        "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+        "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+        "seconds": 0.0629999999946449,
+        "model": {
+          "x": {
+            "kind": "real_algebraic",
+            "polynomial_coefficients_low_to_high": [
+              [
+                -2,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "z3_root_index": 1,
+            "smt2": "(root-obj (+ (^ x 2) (- 2)) 1)"
+          }
+        },
+        "model_exact_smt2": "(define-fun x () Real\n  (root-obj (+ (^ x 2) (- 2)) 1))",
+        "model_completion_used": true,
+        "process_seconds": 0.15599999998812564,
+        "hard_wall_seconds": 5
+      },
+      "input_smt2": "(declare-const x Real)(assert (= (* x x) 2))(assert (>= (* (- x (/ 3 2)) (- x (/ 3 2))) (/ 1 100)))"
+    },
+    {
+      "name": "open_fiber_has_no_strict_radius_one_center",
+      "expected": "unsat",
+      "result": {
+        "logic": "NRA",
+        "input_sha256": "2b6ddbc08a5390ae775f0f9d8e130a0fcb337888a2b50da32abb8b096744084a",
+        "independent_unsat_proof": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "archive_records_read": 0,
+        "z3_version": "Z3 5.1.0.0",
+        "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+        "status": "unsat",
+        "procedure": "NRA/nlqsat",
+        "validation": {
+          "validated_ast_nodes": 21,
+          "quantifier_count": 1
+        },
+        "exact_arithmetic": true,
+        "zero_accuracy": 0,
+        "randomized_witnesses": false,
+        "timeout_ms": 2000,
+        "z3_memory_limit_mb": 256,
+        "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+        "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+        "seconds": 0.0629999999946449,
+        "process_seconds": 0.15700000000651926,
+        "hard_wall_seconds": 5
+      },
+      "input_smt2": "(declare-const z Real)(assert (and (<= 0 z) (< z 2)))(assert (forall ((q Real)) (=> (and (<= 0 q) (< q 2)) (and (< (- q z) 1) (< (- z q) 1)))))"
+    },
+    {
+      "name": "open_fiber_has_closed_radius_one_center",
+      "expected": "sat",
+      "result": {
+        "logic": "NRA",
+        "input_sha256": "6e7f193624fe06d984737f4beb0fffe7f74a1ae9aa2abb26b679196ad4adae18",
+        "independent_unsat_proof": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "archive_records_read": 0,
+        "z3_version": "Z3 5.1.0.0",
+        "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+        "status": "sat",
+        "procedure": "NRA/nlqsat",
+        "validation": {
+          "validated_ast_nodes": 21,
+          "quantifier_count": 1
+        },
+        "exact_arithmetic": true,
+        "zero_accuracy": 0,
+        "randomized_witnesses": false,
+        "timeout_ms": 2000,
+        "z3_memory_limit_mb": 256,
+        "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+        "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+        "seconds": 0.062000000005355105,
+        "model": {
+          "z": {
+            "kind": "rational",
+            "numerator": 1,
+            "denominator": 1,
+            "smt2": "1.0"
+          }
+        },
+        "model_exact_smt2": "(define-fun z () Real\n  1.0)",
+        "model_completion_used": true,
+        "process_seconds": 0.15599999998812564,
+        "hard_wall_seconds": 5
+      },
+      "input_smt2": "(declare-const z Real)(assert (and (<= 0 z) (< z 2)))(assert (forall ((q Real)) (=> (and (<= 0 q) (< q 2)) (and (<= (- q z) 1) (<= (- z q) 1)))))"
+    },
+    {
+      "name": "singular_unique_cubic_has_strict_center",
+      "expected": "sat",
+      "result": {
+        "logic": "NRA",
+        "input_sha256": "7c588e48334c3274bd6bddc0df9e3aabd672180e27e06e10e35f76ebb527afe3",
+        "independent_unsat_proof": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "archive_records_read": 0,
+        "z3_version": "Z3 5.1.0.0",
+        "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+        "status": "sat",
+        "procedure": "NRA/nlqsat",
+        "validation": {
+          "validated_ast_nodes": 20,
+          "quantifier_count": 1
+        },
+        "exact_arithmetic": true,
+        "zero_accuracy": 0,
+        "randomized_witnesses": false,
+        "timeout_ms": 2000,
+        "z3_memory_limit_mb": 256,
+        "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+        "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+        "seconds": 0.062000000005355105,
+        "model": {
+          "z": {
+            "kind": "rational",
+            "numerator": 0,
+            "denominator": 1,
+            "smt2": "0.0"
+          }
+        },
+        "model_exact_smt2": "(define-fun z () Real\n  0.0)",
+        "model_completion_used": true,
+        "process_seconds": 0.14100000000325963,
+        "hard_wall_seconds": 5
+      },
+      "input_smt2": "(declare-const z Real)(assert (= (* z z z) 0))(assert (forall ((q Real)) (=> (= (* q q q) 0) (and (< (- q z) (/ 1 100)) (< (- z q) (/ 1 100))))))"
+    },
+    {
+      "name": "two_roots_have_no_compatible_radius_one_center",
+      "expected": "unsat",
+      "result": {
+        "logic": "NRA",
+        "input_sha256": "c09c212e6c09cf5953d0c4545dcb50af4cd290e12c98af78b4fd0a533f9531b9",
+        "independent_unsat_proof": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "archive_records_read": 0,
+        "z3_version": "Z3 5.1.0.0",
+        "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+        "status": "unsat",
+        "procedure": "NRA/nlqsat",
+        "validation": {
+          "validated_ast_nodes": 15,
+          "quantifier_count": 1
+        },
+        "exact_arithmetic": true,
+        "zero_accuracy": 0,
+        "randomized_witnesses": false,
+        "timeout_ms": 2000,
+        "z3_memory_limit_mb": 256,
+        "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+        "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+        "seconds": 0.0629999999946449,
+        "process_seconds": 0.139999999984866,
+        "hard_wall_seconds": 5
+      },
+      "input_smt2": "(declare-const z Real)(assert (= (* z z) 1))(assert (forall ((q Real)) (=> (= (* q q) 1) (and (< (- q z) 1) (< (- z q) 1)))))"
+    },
+    {
+      "name": "lifted_positive_root_guard",
+      "expected": "sat",
+      "result": {
+        "logic": "QF_NRA",
+        "input_sha256": "a04290870967e9be7189c6cdc2674b82966142dbeb80ada5869d8ad3fa061dc0",
+        "independent_unsat_proof": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "archive_records_read": 0,
+        "z3_version": "Z3 5.1.0.0",
+        "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+        "status": "sat",
+        "procedure": "qfnra-nlsat",
+        "validation": {
+          "validated_ast_nodes": 13,
+          "quantifier_count": 0
+        },
+        "exact_arithmetic": true,
+        "zero_accuracy": 0,
+        "randomized_witnesses": false,
+        "timeout_ms": 2000,
+        "z3_memory_limit_mb": 256,
+        "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+        "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+        "seconds": 0.0629999999946449,
+        "model": {
+          "x": {
+            "kind": "rational",
+            "numerator": 0,
+            "denominator": 1,
+            "smt2": "0.0"
+          },
+          "r": {
+            "kind": "rational",
+            "numerator": 1,
+            "denominator": 1,
+            "smt2": "1.0"
+          }
+        },
+        "model_exact_smt2": "(define-fun x () Real\n  0.0)\n(define-fun r () Real\n  1.0)",
+        "model_completion_used": true,
+        "process_seconds": 0.14100000000325963,
+        "hard_wall_seconds": 5
+      },
+      "input_smt2": "(declare-const x Real)(declare-const r Real)(assert (= (* r r) (+ 1 (* x x))))(assert (> r 0))(assert (= x 0))(assert (= r 1))"
+    },
+    {
+      "name": "quantifier_in_qf",
+      "expected": "invalid",
+      "result": {
+        "logic": "QF_NRA",
+        "input_sha256": "8653e0dfd538db3121a9a1162132e4ee8cd5cff71cda9515455ada116c38ea40",
+        "independent_unsat_proof": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "archive_records_read": 0,
+        "z3_version": "Z3 5.1.0.0",
+        "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+        "status": "invalid",
+        "reason": "ValueError: Quantifiers require explicit NRA logic; lambdas are unsupported",
+        "seconds": 0.062000000005355105,
+        "process_seconds": 0.1409999999741558,
+        "hard_wall_seconds": 5
+      },
+      "input_smt2": "(declare-const x Real)(assert (forall ((q Real)) (> (* q q) x)))"
+    },
+    {
+      "name": "variable_division",
+      "expected": "invalid",
+      "result": {
+        "logic": "QF_NRA",
+        "input_sha256": "885a58ed65c3867faa59af5bf0c67dac19e9f9b0179222d07f411375de24fd83",
+        "independent_unsat_proof": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "archive_records_read": 0,
+        "z3_version": "Z3 5.1.0.0",
+        "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+        "status": "invalid",
+        "reason": "ValueError: Expected an exact rational numeral",
+        "seconds": 0.07800000000861473,
+        "process_seconds": 0.1720000000204891,
+        "hard_wall_seconds": 5
+      },
+      "input_smt2": "(declare-const x Real)(assert (> (/ 1 x) 0))"
+    },
+    {
+      "name": "zero_division",
+      "expected": "invalid",
+      "result": {
+        "logic": "QF_NRA",
+        "input_sha256": "3c01956be067d2875c72a75032fd32c21b13458d03d4561780030a46654fe90d",
+        "independent_unsat_proof": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "archive_records_read": 0,
+        "z3_version": "Z3 5.1.0.0",
+        "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+        "status": "invalid",
+        "reason": "ValueError: Division by zero is unsupported",
+        "seconds": 0.0779999999795109,
+        "process_seconds": 0.15599999998812564,
+        "hard_wall_seconds": 5
+      },
+      "input_smt2": "(declare-const x Real)(assert (= x (/ 1 0)))"
+    },
+    {
+      "name": "fractional_power",
+      "expected": "invalid",
+      "result": {
+        "logic": "QF_NRA",
+        "input_sha256": "c13767b54d32847adf32eaa8246670f03700c67ceefb60b62c65dc8c0c4458a3",
+        "independent_unsat_proof": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "archive_records_read": 0,
+        "z3_version": "Z3 5.1.0.0",
+        "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+        "status": "invalid",
+        "reason": "ValueError: Only nonnegative integer polynomial powers are supported",
+        "seconds": 0.0629999999946449,
+        "process_seconds": 0.14100000000325963,
+        "hard_wall_seconds": 5
+      },
+      "input_smt2": "(declare-const x Real)(assert (= (^ x (/ 1 2)) 1))"
+    },
+    {
+      "name": "integer_variable",
+      "expected": "invalid",
+      "result": {
+        "logic": "QF_NRA",
+        "input_sha256": "0e2b4441474246f589d53f3c3e5e9f28a40f0106ed5d597fd71ad40cf9775179",
+        "independent_unsat_proof": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "archive_records_read": 0,
+        "z3_version": "Z3 5.1.0.0",
+        "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+        "status": "invalid",
+        "reason": "ValueError: Only Real or Bool constants may be declared",
+        "seconds": 0.062000000005355105,
+        "process_seconds": 0.14000000001396984,
+        "hard_wall_seconds": 5
+      },
+      "input_smt2": "(declare-const x Int)(assert (= (* x x) 2))"
+    },
+    {
+      "name": "uninterpreted_function",
+      "expected": "invalid",
+      "result": {
+        "logic": "QF_NRA",
+        "input_sha256": "3f1b4025c94e9ef671db24b9f9b282b94a84b0f5d868e6355e3af99d6df9eaed",
+        "independent_unsat_proof": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "archive_records_read": 0,
+        "z3_version": "Z3 5.1.0.0",
+        "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+        "status": "invalid",
+        "reason": "ValueError: Only nullary Real or Bool declarations are allowed",
+        "seconds": 0.0629999999946449,
+        "process_seconds": 0.14000000001396984,
+        "hard_wall_seconds": 5
+      },
+      "input_smt2": "(declare-fun f (Real) Real)(declare-const x Real)(assert (= (f x) 1))"
+    },
+    {
+      "name": "solver_option",
+      "expected": "invalid",
+      "result": {
+        "logic": "QF_NRA",
+        "input_sha256": "6873709bcb012651e6e861f7766f456b7c1a6a0ec56667dd044621edba0f3975",
+        "independent_unsat_proof": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "archive_records_read": 0,
+        "z3_version": "Z3 5.1.0.0",
+        "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+        "status": "invalid",
+        "reason": "ValueError: Unsupported SMT-LIB command: ['set-option']",
+        "seconds": 0.062000000005355105,
+        "process_seconds": 0.14100000000325963,
+        "hard_wall_seconds": 5
+      },
+      "input_smt2": "(set-option :nlsat.zero_accuracy 2)(declare-const x Real)(assert (= x 0))"
+    },
+    {
+      "name": "missing_requested_name",
+      "expected": "invalid",
+      "result": {
+        "logic": "QF_NRA",
+        "input_sha256": "547c5420d3caf602130ac1a5e3080ea35cb59a6cdf85758b9865ae9d2ff2c8e0",
+        "independent_unsat_proof": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "archive_records_read": 0,
+        "z3_version": "Z3 5.1.0.0",
+        "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+        "status": "invalid",
+        "reason": "ValueError: Every requested model name must be a declared Real constant",
+        "seconds": 0.062000000005355105,
+        "process_seconds": 0.14100000000325963,
+        "hard_wall_seconds": 5
+      },
+      "input_smt2": "(declare-const x Real)(assert (= x 0))"
+    },
+    {
+      "name": "mismatched_logic",
+      "expected": "invalid",
+      "result": {
+        "logic": "QF_NRA",
+        "input_sha256": "b29cddae4ca118d1f61266aa162ffc8ce34f3d9bd288c9985dba4c3c5eb75cd0",
+        "independent_unsat_proof": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "archive_records_read": 0,
+        "z3_version": "Z3 5.1.0.0",
+        "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+        "status": "invalid",
+        "reason": "ValueError: SMT-LIB set-logic must match the explicit backend logic",
+        "seconds": 0.062000000005355105,
+        "process_seconds": 0.15599999998812564,
+        "hard_wall_seconds": 5
+      },
+      "input_smt2": "(set-logic NRA)(declare-const x Real)(assert (= x 0))"
+    }
+  ],
+  "proof_capability_probe": {
+    "status": "unknown",
+    "proof_object_available": false,
+    "proof_object": null,
+    "independently_checked": false
+  },
+  "installed_package": {
+    "name": "z3-solver",
+    "version": "5.1.0.0",
+    "download_info": {
+      "url": "https://files.pythonhosted.org/packages/3f/5a/e3651dc6c976bc44861f4ba0167366a1ce0b11b3bcbad7377f0d28f9f513/z3_solver-5.1.0.0-py3-none-win_amd64.whl",
+      "archive_info": {
+        "hashes": {
+          "sha256": "1561efd36e06f4cb7cbf11b63a2fba8fc8fdeb9c5754df90c84f9bd7a4864552"
+        },
+        "hash": "sha256=1561efd36e06f4cb7cbf11b63a2fba8fc8fdeb9c5754df90c84f9bd7a4864552"
+      }
+    }
+  },
+  "input_package_report_sha256": "5613d8c7d9e4c76c4cb825ff597809e27949e357af937c0961f406dcc4c81aa5",
+  "optical_forward_evaluations": 0,
+  "inverse_optimizer_calls": 0,
+  "archive_records_read": 0,
+  "solver_results_independently_proved": false,
+  "full18_optical_decisions_performed": 0
+}

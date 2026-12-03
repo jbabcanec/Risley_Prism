@@ -1,0 +1,35 @@
+{
+  "polynomial_checks": {
+    "rotation_norm": "zero residual",
+    "tangent": "zero residual",
+    "reverse_normal": "zero residual",
+    "psi_derivative_after_clear_d": "zero residual",
+    "phi_derivative_after_clear_d": "zero residual",
+    "hessian_nn": "zero residual",
+    "hessian_hh": "zero residual",
+    "hessian_nh": "zero residual",
+    "nonexpansive_numerator": "zero residual"
+  },
+  "rational_checks": {
+    "positive_glass_component": true,
+    "reverse_root_margin": true,
+    "hessian_bound": true,
+    "index_derivative_bound": true
+  },
+  "created_utc": "2026-09-17T02:02:16.233260+00:00",
+  "status": "PASS",
+  "arithmetic": "fractions.Fraction sparse free polynomials",
+  "polynomial_check_count": 9,
+  "rational_check_count": 4,
+  "optical_evaluations": 0,
+  "inverse_decisions": 0,
+  "archive_records_read": 0,
+  "scope": "Algebra identities and rational constants only. Analytic inequalities, convex-hull theorem and original-model equivalence are not established by these controls alone.",
+  "source_sha256": {
+    "experiments/outside_reverse_optics_control.py": "ff1efc585a59a920184c8e65a77b2c8496d05bc1ec1a351c22937141d50f0ddb",
+    "paper/OUTSIDE_OPTICAL_STRUCTURE_2026_09_17.md": "820e2e360304caa15ef0460a734a2622a1be7d4d25d2a4db808e1e7fe763b576",
+    "paper/PRISM_ELIMINATION.md": "bfaaf083b68d78d601e28460ebe5cecca4217ab506b29054436eb48e9d00d3df",
+    "paper/RAY_TRANSFER_ELIMINATION.md": "a72b821658350b3999bbb6dd6fbcc8ddc19649bea9b8ed65d00136e67c8daaca",
+    "paper/GLOBAL_OPTICAL_MARGINS.md": "f64e3f4e2d4616143d23229f9a0ab1ce0a93e542d26713903846a5fa3c8c90ba"
+  }
+}

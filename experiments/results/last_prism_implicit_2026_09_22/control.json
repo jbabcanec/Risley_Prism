@@ -1,0 +1,66 @@
+{
+  "symbolic": {
+    "checks": [
+      "projective position identity",
+      "squared Snell substitution",
+      "tilt elimination norm",
+      "leading position coefficient",
+      "shape invariants",
+      "monotone inverse identity",
+      "quintic identity",
+      "linear subresultant readout",
+      "radicand norm discriminant",
+      "signed incidence and distance coefficient identities",
+      "normal incidence distance identity",
+      "simple critical root identity",
+      "finite angular readout identity",
+      "zero-offset distance quadratic",
+      "zero-offset wedge quadratic",
+      "zero-offset signed incidence"
+    ],
+    "all_passed": true,
+    "inverse_polynomial_degree": 5,
+    "scope": "Fixed incoming ray; necessary implicit equations, with physical guards separate."
+  },
+  "rational_curve": {
+    "parameter_witness": {
+      "A": "1/5",
+      "tau": "3/20",
+      "kappa_squared": "400/169",
+      "d": "100",
+      "Q": "2"
+    },
+    "bidegree": [
+      8,
+      4
+    ],
+    "nonzero_monomials": 25,
+    "irreducible_over_rationals": true,
+    "exact_physical_point_passed": true,
+    "rational_graph_points": 33,
+    "exact_interpolation_rank": 24,
+    "rank_certificate_prime": 1000000007,
+    "claim_limit": "One algebraic control; not a universal minimality or interpolation-rank proof."
+  },
+  "normal_incidence_curve": {
+    "parameter_witness": {
+      "A": "1/5",
+      "tau": "0",
+      "kappa_squared": "9/4",
+      "d": "100",
+      "Q": "2"
+    },
+    "bidegree": [
+      8,
+      4
+    ],
+    "nonzero_monomials": 25,
+    "irreducible_over_rationals": true,
+    "exact_physical_point_passed": true,
+    "rational_graph_points": 33,
+    "exact_interpolation_rank": 24,
+    "rank_certificate_prime": 1000000007,
+    "claim_limit": "One algebraic control; not a universal minimality or interpolation-rank proof."
+  },
+  "elapsed_seconds": 2.2983955000527203
+}

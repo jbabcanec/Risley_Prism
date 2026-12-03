@@ -1,0 +1,30 @@
+{
+  "schema": "first_pair_margin_record_region.v1",
+  "record_binding": "b2bab4f3670832c2430aa52d04cd54393ddb191ff104b667be42129683f509bc",
+  "pair_theorem_binding": "0bef92c63ff618c9de6a67bc636cb81ef35455b5ecdc2935669919d902cd6cea",
+  "axis": 0,
+  "ordered_prism_indices": [
+    0,
+    1
+  ],
+  "wedge_condition": "ax1*ax2<=0",
+  "speed_condition": "for sigma in {-1,+1}: abs(N2-sigma*N1)<=detuning",
+  "signed_branches": [
+    -1,
+    1
+  ],
+  "detuning": "1/100",
+  "time_interval": [
+    "0",
+    "199/20"
+  ],
+  "full_native_phase_interval_retained": true,
+  "relative_phase_turns_upper": "399/2000",
+  "second_normal_exit_root_strict_lower": "1/3",
+  "second_outgoing_abs_strict_cap": "81/100",
+  "second_outgoing_vertical_strict_lower": "29/50",
+  "first_pair_coupled_scaling_valid": true,
+  "arbitrary_third_prism_transmission_claimed": false,
+  "no_native_region_excluded_yet": true,
+  "global_recovery_proved": false
+}

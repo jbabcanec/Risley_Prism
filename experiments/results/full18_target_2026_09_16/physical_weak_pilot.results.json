@@ -1,0 +1,41 @@
+{
+  "case_ids": [
+    162450,
+    316177,
+    428374
+  ],
+  "recovered_count": 2,
+  "results": [
+    {
+      "case": 162450,
+      "recovered": false,
+      "max_native_error": 17.124174056616038,
+      "mse": 1.978818156511527e-08,
+      "seconds": 9.968999999997322,
+      "total_seconds": 10.796999999991385,
+      "worker_timed_out": false
+    },
+    {
+      "case": 316177,
+      "recovered": true,
+      "max_native_error": 5.094591415399918e-12,
+      "mse": 4.4727790125916244e-26,
+      "seconds": 1.937999999994645,
+      "total_seconds": 2.3439999999973224,
+      "worker_timed_out": false
+    },
+    {
+      "case": 428374,
+      "recovered": true,
+      "max_native_error": 1.5351453441780905e-10,
+      "mse": 3.7152099939531236e-25,
+      "seconds": 1.687999999994645,
+      "total_seconds": 2.172000000005937,
+      "worker_timed_out": false
+    }
+  ],
+  "selection_manifest_sha256": "72237a1c923e41b8fceeb4253edea9864cf505a075b7d784ee0cd2ad23411241",
+  "pilot_supervisor_sha256": "bf6a277b83ba6ad6dc729be8613c6f591148b7aa828caff155824d2e87e791b4",
+  "original_development_case_included": false,
+  "all_failed_trials_retained": true
+}

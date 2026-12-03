@@ -1,0 +1,57 @@
+{
+  "selected_artifact": "prior_structural_plain_full18_1.polynomial.json.gz",
+  "selected_artifact_sha256": "1e2f27f1635c6caa91629c1eaac346938c3adbeb2355cadf341006a763b0ccb9",
+  "selected_report": "prior_structural_plain_full18_1.json",
+  "selected_report_sha256": "d1e8c7f94a96756e4334cd980ca2253cf7a755688481b0d17c8974b01e9ca806",
+  "baseline_report": "experiments/results/universal_symbolic_2026_09_16/full18_binding.json",
+  "baseline_report_sha256": "b71a33ea042966f022d9f1d5532c93874f3b8087755e841eaae48cb2b6f2ef67",
+  "reason": "Same reduced sign-atom count as the rotor-norm variant, fewer arithmetic nodes and compressed bytes; full18 prior and physical branches retained.",
+  "metrics": {
+    "arithmetic_nodes": {
+      "baseline": 426042,
+      "selected": 416712,
+      "relative_reduction": 0.021899249369780445
+    },
+    "sign_nodes": {
+      "baseline": 64156,
+      "selected": 58712,
+      "relative_reduction": 0.08485566431822433
+    },
+    "polynomial_atoms": {
+      "baseline": 42541,
+      "selected": 38507,
+      "relative_reduction": 0.0948261676970452
+    },
+    "conjunction_entries": {
+      "baseline": 43,
+      "selected": 9,
+      "relative_reduction": 0.7906976744186046
+    },
+    "max_degree_upper": {
+      "baseline": 60416,
+      "selected": 60416,
+      "relative_reduction": 0.0
+    },
+    "compressed_bytes": {
+      "baseline": 4191046,
+      "selected": 4083364,
+      "relative_reduction": 0.025693347197811717
+    }
+  },
+  "physical_unknowns": 18,
+  "exact_uniform_dt": [
+    1,
+    20
+  ],
+  "symbolic_sample_indices": [
+    1
+  ],
+  "alternative_rotor_norm_report": "prior_structural_full18_1.json",
+  "unsuccessful_distributive_report": "distributive_variant.json",
+  "degree_bottleneck_resolved": false,
+  "inverse_runtime_improvement_established": false,
+  "archived_failures_newly_resolved": 0,
+  "optical_forward_evaluations": 0,
+  "inverse_optimizer_calls": 0,
+  "archive_records_read": 0
+}

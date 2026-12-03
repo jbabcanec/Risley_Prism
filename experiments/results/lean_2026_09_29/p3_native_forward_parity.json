@@ -1,0 +1,24 @@
+{
+  "status": "NUMERICAL_PARITY_CONTROL_ONLY",
+  "checks": [
+    {
+      "case": 0,
+      "maximum_absolute_difference": 7.980283101005625e-12
+    },
+    {
+      "case": 1,
+      "maximum_absolute_difference": 1.667643800828955e-11
+    },
+    {
+      "case": 2,
+      "maximum_absolute_difference": 1.3987033753437572e-11
+    },
+    {
+      "case": 3,
+      "maximum_absolute_difference": 9.382716825712123e-12
+    }
+  ],
+  "maximum_absolute_difference": 1.667643800828955e-11,
+  "guard": "all exact-rational point evaluations establish strict physical guards",
+  "limitation": "finite controls do not formally prove program equivalence"
+}

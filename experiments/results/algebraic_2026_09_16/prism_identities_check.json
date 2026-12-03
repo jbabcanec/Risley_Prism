@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "seconds": 0.9069999999919673,
+  "hard_timeout_seconds": 10,
+  "exit_code": 0,
+  "stderr": "",
+  "controls": {
+    "polynomial_identities": 6,
+    "identities": [
+      "glass_normal_tangent_norm",
+      "air_normal_tangent_norm",
+      "shared_normal_contrast_ideal",
+      "normal_difference_ideal",
+      "positive_gain_factorization_ideal",
+      "flat_transfer_elimination_ideal"
+    ],
+    "reflected_branch_negative_control": true,
+    "forward_wrong_root_negative_control": true,
+    "rational_bound_controls": 6,
+    "uses_numeric_forward_model": false
+  },
+  "source_sha256": "8e04392f8152698888b5a4194baef4a1bec0606b9c2fbc46736d20670afed3ca",
+  "scope": "Exact free-polynomial and rational arithmetic only; no numerical forward model, optimizer, or population run."
+}

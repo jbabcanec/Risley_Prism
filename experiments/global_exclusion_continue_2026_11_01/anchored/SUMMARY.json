@@ -1,0 +1,192 @@
+{
+  "model": "independent_axis",
+  "clock": "ideal_k_over_20",
+  "all18_native_parameters_unknown": true,
+  "input_record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "actual_bounded_queries": [
+    {
+      "artifact": "side_0_lower_samples_0-1-2-50-100-199_anchor_0-0_lifted_cuts.json",
+      "query_sha256": "80235a6c0a906abf494247f47257432bb863ef76bffc5acc4049a122eb3ac647",
+      "status": "unknown",
+      "geometry_mode": "source_only",
+      "sample_indices": [
+        0,
+        1,
+        2,
+        50,
+        100,
+        199
+      ],
+      "timeout_ms": 5000,
+      "original_native_side_excluded": false
+    },
+    {
+      "artifact": "side_0_lower_samples_0-1-2-50-100-199_anchor_0-0_lifted_cuts_nonsingular.json",
+      "query_sha256": "4a5dcce072e850dd21033b33353a23962e3f25dd5ef4d995281a64fa089c5476",
+      "status": "unknown",
+      "geometry_mode": "nonsingular",
+      "sample_indices": [
+        0,
+        1,
+        2,
+        50,
+        100,
+        199
+      ],
+      "timeout_ms": 5000,
+      "original_native_side_excluded": false
+    },
+    {
+      "artifact": "side_0_lower_samples_0-1-2-50-100-199_anchor_0-0_lifted_cuts_singular.json",
+      "query_sha256": "37a2c1b7e3c36f5edc64673f4b1ff3b38de2431c16895e421d84771b2b9e2529",
+      "status": "unknown",
+      "geometry_mode": "singular",
+      "sample_indices": [
+        0,
+        1,
+        2,
+        50,
+        100,
+        199
+      ],
+      "timeout_ms": 5000,
+      "original_native_side_excluded": false
+    },
+    {
+      "artifact": "side_12_upper_samples_0-1-2-50-100-199_anchor_0-0_inline_cuts.json",
+      "query_sha256": "e9b16fce8e97fadc128fa4ca459ba4db3c59b42dd9bf3dde78698216d173b92c",
+      "status": "unknown",
+      "geometry_mode": "source_only",
+      "sample_indices": [
+        0,
+        1,
+        2,
+        50,
+        100,
+        199
+      ],
+      "timeout_ms": 5000,
+      "original_native_side_excluded": false
+    },
+    {
+      "artifact": "side_12_upper_samples_0-1-2-50-100-199_anchor_0-0_lifted_cuts.json",
+      "query_sha256": "22a4cf8e994459ab040a1f6af5a502d924e016448e7cd67fea93971347452497",
+      "status": "unknown",
+      "geometry_mode": "source_only",
+      "sample_indices": [
+        0,
+        1,
+        2,
+        50,
+        100,
+        199
+      ],
+      "timeout_ms": 5000,
+      "original_native_side_excluded": false
+    },
+    {
+      "artifact": "side_16_lower_samples_0-1-2-50-100-199_anchor_100-100_lifted_cuts.json",
+      "query_sha256": "593dbdddecf2553d763d91cabf332cb66dc09ad1e43a8162885d845169c6ec53",
+      "status": "unknown",
+      "geometry_mode": "source_only",
+      "sample_indices": [
+        0,
+        1,
+        2,
+        50,
+        100,
+        199
+      ],
+      "timeout_ms": 5000,
+      "original_native_side_excluded": false
+    }
+  ],
+  "complete_native_coordinate_sides_excluded": 0,
+  "all_query_bytes_match_backend_inputs": true,
+  "narrow_global_recovery_proved": false,
+  "source_only_elimination_has_no_rank_exception": true,
+  "geometry_elimination_preserves_separate_zero_determinant_branch": true,
+  "source_controls": {
+    "exact_generated_composition_traces": 240,
+    "exact_anchor_reconstructions": 40,
+    "signed_nonzero_transfer_denominators_tested": true,
+    "positive_anchor_denominator": true,
+    "every_original_optical_branch_guard_preserved": true,
+    "all36_exterior_sides_present": true,
+    "two_source_variables_and_all_internal_positions_eliminated": true,
+    "negative_input_controls": 4,
+    "query_parse_passed": true,
+    "record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+    "truth_files_read": false,
+    "source_hashes": {
+      "risley_lattice/exterior_relaxation.py": "bb1684a403d54f025643b5c87a9845f6b90a11eac113bc63ae1270c6da8394cc",
+      "risley_lattice/global_decision.py": "0a3898ac9ebcf085bf632469a57327637e9e9eb11aecf954293c75c2db9589b4",
+      "risley_lattice/exact_native_accuracy.py": "2ae1759e065f9a25e4ff87a70b0d5a9949540228029c9d703f694d438164d190",
+      "risley_lattice/exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+      "risley_lattice/exact_smt_graph.py": "8dc49da4319524bca7f94097e69b4fc53e7ac9b65d9fe456c18ba6128b1b4930",
+      "risley_lattice/exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+      "risley_lattice/anchored_exterior.py": "9936045a97eec4356ecfb75db0db45c68c9d194a3998038e2e41ac3b5f2d49e7"
+    }
+  },
+  "geometry_controls": {
+    "exact_compiled_nonsingular_cases": 20,
+    "determinant_signs_tested": [
+      -1,
+      1
+    ],
+    "exact_zero_determinant_case_preserved": true,
+    "compiled_assertions_checked": 458,
+    "recovered_geometry_exactly": [
+      125,
+      8
+    ],
+    "recovered_sources_exactly": [
+      -2,
+      1
+    ],
+    "both_branch_parses_passed": true,
+    "each_branch_requires_complement_for_global_exclusion": true,
+    "source_hashes": {
+      "risley_lattice/exterior_relaxation.py": "bb1684a403d54f025643b5c87a9845f6b90a11eac113bc63ae1270c6da8394cc",
+      "risley_lattice/global_decision.py": "0a3898ac9ebcf085bf632469a57327637e9e9eb11aecf954293c75c2db9589b4",
+      "risley_lattice/exact_native_accuracy.py": "2ae1759e065f9a25e4ff87a70b0d5a9949540228029c9d703f694d438164d190",
+      "risley_lattice/exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+      "risley_lattice/exact_smt_graph.py": "8dc49da4319524bca7f94097e69b4fc53e7ac9b65d9fe456c18ba6128b1b4930",
+      "risley_lattice/exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+      "risley_lattice/anchored_exterior.py": "9936045a97eec4356ecfb75db0db45c68c9d194a3998038e2e41ac3b5f2d49e7"
+    },
+    "truth_files_read": false,
+    "record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+    "global_recovery_proved": false
+  },
+  "floating_parity": {
+    "record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+    "truth_files_read": false,
+    "sample_indices": [
+      0,
+      1,
+      2,
+      50,
+      100,
+      199
+    ],
+    "exact_graph_vs_ideal_forward_max_abs_error": 1.127986593019159e-13,
+    "composed_vs_sequential_transfer_max_abs_error": 1.4210854715202004e-14,
+    "reconstructed_source_max_abs_error": 1.7763568394002505e-15,
+    "geometry_determinant_float": -3.224541544105758,
+    "distance_abs_error": 9.663381206337363e-13,
+    "gap_abs_error": 2.4868995751603507e-13,
+    "floating_diagnostic_only": true,
+    "global_recovery_proved": false,
+    "source_hashes": {
+      "risley_lattice/exterior_relaxation.py": "bb1684a403d54f025643b5c87a9845f6b90a11eac113bc63ae1270c6da8394cc",
+      "risley_lattice/global_decision.py": "0a3898ac9ebcf085bf632469a57327637e9e9eb11aecf954293c75c2db9589b4",
+      "risley_lattice/exact_native_accuracy.py": "2ae1759e065f9a25e4ff87a70b0d5a9949540228029c9d703f694d438164d190",
+      "risley_lattice/exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+      "risley_lattice/exact_smt_graph.py": "8dc49da4319524bca7f94097e69b4fc53e7ac9b65d9fe456c18ba6128b1b4930",
+      "risley_lattice/exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+      "risley_lattice/anchored_exterior.py": "9936045a97eec4356ecfb75db0db45c68c9d194a3998038e2e41ac3b5f2d49e7"
+    }
+  },
+  "active_agent_experiments": false
+}

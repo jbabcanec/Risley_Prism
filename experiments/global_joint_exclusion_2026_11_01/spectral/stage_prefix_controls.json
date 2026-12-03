@@ -1,0 +1,167 @@
+{
+  "status": "pass",
+  "source_hashes_at_execution": {
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\native_gain_cap.py": "0065cec7a28ee9952832241b1e5a0793966648a430b450debed9797bef9c2172",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\native_direction_caps.py": "ce778ac3248cced6e1bc142b23a5cae72ebc93e98cf3b43b8a3b9ffd34cf2866",
+    "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+    "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3",
+    "risley_lattice\\fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+    "paper\\RAY_TRANSFER_ELIMINATION.md": "a72b821658350b3999bbb6dd6fbcc8ddc19649bea9b8ed65d00136e67c8daaca",
+    "paper\\OPTICAL_SHARED_CUT_2026_09_27.md": "6e7f14d81d24e0a45a7afc66ba5807d2e54ab6f1da0c6cb6669d5aef7eb606f1",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\native_stage_gain_caps.py": "da9026868121011f3b50b64f4078a0a1239c479410e6b69bc50d43549c1ee6e3",
+    "experiments\\global_joint_exclusion_2026_11_01\\spectral\\stage_prefix_amplitude.py": "45f12586f9619016d68323fa0971690df1fb833079eb450a07ca0a9e6f06acfa",
+    "experiments\\global_joint_exclusion_2026_11_01\\spectral\\separate_prefix_amplitude.py": "7d4ad90801b0d4be6324630aac995b8e97899d5821a9ad6a01f31470891155bd"
+  },
+  "check_script_sha256": "b051f42663af72a528cb06d002b91c07fd38181bf9bfbfee84744732271319ce",
+  "certificate_sha256": "0388d813642c1509059b09cf063fd9dd34493669204b4abd157f0c6569f4ff41",
+  "record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "gain_caps": [
+    "41/40",
+    "16/15",
+    "6/5"
+  ],
+  "common_ports": 353,
+  "terminal_pair_ports": 1600,
+  "old_common_ports": 295,
+  "all_old_common_thresholds_strictly_improved": true,
+  "minimum_old_common_threshold_increase": "13/512",
+  "maximum_old_common_threshold_increase": "189/4096",
+  "new_common_ports": 58,
+  "all_full_recurrences_recomputed": 1953,
+  "exact_and_serialized_replays_passed": true,
+  "public_foundation_cache_mutation_rejected": true,
+  "tampering_rejected": [
+    "gain_caps",
+    "clip_caps",
+    "active_indices",
+    "threshold",
+    "source"
+  ],
+  "changed_eta_rejected": true,
+  "native_positive_beam_stronger_cut_control": {
+    "sample": 56,
+    "axis": 1,
+    "sign": 1,
+    "cell": [
+      [
+        "56243/70000",
+        "56257/70000"
+      ],
+      [
+        "81243/70000",
+        "81257/70000"
+      ],
+      [
+        "106243/70000",
+        "106257/70000"
+      ],
+      [
+        "17",
+        "18"
+      ],
+      [
+        "-18",
+        "-17"
+      ],
+      [
+        "-18",
+        "-17"
+      ],
+      [
+        "-2",
+        "2"
+      ],
+      [
+        "-2",
+        "2"
+      ],
+      [
+        "-2",
+        "2"
+      ],
+      [
+        "5854679515581645/4503599627370496",
+        "33/25"
+      ],
+      [
+        "89/50",
+        "8106479329266893/4503599627370496"
+      ],
+      [
+        "89/50",
+        "8106479329266893/4503599627370496"
+      ],
+      [
+        "50",
+        "200"
+      ],
+      [
+        "2",
+        "15"
+      ],
+      [
+        "-25",
+        "25"
+      ],
+      [
+        "15",
+        "16"
+      ],
+      [
+        "-5",
+        "5"
+      ],
+      [
+        "-5",
+        "5"
+      ]
+    ],
+    "prefix_intervals": [
+      [
+        "10252878683584613176991736473/39614081257132168796771975168",
+        "5459560305417829009952271949/19807040628566084398385987584"
+      ],
+      [
+        "19867174447378570067820255213/39614081257132168796771975168",
+        "10733327302554738577286500351/19807040628566084398385987584"
+      ],
+      [
+        "10074034987375432253936033031/39614081257132168796771975168",
+        "12438738065832264565160645473/39614081257132168796771975168"
+      ],
+      [
+        "280895527372294440051810849/39614081257132168796771975168",
+        "852705381638762993937072561/9903520314283042199192993792"
+      ]
+    ],
+    "old_same_port_separate_rows_strictly_retained": 12,
+    "old_minimum_strict_retention_margin": "170514673092390054743039239/39614081257132168796771975168",
+    "new_rejections": [
+      {
+        "template_index": 3,
+        "kind": "terminal_pair",
+        "thresholds": [
+          "17/40",
+          "4/5",
+          "3/5",
+          "199/1024"
+        ],
+        "active_prefix_indices": [
+          2,
+          3
+        ],
+        "strict_rejection_gap": "1071904523187726652195159631/9903520314283042199192993792"
+      }
+    ],
+    "positive_beam_y": true,
+    "away_from_zero_and_signed_speed_collisions": true,
+    "surviving_other_constraints_or_physical_existence_claimed": false
+  },
+  "candidate_used_only_for_retention": true,
+  "candidate_sha256": "7f6615f77cc420dafb73eddd0b5d809df3a16969210e4d4f55600e46ea202497",
+  "candidate_retained_cuts": 1953,
+  "candidate_minimum_strict_margin": "3737347286931589077200397337/39614081257132168796771975168",
+  "runtime_seconds": 35.369958099967334,
+  "python": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+  "global_recovery_proved": false
+}

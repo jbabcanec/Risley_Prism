@@ -1,0 +1,78 @@
+{
+  "schema": "directed_output_magnitude_independent_math_audit.v1",
+  "status": "PASS",
+  "auditor": "paper_finish",
+  "gate_source_sha256": "80e4d8cab7bbb9a5ce614b34740df1c444e922082ebb7fe4f9c1002c0f196673",
+  "record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "analytic_steps": [
+    "For fixed native hardware and physical endpoint face vectors a,b with Fa>Fb, define h=(a-b)+ and z(t)=a-t*h. This remains in the native face cube.",
+    "While F(z(t))>Fb, the already proved nonnegative scalar partials give Fprime=-sum(partial_i*h_i)<=0. Thus Fb<F(z(t))<=Fa, deriving membership in the output strip rather than assuming an arbitrary segment is physical.",
+    "The output-strip contradiction theorems then give the positive second and third exit-root floors. The independent first-root and normal-D margins and outgoing vertical floors keep all radicals and denominators uniformly away from physical failure.",
+    "Continuity and compactness therefore extend the descending path until it first reaches Fb or t=1; a physical-boundary exit inside the strip is impossible.",
+    "If t=1 is reached, c=min(a,b)<=b. Both endpoints are physical, and the comparable-endpoint order-box theorem inherits the normal-root domains from those endpoints without assuming intermediate output bounds. It gives F(c)<=F(b).",
+    "Integrating the uniform upper partial bounds to the first hitting time tstar<=1 gives Fa-Fb<=sum_i Mi*max(0,a_i-b_i). If Fa<=Fb the inequality is immediate; reversing endpoints gives the other sign.",
+    "Two independent compatible endpoint error intervals contribute exactly2*eta. Both ports must satisfy abs(observed)+eta<=R before this output-strip theorem applies.",
+    "Reuse of the older positive-partial kernels is justified by their uniform auxiliary ray and geometry domains, independently implied for every physical state in the new output strip. It does not infer a generic theorem merely from sampled endpoint success."
+  ],
+  "implementation_checks": [
+    "All three complete partial certificates are required with matching physical order, projected-face-sine derivative coordinate, output radius and original prior.",
+    "First and later strict verifiers replay every terminal leaf and refuse pending regions; the aggregate also checks the complete positivity/order foundations.",
+    "First certificate verification recomputes current source/artifact bindings before cache access. Later verifiers reconstruct foundations and replay leaves. Aggregate replay therefore detects descendant changes despite storing certificate digests.",
+    "The theorem retains independent-axis physics, fixed shared hardware for each pair, all18 original unknown native parameters and physical prism order. It adds neither a permutation symmetry nor a physical arbitrary-endpoint straight-path assumption."
+  ],
+  "scope": {
+    "model": "independent_axis",
+    "clock": "ideal_k_over_20",
+    "actual_record_qualified_ports_only": true,
+    "pointwise_partial_domain": "Every physical scalar native-prior state with abs(output)<=R",
+    "necessary_directed_difference_inequality_only": true,
+    "global_recovery_proved": false
+  },
+  "first_face_completion_evidence": {
+    "certificate_sha256": "276af75f4d972a65e1e566fb5ae35f705427ba991ba233e9a106da2caabe71f7",
+    "controls_sha256": "160d619b890e0d594f835a8ae3c4e9502413e199f75a5a93e2f9f5c4cef90341",
+    "uniform_partial_upper": 4096,
+    "terminal_leaves": 10086,
+    "all_leaves_replayed_at_96_bits": true,
+    "serialized_replay_and_six_tamper_controls_passed": true,
+    "cache_return_mutation_control_passed": true,
+    "new_duplicate_replay_run_for_this_audit": false
+  },
+  "unresolved_math_findings": [],
+  "binding_limit": "This audit binds the current aggregate source. A later dispatch-only adapter update needs its new source hash and dispatch audit recorded; the analytic proof does not depend on a particular valid positive cap value.",
+  "global_recovery_proved": false,
+  "previous_gate_source_sha256": "5ae117fd679eebfcfa39288a098123fdc60ea1ee2d47c13fd06ede18f4ef1729",
+  "dispatch_revision_audit": {
+    "status": "PASS",
+    "coarse_schema": "recorded_second_scalar_partial_upper_2048.v1",
+    "adapter_source_sha256": "4c8264918a49331d50bc9451dfb48b9b9715561565a071ead3fd4d317f115c9b",
+    "checks": [
+      "Only the exact named coarse schema selects the fixed second-face adapter; every other schema reaches the original strict later-face verifier.",
+      "The coarse adapter fixes face_index1 and cap2048, binds the exact original prior and output strip, and requires complete closed partition plus exact arithmetic replay of every leaf.",
+      "Shared aggregate scope and completion checks still run before dispatch; cap is read from the verified certificate.",
+      "The main composition uses the completed original1024 second-face proof, so its dispatcher path and mathematical constants remain unchanged."
+    ],
+    "main_partial_caps": [
+      4096,
+      1024,
+      1024
+    ],
+    "analytic_argument_changed": false
+  },
+  "pre_cache_gate_source_sha256": "8a56d0214377e7052d1bd903a10e737dca016fe3cb652d389ec6f920ce53c030",
+  "cache_revision_audit": {
+    "status": "PASS",
+    "controls_sha256": "d9e4e9f941649cbc2f50b405990b435004496941a5423b69493cf4cf40a5a666",
+    "control_source_sha256": "02a7633014a97402a7b485c9e31cfea704795b7528730708da6494738e22d521",
+    "changed_binding_control_count": 12,
+    "checks": [
+      "Every cache lookup first invokes order.prepare, which revalidates all transitive positivity proof sources, trees, input artifacts, archived executable, record file and second-face checkpoint.",
+      "Every current upper certificate source and external artifact hash is checked before lookup. Entire supplied record and certificate objects, the current order preview and aggregate source hash participate in the key.",
+      "Every child mathematical verifier runs on a cold key before storage, and current_key is recomputed afterward. The stored result and each returned result are independent deep copies.",
+      "Isolated read_bytes mocks covering9 source/artifact categories and3 embedded-object changes either reject or reach cold verification; none returns the established sentinel. Returned nested mutation cannot alter that sentinel."
+    ],
+    "test_scope": "Cache mechanics only, with an explicitly labelled sentinel and mocked reads; the real mathematical replay is separate.",
+    "frozen_evidence_modified": false,
+    "analytic_argument_changed": false
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "passed": true,
+  "completed": true,
+  "independent_exact_arithmetic": "Python standard-library Fraction; recurrence reconstructed without importing scan_excursion or any optical/solver module",
+  "optical_model_evaluations": 0,
+  "optimizer_runs": 0,
+  "report_sha256": "f56414ee618d571aa5222d9036e52482b30581c5b4f93632f4a7f891299e3628",
+  "source_record_hashes_match": {
+    "experiments\\scan_excursion_check.py": true,
+    "experiments\\results\\algebraic_2026_09_16\\sparse_moment_ten_check.json": true,
+    "risley_lattice\\scan_excursion.py": true,
+    "paper\\SCAN_EXCURSION_BOUND.md": true
+  },
+  "source_sha256": {
+    "paper/SCAN_EXCURSION_BOUND.md": "595b9c084b7384873cd88a5de0388e2392fb91ab4d382314ccf3de4a04a05930",
+    "risley_lattice/scan_excursion.py": "1c5612bb562c6eca8e49c6a744bb3274627564f81d9a9dcefdf37bab23592eea",
+    "experiments/scan_excursion_check.py": "5b946ab775be993ea48431bfa487610ebb4a699a79c9b050d60eed87ccd40d42",
+    "paper/GLOBAL_OPTICAL_MARGINS.md": "f64e3f4e2d4616143d23229f9a0ab1ce0a93e542d26713903846a5fa3c8c90ba",
+    "paper/RAY_TRANSFER_ELIMINATION.md": "a72b821658350b3999bbb6dd6fbcc8ddc19649bea9b8ed65d00136e67c8daaca",
+    "paper/PRISM_ELIMINATION.md": "bfaaf083b68d78d601e28460ebe5cecca4217ab506b29054436eb48e9d00d3df",
+    "risley_lattice/optical_bounds.py": "ed16a961cfb21be605a58439c86fd8d26796c56c71d93122bc89e265506f7e73"
+  },
+  "excluded_tangent_radius": {
+    "numerator": "1933",
+    "denominator": "250000"
+  },
+  "exact_observed_excursion": {
+    "numerator": "11782067803686465",
+    "denominator": "562949953421312"
+  },
+  "exact_pairwise_excursion_upper": {
+    "numerator": "12577833422837907049411945791879",
+    "denominator": "601017250265490452684800000000"
+  },
+  "exact_eta": {
+    "numerator": "1",
+    "denominator": "1000000"
+  },
+  "exact_strict_exclusion_gap": {
+    "numerator": "1019625855099547255962039366912580429",
+    "denominator": "645337358555532202920362849075200000000"
+  },
+  "strict_gap_display": 0.0015799888873345104,
+  "native_degree_lower": {
+    "numerator": "7611035824702023",
+    "denominator": "17187500000000000"
+  },
+  "native_degree_lower_display": 0.4428239025281177,
+  "next_gridpoint_gap": {
+    "numerator": "-46701740616411229631519481168746761199",
+    "denominator": "41301526039775864878924609827635200000000"
+  },
+  "necessary_energy_lower_strict": {
+    "numerator": "3736489",
+    "denominator": "62500000000"
+  },
+  "saved_data_comparison": {
+    "projective_global_m10": {
+      "observations_identical": true,
+      "eta_identical": true,
+      "ideal_grid_identical": true,
+      "sha256": "c74348734cd6f1655505510aa908afbe1be49e32a44f67e6ee4a7d7baa9b0df7"
+    },
+    "optical_global_m10": {
+      "observations_identical": true,
+      "eta_identical": true,
+      "ideal_grid_identical": true,
+      "sha256": "c64bcd9b8940510b273d1351acd218f9168d819f2ee1aa8d3bc4b5819f423ce3"
+    },
+    "reduced_transfer_bounds": {
+      "observations_identical": true,
+      "eta_identical": true,
+      "ideal_grid_identical": true,
+      "sha256": "5f9fe5d4575bf076ea6101a2cc8b2f4672db10c15982540fb0786efaf58d41cc"
+    }
+  },
+  "compatible_exact_witness_sha256": "03091824291879a30be9fbcece5a7517dbc1c02cfef4df21f96f86468ae2129f",
+  "compatible_exact_witness_audit_sha256": "49634c032f18b2cdb3314b286e1fd05cad563c903ab1bc34933065af723a40a2",
+  "compatible_witness_maximum_error_upper": {
+    "numerator": "17804599111",
+    "denominator": "1208925819614629174706176"
+  },
+  "reviewed_math": [
+    "Positive small-wedge exit direction established before using forward-unit identities",
+    "Coarse and sharper Snell induction with every original nuisance prior free",
+    "Glass and air slope Lipschitz constants on established regular domain",
+    "All-flat reference is time-constant with same unknown materials, beam, geometry, source",
+    "Exact subtraction of tilted and next-flat intersection equations",
+    "Nonnegative rational recurrence and positive denominator establish monotonicity",
+    "Range lower bound loses at most two deterministic eta allowances",
+    "Native degree conversion uses atan(r)>=r-r^3/3 and pi<22/7"
+  ],
+  "scope": "Collective global exclusion of all three absolute wedge tangents <= radius in the declared reduced exact per-axis model and original prior. No individual-prism recovery, archived-failure classification, global uniqueness, or feasibility assertion at next gridpoint. Stated eta and mathematical model equivalence remain assumptions; the saved fixture has a separately audited exact compatible witness.",
+  "seconds": 0.375
+}

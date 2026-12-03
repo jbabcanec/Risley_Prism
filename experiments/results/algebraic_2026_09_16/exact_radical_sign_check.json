@@ -1,0 +1,118 @@
+{
+  "status": "passed",
+  "scope": "Exact rational algebra controls only; no optical calls or inverse runs",
+  "seconds": 0.062000000005355105,
+  "compiler_sha256": "c0f9ced2d0af7706d983365f4de673ae2ef20d08ef864c0d873494dc36bc100c",
+  "checker_sha256": "b1b70067d3e408029c989e4a66c097641e749acad1b0ac11c5e833b28d854664",
+  "source_unchanged": true,
+  "coefficient_serialization": "Fraction numerator/positive-denominator pairs, JSON roundtrip",
+  "domain_contract": "Every declared radicand strictly positive; caller-supplied guards preserved",
+  "reference_values": "Declared exact rational roots and hand rational expressions; no floating evaluation",
+  "all_exported_polynomial_nodes_root_free": true,
+  "field_divisions": 0,
+  "families": [
+    {
+      "name": "one_root_all_coefficient_signs",
+      "stats": {
+        "all_polynomial_leaves_root_free": true,
+        "arithmetic_nodes": 10,
+        "guards": 6,
+        "max_polynomial_degree_upper": 3,
+        "polynomial_atoms": 8,
+        "sign_nodes": 15
+      },
+      "serialized_sha256": "31cde1b94d6448ea90c2fd7128e5c6867ee095e24efe7f266dc108e3c1a9f67c",
+      "serialized_bytes": 1544,
+      "assignments": 205,
+      "valid_assignments": 196,
+      "invalid_assignments": 9,
+      "exact_sign_comparisons": 980,
+      "comparisons_gt_ge_eq_lt_le": 5125,
+      "signs_seen": {
+        "-1": 366,
+        "0": 272,
+        "1": 342
+      }
+    },
+    {
+      "name": "perfect_square_is_absolute_value",
+      "stats": {
+        "all_polynomial_leaves_root_free": true,
+        "arithmetic_nodes": 2,
+        "guards": 4,
+        "max_polynomial_degree_upper": 2,
+        "polynomial_atoms": 2,
+        "sign_nodes": 7
+      },
+      "serialized_sha256": "a058cf14bacf93a0a44a31820f71dc301a291c47e755a0ec2b89c199739f88d9",
+      "serialized_bytes": 927,
+      "assignments": 5,
+      "valid_assignments": 4,
+      "invalid_assignments": 1,
+      "exact_sign_comparisons": 12,
+      "comparisons_gt_ge_eq_lt_le": 75,
+      "signs_seen": {
+        "-1": 2,
+        "0": 8,
+        "1": 2
+      }
+    },
+    {
+      "name": "dependent_positive_root_tower",
+      "stats": {
+        "all_polynomial_leaves_root_free": true,
+        "arithmetic_nodes": 13,
+        "guards": 9,
+        "max_polynomial_degree_upper": 5,
+        "polynomial_atoms": 8,
+        "sign_nodes": 19
+      },
+      "serialized_sha256": "77abf255aeebea29ae3652cd9831732fb11e3d7658525b4d58a8d7bdcc4ff994",
+      "serialized_bytes": 1887,
+      "assignments": 41,
+      "valid_assignments": 36,
+      "invalid_assignments": 5,
+      "exact_sign_comparisons": 180,
+      "comparisons_gt_ge_eq_lt_le": 1025,
+      "signs_seen": {
+        "-1": 52,
+        "0": 94,
+        "1": 34
+      }
+    },
+    {
+      "name": "zero_conjugate_norm_without_division",
+      "stats": {
+        "all_polynomial_leaves_root_free": true,
+        "arithmetic_nodes": 0,
+        "guards": 5,
+        "max_polynomial_degree_upper": 0,
+        "polynomial_atoms": 0,
+        "sign_nodes": 3
+      },
+      "serialized_sha256": "6e8e35c8bafa8a73f84538be07028da25d6f65a26beb5e1ea659060d54f6604f",
+      "serialized_bytes": 811,
+      "assignments": 1,
+      "valid_assignments": 1,
+      "invalid_assignments": 0,
+      "exact_sign_comparisons": 4,
+      "comparisons_gt_ge_eq_lt_le": 20,
+      "signs_seen": {
+        "-1": 1,
+        "0": 2,
+        "1": 1
+      }
+    }
+  ],
+  "totals": {
+    "assignments": 252,
+    "valid_assignments": 237,
+    "invalid_assignments": 15,
+    "exact_sign_comparisons": 1176,
+    "comparisons_gt_ge_eq_lt_le": 6245
+  },
+  "limitations": [
+    "Finite controls do not constitute a formal proof of the compiler.",
+    "The optical recurrence and full predicate were not constructed or tested."
+  ]
+}

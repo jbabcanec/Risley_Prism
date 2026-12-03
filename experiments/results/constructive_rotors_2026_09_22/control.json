@@ -1,0 +1,465 @@
+{
+  "scope": "Multitone and polynomial controls only; no optical data or recovery experiment",
+  "pure_lines": {
+    "ok": true,
+    "status": "ok",
+    "frequency_error_inf": 1.3877787807814457e-15,
+    "phase_error_deg_inf": 2.5917046286849654e-12,
+    "nfev": 1,
+    "gradient_inf": 2.4546215705871288e-11,
+    "lattice_condition": 1.0000000000000846,
+    "complex_residual_inf": 4.0798845741306344e-14,
+    "initializer": {
+      "method": "rank3_first_difference_hankel_prony",
+      "hankel_shape": [
+        120,
+        80
+      ],
+      "retained_rank": 3,
+      "retained_condition": 31.422920390535744,
+      "fourth_to_third_singular_ratio": 1.9346347915557155e-13,
+      "initializer_rank_projection": true,
+      "root_moduli": [
+        0.9999999999999998,
+        0.9999999999999998,
+        1.0000000000000004
+      ],
+      "root_separation": 0.281802463875166,
+      "initial_frequencies": [
+        2.399999999999999,
+        0.7000000000000006,
+        -0.2000000000000014
+      ]
+    }
+  },
+  "pure_recurrence": {
+    "method": "overdetermined_first_difference_prony",
+    "recurrence_windows": 196,
+    "recurrence_rank": 3,
+    "recurrence_condition": 604.5833925081449,
+    "recurrence_relative_residual": 9.273298425356811e-14,
+    "initializer_rank_projection": false,
+    "root_moduli": [
+      0.9999999999999959,
+      0.9999999999999994,
+      0.999999999999959
+    ],
+    "root_separation": 0.28180246387521923,
+    "initial_frequencies": [
+      2.3999999999999853,
+      0.7000000000000612,
+      -0.20000000000013096
+    ]
+  },
+  "cached_chart_bypasses_prony": true,
+  "signed_branch_flip_refused": true,
+  "cached_chart_retains_labels_under_perturbation": true,
+  "out_of_prior_phase_refused": true,
+  "wrong_grid_refused": true,
+  "polynomial_controls": [
+    {
+      "epsilon": 0.1,
+      "speeds": [
+        2.4,
+        0.7,
+        -0.2
+      ],
+      "ok": true,
+      "status": "ok",
+      "frequency_error_inf": 2.0214385720862538e-12,
+      "phase_error_deg_inf": 3.6564991034993e-09,
+      "nfev": 3,
+      "gradient_inf": 6.460206610297204e-09,
+      "lattice_condition": 1.0000000001363785,
+      "complex_residual_inf": 2.8537133495794806e-11,
+      "initializer": {
+        "method": "rank3_first_difference_hankel_prony",
+        "hankel_shape": [
+          120,
+          80
+        ],
+        "retained_rank": 3,
+        "retained_condition": 25.306751920927013,
+        "fourth_to_third_singular_ratio": 0.08960940309509642,
+        "initializer_rank_projection": true,
+        "root_moduli": [
+          0.9999976377760467,
+          1.0000105340486884,
+          1.0000232572143068
+        ],
+        "root_separation": 0.2817688345636099,
+        "initial_frequencies": [
+          2.399997237016148,
+          0.7000204745982126,
+          -0.19985609445847613
+        ]
+      }
+    },
+    {
+      "epsilon": 0.1,
+      "speeds": [
+        2.413,
+        0.683,
+        -0.217
+      ],
+      "ok": true,
+      "status": "ok",
+      "frequency_error_inf": 1.0382861237445695e-11,
+      "phase_error_deg_inf": 1.9046428434421614e-08,
+      "nfev": 3,
+      "gradient_inf": 6.162824061888833e-09,
+      "lattice_condition": 6.240193982965924,
+      "complex_residual_inf": 1.1442213922611594e-10,
+      "initializer": {
+        "method": "rank3_first_difference_hankel_prony",
+        "hankel_shape": [
+          120,
+          80
+        ],
+        "retained_rank": 3,
+        "retained_condition": 23.425239037266955,
+        "fourth_to_third_singular_ratio": 0.08261270325669008,
+        "initializer_rank_projection": true,
+        "root_moduli": [
+          0.9999978263693736,
+          1.000005753630592,
+          1.0000055633297984
+        ],
+        "root_separation": 0.2817991907820149,
+        "initial_frequencies": [
+          2.4129953577716723,
+          0.6830480445751189,
+          -0.21693630511755504
+        ]
+      }
+    },
+    {
+      "epsilon": 0.03,
+      "speeds": [
+        2.413,
+        0.683,
+        -0.217
+      ],
+      "ok": true,
+      "status": "ok",
+      "frequency_error_inf": 5.972999872483342e-14,
+      "phase_error_deg_inf": 1.0946266115752223e-10,
+      "nfev": 3,
+      "gradient_inf": 3.6983837887059335e-11,
+      "lattice_condition": 6.240193993169189,
+      "complex_residual_inf": 2.039446026004203e-13,
+      "initializer": {
+        "method": "rank3_first_difference_hankel_prony",
+        "hankel_shape": [
+          120,
+          80
+        ],
+        "retained_rank": 3,
+        "retained_condition": 23.389745096914808,
+        "fourth_to_third_singular_ratio": 0.024743121793317946,
+        "initializer_rank_projection": true,
+        "root_moduli": [
+          0.999999380810208,
+          1.0000018016111158,
+          1.0000055548027353
+        ],
+        "root_separation": 0.28180248269676966,
+        "initial_frequencies": [
+          2.4129985767989575,
+          0.6830139914443667,
+          -0.21698273638605536
+        ]
+      }
+    },
+    {
+      "epsilon": 0.01,
+      "speeds": [
+        2.413,
+        0.683,
+        -0.217
+      ],
+      "ok": true,
+      "status": "ok",
+      "frequency_error_inf": 6.661338147750939e-16,
+      "phase_error_deg_inf": 1.4210854715202004e-12,
+      "nfev": 3,
+      "gradient_inf": 2.8361262659600313e-12,
+      "lattice_condition": 6.240193993228626,
+      "complex_residual_inf": 2.90697646888164e-15,
+      "initializer": {
+        "method": "rank3_first_difference_hankel_prony",
+        "hankel_shape": [
+          120,
+          80
+        ],
+        "retained_rank": 3,
+        "retained_condition": 23.386416048423186,
+        "fourth_to_third_singular_ratio": 0.00824511417659453,
+        "initializer_rank_projection": true,
+        "root_moduli": [
+          0.9999997967733336,
+          1.0000006077096892,
+          1.0000022272489337
+        ],
+        "root_separation": 0.28180256492357975,
+        "initial_frequencies": [
+          2.412999522769297,
+          0.6830046250757125,
+          -0.21699441550050325
+        ]
+      }
+    }
+  ],
+  "recurrence_polynomial_negative_control": {
+    "frequency_error_inf": 0.26283273859036893,
+    "diagnostics": {
+      "method": "overdetermined_first_difference_prony",
+      "recurrence_windows": 196,
+      "recurrence_rank": 3,
+      "recurrence_condition": 428.834142310342,
+      "recurrence_relative_residual": 0.003935695671163206,
+      "initializer_rank_projection": false,
+      "root_moduli": [
+        0.9999576297264723,
+        0.994391492817302,
+        0.9187471596788218
+      ],
+      "root_separation": 0.34980370474769273,
+      "initial_frequencies": [
+        2.412918527623967,
+        0.663666979399353,
+        -0.4798327385903689
+      ]
+    },
+    "conclusion": "The default rank-3 Hankel preseed replaces this less stable short AR fit"
+  },
+  "full_projected_jacobian_relative_error": 3.2170703730761144e-09,
+  "omitted_quartic_controls": [
+    {
+      "epsilon": 0.1,
+      "ok": true,
+      "status": "ok",
+      "frequency_error_inf": 8.297803395507231e-07,
+      "phase_error_deg_inf": 0.0014944202760656111,
+      "nfev": 4,
+      "gradient_inf": 5.404679172737667e-12,
+      "lattice_condition": 1.0000545729312023,
+      "complex_residual_inf": 0.001517214123229094,
+      "initializer": {
+        "method": "rank3_first_difference_hankel_prony",
+        "hankel_shape": [
+          120,
+          80
+        ],
+        "retained_rank": 3,
+        "retained_condition": 25.306978028594635,
+        "fourth_to_third_singular_ratio": 0.08954967993901569,
+        "initializer_rank_projection": true,
+        "root_moduli": [
+          0.9999977146185,
+          1.0000082935289127,
+          1.0000239163783897
+        ],
+        "root_separation": 0.28176016082223354,
+        "initial_frequencies": [
+          2.3999962419089207,
+          0.7000270918678316,
+          -0.19982230594892744
+        ]
+      }
+    },
+    {
+      "epsilon": 0.05,
+      "ok": true,
+      "status": "ok",
+      "frequency_error_inf": 1.0421070872901339e-07,
+      "phase_error_deg_inf": 0.00018765346149685058,
+      "nfev": 3,
+      "gradient_inf": 3.870391942811975e-09,
+      "lattice_condition": 1.0000068471356685,
+      "complex_residual_inf": 9.482891437101793e-05,
+      "initializer": {
+        "method": "rank3_first_difference_hankel_prony",
+        "hankel_shape": [
+          120,
+          80
+        ],
+        "retained_rank": 3,
+        "retained_condition": 25.263536092593785,
+        "fourth_to_third_singular_ratio": 0.044683086649820805,
+        "initializer_rank_projection": true,
+        "root_moduli": [
+          0.9999987957713755,
+          1.0000051226464097,
+          1.0000111205915818
+        ],
+        "root_separation": 0.28178940998541274,
+        "initial_frequencies": [
+          2.399998390653292,
+          0.7000111616592815,
+          -0.1999395094883182
+        ]
+      }
+    },
+    {
+      "epsilon": 0.025,
+      "ok": true,
+      "status": "ok",
+      "frequency_error_inf": 1.3053004010998848e-08,
+      "phase_error_deg_inf": 2.3502819217924298e-05,
+      "nfev": 3,
+      "gradient_inf": 7.939396230937322e-11,
+      "lattice_condition": 1.0000008571617782,
+      "complex_residual_inf": 5.926829390184684e-06,
+      "initializer": {
+        "method": "rank3_first_difference_hankel_prony",
+        "hankel_shape": [
+          120,
+          80
+        ],
+        "retained_rank": 3,
+        "retained_condition": 25.252745897777032,
+        "fourth_to_third_singular_ratio": 0.022323093993408226,
+        "initializer_rank_projection": true,
+        "root_moduli": [
+          0.9999993861650072,
+          1.0000027002002023,
+          1.0000053915139804
+        ],
+        "root_separation": 0.281797542668447,
+        "initial_frequencies": [
+          2.399999216340218,
+          0.7000052970519685,
+          -0.1999752147270786
+        ]
+      }
+    }
+  ],
+  "omitted_quartic_frequency_error_halving_ratios": [
+    7.962524674008893,
+    7.983657144455204
+  ],
+  "exact_quartic_polynomial_controls": [
+    {
+      "speeds": [
+        3.1,
+        1.2,
+        0.1
+      ],
+      "ok": true,
+      "status": "ok",
+      "frequency_error_inf": 4.440892098500626e-16,
+      "phase_error_deg_inf": 7.72715225139109e-13,
+      "nfev": 4,
+      "gradient_inf": 2.3191388726998567e-13,
+      "lattice_condition": 1.0000000000000404,
+      "complex_residual_inf": 1.5572102603016046e-14,
+      "initializer": {
+        "method": "rank3_first_difference_hankel_prony",
+        "hankel_shape": [
+          120,
+          80
+        ],
+        "retained_rank": 3,
+        "retained_condition": 64.1239185592387,
+        "fourth_to_third_singular_ratio": 0.10909653059197404,
+        "initializer_rank_projection": true,
+        "root_moduli": [
+          0.9999990893362625,
+          0.9999911673227329,
+          0.9999742928525771
+        ],
+        "root_separation": 0.3438822031964173,
+        "initial_frequencies": [
+          3.0999983548668752,
+          1.2000020506111446,
+          0.09990530421284155
+        ]
+      }
+    },
+    {
+      "speeds": [
+        3.101,
+        1.199,
+        0.101
+      ],
+      "ok": true,
+      "status": "ok",
+      "frequency_error_inf": 4.440892098500626e-16,
+      "phase_error_deg_inf": 4.813927034774679e-13,
+      "nfev": 4,
+      "gradient_inf": 4.481222381299977e-13,
+      "lattice_condition": 1.143341629360282,
+      "complex_residual_inf": 1.3900045942819314e-14,
+      "initializer": {
+        "method": "rank3_first_difference_hankel_prony",
+        "hankel_shape": [
+          120,
+          80
+        ],
+        "retained_rank": 3,
+        "retained_condition": 63.507459120974154,
+        "fourth_to_third_singular_ratio": 0.10807256718484451,
+        "initializer_rank_projection": true,
+        "root_moduli": [
+          0.9999990890776241,
+          0.9999916351084561,
+          0.9999730789587722
+        ],
+        "root_separation": 0.34326469707127266,
+        "initial_frequencies": [
+          3.100998235662183,
+          1.199002183185197,
+          0.10090030282074919
+        ]
+      }
+    }
+  ],
+  "quartic_chart_degree_preserved": true,
+  "incompatible_chart_degree_refused": true,
+  "deficient_lattice_refused": true,
+  "constant_signal_refused": true,
+  "chart_boundary_control": {
+    "status": "line_search_stalled",
+    "stationary": false,
+    "boundary_hit": true,
+    "nfev": 6,
+    "accepted_steps": 5,
+    "rejected_rank_trials": 0,
+    "lattice_columns": 63,
+    "lattice_degree": 3,
+    "amplitude_regularization": "none",
+    "line_merging": false,
+    "lattice_condition": 1.0219247809703509,
+    "lattice_smallest_normalized_singular": 0.9912031573626114,
+    "frequency_jacobian_condition": 3.577616974076931,
+    "frequency_jacobian_rank": 3,
+    "normalized_gradient_inf": 120.31390967229927,
+    "gradient_tolerance": 1e-08,
+    "initial_normalized_cost": 0.37652189146762216,
+    "final_normalized_cost": 0.2413527990567435,
+    "complex_residual_inf": 0.08711609982407498,
+    "complex_residual_rms": 0.04859806525054346,
+    "data_rms": 0.9892198213157471,
+    "lower_frequencies": [
+      2.399,
+      0.699,
+      -0.201
+    ],
+    "upper_frequencies": [
+      2.401,
+      0.701,
+      -0.199
+    ],
+    "relative_boundary_margin": [
+      1.0413891970985115e-10,
+      0.49430941810130147,
+      0.49317101999726787
+    ],
+    "accuracy_certified": false,
+    "optical_validity_checked": false
+  },
+  "amplitude_regularization": "none",
+  "accuracy_certified": false,
+  "optical_validity_checked": false
+}

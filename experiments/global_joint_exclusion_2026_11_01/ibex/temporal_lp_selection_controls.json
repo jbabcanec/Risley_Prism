@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "source_sha256": "915337be81e97f0912fe23287bd1110658fdd0fe693cbbafbf25f2daeb05357a",
+  "quarter_receipt_sha256": "e2bb35b7e4c0fa6d3a9cbb6e9d209dca8cfcecf0829ec9a55b323dab910fe255",
+  "verified_choices": [
+    {
+      "id": 1,
+      "fine_key": 1996374615,
+      "phase": 32
+    },
+    {
+      "id": 2,
+      "fine_key": 16844513800,
+      "phase": 31
+    },
+    {
+      "id": 3,
+      "fine_key": 1971505980,
+      "phase": 5
+    }
+  ],
+  "positive_controls": 5,
+  "tamper_controls": [
+    "nuisance_narrowing",
+    "inward_request",
+    "changed_wedge_scope",
+    "receipt_tamper",
+    "source_tamper",
+    "absent_native_label"
+  ],
+  "invalid_inputs": [
+    "repeated_id",
+    "invalid_phase",
+    "extra_scope"
+  ],
+  "selection_proof": {
+    "schema": "exact_temporal_native_selection_validation.v1",
+    "selection_binding": "d4fa0f17ac11251155778b5db628b73e042f55e888f92b8be7ebe393002ef44a",
+    "completed_frontier_binding": {
+      "quarter_receipt_sha256": "e2bb35b7e4c0fa6d3a9cbb6e9d209dca8cfcecf0829ec9a55b323dab910fe255",
+      "quarter_summary_sha256": "c0d90501eb2affdc5102f320b2dc4a99e607c08f80912eacccf95fb139b6fb2b",
+      "quarter_survivors_sha256": "b8d1a404c6783de60e234f1f4ba78a555d09187db01f52a4bf0d5f8e1fa38d28",
+      "record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+      "optical_certificate_sha256": "708f02bcb1f35b26410befa6efec9aa6261b21417b55b31c25622c788d45654b"
+    },
+    "source_hashes": {
+      "experiments\\global_joint_exclusion_2026_11_01\\ibex\\temporal_lp_selection.py": "915337be81e97f0912fe23287bd1110658fdd0fe693cbbafbf25f2daeb05357a",
+      "experiments\\global_joint_exclusion_2026_11_01\\cover\\verify_magnitude_phase_quarters.py": "91eae68b2dd3869bac253d0e9fa14f722fda733519e6abda7eebbec7748e796e",
+      "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+      "experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_dual.py": "dd331fb15803d95fb15c83fa939b38758273d38b51da065a3bea2be0f2f33df0",
+      "experiments\\global_joint_exclusion_2026_11_01\\algebra\\zero_time_beam_bound.py": "84bb13bb0439c874a043c738a1af866738ab5a2f0f35add5b7d80fdc980c853b",
+      "experiments\\global_joint_exclusion_2026_11_01\\algebra\\native_signed_cone.py": "36dea253464a7a2bb4092f0fa2771c7f6bc52e86298a143c40c7f53f06d6e297",
+      "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3",
+      "risley_lattice\\fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+      "paper\\RAY_TRANSFER_ELIMINATION.md": "a72b821658350b3999bbb6dd6fbcc8ddc19649bea9b8ed65d00136e67c8daaca",
+      "paper\\OPTICAL_SHARED_CUT_2026_09_27.md": "6e7f14d81d24e0a45a7afc66ba5807d2e54ab6f1da0c6cb6669d5aef7eb606f1"
+    },
+    "selected_cells": 3,
+    "complete_original_native_boxes_reconstructed": true,
+    "current_survivor_mask_membership_verified": true,
+    "binary_request_boxes_enclose_exact_native_cells": true,
+    "global_beam_complement_proved_incompatible": true,
+    "all_unselected_cells_retained": true,
+    "global_recovery_proved": false
+  },
+  "actual_global_recovery_proved": false,
+  "seconds": 71.92924670001958
+}

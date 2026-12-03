@@ -1,0 +1,246 @@
+{
+  "status": "PASS",
+  "controls": [
+    {
+      "name": "Whole continuous speed cut contracts shared parameter exactly",
+      "passed": true
+    },
+    {
+      "name": "Shared lower endpoint exceeds independent-row bound by more than .98",
+      "passed": true
+    },
+    {
+      "name": "All eighteen shared coordinates retained with other ranges unchanged",
+      "passed": true
+    },
+    {
+      "name": "Feasible zero normal at p=2 is retained",
+      "passed": true
+    },
+    {
+      "name": "Entire p<=1.9 speed cell excluded",
+      "passed": true
+    },
+    {
+      "name": "Resource-limited bridge preserves uncertainty",
+      "passed": true
+    },
+    {
+      "name": "Opposing shared-coordinate dependence cancels exactly before contraction",
+      "passed": true
+    }
+  ],
+  "cut": {
+    "multipliers": [
+      [
+        0,
+        "1"
+      ],
+      [
+        1,
+        "1"
+      ]
+    ],
+    "lower": "-17096792900020184301371/604462909807314587353088",
+    "norm_enclosure": {
+      "reference_index": 20,
+      "midpoint_normal": [
+        "0",
+        "0"
+      ],
+      "component_error": "1/50",
+      "derivative_bound": "2",
+      "squared_norm_upper": "1/1250"
+    },
+    "continuous_speed_interval": [
+      "-1/100",
+      "1/100"
+    ],
+    "optical_record_evaluations": 0,
+    "full18_recovery_supplied": false
+  },
+  "contracted": {
+    "status": "unresolved",
+    "termination": "fixed_point",
+    "box": [
+      [
+        "2400754846329238165110981/1208925819614629174706176",
+        "3"
+      ],
+      [
+        "-5",
+        "5"
+      ],
+      [
+        "-5",
+        "5"
+      ],
+      [
+        "-5",
+        "5"
+      ],
+      [
+        "-5",
+        "5"
+      ],
+      [
+        "-5",
+        "5"
+      ],
+      [
+        "-5",
+        "5"
+      ],
+      [
+        "-5",
+        "5"
+      ],
+      [
+        "-5",
+        "5"
+      ],
+      [
+        "-5",
+        "5"
+      ],
+      [
+        "-5",
+        "5"
+      ],
+      [
+        "-5",
+        "5"
+      ],
+      [
+        "-5",
+        "5"
+      ],
+      [
+        "-5",
+        "5"
+      ],
+      [
+        "-5",
+        "5"
+      ],
+      [
+        "-5",
+        "5"
+      ],
+      [
+        "-5",
+        "5"
+      ],
+      [
+        "-5",
+        "5"
+      ]
+    ],
+    "compatible_points_preserved": true,
+    "physical_existence_claimed": false,
+    "constraint_visits": 4,
+    "bound_updates": 1,
+    "changed_indices": [
+      0
+    ],
+    "changed_shared_indices": [
+      0
+    ],
+    "skipped_zero_containing_divisions": 0,
+    "pending_constraint_count": 0,
+    "exclusion": null,
+    "retained_coordinate_count": 18,
+    "shared_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "events": [
+      {
+        "constraint": 1,
+        "variable": 0,
+        "before": [
+          "1",
+          "3"
+        ],
+        "after": [
+          "2400754846329238165110981/1208925819614629174706176",
+          "3"
+        ],
+        "method": "linear_term"
+      }
+    ]
+  },
+  "excluded": {
+    "status": "excluded",
+    "termination": "proved_exclusion",
+    "box": null,
+    "compatible_points_preserved": true,
+    "physical_existence_claimed": false,
+    "constraint_visits": 2,
+    "bound_updates": 0,
+    "changed_indices": [],
+    "changed_shared_indices": [],
+    "skipped_zero_containing_divisions": 0,
+    "pending_constraint_count": 0,
+    "exclusion": {
+      "constraint": 1,
+      "label": "shared_rotor_cut",
+      "reason": "polynomial_range",
+      "detail": {
+        "relation": "ge",
+        "enclosure": [
+          "-1191829026714608990404805/604462909807314587353088",
+          "-518978945307213665846233/3022314549036572936765440"
+        ]
+      }
+    },
+    "retained_coordinate_count": 18,
+    "shared_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ]
+  },
+  "optical_records_evaluated": 0,
+  "optical_hardware_contraction_claimed": false,
+  "full18_recovery_supplied": false,
+  "source_sha256": {
+    "risley_lattice\\rotor_cell_exclusion.py": "90c14473fa84fdfdbe54072c5465fa4cb21439c984f27bfa3d48ba827bd2fac9",
+    "risley_lattice\\polynomial_contractors.py": "ad2f8a8bc0ca4c126fb08d381f664b6990d46ce647714fe1df99176bd590b14d",
+    "risley_lattice\\algebraic_graph.py": "900bbeff4c091fe035cb865296faa3db96ce4acbf8bd402cd18477255113550e",
+    "risley_lattice\\poly_dual.py": "78702e7026a3a4e91b4f84c7273378eb86b5a8b63068fc93a1c5393a65e92a35",
+    "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3",
+    "experiments\\rotor_contractor_integration_2026_09_27.py": "7f8efd84378e45cb95216c35f721060da803d363146afe54a4309d63479aa01e"
+  }
+}

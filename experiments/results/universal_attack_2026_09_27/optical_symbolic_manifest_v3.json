@@ -1,0 +1,362 @@
+{
+  "date": "2026-09-27",
+  "phase": "source_checked_optical_constraints",
+  "prior_snapshots": [
+    {
+      "path": "experiments/results/universal_attack_2026_09_27/parallel_attack_manifest.json",
+      "sha256": "ef64800e9c4d92838de63f1f0fc79bd51d89482b884e9b73d7817fde1dc657c5",
+      "preserved": true
+    },
+    {
+      "path": "experiments/results/universal_attack_2026_09_27/joint_shared_cell_manifest_v2.json",
+      "sha256": "ec6afaa0d28eef40c304d86ce1b294e607c20a552718351f22367be3648fc1f3",
+      "preserved": true
+    }
+  ],
+  "previous_immutable_sources_unchanged": [
+    "experiments/composed_clipping_control_2026_09_27.py",
+    "experiments/correlative_cover_control_2026_09_27.py",
+    "experiments/finite_record_event_control_2026_09_27.py",
+    "experiments/finite_saddle_escape_control_2026_09_27.py",
+    "experiments/finite_saddle_escape_independent_audit_2026_09_27.py",
+    "experiments/inverse_graph_control_2026_09_27.py",
+    "experiments/inverse_graph_correlative_audit_2026_09_27.py",
+    "experiments/inverse_graph_rotor_audit_2026_09_27.py",
+    "experiments/isa_dependency_floor_control_2026_09_27.py",
+    "experiments/joint_cell_control_2026_09_27.py",
+    "experiments/joint_shared_cell_manifest_2026_09_27.py",
+    "experiments/polynomial_contractor_control_2026_09_27.py",
+    "experiments/reduced_rotor_ports_control_2026_09_27.py",
+    "experiments/reduced_rotor_ports_independent_audit_2026_09_27.py",
+    "experiments/results/universal_attack_2026_09_27/research/bernstein_rational_crossref.json",
+    "experiments/results/universal_attack_2026_09_27/rotor_bernstein_full_span_observation.json",
+    "experiments/rotor_cell_control_2026_09_27.py",
+    "experiments/rotor_cell_independent_audit_2026_09_27.py",
+    "experiments/rotor_contractor_integration_2026_09_27.py",
+    "experiments/rotor_disk_feasibility_control_2026_09_27.py",
+    "experiments/wide_angle_operator_control_2026_09_27.py",
+    "experiments/wide_angle_research_control_2026_09_27.py",
+    "experiments\\finite_saddle_escape_control_2026_09_27.py",
+    "experiments\\finite_saddle_escape_independent_audit_2026_09_27.py",
+    "experiments\\finite_saddle_snapshot_recheck_2026_09_27.py",
+    "experiments\\joint_cell_independent_audit_2026_09_27.py",
+    "experiments\\joint_cell_lp_budget_review_2026_09_27.py",
+    "experiments\\rotor_bernstein_control_2026_09_27.py",
+    "experiments\\shared_rotor_lp_integration_2026_09_27.py",
+    "experiments\\verified_lp_contractor_2026_09_27_control.py",
+    "paper/COMPOSED_CLIPPING_CERTIFICATE_2026_09_27.md",
+    "paper/COMPOSED_CLIPPING_INDEPENDENT_AUDIT_2026_09_27.md",
+    "paper/FINITE_FEASIBLE_SADDLE_ESCAPE_2026_09_27.md",
+    "paper/FINITE_RECORD_ATTACK_2026_09_27.md",
+    "paper/FINITE_RECORD_RESEARCH_2026_09_27.md",
+    "paper/FINITE_SADDLE_ESCAPE_INDEPENDENT_AUDIT_2026_09_27.md",
+    "paper/GLOBAL_INVERSION_RESEARCH_2026_09_27.md",
+    "paper/INVERSE_GRAPH_ATTACK_2026_09_27.md",
+    "paper/JOINT_CELL_INDEPENDENT_AUDIT_2026_09_27.md",
+    "paper/JOINT_CELL_LP_BUDGET_REVIEW_2026_09_27.md",
+    "paper/JOINT_CELL_PIPELINE_2026_09_27.md",
+    "paper/REDUCED_ROTOR_PORTS_2026_09_27.md",
+    "paper/REDUCED_ROTOR_PORTS_INDEPENDENT_AUDIT_2026_09_27.md",
+    "paper/ROTOR_BERNSTEIN_BOUND_2026_09_27.md",
+    "paper/ROTOR_CELL_EXCLUSION_2026_09_27.md",
+    "paper/ROTOR_CELL_INDEPENDENT_AUDIT_2026_09_27.md",
+    "paper/ROTOR_DISK_CERTIFICATES_2026_09_27.md",
+    "paper/SHARED_POLYNOMIAL_CONTRACTORS_2026_09_27.md",
+    "paper/SPARSE_GLOBAL_RESEARCH_2026_09_27.md",
+    "paper/VERIFIED_LP_CONTRACTOR_2026_09_27.md",
+    "paper/WIDE_ANGLE_INDEPENDENT_AUDIT_2026_09_27.md",
+    "paper/WIDE_ANGLE_OPERATOR_ATTACK_2026_09_27.md",
+    "paper/WIDE_ANGLE_RESEARCH_2026_09_27.md",
+    "paper\\FINITE_FEASIBLE_SADDLE_ESCAPE_2026_09_27.md",
+    "paper\\FINITE_SADDLE_ESCAPE_INDEPENDENT_AUDIT_2026_09_27.md",
+    "paper\\JOINT_CELL_INDEPENDENT_AUDIT_2026_09_27.md",
+    "risley_lattice/composed_clipping_certificate_2026_09_27.py",
+    "risley_lattice/correlative_cover.py",
+    "risley_lattice/joint_cell_2026_09_27.py",
+    "risley_lattice/polynomial_contractors.py",
+    "risley_lattice/reduced_rotor_ports.py",
+    "risley_lattice/rotor_bernstein_2026_09_27.py",
+    "risley_lattice/rotor_cell_exclusion.py",
+    "risley_lattice/rotor_disk_feasibility.py",
+    "risley_lattice/rotor_event_projection.py",
+    "risley_lattice/verified_lp_contractor_2026_09_27.py",
+    "risley_lattice\\joint_cell_2026_09_27.py",
+    "risley_lattice\\poly_dual.py",
+    "risley_lattice\\polynomial_contractors.py",
+    "risley_lattice\\polynomial_lp.py",
+    "risley_lattice\\reduced_rotor_ports.py",
+    "risley_lattice\\reduced_transfer_graph.py",
+    "risley_lattice\\rotor_bernstein_2026_09_27.py",
+    "risley_lattice\\rotor_cell_exclusion.py",
+    "risley_lattice\\rotor_disk_feasibility.py",
+    "risley_lattice\\verified_lp_contractor_2026_09_27.py"
+  ],
+  "previous_reports_preserved": [
+    "experiments/results/constructive_turbo_2026_09_27/composed_clipping.json",
+    "experiments/results/constructive_turbo_2026_09_27/finite_saddle_escape.json",
+    "experiments/results/constructive_turbo_2026_09_27/finite_saddle_escape_independent_audit.json",
+    "experiments/results/constructive_turbo_2026_09_27/inverse_graph_control.json",
+    "experiments/results/constructive_turbo_2026_09_27/inverse_graph_correlative_audit.json",
+    "experiments/results/constructive_turbo_2026_09_27/inverse_graph_rotor_audit.json",
+    "experiments/results/constructive_turbo_2026_09_27/isa_dependency_floor.json",
+    "experiments/results/constructive_turbo_2026_09_27/joint_cell_independent_audit.json",
+    "experiments/results/constructive_turbo_2026_09_27/joint_cell_lp_budget_review.json",
+    "experiments/results/constructive_turbo_2026_09_27/reduced_rotor_ports_independent_audit.json",
+    "experiments/results/constructive_turbo_2026_09_27/verified_lp_contractor_2026_09_27.json",
+    "experiments/results/constructive_turbo_2026_09_27/wide_angle_operator.json",
+    "experiments/results/constructive_turbo_2026_09_27/wide_angle_research.json",
+    "experiments/results/universal_attack_2026_09_27/correlative_cover_control.json",
+    "experiments/results/universal_attack_2026_09_27/finite_record_event_control.json",
+    "experiments/results/universal_attack_2026_09_27/finite_saddle_snapshot_recheck.json",
+    "experiments/results/universal_attack_2026_09_27/joint_cell_control.json",
+    "experiments/results/universal_attack_2026_09_27/polynomial_contractor_control.json",
+    "experiments/results/universal_attack_2026_09_27/reduced_rotor_ports_control.json",
+    "experiments/results/universal_attack_2026_09_27/rotor_bernstein_control.json",
+    "experiments/results/universal_attack_2026_09_27/rotor_cell_control.json",
+    "experiments/results/universal_attack_2026_09_27/rotor_cell_independent_audit.json",
+    "experiments/results/universal_attack_2026_09_27/rotor_contractor_integration.json",
+    "experiments/results/universal_attack_2026_09_27/rotor_disk_control.json",
+    "experiments/results/universal_attack_2026_09_27/shared_rotor_lp_integration.json"
+  ],
+  "carried_forward_prior_note_revision": {
+    "previous_sha256": "6db2750568c677d885eb7ea333e695452bc98bfc4fc2fc0dfa30e27a042512ff",
+    "current_sha256": "b9c9626dc9a9e002a377a25afa83d0fcf85efe8e7a9f03e66bed338ec11f2622",
+    "reason": "Prior note differs from historical snapshot; preserved and separately rechecked",
+    "current_scalar_audit": "experiments/results/universal_attack_2026_09_27/finite_saddle_snapshot_recheck.json"
+  },
+  "living_log_updates": {
+    "DIARY.md": {
+      "previous_sha256": "84a68fa804d896b661a7ec58e9570de09d281ef2552efc3837eb795796886e2e",
+      "current_sha256": "afa0ac5b2c2a796492f56b748b3b002d00c5077f262c8a93c6fbf50a282a8ce9"
+    },
+    "HANDOFF.md": {
+      "previous_sha256": "35795e9ad20bb0b15c1380820f544193698f447d47c33e0a9e644fe9f033de94",
+      "current_sha256": "e93877254c246e68ca25daef39d665e7a499da88aee1b3ca00cf45210300a187"
+    },
+    "paper/FINISH_LINE.md": {
+      "previous_sha256": "ac578d950b7e42b595a039da192d6275cb65904453d619d5a17db25d7ab5f240",
+      "current_sha256": "aedd3e16c24108b222427e2cffc80d7506c8aaae96327557d6cd3a3b8a2e3700"
+    }
+  },
+  "reports": [
+    {
+      "path": "experiments/results/universal_attack_2026_09_27/optical_cone_envelopes_control.json",
+      "sha256": "c5b41a533ac3ed52b1ec067c642ecfab26c7b61e7742faa6be341079536c721c",
+      "verified_source_bindings": [
+        "experiments\\optical_cone_envelopes_control_2026_09_27.py",
+        "risley_lattice\\optical_cone_envelopes_2026_09_27.py",
+        "risley_lattice\\poly_dual.py",
+        "risley_lattice\\polynomial_lp.py",
+        "risley_lattice\\reduced_transfer_graph.py",
+        "risley_lattice\\verified_lp_contractor_2026_09_27.py"
+      ]
+    },
+    {
+      "path": "experiments/results/universal_attack_2026_09_27/optical_relaxation_control.json",
+      "sha256": "10ae10e0c474e5e34d139ab60d90ff509dcbe0924b53099671da68eff7dc16ad",
+      "verified_source_bindings": [
+        "experiments/optical_relaxation_control_2026_09_27.py",
+        "paper/OPTICAL_RELAXATION_COMPOSITION_2026_09_27.md",
+        "risley_lattice/algebraic_graph.py",
+        "risley_lattice/optical_cone_envelopes_2026_09_27.py",
+        "risley_lattice/optical_margin_sharpening_2026_09_27.py",
+        "risley_lattice/optical_relaxation_2026_09_27.py",
+        "risley_lattice/optical_shared_cut_2026_09_27.py",
+        "risley_lattice/optical_shared_energy_graph_2026_09_27.py",
+        "risley_lattice/output_geometry_bridge_2026_09_27.py",
+        "risley_lattice/reduced_transfer_graph.py"
+      ]
+    },
+    {
+      "path": "experiments/results/universal_attack_2026_09_27/output_geometry_bridge_control.json",
+      "sha256": "aba3da992ddb01052bdcd337feafa3b5b45c65811c049d9c526765ee47c3f5af",
+      "verified_source_bindings": [
+        "experiments/output_geometry_bridge_control_2026_09_27.py",
+        "risley_lattice/output_geometry_bridge_2026_09_27.py",
+        "risley_lattice/polynomial_lp.py",
+        "risley_lattice/reduced_transfer_graph.py"
+      ]
+    },
+    {
+      "path": "experiments/results/constructive_turbo_2026_09_27/output_geometry_bridge_independent_audit.json",
+      "sha256": "360189dc49f0597f1bba28e0d8a2794731071f2bd03251f92b87408a1c5ca189",
+      "verified_source_bindings": [
+        "experiments/output_geometry_bridge_independent_audit_2026_09_27.py",
+        "risley_lattice/output_geometry_bridge_2026_09_27.py"
+      ]
+    },
+    {
+      "path": "experiments/results/constructive_turbo_2026_09_27/optical_shared_cut_2026_09_27.json",
+      "sha256": "372b35a20c8521f9e1b83eed89c4414459f6b1a8d89a66ca4711c41989abceb8",
+      "verified_source_bindings": [
+        "experiments\\optical_shared_cut_2026_09_27_control.py",
+        "risley_lattice\\optical_shared_cut_2026_09_27.py",
+        "risley_lattice\\polynomial_lp.py",
+        "risley_lattice\\reduced_transfer_graph.py"
+      ]
+    },
+    {
+      "path": "experiments/results/constructive_turbo_2026_09_27/optical_shared_cut_independent_audit.json",
+      "sha256": "76748a050a6884dc77f41db50e2f8d94182aab360d6150e57ac26a45bf666cc4",
+      "verified_source_bindings": [
+        "experiments/optical_shared_cut_independent_audit_2026_09_27.py",
+        "risley_lattice/optical_shared_cut_2026_09_27.py",
+        "risley_lattice/reduced_transfer_graph.py"
+      ]
+    },
+    {
+      "path": "experiments/results/constructive_turbo_2026_09_27/optical_shared_energy_graph_2026_09_27.json",
+      "sha256": "76e4b3c635c80080df37b63613b3e6cb82eee90e15f54f1c6e848b38ec0a9b60",
+      "verified_source_bindings": [
+        "experiments/optical_shared_energy_graph_2026_09_27_control.py",
+        "risley_lattice/optical_shared_cut_2026_09_27.py",
+        "risley_lattice/optical_shared_energy_graph_2026_09_27.py",
+        "risley_lattice/reduced_transfer_graph.py"
+      ]
+    },
+    {
+      "path": "experiments/results/constructive_turbo_2026_09_27/optical_shared_energy_independent_audit.json",
+      "sha256": "3c4b3f91f76e23a27105596e1e5395b78c2745b96e591a63a3a8c8574513b2e9",
+      "verified_source_bindings": [
+        "experiments/optical_shared_energy_independent_audit_2026_09_27.py",
+        "paper/OPTICAL_SHARED_ENERGY_INDEPENDENT_AUDIT_2026_09_27.md",
+        "risley_lattice/optical_shared_cut_2026_09_27.py",
+        "risley_lattice/optical_shared_energy_graph_2026_09_27.py",
+        "risley_lattice/reduced_transfer_graph.py"
+      ]
+    },
+    {
+      "path": "experiments/results/constructive_turbo_2026_09_27/optical_margin_sharpening.json",
+      "sha256": "8261025fa418b9fd9705b528203c4a1091628ef5f76238375abbed4bf8595055",
+      "verified_source_bindings": [
+        "experiments\\optical_margin_sharpening_2026_09_27.py",
+        "paper\\OPTICAL_MARGIN_SHARPENING_2026_09_27.md",
+        "risley_lattice\\optical_margin_sharpening_2026_09_27.py",
+        "risley_lattice\\reduced_transfer_graph.py"
+      ]
+    },
+    {
+      "path": "experiments/results/constructive_turbo_2026_09_27/optical_margin_sharpening_independent_audit.json",
+      "sha256": "803adc7c2a8624ddf96978f0930e2398c32b692b6c4156c1a6c00efa1e7362a5",
+      "verified_source_bindings": [
+        "experiments/optical_margin_sharpening_independent_audit_2026_09_27.py",
+        "paper/OPTICAL_MARGIN_SHARPENING_2026_09_27.md",
+        "paper/OPTICAL_MARGIN_SHARPENING_INDEPENDENT_AUDIT_2026_09_27.md",
+        "risley_lattice/optical_margin_sharpening_2026_09_27.py",
+        "risley_lattice/reduced_transfer_graph.py"
+      ]
+    },
+    {
+      "path": "experiments/results/constructive_turbo_2026_09_27/optical_cone_independent_review.json",
+      "sha256": "fbd419a01351339b62f0134bd60da5708d8b520fca6e4757d6500f9bedc9a987",
+      "verified_source_bindings": [
+        "experiments/optical_cone_independent_review_2026_09_27.py",
+        "paper/OPTICAL_CONE_ENVELOPES_2026_09_27.md",
+        "paper/OPTICAL_CONE_INDEPENDENT_REVIEW_2026_09_27.md",
+        "risley_lattice/optical_cone_envelopes_2026_09_27.py"
+      ]
+    },
+    {
+      "path": "experiments/results/constructive_turbo_2026_09_27/optical_relaxation_independent_audit.json",
+      "sha256": "819502fd7e8831d33adb2c86aa6effcebaf1e7d62e3243a12b775f810a32337e",
+      "verified_source_bindings": [
+        "experiments/optical_relaxation_independent_audit_2026_09_27.py",
+        "paper/OPTICAL_RELAXATION_COMPOSITION_2026_09_27.md",
+        "paper/OPTICAL_RELAXATION_COMPOSITION_INDEPENDENT_AUDIT_2026_09_27.md",
+        "risley_lattice/optical_cone_envelopes_2026_09_27.py",
+        "risley_lattice/optical_margin_sharpening_2026_09_27.py",
+        "risley_lattice/optical_relaxation_2026_09_27.py",
+        "risley_lattice/optical_shared_energy_graph_2026_09_27.py",
+        "risley_lattice/output_geometry_bridge_2026_09_27.py"
+      ]
+    },
+    {
+      "path": "experiments/results/constructive_turbo_2026_09_27/composed_optical_modulus_algebra.json",
+      "sha256": "068575238c8e754da3d0fc80b13ea38d0acdb89ae7b51a88142b9b4cfda272ec",
+      "verified_source_bindings": [
+        "experiments/composed_optical_modulus_algebra_2026_09_27.py",
+        "paper/COMPOSED_OPTICAL_PROGRESS_RECOMMENDATION_2026_09_27.md",
+        "paper/UNIVERSAL_TRANSFER_GAIN_INDEPENDENT_AUDIT_2026_09_27.md"
+      ]
+    },
+    {
+      "path": "experiments/results/constructive_turbo_2026_09_27/composed_optical_modulus_independent_review.json",
+      "sha256": "e60417ca4608f7a8e72ec59beed1b9c71f3005718205a35b6ccdc6ea36ce87a5",
+      "verified_source_bindings": [
+        "experiments/composed_optical_modulus_independent_review_2026_09_27.py",
+        "paper/COMPOSED_OPTICAL_MODULUS_INDEPENDENT_REVIEW_2026_09_27.md",
+        "paper/COMPOSED_OPTICAL_PROGRESS_RECOMMENDATION_2026_09_27.md",
+        "paper/OPTICAL_MARGIN_SHARPENING_2026_09_27.md",
+        "paper/UNIVERSAL_TRANSFER_GAIN_INDEPENDENT_AUDIT_2026_09_27.md"
+      ]
+    }
+  ],
+  "files": {
+    "DIARY.md": "afa0ac5b2c2a796492f56b748b3b002d00c5077f262c8a93c6fbf50a282a8ce9",
+    "HANDOFF.md": "e93877254c246e68ca25daef39d665e7a499da88aee1b3ca00cf45210300a187",
+    "experiments/composed_optical_modulus_algebra_2026_09_27.py": "845fa4c67d7ebcf7e570176b4c026025912e100aae0a871d1d60d5444411faa2",
+    "experiments/composed_optical_modulus_independent_review_2026_09_27.py": "22e559660360617cc02a0fdb4aa76023d8f2d5fc36e6a6a227984daf7f5c8a34",
+    "experiments/optical_cone_independent_review_2026_09_27.py": "3d7b32f423993df364d958a2668d231b0e7386e8b390fa48cfa6a8ab5c1d6548",
+    "experiments/optical_margin_sharpening_independent_audit_2026_09_27.py": "99cc245517582887dc14891b8a325f7ff9b63353006c57311011381d1fd315d9",
+    "experiments/optical_relaxation_control_2026_09_27.py": "ae7eb1ef4dce74f9c1a31166814b9f9521f37d77e573012513cb28c661eedbcc",
+    "experiments/optical_relaxation_independent_audit_2026_09_27.py": "4952bac9621976df8aa74ba3c207c3790c41205b93fa8dcf1c15ae000e735948",
+    "experiments/optical_shared_cut_independent_audit_2026_09_27.py": "3263cd7e2ef552b302e7ab5954f347f8ea5d3852d43294f9013b17860d080c90",
+    "experiments/optical_shared_energy_graph_2026_09_27_control.py": "e723542740fc7b1bb39a7806f77a5bf274ab17156c7f7e26cfb68f927dd8fb5a",
+    "experiments/optical_shared_energy_independent_audit_2026_09_27.py": "ef52893aa34588438ed97c7581c2398ff64fcfe0bd764a6593052cf3447ca2a5",
+    "experiments/optical_symbolic_manifest_2026_09_27.py": "dc17048e6debc0598b85f7c0d4da13cdc615ee2b861321f6ead4685fed5315d0",
+    "experiments/output_geometry_bridge_control_2026_09_27.py": "2faff2ab70e5ee11aa72c90e80da94a7dcac6b5718e22b5f15b22bf2db1db269",
+    "experiments/output_geometry_bridge_independent_audit_2026_09_27.py": "9d15bb0604cc4d02660a931c0ce37a20b6d36939c5d04dae99a85b1a490ca33c",
+    "experiments\\optical_cone_envelopes_control_2026_09_27.py": "d4fcd2f7cac114cecf5a30436d6611f51dd21fbfdd0f3028a6a601a5399f4dd9",
+    "experiments\\optical_margin_sharpening_2026_09_27.py": "41910b35e9b1a664f38c4def14daa36a5d947c0e5292b5fba30e565617249a0f",
+    "experiments\\optical_shared_cut_2026_09_27_control.py": "f0c79f8fbe6c7edeb4fd416ade83077b0ba137277210a975292839645bb782d2",
+    "paper/COMPOSED_OPTICAL_MODULUS_INDEPENDENT_REVIEW_2026_09_27.md": "4d8d01b76ad7081b1ae8cf803fc9bb7134396dbf491bfe7f89e438124624d462",
+    "paper/COMPOSED_OPTICAL_PROGRESS_RECOMMENDATION_2026_09_27.md": "b65e82bf179ed44f8757a7554daaca7f74d8d64c9b25d51e29ac4e5b01551baf",
+    "paper/FINISH_LINE.md": "aedd3e16c24108b222427e2cffc80d7506c8aaae96327557d6cd3a3b8a2e3700",
+    "paper/OPTICAL_CONE_ENVELOPES_2026_09_27.md": "033d438c8c4aed6e1d8bc5ca3c0ae49d0034f8f9a89fd48a380d474644ea83df",
+    "paper/OPTICAL_CONE_INDEPENDENT_REVIEW_2026_09_27.md": "c1aed57fb394632d4beae89d11825b1e1b49c07e6659035c2f15ec01d83c469a",
+    "paper/OPTICAL_MARGIN_SHARPENING_2026_09_27.md": "493e4de40a1dbbf0bbc363183020ecc547ced9f7a669f54f85ab7645aff6e1ff",
+    "paper/OPTICAL_MARGIN_SHARPENING_INDEPENDENT_AUDIT_2026_09_27.md": "319ea583133823c539b80c84e232a38aa3276ffc96e68af7b683467a2b5b7afd",
+    "paper/OPTICAL_RELAXATION_COMPOSITION_2026_09_27.md": "22737a68860b2b196cef550d89f4ecdcc70e646d8e4d2ced85f88465642ef617",
+    "paper/OPTICAL_RELAXATION_COMPOSITION_INDEPENDENT_AUDIT_2026_09_27.md": "1102f500da6f749550b15f0607f8b739336599c51a8d7ae4b75607c0bc2d138c",
+    "paper/OPTICAL_SHARED_ENERGY_INDEPENDENT_AUDIT_2026_09_27.md": "d747f1553f2678d20a55e5c7570bfb2782423bedbebbeb0401140c0855b27be3",
+    "paper/UNIVERSAL_TRANSFER_GAIN_INDEPENDENT_AUDIT_2026_09_27.md": "01e4d05bd9550b7ba827db7c29054391d09c9b692af1bea55ec4cd866688c2f0",
+    "paper\\OPTICAL_MARGIN_SHARPENING_2026_09_27.md": "493e4de40a1dbbf0bbc363183020ecc547ced9f7a669f54f85ab7645aff6e1ff",
+    "risley_lattice/algebraic_graph.py": "900bbeff4c091fe035cb865296faa3db96ce4acbf8bd402cd18477255113550e",
+    "risley_lattice/optical_cone_envelopes_2026_09_27.py": "71474d32c5342f7833f8e32ba6c80d92fbbe9f53cefd8b09a0030b52e2c9bb83",
+    "risley_lattice/optical_margin_sharpening_2026_09_27.py": "d9d10709644ec87b8a4df9035f4b05f4d51de6ef7c32a08d2c5b121afde4f6c4",
+    "risley_lattice/optical_relaxation_2026_09_27.py": "778f20a20b278779f2a611b8f38dcb071ca441b31389a36467d7cef20e0870c4",
+    "risley_lattice/optical_shared_cut_2026_09_27.py": "85bf4c6426f701a980b57fcc6ecbb5e7c4e00d3bc2005c24e6207930388eb3af",
+    "risley_lattice/optical_shared_energy_graph_2026_09_27.py": "dd397852db8488dba884d397b53e0943daf373a5e2c256d205b1118596d77204",
+    "risley_lattice/output_geometry_bridge_2026_09_27.py": "9456060211c8361b484db4b62fc7c8738aee944576641e95e81c8ecb03330567",
+    "risley_lattice/polynomial_lp.py": "6a1f75318f308a1eee5227d69f64f50264c752c285d54f16bfa0dee12cac0cfb",
+    "risley_lattice/reduced_transfer_graph.py": "7f49f2405f753d6d844625aceced39d50f50af57ff120e13424a8d2e61822d22",
+    "risley_lattice\\optical_cone_envelopes_2026_09_27.py": "71474d32c5342f7833f8e32ba6c80d92fbbe9f53cefd8b09a0030b52e2c9bb83",
+    "risley_lattice\\optical_margin_sharpening_2026_09_27.py": "d9d10709644ec87b8a4df9035f4b05f4d51de6ef7c32a08d2c5b121afde4f6c4",
+    "risley_lattice\\optical_shared_cut_2026_09_27.py": "85bf4c6426f701a980b57fcc6ecbb5e7c4e00d3bc2005c24e6207930388eb3af",
+    "risley_lattice\\poly_dual.py": "78702e7026a3a4e91b4f84c7273378eb86b5a8b63068fc93a1c5393a65e92a35",
+    "risley_lattice\\polynomial_lp.py": "6a1f75318f308a1eee5227d69f64f50264c752c285d54f16bfa0dee12cac0cfb",
+    "risley_lattice\\reduced_transfer_graph.py": "7f49f2405f753d6d844625aceced39d50f50af57ff120e13424a8d2e61822d22",
+    "risley_lattice\\verified_lp_contractor_2026_09_27.py": "cf1d7f6caa6cd145427a3eaba7ff7a0fc498f4e7b78c07cff555fceea33c21f2"
+  },
+  "frozen_five_degree_cover": {
+    "path": "experiments/results/constructive_turbo_2026_09_22/wedge_release_bounds_affine_cover4.json",
+    "sha256": "5e190a04e2623105af5517b61d5e0550415cb04ef40a644b99f13f91ebca8264",
+    "unchanged": true
+  },
+  "team_slots_used": 4,
+  "specialist_subagents": 3,
+  "full18_reconstruction": "OPEN",
+  "general_seven_or_fifteen_degree_inverse": "OPEN",
+  "optical_records_instantiated": 0,
+  "optical_states_evaluated": 0,
+  "optical_forward_calls": 0,
+  "optical_contractor_visits": 0,
+  "scope": "Whole-domain symbolic optical proofs, source-checked graph compilation, and abstract algebraic controls",
+  "limits": [
+    "Sharper value bounds and necessary inequalities are not inverse recovery guarantees.",
+    "All18 native priors and zero/critical/degenerate branches remain.",
+    "Native18/25 angular theorem is separate from the larger rational angular outer graph.",
+    "Full200 symbolic compilation uses bounded cut selection, not a full graph contractor run.",
+    "Old snapshots, proof code and reports are preserved; living logs advance."
+  ]
+}

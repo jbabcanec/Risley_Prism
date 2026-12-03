@@ -1,0 +1,37 @@
+{
+  "schema": "independent_fine_magnitude_checker_controls.v1",
+  "status": "PASS",
+  "conditional_witnesses_replayed": 451,
+  "zero_row_all8children": true,
+  "all700closed_one_dimensional_covers_checked": true,
+  "uint64_wire_roundtrip": true,
+  "conditional_partition": {
+    "input_parent_native_cells": 37,
+    "input_parent_phase_cells": 169,
+    "input_native_cells": 296,
+    "input_phase_cells": 1352,
+    "removed_phase_cells": 451,
+    "remaining_phase_cells": 901,
+    "remaining_native_cells": 224,
+    "fully_removed_native_cells": 72,
+    "closed_speed_children_per_parent": 8,
+    "every_phase_in_exact_parent_mask": true,
+    "all_uint64_labels_distinct": true,
+    "complete_closed_parent_times8_cover": true,
+    "sorted_complete_fine_label_sha256": "71aa4730acbbd5e81074e82883119c3bd72483d34c041ece5a5f88711dc54f67"
+  },
+  "rejected_controls": [
+    "missing_speed_child",
+    "duplicate_speed_child",
+    "added_phase",
+    "unknown_parent",
+    "fine_key_outside_original_prior"
+  ],
+  "source_hashes": {
+    "experiments\\global_joint_exclusion_2026_11_01\\cover\\check_magnitude_fine_replay.py": "add85e408af9bbde91131305c9231c3fbbe906dbd1b1adb7f87a45d0d1077581",
+    "experiments\\global_joint_exclusion_2026_11_01\\cover\\verify_magnitude_fine_scan.py": "3ae01e40c12019522d2c8dc18d520aedc254f9fd292f13f12eb007ae5d0b8e9f"
+  },
+  "actual_new_optical_caps_proved_here": false,
+  "actual_new_exclusions_proved": false,
+  "global_recovery_proved": false
+}

@@ -1,0 +1,4077 @@
+{
+  "cell_id": 3,
+  "snapshot_validation_sha256": "86e6eb1d0429ec652571ebd007d0edecfc747ffc029d394c4b628db7a221d31b",
+  "source_hashes": {
+    "experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_relaxation_primitives.py": "b4f0e79d00511c58a4fae15ec70f89894e14d43e4bf9e2fc1a2e7ec851d76d95",
+    "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3",
+    "experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_comparison_temporal.py": "ca671fcec705d0550b24e82b84f037b982a84be88af14ee200196b180d226715",
+    "experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_probe.py": "d3c6c043f2898fd9c22da13b5caf2e61cd69eff2c0b758233df485a89f9c75a1",
+    "experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_dual.py": "dd331fb15803d95fb15c83fa939b38758273d38b51da065a3bea2be0f2f33df0",
+    "experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_objective.py": "3b87bdc2506e3928d1d614cddb38b50945475cc35728da8af30845ca4a7a75bb",
+    "experiments\\global_joint_exclusion_2026_11_01\\ibex\\snapshot_validation_temporal.py": "810c14efef12760346e18d41f64d7e354f83c55006a8f738764414b2fff6fbca",
+    "experiments\\global_joint_exclusion_2026_11_01\\ibex\\temporal_lp_selection.py": "915337be81e97f0912fe23287bd1110658fdd0fe693cbbafbf25f2daeb05357a"
+  },
+  "construction": {
+    "rows": 14353,
+    "raw_rows_by_operator": {
+      "*": 8085,
+      "sin": 272,
+      "cos": 230,
+      "+": 1698,
+      "-": 1820,
+      "sqrt": 1176,
+      "/": 1072
+    },
+    "seconds": 2.0060583999729715,
+    "exact_rows_binding": "791bde318e24a15ae3589588d1feef1f462d14da184fa85a507790e497629d26",
+    "variables": 4341
+  },
+  "result": {
+    "numerical_status": 0,
+    "numerical_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "numerical_phase_one_optimum": 0.0,
+    "numerical_seconds": 2.1175441999803297,
+    "numerical_status_used_as_proof": false,
+    "exact_dual": {
+      "schema": "exact_bounded_linear_infeasibility.v1",
+      "infeasibility_proved": false,
+      "exact_margin": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "exact_box_minimum": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "exact_weighted_rhs": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "active_weights": [],
+      "weighted_coefficients": [],
+      "row_count": 14353,
+      "variables": 4341,
+      "rows_binding": "791bde318e24a15ae3589588d1feef1f462d14da184fa85a507790e497629d26",
+      "bounds_binding": "3fd3ef46851f8e261e60b2b7ec6b561aa762c7f21b6a9c85a82085b2b37eb2de",
+      "requires_stationarity": false,
+      "numerical_optimality_assumed": false,
+      "global_recovery_proved": false
+    },
+    "status": "NO_EXACT_EXCLUSION",
+    "native_recovery_proved": false,
+    "global_recovery_proved": false
+  },
+  "objectives": [
+    {
+      "index": 3,
+      "sign": 1,
+      "numerical_status": 0,
+      "numerical_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "numerical_optimum": -18.000000000000004,
+      "seconds": 2.382205599977169,
+      "exact_certificate": {
+        "schema": "exact_bounded_linear_objective.v2",
+        "objective": [
+          [
+            3,
+            {
+              "numerator": 1,
+              "denominator": 1
+            }
+          ]
+        ],
+        "objective_binding": "aad720a66aca8a85e9b3f789d9e006dd44bd661399ea0b03444ee4a3ea8cd91e",
+        "exact_lower_bound": {
+          "numerator": -5704427701027033290237164175199,
+          "denominator": 316912650057057350374175801344
+        },
+        "exact_box_minimum": {
+          "numerator": -5704427701027033290237164175199,
+          "denominator": 316912650057057350374175801344
+        },
+        "exact_weighted_rhs": {
+          "numerator": 0,
+          "denominator": 1
+        },
+        "active_weights": [
+          [
+            2,
+            {
+              "numerator": 1007958012753983,
+              "denominator": 8796093022208
+            }
+          ]
+        ],
+        "weights_binding": "48d53d8de197109f4fde5b4e340cada56a88555dee58c336d94665af545a5d00",
+        "combined_coefficients": [
+          [
+            3,
+            {
+              "numerator": -90256656525575,
+              "denominator": 5070602400912917605986812821504
+            }
+          ],
+          [
+            35,
+            {
+              "numerator": 1007958012753983,
+              "denominator": 17592186044416
+            }
+          ]
+        ],
+        "rows_binding": "791bde318e24a15ae3589588d1feef1f462d14da184fa85a507790e497629d26",
+        "bounds_binding": "3fd3ef46851f8e261e60b2b7ec6b561aa762c7f21b6a9c85a82085b2b37eb2de",
+        "row_count": 14353,
+        "variables": 4341,
+        "source_hashes": {
+          "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_objective.py": "3b87bdc2506e3928d1d614cddb38b50945475cc35728da8af30845ca4a7a75bb",
+          "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_dual.py": "dd331fb15803d95fb15c83fa939b38758273d38b51da065a3bea2be0f2f33df0"
+        },
+        "lower_bound_proved": true,
+        "numerical_optimality_assumed": false,
+        "requires_stationarity": false,
+        "native_contraction_claimed": false,
+        "global_recovery_proved": false
+      },
+      "original_objective_lower": {
+        "numerator": -18,
+        "denominator": 1
+      },
+      "exact_improvement": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "numerical_status_used_as_proof": false
+    },
+    {
+      "index": 3,
+      "sign": -1,
+      "numerical_status": 0,
+      "numerical_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "numerical_optimum": 0.0,
+      "seconds": 2.2691029999987222,
+      "exact_certificate": {
+        "schema": "exact_bounded_linear_objective.v2",
+        "objective": [
+          [
+            3,
+            {
+              "numerator": -1,
+              "denominator": 1
+            }
+          ]
+        ],
+        "objective_binding": "64bb6c3099cf35898c84ff0635ae2d0b046144e8c2b26015c1ba69623b5a4f20",
+        "exact_lower_bound": {
+          "numerator": -10891890036270005,
+          "denominator": 2535301200456458802993406410752
+        },
+        "exact_box_minimum": {
+          "numerator": -45635421608216269150123247639733,
+          "denominator": 2535301200456458802993406410752
+        },
+        "exact_weighted_rhs": {
+          "numerator": -178263365657094758821223481913,
+          "denominator": 9903520314283042199192993792
+        },
+        "active_weights": [
+          [
+            0,
+            {
+              "numerator": 1007958012753983,
+              "denominator": 549755813888
+            }
+          ]
+        ],
+        "weights_binding": "564498e4f5f816455b7d7c7344aaf5b2d7a56780c5bbd136fb50d583e3f85c28",
+        "combined_coefficients": [
+          [
+            3,
+            {
+              "numerator": 90256656525575,
+              "denominator": 5070602400912917605986812821504
+            }
+          ],
+          [
+            19,
+            {
+              "numerator": -9071622114785847,
+              "denominator": 8796093022208
+            }
+          ],
+          [
+            35,
+            {
+              "numerator": -1007958012753983,
+              "denominator": 17592186044416
+            }
+          ]
+        ],
+        "rows_binding": "791bde318e24a15ae3589588d1feef1f462d14da184fa85a507790e497629d26",
+        "bounds_binding": "3fd3ef46851f8e261e60b2b7ec6b561aa762c7f21b6a9c85a82085b2b37eb2de",
+        "row_count": 14353,
+        "variables": 4341,
+        "source_hashes": {
+          "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_objective.py": "3b87bdc2506e3928d1d614cddb38b50945475cc35728da8af30845ca4a7a75bb",
+          "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_dual.py": "dd331fb15803d95fb15c83fa939b38758273d38b51da065a3bea2be0f2f33df0"
+        },
+        "lower_bound_proved": true,
+        "numerical_optimality_assumed": false,
+        "requires_stationarity": false,
+        "native_contraction_claimed": false,
+        "global_recovery_proved": false
+      },
+      "original_objective_lower": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "exact_improvement": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "numerical_status_used_as_proof": false
+    },
+    {
+      "index": 14,
+      "sign": 1,
+      "numerical_status": 0,
+      "numerical_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "numerical_optimum": -25.000000000000007,
+      "seconds": 2.2452899000491016,
+      "exact_certificate": {
+        "schema": "exact_bounded_linear_objective.v2",
+        "objective": [
+          [
+            14,
+            {
+              "numerator": 1,
+              "denominator": 1
+            }
+          ]
+        ],
+        "objective_binding": "8ff62b12d417a222fce53a1b3772739aa2f9204da344a926b9021725eb4d28f1",
+        "exact_lower_bound": {
+          "numerator": -126765060022822985988781669729653,
+          "denominator": 5070602400912917605986812821504
+        },
+        "exact_box_minimum": {
+          "numerator": -253530120045645927386910390652645,
+          "denominator": 5070602400912917605986812821504
+        },
+        "exact_weighted_rhs": {
+          "numerator": -7922816251426433837383045057687,
+          "denominator": 316912650057057350374175801344
+        },
+        "active_weights": [
+          [
+            159,
+            {
+              "numerator": 1007958012753983,
+              "denominator": 549755813888
+            }
+          ]
+        ],
+        "weights_binding": "9da300949d19220690e2af2f9f134007e189409b0eb8d62c8b9fe9203407babe",
+        "combined_coefficients": [
+          [
+            14,
+            {
+              "numerator": -90256656525575,
+              "denominator": 5070602400912917605986812821504
+            }
+          ],
+          [
+            19,
+            {
+              "numerator": -25198950318849575,
+              "denominator": 17592186044416
+            }
+          ],
+          [
+            71,
+            {
+              "numerator": 1007958012753983,
+              "denominator": 17592186044416
+            }
+          ]
+        ],
+        "rows_binding": "791bde318e24a15ae3589588d1feef1f462d14da184fa85a507790e497629d26",
+        "bounds_binding": "3fd3ef46851f8e261e60b2b7ec6b561aa762c7f21b6a9c85a82085b2b37eb2de",
+        "row_count": 14353,
+        "variables": 4341,
+        "source_hashes": {
+          "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_objective.py": "3b87bdc2506e3928d1d614cddb38b50945475cc35728da8af30845ca4a7a75bb",
+          "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_dual.py": "dd331fb15803d95fb15c83fa939b38758273d38b51da065a3bea2be0f2f33df0"
+        },
+        "lower_bound_proved": true,
+        "numerical_optimality_assumed": false,
+        "requires_stationarity": false,
+        "native_contraction_claimed": false,
+        "global_recovery_proved": false
+      },
+      "original_objective_lower": {
+        "numerator": -25,
+        "denominator": 1
+      },
+      "exact_improvement": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "numerical_status_used_as_proof": false
+    },
+    {
+      "index": 14,
+      "sign": -1,
+      "numerical_status": 0,
+      "numerical_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "numerical_optimum": -25.000000000000007,
+      "seconds": 2.463392000005115,
+      "exact_certificate": {
+        "schema": "exact_bounded_linear_objective.v2",
+        "objective": [
+          [
+            14,
+            {
+              "numerator": -1,
+              "denominator": 1
+            }
+          ]
+        ],
+        "objective_binding": "e81aad8c910aa677878a4ece0e4f8091f218be1e624c69b4111f0cddfa3ca2bd",
+        "exact_lower_bound": {
+          "numerator": -126765060022822985988781669729653,
+          "denominator": 5070602400912917605986812821504
+        },
+        "exact_box_minimum": {
+          "numerator": -253530120045645927386910390652645,
+          "denominator": 5070602400912917605986812821504
+        },
+        "exact_weighted_rhs": {
+          "numerator": -7922816251426433837383045057687,
+          "denominator": 316912650057057350374175801344
+        },
+        "active_weights": [
+          [
+            157,
+            {
+              "numerator": 1007958012753983,
+              "denominator": 549755813888
+            }
+          ]
+        ],
+        "weights_binding": "4dec959d4e05c9c31ee3045963b419de296f0da27e86e40564f5eb5d275f0a81",
+        "combined_coefficients": [
+          [
+            14,
+            {
+              "numerator": 90256656525575,
+              "denominator": 5070602400912917605986812821504
+            }
+          ],
+          [
+            19,
+            {
+              "numerator": -25198950318849575,
+              "denominator": 17592186044416
+            }
+          ],
+          [
+            71,
+            {
+              "numerator": -1007958012753983,
+              "denominator": 17592186044416
+            }
+          ]
+        ],
+        "rows_binding": "791bde318e24a15ae3589588d1feef1f462d14da184fa85a507790e497629d26",
+        "bounds_binding": "3fd3ef46851f8e261e60b2b7ec6b561aa762c7f21b6a9c85a82085b2b37eb2de",
+        "row_count": 14353,
+        "variables": 4341,
+        "source_hashes": {
+          "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_objective.py": "3b87bdc2506e3928d1d614cddb38b50945475cc35728da8af30845ca4a7a75bb",
+          "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_dual.py": "dd331fb15803d95fb15c83fa939b38758273d38b51da065a3bea2be0f2f33df0"
+        },
+        "lower_bound_proved": true,
+        "numerical_optimality_assumed": false,
+        "requires_stationarity": false,
+        "native_contraction_claimed": false,
+        "global_recovery_proved": false
+      },
+      "original_objective_lower": {
+        "numerator": -25,
+        "denominator": 1
+      },
+      "exact_improvement": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "numerical_status_used_as_proof": false
+    },
+    {
+      "index": 15,
+      "sign": 1,
+      "numerical_status": 0,
+      "numerical_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "numerical_optimum": 4.127059596756321,
+      "seconds": 2.7171017000218853,
+      "exact_certificate": {
+        "schema": "exact_bounded_linear_objective.v2",
+        "objective": [
+          [
+            15,
+            {
+              "numerator": 1,
+              "denominator": 1
+            }
+          ]
+        ],
+        "objective_binding": "7c8b510a17d594e1bd4eb9dbbde0e7955b85ae103ddf5260c4e17acd30cd5b8f",
+        "exact_lower_bound": {
+          "numerator": 26527716307674292872541662630957485255911211771184669730757387,
+          "denominator": 6427752177035961102167848369364650410088811975131171341205504
+        },
+        "exact_box_minimum": {
+          "numerator": -80306827289724407531113802987479052231079979955391795244606709,
+          "denominator": 6427752177035961102167848369364650410088811975131171341205504
+        },
+        "exact_weighted_rhs": {
+          "numerator": -2965254253178803434222595303794049389683773247,
+          "denominator": 178405961588244985132285746181186892047843328
+        },
+        "active_weights": [
+          [
+            84,
+            {
+              "numerator": 4362324279532965,
+              "denominator": 562949953421312
+            }
+          ],
+          [
+            88,
+            {
+              "numerator": 1721414470462807,
+              "denominator": 35184372088832
+            }
+          ],
+          [
+            104,
+            {
+              "numerator": 5904039774062095,
+              "denominator": 36028797018963968
+            }
+          ],
+          [
+            109,
+            {
+              "numerator": 5904039774062095,
+              "denominator": 36028797018963968
+            }
+          ],
+          [
+            111,
+            {
+              "numerator": 5904039774062095,
+              "denominator": 36028797018963968
+            }
+          ],
+          [
+            116,
+            {
+              "numerator": 1186766346484689,
+              "denominator": 1125899906842624
+            }
+          ],
+          [
+            121,
+            {
+              "numerator": 373602148281447,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            151,
+            {
+              "numerator": 216541000692361,
+              "denominator": 35184372088832
+            }
+          ],
+          [
+            155,
+            {
+              "numerator": 5331557383634665,
+              "denominator": 281474976710656
+            }
+          ],
+          [
+            187,
+            {
+              "numerator": 1007958012753983,
+              "denominator": 549755813888
+            }
+          ],
+          [
+            189,
+            {
+              "numerator": 8240009656974339,
+              "denominator": 70368744177664
+            }
+          ],
+          [
+            193,
+            {
+              "numerator": 6427144970660877,
+              "denominator": 9007199254740992
+            }
+          ],
+          [
+            197,
+            {
+              "numerator": 6427144970660877,
+              "denominator": 9007199254740992
+            }
+          ],
+          [
+            200,
+            {
+              "numerator": 6427144970660877,
+              "denominator": 9007199254740992
+            }
+          ],
+          [
+            205,
+            {
+              "numerator": 3284343579746573,
+              "denominator": 1125899906842624
+            }
+          ],
+          [
+            210,
+            {
+              "numerator": 8758249545990861,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            263,
+            {
+              "numerator": 6951287505340673,
+              "denominator": 36028797018963968
+            }
+          ],
+          [
+            295,
+            {
+              "numerator": 2036594675596695,
+              "denominator": 35184372088832
+            }
+          ],
+          [
+            297,
+            {
+              "numerator": 2036594675596695,
+              "denominator": 35184372088832
+            }
+          ],
+          [
+            300,
+            {
+              "numerator": 2036594675596695,
+              "denominator": 35184372088832
+            }
+          ],
+          [
+            356,
+            {
+              "numerator": 242983685243145,
+              "denominator": 70368744177664
+            }
+          ],
+          [
+            382,
+            {
+              "numerator": 6868668219692773,
+              "denominator": 281474976710656
+            }
+          ],
+          [
+            384,
+            {
+              "numerator": 6868668219692773,
+              "denominator": 281474976710656
+            }
+          ],
+          [
+            387,
+            {
+              "numerator": 6868668219692773,
+              "denominator": 281474976710656
+            }
+          ],
+          [
+            438,
+            {
+              "numerator": 1106435645437011,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            470,
+            {
+              "numerator": 5260170744896987,
+              "denominator": 140737488355328
+            }
+          ],
+          [
+            472,
+            {
+              "numerator": 5260170744896987,
+              "denominator": 140737488355328
+            }
+          ],
+          [
+            475,
+            {
+              "numerator": 5260170744896987,
+              "denominator": 140737488355328
+            }
+          ],
+          [
+            669,
+            {
+              "numerator": 6736445451987017,
+              "denominator": 9007199254740992
+            }
+          ],
+          [
+            814,
+            {
+              "numerator": 2878787648196747,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            969,
+            {
+              "numerator": 6951287505340673,
+              "denominator": 36028797018963968
+            }
+          ],
+          [
+            972,
+            {
+              "numerator": 6951287505340673,
+              "denominator": 36028797018963968
+            }
+          ],
+          [
+            997,
+            {
+              "numerator": 225123596417951,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            998,
+            {
+              "numerator": 225123596417951,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            1002,
+            {
+              "numerator": 225123596417951,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            1023,
+            {
+              "numerator": 5416457520831729,
+              "denominator": 18014398509481984
+            }
+          ],
+          [
+            1025,
+            {
+              "numerator": 5416457520831729,
+              "denominator": 18014398509481984
+            }
+          ],
+          [
+            1029,
+            {
+              "numerator": 5485688894014879,
+              "denominator": 140737488355328
+            }
+          ],
+          [
+            1030,
+            {
+              "numerator": 7089159803102601,
+              "denominator": 140737488355328
+            }
+          ],
+          [
+            1031,
+            {
+              "numerator": 1571856087139685,
+              "denominator": 17592186044416
+            }
+          ],
+          [
+            1043,
+            {
+              "numerator": 3570047502787857,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            1047,
+            {
+              "numerator": 3570047502787857,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            1050,
+            {
+              "numerator": 3570047502787857,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            1053,
+            {
+              "numerator": 390508976541815,
+              "denominator": 140737488355328
+            }
+          ],
+          [
+            1058,
+            {
+              "numerator": 6014784238105403,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            1061,
+            {
+              "numerator": 6014784238105403,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            1077,
+            {
+              "numerator": 8811635385677901,
+              "denominator": 36028797018963968
+            }
+          ],
+          [
+            1079,
+            {
+              "numerator": 4515963135159925,
+              "denominator": 18014398509481984
+            }
+          ],
+          [
+            1083,
+            {
+              "numerator": 8811635385677901,
+              "denominator": 36028797018963968
+            }
+          ],
+          [
+            1086,
+            {
+              "numerator": 5343056415510291,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            1091,
+            {
+              "numerator": 798653108150563,
+              "denominator": 140737488355328
+            }
+          ],
+          [
+            1096,
+            {
+              "numerator": 8758249545990861,
+              "denominator": 9007199254740992
+            }
+          ],
+          [
+            1119,
+            {
+              "numerator": 7467500370036397,
+              "denominator": 72057594037927936
+            }
+          ],
+          [
+            1122,
+            {
+              "numerator": 7467500370036397,
+              "denominator": 36028797018963968
+            }
+          ],
+          [
+            1138,
+            {
+              "numerator": 1260408658915861,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            1141,
+            {
+              "numerator": 1260408658915861,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            1144,
+            {
+              "numerator": 1260408658915861,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            1165,
+            {
+              "numerator": 6187460689223317,
+              "denominator": 9007199254740992
+            }
+          ],
+          [
+            1167,
+            {
+              "numerator": 6187460689223317,
+              "denominator": 9007199254740992
+            }
+          ],
+          [
+            1171,
+            {
+              "numerator": 2877271407455781,
+              "denominator": 35184372088832
+            }
+          ],
+          [
+            1173,
+            {
+              "numerator": 2877271407455781,
+              "denominator": 35184372088832
+            }
+          ],
+          [
+            1187,
+            {
+              "numerator": 6187460689223317,
+              "denominator": 9007199254740992
+            }
+          ],
+          [
+            1190,
+            {
+              "numerator": 6187460689223317,
+              "denominator": 9007199254740992
+            }
+          ],
+          [
+            1191,
+            {
+              "numerator": 6187460689223317,
+              "denominator": 9007199254740992
+            }
+          ],
+          [
+            1195,
+            {
+              "numerator": 562960303058171,
+              "denominator": 1125899906842624
+            }
+          ],
+          [
+            1200,
+            {
+              "numerator": 3411825629331211,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            1203,
+            {
+              "numerator": 3411825629331211,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            1218,
+            {
+              "numerator": 859369540169905,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            1221,
+            {
+              "numerator": 7333286742783191,
+              "denominator": 18014398509481984
+            }
+          ],
+          [
+            1225,
+            {
+              "numerator": 859369540169905,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            1229,
+            {
+              "numerator": 1419827747823223,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            1233,
+            {
+              "numerator": 2994949155564611,
+              "denominator": 562949953421312
+            }
+          ],
+          [
+            1253,
+            {
+              "numerator": 1106435645437011,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            1256,
+            {
+              "numerator": 1106435645437011,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            1260,
+            {
+              "numerator": 2285905023214869,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            1263,
+            {
+              "numerator": 2285905023214869,
+              "denominator": 1125899906842624
+            }
+          ],
+          [
+            1294,
+            {
+              "numerator": 296441312490939,
+              "denominator": 1125899906842624
+            }
+          ],
+          [
+            1297,
+            {
+              "numerator": 296441312490939,
+              "denominator": 1125899906842624
+            }
+          ],
+          [
+            1307,
+            {
+              "numerator": 8565516036377519,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            1309,
+            {
+              "numerator": 8565516036377519,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            1313,
+            {
+              "numerator": 7597869269324111,
+              "denominator": 140737488355328
+            }
+          ],
+          [
+            1314,
+            {
+              "numerator": 3047143488574925,
+              "denominator": 140737488355328
+            }
+          ],
+          [
+            1315,
+            {
+              "numerator": 2661253189474759,
+              "denominator": 35184372088832
+            }
+          ],
+          [
+            1327,
+            {
+              "numerator": 7359383837262819,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            1331,
+            {
+              "numerator": 7359383837262819,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            1334,
+            {
+              "numerator": 7359383837262819,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            1337,
+            {
+              "numerator": 7492251148185733,
+              "denominator": 1125899906842624
+            }
+          ],
+          [
+            1342,
+            {
+              "numerator": 7492251148185733,
+              "denominator": 1125899906842624
+            }
+          ],
+          [
+            1345,
+            {
+              "numerator": 7492251148185733,
+              "denominator": 1125899906842624
+            }
+          ],
+          [
+            1350,
+            {
+              "numerator": 296441312490939,
+              "denominator": 562949953421312
+            }
+          ],
+          [
+            1355,
+            {
+              "numerator": 296441312490939,
+              "denominator": 1125899906842624
+            }
+          ],
+          [
+            1357,
+            {
+              "numerator": 296441312490939,
+              "denominator": 1125899906842624
+            }
+          ],
+          [
+            1360,
+            {
+              "numerator": 7186084305877997,
+              "denominator": 9007199254740992
+            }
+          ],
+          [
+            1363,
+            {
+              "numerator": 8623301167053597,
+              "denominator": 9007199254740992
+            }
+          ],
+          [
+            1367,
+            {
+              "numerator": 7186084305877997,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            1371,
+            {
+              "numerator": 5324354054337085,
+              "denominator": 9007199254740992
+            }
+          ],
+          [
+            1374,
+            {
+              "numerator": 5021328967992749,
+              "denominator": 70368744177664
+            }
+          ],
+          [
+            1396,
+            {
+              "numerator": 3326341233663023,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            1400,
+            {
+              "numerator": 1598086927404099,
+              "denominator": 1125899906842624
+            }
+          ],
+          [
+            1404,
+            {
+              "numerator": 2994949155564611,
+              "denominator": 562949953421312
+            }
+          ],
+          [
+            1406,
+            {
+              "numerator": 2994949155564611,
+              "denominator": 562949953421312
+            }
+          ],
+          [
+            1410,
+            {
+              "numerator": 4991581925941017,
+              "denominator": 1125899906842624
+            }
+          ],
+          [
+            1412,
+            {
+              "numerator": 8758249545990861,
+              "denominator": 18014398509481984
+            }
+          ],
+          [
+            1416,
+            {
+              "numerator": 5324354054337085,
+              "denominator": 18014398509481984
+            }
+          ],
+          [
+            1420,
+            {
+              "numerator": 4791918648903377,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            1422,
+            {
+              "numerator": 4791918648903377,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            1424,
+            {
+              "numerator": 369007519966685,
+              "denominator": 36028797018963968
+            }
+          ],
+          [
+            1430,
+            {
+              "numerator": 5324354054337085,
+              "denominator": 9007199254740992
+            }
+          ],
+          [
+            1432,
+            {
+              "numerator": 5324354054337085,
+              "denominator": 18014398509481984
+            }
+          ],
+          [
+            1437,
+            {
+              "numerator": 5324354054337085,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            1441,
+            {
+              "numerator": 5324354054337085,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            1445,
+            {
+              "numerator": 5324354054337085,
+              "denominator": 140737488355328
+            }
+          ],
+          [
+            1446,
+            {
+              "numerator": 5324354054337085,
+              "denominator": 18014398509481984
+            }
+          ],
+          [
+            1448,
+            {
+              "numerator": 5324354054337085,
+              "denominator": 18014398509481984
+            }
+          ],
+          [
+            1450,
+            {
+              "numerator": 5324354054337085,
+              "denominator": 18014398509481984
+            }
+          ],
+          [
+            1547,
+            {
+              "numerator": 8644512147028993,
+              "denominator": 19807040628566084398385987584
+            }
+          ],
+          [
+            1552,
+            {
+              "numerator": 51,
+              "denominator": 35184372088832
+            }
+          ],
+          [
+            1613,
+            {
+              "numerator": 3891289239619477,
+              "denominator": 151115727451828646838272
+            }
+          ],
+          [
+            7433,
+            {
+              "numerator": 1347524506217781,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            7438,
+            {
+              "numerator": 5129419154518139,
+              "denominator": 562949953421312
+            }
+          ],
+          [
+            7441,
+            {
+              "numerator": 2370793147083029,
+              "denominator": 281474976710656
+            }
+          ],
+          [
+            7456,
+            {
+              "numerator": 2836412136621359,
+              "denominator": 281474976710656
+            }
+          ],
+          [
+            7457,
+            {
+              "numerator": 7672047784551325,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            7460,
+            {
+              "numerator": 3315915123155817,
+              "denominator": 281474976710656
+            }
+          ],
+          [
+            7462,
+            {
+              "numerator": 3315915123155817,
+              "denominator": 281474976710656
+            }
+          ],
+          [
+            7465,
+            {
+              "numerator": 3315915123155817,
+              "denominator": 281474976710656
+            }
+          ],
+          [
+            7467,
+            {
+              "numerator": 605,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            7470,
+            {
+              "numerator": 121,
+              "denominator": 1125899906842624
+            }
+          ],
+          [
+            7502,
+            {
+              "numerator": 242983685243145,
+              "denominator": 70368744177664
+            }
+          ],
+          [
+            7511,
+            {
+              "numerator": 242983685243145,
+              "denominator": 70368744177664
+            }
+          ],
+          [
+            7513,
+            {
+              "numerator": 242983685243145,
+              "denominator": 70368744177664
+            }
+          ],
+          [
+            7514,
+            {
+              "numerator": 211,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            7520,
+            {
+              "numerator": 4439711997966083,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            7523,
+            {
+              "numerator": 4439711997966083,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            7526,
+            {
+              "numerator": 4439711997966083,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            7529,
+            {
+              "numerator": 4439711997966083,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            7532,
+            {
+              "numerator": 842015703479287,
+              "denominator": 140737488355328
+            }
+          ],
+          [
+            7536,
+            {
+              "numerator": 842015703479287,
+              "denominator": 140737488355328
+            }
+          ],
+          [
+            7538,
+            {
+              "numerator": 842015703479287,
+              "denominator": 140737488355328
+            }
+          ],
+          [
+            7541,
+            {
+              "numerator": 842015703479287,
+              "denominator": 140737488355328
+            }
+          ],
+          [
+            7585,
+            {
+              "numerator": 28614763124723,
+              "denominator": 35184372088832
+            }
+          ],
+          [
+            7590,
+            {
+              "numerator": 2083934166171601,
+              "denominator": 281474976710656
+            }
+          ],
+          [
+            7593,
+            {
+              "numerator": 3075215611661313,
+              "denominator": 562949953421312
+            }
+          ],
+          [
+            7608,
+            {
+              "numerator": 603260256583983,
+              "denominator": 35184372088832
+            }
+          ],
+          [
+            7609,
+            {
+              "numerator": 5037827397460307,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            7612,
+            {
+              "numerator": 2727905238677201,
+              "denominator": 140737488355328
+            }
+          ],
+          [
+            7614,
+            {
+              "numerator": 2727905238677201,
+              "denominator": 140737488355328
+            }
+          ],
+          [
+            7617,
+            {
+              "numerator": 2727905238677201,
+              "denominator": 140737488355328
+            }
+          ],
+          [
+            8084,
+            {
+              "numerator": 1347524506217781,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            8087,
+            {
+              "numerator": 1347524506217781,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            8104,
+            {
+              "numerator": 5410217438735777,
+              "denominator": 576460752303423488
+            }
+          ],
+          [
+            8106,
+            {
+              "numerator": 5410217438735777,
+              "denominator": 576460752303423488
+            }
+          ],
+          [
+            8110,
+            {
+              "numerator": 5410217438735777,
+              "denominator": 576460752303423488
+            }
+          ],
+          [
+            8131,
+            {
+              "numerator": 8135590127392441,
+              "denominator": 144115188075855872
+            }
+          ],
+          [
+            8133,
+            {
+              "numerator": 8135590127392441,
+              "denominator": 144115188075855872
+            }
+          ],
+          [
+            8137,
+            {
+              "numerator": 4435140773161629,
+              "denominator": 281474976710656
+            }
+          ],
+          [
+            8138,
+            {
+              "numerator": 1069506221849071,
+              "denominator": 140737488355328
+            }
+          ],
+          [
+            8139,
+            {
+              "numerator": 6574153216859771,
+              "denominator": 281474976710656
+            }
+          ],
+          [
+            8153,
+            {
+              "numerator": 8810286966273697,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            8156,
+            {
+              "numerator": 8810286966273697,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            8157,
+            {
+              "numerator": 8810286966273697,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            8165,
+            {
+              "numerator": 5803007905732443,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            8170,
+            {
+              "numerator": 5803007905732443,
+              "denominator": 9007199254740992
+            }
+          ],
+          [
+            8185,
+            {
+              "numerator": 6617595870935117,
+              "denominator": 144115188075855872
+            }
+          ],
+          [
+            8187,
+            {
+              "numerator": 6783035767708497,
+              "denominator": 144115188075855872
+            }
+          ],
+          [
+            8191,
+            {
+              "numerator": 6617595870935117,
+              "denominator": 144115188075855872
+            }
+          ],
+          [
+            8195,
+            {
+              "numerator": 2815451615138241,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            8209,
+            {
+              "numerator": 242983685243145,
+              "denominator": 70368744177664
+            }
+          ],
+          [
+            8212,
+            {
+              "numerator": 242983685243145,
+              "denominator": 70368744177664
+            }
+          ],
+          [
+            8217,
+            {
+              "numerator": 5803007905732443,
+              "denominator": 9007199254740992
+            }
+          ],
+          [
+            8220,
+            {
+              "numerator": 5803007905732443,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            8235,
+            {
+              "numerator": 3499877931710347,
+              "denominator": 1125899906842624
+            }
+          ],
+          [
+            8240,
+            {
+              "numerator": 3499877931710347,
+              "denominator": 1125899906842624
+            }
+          ],
+          [
+            8243,
+            {
+              "numerator": 3499877931710347,
+              "denominator": 1125899906842624
+            }
+          ],
+          [
+            8258,
+            {
+              "numerator": 6958585852427847,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            8260,
+            {
+              "numerator": 3399452647035305,
+              "denominator": 1125899906842624
+            }
+          ],
+          [
+            8264,
+            {
+              "numerator": 7061450471059659,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            8266,
+            {
+              "numerator": 7061450471059659,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            8269,
+            {
+              "numerator": 1504564523934751,
+              "denominator": 70368744177664
+            }
+          ],
+          [
+            8271,
+            {
+              "numerator": 6018258095739097,
+              "denominator": 281474976710656
+            }
+          ],
+          [
+            8284,
+            {
+              "numerator": 2757298725964955,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            8287,
+            {
+              "numerator": 2757298725964955,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            8290,
+            {
+              "numerator": 2757298725964955,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            8293,
+            {
+              "numerator": 6451279180827705,
+              "denominator": 9007199254740992
+            }
+          ],
+          [
+            8298,
+            {
+              "numerator": 6451279180827705,
+              "denominator": 9007199254740992
+            }
+          ],
+          [
+            8301,
+            {
+              "numerator": 6451279180827705,
+              "denominator": 9007199254740992
+            }
+          ],
+          [
+            8315,
+            {
+              "numerator": 228588041404027,
+              "denominator": 18014398509481984
+            }
+          ],
+          [
+            8321,
+            {
+              "numerator": 3310675149148939,
+              "denominator": 576460752303423488
+            }
+          ],
+          [
+            8325,
+            {
+              "numerator": 228588041404027,
+              "denominator": 18014398509481984
+            }
+          ],
+          [
+            8327,
+            {
+              "numerator": 1441217094878541,
+              "denominator": 9007199254740992
+            }
+          ],
+          [
+            8330,
+            {
+              "numerator": 6652445242396967,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            8350,
+            {
+              "numerator": 7325379359928987,
+              "denominator": 9007199254740992
+            }
+          ],
+          [
+            8355,
+            {
+              "numerator": 7325379359928987,
+              "denominator": 9007199254740992
+            }
+          ],
+          [
+            8379,
+            {
+              "numerator": 6844343126092355,
+              "denominator": 9007199254740992
+            }
+          ],
+          [
+            8380,
+            {
+              "numerator": 6844343126092355,
+              "denominator": 9007199254740992
+            }
+          ],
+          [
+            8384,
+            {
+              "numerator": 6844343126092355,
+              "denominator": 9007199254740992
+            }
+          ],
+          [
+            8399,
+            {
+              "numerator": 3454545177836097,
+              "denominator": 9007199254740992
+            }
+          ],
+          [
+            8404,
+            {
+              "numerator": 2878787648196747,
+              "denominator": 1125899906842624
+            }
+          ],
+          [
+            8405,
+            {
+              "numerator": 4945595210121311,
+              "denominator": 9007199254740992
+            }
+          ],
+          [
+            8407,
+            {
+              "numerator": 4945595210121311,
+              "denominator": 9007199254740992
+            }
+          ],
+          [
+            8412,
+            {
+              "numerator": 5385142922166681,
+              "denominator": 281474976710656
+            }
+          ],
+          [
+            8413,
+            {
+              "numerator": 5385142922166681,
+              "denominator": 281474976710656
+            }
+          ],
+          [
+            8427,
+            {
+              "numerator": 3643537797682839,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            8430,
+            {
+              "numerator": 3643537797682839,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            8431,
+            {
+              "numerator": 3643537797682839,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            8435,
+            {
+              "numerator": 1568530284887315,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            8440,
+            {
+              "numerator": 1568530284887315,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            8443,
+            {
+              "numerator": 1568530284887315,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            8459,
+            {
+              "numerator": 648969142099473,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            8461,
+            {
+              "numerator": 3115051882077471,
+              "denominator": 18014398509481984
+            }
+          ],
+          [
+            8465,
+            {
+              "numerator": 648969142099473,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            8469,
+            {
+              "numerator": 5406415405790869,
+              "denominator": 36028797018963968
+            }
+          ],
+          [
+            8472,
+            {
+              "numerator": 2660435139687791,
+              "denominator": 140737488355328
+            }
+          ],
+          [
+            8494,
+            {
+              "numerator": 102806292501725,
+              "denominator": 562949953421312
+            }
+          ],
+          [
+            8498,
+            {
+              "numerator": 811080852028633,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            8502,
+            {
+              "numerator": 5278971778384201,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            8504,
+            {
+              "numerator": 5278971778384201,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            8508,
+            {
+              "numerator": 1099785787163375,
+              "denominator": 1125899906842624
+            }
+          ],
+          [
+            8512,
+            {
+              "numerator": 168892628306079,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            8516,
+            {
+              "numerator": 1216026923803769,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            8518,
+            {
+              "numerator": 1216026923803769,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            8520,
+            {
+              "numerator": 8150290496439795,
+              "denominator": 576460752303423488
+            }
+          ],
+          [
+            8526,
+            {
+              "numerator": 168892628306079,
+              "denominator": 1125899906842624
+            }
+          ],
+          [
+            8528,
+            {
+              "numerator": 168892628306079,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            8533,
+            {
+              "numerator": 168892628306079,
+              "denominator": 562949953421312
+            }
+          ],
+          [
+            8536,
+            {
+              "numerator": 410852738786997,
+              "denominator": 18014398509481984
+            }
+          ],
+          [
+            8537,
+            {
+              "numerator": 2291429314110267,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            8541,
+            {
+              "numerator": 168892628306079,
+              "denominator": 17592186044416
+            }
+          ],
+          [
+            8542,
+            {
+              "numerator": 168892628306079,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            8544,
+            {
+              "numerator": 168892628306079,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            8546,
+            {
+              "numerator": 168892628306079,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            10342,
+            {
+              "numerator": 3046463872949683,
+              "denominator": 1125899906842624
+            }
+          ],
+          [
+            10343,
+            {
+              "numerator": 3046463872949683,
+              "denominator": 1125899906842624
+            }
+          ]
+        ],
+        "weights_binding": "98e3b3301137cec5f7d8caa0f5eee3a062aaeff1f05beeb0af30e5e8a222405f",
+        "combined_coefficients": [
+          [
+            1,
+            {
+              "numerator": 98799854441855890984344061315353,
+              "denominator": 178405961588244985132285746181186892047843328
+            }
+          ],
+          [
+            12,
+            {
+              "numerator": -1707025638103141,
+              "denominator": 649037107316853453566312041152512
+            }
+          ],
+          [
+            13,
+            {
+              "numerator": 102978332197210607,
+              "denominator": 5192296858534827628530496329220096
+            }
+          ],
+          [
+            15,
+            {
+              "numerator": -90256656525575,
+              "denominator": 5070602400912917605986812821504
+            }
+          ],
+          [
+            17,
+            {
+              "numerator": -41689868333904405975052743372623,
+              "denominator": 1298074214633706907132624082305024
+            }
+          ],
+          [
+            18,
+            {
+              "numerator": -28304073380126004804126554302259,
+              "denominator": 713623846352979940529142984724747568191373312
+            }
+          ],
+          [
+            19,
+            {
+              "numerator": -25198950318849575,
+              "denominator": 17592186044416
+            }
+          ],
+          [
+            20,
+            {
+              "numerator": 125060072506518565,
+              "denominator": 72057594037927936
+            }
+          ],
+          [
+            21,
+            {
+              "numerator": 60762310668014190095802890380131,
+              "denominator": 10384593717069655257060992658440192
+            }
+          ],
+          [
+            23,
+            {
+              "numerator": 38620284478221162045262166099245,
+              "denominator": 5192296858534827628530496329220096
+            }
+          ],
+          [
+            24,
+            {
+              "numerator": 324707512818105345,
+              "denominator": 633825300114114700748351602688
+            }
+          ],
+          [
+            29,
+            {
+              "numerator": -787504146555806207,
+              "denominator": 81129638414606681695789005144064
+            }
+          ],
+          [
+            36,
+            {
+              "numerator": 1205388657814445,
+              "denominator": 5070602400912917605986812821504
+            }
+          ],
+          [
+            40,
+            {
+              "numerator": 16959650884906983,
+              "denominator": 324518553658426726783156020576256
+            }
+          ],
+          [
+            42,
+            {
+              "numerator": -195,
+              "denominator": 144115188075855872
+            }
+          ],
+          [
+            44,
+            {
+              "numerator": 986722451341461,
+              "denominator": 5070602400912917605986812821504
+            }
+          ],
+          [
+            53,
+            {
+              "numerator": -14563611276779875,
+              "denominator": 81129638414606681695789005144064
+            }
+          ],
+          [
+            54,
+            {
+              "numerator": -58766266529841677,
+              "denominator": 5070602400912917605986812821504
+            }
+          ],
+          [
+            55,
+            {
+              "numerator": -3716632384584403,
+              "denominator": 324518553658426726783156020576256
+            }
+          ],
+          [
+            56,
+            {
+              "numerator": 4912241494013743,
+              "denominator": 2596148429267413814265248164610048
+            }
+          ],
+          [
+            59,
+            {
+              "numerator": 5904039774062095,
+              "denominator": 72057594037927936
+            }
+          ],
+          [
+            61,
+            {
+              "numerator": -30871103588984055708824185380021,
+              "denominator": 40564819207303340847894502572032
+            }
+          ],
+          [
+            62,
+            {
+              "numerator": -725984230715984080230694982830759,
+              "denominator": 81129638414606681695789005144064
+            }
+          ],
+          [
+            69,
+            {
+              "numerator": -65370110139798365,
+              "denominator": 40564819207303340847894502572032
+            }
+          ],
+          [
+            70,
+            {
+              "numerator": -1496989980706667,
+              "denominator": 1267650600228229401496703205376
+            }
+          ],
+          [
+            79,
+            {
+              "numerator": -45835696878605,
+              "denominator": 39614081257132168796771975168
+            }
+          ],
+          [
+            80,
+            {
+              "numerator": 15439294289452678691,
+              "denominator": 20769187434139310514121985316880384
+            }
+          ],
+          [
+            83,
+            {
+              "numerator": 2815284909155411,
+              "denominator": 81129638414606681695789005144064
+            }
+          ],
+          [
+            84,
+            {
+              "numerator": 1,
+              "denominator": 18014398509481984
+            }
+          ],
+          [
+            97,
+            {
+              "numerator": -1783353742879189229,
+              "denominator": 2596148429267413814265248164610048
+            }
+          ],
+          [
+            103,
+            {
+              "numerator": -3547065195977631820752279900435,
+              "denominator": 2535301200456458802993406410752
+            }
+          ],
+          [
+            109,
+            {
+              "numerator": -2036594675596695,
+              "denominator": 70368744177664
+            }
+          ],
+          [
+            112,
+            {
+              "numerator": -2036594675596695,
+              "denominator": 70368744177664
+            }
+          ],
+          [
+            123,
+            {
+              "numerator": -149587011910149673,
+              "denominator": 162259276829213363391578010288128
+            }
+          ],
+          [
+            135,
+            {
+              "numerator": -6868668219692773,
+              "denominator": 562949953421312
+            }
+          ],
+          [
+            138,
+            {
+              "numerator": -6868668219692773,
+              "denominator": 562949953421312
+            }
+          ],
+          [
+            149,
+            {
+              "numerator": 693637204731339039,
+              "denominator": 324518553658426726783156020576256
+            }
+          ],
+          [
+            155,
+            {
+              "numerator": -36194645460558169152922606425913,
+              "denominator": 20282409603651670423947251286016
+            }
+          ],
+          [
+            161,
+            {
+              "numerator": -5260170744896987,
+              "denominator": 281474976710656
+            }
+          ],
+          [
+            164,
+            {
+              "numerator": -5260170744896987,
+              "denominator": 281474976710656
+            }
+          ],
+          [
+            221,
+            {
+              "numerator": -6861365136154203,
+              "denominator": 18014398509481984
+            }
+          ],
+          [
+            314,
+            {
+              "numerator": 1489721473126969,
+              "denominator": 162259276829213363391578010288128
+            }
+          ],
+          [
+            316,
+            {
+              "numerator": 53746320091187461,
+              "denominator": 1298074214633706907132624082305024
+            }
+          ],
+          [
+            325,
+            {
+              "numerator": 2932994162127423,
+              "denominator": 162259276829213363391578010288128
+            }
+          ],
+          [
+            327,
+            {
+              "numerator": -1705810331862655,
+              "denominator": 40564819207303340847894502572032
+            }
+          ],
+          [
+            329,
+            {
+              "numerator": 5416457520831729,
+              "denominator": 36028797018963968
+            }
+          ],
+          [
+            331,
+            {
+              "numerator": -20662426953736145,
+              "denominator": 5070602400912917605986812821504
+            }
+          ],
+          [
+            334,
+            {
+              "numerator": -33239137926863157,
+              "denominator": 81129638414606681695789005144064
+            }
+          ],
+          [
+            337,
+            {
+              "numerator": -3570047502787857,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            338,
+            {
+              "numerator": -13,
+              "denominator": 144115188075855872
+            }
+          ],
+          [
+            340,
+            {
+              "numerator": 6014784238105403,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            346,
+            {
+              "numerator": -1355828218964741,
+              "denominator": 324518553658426726783156020576256
+            }
+          ],
+          [
+            347,
+            {
+              "numerator": 2028363474012779,
+              "denominator": 162259276829213363391578010288128
+            }
+          ],
+          [
+            348,
+            {
+              "numerator": 582228454625055,
+              "denominator": 20282409603651670423947251286016
+            }
+          ],
+          [
+            349,
+            {
+              "numerator": -797162988947419,
+              "denominator": 2535301200456458802993406410752
+            }
+          ],
+          [
+            356,
+            {
+              "numerator": -22133456339800093778298810498105,
+              "denominator": 81129638414606681695789005144064
+            }
+          ],
+          [
+            358,
+            {
+              "numerator": -5100167809966741,
+              "denominator": 324518553658426726783156020576256
+            }
+          ],
+          [
+            364,
+            {
+              "numerator": 1,
+              "denominator": 36028797018963968
+            }
+          ],
+          [
+            367,
+            {
+              "numerator": 47328229319369,
+              "denominator": 10141204801825835211973625643008
+            }
+          ],
+          [
+            371,
+            {
+              "numerator": 6187460689223317,
+              "denominator": 18014398509481984
+            }
+          ],
+          [
+            373,
+            {
+              "numerator": 33855005033763853,
+              "denominator": 2535301200456458802993406410752
+            }
+          ],
+          [
+            376,
+            {
+              "numerator": 2731884824577185,
+              "denominator": 81129638414606681695789005144064
+            }
+          ],
+          [
+            379,
+            {
+              "numerator": 6187460689223317,
+              "denominator": 18014398509481984
+            }
+          ],
+          [
+            382,
+            {
+              "numerator": 3411825629331211,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            388,
+            {
+              "numerator": -68085842438471,
+              "denominator": 10141204801825835211973625643008
+            }
+          ],
+          [
+            389,
+            {
+              "numerator": -947678529277119,
+              "denominator": 162259276829213363391578010288128
+            }
+          ],
+          [
+            390,
+            {
+              "numerator": 968764470356457,
+              "denominator": 20282409603651670423947251286016
+            }
+          ],
+          [
+            398,
+            {
+              "numerator": 307439480919693,
+              "denominator": 20282409603651670423947251286016
+            }
+          ],
+          [
+            400,
+            {
+              "numerator": 33791638424530323,
+              "denominator": 162259276829213363391578010288128
+            }
+          ],
+          [
+            406,
+            {
+              "numerator": 3531358277721227,
+              "denominator": 81129638414606681695789005144064
+            }
+          ],
+          [
+            409,
+            {
+              "numerator": -2117424602831515,
+              "denominator": 40564819207303340847894502572032
+            }
+          ],
+          [
+            411,
+            {
+              "numerator": -11067394114189779,
+              "denominator": 40564819207303340847894502572032
+            }
+          ],
+          [
+            413,
+            {
+              "numerator": 8565516036377519,
+              "denominator": 9007199254740992
+            }
+          ],
+          [
+            415,
+            {
+              "numerator": 58417477279965479,
+              "denominator": 20282409603651670423947251286016
+            }
+          ],
+          [
+            418,
+            {
+              "numerator": -6726318746291809,
+              "denominator": 40564819207303340847894502572032
+            }
+          ],
+          [
+            421,
+            {
+              "numerator": -7359383837262819,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            424,
+            {
+              "numerator": 7492251148185733,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            428,
+            {
+              "numerator": -296441312490939,
+              "denominator": 2251799813685248
+            }
+          ],
+          [
+            430,
+            {
+              "numerator": 761676917070025,
+              "denominator": 20282409603651670423947251286016
+            }
+          ],
+          [
+            431,
+            {
+              "numerator": 34025552288922161,
+              "denominator": 649037107316853453566312041152512
+            }
+          ],
+          [
+            432,
+            {
+              "numerator": 942812618917003,
+              "denominator": 40564819207303340847894502572032
+            }
+          ],
+          [
+            433,
+            {
+              "numerator": -5322144827375195,
+              "denominator": 1267650600228229401496703205376
+            }
+          ],
+          [
+            439,
+            {
+              "numerator": -596958207804599,
+              "denominator": 20282409603651670423947251286016
+            }
+          ],
+          [
+            440,
+            {
+              "numerator": 74570280427277367,
+              "denominator": 1298074214633706907132624082305024
+            }
+          ],
+          [
+            442,
+            {
+              "numerator": 803123465759995,
+              "denominator": 2535301200456458802993406410752
+            }
+          ],
+          [
+            443,
+            {
+              "numerator": -3,
+              "denominator": 36028797018963968
+            }
+          ],
+          [
+            444,
+            {
+              "numerator": -322457290333191,
+              "denominator": 162259276829213363391578010288128
+            }
+          ],
+          [
+            447,
+            {
+              "numerator": -942812618917003,
+              "denominator": 40564819207303340847894502572032
+            }
+          ],
+          [
+            448,
+            {
+              "numerator": 182991750354955,
+              "denominator": 2596148429267413814265248164610048
+            }
+          ],
+          [
+            456,
+            {
+              "numerator": 5324354054337085,
+              "denominator": 36028797018963968
+            }
+          ],
+          [
+            483,
+            {
+              "numerator": -920742507003287995,
+              "denominator": 5070602400912917605986812821504
+            }
+          ],
+          [
+            484,
+            {
+              "numerator": -17479079975729504292890306568417,
+              "denominator": 1361129467683753853853498429727072845824
+            }
+          ],
+          [
+            499,
+            {
+              "numerator": 3891289239619477,
+              "denominator": 302231454903657293676544
+            }
+          ],
+          [
+            2224,
+            {
+              "numerator": -203612606844945,
+              "denominator": 40564819207303340847894502572032
+            }
+          ],
+          [
+            2233,
+            {
+              "numerator": -24576729340262243263,
+              "denominator": 41538374868278621028243970633760768
+            }
+          ],
+          [
+            2238,
+            {
+              "numerator": -147784990290925,
+              "denominator": 20282409603651670423947251286016
+            }
+          ],
+          [
+            2239,
+            {
+              "numerator": 1007397244466457,
+              "denominator": 81129638414606681695789005144064
+            }
+          ],
+          [
+            2244,
+            {
+              "numerator": -3,
+              "denominator": 9007199254740992
+            }
+          ],
+          [
+            2247,
+            {
+              "numerator": -3315915123155817,
+              "denominator": 562949953421312
+            }
+          ],
+          [
+            2249,
+            {
+              "numerator": -588400612401829049,
+              "denominator": 162259276829213363391578010288128
+            }
+          ],
+          [
+            2257,
+            {
+              "numerator": 29966598858293,
+              "denominator": 1267650600228229401496703205376
+            }
+          ],
+          [
+            2258,
+            {
+              "numerator": 6775774479619245785,
+              "denominator": 40564819207303340847894502572032
+            }
+          ],
+          [
+            2262,
+            {
+              "numerator": -242983685243145,
+              "denominator": 140737488355328
+            }
+          ],
+          [
+            2263,
+            {
+              "numerator": -12357395109554475494237362718983,
+              "denominator": 40564819207303340847894502572032
+            }
+          ],
+          [
+            2264,
+            {
+              "numerator": -2343647682802532580368194734571,
+              "denominator": 2535301200456458802993406410752
+            }
+          ],
+          [
+            2268,
+            {
+              "numerator": -4439711997966083,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            2272,
+            {
+              "numerator": -842015703479287,
+              "denominator": 281474976710656
+            }
+          ],
+          [
+            2274,
+            {
+              "numerator": -98362363997713,
+              "denominator": 40564819207303340847894502572032
+            }
+          ],
+          [
+            2283,
+            {
+              "numerator": 1427649042108360325,
+              "denominator": 1298074214633706907132624082305024
+            }
+          ],
+          [
+            2285,
+            {
+              "numerator": -101,
+              "denominator": 18014398509481984
+            }
+          ],
+          [
+            2288,
+            {
+              "numerator": 417529682668693,
+              "denominator": 20282409603651670423947251286016
+            }
+          ],
+          [
+            2289,
+            {
+              "numerator": 1903587233811851,
+              "denominator": 81129638414606681695789005144064
+            }
+          ],
+          [
+            2294,
+            {
+              "numerator": 3,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            2297,
+            {
+              "numerator": -2727905238677201,
+              "denominator": 281474976710656
+            }
+          ],
+          [
+            2438,
+            {
+              "numerator": 73380828992123739,
+              "denominator": 2596148429267413814265248164610048
+            }
+          ],
+          [
+            2444,
+            {
+              "numerator": 1,
+              "denominator": 1152921504606846976
+            }
+          ],
+          [
+            2447,
+            {
+              "numerator": 918398317408831,
+              "denominator": 649037107316853453566312041152512
+            }
+          ],
+          [
+            2449,
+            {
+              "numerator": 377489587031539,
+              "denominator": 5070602400912917605986812821504
+            }
+          ],
+          [
+            2451,
+            {
+              "numerator": 8135590127392441,
+              "denominator": 288230376151711744
+            }
+          ],
+          [
+            2453,
+            {
+              "numerator": 31435645120658617,
+              "denominator": 40564819207303340847894502572032
+            }
+          ],
+          [
+            2456,
+            {
+              "numerator": -54817837605565993,
+              "denominator": 649037107316853453566312041152512
+            }
+          ],
+          [
+            2459,
+            {
+              "numerator": 8810286966273697,
+              "denominator": 9007199254740992
+            }
+          ],
+          [
+            2462,
+            {
+              "numerator": -5803007905732443,
+              "denominator": 18014398509481984
+            }
+          ],
+          [
+            2468,
+            {
+              "numerator": -5374411704232709,
+              "denominator": 1298074214633706907132624082305024
+            }
+          ],
+          [
+            2469,
+            {
+              "numerator": 86135492768699,
+              "denominator": 649037107316853453566312041152512
+            }
+          ],
+          [
+            2470,
+            {
+              "numerator": -361840337139729,
+              "denominator": 20282409603651670423947251286016
+            }
+          ],
+          [
+            2475,
+            {
+              "numerator": 49459919077044599,
+              "denominator": 5070602400912917605986812821504
+            }
+          ],
+          [
+            2477,
+            {
+              "numerator": -2534021606775005269,
+              "denominator": 324518553658426726783156020576256
+            }
+          ],
+          [
+            2483,
+            {
+              "numerator": -101304948150270991,
+              "denominator": 1298074214633706907132624082305024
+            }
+          ],
+          [
+            2486,
+            {
+              "numerator": 1488232713053565,
+              "denominator": 81129638414606681695789005144064
+            }
+          ],
+          [
+            2487,
+            {
+              "numerator": 28702954939903,
+              "denominator": 2535301200456458802993406410752
+            }
+          ],
+          [
+            2488,
+            {
+              "numerator": 85007136094171475,
+              "denominator": 10141204801825835211973625643008
+            }
+          ],
+          [
+            2490,
+            {
+              "numerator": -7061450471059659,
+              "denominator": 9007199254740992
+            }
+          ],
+          [
+            2491,
+            {
+              "numerator": -93,
+              "denominator": 562949953421312
+            }
+          ],
+          [
+            2492,
+            {
+              "numerator": -5612833225421741459,
+              "denominator": 649037107316853453566312041152512
+            }
+          ],
+          [
+            2495,
+            {
+              "numerator": 37693810646294027467,
+              "denominator": 2596148429267413814265248164610048
+            }
+          ],
+          [
+            2498,
+            {
+              "numerator": -2757298725964955,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            2501,
+            {
+              "numerator": 6451279180827705,
+              "denominator": 18014398509481984
+            }
+          ],
+          [
+            2507,
+            {
+              "numerator": 55366999217261,
+              "denominator": 324518553658426726783156020576256
+            }
+          ],
+          [
+            2508,
+            {
+              "numerator": 1280831955088919,
+              "denominator": 81129638414606681695789005144064
+            }
+          ],
+          [
+            2509,
+            {
+              "numerator": -420348192868743,
+              "denominator": 40564819207303340847894502572032
+            }
+          ],
+          [
+            2510,
+            {
+              "numerator": 85622453491064187,
+              "denominator": 10141204801825835211973625643008
+            }
+          ],
+          [
+            2517,
+            {
+              "numerator": -6317611284390889,
+              "denominator": 81129638414606681695789005144064
+            }
+          ],
+          [
+            2519,
+            {
+              "numerator": -9104972542285271,
+              "denominator": 324518553658426726783156020576256
+            }
+          ],
+          [
+            2525,
+            {
+              "numerator": -7035796725190503,
+              "denominator": 324518553658426726783156020576256
+            }
+          ],
+          [
+            2528,
+            {
+              "numerator": 98072367249139,
+              "denominator": 40564819207303340847894502572032
+            }
+          ],
+          [
+            2529,
+            {
+              "numerator": 99782414466225,
+              "denominator": 20282409603651670423947251286016
+            }
+          ],
+          [
+            2530,
+            {
+              "numerator": 584935759908659,
+              "denominator": 20282409603651670423947251286016
+            }
+          ],
+          [
+            2532,
+            {
+              "numerator": 4945595210121311,
+              "denominator": 18014398509481984
+            }
+          ],
+          [
+            2534,
+            {
+              "numerator": 121127482815568873,
+              "denominator": 81129638414606681695789005144064
+            }
+          ],
+          [
+            2537,
+            {
+              "numerator": 3464381085917465,
+              "denominator": 81129638414606681695789005144064
+            }
+          ],
+          [
+            2540,
+            {
+              "numerator": 3643537797682839,
+              "denominator": 9007199254740992
+            }
+          ],
+          [
+            2543,
+            {
+              "numerator": 1568530284887315,
+              "denominator": 9007199254740992
+            }
+          ],
+          [
+            2549,
+            {
+              "numerator": -39091157606499,
+              "denominator": 10141204801825835211973625643008
+            }
+          ],
+          [
+            2550,
+            {
+              "numerator": 412216920028729,
+              "denominator": 20282409603651670423947251286016
+            }
+          ],
+          [
+            2551,
+            {
+              "numerator": -735530543708681,
+              "denominator": 324518553658426726783156020576256
+            }
+          ],
+          [
+            2552,
+            {
+              "numerator": -246762068491997,
+              "denominator": 316912650057057350374175801344
+            }
+          ],
+          [
+            2558,
+            {
+              "numerator": -2969913147799,
+              "denominator": 2535301200456458802993406410752
+            }
+          ],
+          [
+            2559,
+            {
+              "numerator": 1545784345323101,
+              "denominator": 162259276829213363391578010288128
+            }
+          ],
+          [
+            2561,
+            {
+              "numerator": 61517819277981,
+              "denominator": 2535301200456458802993406410752
+            }
+          ],
+          [
+            2562,
+            {
+              "numerator": 1,
+              "denominator": 72057594037927936
+            }
+          ],
+          [
+            2565,
+            {
+              "numerator": 11254413700615,
+              "denominator": 5070602400912917605986812821504
+            }
+          ],
+          [
+            2566,
+            {
+              "numerator": 22163119442589,
+              "denominator": 324518553658426726783156020576256
+            }
+          ],
+          [
+            2574,
+            {
+              "numerator": 168892628306079,
+              "denominator": 4503599627370496
+            }
+          ]
+        ],
+        "rows_binding": "791bde318e24a15ae3589588d1feef1f462d14da184fa85a507790e497629d26",
+        "bounds_binding": "3fd3ef46851f8e261e60b2b7ec6b561aa762c7f21b6a9c85a82085b2b37eb2de",
+        "row_count": 14353,
+        "variables": 4341,
+        "source_hashes": {
+          "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_objective.py": "3b87bdc2506e3928d1d614cddb38b50945475cc35728da8af30845ca4a7a75bb",
+          "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_dual.py": "dd331fb15803d95fb15c83fa939b38758273d38b51da065a3bea2be0f2f33df0"
+        },
+        "lower_bound_proved": true,
+        "numerical_optimality_assumed": false,
+        "requires_stationarity": false,
+        "native_contraction_claimed": false,
+        "global_recovery_proved": false
+      },
+      "original_objective_lower": {
+        "numerator": -5,
+        "denominator": 4
+      },
+      "exact_improvement": {
+        "numerator": 34562406528969244250251473092663298268522226740098633907264267,
+        "denominator": 6427752177035961102167848369364650410088811975131171341205504
+      },
+      "numerical_status_used_as_proof": false
+    },
+    {
+      "index": 15,
+      "sign": -1,
+      "numerical_status": 0,
+      "numerical_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "numerical_optimum": -25.000000000000004,
+      "seconds": 2.406697999977041,
+      "exact_certificate": {
+        "schema": "exact_bounded_linear_objective.v2",
+        "objective": [
+          [
+            15,
+            {
+              "numerator": -1,
+              "denominator": 1
+            }
+          ]
+        ],
+        "objective_binding": "a342cc4d6b0d2256542014fa09955979521990003cd71af761a1a619de2a977b",
+        "exact_lower_bound": {
+          "numerator": -507060240091291836600859059098653,
+          "denominator": 20282409603651670423947251286016
+        },
+        "exact_box_minimum": {
+          "numerator": -532413252095856424074118393080065,
+          "denominator": 20282409603651670423947251286016
+        },
+        "exact_weighted_rhs": {
+          "numerator": -6338253001141146868314833495353,
+          "denominator": 5070602400912917605986812821504
+        },
+        "active_weights": [
+          [
+            185,
+            {
+              "numerator": 1007958012753983,
+              "denominator": 8796093022208
+            }
+          ]
+        ],
+        "weights_binding": "4777d4e74506983241f56bda56b778457d30aade17020ae77c1e07e4dd71eec0",
+        "combined_coefficients": [
+          [
+            15,
+            {
+              "numerator": 90256656525575,
+              "denominator": 5070602400912917605986812821504
+            }
+          ],
+          [
+            19,
+            {
+              "numerator": -5039790063769915,
+              "denominator": 70368744177664
+            }
+          ],
+          [
+            79,
+            {
+              "numerator": -1007958012753983,
+              "denominator": 17592186044416
+            }
+          ]
+        ],
+        "rows_binding": "791bde318e24a15ae3589588d1feef1f462d14da184fa85a507790e497629d26",
+        "bounds_binding": "3fd3ef46851f8e261e60b2b7ec6b561aa762c7f21b6a9c85a82085b2b37eb2de",
+        "row_count": 14353,
+        "variables": 4341,
+        "source_hashes": {
+          "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_objective.py": "3b87bdc2506e3928d1d614cddb38b50945475cc35728da8af30845ca4a7a75bb",
+          "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_dual.py": "dd331fb15803d95fb15c83fa939b38758273d38b51da065a3bea2be0f2f33df0"
+        },
+        "lower_bound_proved": true,
+        "numerical_optimality_assumed": false,
+        "requires_stationarity": false,
+        "native_contraction_claimed": false,
+        "global_recovery_proved": false
+      },
+      "original_objective_lower": {
+        "numerator": -25,
+        "denominator": 1
+      },
+      "exact_improvement": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "numerical_status_used_as_proof": false
+    }
+  ],
+  "native_scope": {
+    "cell_id": 3,
+    "original_full_native_cell": [
+      [
+        {
+          "numerator": -9,
+          "denominator": 4
+        },
+        {
+          "numerator": -449,
+          "denominator": 200
+        }
+      ],
+      [
+        {
+          "numerator": -23,
+          "denominator": 100
+        },
+        {
+          "numerator": -9,
+          "denominator": 40
+        }
+      ],
+      [
+        {
+          "numerator": 39,
+          "denominator": 40
+        },
+        {
+          "numerator": 49,
+          "denominator": 50
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": 0,
+          "denominator": 1
+        },
+        {
+          "numerator": 18,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -9,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -9,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": -9,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": 5854679515581645,
+          "denominator": 4503599627370496
+        },
+        {
+          "numerator": 8106479329266893,
+          "denominator": 4503599627370496
+        }
+      ],
+      [
+        {
+          "numerator": 5854679515581645,
+          "denominator": 4503599627370496
+        },
+        {
+          "numerator": 8106479329266893,
+          "denominator": 4503599627370496
+        }
+      ],
+      [
+        {
+          "numerator": 5854679515581645,
+          "denominator": 4503599627370496
+        },
+        {
+          "numerator": 8106479329266893,
+          "denominator": 4503599627370496
+        }
+      ],
+      [
+        {
+          "numerator": 50,
+          "denominator": 1
+        },
+        {
+          "numerator": 200,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": 2,
+          "denominator": 1
+        },
+        {
+          "numerator": 15,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -25,
+          "denominator": 1
+        },
+        {
+          "numerator": 25,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -25,
+          "denominator": 1
+        },
+        {
+          "numerator": 25,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -5,
+          "denominator": 1
+        },
+        {
+          "numerator": 5,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -5,
+          "denominator": 1
+        },
+        {
+          "numerator": 5,
+          "denominator": 1
+        }
+      ]
+    ],
+    "global_beam_complement_proved_incompatible": true,
+    "original_exact_native_cell": [
+      [
+        {
+          "numerator": -9,
+          "denominator": 4
+        },
+        {
+          "numerator": -449,
+          "denominator": 200
+        }
+      ],
+      [
+        {
+          "numerator": -23,
+          "denominator": 100
+        },
+        {
+          "numerator": -9,
+          "denominator": 40
+        }
+      ],
+      [
+        {
+          "numerator": 39,
+          "denominator": 40
+        },
+        {
+          "numerator": 49,
+          "denominator": 50
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": 0,
+          "denominator": 1
+        },
+        {
+          "numerator": 18,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -9,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -9,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": -9,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": 5854679515581645,
+          "denominator": 4503599627370496
+        },
+        {
+          "numerator": 8106479329266893,
+          "denominator": 4503599627370496
+        }
+      ],
+      [
+        {
+          "numerator": 5854679515581645,
+          "denominator": 4503599627370496
+        },
+        {
+          "numerator": 8106479329266893,
+          "denominator": 4503599627370496
+        }
+      ],
+      [
+        {
+          "numerator": 5854679515581645,
+          "denominator": 4503599627370496
+        },
+        {
+          "numerator": 8106479329266893,
+          "denominator": 4503599627370496
+        }
+      ],
+      [
+        {
+          "numerator": 50,
+          "denominator": 1
+        },
+        {
+          "numerator": 200,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": 2,
+          "denominator": 1
+        },
+        {
+          "numerator": 15,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -25,
+          "denominator": 1
+        },
+        {
+          "numerator": 25,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -5,
+          "denominator": 4
+        },
+        {
+          "numerator": 25,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -5,
+          "denominator": 1
+        },
+        {
+          "numerator": 5,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -5,
+          "denominator": 1
+        },
+        {
+          "numerator": 5,
+          "denominator": 1
+        }
+      ]
+    ],
+    "original_outward_request": [
+      [
+        {
+          "numerator": -9,
+          "denominator": 4
+        },
+        {
+          "numerator": -5055290581723381,
+          "denominator": 2251799813685248
+        }
+      ],
+      [
+        {
+          "numerator": -8286623314361713,
+          "denominator": 36028797018963968
+        },
+        {
+          "numerator": -2026619832316723,
+          "denominator": 9007199254740992
+        }
+      ],
+      [
+        {
+          "numerator": 8782019273372467,
+          "denominator": 9007199254740992
+        },
+        {
+          "numerator": 8827055269646173,
+          "denominator": 9007199254740992
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": 0,
+          "denominator": 1
+        },
+        {
+          "numerator": 18,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -9,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -9,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": -9,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": 5854679515581645,
+          "denominator": 4503599627370496
+        },
+        {
+          "numerator": 8106479329266893,
+          "denominator": 4503599627370496
+        }
+      ],
+      [
+        {
+          "numerator": 5854679515581645,
+          "denominator": 4503599627370496
+        },
+        {
+          "numerator": 8106479329266893,
+          "denominator": 4503599627370496
+        }
+      ],
+      [
+        {
+          "numerator": 5854679515581645,
+          "denominator": 4503599627370496
+        },
+        {
+          "numerator": 8106479329266893,
+          "denominator": 4503599627370496
+        }
+      ],
+      [
+        {
+          "numerator": 50,
+          "denominator": 1
+        },
+        {
+          "numerator": 200,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": 2,
+          "denominator": 1
+        },
+        {
+          "numerator": 15,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -25,
+          "denominator": 1
+        },
+        {
+          "numerator": 25,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -5,
+          "denominator": 4
+        },
+        {
+          "numerator": 25,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -5,
+          "denominator": 1
+        },
+        {
+          "numerator": 5,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -5,
+          "denominator": 1
+        },
+        {
+          "numerator": 5,
+          "denominator": 1
+        }
+      ]
+    ],
+    "contracted_native_box": [
+      [
+        {
+          "numerator": -9,
+          "denominator": 4
+        },
+        {
+          "numerator": -5055290581723381,
+          "denominator": 2251799813685248
+        }
+      ],
+      [
+        {
+          "numerator": -8286623314361713,
+          "denominator": 36028797018963968
+        },
+        {
+          "numerator": -2026619832316723,
+          "denominator": 9007199254740992
+        }
+      ],
+      [
+        {
+          "numerator": 8782019273372467,
+          "denominator": 9007199254740992
+        },
+        {
+          "numerator": 8827055269646173,
+          "denominator": 9007199254740992
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": 0,
+          "denominator": 1
+        },
+        {
+          "numerator": 18,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -9,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -9,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": -9,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": 5854679515581645,
+          "denominator": 4503599627370496
+        },
+        {
+          "numerator": 8106479329266893,
+          "denominator": 4503599627370496
+        }
+      ],
+      [
+        {
+          "numerator": 5854679515581645,
+          "denominator": 4503599627370496
+        },
+        {
+          "numerator": 8106479329266893,
+          "denominator": 4503599627370496
+        }
+      ],
+      [
+        {
+          "numerator": 5854679515581645,
+          "denominator": 4503599627370496
+        },
+        {
+          "numerator": 8106479329266893,
+          "denominator": 4503599627370496
+        }
+      ],
+      [
+        {
+          "numerator": 50,
+          "denominator": 1
+        },
+        {
+          "numerator": 200,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": 2,
+          "denominator": 1
+        },
+        {
+          "numerator": 15,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -25,
+          "denominator": 1
+        },
+        {
+          "numerator": 25,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -5,
+          "denominator": 4
+        },
+        {
+          "numerator": 25,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -5,
+          "denominator": 1
+        },
+        {
+          "numerator": 5,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -5,
+          "denominator": 1
+        },
+        {
+          "numerator": 5,
+          "denominator": 1
+        }
+      ]
+    ],
+    "helper_bounds_binding": "3fd3ef46851f8e261e60b2b7ec6b561aa762c7f21b6a9c85a82085b2b37eb2de"
+  },
+  "node_bounds_binding": "3fd3ef46851f8e261e60b2b7ec6b561aa762c7f21b6a9c85a82085b2b37eb2de",
+  "candidate_or_truth_used": false,
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "no_unselected_cells_removed": true,
+  "global_recovery_proved": false
+}

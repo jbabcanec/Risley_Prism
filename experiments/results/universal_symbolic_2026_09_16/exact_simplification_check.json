@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "seconds": 0.0058111000107601285,
+  "polynomial_identities": [
+    {
+      "name": "forward_case_auxiliary_identity",
+      "exact_zero": true
+    },
+    {
+      "name": "forward_squared_comparison_modulo_exit_root",
+      "exact_zero": true
+    },
+    {
+      "name": "flat_entry_radicand_from_positive_vertical_square",
+      "exact_zero": true
+    },
+    {
+      "name": "first_exit_radicand_modulo_flat_root",
+      "exact_zero": true
+    },
+    {
+      "name": "first_flat_radicand_rearrangement",
+      "exact_zero": true
+    },
+    {
+      "name": "norm_identity_for_two_complex_factors",
+      "exact_zero": true
+    }
+  ],
+  "rational_checks": {
+    "original_glass_prior_contained": true,
+    "first_B_upper_square": [
+      30761,
+      8000
+    ],
+    "first_exit_radicand_over_Q_square_lower": [
+      413,
+      24000
+    ],
+    "intersection_denominator_over_sqrt_H_lower": [
+      7,
+      15
+    ]
+  },
+  "source_hashes": {
+    "paper/EXACT_SIMPLIFICATION_LEMMAS.md": "e2c3acd248ee03cd10e5638db039a4eb295c0ebe43728bb47fcd32defcaca8a9",
+    "experiments/exact_simplification_check.py": "c28f29be99edc388bc8a0ebaf015c88168abedec8bfbe618fe4a5bf95e174a08",
+    "experiments/exact_optical_identity_check.py": "58314d9f65a67fca3b04d731bed0e602c5979bd041f72326fdb4d7d4dafcb0e1",
+    "risley_lattice/algebraic_graph.py": "900bbeff4c091fe035cb865296faa3db96ce4acbf8bd402cd18477255113550e"
+  },
+  "scope": "Exact identities and rational constants for the accompanying inequality proof; no proof-assistant verification or point trace",
+  "optical_forward_evaluations": 0,
+  "inverse_optimizer_calls": 0,
+  "archive_records_read": 0,
+  "polynomial_point_evaluations": 0
+}

@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "certificate_sha256": "fbc11a134509682088d2098dea730895ad84fe768a62714de8751ab0e0938248",
+  "source_sha256": "2711129f0fd9b91f1a732d2427580b4cb720afe442781e6bc7d6f53e184fb03f",
+  "controls_source_sha256": "cab8e15b0c3017729e7c4673490a554881069f635aad69c05fa93c436f41c637",
+  "full_serialized_replay": true,
+  "retained_labels": 79734,
+  "qualified_Y_beam_at_least_27_over_4": 78474,
+  "unconstrained_Y_labels": 1260,
+  "exact_symbolic_identities": 2,
+  "fresh_192bit_tangent_thresholds": 201,
+  "fresh_192bit_rotor_sign_checks": 1062,
+  "distinct_exact_beam_witness_threshold_checks": 9,
+  "minimum_exact_threshold_gap": "28472212730282641418895407781803992421/276479423123262501563991868538311671808",
+  "tampering_rejected": [
+    "missing_label",
+    "changed_key",
+    "changed_phase",
+    "unqualified_Y_sample",
+    "out_of_range_sample",
+    "noninteger_samples",
+    "wrong_whole_cell_face_sign",
+    "changed_scope",
+    "changed_record_eta",
+    "tightened_beam_without_proof"
+  ],
+  "candidate_read": false,
+  "truth_read": false,
+  "global_recovery_proved": false,
+  "seconds": 72.00426769995829
+}

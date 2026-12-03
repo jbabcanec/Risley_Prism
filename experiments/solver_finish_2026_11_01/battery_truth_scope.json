@@ -1,0 +1,446 @@
+{
+  "scope": "seed-2026 independent-axis canonical battery; truth only for scoring; unmasked all 200 samples at 20 Hz; checks TIR, forward-ray and nongrazing branches, not between-sample behavior or coupled vector model",
+  "total": 30,
+  "certified_case_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "proved_invalid_case_ids": [
+    10,
+    30
+  ],
+  "inconclusive_case_ids": [],
+  "source_sha256": {
+    "risley_lattice/model.py": "4422748bd8b979c75503191f1fe44ec336b457a24bd48ecb50bcc6af78b34d8e",
+    "risley_lattice/fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+    "risley_lattice/ivx.py": "1660e66726502a2cca811da006f06ba767d95ed228a7d48cfc538a2a1acd8f8b",
+    "reverse_problem_v2/core.py": "7e25bc358413cabc991b970624fc9125f63b8266b0b922e104d69930dfa2c4a6"
+  },
+  "rows": [
+    {
+      "index_zero_based": 0,
+      "case_one_based": 1,
+      "truth_sampled_branch": {
+        "status": "certified",
+        "margins": {
+          "tir": 0.5888938399901635,
+          "fwd": 0.8633503798682917,
+          "graze": 0.9644326408189583
+        }
+      }
+    },
+    {
+      "index_zero_based": 1,
+      "case_one_based": 2,
+      "truth_sampled_branch": {
+        "status": "certified",
+        "margins": {
+          "tir": 0.5030539993228749,
+          "fwd": 0.8861813817882184,
+          "graze": 0.9348646625774297
+        }
+      }
+    },
+    {
+      "index_zero_based": 2,
+      "case_one_based": 3,
+      "truth_sampled_branch": {
+        "status": "certified",
+        "margins": {
+          "tir": 0.853869377260861,
+          "fwd": 0.9579857297199115,
+          "graze": 0.9844747600283014
+        }
+      }
+    },
+    {
+      "index_zero_based": 3,
+      "case_one_based": 4,
+      "truth_sampled_branch": {
+        "status": "certified",
+        "margins": {
+          "tir": 0.3892272926133413,
+          "fwd": 0.7568234028649039,
+          "graze": 0.9491332590082329
+        }
+      }
+    },
+    {
+      "index_zero_based": 4,
+      "case_one_based": 5,
+      "truth_sampled_branch": {
+        "status": "certified",
+        "margins": {
+          "tir": 0.6782181273240253,
+          "fwd": 0.9351365637355901,
+          "graze": 0.9549219611625449
+        }
+      }
+    },
+    {
+      "index_zero_based": 5,
+      "case_one_based": 6,
+      "truth_sampled_branch": {
+        "status": "certified",
+        "margins": {
+          "tir": 0.5380157858378439,
+          "fwd": 0.7975671192062763,
+          "graze": 0.9517552068100147
+        }
+      }
+    },
+    {
+      "index_zero_based": 6,
+      "case_one_based": 7,
+      "truth_sampled_branch": {
+        "status": "certified",
+        "margins": {
+          "tir": 0.6953747408366368,
+          "fwd": 0.9164145598654364,
+          "graze": 0.9690349477828145
+        }
+      }
+    },
+    {
+      "index_zero_based": 7,
+      "case_one_based": 8,
+      "truth_sampled_branch": {
+        "status": "certified",
+        "margins": {
+          "tir": 0.6889968424070863,
+          "fwd": 0.9113517932299553,
+          "graze": 0.9769784561301302
+        }
+      }
+    },
+    {
+      "index_zero_based": 8,
+      "case_one_based": 9,
+      "truth_sampled_branch": {
+        "status": "certified",
+        "margins": {
+          "tir": 0.440694502506134,
+          "fwd": 0.8277052015025642,
+          "graze": 0.9414287598498349
+        }
+      }
+    },
+    {
+      "index_zero_based": 9,
+      "case_one_based": 10,
+      "truth_sampled_branch": {
+        "status": "proved_invalid",
+        "condition": "tir",
+        "lower_bound": -0.08907812619641108,
+        "certified_upper": -0.08907812618420798,
+        "sample_index": 72,
+        "message": "margin 'tir' violated (certified bound -8.908e-02)"
+      }
+    },
+    {
+      "index_zero_based": 10,
+      "case_one_based": 11,
+      "truth_sampled_branch": {
+        "status": "certified",
+        "margins": {
+          "tir": 0.7033483271441366,
+          "fwd": 0.9618371733485832,
+          "graze": 0.9742908277192452
+        }
+      }
+    },
+    {
+      "index_zero_based": 11,
+      "case_one_based": 12,
+      "truth_sampled_branch": {
+        "status": "certified",
+        "margins": {
+          "tir": 0.5738760528263426,
+          "fwd": 0.8643746755756802,
+          "graze": 0.9625037156912466
+        }
+      }
+    },
+    {
+      "index_zero_based": 12,
+      "case_one_based": 13,
+      "truth_sampled_branch": {
+        "status": "certified",
+        "margins": {
+          "tir": 0.4966639966731744,
+          "fwd": 0.830718479519232,
+          "graze": 0.9349827958422672
+        }
+      }
+    },
+    {
+      "index_zero_based": 13,
+      "case_one_based": 14,
+      "truth_sampled_branch": {
+        "status": "certified",
+        "margins": {
+          "tir": 0.718210289301282,
+          "fwd": 0.8992303417620338,
+          "graze": 0.972830677820689
+        }
+      }
+    },
+    {
+      "index_zero_based": 14,
+      "case_one_based": 15,
+      "truth_sampled_branch": {
+        "status": "certified",
+        "margins": {
+          "tir": 0.12002806474523008,
+          "fwd": 0.584803902386836,
+          "graze": 0.9090510477902456
+        }
+      }
+    },
+    {
+      "index_zero_based": 15,
+      "case_one_based": 16,
+      "truth_sampled_branch": {
+        "status": "certified",
+        "margins": {
+          "tir": 0.6765914443081756,
+          "fwd": 0.8822644206093074,
+          "graze": 0.963523987014282
+        }
+      }
+    },
+    {
+      "index_zero_based": 16,
+      "case_one_based": 17,
+      "truth_sampled_branch": {
+        "status": "certified",
+        "margins": {
+          "tir": 0.38526062863397514,
+          "fwd": 0.7578996521533516,
+          "graze": 0.9268400998530362
+        }
+      }
+    },
+    {
+      "index_zero_based": 17,
+      "case_one_based": 18,
+      "truth_sampled_branch": {
+        "status": "certified",
+        "margins": {
+          "tir": 0.3469564167579746,
+          "fwd": 0.7320839678350847,
+          "graze": 0.9151865158471411
+        }
+      }
+    },
+    {
+      "index_zero_based": 18,
+      "case_one_based": 19,
+      "truth_sampled_branch": {
+        "status": "certified",
+        "margins": {
+          "tir": 0.27628966227893714,
+          "fwd": 0.6763842871149107,
+          "graze": 0.9140471868244849
+        }
+      }
+    },
+    {
+      "index_zero_based": 19,
+      "case_one_based": 20,
+      "truth_sampled_branch": {
+        "status": "certified",
+        "margins": {
+          "tir": 0.781801668089654,
+          "fwd": 0.9549997848943196,
+          "graze": 0.9756166567837583
+        }
+      }
+    },
+    {
+      "index_zero_based": 20,
+      "case_one_based": 21,
+      "truth_sampled_branch": {
+        "status": "certified",
+        "margins": {
+          "tir": 0.34874578975773735,
+          "fwd": 0.7214319338806325,
+          "graze": 0.9177922605536277
+        }
+      }
+    },
+    {
+      "index_zero_based": 21,
+      "case_one_based": 22,
+      "truth_sampled_branch": {
+        "status": "certified",
+        "margins": {
+          "tir": 0.7650851230535911,
+          "fwd": 0.9704054043146276,
+          "graze": 0.9777968141066243
+        }
+      }
+    },
+    {
+      "index_zero_based": 22,
+      "case_one_based": 23,
+      "truth_sampled_branch": {
+        "status": "certified",
+        "margins": {
+          "tir": 0.6094083407373762,
+          "fwd": 0.86425413458971,
+          "graze": 0.9601379422506756
+        }
+      }
+    },
+    {
+      "index_zero_based": 23,
+      "case_one_based": 24,
+      "truth_sampled_branch": {
+        "status": "certified",
+        "margins": {
+          "tir": 0.4848107479344214,
+          "fwd": 0.8381071620619756,
+          "graze": 0.929324497876753
+        }
+      }
+    },
+    {
+      "index_zero_based": 24,
+      "case_one_based": 25,
+      "truth_sampled_branch": {
+        "status": "certified",
+        "margins": {
+          "tir": 0.5112463896396134,
+          "fwd": 0.8091962408958494,
+          "graze": 0.9422494851344211
+        }
+      }
+    },
+    {
+      "index_zero_based": 25,
+      "case_one_based": 26,
+      "truth_sampled_branch": {
+        "status": "certified",
+        "margins": {
+          "tir": 0.48201954061522007,
+          "fwd": 0.8218754472294696,
+          "graze": 0.9434778798919814
+        }
+      }
+    },
+    {
+      "index_zero_based": 26,
+      "case_one_based": 27,
+      "truth_sampled_branch": {
+        "status": "certified",
+        "margins": {
+          "tir": 0.3112879172641064,
+          "fwd": 0.7362014580485547,
+          "graze": 0.9341010059157887
+        }
+      }
+    },
+    {
+      "index_zero_based": 27,
+      "case_one_based": 28,
+      "truth_sampled_branch": {
+        "status": "certified",
+        "margins": {
+          "tir": 0.5222870573931421,
+          "fwd": 0.8318730357443633,
+          "graze": 0.955107370221916
+        }
+      }
+    },
+    {
+      "index_zero_based": 28,
+      "case_one_based": 29,
+      "truth_sampled_branch": {
+        "status": "certified",
+        "margins": {
+          "tir": 0.42625709031223796,
+          "fwd": 0.7778923831662726,
+          "graze": 0.9387972479954879
+        }
+      }
+    },
+    {
+      "index_zero_based": 29,
+      "case_one_based": 30,
+      "truth_sampled_branch": {
+        "status": "proved_invalid",
+        "condition": "tir",
+        "lower_bound": -0.05470351403606917,
+        "certified_upper": -0.054703514028776865,
+        "sample_index": 25,
+        "message": "margin 'tir' violated (certified bound -5.470e-02)"
+      },
+      "original_deglitch_mask": {
+        "retained": 196,
+        "excluded_indices": [
+          24,
+          25,
+          26,
+          27
+        ],
+        "scope": {
+          "status": "certified",
+          "margins": {
+            "tir": 0.11837980772390533,
+            "fwd": 0.5296811434764085,
+            "graze": 0.8607209423167452
+          }
+        }
+      },
+      "original_pencil_final_mask": {
+        "retained": 196,
+        "excluded_indices": [
+          24,
+          25,
+          26,
+          159
+        ],
+        "scope": {
+          "status": "certified",
+          "margins": {
+            "tir": 0.11837980772390533,
+            "fwd": 0.5648972104941562,
+            "graze": 0.8607209423167452
+          }
+        }
+      },
+      "extracted_speeds": [
+        2.984886742407901,
+        -1.0333145931761676,
+        0.6056640163569545
+      ]
+    }
+  ]
+}

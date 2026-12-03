@@ -1,0 +1,1388 @@
+{
+  "schema_version": 1,
+  "source_sha256": {
+    "experiments/regular_decision_theory_controls.py": "7188ee695dd1f493cad872141d07a901ad5ba69c7620b7cd3bdd56895d412313",
+    "paper/REGULAR_DECISION_THEORY_2026_09_17.md": "9e36a8d0df57f6b3dd9df6458cb7d892110c0f8987abebc86708542a00f33d37",
+    "paper/UNIVERSAL_FULL18_THEORY.md": "c869341e0948e5c30fdf99063c9a5b20a7bc0ec3087a78bc8a2c72435be7d8d7",
+    "paper/OUTSIDE_CENTER_GEOMETRY_2026_09_17.md": "12b85bf38b5b80902ed293d27ed92a18c435f74dac36ae8a1b2ae7497a821f4c",
+    "paper/OUTSIDE_OBSERVABILITY_2026_09_17.md": "ee3f63528ea69da4c0b768e37652568966ce18cb89638b4987b2831d33b16e52",
+    "paper/ATTACK_OPTICAL_SEPARATORS_2026_09_17.md": "ee65f237f867e38d7b4baffb73233ae5e189e4fddd57f98fe2320d31359fd467",
+    "paper/ATTACK_OBSERVATION_CONTRACTION_2026_09_17.md": "f9e42e0a4f1811a2795013e1bd4ad6049daac0b53a9422fbde44851442d5932f",
+    "paper/ATTACK_GENERIC_SAMPLING_2026_09_17.md": "cd965ff2464e66f73d22d67e208366419bcb277859f02df936739a5663335fc0",
+    "risley_lattice/model.py": "4422748bd8b979c75503191f1fe44ec336b457a24bd48ecb50bcc6af78b34d8e",
+    "risley_lattice/exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+    "experiments/results/regular_decision_2026_09_17/initial_syntax_failure_source.py": "14c9fae2ce3ae0afa2faabf94817a379a926c4c632d612a56352844a81fb1b7e",
+    "experiments/results/regular_decision_2026_09_17/initial_syntax_failure.json": "16e9c32bd6c124d2ea461bf57ed64dbe2881d793024cb51bceb92e4812f56772"
+  },
+  "activity": "Exact rational scalar controls; no optical model evaluation",
+  "optical_forward_evaluations": 0,
+  "optical_inverse_decisions": 0,
+  "archive_reads": 0,
+  "new_optical_ambiguity_witness_computed": false,
+  "complete_optical_decision_executed": false,
+  "proof_status": "Analytic induction and credited prior theorems; no full formalization",
+  "checks_passed": 115,
+  "checks": [
+    {
+      "name": "strict_center_interval_empty_at_equality",
+      "passed": true
+    },
+    {
+      "name": "nonstrict_midpoint_attains_tolerance",
+      "passed": true
+    },
+    {
+      "name": "endpoint_witnesses_native_minimax_radius",
+      "passed": true
+    },
+    {
+      "name": "rejected_scratch_next_center_is_on_strict_boundary",
+      "passed": true
+    },
+    {
+      "name": "loop1_center_fits_all_prior_witnesses",
+      "passed": true
+    },
+    {
+      "name": "loop1_counterexample_is_compatible_and_strictly_violates",
+      "passed": true
+    },
+    {
+      "name": "loop1_surviving_open_interval_and_next_center",
+      "passed": true
+    },
+    {
+      "name": "loop2_center_fits_all_prior_witnesses",
+      "passed": true
+    },
+    {
+      "name": "loop2_counterexample_is_compatible_and_strictly_violates",
+      "passed": true
+    },
+    {
+      "name": "loop2_surviving_open_interval_and_next_center",
+      "passed": true
+    },
+    {
+      "name": "loop3_center_fits_all_prior_witnesses",
+      "passed": true
+    },
+    {
+      "name": "loop3_counterexample_is_compatible_and_strictly_violates",
+      "passed": true
+    },
+    {
+      "name": "loop3_surviving_open_interval_and_next_center",
+      "passed": true
+    },
+    {
+      "name": "loop4_center_fits_all_prior_witnesses",
+      "passed": true
+    },
+    {
+      "name": "loop4_counterexample_is_compatible_and_strictly_violates",
+      "passed": true
+    },
+    {
+      "name": "loop4_surviving_open_interval_and_next_center",
+      "passed": true
+    },
+    {
+      "name": "loop5_center_fits_all_prior_witnesses",
+      "passed": true
+    },
+    {
+      "name": "loop5_counterexample_is_compatible_and_strictly_violates",
+      "passed": true
+    },
+    {
+      "name": "loop5_surviving_open_interval_and_next_center",
+      "passed": true
+    },
+    {
+      "name": "loop6_center_fits_all_prior_witnesses",
+      "passed": true
+    },
+    {
+      "name": "loop6_counterexample_is_compatible_and_strictly_violates",
+      "passed": true
+    },
+    {
+      "name": "loop6_surviving_open_interval_and_next_center",
+      "passed": true
+    },
+    {
+      "name": "loop7_center_fits_all_prior_witnesses",
+      "passed": true
+    },
+    {
+      "name": "loop7_counterexample_is_compatible_and_strictly_violates",
+      "passed": true
+    },
+    {
+      "name": "loop7_surviving_open_interval_and_next_center",
+      "passed": true
+    },
+    {
+      "name": "loop8_center_fits_all_prior_witnesses",
+      "passed": true
+    },
+    {
+      "name": "loop8_counterexample_is_compatible_and_strictly_violates",
+      "passed": true
+    },
+    {
+      "name": "loop8_surviving_open_interval_and_next_center",
+      "passed": true
+    },
+    {
+      "name": "loop9_center_fits_all_prior_witnesses",
+      "passed": true
+    },
+    {
+      "name": "loop9_counterexample_is_compatible_and_strictly_violates",
+      "passed": true
+    },
+    {
+      "name": "loop9_surviving_open_interval_and_next_center",
+      "passed": true
+    },
+    {
+      "name": "loop10_center_fits_all_prior_witnesses",
+      "passed": true
+    },
+    {
+      "name": "loop10_counterexample_is_compatible_and_strictly_violates",
+      "passed": true
+    },
+    {
+      "name": "loop10_surviving_open_interval_and_next_center",
+      "passed": true
+    },
+    {
+      "name": "loop11_center_fits_all_prior_witnesses",
+      "passed": true
+    },
+    {
+      "name": "loop11_counterexample_is_compatible_and_strictly_violates",
+      "passed": true
+    },
+    {
+      "name": "loop11_surviving_open_interval_and_next_center",
+      "passed": true
+    },
+    {
+      "name": "loop12_center_fits_all_prior_witnesses",
+      "passed": true
+    },
+    {
+      "name": "loop12_counterexample_is_compatible_and_strictly_violates",
+      "passed": true
+    },
+    {
+      "name": "loop12_surviving_open_interval_and_next_center",
+      "passed": true
+    },
+    {
+      "name": "loop13_center_fits_all_prior_witnesses",
+      "passed": true
+    },
+    {
+      "name": "loop13_counterexample_is_compatible_and_strictly_violates",
+      "passed": true
+    },
+    {
+      "name": "loop13_surviving_open_interval_and_next_center",
+      "passed": true
+    },
+    {
+      "name": "loop14_center_fits_all_prior_witnesses",
+      "passed": true
+    },
+    {
+      "name": "loop14_counterexample_is_compatible_and_strictly_violates",
+      "passed": true
+    },
+    {
+      "name": "loop14_surviving_open_interval_and_next_center",
+      "passed": true
+    },
+    {
+      "name": "loop15_center_fits_all_prior_witnesses",
+      "passed": true
+    },
+    {
+      "name": "loop15_counterexample_is_compatible_and_strictly_violates",
+      "passed": true
+    },
+    {
+      "name": "loop15_surviving_open_interval_and_next_center",
+      "passed": true
+    },
+    {
+      "name": "loop16_center_fits_all_prior_witnesses",
+      "passed": true
+    },
+    {
+      "name": "loop16_counterexample_is_compatible_and_strictly_violates",
+      "passed": true
+    },
+    {
+      "name": "loop16_surviving_open_interval_and_next_center",
+      "passed": true
+    },
+    {
+      "name": "loop17_center_fits_all_prior_witnesses",
+      "passed": true
+    },
+    {
+      "name": "loop17_counterexample_is_compatible_and_strictly_violates",
+      "passed": true
+    },
+    {
+      "name": "loop17_surviving_open_interval_and_next_center",
+      "passed": true
+    },
+    {
+      "name": "loop18_center_fits_all_prior_witnesses",
+      "passed": true
+    },
+    {
+      "name": "loop18_counterexample_is_compatible_and_strictly_violates",
+      "passed": true
+    },
+    {
+      "name": "loop18_surviving_open_interval_and_next_center",
+      "passed": true
+    },
+    {
+      "name": "loop19_center_fits_all_prior_witnesses",
+      "passed": true
+    },
+    {
+      "name": "loop19_counterexample_is_compatible_and_strictly_violates",
+      "passed": true
+    },
+    {
+      "name": "loop19_surviving_open_interval_and_next_center",
+      "passed": true
+    },
+    {
+      "name": "loop20_center_fits_all_prior_witnesses",
+      "passed": true
+    },
+    {
+      "name": "loop20_counterexample_is_compatible_and_strictly_violates",
+      "passed": true
+    },
+    {
+      "name": "loop20_surviving_open_interval_and_next_center",
+      "passed": true
+    },
+    {
+      "name": "loop21_center_fits_all_prior_witnesses",
+      "passed": true
+    },
+    {
+      "name": "loop21_counterexample_is_compatible_and_strictly_violates",
+      "passed": true
+    },
+    {
+      "name": "loop21_surviving_open_interval_and_next_center",
+      "passed": true
+    },
+    {
+      "name": "loop22_center_fits_all_prior_witnesses",
+      "passed": true
+    },
+    {
+      "name": "loop22_counterexample_is_compatible_and_strictly_violates",
+      "passed": true
+    },
+    {
+      "name": "loop22_surviving_open_interval_and_next_center",
+      "passed": true
+    },
+    {
+      "name": "loop23_center_fits_all_prior_witnesses",
+      "passed": true
+    },
+    {
+      "name": "loop23_counterexample_is_compatible_and_strictly_violates",
+      "passed": true
+    },
+    {
+      "name": "loop23_surviving_open_interval_and_next_center",
+      "passed": true
+    },
+    {
+      "name": "loop24_center_fits_all_prior_witnesses",
+      "passed": true
+    },
+    {
+      "name": "loop24_counterexample_is_compatible_and_strictly_violates",
+      "passed": true
+    },
+    {
+      "name": "loop24_surviving_open_interval_and_next_center",
+      "passed": true
+    },
+    {
+      "name": "loop25_center_fits_all_prior_witnesses",
+      "passed": true
+    },
+    {
+      "name": "loop25_counterexample_is_compatible_and_strictly_violates",
+      "passed": true
+    },
+    {
+      "name": "loop25_surviving_open_interval_and_next_center",
+      "passed": true
+    },
+    {
+      "name": "loop26_center_fits_all_prior_witnesses",
+      "passed": true
+    },
+    {
+      "name": "loop26_counterexample_is_compatible_and_strictly_violates",
+      "passed": true
+    },
+    {
+      "name": "loop26_surviving_open_interval_and_next_center",
+      "passed": true
+    },
+    {
+      "name": "loop27_center_fits_all_prior_witnesses",
+      "passed": true
+    },
+    {
+      "name": "loop27_counterexample_is_compatible_and_strictly_violates",
+      "passed": true
+    },
+    {
+      "name": "loop27_surviving_open_interval_and_next_center",
+      "passed": true
+    },
+    {
+      "name": "loop28_center_fits_all_prior_witnesses",
+      "passed": true
+    },
+    {
+      "name": "loop28_counterexample_is_compatible_and_strictly_violates",
+      "passed": true
+    },
+    {
+      "name": "loop28_surviving_open_interval_and_next_center",
+      "passed": true
+    },
+    {
+      "name": "loop29_center_fits_all_prior_witnesses",
+      "passed": true
+    },
+    {
+      "name": "loop29_counterexample_is_compatible_and_strictly_violates",
+      "passed": true
+    },
+    {
+      "name": "loop29_surviving_open_interval_and_next_center",
+      "passed": true
+    },
+    {
+      "name": "loop30_center_fits_all_prior_witnesses",
+      "passed": true
+    },
+    {
+      "name": "loop30_counterexample_is_compatible_and_strictly_violates",
+      "passed": true
+    },
+    {
+      "name": "loop30_surviving_open_interval_and_next_center",
+      "passed": true
+    },
+    {
+      "name": "loop31_center_fits_all_prior_witnesses",
+      "passed": true
+    },
+    {
+      "name": "loop31_counterexample_is_compatible_and_strictly_violates",
+      "passed": true
+    },
+    {
+      "name": "loop31_surviving_open_interval_and_next_center",
+      "passed": true
+    },
+    {
+      "name": "loop32_center_fits_all_prior_witnesses",
+      "passed": true
+    },
+    {
+      "name": "loop32_counterexample_is_compatible_and_strictly_violates",
+      "passed": true
+    },
+    {
+      "name": "loop32_surviving_open_interval_and_next_center",
+      "passed": true
+    },
+    {
+      "name": "arbitrary_center_can_succeed_on_disconnected_fiber",
+      "passed": true
+    },
+    {
+      "name": "every_compatible_center_can_fail_on_same_fiber",
+      "passed": true
+    },
+    {
+      "name": "one_tenth_degree_normal_cap",
+      "passed": true
+    },
+    {
+      "name": "envelope_stage1_scalar_direction_bounds",
+      "passed": true
+    },
+    {
+      "name": "envelope_stage2_scalar_direction_bounds",
+      "passed": true
+    },
+    {
+      "name": "envelope_stage3_scalar_direction_bounds",
+      "passed": true
+    },
+    {
+      "name": "whole_small_wedge_family_is_moderate",
+      "passed": true,
+      "exact_output_magnitude_upper": [
+        579064001,
+        118013952
+      ]
+    },
+    {
+      "name": "credited_phase_separation_constant",
+      "passed": true
+    },
+    {
+      "name": "nonzero_distinct_witness_speeds_fit_original_prior",
+      "passed": true
+    },
+    {
+      "name": "one_degree_phase_separation_exceeds_native_tolerance",
+      "passed": true
+    },
+    {
+      "name": "separation_control1_positive_wedge_and_small_gap",
+      "passed": true
+    },
+    {
+      "name": "separation_control2_positive_wedge_and_small_gap",
+      "passed": true
+    },
+    {
+      "name": "separation_control4_positive_wedge_and_small_gap",
+      "passed": true
+    },
+    {
+      "name": "separation_control8_positive_wedge_and_small_gap",
+      "passed": true
+    },
+    {
+      "name": "separation_control16_positive_wedge_and_small_gap",
+      "passed": true
+    }
+  ],
+  "corrected_loop_prefix": [
+    {
+      "index": 1,
+      "center": [
+        1,
+        4
+      ],
+      "adversary": [
+        -7,
+        8
+      ],
+      "remaining_interval": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          8
+        ]
+      ],
+      "next_center": [
+        1,
+        16
+      ]
+    },
+    {
+      "index": 2,
+      "center": [
+        1,
+        16
+      ],
+      "adversary": [
+        -31,
+        32
+      ],
+      "remaining_interval": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          32
+        ]
+      ],
+      "next_center": [
+        1,
+        64
+      ]
+    },
+    {
+      "index": 3,
+      "center": [
+        1,
+        64
+      ],
+      "adversary": [
+        -127,
+        128
+      ],
+      "remaining_interval": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          128
+        ]
+      ],
+      "next_center": [
+        1,
+        256
+      ]
+    },
+    {
+      "index": 4,
+      "center": [
+        1,
+        256
+      ],
+      "adversary": [
+        -511,
+        512
+      ],
+      "remaining_interval": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          512
+        ]
+      ],
+      "next_center": [
+        1,
+        1024
+      ]
+    },
+    {
+      "index": 5,
+      "center": [
+        1,
+        1024
+      ],
+      "adversary": [
+        -2047,
+        2048
+      ],
+      "remaining_interval": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2048
+        ]
+      ],
+      "next_center": [
+        1,
+        4096
+      ]
+    },
+    {
+      "index": 6,
+      "center": [
+        1,
+        4096
+      ],
+      "adversary": [
+        -8191,
+        8192
+      ],
+      "remaining_interval": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          8192
+        ]
+      ],
+      "next_center": [
+        1,
+        16384
+      ]
+    },
+    {
+      "index": 7,
+      "center": [
+        1,
+        16384
+      ],
+      "adversary": [
+        -32767,
+        32768
+      ],
+      "remaining_interval": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          32768
+        ]
+      ],
+      "next_center": [
+        1,
+        65536
+      ]
+    },
+    {
+      "index": 8,
+      "center": [
+        1,
+        65536
+      ],
+      "adversary": [
+        -131071,
+        131072
+      ],
+      "remaining_interval": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          131072
+        ]
+      ],
+      "next_center": [
+        1,
+        262144
+      ]
+    },
+    {
+      "index": 9,
+      "center": [
+        1,
+        262144
+      ],
+      "adversary": [
+        -524287,
+        524288
+      ],
+      "remaining_interval": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          524288
+        ]
+      ],
+      "next_center": [
+        1,
+        1048576
+      ]
+    },
+    {
+      "index": 10,
+      "center": [
+        1,
+        1048576
+      ],
+      "adversary": [
+        -2097151,
+        2097152
+      ],
+      "remaining_interval": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2097152
+        ]
+      ],
+      "next_center": [
+        1,
+        4194304
+      ]
+    },
+    {
+      "index": 11,
+      "center": [
+        1,
+        4194304
+      ],
+      "adversary": [
+        -8388607,
+        8388608
+      ],
+      "remaining_interval": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          8388608
+        ]
+      ],
+      "next_center": [
+        1,
+        16777216
+      ]
+    },
+    {
+      "index": 12,
+      "center": [
+        1,
+        16777216
+      ],
+      "adversary": [
+        -33554431,
+        33554432
+      ],
+      "remaining_interval": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          33554432
+        ]
+      ],
+      "next_center": [
+        1,
+        67108864
+      ]
+    },
+    {
+      "index": 13,
+      "center": [
+        1,
+        67108864
+      ],
+      "adversary": [
+        -134217727,
+        134217728
+      ],
+      "remaining_interval": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          134217728
+        ]
+      ],
+      "next_center": [
+        1,
+        268435456
+      ]
+    },
+    {
+      "index": 14,
+      "center": [
+        1,
+        268435456
+      ],
+      "adversary": [
+        -536870911,
+        536870912
+      ],
+      "remaining_interval": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          536870912
+        ]
+      ],
+      "next_center": [
+        1,
+        1073741824
+      ]
+    },
+    {
+      "index": 15,
+      "center": [
+        1,
+        1073741824
+      ],
+      "adversary": [
+        -2147483647,
+        2147483648
+      ],
+      "remaining_interval": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2147483648
+        ]
+      ],
+      "next_center": [
+        1,
+        4294967296
+      ]
+    },
+    {
+      "index": 16,
+      "center": [
+        1,
+        4294967296
+      ],
+      "adversary": [
+        -8589934591,
+        8589934592
+      ],
+      "remaining_interval": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          8589934592
+        ]
+      ],
+      "next_center": [
+        1,
+        17179869184
+      ]
+    },
+    {
+      "index": 17,
+      "center": [
+        1,
+        17179869184
+      ],
+      "adversary": [
+        -34359738367,
+        34359738368
+      ],
+      "remaining_interval": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          34359738368
+        ]
+      ],
+      "next_center": [
+        1,
+        68719476736
+      ]
+    },
+    {
+      "index": 18,
+      "center": [
+        1,
+        68719476736
+      ],
+      "adversary": [
+        -137438953471,
+        137438953472
+      ],
+      "remaining_interval": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          137438953472
+        ]
+      ],
+      "next_center": [
+        1,
+        274877906944
+      ]
+    },
+    {
+      "index": 19,
+      "center": [
+        1,
+        274877906944
+      ],
+      "adversary": [
+        -549755813887,
+        549755813888
+      ],
+      "remaining_interval": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          549755813888
+        ]
+      ],
+      "next_center": [
+        1,
+        1099511627776
+      ]
+    },
+    {
+      "index": 20,
+      "center": [
+        1,
+        1099511627776
+      ],
+      "adversary": [
+        -2199023255551,
+        2199023255552
+      ],
+      "remaining_interval": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2199023255552
+        ]
+      ],
+      "next_center": [
+        1,
+        4398046511104
+      ]
+    },
+    {
+      "index": 21,
+      "center": [
+        1,
+        4398046511104
+      ],
+      "adversary": [
+        -8796093022207,
+        8796093022208
+      ],
+      "remaining_interval": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          8796093022208
+        ]
+      ],
+      "next_center": [
+        1,
+        17592186044416
+      ]
+    },
+    {
+      "index": 22,
+      "center": [
+        1,
+        17592186044416
+      ],
+      "adversary": [
+        -35184372088831,
+        35184372088832
+      ],
+      "remaining_interval": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          35184372088832
+        ]
+      ],
+      "next_center": [
+        1,
+        70368744177664
+      ]
+    },
+    {
+      "index": 23,
+      "center": [
+        1,
+        70368744177664
+      ],
+      "adversary": [
+        -140737488355327,
+        140737488355328
+      ],
+      "remaining_interval": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          140737488355328
+        ]
+      ],
+      "next_center": [
+        1,
+        281474976710656
+      ]
+    },
+    {
+      "index": 24,
+      "center": [
+        1,
+        281474976710656
+      ],
+      "adversary": [
+        -562949953421311,
+        562949953421312
+      ],
+      "remaining_interval": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          562949953421312
+        ]
+      ],
+      "next_center": [
+        1,
+        1125899906842624
+      ]
+    },
+    {
+      "index": 25,
+      "center": [
+        1,
+        1125899906842624
+      ],
+      "adversary": [
+        -2251799813685247,
+        2251799813685248
+      ],
+      "remaining_interval": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2251799813685248
+        ]
+      ],
+      "next_center": [
+        1,
+        4503599627370496
+      ]
+    },
+    {
+      "index": 26,
+      "center": [
+        1,
+        4503599627370496
+      ],
+      "adversary": [
+        -9007199254740991,
+        9007199254740992
+      ],
+      "remaining_interval": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          9007199254740992
+        ]
+      ],
+      "next_center": [
+        1,
+        18014398509481984
+      ]
+    },
+    {
+      "index": 27,
+      "center": [
+        1,
+        18014398509481984
+      ],
+      "adversary": [
+        -36028797018963967,
+        36028797018963968
+      ],
+      "remaining_interval": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          36028797018963968
+        ]
+      ],
+      "next_center": [
+        1,
+        72057594037927936
+      ]
+    },
+    {
+      "index": 28,
+      "center": [
+        1,
+        72057594037927936
+      ],
+      "adversary": [
+        -144115188075855871,
+        144115188075855872
+      ],
+      "remaining_interval": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          144115188075855872
+        ]
+      ],
+      "next_center": [
+        1,
+        288230376151711744
+      ]
+    },
+    {
+      "index": 29,
+      "center": [
+        1,
+        288230376151711744
+      ],
+      "adversary": [
+        -576460752303423487,
+        576460752303423488
+      ],
+      "remaining_interval": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          576460752303423488
+        ]
+      ],
+      "next_center": [
+        1,
+        1152921504606846976
+      ]
+    },
+    {
+      "index": 30,
+      "center": [
+        1,
+        1152921504606846976
+      ],
+      "adversary": [
+        -2305843009213693951,
+        2305843009213693952
+      ],
+      "remaining_interval": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2305843009213693952
+        ]
+      ],
+      "next_center": [
+        1,
+        4611686018427387904
+      ]
+    },
+    {
+      "index": 31,
+      "center": [
+        1,
+        4611686018427387904
+      ],
+      "adversary": [
+        -9223372036854775807,
+        9223372036854775808
+      ],
+      "remaining_interval": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          9223372036854775808
+        ]
+      ],
+      "next_center": [
+        1,
+        18446744073709551616
+      ]
+    },
+    {
+      "index": 32,
+      "center": [
+        1,
+        18446744073709551616
+      ],
+      "adversary": [
+        -36893488147419103231,
+        36893488147419103232
+      ],
+      "remaining_interval": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          36893488147419103232
+        ]
+      ],
+      "next_center": [
+        1,
+        73786976294838206464
+      ]
+    }
+  ],
+  "rejected_scratch": {
+    "center1": [
+      1,
+      2
+    ],
+    "adversary1": [
+      -3,
+      4
+    ],
+    "center2": [
+      1,
+      4
+    ],
+    "reason": "Next center reaches strict tolerance equality and is rejected"
+  },
+  "optical_envelope_scalar_bounds": [
+    {
+      "stage": 1,
+      "u_upper": [
+        3,
+        500
+      ],
+      "q_upper": [
+        3,
+        400
+      ],
+      "g_upper": [
+        0,
+        1
+      ],
+      "exit_position_upper": [
+        0,
+        1
+      ],
+      "next_position_upper": [
+        9,
+        80
+      ]
+    },
+    {
+      "stage": 2,
+      "u_upper": [
+        3,
+        250
+      ],
+      "q_upper": [
+        3,
+        200
+      ],
+      "g_upper": [
+        1,
+        200
+      ],
+      "exit_position_upper": [
+        51,
+        392
+      ],
+      "next_position_upper": [
+        44969,
+        125440
+      ]
+    },
+    {
+      "stage": 3,
+      "u_upper": [
+        9,
+        500
+      ],
+      "q_upper": [
+        9,
+        400
+      ],
+      "g_upper": [
+        1,
+        100
+      ],
+      "exit_position_upper": [
+        243661,
+        614656
+      ],
+      "next_position_upper": [
+        579064001,
+        118013952
+      ]
+    }
+  ],
+  "exact_output_magnitude_upper": [
+    579064001,
+    118013952
+  ],
+  "credited_phase_separation_constant": [
+    40898,
+    99225
+  ],
+  "pfaffian_count_claimed": false
+}

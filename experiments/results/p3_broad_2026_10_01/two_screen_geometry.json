@@ -1,0 +1,49 @@
+{
+  "status": "PROVED_CONTROLLED_PROTOCOL_FULL18_CONFINEMENT",
+  "transfer_identity": "exact affine cancellation for all three physical positions",
+  "changed_measurement_protocol": true,
+  "static_configurations": 14,
+  "screens_per_configuration": 2,
+  "wedge_sine_floor": "1/10",
+  "positive_tilt_geometry_denominator_lower": "1/100",
+  "downstream_plate_ratio_bounds": [
+    "2/3",
+    "4/5"
+  ],
+  "first_middle_order_margin_lower": "18/5",
+  "middle_last_order_margin_lower": "4",
+  "screen_separation_example": "50",
+  "per_screen_coordinate_allowance_example": "1/100000000",
+  "two_screen_direction_error_upper": "1/2500000000",
+  "position_only_distance_error_upper": "1/500000",
+  "position_only_gap_error_upper": "1/250000",
+  "position_only_source_position_error_upper": "11/50000000",
+  "full_noisy_shape_accuracy_proved": true,
+  "native_shape_compatible_pair_target": "1/1000",
+  "exact_calibration_inputs": [
+    "parked rotor orientations",
+    "screen separation"
+  ],
+  "compatible_pair_error_bounds": {
+    "glass_index": "1650001/62500000000",
+    "native_wedge_degrees": "352519/625000000",
+    "workpiece_distance": "23293/125000000",
+    "gap": "273215659/625000000000",
+    "source_position": "586302433/21875000000000",
+    "source_angle_degrees": "29/625000000"
+  },
+  "phase_synchronized_runs_for_optional_rotor_readout": 6,
+  "retained_times_per_optional_run": 2,
+  "optional_rotor_time_increment": "1/20",
+  "full18_noisy_confinement_proved_under_synchronized_isolation": true,
+  "total_optical_states_in_expanded_protocol": 26,
+  "total_two_dimensional_screen_positions": 52,
+  "additional_timed_protocol_requirement": "Target phase is identical across all isolated-axis and screen-reading repetitions",
+  "rotor_compatible_pair_error_bounds": {
+    "initial_phase_radians": "1668751/156250000000",
+    "second_time_phase_radians": "4987503/312500000000",
+    "initial_phase_degrees": "5006253/7812500000",
+    "speed_Hz": "1665001/18750000000"
+  },
+  "synthetic_optical_record_generated": false
+}

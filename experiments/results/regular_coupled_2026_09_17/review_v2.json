@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "scope": "Independent mathematical review and source binding; no optical evaluation or control rerun.",
+  "source_sha256": {
+    "paper/REGULAR_COUPLED_EXCLUSION_2026_09_17.md": "000e255b7f80f84d1ca3f6f8e9ec7eeb9701e84ae213bceb29e84509e25a97a2",
+    "experiments/regular_coupled_exclusion_controls.py": "54b700106d740c9e0abad5545b2d35af8211441af585339ded3e1396350fb153",
+    "experiments/results/regular_coupled_2026_09_17/proof_initial.md": "da53c3a3d60a8c6ae42aa2fbb7eb66084d848425fe9fc47994b767182a390c93",
+    "experiments/results/regular_coupled_2026_09_17/controls.json": "82210849bd9f5096fe2a4ba3ec4799a90347d6351e0a19d8f20281b789b9422d"
+  },
+  "clarification": "For negative Delta explicitly replace(Delta,D_j) by(-Delta,-D_j) in the scalar noise inequality; do not negate all4 matrix rows.",
+  "original_control_checks": 113,
+  "original_control_failures": 0,
+  "independent_review": "observability independently checked Rockafellar Theorem3 application, identity augmentation, extension of smaller circuits, closed-band equality, residual formula, native Cramer noise bounds, two-axis determinant factorization, J=2T rank loss, synthetic sharp1/6 bound and fixed-hyperplane convex-hull barrier. No substantive findings.",
+  "new_optical_bounds_or_recoveries": 0
+}

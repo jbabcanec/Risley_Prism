@@ -1,0 +1,463 @@
+{
+  "status": "CONDITIONAL_NUMERICAL_DIAGNOSTIC_ONLY",
+  "tested_retained_cells": 1200,
+  "attempts": 2387,
+  "sample_scope": "Deterministic first-pair same/mirrored-speed bins with opposing wedges; not a population sample",
+  "required_uniform_positive_secant_cap_quantiles": {
+    "0": 264.79307327954456,
+    "0.25": 1595.5597468043225,
+    "0.5": 1949.6943455382843,
+    "0.75": 2671.106179034306,
+    "0.9": 3531.1521527030245,
+    "0.99": 7044.507382021522,
+    "1": 13232.457179443745
+  },
+  "conditional_exclusions_if_0_le_Wi_le_cap_proved": {
+    "256": 1200,
+    "384": 1198,
+    "512": 1192,
+    "768": 1147,
+    "1024": 1102,
+    "2048": 554
+  },
+  "conditional_exclusions_if_abs_Wi_le_cap_proved": {
+    "256": 923,
+    "384": 438,
+    "512": 201,
+    "768": 78,
+    "1024": 41,
+    "2048": 5
+  },
+  "top_witnesses": [
+    {
+      "speed_bins": [
+        16,
+        16,
+        648
+      ],
+      "wedge_signs": [
+        -1,
+        1,
+        -1
+      ],
+      "sigma": 1,
+      "largest_required_common_positive_secant_cap": 13232.457179443745,
+      "largest_required_common_absolute_secant_cap": 479.408266166268,
+      "witness_pair": [
+        18,
+        12
+      ],
+      "observed_gap": 34.05003548883077,
+      "positive_face_change_sum_upper": 0.0025732209087913436
+    },
+    {
+      "speed_bins": [
+        683,
+        683,
+        511
+      ],
+      "wedge_signs": [
+        -1,
+        1,
+        -1
+      ],
+      "sigma": 1,
+      "largest_required_common_positive_secant_cap": 13232.457179443745,
+      "largest_required_common_absolute_secant_cap": 994.401239241857,
+      "witness_pair": [
+        18,
+        12
+      ],
+      "observed_gap": 34.05003548883077,
+      "positive_face_change_sum_upper": 0.0025732209087913436
+    },
+    {
+      "speed_bins": [
+        16,
+        16,
+        340
+      ],
+      "wedge_signs": [
+        -1,
+        1,
+        -1
+      ],
+      "sigma": 1,
+      "largest_required_common_positive_secant_cap": 13232.457179443745,
+      "largest_required_common_absolute_secant_cap": 863.1718364723657,
+      "witness_pair": [
+        18,
+        12
+      ],
+      "observed_gap": 34.05003548883077,
+      "positive_face_change_sum_upper": 0.0025732209087913436
+    },
+    {
+      "speed_bins": [
+        350,
+        350,
+        60
+      ],
+      "wedge_signs": [
+        -1,
+        1,
+        1
+      ],
+      "sigma": 1,
+      "largest_required_common_positive_secant_cap": 11099.52346384934,
+      "largest_required_common_absolute_secant_cap": 1819.4068411988749,
+      "witness_pair": [
+        35,
+        33
+      ],
+      "observed_gap": 15.466365356979434,
+      "positive_face_change_sum_upper": 0.0013934260698085558
+    },
+    {
+      "speed_bins": [
+        683,
+        683,
+        79
+      ],
+      "wedge_signs": [
+        -1,
+        1,
+        -1
+      ],
+      "sigma": 1,
+      "largest_required_common_positive_secant_cap": 10697.765191862987,
+      "largest_required_common_absolute_secant_cap": 743.5487769586981,
+      "witness_pair": [
+        69,
+        63
+      ],
+      "observed_gap": 33.69329094947511,
+      "positive_face_change_sum_upper": 0.003149563515854989
+    },
+    {
+      "speed_bins": [
+        635,
+        635,
+        455
+      ],
+      "wedge_signs": [
+        -1,
+        1,
+        1
+      ],
+      "sigma": 1,
+      "largest_required_common_positive_secant_cap": 9622.983158954255,
+      "largest_required_common_absolute_secant_cap": 513.2447168371212,
+      "witness_pair": [
+        21,
+        14
+      ],
+      "observed_gap": 31.29713988231964,
+      "positive_face_change_sum_upper": 0.0032523323968615104
+    },
+    {
+      "speed_bins": [
+        635,
+        635,
+        29
+      ],
+      "wedge_signs": [
+        -1,
+        1,
+        -1
+      ],
+      "sigma": 1,
+      "largest_required_common_positive_secant_cap": 9622.983158954255,
+      "largest_required_common_absolute_secant_cap": 506.28643359540047,
+      "witness_pair": [
+        21,
+        14
+      ],
+      "observed_gap": 31.29713988231964,
+      "positive_face_change_sum_upper": 0.0032523323968615104
+    },
+    {
+      "speed_bins": [
+        64,
+        64,
+        76
+      ],
+      "wedge_signs": [
+        -1,
+        1,
+        1
+      ],
+      "sigma": 1,
+      "largest_required_common_positive_secant_cap": 8454.751873809888,
+      "largest_required_common_absolute_secant_cap": 712.3628121922227,
+      "witness_pair": [
+        70,
+        63
+      ],
+      "observed_gap": 33.33121447553079,
+      "positive_face_change_sum_upper": 0.0039423054600549795
+    },
+    {
+      "speed_bins": [
+        350,
+        350,
+        370
+      ],
+      "wedge_signs": [
+        -1,
+        1,
+        1
+      ],
+      "sigma": 1,
+      "largest_required_common_positive_secant_cap": 8123.177004785977,
+      "largest_required_common_absolute_secant_cap": 794.0238135713009,
+      "witness_pair": [
+        79,
+        78
+      ],
+      "observed_gap": 6.631032846478602,
+      "positive_face_change_sum_upper": 0.0008163102739940001
+    },
+    {
+      "speed_bins": [
+        348,
+        348,
+        254
+      ],
+      "wedge_signs": [
+        -1,
+        1,
+        1
+      ],
+      "sigma": 1,
+      "largest_required_common_positive_secant_cap": 7044.507382021597,
+      "largest_required_common_absolute_secant_cap": 791.3056601226335,
+      "witness_pair": [
+        16,
+        15
+      ],
+      "observed_gap": 9.059907756444831,
+      "positive_face_change_sum_upper": 0.0012860952888724016
+    },
+    {
+      "speed_bins": [
+        351,
+        351,
+        81
+      ],
+      "wedge_signs": [
+        -1,
+        1,
+        -1
+      ],
+      "sigma": 1,
+      "largest_required_common_positive_secant_cap": 7044.507382021522,
+      "largest_required_common_absolute_secant_cap": 897.4944404975923,
+      "witness_pair": [
+        16,
+        15
+      ],
+      "observed_gap": 9.059907756444831,
+      "positive_face_change_sum_upper": 0.0012860952888724153
+    },
+    {
+      "speed_bins": [
+        351,
+        351,
+        61
+      ],
+      "wedge_signs": [
+        -1,
+        1,
+        -1
+      ],
+      "sigma": 1,
+      "largest_required_common_positive_secant_cap": 7044.507382021522,
+      "largest_required_common_absolute_secant_cap": 1436.594452168036,
+      "witness_pair": [
+        16,
+        15
+      ],
+      "observed_gap": 9.059907756444831,
+      "positive_face_change_sum_upper": 0.0012860952888724153
+    },
+    {
+      "speed_bins": [
+        351,
+        351,
+        304
+      ],
+      "wedge_signs": [
+        -1,
+        1,
+        -1
+      ],
+      "sigma": 1,
+      "largest_required_common_positive_secant_cap": 7044.507382021522,
+      "largest_required_common_absolute_secant_cap": 460.1102701252431,
+      "witness_pair": [
+        16,
+        15
+      ],
+      "observed_gap": 9.059907756444831,
+      "positive_face_change_sum_upper": 0.0012860952888724153
+    },
+    {
+      "speed_bins": [
+        99,
+        99,
+        169
+      ],
+      "wedge_signs": [
+        -1,
+        1,
+        -1
+      ],
+      "sigma": 1,
+      "largest_required_common_positive_secant_cap": 7036.511624263527,
+      "largest_required_common_absolute_secant_cap": 456.301709450933,
+      "witness_pair": [
+        20,
+        12
+      ],
+      "observed_gap": 36.363848862538156,
+      "positive_face_change_sum_upper": 0.0051678801662385036
+    },
+    {
+      "speed_bins": [
+        682,
+        682,
+        359
+      ],
+      "wedge_signs": [
+        -1,
+        1,
+        -1
+      ],
+      "sigma": 1,
+      "largest_required_common_positive_secant_cap": 6621.259878294421,
+      "largest_required_common_absolute_secant_cap": 785.1427764331105,
+      "witness_pair": [
+        18,
+        12
+      ],
+      "observed_gap": 34.05003548883077,
+      "positive_face_change_sum_upper": 0.005142531197189887
+    },
+    {
+      "speed_bins": [
+        682,
+        682,
+        194
+      ],
+      "wedge_signs": [
+        -1,
+        1,
+        -1
+      ],
+      "sigma": 1,
+      "largest_required_common_positive_secant_cap": 6621.259878294421,
+      "largest_required_common_absolute_secant_cap": 420.0971738402752,
+      "witness_pair": [
+        18,
+        12
+      ],
+      "observed_gap": 34.05003548883077,
+      "positive_face_change_sum_upper": 0.005142531197189887
+    },
+    {
+      "speed_bins": [
+        42,
+        42,
+        504
+      ],
+      "wedge_signs": [
+        -1,
+        1,
+        -1
+      ],
+      "sigma": 1,
+      "largest_required_common_positive_secant_cap": 6512.850742753883,
+      "largest_required_common_absolute_secant_cap": 3311.832915672675,
+      "witness_pair": [
+        75,
+        62
+      ],
+      "observed_gap": 47.893187531376284,
+      "positive_face_change_sum_upper": 0.0073536442677826835
+    },
+    {
+      "speed_bins": [
+        572,
+        572,
+        608
+      ],
+      "wedge_signs": [
+        -1,
+        1,
+        1
+      ],
+      "sigma": 1,
+      "largest_required_common_positive_secant_cap": 6396.349507384545,
+      "largest_required_common_absolute_secant_cap": 522.124281152268,
+      "witness_pair": [
+        72,
+        63
+      ],
+      "observed_gap": 35.401178727498205,
+      "positive_face_change_sum_upper": 0.005534591048632938
+    },
+    {
+      "speed_bins": [
+        127,
+        127,
+        303
+      ],
+      "wedge_signs": [
+        -1,
+        1,
+        -1
+      ],
+      "sigma": 1,
+      "largest_required_common_positive_secant_cap": 6396.3495073842405,
+      "largest_required_common_absolute_secant_cap": 491.47994234909646,
+      "witness_pair": [
+        72,
+        63
+      ],
+      "observed_gap": 35.401178727498205,
+      "positive_face_change_sum_upper": 0.005534591048633202
+    },
+    {
+      "speed_bins": [
+        516,
+        516,
+        647
+      ],
+      "wedge_signs": [
+        -1,
+        1,
+        -1
+      ],
+      "sigma": 1,
+      "largest_required_common_positive_secant_cap": 6366.681677759423,
+      "largest_required_common_absolute_secant_cap": 322.64967945019526,
+      "witness_pair": [
+        24,
+        12
+      ],
+      "observed_gap": 33.20396637605545,
+      "positive_face_change_sum_upper": 0.005215270380494453
+    }
+  ],
+  "full_native_phase_and_wedge_magnitudes_included": true,
+  "floating_trig_enclosures_not_certificates": true,
+  "record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "cube_sha256": "cef4c9e8ff3e566a9623e2700c15b10ca513b40419b991b161820fdc4a7c4f51",
+  "source_sha256": "ad57ca111dd9dfe54198f876c4271930c98bf18da499033b286da4fa7f888a59",
+  "seconds": 7.239403099985793,
+  "no_coefficient_caps_proved": true,
+  "no_native_region_excluded": true,
+  "candidate_fit_or_truth_read": false,
+  "global_recovery_proved": false
+}

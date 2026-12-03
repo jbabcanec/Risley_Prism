@@ -1,0 +1,72 @@
+⚠ [2211/2228] Replayed Risley.SecondOrderBridge
+warning: Risley/SecondOrderBridge.lean:27:34: `ContinuousLinearMap.sub_apply` has been deprecated: Use `sub_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sub_apply` to `sub_apply x`).
+⚠ [2220/2228] Replayed Risley.OpticalExpr
+warning: Risley/OpticalExpr.lean:157:33: This simp argument is unused:
+  eval
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [diff, derivative, ha, hb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Risley/OpticalExpr.lean:158:28: This simp argument is unused:
+  eval
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [diff, derivative, ha]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Risley/OpticalExpr.lean:159:33: This simp argument is unused:
+  eval
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [diff, derivative, ha, hb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2224/2228] Replayed Risley.OpticalRecovery
+warning: Risley/OpticalRecovery.lean:28:21: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Risley/OpticalRecovery.lean:116:6: `ContinuousLinearMap.sum_apply` has been deprecated: Use `sum_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sum_apply` to `sum_apply x`).
+warning: Risley/OpticalRecovery.lean:116:37: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+⚠ [2225/2228] Replayed Risley.CertifiedRecovery
+warning: Risley/CertifiedRecovery.lean:54:15: missing space in the source
+
+This part of the code
+  '(N+1) →'
+should be written as
+  '(N + 1)'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+info: Risley/CertifiedRecovery.lean:107:0: 'Risley.CertifiedRecovery.Valid.exact_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2226/2228] Replayed Risley.RationalStep
+warning: Risley/RationalStep.lean:68:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Risley/RationalStep.lean:66:42: missing space in the source
+
+This part of the code
+  'ℝ)-forward'
+should be written as
+  'ℝ) - forward'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+info: Risley/RationalStep.lean:81:0: 'Risley.RationalStep.Run.Valid.recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2227/2228] Replayed Risley.PrismChain
+warning: Risley/PrismChain.lean:39:34: missing space in the source
+
+This part of the code
+  '4*P+6) :'
+should be written as
+  '4 * P'
+
+
+Note: This linter can be disabled with `set_option linter.style.whitespace false`
+ℹ [2228/2228] Replayed Risley.CheckerControls
+info: Risley/CheckerControls.lean:26:0: 'Risley.CheckerControls.reject_noise_above_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2228 jobs).

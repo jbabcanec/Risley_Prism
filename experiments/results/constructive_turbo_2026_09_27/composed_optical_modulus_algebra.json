@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "check_count": 26,
+  "checks": [
+    "gain numerator has exact source-ideal identity",
+    "gain Bernstein nonnegativity (Fraction(0, 1), Fraction(1, 2))",
+    "gain Bernstein nonnegativity (Fraction(1, 2), Fraction(3, 4))",
+    "gain Bernstein nonnegativity (Fraction(3, 4), Fraction(1, 1))",
+    "gain square bound strictly below nine sixty-fourths",
+    "all-prism product bound",
+    "exact-grid rotor change cap",
+    "normalized face cosine cap",
+    "normalized face sine cap",
+    "first exit square-root derivative cap",
+    "first horizontal direction modulus",
+    "first vertical direction modulus",
+    "second root Holder cap",
+    "second horizontal direction modulus",
+    "second vertical direction modulus",
+    "third root Holder cap",
+    "third horizontal direction modulus",
+    "third vertical direction modulus",
+    "uniform transfer denominator",
+    "clipped transfer gain modulus",
+    "clipped glass offset modulus",
+    "clipped slope modulus",
+    "composed K modulus",
+    "composed H modulus",
+    "composed J modulus",
+    "full output Holder constant"
+  ],
+  "gain_bernstein_coefficients": [
+    [
+      "0",
+      "1/2",
+      [
+        "3",
+        "7/2",
+        "4/3",
+        "1/2"
+      ]
+    ],
+    [
+      "1/2",
+      "3/4",
+      [
+        "1/2",
+        "1/12",
+        "0",
+        "3/4"
+      ]
+    ],
+    [
+      "3/4",
+      "1",
+      [
+        "3/4",
+        "3/2",
+        "37/12",
+        "6"
+      ]
+    ]
+  ],
+  "gain_squared_slack": "7/1472",
+  "holder_exponent": "1/4",
+  "output_holder_constant": 120000000000,
+  "actual_optical_map_evaluated": false,
+  "clipped_extension_evaluated": false,
+  "optical_observations_instantiated": 0,
+  "optical_states_evaluated": 0,
+  "mathematical_derivation_not_a_software_enclosure_implementation": true,
+  "inverse_separation_or_uniqueness_claimed": false,
+  "source_sha256": {
+    "experiments/composed_optical_modulus_algebra_2026_09_27.py": "845fa4c67d7ebcf7e570176b4c026025912e100aae0a871d1d60d5444411faa2",
+    "paper/UNIVERSAL_TRANSFER_GAIN_INDEPENDENT_AUDIT_2026_09_27.md": "01e4d05bd9550b7ba827db7c29054391d09c9b692af1bea55ec4cd866688c2f0",
+    "paper/COMPOSED_OPTICAL_PROGRESS_RECOMMENDATION_2026_09_27.md": "b65e82bf179ed44f8757a7554daaca7f74d8d64c9b25d51e29ac4e5b01551baf"
+  }
+}

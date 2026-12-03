@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "arithmetic": "exact fractions.Fraction over sparse rational polynomials",
+  "identities": {
+    "half_angle_rotation_norm": "identically_zero",
+    "initial_normal_magnitude": "identically_zero",
+    "rotor_preserves_normal_magnitude": "identically_zero",
+    "snell_unit_direction_factorization": "identically_zero",
+    "unique_intersection_reconstruction": "identically_zero",
+    "tangent_difference_norm": "identically_zero"
+  },
+  "negative_controls": {
+    "wrong_rotation_sign_is_detected": 2,
+    "wrong_snell_sign_is_detected": 1,
+    "wrong_intersection_numerator_is_detected": 6
+  },
+  "negative_square_root_control": "squared_equality_passes_but_positive_branch_rejects",
+  "scope": "Six local algebraic identities and four negative controls; not full-model equivalence, global recovery, or a machine-checked theorem",
+  "source_sha256": "6ce5f6e2686a4ee99a016308092b00a4ce67fdce9eabd62f03d7711319d70cac"
+}

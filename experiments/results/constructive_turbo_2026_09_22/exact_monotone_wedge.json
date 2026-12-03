@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "exact_transfer_identities": 12,
+  "downstream_effective_wedge_gain": "U*(T/R-1)/(c*v^2) * [ell+V/U-Q*B*(s/T+q*R*v/T^2)]",
+  "source_multiplier": "R*B/(v*T)>0 on forward transmitted branch",
+  "homogeneous_position_recurrence": "wout=w*R*B/(vin*T)+3*a*R/T+ell*b",
+  "normalized_atan_gauge_derivative": "(w_xi*v-w*v_xi)/(d*(v^2+(w/d-v*beta)^2))",
+  "normalized_source_coordinate": "z=p/d; its transformed source slope is v^2*Fp/D",
+  "positive_slope_requires_positive_effective_lever_bracket": true,
+  "source_oblique_ratio_square_identity": true,
+  "uniform_native_gram_lower": "18/25",
+  "uniform_native_rotor_second_moment_upper": "211/400",
+  "source_window_relative_radius": "1/4",
+  "common_data_gain_squared_upper": "800/263",
+  "common_data_gain_upper": "2210887710678420628120071222395/1267650600228229401496703205376",
+  "contraction_formula": "q^2 <= 2*sum_i(r_i^2*RMS(u_i)^2)/(gamma-(s/c0)^2)",
+  "abstract_gain_window_controls": [
+    {
+      "effective_slope_max_to_min_ratio": "2",
+      "each_effective_slope_relative_radius": "1/3",
+      "source_multiplier_relative_radius": "1/4",
+      "native_rotor_second_moment_upper": "211/400",
+      "correction_contraction_squared_upper": "422/789",
+      "correction_contraction_upper": "927080166889255185894439828889/1267650600228229401496703205376",
+      "contraction_certified": true,
+      "physical_angle_range_not_inferred_from_abstract_window": true
+    },
+    {
+      "effective_slope_max_to_min_ratio": "5/2",
+      "each_effective_slope_relative_radius": "3/7",
+      "source_multiplier_relative_radius": "1/4",
+      "native_rotor_second_moment_upper": "211/400",
+      "correction_contraction_squared_upper": "11394/12887",
+      "correction_contraction_upper": "1191960214571899524721422637143/1267650600228229401496703205376",
+      "contraction_certified": true,
+      "physical_angle_range_not_inferred_from_abstract_window": true
+    },
+    {
+      "effective_slope_max_to_min_ratio": "3",
+      "each_effective_slope_relative_radius": "1/2",
+      "source_multiplier_relative_radius": "1/4",
+      "native_rotor_second_moment_upper": "211/400",
+      "correction_contraction_squared_upper": "633/526",
+      "correction_contraction_upper": "1390620250333882778841659743333/1267650600228229401496703205376",
+      "contraction_certified": false,
+      "physical_angle_range_not_inferred_from_abstract_window": true
+    }
+  ],
+  "all_original_hardware_five_degree_cover_proved": false,
+  "special_rotor_schedule_required": false,
+  "optical_record_evaluations": 0,
+  "source_sha256": "40ce1e37cc8e61bca0bfc71d98cadc23ee73d3d4bc0777f79e4fbfad70195208"
+}

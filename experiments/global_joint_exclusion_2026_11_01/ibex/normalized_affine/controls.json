@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "source_sha256": "a8ad02789f0882c735195ea2376d98f0d19325bab2e02c26c368fd291ef5c122",
+  "graph_sha256": "e7db383405f0c4b1a9a79eb0e05d8433d3729dfe867ae336025c23cf9ed602a3",
+  "control_source_sha256": "20b0b6109c52ba1bd61e7e36714912d07b0da9a5681baec88c2d5e7b9b380f34",
+  "independent_parity_source_sha256": "b03a7c8f0c2e10ba436dd762dd2571760c3c6c0244eee56d34595f88fcce39ce",
+  "record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "candidate_sha256": "7f6615f77cc420dafb73eddd0b5d809df3a16969210e4d4f55600e46ea202497",
+  "exact_polynomial_identity_count": 8,
+  "all_record_exact_stage_controls": [
+    {
+      "bits": 128,
+      "stages_checked": 1200,
+      "serialized_stage_bindings_checked": 72,
+      "exact_output_residual_upper": "62895937507001201826548856107/340282366920938463463374607431768211456",
+      "minimum_physical_margin": "261130710701529066680020942652634412737/340282366920938463463374607431768211456",
+      "direct_normalized_affine_identity_max_interval_width": "116611/170141183460469231731687303715884105728"
+    },
+    {
+      "bits": 192,
+      "stages_checked": 1200,
+      "serialized_stage_bindings_checked": 72,
+      "exact_output_residual_upper": "1160225262467680729895694151299731486119966018261/6277101735386680763835789423207666416102355444464034512896",
+      "minimum_physical_margin": "4817011390096994700582396554327137367918266318040210881489/6277101735386680763835789423207666416102355444464034512896",
+      "direct_normalized_affine_identity_max_interval_width": "285799/6277101735386680763835789423207666416102355444464034512896"
+    }
+  ],
+  "numerical_original_model_parity": {
+    "physical_trials": 2498,
+    "max_absolute_discrepancy": 1.3528733688872308e-11,
+    "used_as_proof": false
+  },
+  "candidate_changes_only_target_header": true,
+  "original_prior_headers_preserved": true,
+  "tampering_rejected": [
+    "source",
+    "record",
+    "prior_claim",
+    "target",
+    "promotion",
+    "root_floor",
+    "gain_floor",
+    "gap_upper",
+    "affine_bytes",
+    "candidate_header",
+    "qualified_gain_radius",
+    "gain_source_binding",
+    "changed_native_prior"
+  ],
+  "scope_audit": "PASS: qualified gain bounds require actual band inside proved strip; all-port w caps decrease in E; shared geometry expansion is exact",
+  "all18_native_unknowns": true,
+  "global_recovery_proved": false,
+  "seconds": 95.84399999998277
+}

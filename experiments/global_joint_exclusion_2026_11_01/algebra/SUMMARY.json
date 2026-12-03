@@ -1,0 +1,45 @@
+{
+  "model": "independent_axis",
+  "clock": "ideal_k_over_20",
+  "all18_parameters_unknown": true,
+  "original_native_prior": true,
+  "coarse_angular_outer_box_not_claimed": true,
+  "first_outgoing_joint_squared_upper": "418713/500000",
+  "second_normalized_exit_root_squared_sum_lower": "76699/12500000",
+  "orientation_cover_cells": 4096,
+  "exact_certificate_replay": true,
+  "full_record_contractor_results": [
+    {
+      "artifact": "joint_contract_200.json",
+      "seconds": 49.01600000000326,
+      "status": "unresolved",
+      "termination": "fixed_point",
+      "constraint_visits": 64110,
+      "auxiliary_and_other_bound_updates": 17729,
+      "native_physical_interval_changes": 0,
+      "normal_gap_substitution": false,
+      "exact_source_rows_inverse_replayed": null,
+      "record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+      "proof_sha256": "21bb375cbc74be80a009aa2aafe139b034e0bbd727af87a0cbeca55883fbd8fe"
+    },
+    {
+      "artifact": "joint_contract_200_normal_gap.json",
+      "seconds": 55.625,
+      "status": "unresolved",
+      "termination": "fixed_point",
+      "constraint_visits": 66328,
+      "auxiliary_and_other_bound_updates": 16068,
+      "native_physical_interval_changes": 0,
+      "normal_gap_substitution": true,
+      "exact_source_rows_inverse_replayed": 34624,
+      "record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+      "proof_sha256": "21bb375cbc74be80a009aa2aafe139b034e0bbd727af87a0cbeca55883fbd8fe"
+    }
+  ],
+  "internal_simultaneous_near_critical_box_excluded": true,
+  "individual_exit_root_zero_not_removed": true,
+  "physical_parameter_envelope_contraction_demonstrated": false,
+  "narrow_global_recovery_proved": false,
+  "candidate_or_generating_parameters_read": false,
+  "active_agent_experiments": false
+}

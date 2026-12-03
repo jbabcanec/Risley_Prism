@@ -1,0 +1,750 @@
+{
+  "complete": true,
+  "passed": true,
+  "hard_wall_seconds": 90,
+  "independent_arithmetic": "Python Fraction; direct sparse dual sum and min/max box support",
+  "imported_solver_or_model_modules": false,
+  "lp_solves": 0,
+  "optical_model_evaluations": 0,
+  "studies": [
+    {
+      "study": "projective_global_m10",
+      "record_count": 40,
+      "certificates_replayed": 9,
+      "records_without_certificate": 31,
+      "proposal_status_counts": {
+        "1": 31,
+        "0": 9
+      },
+      "completed_flag": true,
+      "planned_objectives": null,
+      "completed_objectives": null,
+      "original_run_numerical_seconds": 89.0,
+      "lp_variables": 10931,
+      "lp_equalities": 2482,
+      "lp_inequalities": 39877,
+      "report_sha256": "c74348734cd6f1655505510aa908afbe1be49e32a44f67e6ee4a7d7baa9b0df7",
+      "lp_sha256": "9a47dcf3abf6ca906060231320734ae65fc348b22f63be2bf126ac72c8ba23ad",
+      "lp_hash_matches_report": true,
+      "source_files_matching_recorded_hash": {
+        "risley_lattice/projective_graph.py": true,
+        "risley_lattice/algebraic_graph.py": true,
+        "risley_lattice/polynomial_lp.py": true,
+        "risley_lattice/poly_dual.py": true,
+        "risley_lattice/moment_cuts.py": true,
+        "experiments/projective_global_bounds.py": true
+      },
+      "exact_prior_intervals_unchanged": true,
+      "certificates": [
+        {
+          "record_index": 5,
+          "index": 2,
+          "name": "h3",
+          "sense": "upper",
+          "inequality_prefix": 39733,
+          "proposal_status": 0,
+          "proposal_success": true,
+          "exact_bound": {
+            "numerator": "1",
+            "denominator": "1"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 0,
+          "nonzero_inequality_multipliers": 0
+        },
+        {
+          "record_index": 15,
+          "index": 7,
+          "name": "p2",
+          "sense": "upper",
+          "inequality_prefix": 39733,
+          "proposal_status": 0,
+          "proposal_success": true,
+          "exact_bound": {
+            "numerator": "1",
+            "denominator": "1"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 0,
+          "nonzero_inequality_multipliers": 0
+        },
+        {
+          "record_index": 19,
+          "index": 9,
+          "name": "n1",
+          "sense": "upper",
+          "inequality_prefix": 39733,
+          "proposal_status": 0,
+          "proposal_success": true,
+          "exact_bound": {
+            "numerator": "1",
+            "denominator": "1"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 0,
+          "nonzero_inequality_multipliers": 0
+        },
+        {
+          "record_index": 23,
+          "index": 11,
+          "name": "n3",
+          "sense": "upper",
+          "inequality_prefix": 39733,
+          "proposal_status": 0,
+          "proposal_success": true,
+          "exact_bound": {
+            "numerator": "1",
+            "denominator": "1"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 0,
+          "nonzero_inequality_multipliers": 0
+        },
+        {
+          "record_index": 25,
+          "index": 12,
+          "name": "d_W",
+          "sense": "upper",
+          "inequality_prefix": 39733,
+          "proposal_status": 0,
+          "proposal_success": true,
+          "exact_bound": {
+            "numerator": "1",
+            "denominator": "1"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 0,
+          "nonzero_inequality_multipliers": 0
+        },
+        {
+          "record_index": 36,
+          "index": 0,
+          "name": "h1",
+          "sense": "upper",
+          "inequality_prefix": 39733,
+          "proposal_status": 0,
+          "proposal_success": true,
+          "exact_bound": {
+            "numerator": "1",
+            "denominator": "1"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 0,
+          "nonzero_inequality_multipliers": 0
+        },
+        {
+          "record_index": 37,
+          "index": 0,
+          "name": "h1",
+          "sense": "upper",
+          "inequality_prefix": 39781,
+          "proposal_status": 0,
+          "proposal_success": true,
+          "exact_bound": {
+            "numerator": "1",
+            "denominator": "1"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 0,
+          "nonzero_inequality_multipliers": 0
+        },
+        {
+          "record_index": 38,
+          "index": 0,
+          "name": "h1",
+          "sense": "upper",
+          "inequality_prefix": 39829,
+          "proposal_status": 0,
+          "proposal_success": true,
+          "exact_bound": {
+            "numerator": "1",
+            "denominator": "1"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 0,
+          "nonzero_inequality_multipliers": 0
+        },
+        {
+          "record_index": 39,
+          "index": 0,
+          "name": "h1",
+          "sense": "upper",
+          "inequality_prefix": 39877,
+          "proposal_status": 0,
+          "proposal_success": true,
+          "exact_bound": {
+            "numerator": "1",
+            "denominator": "1"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 0,
+          "nonzero_inequality_multipliers": 0
+        }
+      ],
+      "seconds": 1.110000000000582
+    },
+    {
+      "study": "optical_global_m10",
+      "record_count": 32,
+      "certificates_replayed": 32,
+      "records_without_certificate": 0,
+      "proposal_status_counts": {
+        "HighsModelStatus.kTimeLimit": 31,
+        "HighsModelStatus.kOptimal": 1
+      },
+      "completed_flag": false,
+      "planned_objectives": 36,
+      "completed_objectives": 32,
+      "original_run_numerical_seconds": 82.06200000000536,
+      "lp_variables": 10931,
+      "lp_equalities": 2482,
+      "lp_inequalities": 45173,
+      "report_sha256": "c64bcd9b8940510b273d1351acd218f9168d819f2ee1aa8d3bc4b5819f423ce3",
+      "lp_sha256": "64e03f7a19fa6d86072f459097ce1f890d73ca0ecfdf39e5f5f9a4e38818a181",
+      "lp_hash_matches_report": true,
+      "source_files_matching_recorded_hash": {
+        "risley_lattice/optical_bounds.py": true,
+        "risley_lattice/projective_graph.py": true,
+        "risley_lattice/polynomial_lp.py": true,
+        "risley_lattice/moment_cuts.py": true,
+        "risley_lattice/highs_proposals.py": true,
+        "risley_lattice/poly_dual.py": true,
+        "experiments/projective_global_bounds.py": true,
+        "experiments/optical_global_bounds.py": true
+      },
+      "exact_prior_intervals_unchanged": true,
+      "certificates": [
+        {
+          "record_index": 0,
+          "index": 0,
+          "name": "h1",
+          "sense": "lower",
+          "inequality_prefix": 45173,
+          "proposal_status": "HighsModelStatus.kTimeLimit",
+          "proposal_success": false,
+          "exact_bound": {
+            "numerator": "-1",
+            "denominator": "1"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 0,
+          "nonzero_inequality_multipliers": 0
+        },
+        {
+          "record_index": 1,
+          "index": 0,
+          "name": "h1",
+          "sense": "upper",
+          "inequality_prefix": 45173,
+          "proposal_status": "HighsModelStatus.kOptimal",
+          "proposal_success": true,
+          "exact_bound": {
+            "numerator": "1",
+            "denominator": "1"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 0,
+          "nonzero_inequality_multipliers": 0
+        },
+        {
+          "record_index": 2,
+          "index": 1,
+          "name": "h2",
+          "sense": "lower",
+          "inequality_prefix": 45173,
+          "proposal_status": "HighsModelStatus.kTimeLimit",
+          "proposal_success": false,
+          "exact_bound": {
+            "numerator": "-263460578201174021",
+            "denominator": "263460578201174016"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 2,
+          "nonzero_inequality_multipliers": 3
+        },
+        {
+          "record_index": 3,
+          "index": 1,
+          "name": "h2",
+          "sense": "upper",
+          "inequality_prefix": 45173,
+          "proposal_status": "HighsModelStatus.kTimeLimit",
+          "proposal_success": false,
+          "exact_bound": {
+            "numerator": "1",
+            "denominator": "1"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 0,
+          "nonzero_inequality_multipliers": 2
+        },
+        {
+          "record_index": 4,
+          "index": 2,
+          "name": "h3",
+          "sense": "lower",
+          "inequality_prefix": 45173,
+          "proposal_status": "HighsModelStatus.kTimeLimit",
+          "proposal_success": false,
+          "exact_bound": {
+            "numerator": "-263460578201174027",
+            "denominator": "263460578201174016"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 2,
+          "nonzero_inequality_multipliers": 4
+        },
+        {
+          "record_index": 5,
+          "index": 2,
+          "name": "h3",
+          "sense": "upper",
+          "inequality_prefix": 45173,
+          "proposal_status": "HighsModelStatus.kTimeLimit",
+          "proposal_success": false,
+          "exact_bound": {
+            "numerator": "1",
+            "denominator": "1"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 0,
+          "nonzero_inequality_multipliers": 0
+        },
+        {
+          "record_index": 6,
+          "index": 3,
+          "name": "a1",
+          "sense": "lower",
+          "inequality_prefix": 45173,
+          "proposal_status": "HighsModelStatus.kTimeLimit",
+          "proposal_success": false,
+          "exact_bound": {
+            "numerator": "-1",
+            "denominator": "1"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 0,
+          "nonzero_inequality_multipliers": 2
+        },
+        {
+          "record_index": 7,
+          "index": 3,
+          "name": "a1",
+          "sense": "upper",
+          "inequality_prefix": 45173,
+          "proposal_status": "HighsModelStatus.kTimeLimit",
+          "proposal_success": false,
+          "exact_bound": {
+            "numerator": "1",
+            "denominator": "1"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 0,
+          "nonzero_inequality_multipliers": 0
+        },
+        {
+          "record_index": 8,
+          "index": 4,
+          "name": "a2",
+          "sense": "lower",
+          "inequality_prefix": 45173,
+          "proposal_status": "HighsModelStatus.kTimeLimit",
+          "proposal_success": false,
+          "exact_bound": {
+            "numerator": "-1",
+            "denominator": "1"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 0,
+          "nonzero_inequality_multipliers": 2
+        },
+        {
+          "record_index": 9,
+          "index": 4,
+          "name": "a2",
+          "sense": "upper",
+          "inequality_prefix": 45173,
+          "proposal_status": "HighsModelStatus.kTimeLimit",
+          "proposal_success": false,
+          "exact_bound": {
+            "numerator": "1",
+            "denominator": "1"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 0,
+          "nonzero_inequality_multipliers": 2
+        },
+        {
+          "record_index": 10,
+          "index": 5,
+          "name": "a3",
+          "sense": "lower",
+          "inequality_prefix": 45173,
+          "proposal_status": "HighsModelStatus.kTimeLimit",
+          "proposal_success": false,
+          "exact_bound": {
+            "numerator": "-1",
+            "denominator": "1"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 0,
+          "nonzero_inequality_multipliers": 1
+        },
+        {
+          "record_index": 11,
+          "index": 5,
+          "name": "a3",
+          "sense": "upper",
+          "inequality_prefix": 45173,
+          "proposal_status": "HighsModelStatus.kTimeLimit",
+          "proposal_success": false,
+          "exact_bound": {
+            "numerator": "2377900603251621889",
+            "denominator": "2377900603251621888"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 0,
+          "nonzero_inequality_multipliers": 2
+        },
+        {
+          "record_index": 12,
+          "index": 6,
+          "name": "p1",
+          "sense": "lower",
+          "inequality_prefix": 45173,
+          "proposal_status": "HighsModelStatus.kTimeLimit",
+          "proposal_success": false,
+          "exact_bound": {
+            "numerator": "-1",
+            "denominator": "1"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 1,
+          "nonzero_inequality_multipliers": 2
+        },
+        {
+          "record_index": 13,
+          "index": 6,
+          "name": "p1",
+          "sense": "upper",
+          "inequality_prefix": 45173,
+          "proposal_status": "HighsModelStatus.kTimeLimit",
+          "proposal_success": false,
+          "exact_bound": {
+            "numerator": "1",
+            "denominator": "1"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 0,
+          "nonzero_inequality_multipliers": 2
+        },
+        {
+          "record_index": 14,
+          "index": 7,
+          "name": "p2",
+          "sense": "lower",
+          "inequality_prefix": 45173,
+          "proposal_status": "HighsModelStatus.kTimeLimit",
+          "proposal_success": false,
+          "exact_bound": {
+            "numerator": "-1",
+            "denominator": "1"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 0,
+          "nonzero_inequality_multipliers": 2
+        },
+        {
+          "record_index": 15,
+          "index": 7,
+          "name": "p2",
+          "sense": "upper",
+          "inequality_prefix": 45173,
+          "proposal_status": "HighsModelStatus.kTimeLimit",
+          "proposal_success": false,
+          "exact_bound": {
+            "numerator": "1",
+            "denominator": "1"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 0,
+          "nonzero_inequality_multipliers": 2
+        },
+        {
+          "record_index": 16,
+          "index": 8,
+          "name": "p3",
+          "sense": "lower",
+          "inequality_prefix": 45173,
+          "proposal_status": "HighsModelStatus.kTimeLimit",
+          "proposal_success": false,
+          "exact_bound": {
+            "numerator": "-373546153300393551456222956268798956534558024503555092401192232788444823422065317509710684675588148902373922541070618984378519941112775611206059719896400928982314297863665625544152883574891573663055532032382440192123720219105954138036428161626256019834456925908944087768201597448038024543317452020501882470915784979590704781769248251418805785243873847566272468535495880042939400579086647972812477046385057589286557331697304713276606428466017175990528410151266255178844513951762419612252639968859099287113344609166570366635446438923543193141982714978433260853",
+            "denominator": "15182442609290090878163828550491558131988331803161072508396368356103698967612237671963344014650213142898439947461509043251330621359531267029804408584076038840510300549253499891673139964869451493415411482481465421423499902139795809010744949187967755300933012068876849265309730124891053568449262411322870312380035735514086780744858609061366356635276674858495900394960711443024642377011516302249200426010299017959226624671972808428020566791518028868507686941940814571488391986965195538092624718779071226148259856270922986712358227975284413413688606720000000000"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 135,
+          "nonzero_inequality_multipliers": 145
+        },
+        {
+          "record_index": 17,
+          "index": 8,
+          "name": "p3",
+          "sense": "upper",
+          "inequality_prefix": 45173,
+          "proposal_status": "HighsModelStatus.kTimeLimit",
+          "proposal_success": false,
+          "exact_bound": {
+            "numerator": "81165673924322031101",
+            "denominator": "19023204826012975104"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 1,
+          "nonzero_inequality_multipliers": 5
+        },
+        {
+          "record_index": 18,
+          "index": 9,
+          "name": "n1",
+          "sense": "lower",
+          "inequality_prefix": 45173,
+          "proposal_status": "HighsModelStatus.kTimeLimit",
+          "proposal_success": false,
+          "exact_bound": {
+            "numerator": "-1",
+            "denominator": "1"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 0,
+          "nonzero_inequality_multipliers": 2
+        },
+        {
+          "record_index": 19,
+          "index": 9,
+          "name": "n1",
+          "sense": "upper",
+          "inequality_prefix": 45173,
+          "proposal_status": "HighsModelStatus.kTimeLimit",
+          "proposal_success": false,
+          "exact_bound": {
+            "numerator": "1",
+            "denominator": "1"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 0,
+          "nonzero_inequality_multipliers": 2
+        },
+        {
+          "record_index": 20,
+          "index": 10,
+          "name": "n2",
+          "sense": "lower",
+          "inequality_prefix": 45173,
+          "proposal_status": "HighsModelStatus.kTimeLimit",
+          "proposal_success": false,
+          "exact_bound": {
+            "numerator": "-1313895942090304944067634816280840169913927852052752063477091599807503646061751014651425528818756104697994606432941152825260484615919928271230066160389373860925336445383607270556199733580641737366944291353899678827576562851581938199700920933600069978678071279409439513787154919889655248463",
+            "denominator": "173191527362751279285860425985718156354929718961193400985943930327051249701678152002854989310977683456142015647676936741231940152000157533451442999815490213995874158871390001045138560178507003372243343936414685430138903124805673064061170683528444564282380346655960220467369258020042178560"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 45,
+          "nonzero_inequality_multipliers": 57
+        },
+        {
+          "record_index": 21,
+          "index": 10,
+          "name": "n2",
+          "sense": "upper",
+          "inequality_prefix": 45173,
+          "proposal_status": "HighsModelStatus.kTimeLimit",
+          "proposal_success": false,
+          "exact_bound": {
+            "numerator": "1",
+            "denominator": "1"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 0,
+          "nonzero_inequality_multipliers": 2
+        },
+        {
+          "record_index": 22,
+          "index": 11,
+          "name": "n3",
+          "sense": "lower",
+          "inequality_prefix": 45173,
+          "proposal_status": "HighsModelStatus.kTimeLimit",
+          "proposal_success": false,
+          "exact_bound": {
+            "numerator": "-1552981575718568713060190262716447",
+            "denominator": "85693180575428310468516894474240"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 5,
+          "nonzero_inequality_multipliers": 7
+        },
+        {
+          "record_index": 23,
+          "index": 11,
+          "name": "n3",
+          "sense": "upper",
+          "inequality_prefix": 45173,
+          "proposal_status": "HighsModelStatus.kTimeLimit",
+          "proposal_success": false,
+          "exact_bound": {
+            "numerator": "47460838472544913763429446996967",
+            "denominator": "47460838472544911584268336978985"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 1,
+          "nonzero_inequality_multipliers": 1
+        },
+        {
+          "record_index": 24,
+          "index": 12,
+          "name": "d_W",
+          "sense": "lower",
+          "inequality_prefix": 45173,
+          "proposal_status": "HighsModelStatus.kTimeLimit",
+          "proposal_success": false,
+          "exact_bound": {
+            "numerator": "-1",
+            "denominator": "1"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 0,
+          "nonzero_inequality_multipliers": 2
+        },
+        {
+          "record_index": 25,
+          "index": 12,
+          "name": "d_W",
+          "sense": "upper",
+          "inequality_prefix": 45173,
+          "proposal_status": "HighsModelStatus.kTimeLimit",
+          "proposal_success": false,
+          "exact_bound": {
+            "numerator": "1",
+            "denominator": "1"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 0,
+          "nonzero_inequality_multipliers": 2
+        },
+        {
+          "record_index": 26,
+          "index": 13,
+          "name": "gap",
+          "sense": "lower",
+          "inequality_prefix": 45173,
+          "proposal_status": "HighsModelStatus.kTimeLimit",
+          "proposal_success": false,
+          "exact_bound": {
+            "numerator": "-2251799813685249",
+            "denominator": "2251799813685248"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 0,
+          "nonzero_inequality_multipliers": 2
+        },
+        {
+          "record_index": 27,
+          "index": 13,
+          "name": "gap",
+          "sense": "upper",
+          "inequality_prefix": 45173,
+          "proposal_status": "HighsModelStatus.kTimeLimit",
+          "proposal_success": false,
+          "exact_bound": {
+            "numerator": "2377900603251621889",
+            "denominator": "2377900603251621888"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 0,
+          "nonzero_inequality_multipliers": 2
+        },
+        {
+          "record_index": 28,
+          "index": 14,
+          "name": "b_x",
+          "sense": "lower",
+          "inequality_prefix": 45173,
+          "proposal_status": "HighsModelStatus.kTimeLimit",
+          "proposal_success": false,
+          "exact_bound": {
+            "numerator": "-17188833317868861230062237",
+            "denominator": "467514281804094876155904"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 8,
+          "nonzero_inequality_multipliers": 10
+        },
+        {
+          "record_index": 29,
+          "index": 14,
+          "name": "b_x",
+          "sense": "upper",
+          "inequality_prefix": 45173,
+          "proposal_status": "HighsModelStatus.kTimeLimit",
+          "proposal_success": false,
+          "exact_bound": {
+            "numerator": "1482657054924405255195",
+            "denominator": "1482657054924405211136"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 0,
+          "nonzero_inequality_multipliers": 2
+        },
+        {
+          "record_index": 30,
+          "index": 15,
+          "name": "b_y",
+          "sense": "lower",
+          "inequality_prefix": 45173,
+          "proposal_status": "HighsModelStatus.kTimeLimit",
+          "proposal_success": false,
+          "exact_bound": {
+            "numerator": "-1",
+            "denominator": "1"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 0,
+          "nonzero_inequality_multipliers": 2
+        },
+        {
+          "record_index": 31,
+          "index": 15,
+          "name": "b_y",
+          "sense": "upper",
+          "inequality_prefix": 45173,
+          "proposal_status": "HighsModelStatus.kTimeLimit",
+          "proposal_success": false,
+          "exact_bound": {
+            "numerator": "19106180237329377",
+            "denominator": "18014398509481984"
+          },
+          "matched": true,
+          "nonzero_equality_multipliers": 1,
+          "nonzero_inequality_multipliers": 1
+        }
+      ],
+      "seconds": 3.327999999994063
+    }
+  ],
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "scope": "Serialized LP certificate replay only; no new physical existence or inverse claim",
+  "elapsed_seconds": 4.5310000000026776,
+  "total_certificates_replayed": 41,
+  "highs_proposal_review": {
+    "lower_equality_sign": "row_dual",
+    "upper_equality_sign": "-row_dual",
+    "inequality_sign": "max(0,-row_dual) for both senses",
+    "status_independent_certificate_valid": true,
+    "reason": "Any finite signed equality and nonnegative inequality multipliers give a valid bound after exact residual support over the finite box",
+    "numerical_dual_or_primal_valid_flags_required": false,
+    "feasibility_or_optimality_claim": false
+  },
+  "source_hashes": {
+    "experiments/global_bounds_audit.py": "88175f79e018af938b2616150c92fadf8ef4d99ead59c7619365749e53e49119",
+    "risley_lattice/highs_proposals.py": "cbe0202b4ab528f3c9f6368ab87c4be90c4c28377f37bac47eb1a53b52c77ee6"
+  }
+}

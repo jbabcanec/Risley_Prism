@@ -1,0 +1,330 @@
+{
+  "case": 162450,
+  "seed0": 424242,
+  "x18": [
+    0.14999939724578862,
+    -2.4187064391967277,
+    1.9557396084266405,
+    0.01601426466728826,
+    -17.11360713057696,
+    -6.6642654653515665,
+    4.42880244180462,
+    7.317060600458425,
+    13.960480699243902,
+    1.300000020110931,
+    1.342383513236784,
+    1.7403635892857217,
+    115.31932994488572,
+    13.303576117803862,
+    8.507944155611824,
+    7.849054242380129,
+    1.980067812970633,
+    -1.9080885509649539
+  ],
+  "mse": 1.978818156511527e-08,
+  "physical": {
+    "status": "certified_admissible",
+    "n_points": 1600,
+    "retained_samples": 1600,
+    "all_samples": true,
+    "margins": {
+      "tir": 0.71476994961204,
+      "fwd": 0.9356471923759005,
+      "graze": 0.9658402479382655
+    }
+  },
+  "stages": [
+    {
+      "stage": "archive-estimate",
+      "seconds": 0.0,
+      "info": null,
+      "unmasked_canonical_mse": 8.62841919969573e-05,
+      "physical": {
+        "status": "certified_admissible",
+        "n_points": 1600,
+        "retained_samples": 1600,
+        "all_samples": true,
+        "margins": {
+          "tir": 0.7148471374665853,
+          "fwd": 0.9356342996321804,
+          "graze": 0.965857721640252
+        }
+      }
+    },
+    {
+      "stage": "physical-dictionary",
+      "seconds": 0.42199999999138527,
+      "info": {
+        "status": "proposals",
+        "weak_prism": 0,
+        "saved_weak_angle_deg": -4.0176093825627656e-05,
+        "saved_weak_speed": -2.537990770102283,
+        "glass_proposal": 1.5518297498219316,
+        "background": [
+          -2.537990770102283,
+          -2.418706443142453,
+          1.9557396020009117,
+          0.0,
+          -17.113718427972934,
+          -6.665254354954864,
+          -7.553730766120371,
+          7.317050952168456,
+          13.960727789357065,
+          1.5518297498219316,
+          1.3423501875875754,
+          1.7399845722812892,
+          115.36108201958739,
+          13.273607299268694,
+          8.507689269880922,
+          7.848940890299203,
+          2.0397493099802997,
+          -1.853473313015698
+        ],
+        "background_physical_margins": {
+          "tir": 0.7148473691325457,
+          "fwd": 0.9356342281783321,
+          "graze": 0.9658577765381535
+        },
+        "nuisance_parameters": [
+          1,
+          2,
+          4,
+          5,
+          7,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "nuisance_rank": 14,
+        "nuisance_singular_values": [
+          1183704.3495000184,
+          854528.6161972142,
+          5828.158582184114,
+          5661.148938381029,
+          2403.485909479291,
+          1667.8145693024805,
+          183.20996230710847,
+          132.25667185270296,
+          55.014046934761424,
+          25.538953684756045,
+          18.402341207671583,
+          5.8184716333355375,
+          2.158848844759626,
+          0.21164588192265096
+        ],
+        "grid_points": 1121,
+        "refined_basins": 5,
+        "frequency_scores_evaluated": 1184,
+        "projected_background_norm2": 0.2761152358813011,
+        "response_norms": [
+          3460.263533253575,
+          3446.7772722880973
+        ],
+        "proposals": [
+          {
+            "frequency": 0.1499992380539683,
+            "phasor": [
+              0.0001516848600840236,
+              1.1756022083912707e-05
+            ],
+            "projected_linear_score": 6.338915464260131e-05,
+            "relative_linear_improvement": 0.9997704250022992,
+            "refinement_nfev": 10,
+            "refinement_success": true
+          },
+          {
+            "frequency": 0.1660727850085696,
+            "phasor": [
+              2.4511878831846956e-05,
+              -7.964392224141519e-06
+            ],
+            "projected_linear_score": 0.26819492736668094,
+            "relative_linear_improvement": 0.028684793467988925,
+            "refinement_nfev": 10,
+            "refinement_success": true
+          },
+          {
+            "frequency": 0.1291544645724362,
+            "phasor": [
+              -1.8938283157125464e-05,
+              6.153421210585971e-06
+            ],
+            "projected_linear_score": 0.27138864037475596,
+            "relative_linear_improvement": 0.017118198825424653,
+            "refinement_nfev": 11,
+            "refinement_success": true
+          },
+          {
+            "frequency": 0.1787276919555668,
+            "phasor": [
+              1.3818664126457037e-05,
+              -4.48995615031298e-06
+            ],
+            "projected_linear_score": 0.2735978882625781,
+            "relative_linear_improvement": 0.009117018156162887,
+            "refinement_nfev": 10,
+            "refinement_success": true
+          },
+          {
+            "frequency": -2.2696280824966477,
+            "phasor": [
+              -5.713632789419031e-06,
+              1.8564718303244047e-06
+            ],
+            "projected_linear_score": 0.275685266794236,
+            "relative_linear_improvement": 0.001557208843230753,
+            "refinement_nfev": 12,
+            "refinement_success": true
+          }
+        ],
+        "all18_must_be_released": true,
+        "accuracy_certified": false,
+        "scope": "First-order observation-only initializer; local background and frequency-grid completeness are not proved."
+      }
+    },
+    {
+      "stage": "dictionary-candidate-0/all18",
+      "seconds": 2.5469999999913853,
+      "info": {
+        "accepted": true,
+        "nfev": 237,
+        "message": "`xtol` termination condition is satisfied.",
+        "prefix_points": 200,
+        "baseline_mse": 2.076185200970656e-08,
+        "proposal_mse": 1.9788422136292667e-08,
+        "accuracy_certified": false
+      },
+      "unmasked_canonical_mse": 1.9788422136292667e-08,
+      "physical": {
+        "status": "certified_admissible",
+        "n_points": 1600,
+        "retained_samples": 1600,
+        "all_samples": true,
+        "margins": {
+          "tir": 0.714769975861532,
+          "fwd": 0.9356472914576182,
+          "graze": 0.9658402418419074
+        }
+      }
+    },
+    {
+      "stage": "dictionary-candidate-1/all18",
+      "seconds": 4.640999999988708,
+      "info": {
+        "accepted": true,
+        "nfev": 234,
+        "message": "`xtol` termination condition is satisfied.",
+        "prefix_points": 200,
+        "baseline_mse": 8.381183368289401e-05,
+        "proposal_mse": 1.978818156511527e-08,
+        "accuracy_certified": false
+      },
+      "unmasked_canonical_mse": 1.978818156511527e-08,
+      "physical": {
+        "status": "certified_admissible",
+        "n_points": 1600,
+        "retained_samples": 1600,
+        "all_samples": true,
+        "margins": {
+          "tir": 0.71476994961204,
+          "fwd": 0.9356471923759005,
+          "graze": 0.9658402479382655
+        }
+      }
+    },
+    {
+      "stage": "dictionary-candidate-2/all18",
+      "seconds": 5.98399999999674,
+      "info": {
+        "accepted": false,
+        "nfev": 42,
+        "message": "`xtol` termination condition is satisfied.",
+        "prefix_points": 200,
+        "baseline_mse": 8.481003722996546e-05,
+        "proposal_mse": 8.627624337461499e-05,
+        "accuracy_certified": false
+      },
+      "unmasked_canonical_mse": 8.481003722996546e-05,
+      "physical": {
+        "status": "certified_admissible",
+        "n_points": 1600,
+        "retained_samples": 1600,
+        "all_samples": true,
+        "margins": {
+          "tir": 0.7148365644961578,
+          "fwd": 0.9356374501201187,
+          "graze": 0.9658552161795757
+        }
+      }
+    },
+    {
+      "stage": "dictionary-candidate-3/all18",
+      "seconds": 8.171999999991385,
+      "info": {
+        "accepted": true,
+        "nfev": 249,
+        "message": "`xtol` termination condition is satisfied.",
+        "prefix_points": 200,
+        "baseline_mse": 8.549961931238787e-05,
+        "proposal_mse": 1.978818426282972e-08,
+        "accuracy_certified": false
+      },
+      "unmasked_canonical_mse": 1.978818426282972e-08,
+      "physical": {
+        "status": "certified_admissible",
+        "n_points": 1600,
+        "retained_samples": 1600,
+        "all_samples": true,
+        "margins": {
+          "tir": 0.714769942349775,
+          "fwd": 0.9356471617157416,
+          "graze": 0.9658402498486625
+        }
+      }
+    },
+    {
+      "stage": "dictionary-candidate-4/all18",
+      "seconds": 9.077999999994063,
+      "info": {
+        "accepted": false,
+        "nfev": 42,
+        "message": "`xtol` termination condition is satisfied.",
+        "prefix_points": 200,
+        "baseline_mse": 8.615182928379915e-05,
+        "proposal_mse": 8.615585403469441e-05,
+        "accuracy_certified": false
+      },
+      "unmasked_canonical_mse": 8.615182928379915e-05,
+      "physical": {
+        "status": "certified_admissible",
+        "n_points": 1600,
+        "retained_samples": 1600,
+        "all_samples": true,
+        "margins": {
+          "tir": 0.7148485792866174,
+          "fwd": 0.9356355335563943,
+          "graze": 0.9658580633087224
+        }
+      }
+    }
+  ],
+  "seconds": 9.10899999999674,
+  "complete": true,
+  "reason": "bounded candidate protocol completed",
+  "source_hashes": {
+    "risley_lattice/physical_weak_dictionary.py": "81abff74a0a66d7df929642e42c5e3115a5b630cfbcb154dd24df5c621ce67bc",
+    "risley_lattice/separable.py": "a4e60662ad8659ad823b00d2b9c80117e89a3924108b8ee08b1637487c982119",
+    "risley_lattice/precision.py": "80233fd353bc9d4ccba1e9e76ba9cf758886eb05efa0c5e372ee9e21514ea1d1",
+    "risley_lattice/solve.py": "82b46cd95e52ddb3eb9b4ddcf148c7f34f2d73595192febfdc502fa00f0fe6b5",
+    "risley_lattice/fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+    "experiments/full18_targeted_recovery.py": "7e713a7a418c820fc5fe9e646844392641faba5cf8235a53d9bd21836658f854"
+  },
+  "all18_released": true,
+  "truth_read_by_worker": false
+}

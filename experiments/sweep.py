@@ -29,16 +29,24 @@ os.environ.setdefault('OMP_NUM_THREADS', '1')
 os.environ.setdefault('MKL_NUM_THREADS', '1')
 os.environ.setdefault('OPENBLAS_NUM_THREADS', '1')
 
+import re
 import sys, json, time, argparse
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 import numpy as np
 from risley_lattice import (DT, FS, vec2pat, pat_P, case_at, truth_margins,
                             solve18, extract_speeds, spectral_certificate,
-                            certify_success)
+                            spectral_fisher, certify_success)
 from risley_lattice.model import battery_cases_P
 
 OUTDIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'results')
+
+# Directories holding results from EARLIER runs (possibly a different tag or a
+# different cases-per-file layout). Cases already recorded there are skipped,
+# so a re-launch never recomputes work you have already paid for. Only rows
+# that carry the full modern schema (x18 present) count as done.
+RESUME_DIRS = []
+_LISTDIR_CACHE = {}
 
 
 def make_pattern(tc, T, snr_db=None, noise_rng=None):
@@ -58,12 +66,22 @@ def condense_cert(reasons):
     return out
 
 
+def _parse_t_req(reasons):
+    """Extract the maximum certified T_req from reason strings."""
+    vals = [int(m.group(1))
+            for r in reasons
+            for m in [re.search(r'need T >= (\d+)', r)] if m]
+    return max(vals) if vals else None
+
+
 def solve_once(tc, T, snr_db, noise_rng, with_bounds=False):
     t0 = time.time()
     pat = make_pattern(tc, T, snr_db, noise_rng)
     x18, mse, how, info = solve18(pat)
     err = float(np.max(np.abs(x18 - tc))) if x18 is not None else 1e9
     row = {'T': T, 'err': err, 'mse': float(mse), 'how': how,
+           'x18': x18.tolist() if x18 is not None else None,
+           'min_cycles': float(np.min(np.abs(tc[:3])) * T),
            'secs': round(time.time() - t0, 2),
            'res_clean': info.get('res_clean'),
            'overload': bool(info.get('overload_retry', False)),
@@ -74,12 +92,26 @@ def solve_once(tc, T, snr_db, noise_rng, with_bounds=False):
             N_est = info.get('gens_partial')
         if N_est is not None and len(np.atleast_1d(N_est)):
             try:
-                reasons, _sg = spectral_certificate(pat, N_est, info)
+                reasons, sig_g = spectral_certificate(pat, N_est, info)
                 row['cert'] = condense_cert(reasons)
+                row['T_req'] = _parse_t_req(reasons)
+                row['sigma_N'] = float(sig_g.max()) if len(sig_g) else None
             except Exception as ex:
                 row['cert'] = [f'cert-error {type(ex).__name__}']
+                row['T_req'] = None
+                row['sigma_N'] = None
+            # min_amp: minimum prism fundamental amplitude from Fisher fit
+            try:
+                mask = info.get('mask', np.ones(len(pat), bool))
+                _, _, amp, _, _ = spectral_fisher(pat, N_est, mask)
+                row['min_amp'] = float(amp.min()) if len(amp) else None
+            except Exception:
+                row['min_amp'] = None
         else:
             row['cert'] = ['no-generators']
+            row['T_req'] = None
+            row['sigma_N'] = None
+            row['min_amp'] = None
     elif with_bounds:
         smask = info.get('mask', np.ones(len(pat), bool))
         rmask = np.repeat(smask, 2)
@@ -95,19 +127,67 @@ def solve_once(tc, T, snr_db, noise_rng, with_bounds=False):
     return row, err
 
 
+def _resume_paths(path, args):
+    """This shard's own file, plus any file in RESUME_DIRS whose case range
+    overlaps [start, start+count). Filenames encode their start index, so the
+    overlap test is a cheap string parse -- no need to open 40k files."""
+    yield path
+    lo, hi = args.start, args.start + args.count
+    pref = f'sweep_{args.exp}_'
+    for d in RESUME_DIRS:
+        if not os.path.isdir(d):
+            continue
+        names = _LISTDIR_CACHE.get(d)
+        if names is None:
+            try:
+                names = os.listdir(d)
+            except OSError:
+                names = []
+            _LISTDIR_CACHE[d] = names   # legacy dir can hold 50k+ entries
+        for nm in names:
+            if not (nm.startswith(pref) and nm.endswith('.jsonl')):
+                continue
+            try:
+                s0 = int(nm[:-len('.jsonl')].rsplit('_', 1)[1])
+            except (ValueError, IndexError):
+                continue
+            if lo <= s0 < hi:
+                yield os.path.join(d, nm)
+
+
+def _load_done(path, args):
+    """(case, snr) keys already computed. A row only counts if it carries the
+    modern schema -- rows from before x18 was added are recomputed, which is
+    the whole point of the re-run."""
+    done = set()
+    for p in _resume_paths(path, args):
+        if not os.path.exists(p):
+            continue
+        try:
+            fh = open(p)
+        except OSError:
+            continue
+        with fh as f:
+            for line in f:
+                try:
+                    r = json.loads(line)
+                except Exception:
+                    continue
+                trail = r.get('trail') or []
+                if trail and 'x18' not in trail[0]:
+                    continue          # pre-x18 row: redo it
+                try:
+                    done.add((r['case'], r.get('snr')))
+                except KeyError:
+                    pass
+    return done
+
+
 def run(args):
     os.makedirs(OUTDIR, exist_ok=True)
     path = os.path.join(
         OUTDIR, f'sweep_{args.exp}_{args.tag}_{args.start:07d}.jsonl')
-    done = set()
-    if os.path.exists(path):
-        with open(path) as f:
-            for line in f:
-                try:
-                    r = json.loads(line)
-                    done.add((r['case'], r.get('snr')))
-                except Exception:
-                    pass
+    done = _load_done(path, args)
     fout = open(path, 'a')
     snrs = args.snr if args.exp == 'noise' else [None]
     for i in range(args.start, args.start + args.count):

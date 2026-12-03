@@ -1,0 +1,112 @@
+{
+ "date": "2026-09-18",
+ "scope": "identifiability theory: Layer 1 proved (Lemmas A, B, C), Assumption T certified per instance (28/28 admissible), Layer 2 rotor constants, torus-route floor, decomposition contest, exact elimination per instance",
+ "archive_input": false,
+ "search": false,
+ "files": {
+  "risley_lattice/monotone.py": {
+   "sha256": "f7cadf43a98d60dd72698e9ac93fa72a75c2f3c775f1071e345946c3c01d36e9",
+   "bytes": 10907
+  },
+  "risley_lattice/chainjac.py": {
+   "sha256": "bf8a32d8edcf370e8fe5237ea517d1cfb4af1759a981bb608f45b7433465f5f8",
+   "bytes": 10008
+  },
+  "risley_lattice/ordering.py": {
+   "sha256": "20d84bbd91a3896b23c8bdf3ffd0622c364375ad85dac315834413ab339895f9",
+   "bytes": 3258
+  },
+  "experiments/identifiability_lemmas.py": {
+   "sha256": "cb083ad0f63b14f662874743f425fa023ee6dd55093f22470f3a555ba4328258",
+   "bytes": 5510
+  },
+  "experiments/identifiability_layer2.py": {
+   "sha256": "9907f68815bb81a602f942b6f50a1be28ecf66478f8bea57ab166b84154b2821",
+   "bytes": 6844
+  },
+  "experiments/identifiability_decomp.py": {
+   "sha256": "02d28a539e82d873aa8f38e80ad57963a27b0d46d55f7defe61b6f5b6bbb14d3",
+   "bytes": 8744
+  },
+  "experiments/certify_tilt_monotone.py": {
+   "sha256": "2d7ca28077058cab1c95448b4c0b660de0700d45253c0c08db9666960cbe1142",
+   "bytes": 5766
+  },
+  "experiments/lemma_c_elimination.py": {
+   "sha256": "218938187d9b5a67e10bc03fd6e28608d22c30e1a124928d22875dcb49d6c7a9",
+   "bytes": 6776
+  },
+  "paper/IDENTIFIABILITY_THEORY_2026_09_18.md": {
+   "sha256": "5756690d13f7c29b9bf71c829cc27edca68c418e5dbab5de9e2dd77860174478",
+   "bytes": 26129
+  },
+  "experiments/results/identifiability_2026_09_18\\decomp.json": {
+   "sha256": "acf293779546bbd3aede715251dc07a43b51835b033e371cea0345bbd4f06676",
+   "bytes": 3111
+  },
+  "experiments/results/identifiability_2026_09_18\\inject.json": {
+   "sha256": "8eba068989564b9a24bf4cac4772d0dbeee40ee233ea9800b751a213f05cab90",
+   "bytes": 287
+  },
+  "experiments/results/identifiability_2026_09_18\\lemma_c_elimination.json": {
+   "sha256": "30f57ba262cb94c7524c04602a56da626dea2823f1a6157107a2ec2b2870ba87",
+   "bytes": 974
+  },
+  "experiments/results/identifiability_2026_09_18\\lemma_c_elimination_degenerate.json": {
+   "sha256": "db9310b48cd8df1af056d5f709f5425fb1748c8666bc1c45de3a70cd6b941a46",
+   "bytes": 510
+  },
+  "experiments/results/identifiability_2026_09_18\\polarization.json": {
+   "sha256": "1a1fb4154699d0981e1acb495400218efcefb4fefc9bdca7ade5a7e546f13205",
+   "bytes": 2456
+  },
+  "experiments/results/identifiability_2026_09_18\\rotor.json": {
+   "sha256": "6dc70dc987b1298670c2307f6847c344dc1ca37362621a61fced59a6d491e1aa",
+   "bytes": 6025
+  },
+  "experiments/results/identifiability_2026_09_18\\taylor.json": {
+   "sha256": "dd0d7bd4ee0b8b2b166142cbead4bf073db5caef02356da98cca2f242a03b409",
+   "bytes": 258
+  },
+  "experiments/results/identifiability_2026_09_18\\tilt_monotone_certificates.json": {
+   "sha256": "c7dddca9d1174c08424e9022286c8e9076c41ef9be0aaaf2aaaf4358b423f212",
+   "bytes": 12686
+  },
+  "experiments/results/identifiability_2026_09_18\\torus.json": {
+   "sha256": "7d85a322df0824896f5b9cd12d3eaea76fef6f278ec4a7107bb0c582ec4e0c5c",
+   "bytes": 3965
+  }
+ },
+ "note": "one-axis five-coefficient map is exactly two-to-one on the recorded example; two-axis map numerically injective",
+ "updates": [
+  {
+   "date": "2026-09-20",
+   "note": "Lemma D, chain position, Theorem 2 (qualitative), two-axis exact certificate; T5 still open; Theorem T exact for all prisms; Theorems 1' and 2' (continuous record, any window)",
+   "sha256": {
+    "experiments/identifiability_lemmas.py": "cfdc40ed4c72a71edb1371b1ea6be344f6b0f43f676352552768dc2de00b51bb",
+    "experiments/lemma_c_elimination.py": "218938187d9b5a67e10bc03fd6e28608d22c30e1a124928d22875dcb49d6c7a9",
+    "experiments/lemma_c_two_axis.py": "0f0f26ed82c5574164382476faf4a9cb3b77c14b2993aee3f88ba9edce119c3a",
+    "experiments/results/identifiability_2026_09_18/dominance.json": "a9c2b724579f4d5be70a6e3930578e633d72cddfe196aa901185020eb6e24ff9",
+    "experiments/results/identifiability_2026_09_18/lemma_c_two_axis.json": "e56b527dd5902640c5b312e6a29f783f4fbfcd4b0f0e514c532bc90b384ccc1c",
+    "paper/IDENTIFIABILITY_THEORY_2026_09_18.md": "1d4f806963c49497debec66a2c80edbfad2a70392e5475cc1cb88c00416fb753",
+    "experiments/tilt_monotone_exact.py": "50631d460347762ae917ed0261a34a62cd142e7b3503cf865d303f4b6973955b",
+    "experiments/results/identifiability_2026_09_18/tilt_exact_verify.json": "c45185b986fe247aecff44f1061afd6d0bc58aebddb96e339b9cab7145d44660",
+    "experiments/results/identifiability_2026_09_18/tilt_exact_battery.json": "7f293b61532ae362051bc7b1e568ead0415f3feab542140514fd02b3ce473944"
+   }
+  },
+  {
+   "date": "2026-09-21",
+   "note": "layer stripping (constructive Theorem 1), Theorem 3 (inert prisms), strata and strip checks; T5 still open; rigor pass on Lemma C; torus coverage probe and hunt plan",
+   "sha256": {
+    "paper/IDENTIFIABILITY_THEORY_2026_09_18.md": "06515e3a7120b4d507a24f4f700b0a5727c63e46662e7349d9095dac4a63329c",
+    "experiments/identifiability_lemmas.py": "89d9dd68def6c5c3fc27b6ae26284b6676a17cf1722e32dc88142ffd79d0eb94",
+    "experiments/results/identifiability_2026_09_18/strata.json": "1af79f8e22639249ed45720fd75342acee79b9b2e812cde17369d3d9f12312fb",
+    "experiments/results/identifiability_2026_09_18/strip.json": "3bc57b09dafa1d7aebc81c49633b913b285f8c73a205b7291ca7775310df1dca",
+    "experiments/results/identifiability_2026_09_18/continuation.json": "ca97282e65eb29ce6e1552fbf7f7ee10810e4a33de202a68ef2174e53d03f665",
+    "paper/T5_HUNT_PLAN_2026_09_21.md": "718919c098e8df5b25e3face8717a962991cdbd4ad5d957489da1abc65ae8c35",
+    "experiments/identifiability_layer2.py": "fd8dc09f15e1e89b7cf84df4fddaa9bb866212aebc97ab1983b784887d926cef",
+    "experiments/results/identifiability_2026_09_18/coverage.json": "a23fd499889c84b8fb77a41d915ce2be0c5bf916ca653c3025d21b2eca16ece3"
+   }
+  }
+ ]
+}

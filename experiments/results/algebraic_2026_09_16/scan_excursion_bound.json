@@ -1,0 +1,125 @@
+{
+  "completed": true,
+  "certificate": {
+    "excluded": true,
+    "exact_arithmetic": true,
+    "collective": true,
+    "radius": "1933/250000",
+    "eta": "1/1000000",
+    "axis": 0,
+    "coordinate_ranges": [
+      "11782067803686465/562949953421312",
+      "39379970329763729/2251799813685248"
+    ],
+    "observed_excursion": "11782067803686465/562949953421312",
+    "required_physical_excursion": "184094791840414971209/8796093022208000000",
+    "strict_exclusion_gap": "1019625855099547255962039366912580429/645337358555532202920362849075200000000",
+    "envelope": {
+      "radius": "1933/250000",
+      "constant_reference_error": "12577833422837907049411945791879/1202034500530980905369600000000",
+      "pairwise_excursion_upper": "12577833422837907049411945791879/601017250265490452684800000000",
+      "stages": [
+        {
+          "prism": 1,
+          "flat_entry_error": "0",
+          "glass_slope_error": "0",
+          "air_slope_error": "195233/12800000",
+          "tilted_exit_error": "214563/5726804",
+          "next_flat_error": "1173264123999/3665154560000",
+          "flat_reference_exit_abs_upper": "37/4",
+          "next_gap_upper": "15"
+        },
+        {
+          "prism": 2,
+          "flat_entry_error": "1173264123999/3665154560000",
+          "glass_slope_error": "1757097/200000000",
+          "air_slope_error": "195233/6400000",
+          "tilted_exit_error": "22080065332967169/52474054487065600",
+          "next_flat_error": "51696392855286173052231/52474054487065600000000",
+          "flat_reference_exit_abs_upper": "18",
+          "next_gap_upper": "15"
+        },
+        {
+          "prism": 3,
+          "flat_entry_error": "51696392855286173052231/52474054487065600000000",
+          "glass_slope_error": "1757097/100000000",
+          "air_slope_error": "585699/12800000",
+          "tilted_exit_error": "1382875552199724219713121/1202034500530980905369600",
+          "next_flat_error": "12577833422837907049411945791879/1202034500530980905369600000000",
+          "flat_reference_exit_abs_upper": "107/4",
+          "next_gap_upper": "200"
+        }
+      ]
+    },
+    "conclusion": "Every compatible system has max_i |tan(ax_i)| > radius",
+    "nuisance_parameters_fixed": 0,
+    "individual_coordinate_recovery": false,
+    "scope": "Reduced exact three-prism model and full declared nuisance prior; deterministic eta required",
+    "grid_denominator": 1000000,
+    "largest_excluded_point_on_declared_grid": true
+  },
+  "native_degree_lower": "7611035824702023/17187500000000000",
+  "native_degree_conversion": "atan(r)>=r-r^3/3, pi<22/7; wedge-angle prior is inside (-90,90) degrees",
+  "next_grid_point": "7733/1000000",
+  "next_grid_point_strict_gap": "-46701740616411229631519481168746761199/41301526039775864878924609827635200000000",
+  "next_grid_point_interpretation": "This analytic inequality does not exclude it; no feasibility claim",
+  "observations_exact": [
+    [
+      "5201833825445801/281474976710656",
+      "-5856851594963741/2251799813685248"
+    ],
+    [
+      "4305615411446909/281474976710656",
+      "152750250241331/17592186044416"
+    ],
+    [
+      "2566353842196089/281474976710656",
+      "8340767255681463/562949953421312"
+    ],
+    [
+      "2558284631248263/562949953421312",
+      "487600323077723/35184372088832"
+    ],
+    [
+      "6042755564149527/1125899906842624",
+      "4822666474300807/562949953421312"
+    ],
+    [
+      "6688105547732185/562949953421312",
+      "2102280140856721/562949953421312"
+    ],
+    [
+      "1430272361179917/70368744177664",
+      "7632546078522787/2251799813685248"
+    ],
+    [
+      "1792544054366841/70368744177664",
+      "8682977273572075/1125899906842624"
+    ],
+    [
+      "6527538038308697/281474976710656",
+      "7343577778907037/562949953421312"
+    ],
+    [
+      "1011238443698039/70368744177664",
+      "8380779683699997/562949953421312"
+    ]
+  ],
+  "observation_source": "Exact binary64 rational values saved by the ten-sample diagnostic",
+  "eta_source": "Saved deterministic 1e-6 allowance; no statistical confidence interpretation",
+  "compatible_exact_forward_witness": "projective_exact_witness.json",
+  "all_nuisance_parameters_retain_full_prior": true,
+  "individual_parameter_bound": false,
+  "physical_region_excluded": "all three |tan(ax_i)| <= radius, with all other coordinates free in their full priors",
+  "theorem_source": "paper/SCAN_EXCURSION_BOUND.md",
+  "mathematical_scope": "Reduced exact model and original physical prior; model equivalence and stated eta are dependencies",
+  "forward_model_evaluations": 0,
+  "optimizer_runs": 0,
+  "exact_arithmetic_seconds": 0.01600000000325963,
+  "source_sha256": {
+    "experiments\\scan_excursion_check.py": "5b946ab775be993ea48431bfa487610ebb4a699a79c9b050d60eed87ccd40d42",
+    "experiments\\results\\algebraic_2026_09_16\\sparse_moment_ten_check.json": "e8f02f3cf84d2b8536042bef94a86fb6db9e8a863a1ffa8d27498ce55d012e91",
+    "risley_lattice\\scan_excursion.py": "1c5612bb562c6eca8e49c6a744bb3274627564f81d9a9dcefdf37bab23592eea",
+    "paper\\SCAN_EXCURSION_BOUND.md": "595b9c084b7384873cd88a5de0388e2392fb91ab4d382314ccf3de4a04a05930"
+  }
+}

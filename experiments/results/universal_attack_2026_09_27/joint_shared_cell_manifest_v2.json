@@ -1,0 +1,222 @@
+{
+  "date": "2026-09-27",
+  "phase": "joint_shared_cell_followthrough",
+  "prior_snapshot": {
+    "path": "experiments/results/universal_attack_2026_09_27/parallel_attack_manifest.json",
+    "sha256": "ef64800e9c4d92838de63f1f0fc79bd51d89482b884e9b73d7817fde1dc657c5",
+    "preserved": true
+  },
+  "previous_immutable_sources_unchanged": [
+    "experiments/composed_clipping_control_2026_09_27.py",
+    "experiments/correlative_cover_control_2026_09_27.py",
+    "experiments/finite_record_event_control_2026_09_27.py",
+    "experiments/finite_saddle_escape_control_2026_09_27.py",
+    "experiments/finite_saddle_escape_independent_audit_2026_09_27.py",
+    "experiments/inverse_graph_control_2026_09_27.py",
+    "experiments/inverse_graph_correlative_audit_2026_09_27.py",
+    "experiments/inverse_graph_rotor_audit_2026_09_27.py",
+    "experiments/isa_dependency_floor_control_2026_09_27.py",
+    "experiments/polynomial_contractor_control_2026_09_27.py",
+    "experiments/reduced_rotor_ports_control_2026_09_27.py",
+    "experiments/reduced_rotor_ports_independent_audit_2026_09_27.py",
+    "experiments/rotor_cell_control_2026_09_27.py",
+    "experiments/rotor_cell_independent_audit_2026_09_27.py",
+    "experiments/rotor_contractor_integration_2026_09_27.py",
+    "experiments/rotor_disk_feasibility_control_2026_09_27.py",
+    "experiments/wide_angle_operator_control_2026_09_27.py",
+    "experiments/wide_angle_research_control_2026_09_27.py",
+    "paper/COMPOSED_CLIPPING_CERTIFICATE_2026_09_27.md",
+    "paper/COMPOSED_CLIPPING_INDEPENDENT_AUDIT_2026_09_27.md",
+    "paper/FINITE_RECORD_ATTACK_2026_09_27.md",
+    "paper/FINITE_RECORD_RESEARCH_2026_09_27.md",
+    "paper/FINITE_SADDLE_ESCAPE_INDEPENDENT_AUDIT_2026_09_27.md",
+    "paper/GLOBAL_INVERSION_RESEARCH_2026_09_27.md",
+    "paper/INVERSE_GRAPH_ATTACK_2026_09_27.md",
+    "paper/REDUCED_ROTOR_PORTS_2026_09_27.md",
+    "paper/REDUCED_ROTOR_PORTS_INDEPENDENT_AUDIT_2026_09_27.md",
+    "paper/ROTOR_CELL_EXCLUSION_2026_09_27.md",
+    "paper/ROTOR_CELL_INDEPENDENT_AUDIT_2026_09_27.md",
+    "paper/ROTOR_DISK_CERTIFICATES_2026_09_27.md",
+    "paper/SHARED_POLYNOMIAL_CONTRACTORS_2026_09_27.md",
+    "paper/SPARSE_GLOBAL_RESEARCH_2026_09_27.md",
+    "paper/WIDE_ANGLE_INDEPENDENT_AUDIT_2026_09_27.md",
+    "paper/WIDE_ANGLE_OPERATOR_ATTACK_2026_09_27.md",
+    "paper/WIDE_ANGLE_RESEARCH_2026_09_27.md",
+    "risley_lattice/composed_clipping_certificate_2026_09_27.py",
+    "risley_lattice/correlative_cover.py",
+    "risley_lattice/polynomial_contractors.py",
+    "risley_lattice/reduced_rotor_ports.py",
+    "risley_lattice/rotor_cell_exclusion.py",
+    "risley_lattice/rotor_disk_feasibility.py",
+    "risley_lattice/rotor_event_projection.py"
+  ],
+  "explicitly_recorded_earlier_note_revision": {
+    "paper/FINITE_FEASIBLE_SADDLE_ESCAPE_2026_09_27.md": {
+      "previous_sha256": "6db2750568c677d885eb7ea333e695452bc98bfc4fc2fc0dfa30e27a042512ff",
+      "current_sha256": "b9c9626dc9a9e002a377a25afa83d0fcf85efe8e7a9f03e66bed338ec11f2622",
+      "reason": "Prior note differs from historical snapshot; preserved and separately rechecked",
+      "current_scalar_audit": "experiments/results/universal_attack_2026_09_27/finite_saddle_snapshot_recheck.json"
+    }
+  },
+  "historical_bindings_superseded_by_new_recheck": [
+    {
+      "report": "experiments/results/constructive_turbo_2026_09_27/finite_saddle_escape_independent_audit.json",
+      "source": "paper/FINITE_FEASIBLE_SADDLE_ESCAPE_2026_09_27.md",
+      "historical_sha256": "6db2750568c677d885eb7ea333e695452bc98bfc4fc2fc0dfa30e27a042512ff",
+      "current_sha256": "b9c9626dc9a9e002a377a25afa83d0fcf85efe8e7a9f03e66bed338ec11f2622"
+    }
+  ],
+  "previous_reports_unchanged": 18,
+  "team_slots_used": 4,
+  "specialist_subagents": 3,
+  "full18_reconstruction": "OPEN",
+  "fifteen_degree_general_inverse": "OPEN",
+  "new_optical_records_evaluated": 0,
+  "new_physical_recovery_trials": 0,
+  "reports": [
+    {
+      "path": "experiments/results/universal_attack_2026_09_27/rotor_bernstein_control.json",
+      "sha256": "31dc47b90e96e4843bbfb575ebc2c35b05ab1188383edb0832c78373e86c5007",
+      "verified_source_bindings": [
+        "experiments\\rotor_bernstein_control_2026_09_27.py",
+        "risley_lattice\\polynomial_contractors.py",
+        "risley_lattice\\rotor_bernstein_2026_09_27.py",
+        "risley_lattice\\rotor_cell_exclusion.py",
+        "risley_lattice\\rotor_disk_feasibility.py"
+      ],
+      "passed_within_stated_nonoptical_scope": true
+    },
+    {
+      "path": "experiments/results/universal_attack_2026_09_27/shared_rotor_lp_integration.json",
+      "sha256": "0ac50ed8a2586e932018ff8235fc78a1153f29366aac07b9a6aca14b162c14b4",
+      "verified_source_bindings": [
+        "experiments\\shared_rotor_lp_integration_2026_09_27.py",
+        "risley_lattice\\poly_dual.py",
+        "risley_lattice\\polynomial_contractors.py",
+        "risley_lattice\\polynomial_lp.py",
+        "risley_lattice\\rotor_bernstein_2026_09_27.py",
+        "risley_lattice\\rotor_cell_exclusion.py",
+        "risley_lattice\\verified_lp_contractor_2026_09_27.py"
+      ],
+      "passed_within_stated_nonoptical_scope": true
+    },
+    {
+      "path": "experiments/results/universal_attack_2026_09_27/joint_cell_control.json",
+      "sha256": "02ffe37cd2b95d2f1ed6ab2a3e0493233002b1a16cadf54b8230b5da6b42973f",
+      "verified_source_bindings": [
+        "experiments/joint_cell_control_2026_09_27.py",
+        "risley_lattice/joint_cell_2026_09_27.py",
+        "risley_lattice/polynomial_contractors.py",
+        "risley_lattice/reduced_rotor_ports.py",
+        "risley_lattice/rotor_bernstein_2026_09_27.py",
+        "risley_lattice/rotor_cell_exclusion.py",
+        "risley_lattice/verified_lp_contractor_2026_09_27.py"
+      ],
+      "passed_within_stated_nonoptical_scope": true
+    },
+    {
+      "path": "experiments/results/constructive_turbo_2026_09_27/verified_lp_contractor_2026_09_27.json",
+      "sha256": "9e446db650d3b50a07558d6c681ab0738976ecd1b78f814e1f71e2eab39bfda8",
+      "verified_source_bindings": [
+        "experiments\\verified_lp_contractor_2026_09_27_control.py",
+        "risley_lattice\\verified_lp_contractor_2026_09_27.py"
+      ],
+      "passed_within_stated_nonoptical_scope": true
+    },
+    {
+      "path": "experiments/results/constructive_turbo_2026_09_27/joint_cell_independent_audit.json",
+      "sha256": "78d61ac6498b2b2f02f42cb3779347e1a218bc40b63959da93bc3ec6cc558d3a",
+      "verified_source_bindings": [
+        "experiments\\joint_cell_independent_audit_2026_09_27.py",
+        "experiments\\shared_rotor_lp_integration_2026_09_27.py",
+        "paper\\JOINT_CELL_INDEPENDENT_AUDIT_2026_09_27.md",
+        "risley_lattice\\joint_cell_2026_09_27.py",
+        "risley_lattice\\poly_dual.py",
+        "risley_lattice\\polynomial_contractors.py",
+        "risley_lattice\\polynomial_lp.py",
+        "risley_lattice\\reduced_rotor_ports.py",
+        "risley_lattice\\reduced_transfer_graph.py",
+        "risley_lattice\\rotor_bernstein_2026_09_27.py",
+        "risley_lattice\\rotor_cell_exclusion.py",
+        "risley_lattice\\verified_lp_contractor_2026_09_27.py"
+      ],
+      "passed_within_stated_nonoptical_scope": true
+    },
+    {
+      "path": "experiments/results/constructive_turbo_2026_09_27/joint_cell_lp_budget_review.json",
+      "sha256": "f65dfbe8e3cfbe3026ecdaad973b106f0275b615517125e2ce8ca29bf3edaaa0",
+      "verified_source_bindings": [
+        "experiments\\joint_cell_lp_budget_review_2026_09_27.py",
+        "risley_lattice\\joint_cell_2026_09_27.py",
+        "risley_lattice\\verified_lp_contractor_2026_09_27.py"
+      ],
+      "passed_within_stated_nonoptical_scope": true
+    },
+    {
+      "path": "experiments/results/universal_attack_2026_09_27/finite_saddle_snapshot_recheck.json",
+      "sha256": "ca20ed2e07e9945c815316e71b7d9147d583309b55df6b308f07323b6f0bafb6",
+      "verified_source_bindings": [
+        "experiments\\finite_saddle_escape_control_2026_09_27.py",
+        "experiments\\finite_saddle_escape_independent_audit_2026_09_27.py",
+        "experiments\\finite_saddle_snapshot_recheck_2026_09_27.py",
+        "paper\\FINITE_FEASIBLE_SADDLE_ESCAPE_2026_09_27.md",
+        "paper\\FINITE_SADDLE_ESCAPE_INDEPENDENT_AUDIT_2026_09_27.md"
+      ],
+      "passed_within_stated_nonoptical_scope": true
+    }
+  ],
+  "files": {
+    "DIARY.md": "84a68fa804d896b661a7ec58e9570de09d281ef2552efc3837eb795796886e2e",
+    "HANDOFF.md": "35795e9ad20bb0b15c1380820f544193698f447d47c33e0a9e644fe9f033de94",
+    "experiments/joint_cell_control_2026_09_27.py": "b556764e789147005dcaaee48456ba24982d43f1f6828e49eaa97196940710b5",
+    "experiments/joint_shared_cell_manifest_2026_09_27.py": "4ab921d9f9c9deee7822ec4c3ffd8be00f9dfb5d4f6ab964b00ad427e44ecbac",
+    "experiments/results/universal_attack_2026_09_27/research/bernstein_rational_crossref.json": "195bb49c661776804e766a2ad6daed4bcfc64e13402d819d70877c156da65f28",
+    "experiments/results/universal_attack_2026_09_27/rotor_bernstein_full_span_observation.json": "18eff1e349d6d6082f5a9241917125c466eff013c1ae98a84a874e725fd11c9b",
+    "experiments\\finite_saddle_escape_control_2026_09_27.py": "567d58aa467e7ed858309ba2bea8e5ad1a551616eaf10022ef0f3b633259bb45",
+    "experiments\\finite_saddle_escape_independent_audit_2026_09_27.py": "17ca80af587f9c5b67701c3df3bacf704249d51370359d92ae8637e5e78ea0e1",
+    "experiments\\finite_saddle_snapshot_recheck_2026_09_27.py": "5f25d79f55c6781a32cf738ba3d1e1f35c04d60725e9c1e8da62d42465c38ad9",
+    "experiments\\joint_cell_independent_audit_2026_09_27.py": "0fc4a6ae4848b256826a1498a2e0c2ae2e99ad52d1f3f0882435c523bbf986fa",
+    "experiments\\joint_cell_lp_budget_review_2026_09_27.py": "f622098a41d9f410f66a27e04d98809299751c7878992dba9069951d96f0ce09",
+    "experiments\\rotor_bernstein_control_2026_09_27.py": "c21e737fcf55ceffd5b94f60b19b3541e7f9a49237e047a191d478208a657945",
+    "experiments\\shared_rotor_lp_integration_2026_09_27.py": "d710960fbd80573234f28ae2d9a14d6ff18a858cab653960c849f40bf9c3cf39",
+    "experiments\\verified_lp_contractor_2026_09_27_control.py": "77a5b7ff40c5fe408b08d0329c198483103781543f8126bf9ecbd21e5f2e6946",
+    "paper/FINISH_LINE.md": "ac578d950b7e42b595a039da192d6275cb65904453d619d5a17db25d7ab5f240",
+    "paper/JOINT_CELL_INDEPENDENT_AUDIT_2026_09_27.md": "fa17065a749be8025f34b4a07d697f9f8060244a7cfa061962769c9fd5d0b2a2",
+    "paper/JOINT_CELL_LP_BUDGET_REVIEW_2026_09_27.md": "1df27c6d22b70fa87988205d40c9ca0632122e4eb89a767949b7f37d84803f85",
+    "paper/JOINT_CELL_PIPELINE_2026_09_27.md": "12ee3b60d2423487f49ac32a6c52a41e0ba24f85c1f980a0f2ebf1329747cffa",
+    "paper/ROTOR_BERNSTEIN_BOUND_2026_09_27.md": "881f385116bec2d6850ccad34b276f291742a3db37cbc88c03a0de33adb0a592",
+    "paper/VERIFIED_LP_CONTRACTOR_2026_09_27.md": "bef7c2be4ecfadc441a166f32e18e4742333857d24d8ef852a093d3f5d1af061",
+    "paper\\FINITE_FEASIBLE_SADDLE_ESCAPE_2026_09_27.md": "b9c9626dc9a9e002a377a25afa83d0fcf85efe8e7a9f03e66bed338ec11f2622",
+    "paper\\FINITE_SADDLE_ESCAPE_INDEPENDENT_AUDIT_2026_09_27.md": "80c2db298ec02d638901132eb37822313b7e6d252ccece252e0c698cb97e4f10",
+    "paper\\JOINT_CELL_INDEPENDENT_AUDIT_2026_09_27.md": "fa17065a749be8025f34b4a07d697f9f8060244a7cfa061962769c9fd5d0b2a2",
+    "risley_lattice/joint_cell_2026_09_27.py": "f82d83db121c857ab4418cf481848adce85178a375179256a1faf394266294ee",
+    "risley_lattice/polynomial_contractors.py": "ad2f8a8bc0ca4c126fb08d381f664b6990d46ce647714fe1df99176bd590b14d",
+    "risley_lattice/reduced_rotor_ports.py": "aa431698344f329e117a3553343fe0b5398455796a8efe284f179f72b49ff9c4",
+    "risley_lattice/rotor_bernstein_2026_09_27.py": "8df033ea2b7c01e5aee251377cee2fea6ff3c64aae53913eef0717f656df9e4c",
+    "risley_lattice/rotor_cell_exclusion.py": "90c14473fa84fdfdbe54072c5465fa4cb21439c984f27bfa3d48ba827bd2fac9",
+    "risley_lattice/verified_lp_contractor_2026_09_27.py": "cf1d7f6caa6cd145427a3eaba7ff7a0fc498f4e7b78c07cff555fceea33c21f2",
+    "risley_lattice\\joint_cell_2026_09_27.py": "f82d83db121c857ab4418cf481848adce85178a375179256a1faf394266294ee",
+    "risley_lattice\\poly_dual.py": "78702e7026a3a4e91b4f84c7273378eb86b5a8b63068fc93a1c5393a65e92a35",
+    "risley_lattice\\polynomial_contractors.py": "ad2f8a8bc0ca4c126fb08d381f664b6990d46ce647714fe1df99176bd590b14d",
+    "risley_lattice\\polynomial_lp.py": "6a1f75318f308a1eee5227d69f64f50264c752c285d54f16bfa0dee12cac0cfb",
+    "risley_lattice\\reduced_rotor_ports.py": "aa431698344f329e117a3553343fe0b5398455796a8efe284f179f72b49ff9c4",
+    "risley_lattice\\reduced_transfer_graph.py": "7f49f2405f753d6d844625aceced39d50f50af57ff120e13424a8d2e61822d22",
+    "risley_lattice\\rotor_bernstein_2026_09_27.py": "8df033ea2b7c01e5aee251377cee2fea6ff3c64aae53913eef0717f656df9e4c",
+    "risley_lattice\\rotor_cell_exclusion.py": "90c14473fa84fdfdbe54072c5465fa4cb21439c984f27bfa3d48ba827bd2fac9",
+    "risley_lattice\\rotor_disk_feasibility.py": "c44c6258a23f910111d3ef51c9ad35b60a73c44a5d70f6897d8496267a53f8e4",
+    "risley_lattice\\verified_lp_contractor_2026_09_27.py": "cf1d7f6caa6cd145427a3eaba7ff7a0fc498f4e7b78c07cff555fceea33c21f2"
+  },
+  "frozen_five_degree_cover": {
+    "path": "experiments/results/constructive_turbo_2026_09_22/wedge_release_bounds_affine_cover4.json",
+    "sha256": "5e190a04e2623105af5517b61d5e0550415cb04ef40a644b99f13f91ebca8264",
+    "unchanged": true
+  },
+  "limits": [
+    "All executed new contraction controls are nonoptical algebraic networks.",
+    "No physical existence, full18 recovery, or wider-angle inverse guarantee follows.",
+    "Short-support improvement factors are fixture-specific, not optical-population bounds.",
+    "Full-index-span timing is one two-row observation, not a full-graph benchmark.",
+    "Living logs were advanced; previous manifest and all old reports/code remain unchanged.",
+    "One earlier proof note differs from its historical snapshot; the delta is explicit and a new scalar audit binds its current hash."
+  ]
+}

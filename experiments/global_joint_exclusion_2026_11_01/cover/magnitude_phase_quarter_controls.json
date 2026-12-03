@@ -1,0 +1,50 @@
+{
+  "schema": "independent_phase_quarter_checker_controls.v1",
+  "status": "PASS",
+  "conditional_witnesses_replayed": 65,
+  "all8closed_children_per_half_checked": true,
+  "mask_bit63_preserved": true,
+  "uint64_labels_above2pow32": true,
+  "zero_partition": {
+    "input_native_cells": 35,
+    "input_parent_phase_cells": 83,
+    "input_phase_cells": 664,
+    "removed_phase_cells": 0,
+    "remaining_phase_cells": 664,
+    "remaining_native_cells": 35,
+    "fully_removed_native_cells": 0,
+    "closed_phase_children_per_retained_half": 8,
+    "complete_parent_label_times8_partition": true,
+    "every_quarter_has_retained_half_parent": true,
+    "all_uint64_labels_distinct": true,
+    "sorted_complete_quarter_label_sha256": "721b3c83fb29e31394013a86bfda7691a8cd279077bc5f28fe44e952ceaa2b99"
+  },
+  "conditional_partition": {
+    "input_native_cells": 35,
+    "input_parent_phase_cells": 83,
+    "input_phase_cells": 664,
+    "removed_phase_cells": 65,
+    "remaining_phase_cells": 599,
+    "remaining_native_cells": 34,
+    "fully_removed_native_cells": 1,
+    "closed_phase_children_per_retained_half": 8,
+    "complete_parent_label_times8_partition": true,
+    "every_quarter_has_retained_half_parent": true,
+    "all_uint64_labels_distinct": true,
+    "sorted_complete_quarter_label_sha256": "721b3c83fb29e31394013a86bfda7691a8cd279077bc5f28fe44e952ceaa2b99"
+  },
+  "rejected_controls": [
+    "missing_quarter",
+    "added_absent_half",
+    "removed_absent_half",
+    "duplicate_quarter",
+    "phase64",
+    "unknown_parent_key"
+  ],
+  "source_hashes": {
+    "experiments\\global_joint_exclusion_2026_11_01\\cover\\check_magnitude_phase_quarters.py": "08bb752fc30a84350924246c0915d410440441f85416f2ffbd643e0f7a15a6ed",
+    "experiments\\global_joint_exclusion_2026_11_01\\cover\\verify_magnitude_phase_quarters.py": "91eae68b2dd3869bac253d0e9fa14f722fda733519e6abda7eebbec7748e796e"
+  },
+  "actual_frontier_scan_replayed_here": false,
+  "global_recovery_proved": false
+}

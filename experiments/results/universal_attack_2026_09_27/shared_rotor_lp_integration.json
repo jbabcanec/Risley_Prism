@@ -1,0 +1,3337 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "new rotor cut independently rebound to actual cell",
+      "passed": true
+    },
+    {
+      "name": "plain interval propagation leaves shared p width2",
+      "passed": true
+    },
+    {
+      "name": "even new rotor cut alone loses correlation under interval propagation",
+      "passed": true
+    },
+    {
+      "name": "LP without rotor cut leaves shared p unchanged",
+      "passed": true
+    },
+    {
+      "name": "old rotor cut plus LP captures shared cancellation",
+      "passed": true
+    },
+    {
+      "name": "new rotor cut plus LP reaches within .000101 of2",
+      "passed": true
+    },
+    {
+      "name": "certified new p bound materially stronger than old",
+      "passed": true
+    },
+    {
+      "name": "all original coordinates retained and sixteen unrelated shared ranges unchanged",
+      "passed": true
+    },
+    {
+      "name": "compatible zero rotor p2,t0 retained",
+      "passed": true
+    },
+    {
+      "name": "joint new cut excludes whole p<=1.999 continuous-speed cell",
+      "passed": true
+    },
+    {
+      "name": "old bound plus LP cannot exclude that cell",
+      "passed": true
+    },
+    {
+      "name": "exclusion carries independently verified negative zero upper bound",
+      "passed": true
+    },
+    {
+      "name": "zero LP budget retains every unresolved point",
+      "passed": true
+    },
+    {
+      "name": "child-local extra cut is absent on subsequent uncut call",
+      "passed": true
+    }
+  ],
+  "results": {
+    "interval_only": {
+      "status": "unresolved",
+      "termination": "fixed_point",
+      "box": [
+        [
+          "1",
+          "3"
+        ],
+        [
+          "-1",
+          "1"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-2",
+          "2"
+        ],
+        [
+          "-1",
+          "1"
+        ],
+        [
+          "-2",
+          "2"
+        ]
+      ],
+      "compatible_points_preserved": true,
+      "physical_existence_claimed": false,
+      "constraint_visits": 4,
+      "bound_updates": 1,
+      "changed_indices": [
+        19
+      ],
+      "changed_shared_indices": [],
+      "skipped_zero_containing_divisions": 0,
+      "pending_constraint_count": 0,
+      "exclusion": null,
+      "retained_coordinate_count": 21,
+      "shared_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "interval_with_cut": {
+      "status": "unresolved",
+      "termination": "fixed_point",
+      "box": [
+        [
+          "1",
+          "3"
+        ],
+        [
+          "-1",
+          "1"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-2",
+          "2"
+        ],
+        [
+          "-1",
+          "1"
+        ],
+        [
+          "-2",
+          "2"
+        ]
+      ],
+      "compatible_points_preserved": true,
+      "physical_existence_claimed": false,
+      "constraint_visits": 5,
+      "bound_updates": 1,
+      "changed_indices": [
+        19
+      ],
+      "changed_shared_indices": [],
+      "skipped_zero_containing_divisions": 0,
+      "pending_constraint_count": 0,
+      "exclusion": null,
+      "retained_coordinate_count": 21,
+      "shared_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "uncut_lp": {
+      "status": "unresolved",
+      "box": [
+        [
+          "1",
+          "3"
+        ],
+        [
+          "-1",
+          "1"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-2",
+          "2"
+        ],
+        [
+          "-1",
+          "1"
+        ],
+        [
+          "-2",
+          "2"
+        ]
+      ],
+      "termination": "no_verified_improvement",
+      "compatible_points_preserved": true,
+      "physical_existence_claimed": false,
+      "retained_coordinate_count": 21,
+      "shared_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "changed_indices": [],
+      "changed_shared_indices": [],
+      "proposal_count": 3,
+      "verified_proposal_count": 3,
+      "rejected_proposal_count": 0,
+      "failed_proposal_count": 0,
+      "bound_updates": 0,
+      "rounds": [
+        {
+          "round": 0,
+          "free_original_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "singleton_original_indices": [],
+          "lp_statistics": {
+            "original_variables": 21,
+            "lifted_variables": 21,
+            "products": 0,
+            "equalities": 3,
+            "inequalities": 0,
+            "nonzeros": 8,
+            "relaxed_strict_guards": 0,
+            "omitted_nonzero_guards": 0,
+            "coefficients": "exact rational",
+            "scope": "bounded quadratic outer LP"
+          }
+        }
+      ],
+      "exclusion": null,
+      "extra_constraint_count": 0,
+      "extra_constraints_scope": "this call only",
+      "optical_record_evaluations": 0,
+      "full18_recovery_supplied": false,
+      "events": []
+    },
+    "old_cut_lp": {
+      "status": "unresolved",
+      "box": [
+        [
+          "2400754846329238165110981/1208925819614629174706176",
+          "3"
+        ],
+        [
+          "-1",
+          "1"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-2",
+          "2"
+        ],
+        [
+          "-1",
+          "1"
+        ],
+        [
+          "-2",
+          "2"
+        ]
+      ],
+      "termination": "round_limit",
+      "compatible_points_preserved": true,
+      "physical_existence_claimed": false,
+      "retained_coordinate_count": 21,
+      "shared_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "changed_indices": [
+        0
+      ],
+      "changed_shared_indices": [
+        0
+      ],
+      "proposal_count": 3,
+      "verified_proposal_count": 3,
+      "rejected_proposal_count": 0,
+      "failed_proposal_count": 0,
+      "bound_updates": 1,
+      "rounds": [
+        {
+          "round": 0,
+          "free_original_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "singleton_original_indices": [],
+          "lp_statistics": {
+            "original_variables": 21,
+            "lifted_variables": 21,
+            "products": 0,
+            "equalities": 3,
+            "inequalities": 1,
+            "nonzeros": 11,
+            "relaxed_strict_guards": 0,
+            "omitted_nonzero_guards": 0,
+            "coefficients": "exact rational",
+            "scope": "bounded quadratic outer LP"
+          }
+        }
+      ],
+      "exclusion": null,
+      "extra_constraint_count": 1,
+      "extra_constraints_scope": "this call only",
+      "optical_record_evaluations": 0,
+      "full18_recovery_supplied": false,
+      "events": [
+        {
+          "round": 0,
+          "original_coordinate": 0,
+          "reduced_coordinate": 0,
+          "sense": "lower",
+          "before": [
+            "1",
+            "3"
+          ],
+          "after": [
+            "2400754846329238165110981/1208925819614629174706176",
+            "3"
+          ],
+          "certificate": {
+            "verified": true,
+            "sense": "lower",
+            "exact_bound": {
+              "numerator": "-17096792900020184301371",
+              "denominator": "1208925819614629174706176"
+            },
+            "bound": -0.01414213562373095,
+            "display_overflow": false,
+            "dual_constant": {
+              "numerator": "-17096792900020184301371",
+              "denominator": "1208925819614629174706176"
+            },
+            "box_correction": {
+              "numerator": "0",
+              "denominator": "1"
+            },
+            "residual": [],
+            "box_support_point": [],
+            "feasible_existence_proved": false,
+            "arithmetic": "Exact rational inputs and residual correction; directed binary64 display",
+            "scope": "Objective bound for every feasible point of the supplied LP only",
+            "witness": {
+              "schema": "risley.poly_dual.v1",
+              "sense": "lower",
+              "objective": [
+                [
+                  0,
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ]
+              ],
+              "eq_rows": [
+                [
+                  [
+                    0,
+                    {
+                      "numerator": "-1",
+                      "denominator": "2"
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "numerator": "-1",
+                      "denominator": "2"
+                    }
+                  ],
+                  [
+                    18,
+                    {
+                      "numerator": "1",
+                      "denominator": "1"
+                    }
+                  ]
+                ],
+                [
+                  [
+                    0,
+                    {
+                      "numerator": "-1",
+                      "denominator": "1"
+                    }
+                  ],
+                  [
+                    19,
+                    {
+                      "numerator": "1",
+                      "denominator": "1"
+                    }
+                  ]
+                ],
+                [
+                  [
+                    0,
+                    {
+                      "numerator": "-1",
+                      "denominator": "2"
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "numerator": "1",
+                      "denominator": "2"
+                    }
+                  ],
+                  [
+                    20,
+                    {
+                      "numerator": "1",
+                      "denominator": "1"
+                    }
+                  ]
+                ]
+              ],
+              "eq_rhs": [
+                {
+                  "numerator": "0",
+                  "denominator": "1"
+                },
+                {
+                  "numerator": "0",
+                  "denominator": "1"
+                },
+                {
+                  "numerator": "0",
+                  "denominator": "1"
+                }
+              ],
+              "ub_rows": [
+                [
+                  [
+                    18,
+                    {
+                      "numerator": "-1",
+                      "denominator": "1"
+                    }
+                  ],
+                  [
+                    19,
+                    {
+                      "numerator": "-1",
+                      "denominator": "1"
+                    }
+                  ],
+                  [
+                    20,
+                    {
+                      "numerator": "-1",
+                      "denominator": "1"
+                    }
+                  ]
+                ]
+              ],
+              "ub_rhs": [
+                {
+                  "numerator": "17096792900020184301371",
+                  "denominator": "604462909807314587353088"
+                }
+              ],
+              "bounds": [
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ]
+              ],
+              "eq_mult": [
+                {
+                  "numerator": "-1",
+                  "denominator": "2"
+                },
+                {
+                  "numerator": "-1",
+                  "denominator": "2"
+                },
+                {
+                  "numerator": "-1",
+                  "denominator": "2"
+                }
+              ],
+              "ub_mult": [
+                {
+                  "numerator": "1",
+                  "denominator": "2"
+                }
+              ]
+            }
+          },
+          "proof_box": [
+            [
+              "1",
+              "3"
+            ],
+            [
+              "-1",
+              "1"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-2",
+              "2"
+            ],
+            [
+              "-1",
+              "1"
+            ],
+            [
+              "-2",
+              "2"
+            ]
+          ]
+        }
+      ]
+    },
+    "new_cut_lp": {
+      "status": "unresolved",
+      "box": [
+        [
+          "9670923034941385110808209/4835703278458516698824704",
+          "3"
+        ],
+        [
+          "-1",
+          "1"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-2",
+          "2"
+        ],
+        [
+          "-1",
+          "1"
+        ],
+        [
+          "-2",
+          "2"
+        ]
+      ],
+      "termination": "round_limit",
+      "compatible_points_preserved": true,
+      "physical_existence_claimed": false,
+      "retained_coordinate_count": 21,
+      "shared_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "changed_indices": [
+        0
+      ],
+      "changed_shared_indices": [
+        0
+      ],
+      "proposal_count": 3,
+      "verified_proposal_count": 3,
+      "rejected_proposal_count": 0,
+      "failed_proposal_count": 0,
+      "bound_updates": 1,
+      "rounds": [
+        {
+          "round": 0,
+          "free_original_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "singleton_original_indices": [],
+          "lp_statistics": {
+            "original_variables": 21,
+            "lifted_variables": 21,
+            "products": 0,
+            "equalities": 3,
+            "inequalities": 1,
+            "nonzeros": 11,
+            "relaxed_strict_guards": 0,
+            "omitted_nonzero_guards": 0,
+            "coefficients": "exact rational",
+            "scope": "bounded quadratic outer LP"
+          }
+        }
+      ],
+      "exclusion": null,
+      "extra_constraint_count": 1,
+      "extra_constraints_scope": "this call only",
+      "optical_record_evaluations": 0,
+      "full18_recovery_supplied": false,
+      "events": [
+        {
+          "round": 0,
+          "original_coordinate": 0,
+          "reduced_coordinate": 0,
+          "sense": "lower",
+          "before": [
+            "1",
+            "3"
+          ],
+          "after": [
+            "9670923034941385110808209/4835703278458516698824704",
+            "3"
+          ],
+          "certificate": {
+            "verified": true,
+            "sense": "lower",
+            "exact_bound": {
+              "numerator": "-483521975648286841199",
+              "denominator": "4835703278458516698824704"
+            },
+            "bound": -9.999000099990002e-05,
+            "display_overflow": false,
+            "dual_constant": {
+              "numerator": "-483521975648286841199",
+              "denominator": "4835703278458516698824704"
+            },
+            "box_correction": {
+              "numerator": "0",
+              "denominator": "1"
+            },
+            "residual": [],
+            "box_support_point": [],
+            "feasible_existence_proved": false,
+            "arithmetic": "Exact rational inputs and residual correction; directed binary64 display",
+            "scope": "Objective bound for every feasible point of the supplied LP only",
+            "witness": {
+              "schema": "risley.poly_dual.v1",
+              "sense": "lower",
+              "objective": [
+                [
+                  0,
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ]
+              ],
+              "eq_rows": [
+                [
+                  [
+                    0,
+                    {
+                      "numerator": "-1",
+                      "denominator": "2"
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "numerator": "-1",
+                      "denominator": "2"
+                    }
+                  ],
+                  [
+                    18,
+                    {
+                      "numerator": "1",
+                      "denominator": "1"
+                    }
+                  ]
+                ],
+                [
+                  [
+                    0,
+                    {
+                      "numerator": "-1",
+                      "denominator": "1"
+                    }
+                  ],
+                  [
+                    19,
+                    {
+                      "numerator": "1",
+                      "denominator": "1"
+                    }
+                  ]
+                ],
+                [
+                  [
+                    0,
+                    {
+                      "numerator": "-1",
+                      "denominator": "2"
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "numerator": "1",
+                      "denominator": "2"
+                    }
+                  ],
+                  [
+                    20,
+                    {
+                      "numerator": "1",
+                      "denominator": "1"
+                    }
+                  ]
+                ]
+              ],
+              "eq_rhs": [
+                {
+                  "numerator": "0",
+                  "denominator": "1"
+                },
+                {
+                  "numerator": "0",
+                  "denominator": "1"
+                },
+                {
+                  "numerator": "0",
+                  "denominator": "1"
+                }
+              ],
+              "ub_rows": [
+                [
+                  [
+                    18,
+                    {
+                      "numerator": "-1",
+                      "denominator": "1"
+                    }
+                  ],
+                  [
+                    19,
+                    {
+                      "numerator": "-1",
+                      "denominator": "1"
+                    }
+                  ],
+                  [
+                    20,
+                    {
+                      "numerator": "-1",
+                      "denominator": "1"
+                    }
+                  ]
+                ]
+              ],
+              "ub_rhs": [
+                {
+                  "numerator": "483521975648286841199",
+                  "denominator": "2417851639229258349412352"
+                }
+              ],
+              "bounds": [
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ]
+              ],
+              "eq_mult": [
+                {
+                  "numerator": "-1",
+                  "denominator": "2"
+                },
+                {
+                  "numerator": "-1",
+                  "denominator": "2"
+                },
+                {
+                  "numerator": "-1",
+                  "denominator": "2"
+                }
+              ],
+              "ub_mult": [
+                {
+                  "numerator": "1",
+                  "denominator": "2"
+                }
+              ]
+            }
+          },
+          "proof_box": [
+            [
+              "1",
+              "3"
+            ],
+            [
+              "-1",
+              "1"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-2",
+              "2"
+            ],
+            [
+              "-1",
+              "1"
+            ],
+            [
+              "-2",
+              "2"
+            ]
+          ]
+        }
+      ]
+    },
+    "excluded_cell": {
+      "status": "excluded",
+      "box": null,
+      "termination": "proved_exclusion",
+      "compatible_points_preserved": true,
+      "physical_existence_claimed": false,
+      "retained_coordinate_count": 21,
+      "shared_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "changed_indices": [],
+      "changed_shared_indices": [],
+      "proposal_count": 1,
+      "verified_proposal_count": 1,
+      "rejected_proposal_count": 0,
+      "failed_proposal_count": 0,
+      "bound_updates": 0,
+      "rounds": [
+        {
+          "round": 0,
+          "free_original_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "singleton_original_indices": [],
+          "lp_statistics": {
+            "original_variables": 21,
+            "lifted_variables": 21,
+            "products": 0,
+            "equalities": 3,
+            "inequalities": 1,
+            "nonzeros": 11,
+            "relaxed_strict_guards": 0,
+            "omitted_nonzero_guards": 0,
+            "coefficients": "exact rational",
+            "scope": "bounded quadratic outer LP"
+          }
+        }
+      ],
+      "exclusion": {
+        "method": "verified_zero_upper",
+        "certificate": {
+          "verified": true,
+          "sense": "upper",
+          "exact_bound": {
+            "numerator": "-544022662851278732203213",
+            "denominator": "1208925819614629174706176000"
+          },
+          "bound": -0.00045000499950004994,
+          "display_overflow": false,
+          "dual_constant": {
+            "numerator": "-302473246111604915115070669",
+            "denominator": "1208925819614629174706176000"
+          },
+          "box_correction": {
+            "numerator": "999",
+            "denominator": "4000"
+          },
+          "residual": [
+            [
+              0,
+              {
+                "numerator": "999",
+                "denominator": "4000"
+              }
+            ]
+          ],
+          "box_support_point": [
+            [
+              0,
+              {
+                "numerator": "1",
+                "denominator": "1"
+              }
+            ]
+          ],
+          "feasible_existence_proved": false,
+          "arithmetic": "Exact rational inputs and residual correction; directed binary64 display",
+          "scope": "Objective bound for every feasible point of the supplied LP only",
+          "witness": {
+            "schema": "risley.poly_dual.v1",
+            "sense": "upper",
+            "objective": [],
+            "eq_rows": [
+              [
+                [
+                  0,
+                  {
+                    "numerator": "-999",
+                    "denominator": "4000"
+                  }
+                ],
+                [
+                  1,
+                  {
+                    "numerator": "-1",
+                    "denominator": "2"
+                  }
+                ],
+                [
+                  18,
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ]
+              ],
+              [
+                [
+                  0,
+                  {
+                    "numerator": "-999",
+                    "denominator": "2000"
+                  }
+                ],
+                [
+                  19,
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ]
+              ],
+              [
+                [
+                  0,
+                  {
+                    "numerator": "-999",
+                    "denominator": "4000"
+                  }
+                ],
+                [
+                  1,
+                  {
+                    "numerator": "1",
+                    "denominator": "2"
+                  }
+                ],
+                [
+                  20,
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ]
+              ]
+            ],
+            "eq_rhs": [
+              {
+                "numerator": "-1001",
+                "denominator": "4000"
+              },
+              {
+                "numerator": "-1001",
+                "denominator": "2000"
+              },
+              {
+                "numerator": "-1001",
+                "denominator": "4000"
+              }
+            ],
+            "ub_rows": [
+              [
+                [
+                  18,
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  19,
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  20,
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  }
+                ]
+              ]
+            ],
+            "ub_rhs": [
+              {
+                "numerator": "483521975648286841199",
+                "denominator": "2417851639229258349412352"
+              }
+            ],
+            "bounds": [
+              [
+                {
+                  "numerator": "-1",
+                  "denominator": "1"
+                },
+                {
+                  "numerator": "1",
+                  "denominator": "1"
+                }
+              ],
+              [
+                {
+                  "numerator": "-1",
+                  "denominator": "1"
+                },
+                {
+                  "numerator": "1",
+                  "denominator": "1"
+                }
+              ],
+              [
+                {
+                  "numerator": "-1",
+                  "denominator": "1"
+                },
+                {
+                  "numerator": "1",
+                  "denominator": "1"
+                }
+              ],
+              [
+                {
+                  "numerator": "-1",
+                  "denominator": "1"
+                },
+                {
+                  "numerator": "1",
+                  "denominator": "1"
+                }
+              ],
+              [
+                {
+                  "numerator": "-1",
+                  "denominator": "1"
+                },
+                {
+                  "numerator": "1",
+                  "denominator": "1"
+                }
+              ],
+              [
+                {
+                  "numerator": "-1",
+                  "denominator": "1"
+                },
+                {
+                  "numerator": "1",
+                  "denominator": "1"
+                }
+              ],
+              [
+                {
+                  "numerator": "-1",
+                  "denominator": "1"
+                },
+                {
+                  "numerator": "1",
+                  "denominator": "1"
+                }
+              ],
+              [
+                {
+                  "numerator": "-1",
+                  "denominator": "1"
+                },
+                {
+                  "numerator": "1",
+                  "denominator": "1"
+                }
+              ],
+              [
+                {
+                  "numerator": "-1",
+                  "denominator": "1"
+                },
+                {
+                  "numerator": "1",
+                  "denominator": "1"
+                }
+              ],
+              [
+                {
+                  "numerator": "-1",
+                  "denominator": "1"
+                },
+                {
+                  "numerator": "1",
+                  "denominator": "1"
+                }
+              ],
+              [
+                {
+                  "numerator": "-1",
+                  "denominator": "1"
+                },
+                {
+                  "numerator": "1",
+                  "denominator": "1"
+                }
+              ],
+              [
+                {
+                  "numerator": "-1",
+                  "denominator": "1"
+                },
+                {
+                  "numerator": "1",
+                  "denominator": "1"
+                }
+              ],
+              [
+                {
+                  "numerator": "-1",
+                  "denominator": "1"
+                },
+                {
+                  "numerator": "1",
+                  "denominator": "1"
+                }
+              ],
+              [
+                {
+                  "numerator": "-1",
+                  "denominator": "1"
+                },
+                {
+                  "numerator": "1",
+                  "denominator": "1"
+                }
+              ],
+              [
+                {
+                  "numerator": "-1",
+                  "denominator": "1"
+                },
+                {
+                  "numerator": "1",
+                  "denominator": "1"
+                }
+              ],
+              [
+                {
+                  "numerator": "-1",
+                  "denominator": "1"
+                },
+                {
+                  "numerator": "1",
+                  "denominator": "1"
+                }
+              ],
+              [
+                {
+                  "numerator": "-1",
+                  "denominator": "1"
+                },
+                {
+                  "numerator": "1",
+                  "denominator": "1"
+                }
+              ],
+              [
+                {
+                  "numerator": "-1",
+                  "denominator": "1"
+                },
+                {
+                  "numerator": "1",
+                  "denominator": "1"
+                }
+              ],
+              [
+                {
+                  "numerator": "-1",
+                  "denominator": "1"
+                },
+                {
+                  "numerator": "1",
+                  "denominator": "1"
+                }
+              ],
+              [
+                {
+                  "numerator": "-1",
+                  "denominator": "1"
+                },
+                {
+                  "numerator": "1",
+                  "denominator": "1"
+                }
+              ],
+              [
+                {
+                  "numerator": "-1",
+                  "denominator": "1"
+                },
+                {
+                  "numerator": "1",
+                  "denominator": "1"
+                }
+              ]
+            ],
+            "eq_mult": [
+              {
+                "numerator": "1",
+                "denominator": "4"
+              },
+              {
+                "numerator": "1",
+                "denominator": "4"
+              },
+              {
+                "numerator": "1",
+                "denominator": "4"
+              }
+            ],
+            "ub_mult": [
+              {
+                "numerator": "1",
+                "denominator": "4"
+              }
+            ]
+          }
+        },
+        "proof_box": [
+          [
+            "1",
+            "1999/1000"
+          ],
+          [
+            "-1",
+            "1"
+          ],
+          [
+            "-5",
+            "5"
+          ],
+          [
+            "-5",
+            "5"
+          ],
+          [
+            "-5",
+            "5"
+          ],
+          [
+            "-5",
+            "5"
+          ],
+          [
+            "-5",
+            "5"
+          ],
+          [
+            "-5",
+            "5"
+          ],
+          [
+            "-5",
+            "5"
+          ],
+          [
+            "-5",
+            "5"
+          ],
+          [
+            "-5",
+            "5"
+          ],
+          [
+            "-5",
+            "5"
+          ],
+          [
+            "-5",
+            "5"
+          ],
+          [
+            "-5",
+            "5"
+          ],
+          [
+            "-5",
+            "5"
+          ],
+          [
+            "-5",
+            "5"
+          ],
+          [
+            "-5",
+            "5"
+          ],
+          [
+            "-5",
+            "5"
+          ],
+          [
+            "-2",
+            "2"
+          ],
+          [
+            "-1",
+            "1"
+          ],
+          [
+            "-2",
+            "2"
+          ]
+        ]
+      },
+      "extra_constraint_count": 1,
+      "extra_constraints_scope": "this call only",
+      "optical_record_evaluations": 0,
+      "full18_recovery_supplied": false,
+      "events": []
+    },
+    "old_cut_survivor": {
+      "status": "unresolved",
+      "box": [
+        [
+          "675752414458516836300637798151477129760212503/340282366920938463463374607431768211456000000",
+          "1999/1000"
+        ],
+        [
+          "-1",
+          "1"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-2",
+          "2"
+        ],
+        [
+          "-1",
+          "1"
+        ],
+        [
+          "-2",
+          "2"
+        ]
+      ],
+      "termination": "round_limit",
+      "compatible_points_preserved": true,
+      "physical_existence_claimed": false,
+      "retained_coordinate_count": 21,
+      "shared_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "changed_indices": [
+        0
+      ],
+      "changed_shared_indices": [
+        0
+      ],
+      "proposal_count": 3,
+      "verified_proposal_count": 3,
+      "rejected_proposal_count": 0,
+      "failed_proposal_count": 0,
+      "bound_updates": 1,
+      "rounds": [
+        {
+          "round": 0,
+          "free_original_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "singleton_original_indices": [],
+          "lp_statistics": {
+            "original_variables": 21,
+            "lifted_variables": 21,
+            "products": 0,
+            "equalities": 3,
+            "inequalities": 1,
+            "nonzeros": 11,
+            "relaxed_strict_guards": 0,
+            "omitted_nonzero_guards": 0,
+            "coefficients": "exact rational",
+            "scope": "bounded quadratic outer LP"
+          }
+        }
+      ],
+      "exclusion": null,
+      "extra_constraint_count": 1,
+      "extra_constraints_scope": "this call only",
+      "optical_record_evaluations": 0,
+      "full18_recovery_supplied": false,
+      "events": [
+        {
+          "round": 0,
+          "original_coordinate": 0,
+          "reduced_coordinate": 0,
+          "sense": "lower",
+          "before": [
+            "1",
+            "1999/1000"
+          ],
+          "after": [
+            "675752414458516836300637798151477129760212503/340282366920938463463374607431768211456000000",
+            "1999/1000"
+          ],
+          "certificate": {
+            "verified": true,
+            "sense": "lower",
+            "exact_bound": {
+              "numerator": "165664669930500110447755329637177874556497",
+              "denominator": "170141183460469231731687303715884105728000"
+            },
+            "bound": 0.9736894181707088,
+            "display_overflow": false,
+            "dual_constant": {
+              "numerator": "165664669930500125483770211094128234964561",
+              "denominator": "170141183460469231731687303715884105728000"
+            },
+            "box_correction": {
+              "numerator": "-199",
+              "denominator": "2251799813685248000"
+            },
+            "residual": [
+              [
+                0,
+                {
+                  "numerator": "-199",
+                  "denominator": "2251799813685248000"
+                }
+              ]
+            ],
+            "box_support_point": [
+              [
+                0,
+                {
+                  "numerator": "1",
+                  "denominator": "1"
+                }
+              ]
+            ],
+            "feasible_existence_proved": false,
+            "arithmetic": "Exact rational inputs and residual correction; directed binary64 display",
+            "scope": "Objective bound for every feasible point of the supplied LP only",
+            "witness": {
+              "schema": "risley.poly_dual.v1",
+              "sense": "lower",
+              "objective": [
+                [
+                  0,
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ]
+              ],
+              "eq_rows": [
+                [
+                  [
+                    0,
+                    {
+                      "numerator": "-999",
+                      "denominator": "4000"
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "numerator": "-1",
+                      "denominator": "2"
+                    }
+                  ],
+                  [
+                    18,
+                    {
+                      "numerator": "1",
+                      "denominator": "1"
+                    }
+                  ]
+                ],
+                [
+                  [
+                    0,
+                    {
+                      "numerator": "-999",
+                      "denominator": "2000"
+                    }
+                  ],
+                  [
+                    19,
+                    {
+                      "numerator": "1",
+                      "denominator": "1"
+                    }
+                  ]
+                ],
+                [
+                  [
+                    0,
+                    {
+                      "numerator": "-999",
+                      "denominator": "4000"
+                    }
+                  ],
+                  [
+                    1,
+                    {
+                      "numerator": "1",
+                      "denominator": "2"
+                    }
+                  ],
+                  [
+                    20,
+                    {
+                      "numerator": "1",
+                      "denominator": "1"
+                    }
+                  ]
+                ]
+              ],
+              "eq_rhs": [
+                {
+                  "numerator": "-1001",
+                  "denominator": "4000"
+                },
+                {
+                  "numerator": "-1001",
+                  "denominator": "2000"
+                },
+                {
+                  "numerator": "-1001",
+                  "denominator": "4000"
+                }
+              ],
+              "ub_rows": [
+                [
+                  [
+                    18,
+                    {
+                      "numerator": "-1",
+                      "denominator": "1"
+                    }
+                  ],
+                  [
+                    19,
+                    {
+                      "numerator": "-1",
+                      "denominator": "1"
+                    }
+                  ],
+                  [
+                    20,
+                    {
+                      "numerator": "-1",
+                      "denominator": "1"
+                    }
+                  ]
+                ]
+              ],
+              "ub_rhs": [
+                {
+                  "numerator": "17096792900020184301371",
+                  "denominator": "604462909807314587353088"
+                }
+              ],
+              "bounds": [
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ],
+                [
+                  {
+                    "numerator": "-1",
+                    "denominator": "1"
+                  },
+                  {
+                    "numerator": "1",
+                    "denominator": "1"
+                  }
+                ]
+              ],
+              "eq_mult": [
+                {
+                  "numerator": "-2254053867552801",
+                  "denominator": "2251799813685248"
+                },
+                {
+                  "numerator": "-2254053867552801",
+                  "denominator": "2251799813685248"
+                },
+                {
+                  "numerator": "-2254053867552801",
+                  "denominator": "2251799813685248"
+                }
+              ],
+              "ub_mult": [
+                {
+                  "numerator": "2254053867552801",
+                  "denominator": "2251799813685248"
+                }
+              ]
+            }
+          },
+          "proof_box": [
+            [
+              "1",
+              "1999/1000"
+            ],
+            [
+              "-1",
+              "1"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-5",
+              "5"
+            ],
+            [
+              "-2",
+              "2"
+            ],
+            [
+              "-1",
+              "1"
+            ],
+            [
+              "-2",
+              "2"
+            ]
+          ]
+        }
+      ]
+    },
+    "zero_budget": {
+      "status": "unresolved",
+      "box": [
+        [
+          "1",
+          "3"
+        ],
+        [
+          "-1",
+          "1"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-2",
+          "2"
+        ],
+        [
+          "-1",
+          "1"
+        ],
+        [
+          "-2",
+          "2"
+        ]
+      ],
+      "termination": "proposal_limit",
+      "compatible_points_preserved": true,
+      "physical_existence_claimed": false,
+      "retained_coordinate_count": 21,
+      "shared_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "changed_indices": [],
+      "changed_shared_indices": [],
+      "proposal_count": 0,
+      "verified_proposal_count": 0,
+      "rejected_proposal_count": 0,
+      "failed_proposal_count": 0,
+      "bound_updates": 0,
+      "rounds": [
+        {
+          "round": 0,
+          "free_original_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "singleton_original_indices": [],
+          "lp_statistics": {
+            "original_variables": 21,
+            "lifted_variables": 21,
+            "products": 0,
+            "equalities": 3,
+            "inequalities": 1,
+            "nonzeros": 11,
+            "relaxed_strict_guards": 0,
+            "omitted_nonzero_guards": 0,
+            "coefficients": "exact rational",
+            "scope": "bounded quadratic outer LP"
+          }
+        }
+      ],
+      "exclusion": null,
+      "extra_constraint_count": 1,
+      "extra_constraints_scope": "this call only",
+      "optical_record_evaluations": 0,
+      "full18_recovery_supplied": false
+    },
+    "after_cut_lifetime": {
+      "status": "unresolved",
+      "box": [
+        [
+          "1",
+          "3"
+        ],
+        [
+          "-1",
+          "1"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-2",
+          "2"
+        ],
+        [
+          "-1",
+          "1"
+        ],
+        [
+          "-2",
+          "2"
+        ]
+      ],
+      "termination": "no_verified_improvement",
+      "compatible_points_preserved": true,
+      "physical_existence_claimed": false,
+      "retained_coordinate_count": 21,
+      "shared_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "changed_indices": [],
+      "changed_shared_indices": [],
+      "proposal_count": 3,
+      "verified_proposal_count": 3,
+      "rejected_proposal_count": 0,
+      "failed_proposal_count": 0,
+      "bound_updates": 0,
+      "rounds": [
+        {
+          "round": 0,
+          "free_original_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "singleton_original_indices": [],
+          "lp_statistics": {
+            "original_variables": 21,
+            "lifted_variables": 21,
+            "products": 0,
+            "equalities": 3,
+            "inequalities": 0,
+            "nonzeros": 8,
+            "relaxed_strict_guards": 0,
+            "omitted_nonzero_guards": 0,
+            "coefficients": "exact rational",
+            "scope": "bounded quadratic outer LP"
+          }
+        }
+      ],
+      "exclusion": null,
+      "extra_constraint_count": 0,
+      "extra_constraints_scope": "this call only",
+      "optical_record_evaluations": 0,
+      "full18_recovery_supplied": false
+    }
+  },
+  "optical_records_evaluated": 0,
+  "physical_recovery_trials": 0,
+  "hardware_contraction_demonstrated": false,
+  "scope": "Synthetic shared-coefficient network with three correlated rotor RHS variables",
+  "source_sha256": {
+    "risley_lattice\\rotor_bernstein_2026_09_27.py": "8df033ea2b7c01e5aee251377cee2fea6ff3c64aae53913eef0717f656df9e4c",
+    "risley_lattice\\rotor_cell_exclusion.py": "90c14473fa84fdfdbe54072c5465fa4cb21439c984f27bfa3d48ba827bd2fac9",
+    "risley_lattice\\polynomial_contractors.py": "ad2f8a8bc0ca4c126fb08d381f664b6990d46ce647714fe1df99176bd590b14d",
+    "risley_lattice\\verified_lp_contractor_2026_09_27.py": "cf1d7f6caa6cd145427a3eaba7ff7a0fc498f4e7b78c07cff555fceea33c21f2",
+    "risley_lattice\\polynomial_lp.py": "6a1f75318f308a1eee5227d69f64f50264c752c285d54f16bfa0dee12cac0cfb",
+    "risley_lattice\\poly_dual.py": "78702e7026a3a4e91b4f84c7273378eb86b5a8b63068fc93a1c5393a65e92a35",
+    "experiments\\shared_rotor_lp_integration_2026_09_27.py": "d710960fbd80573234f28ae2d9a14d6ff18a858cab653960c849f40bf9c3cf39"
+  }
+}

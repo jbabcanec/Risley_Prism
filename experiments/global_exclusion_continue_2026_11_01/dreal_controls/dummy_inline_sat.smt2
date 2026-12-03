@@ -1,0 +1,7 @@
+(set-logic QF_NRA)
+(declare-fun x () Real)
+(define-fun square ((dummy Real)) Real (* x x))
+(assert (and (>= x 1) (<= x 2)))
+(assert (= (square 0) 2))
+(check-sat)
+(exit)

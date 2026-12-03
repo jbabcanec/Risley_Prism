@@ -1,0 +1,637 @@
+{
+  "audit": "Read-only saved archive/replay target audit",
+  "created_utc": "2026-09-16T19:10:47.900189+00:00",
+  "forward_model_evaluations": 0,
+  "inverse_solver_runs": 0,
+  "campaign_restart_authorized": false,
+  "counts": {
+    "original_failed_cases": 18402,
+    "physical_status_counts": {
+      "certified_admissible": 15759,
+      "proved_violation": 2643
+    },
+    "admissible_cases": 15759,
+    "completed_development_and_fresh_pilot_recoveries": 391,
+    "partial_replay_rows": 109,
+    "partial_replay_unique_cases": 109,
+    "partial_replay_recoveries": 108,
+    "partial_replay_failures": [
+      271161
+    ],
+    "followup_rows": 1,
+    "followup_recoveries": 1,
+    "combined_unique_saved_recoveries": 500,
+    "admissible_without_saved_recovery": 15259,
+    "remaining_with_final_saved_vector": 14153,
+    "remaining_without_final_saved_vector": 1106,
+    "remaining_archived_mse_below_1e_minus8": 0,
+    "remaining_exact_equal_speed_magnitude_cases": 2889,
+    "remaining_old_label_counts_overlapping": {
+      "glitch-floor": 4478,
+      "relation": 8508,
+      "weak-prism": 5297,
+      "basin": 800,
+      "rank-deficient": 1106,
+      "close-pair": 52
+    }
+  },
+  "stale_summary_correction": {
+    "full_replay_summary_completed": 100,
+    "actual_jsonl_completed": 109,
+    "followup_summary_combined_recovered": 499,
+    "actual_disjoint_union_recovered": 500,
+    "meaning": "Rows completed after summary checkpoints; preserve summaries rather than overwrite historical evidence"
+  },
+  "selected_primary_cases": [
+    609878,
+    269982,
+    320811
+  ],
+  "alternate_case": 130180,
+  "candidates": [
+    {
+      "case": 609878,
+      "seed0": 424242,
+      "priority": "Primary low-cost recovery target",
+      "proposed_question": "Distinct signed speeds are already accurate; saved error is dominated by workpiece distance. Test an all-18 refinement from saved estimate with exact affine elimination or a materially new conditioning step.",
+      "hypothesis_not_proved": "Initialization/geometry compensation hypothesis; numerical small residual is not a causal proof.",
+      "unresolved_status": "Original archived failure; unprocessed by stopped replay, no saved recovery found",
+      "raw_extracted_line": 15799,
+      "source_member": "results/atlas5/sweep_adaptive_atlas5_0609800.jsonl",
+      "source_member_line": 79,
+      "classification_line": 3112,
+      "local_identifiability_line": 2637,
+      "old_diagnostic_labels": [
+        "basin"
+      ],
+      "saved_initial_estimate": [
+        -2.663632351279266,
+        2.0362161340360867,
+        -1.372845615418155,
+        -0.3705918888615816,
+        0.13001605397466326,
+        2.00210852670058,
+        11.511474134600276,
+        -17.77340693528935,
+        -7.505899975651927,
+        1.7164783569465418,
+        1.6924883545077674,
+        1.3078017626643872,
+        138.21147375452767,
+        7.634033623239624,
+        9.475234284125694,
+        -0.264958900685118,
+        3.5216333334305374,
+        -0.5574172818391604
+      ],
+      "saved_last_rung": {
+        "T": 80.0,
+        "err": 4.569932041191976,
+        "mse": 1.2394757062212254e-08,
+        "how": "recal",
+        "min_cycles": 109.82764925864721,
+        "secs": 86.2,
+        "res_clean": 0.0455356887765429,
+        "overload": false,
+        "masked": 0,
+        "cert": [
+          "basin"
+        ],
+        "T_req": null,
+        "sigma_N": 4.15283238208979e-05,
+        "min_amp": 0.23758209553004683
+      },
+      "scoring_only_truth": [
+        -2.663632331819186,
+        2.0362161240895613,
+        -1.3728456157330902,
+        -0.5685115467624264,
+        0.13668848940224265,
+        1.9817593727204574,
+        11.51128020338804,
+        -17.77330886059651,
+        -7.505901473354191,
+        1.4662939999253228,
+        1.6483710139286756,
+        1.3010198363623842,
+        142.78140579571965,
+        5.445578322983442,
+        9.400361012244339,
+        -0.15381966006482628,
+        3.651939130529323,
+        -0.8767067681323528
+      ],
+      "saved_vector_error_recomputed_without_forward": 4.569932041191976,
+      "signed_speed_error": 1.9460079769828553e-08,
+      "worst_native_coordinate": "d_W",
+      "minimum_true_wedge_degrees": 0.13668848940224265,
+      "true_signed_speeds": [
+        -2.663632331819186,
+        2.0362161240895613,
+        -1.3728456157330902
+      ],
+      "exact_equal_speed_magnitudes": [],
+      "saved_truth_physical_check": {
+        "status": "certified_admissible",
+        "margins": {
+          "tir": 0.9543023024826343,
+          "fwd": 0.9836599650616081,
+          "graze": 0.9954625804754471
+        }
+      },
+      "saved_archived_full_sup_residual": 0.00027817845229094473,
+      "saved_local_identifiability": {
+        "point_full_rank": true,
+        "point_defect_bound": 1.4591738270375824e-05,
+        "explicit_box": {
+          "scaled_radius": 1e-12,
+          "beta": 0.012811036813756569,
+          "native_radii": [
+            7e-12,
+            7e-12,
+            7e-12,
+            3.6e-11,
+            3.6e-11,
+            3.6e-11,
+            3.6e-11,
+            3.6e-11,
+            3.6e-11,
+            5e-13,
+            5e-13,
+            5e-13,
+            1.5e-10,
+            1.3e-11,
+            5e-11,
+            5e-11,
+            1e-11,
+            1e-11
+          ],
+          "margins": {
+            "tir": 0.9547340165823675,
+            "fwd": 0.9838714937375822,
+            "graze": 0.9954908849592509
+          }
+        },
+        "scope": "Truth-centered 10-second/200-sample local injectivity only, conditional ivx arithmetic assumptions"
+      },
+      "saved_actual_observation_ambiguity_eta": 1.5283700550796862e-07,
+      "noise_ambiguity_scope": "At or above this sufficient hard allowance, saved endpoints obstruct 0.001 accuracy; no noiseless impossibility conclusion",
+      "saved_method_hits": []
+    },
+    {
+      "case": 269982,
+      "seed0": 424242,
+      "priority": "Collision target",
+      "proposed_question": "Two actual speeds coincide at +0.15 and saved speeds already approximate that relation. Test a relation-constrained proposal then release all 18 coordinates, preserving physical prism order.",
+      "hypothesis_not_proved": "Repeated-frequency allocation/material basin hypothesis; local injectivity already certified despite collision.",
+      "unresolved_status": "Original archived failure; unprocessed by stopped replay, no saved recovery found",
+      "raw_extracted_line": 7055,
+      "source_member": "results/atlas4/sweep_adaptive_atlas4_0269975.jsonl",
+      "source_member_line": 8,
+      "classification_line": 13983,
+      "local_identifiability_line": 11972,
+      "old_diagnostic_labels": [
+        "relation"
+      ],
+      "saved_initial_estimate": [
+        -2.017176158207735,
+        0.15000005456145465,
+        0.1499999657423597,
+        -7.356764353395365,
+        -2.649052819938884,
+        -2.335233572647488,
+        3.8832905104321,
+        16.56650763140458,
+        13.805793556408943,
+        1.52765246061623,
+        1.4514710395323567,
+        1.7999999995526725,
+        76.59031575785548,
+        9.755103396551558,
+        3.68946250985949,
+        16.366774512501,
+        1.6721026347536438,
+        1.780833425372421
+      ],
+      "saved_last_rung": {
+        "T": 80.0,
+        "err": 3.129701151681573,
+        "mse": 1.2781461356778561e-08,
+        "how": "recal",
+        "min_cycles": 12.0,
+        "secs": 716.14,
+        "res_clean": 0.03268238562055867,
+        "overload": false,
+        "masked": 0,
+        "cert": [
+          "relation N1 ~ (1, -1, 2).N",
+          "relation N2 ~ (0, 0, 2).N",
+          "relation N3 ~ (0, -1, 3).N"
+        ],
+        "T_req": 951,
+        "sigma_N": 0.0001722540438357212,
+        "min_amp": 0.04334911592155906
+      },
+      "scoring_only_truth": [
+        -2.0171761580162118,
+        0.15,
+        0.15,
+        -7.353278728703236,
+        -2.780127983930276,
+        -2.056480526602117,
+        3.8832889333011344,
+        15.908424112499667,
+        12.120945652141579,
+        1.5287500065933881,
+        1.775690139981231,
+        1.405113929961121,
+        73.4606146061739,
+        11.193731982860868,
+        3.6879551073210273,
+        16.371135900399068,
+        1.6855016716845483,
+        1.8194373908077406
+      ],
+      "saved_vector_error_recomputed_without_forward": 3.129701151681573,
+      "signed_speed_error": 5.456145465987383e-08,
+      "worst_native_coordinate": "d_W",
+      "minimum_true_wedge_degrees": 2.056480526602117,
+      "true_signed_speeds": [
+        -2.0171761580162118,
+        0.15,
+        0.15
+      ],
+      "exact_equal_speed_magnitudes": [
+        [
+          1,
+          2
+        ]
+      ],
+      "saved_truth_physical_check": {
+        "status": "certified_admissible",
+        "margins": {
+          "tir": 0.7773625430403189,
+          "fwd": 0.9118432280183216,
+          "graze": 0.9757923046036308
+        }
+      },
+      "saved_archived_full_sup_residual": 0.00033444456231634945,
+      "saved_local_identifiability": {
+        "point_full_rank": true,
+        "point_defect_bound": 2.00415020975271e-05,
+        "explicit_box": {
+          "scaled_radius": 1e-12,
+          "beta": 0.02148763046308087,
+          "native_radii": [
+            7e-12,
+            7e-12,
+            7e-12,
+            3.6e-11,
+            3.6e-11,
+            3.6e-11,
+            3.6e-11,
+            3.6e-11,
+            3.6e-11,
+            5e-13,
+            5e-13,
+            5e-13,
+            1.5e-10,
+            1.3e-11,
+            5e-11,
+            5e-11,
+            1e-11,
+            1e-11
+          ],
+          "margins": {
+            "tir": 0.7773653670027398,
+            "fwd": 0.9122046760865448,
+            "graze": 0.9757926970773523
+          }
+        },
+        "scope": "Truth-centered 10-second/200-sample local injectivity only, conditional ivx arithmetic assumptions"
+      },
+      "saved_actual_observation_ambiguity_eta": 5.263206528639624e-07,
+      "noise_ambiguity_scope": "At or above this sufficient hard allowance, saved endpoints obstruct 0.001 accuracy; no noiseless impossibility conclusion",
+      "saved_method_hits": []
+    },
+    {
+      "case": 320811,
+      "seed0": 424242,
+      "priority": "Weak-prism rigor/recovery target",
+      "proposed_question": "The first wedge is 0.0001467103342172038 degrees and its saved speed is wrong while the other two agree closely. A weak-line/residual frequency proposal must derive frequency from observations, not the stored truth.",
+      "hypothesis_not_proved": "Very weak first-prism signature and material/source compensation; existing finite-noise ambiguity does not resolve noiseless recovery.",
+      "unresolved_status": "Original archived failure; unprocessed by stopped replay, no saved recovery found",
+      "raw_extracted_line": 8324,
+      "source_member": "results/atlas4/sweep_adaptive_atlas4_0320800.jsonl",
+      "source_member_line": 12,
+      "classification_line": 302,
+      "local_identifiability_line": 253,
+      "old_diagnostic_labels": [
+        "relation"
+      ],
+      "saved_initial_estimate": [
+        3.449404227901398,
+        1.9289043185395989,
+        -0.43512146595869056,
+        4.2894050956702537e-07,
+        3.127677338987796,
+        -8.710909471535441,
+        15.15955296587961,
+        -10.707023335128808,
+        14.273108262337452,
+        1.325130359397384,
+        1.729031652944704,
+        1.4540681366401693,
+        93.20170908496365,
+        12.642703812552027,
+        4.945010843547062,
+        -17.096702980686487,
+        4.447730326195645,
+        -1.470925197392663
+      ],
+      "saved_last_rung": {
+        "T": 80.0,
+        "err": 24.181706247309304,
+        "mse": 1.1705085735852577e-08,
+        "how": "alt0+flip0",
+        "min_cycles": 34.809717257673256,
+        "secs": 197.39,
+        "res_clean": 0.033326312844490266,
+        "overload": false,
+        "masked": 0,
+        "cert": [
+          "relation N2 ~ (0, 0, -3).N",
+          "relation N3 ~ (0, -1, -2).N"
+        ],
+        "T_req": 9999,
+        "sigma_N": 0.00010815650942145086,
+        "min_amp": 0.040956696533319036
+      },
+      "scoring_only_truth": [
+        2.053636832554525,
+        1.928904306299656,
+        -0.4351214657209157,
+        -0.0001467103342172038,
+        3.1276720180145254,
+        -8.71094988911494,
+        -9.022153281429693,
+        -10.706846534638693,
+        14.273104303543015,
+        1.4423311944918218,
+        1.7290303943290817,
+        1.4540647387500445,
+        93.20196754175596,
+        12.642804548769458,
+        4.945011238813596,
+        -17.096693018957136,
+        4.463639736466199,
+        -1.5287859756350786
+      ],
+      "saved_vector_error_recomputed_without_forward": 24.181706247309304,
+      "signed_speed_error": 1.3957673953468732,
+      "worst_native_coordinate": "ay1",
+      "minimum_true_wedge_degrees": 0.0001467103342172038,
+      "true_signed_speeds": [
+        2.053636832554525,
+        1.928904306299656,
+        -0.4351214657209157
+      ],
+      "exact_equal_speed_magnitudes": [],
+      "saved_truth_physical_check": {
+        "status": "certified_admissible",
+        "margins": {
+          "tir": 0.701894367359029,
+          "fwd": 0.910809931048624,
+          "graze": 0.9636587784461913
+        }
+      },
+      "saved_archived_full_sup_residual": 0.00018724686923832223,
+      "saved_local_identifiability": {
+        "point_full_rank": true,
+        "point_defect_bound": 0.0072263804305143006,
+        "explicit_box": {
+          "scaled_radius": 1e-14,
+          "beta": 0.11039448350249419,
+          "native_radii": [
+            7e-14,
+            7e-14,
+            7e-14,
+            3.6e-13,
+            3.6e-13,
+            3.6e-13,
+            3.6e-13,
+            3.6e-13,
+            3.6e-13,
+            5e-15,
+            5e-15,
+            5e-15,
+            1.5e-12,
+            1.3e-13,
+            5e-13,
+            5e-13,
+            1e-13,
+            1e-13
+          ],
+          "margins": {
+            "tir": 0.7019457806385165,
+            "fwd": 0.9108198298084477,
+            "graze": 0.9636670406917354
+          }
+        },
+        "scope": "Truth-centered 10-second/200-sample local injectivity only, conditional ivx arithmetic assumptions"
+      },
+      "saved_actual_observation_ambiguity_eta": 4.096150411379067e-07,
+      "noise_ambiguity_scope": "At or above this sufficient hard allowance, saved endpoints obstruct 0.001 accuracy; no noiseless impossibility conclusion",
+      "saved_method_hits": []
+    },
+    {
+      "case": 130180,
+      "seed0": 424242,
+      "priority": "Alternate near-collision target",
+      "proposed_question": "Lowest remaining archived MSE; second and third signed speeds differ by about0.0009124. Useful for a controlled cluster-release test.",
+      "hypothesis_not_proved": "Near-collision plus geometry compensation hypothesis; ranking by historical residual alone does not prove basin membership.",
+      "unresolved_status": "Original archived failure; unprocessed by stopped replay, no saved recovery found",
+      "raw_extracted_line": 3401,
+      "source_member": "results/atlas4/sweep_adaptive_atlas4_0130175.jsonl",
+      "source_member_line": 6,
+      "classification_line": 8451,
+      "local_identifiability_line": 7228,
+      "old_diagnostic_labels": [
+        "weak-prism"
+      ],
+      "saved_initial_estimate": [
+        -2.4083673471000617,
+        0.7333115514412913,
+        0.7324053970322303,
+        -0.23127482967307206,
+        8.893946817677262,
+        2.19813695018289,
+        -6.826524360172664,
+        -3.3134784225330507,
+        -1.952317674317872,
+        1.709045771514146,
+        1.3904716033191842,
+        1.4517845651123875,
+        178.9433125008224,
+        13.118948878998848,
+        -1.8558767048283094,
+        4.635436513435571,
+        -0.5572605213941826,
+        2.718517312831268
+      ],
+      "saved_last_rung": {
+        "T": 80.0,
+        "err": 8.918082992310872,
+        "mse": 1.0220960857237621e-08,
+        "how": "primary+flip2",
+        "min_cycles": 58.591762861091965,
+        "secs": 617.73,
+        "res_clean": 0.010261226921726768,
+        "overload": false,
+        "masked": 0,
+        "cert": [
+          "weak-prism 3"
+        ],
+        "T_req": null,
+        "sigma_N": 0.0005563727990533875,
+        "min_amp": 0.012476566922950025
+      },
+      "scoring_only_truth": [
+        -2.4083673322127392,
+        0.7333094689753326,
+        0.7323970357636496,
+        -0.2392708566884565,
+        8.953384680688032,
+        2.182466638441859,
+        -6.826735972182627,
+        -3.3107941637449994,
+        -1.9368695152643234,
+        1.6851897308758037,
+        1.3808899190618371,
+        1.4258062021821236,
+        187.86139549313327,
+        8.65949094779444,
+        -1.8423095995391705,
+        4.603585002194155,
+        -0.6063038826639913,
+        2.8337093181751243
+      ],
+      "saved_vector_error_recomputed_without_forward": 8.918082992310872,
+      "signed_speed_error": 8.3612685807255e-06,
+      "worst_native_coordinate": "d_W",
+      "minimum_true_wedge_degrees": 0.2392708566884565,
+      "true_signed_speeds": [
+        -2.4083673322127392,
+        0.7333094689753326,
+        0.7323970357636496
+      ],
+      "exact_equal_speed_magnitudes": [],
+      "saved_truth_physical_check": {
+        "status": "certified_admissible",
+        "margins": {
+          "tir": 0.9120124608681417,
+          "fwd": 0.9870478682070398,
+          "graze": 0.9904992035944052
+        }
+      },
+      "saved_archived_full_sup_residual": 0.00034299497342260565,
+      "saved_local_identifiability": {
+        "point_full_rank": true,
+        "point_defect_bound": 8.540378074953544e-05,
+        "explicit_box": {
+          "scaled_radius": 1e-12,
+          "beta": 0.1537750674700895,
+          "native_radii": [
+            7e-12,
+            7e-12,
+            7e-12,
+            3.6e-11,
+            3.6e-11,
+            3.6e-11,
+            3.6e-11,
+            3.6e-11,
+            3.6e-11,
+            5e-13,
+            5e-13,
+            5e-13,
+            1.5e-10,
+            1.3e-11,
+            5e-11,
+            5e-11,
+            1e-11,
+            1e-11
+          ],
+          "margins": {
+            "tir": 0.9126494872652977,
+            "fwd": 0.9870535929760432,
+            "graze": 0.9905484459488577
+          }
+        },
+        "scope": "Truth-centered 10-second/200-sample local injectivity only, conditional ivx arithmetic assumptions"
+      },
+      "saved_actual_observation_ambiguity_eta": 2.7592595262851543e-07,
+      "noise_ambiguity_scope": "At or above this sufficient hard allowance, saved endpoints obstruct 0.001 accuracy; no noiseless impossibility conclusion",
+      "saved_method_hits": []
+    }
+  ],
+  "selection_scope": "Adaptive diagnostic selection informed by saved truth comparisons; not a held-out benchmark. True parameters must not enter recovery initialization or candidate selection.",
+  "observation_provenance": {
+    "original_observation_arrays_present_in_inspected_failure_rows": false,
+    "original_row_fields": [
+      "case",
+      "seed0",
+      "tag",
+      "source_member",
+      "source_line",
+      "classes",
+      "final_error",
+      "trail"
+    ],
+    "saved_trial_inputs": "seed0=424242, case index, archive vectors, ordered18 physical convention; classification stores regenerated truth",
+    "frozen_replay_input_recipe": "source_snapshot risley_lattice.model.case_at(case,seed0); vec2pat(truth,1600,80.0)",
+    "frozen_replay_source_snapshot": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\results\\lisa_2026_09_10\\full_replay_v1\\source_snapshot",
+    "exact_cloud_solver_and_forward_revision_verified": false,
+    "source_provenance_reference": "experiments/results/lisa_2026_09_10/AUDIT.md",
+    "limitations": "Original cloud observation arrays/masks are absent from inspected records. Current/frozen local regenerated data must be labeled reconstructed observations; matching stored parameter errors supports generator compatibility but is not proof of identical observation bytes."
+  },
+  "interpretation_notes": [
+    "Old relation/glitch-floor/weak-prism/rank-deficient/basin labels are hypotheses, not proved failure causes.",
+    "local_identifiability reference_unresolved=False refers to finite-noise ambiguity classification at eta1e-5, not successful noiseless recovery.",
+    "All one hundred nine processed replay cases have eventual saved recovery once the separate271161 followup is included; none should be presented as still failed.",
+    "A future bounded experiment should score all18 coordinates below0.001 and check all1600 samples; a small residual alone is not recovery."
+  ],
+  "sources": {
+    "archive_failures": {
+      "path": "C:\\Users\\josep\\.codex\\visualizations\\2026\\09\\15\\01a0a318-de6d-7990-bd5a-b7352ee3b92f\\lisa-raw-audit\\unresolved_cases.jsonl",
+      "sha256": "196afcc07d437b0eb5bddd290020d2688f5fc68d0d58273cecd4359a19637d57"
+    },
+    "classification": {
+      "path": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\results\\lisa_2026_09_10\\classification_all\\cases.jsonl",
+      "sha256": "a64f0f61281d4e0fe95d2d40c63d895a2dfd83c28eebd30b7e14f71790c4bcfe"
+    },
+    "local_identifiability": {
+      "path": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\results\\lisa_2026_09_10\\local_identifiability_all.jsonl",
+      "sha256": "c78dbc0ed0654b2ded5a22988f3c230522819383d55acc55f8ad740d0229a793"
+    },
+    "closure": {
+      "path": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\results\\lisa_2026_09_10\\closure_summary.cases.jsonl",
+      "sha256": "b264df59033aa63b498bf097844dc6051435f41da1d7d5dc5b7a75214240e160"
+    },
+    "replay": {
+      "path": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\results\\lisa_2026_09_10\\full_replay_v1\\cases.jsonl",
+      "sha256": "80feae00e76cbe53f3a06a0565b28392ac2e7ad7da07873512e7fbdceeeef5ee"
+    },
+    "followup": {
+      "path": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\results\\lisa_2026_09_10\\relation_followup_v1\\cases.jsonl",
+      "sha256": "a4a3cffa1669a890469ad1d4a2fec3ab6a212a45412cd492d3cfce0a7b2f274e"
+    },
+    "replay_manifest": {
+      "path": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\results\\lisa_2026_09_10\\full_replay_v1\\manifest.json",
+      "sha256": "4d429d7af4dde3b9c8c62f6eacf60152e526cc73e9b9eb1879d8f82c3d1e2777"
+    },
+    "archive_audit": {
+      "path": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\results\\lisa_2026_09_10\\raw_audit.json",
+      "sha256": "564d325a2360bcd6cf80751748a9e091b8f645bb829895cfc76a0fbc85e76f41"
+    }
+  }
+}

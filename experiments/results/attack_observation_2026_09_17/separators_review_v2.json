@@ -1,0 +1,12 @@
+{
+  "scope": "Read-only review binding after correcting equation15 at speed cap s=0; no new computation or optical evaluation.",
+  "source_sha256": {
+    "paper/ATTACK_OBSERVATION_SEPARATORS_2026_09_17.md": "6d6df93efe714ebc387ed7eaff0efbc0fd03ddc74b4b5c96c0646e27c7c38737",
+    "experiments/attack_observation_separators_control.py": "b03bec05ef0693fc8752b5a5efa3eb992660a2d2d7c75bd4376a224501c43d64",
+    "experiments/results/attack_observation_2026_09_17/observation_separators_initial.md": "59fe41ab43d61a7a9a44496644b0b3547892269a14a70c14e00cdba661b11f7f",
+    "experiments/results/attack_observation_2026_09_17/separators_control.json": "393857e59fe4e4b6e8213656b7a378e2f1e8826b1f55a4c0c2b05260034ca01f"
+  },
+  "correction": "Change D(1/20)<16.110575*s to <= so the s=0 case is included. Original exact fractional strict comparison of the coefficient with16.110575 is unchanged.",
+  "controls": "Original225 checks,zero failures,preserved and bound to original proof snapshot; no rerun.",
+  "independent_review": "observability reviewed regular envelope, rotor modulus, pairwise algebra and found same s=0 edge case; corrected."
+}

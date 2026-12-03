@@ -1,0 +1,8321 @@
+Variable Projection for non-smooth problems
+Report GitHub Issue
+×
+Title:
+Content selection saved. Describe the issue below:
+Description:
+Submit without GitHub
+Submit in GitHub
+arXiv is now an independent nonprofit!
+Learn more
+×
+Back to arXiv
+Why HTML?
+Report Issue
+Back to Abstract
+Download PDF
+Abstract
+1
+Introduction
+1.1
+Motivating examples
+1.2
+Approach
+1.3
+Contributions and outline
+2
+Derivative Formulas and Inexact VP
+2.1
+Derivative formulas
+2.2
+Inexactness
+2.3
+Asymptotic complexity
+2.4
+Practical implementation
+3
+Case studies
+3.1
+Reproducibility
+3.2
+Exponential data-fitting
+3.2.1
+Example 1
+3.2.2
+Example 2
+3.3
+Trimmed Robust Formulations in Machine Learning
+3.3.1
+Example 1
+3.4
+Tomography
+3.4.1
+Example 1
+3.4.2
+Example 2
+4
+Conclusions
+A
+Proof of
+B
+Proof of
+C
+Proof of
+D
+Proximal gradient with errors
+E
+A stopping criterion for prox gradient descent
+References
+License: arXiv.org perpetual non-exclusive license
+arXiv:1601.05011v6 [math.OC] 20 Nov 2020
+Variable Projection for non-smooth problems
+Thanks:
+Submitted to the editors June 29, 2020.
+Tristan van Leeuwen
+†
+†
+thanks:
+Centrum Wiskunde & Informatica, Amsterdam, the Netherlands
+().
+Email:
+t.van.leeuwen@cwi.nl
+Aleksandr Aravkin
+†
+†
+thanks:
+Department of Applied Mathematics, University of Washington, Seattle, WA
+()
+Email:
+aravkin@uw.edu
+Abstract
+Variable projection solves structured optimization problems
+by completely minimizing over a subset of the variables while iterating
+over the remaining variables. Over the last 30 years,
+the technique has been widely used, with empirical and theoretical results demonstrating both greater efficacy
+and greater stability compared to competing approaches.
+Classic examples have exploited closed-form projections and smoothness of the objective function.
+We extend the approach to problems that include non-smooth terms, and where
+the projection subproblems can only be solved inexactly by iterative methods.
+We propose an inexact adaptive algorithm for solving such problems and analyze its computational complexity.
+Finally, we show how the theory can be used to design methods for selected problems occurring frequently in machine-learning and inverse problems.
+keywords
+variable projection, inexact proximal gradient
+†
+†
+runningheads:
+Non-smooth Variable Projection / T. van Leeuwen and A. Aravkin
+AMS
+68Q25, 68R10, 68U05
+1
+Introduction
+In this paper we consider finite-dimensional
+separable
+optimization problems of the form
+min
+x
+,
+y
+⁡
+f
+⁡
+(
+x
+,
+y
+)
++
+r
+1
+​
+(
+x
+)
++
+r
+2
+​
+(
+y
+)
+,
+\min_{x,y}f(x,y)+r_{1}(x)+r_{2}(y),
+(1)
+where
+f
+f
+smoothly couples
+(
+x
+,
+y
+)
+(x,y)
+but may be non-convex, while
+r
+1
+r_{1}
+and
+r
+2
+r_{2}
+encode additional constraints or regularizers.
+We are particularly interested in the case where
+f
+⁡
+(
+x
+,
+⋅
+)
++
+r
+2
+f(x,\cdot)+r_{2}
+is strongly convex in
+y
+y
+, so that fast solvers are be available for optimizing over
+y
+y
+for fixed
+x
+x
+. These problems arise any time non-smooth regularization or constraints are used to regularize certain difficult non-linear inverse problems or regression problems. We give three motivating examples below.
+1.1
+Motivating examples
+Model calibration
+Consider the non-linear fitting problem
+min
+x
+,
+y
+⁡
+‖
+A
+⁡
+(
+x
+)
+​
+y
+−
+b
+‖
+2
+,
+\min_{x,y}\|A(x)y-b\|^{2},
+(2)
+where
+A
+⁡
+(
+x
+)
+A(x)
+defines a linear model with calibration parameters
+x
+x
+and
+b
+b
+denotes the data. Well-known examples include exponential data-fitting and model-calibration in inverse problems. Adding regularization terms immediately gives a problem of the form
+eq.
+1
+.
+Machine learning
+Trimming is a model-agnostic tool for guarding against outliers. Given any machine learning model that minimizes some objectives
+ℓ
+i
+\ell_{i}
+over a training set
+of
+m
+m
+datapoints, we introduce
+m
+m
+auxiliary parameters
+y
+y
+that serve to distinguish inliers from outliers and solve
+min
+⁡
+∑
+i
+=
+1
+m
+x
+,
+y
+⁡
+y
+i
+​
+ℓ
+i
+​
+(
+x
+)
+s.t.
+0
+≤
+y
+i
+≤
+1
+​
+for
+​
+i
+∈
+{
+1
+,
+…
+,
+m
+}
+,
+∑
+i
+=
+1
+m
+y
+i
+=
+k
+,
+\min_{x,y}\sum_{i=1}^{m}y_{i}\ell_{i}(x)\quad\mbox{s.t.}\quad 0\leq y_{i}\leq 1\,\text{for}\,i\in\{1,\ldots,m\},\quad\sum_{i=1}^{m}y_{i}=k,
+where
+k
+≤
+m
+k\leq m
+is the number of datapoints we want to fit. The functions
+ℓ
+i
+\ell_{i}
+can capture a wide range of machine learning models.
+PDE-constrained optimization
+Many PDE-constrained optimization problems in data-assimilation, inverse problems and optimal control can be cast as
+min
+x
+,
+y
+⁡
+‖
+P
+​
+y
+−
+d
+‖
+2
++
+λ
+​
+‖
+A
+⁡
+(
+x
+)
+​
+y
+−
+q
+‖
+2
+,
+\min_{x,y}\|Py-d\|^{2}+\lambda\|A(x)y-q\|^{2},
+where
+y
+y
+denotes the state of the system,
+P
+P
+is the sampling operator,
+A
+⁡
+(
+x
+)
+​
+y
+=
+q
+A(x)y=q
+is the discretized PDE with coefficients
+y
+y
+and source term
+q
+q
+, and
+λ
+\lambda
+is a penalty parameter. Adding regularization terms or changing the data-fidelity term gives a problem of the form
+eq.
+1
+.
+1.2
+Approach
+The development of specialized algorithms for (
+1
+) goes back to the classic
+Variable Projection
+(VP) technique for
+separable non-linear least-squares problems
+of the form (
+2
+), where the matrix-valued map
+x
+↦
+A
+⁡
+(
+x
+)
+x\mapsto A(x)
+is smooth and the matrix
+A
+⁡
+(
+x
+)
+A(x)
+has full rank for each
+x
+x
+. Early work on the topic, notably by
+[
+8
+]
+has found numerous applications in chemistry, mechanical systems, neural networks, and telecommunications. See the surveys of
+[
+9
+]
+and
+[
+10
+]
+, and references therein.
+The VP approach is based on eliminating the variable
+y
+y
+, as for each fixed
+x
+x
+we have a closed-form solution
+y
+¯
+​
+(
+x
+)
+=
+A
+​
+(
+x
+)
+†
+​
+b
+,
+\overline{y}(x)=A(x)^{\dagger}b,
+where
+A
+​
+(
+x
+)
+†
+A(x)^{\dagger}
+denotes the Moore-Pensrose pseudo-inverse of
+A
+⁡
+(
+x
+)
+A(x)
+. We can thus express (
+2
+) in reduced form as
+min
+x
+⁡
+‖
+(
+A
+⁡
+(
+x
+)
+​
+A
+​
+(
+x
+)
+†
+−
+I
+)
+​
+b
+‖
+2
+,
+\min_{x}~\|(A(x)A(x)^{\dagger}-I)b\|^{2},
+(3)
+which is a non-linear least-squares problem. Note that
+A
+⁡
+(
+x
+)
+​
+A
+​
+(
+x
+)
+†
+−
+I
+A(x)A(x)^{\dagger}-I
+is an orthogonal projection onto the null-space of
+A
+​
+(
+x
+)
+T
+A(x)^{T}
+; hence the name
+variable projection
+.
+It was shown by
+[
+8
+]
+that the Jacobian of
+A
+⁡
+(
+x
+)
+​
+A
+​
+(
+x
+)
+†
+​
+b
+A(x)A(x)^{\dagger}b
+contains only partial derivatives of
+A
+⁡
+(
+x
+)
+A(x)
+w.r.t.
+x
+x
+and does not include derivatives of
+y
+¯
+​
+(
+x
+)
+\overline{y}(x)
+w.r.t.
+x
+x
+.
+[
+14
+]
+showed that when the Gauss-Newton method for (
+2
+) converges superlinearly, so do certain Gauss-Newton variants for (
+3
+). Numerical practice shows that the latter schemes actually outperform the former on the account of a better conditioning of the reduced problem.
+The underlying principle of the VP method is much broader than the class of separable non-linear least squares problems. For example,
+[
+5
+,
+2
+]
+consider the class of problems
+min
+x
+,
+y
+⁡
+f
+⁡
+(
+x
+,
+y
+)
+,
+\min_{x,y}~f(x,y)\;,
+(4)
+where
+f
+f
+is a
+C
+2
+C^{2}
+-smooth function; the classic VP problem (
+2
+) is a special case of (
+4
+). Although we generally do not have a closed-form expression for
+y
+¯
+​
+(
+x
+)
+\overline{y}(x)
+, we define it as
+y
+¯
+​
+(
+x
+)
+=
+argmin
+y
+f
+​
+(
+x
+,
+y
+)
+,
+\overline{y}(x)=\operatornamewithlimits{argmin}_{y}f(x,y),
+and express (
+4
+) using the projected function
+f
+¯
+​
+(
+x
+)
+:=
+f
+​
+(
+x
+,
+y
+¯
+​
+(
+x
+)
+)
+.
+\overline{f}(x):=f(x,\overline{y}(x)).
+(5)
+Projection
+in the broader context of (
+4
+) refers to
+epigraphical projection
+[
+12
+]
+, or partial minimization of
+y
+y
+. Under mild conditions,
+f
+¯
+​
+(
+x
+)
+\overline{f}(x)
+is
+C
+2
+C^{2}
+-smooth as well and its gradient is given by
+∇
+f
+¯
+​
+(
+x
+)
+=
+∇
+x
+f
+​
+(
+x
+,
+y
+)
+|
+y
+=
+y
+¯
+​
+(
+x
+)
+,
+\nabla\overline{f}(x)=\Bigl.\nabla_{x}f(x,y)\Bigr|_{y=\overline{y}(x)},
+(6)
+i.e., it is the gradient of
+f
+f
+w.r.t.
+x
+x
+, evaluated at
+y
+¯
+​
+(
+x
+)
+\overline{y}(x)
+[
+5
+]
+. Again, we do not need to compute any sensitivities of
+y
+¯
+​
+(
+x
+)
+\overline{y}(x)
+w.r.t.
+x
+x
+.
+This is seen by formally computing the gradient of
+f
+¯
+\overline{f}
+using the chain-rule:
+∇
+f
+¯
+​
+(
+x
+)
+=
+(
+∇
+x
+f
+​
+(
+x
+,
+y
+)
++
+∇
+y
+f
+​
+(
+x
+,
+y
+)
+⋅
+∇
+x
+y
+¯
+​
+(
+x
+)
+|
+y
+=
+y
+¯
+​
+(
+x
+)
+CLOSE
+.
+\nabla\overline{f}(x)=\Bigl(\nabla_{x}f(x,y)+\nabla_{y}f(x,y)\cdot\nabla_{x}\overline{y}(x)\Bigr|_{y=\overline{y}(x)}.
+(7)
+Since
+y
+¯
+​
+(
+x
+)
+\overline{y}(x)
+is a minimizer of
+f
+⁡
+(
+x
+,
+y
+)
+f(x,y)
+it satisfies
+∇
+y
+f
+​
+(
+x
+,
+y
+¯
+​
+(
+x
+)
+)
+=
+0
+\nabla_{y}f(x,\overline{y}(x))=0
+and the second term vanishes. Similarly, the Hessian of
+f
+¯
+\overline{f}
+is the Schur complement of
+∇
+y
+​
+y
+2
+​
+f
+\nabla_{yy}^{2}f
+of the full Hessian of
+f
+f
+[
+14
+]
+:
+∇
+2
+f
+¯
+​
+(
+x
+)
+=
+(
+∇
+x
+​
+x
+2
+f
+​
+(
+x
+,
+y
+)
+−
+∇
+x
+​
+y
+2
+f
+​
+(
+x
+,
+y
+)
+​
+(
+∇
+y
+​
+y
+2
+f
+​
+(
+x
+,
+y
+)
+)
+−
+1
+​
+∇
+y
+​
+x
+2
+f
+​
+(
+x
+,
+y
+)
+|
+y
+=
+y
+¯
+​
+(
+x
+)
+CLOSE
+.
+\nabla^{2}\overline{f}(x)=\Bigl(\nabla_{xx}^{2}f(x,y)-\nabla_{xy}^{2}f(x,y)\left(\nabla_{yy}^{2}f(x,y)\right)^{-1}\nabla_{yx}^{2}f(x,y)\Bigr|_{y=\overline{y}(x)}.
+(8)
+It follows that a local minimizer,
+x
+¯
+\overline{x}
+, of
+f
+¯
+\overline{f}
+together with
+y
+¯
+​
+(
+x
+¯
+)
+\overline{y}(\overline{x})
+constitute a local minimizer of
+f
+f
+. An interlacing property of the eigenvalues of the Schur complement can be used to show that the reduced problem has a smaller condition number than the original problem
+[
+17
+]
+.
+The expression for the derivative furthermore suggests that we can approximate the gradient of
+f
+¯
+\overline{f}
+when
+y
+¯
+​
+(
+x
+)
+\overline{y}(x)
+is known only approximately by ignoring the second term.
+We may extend this approach to solve problems of the form (
+1
+) by including
+r
+2
+r_{2}
+in the computation of
+y
+¯
+​
+(
+x
+)
+\overline{y}(x)
+and using an appropriate algorithm to minimize
+f
+¯
++
+r
+1
+\overline{f}+r_{1}
+.
+Define the proximity operator for any function
+g
+g
+as follows:
+prox
+α
+​
+g
+(
+z
+)
+=
+argmin
+x
+1
+2
+​
+α
+​
+‖
+x
+−
+z
+‖
+2
++
+g
+⁡
+(
+x
+)
+.
+{\textstyle\operatornamewithlimits{prox}_{\alpha g}}(z)=\operatornamewithlimits{argmin}_{x}{\textstyle\frac{1}{2\alpha}}\|x-z\|^{2}+g(x).
+where
+α
+>
+0
+\alpha>0
+is any scaling factor or stepsize. We can now view the entire approach as proximal-gradient descent on the projected function
+f
+¯
+:
+\overline{f}:
+x
+k
++
+1
+=
+prox
+α
+​
+r
+1
+(
+x
+k
+−
+α
+∇
+f
+¯
+(
+x
+k
+)
+)
+x_{k+1}={\textstyle\operatornamewithlimits{prox}_{\alpha r_{1}}}\left(x_{k}-\alpha\nabla\overline{f}(x_{k})\right)
+(9)
+where
+α
+\alpha
+is an appropriate step and
+∇
+f
+¯
+\nabla\overline{f}
+is computed using (
+6
+). This gives rise to the following protype algorithm
+1
+.
+Algorithm 1
+Prototype VP algorithm for solving (
+1
+)
+Initial iterate,
+x
+0
+x_{0}
+, Lipschitz constant,
+L
+¯
+\overline{L}
+, of
+∇
+f
+¯
+\nabla\overline{f}
+α
+=
+1
+/
+L
+¯
+\alpha=1/\overline{L}
+k
+=
+0
+k=0
+while
+not converged
+do
+y
+¯
+k
++
+1
+=
+argmin
+y
+f
+​
+(
+x
+k
+,
+y
+)
++
+r
+2
+​
+(
+y
+)
+\overline{y}_{k+1}=\operatornamewithlimits{argmin}_{y}f(x_{k},y)+r_{2}(y)
+x
+k
++
+1
+=
+prox
+α
+​
+r
+1
+(
+x
+k
+−
+α
+​
+∇
+x
+f
+​
+(
+x
+k
+,
+y
+¯
+k
++
+1
+)
+)
+x_{k+1}=\operatornamewithlimits{prox}_{\alpha r_{1}}\left(x_{k}-\alpha\nabla_{x}f(x_{k},\overline{y}_{k+1})\right)
+k
+=
+k
++
+1
+k=k+1
+end
+while
+Naively, this approach can be applied to non-smooth problems; however, it is not immediately obvious that it is guaranteed to converge. In particular, the resulting reduced objective
+f
+¯
+\overline{f}
+may not be smooth and hence the gradient formula (
+6
+) may not be valid. This is illustrated in the following example.
+Examples
+To illustrate the possibilities and limitation for extending the VP approach to non-smooth functions, consider the following functions
+F
+1
+​
+(
+x
+,
+y
+)
+\displaystyle F_{1}(x,y)
+=
+\displaystyle=
+1
+2
+​
+(
+x
+−
+y
+)
+2
++
+1
+2
+​
+y
+2
+,
+\displaystyle\textstyle{\frac{1}{2}}(x-y)^{2}+\textstyle{\frac{1}{2}}y^{2},
+F
+2
+​
+(
+x
+,
+y
+)
+\displaystyle F_{2}(x,y)
+=
+\displaystyle=
+1
+2
+​
+(
+x
+−
+y
+)
+2
++
+|
+y
+|
+,
+\displaystyle\textstyle{\frac{1}{2}}(x-y)^{2}+|y|,
+F
+3
+​
+(
+x
+,
+y
+)
+\displaystyle F_{3}(x,y)
+=
+\displaystyle=
+1
+2
+​
+(
+x
+−
+y
+)
+2
++
+δ
+[
+−
+1
+,
+1
+]
+​
+(
+y
+)
+,
+\displaystyle\textstyle{\frac{1}{2}}(x-y)^{2}+\delta_{[-1,1]}(y),
+F
+4
+​
+(
+x
+,
+y
+)
+\displaystyle F_{4}(x,y)
+=
+\displaystyle=
+|
+x
+−
+y
+|
++
+x
+2
+​
+|
+y
+|
+.
+\displaystyle|x-y|+x^{2}|y|.
+The corresponding
+y
+¯
+​
+(
+x
+)
+\overline{y}(x)
+and
+f
+¯
+​
+(
+x
+)
+\overline{f}(x)
+are shown in figure
+fig.
+1
+. For cases 1 - 3,
+y
+¯
+\overline{y}
+is continuous (but not smooth), leading to a
+smooth
+projected function. For
+F
+4
+F_{4}
+,
+y
+¯
+\overline{y}
+is not continuous (at
+x
+=
+±
+1
+x=\pm 1
+the solution is not unique), leading to a non-smooth projected function. Continuity of
+y
+¯
+\overline{y}
+thus appears to be important, rather than smoothness of
+F
+⁡
+(
+x
+,
+y
+)
+F(x,y)
+in
+y
+y
+. We therefore restrict our attention to problems of the form
+eq.
+1
+that are
+strongly
+convex in
+y
+y
+for all
+x
+x
+of interest.
+Figure 1:
+Optimal solution(s)
+y
+¯
+​
+(
+x
+)
+\overline{y}(x)
+and projected function
+f
+¯
+​
+(
+x
+)
+\overline{f}(x)
+for functions
+F
+1
+F_{1}
+-
+F
+4
+F_{4}
+. For cases 1 - 3,
+y
+¯
+\overline{y}
+is continuous (but not necessarily smooth), leading to a
+smooth
+projected function. For
+F
+4
+F_{4}
+,
+y
+¯
+\overline{y}
+is not continuous (at
+x
+=
+±
+1
+x=\pm 1
+the solution is not unique),leading to a non-smooth projected function.
+The goal of this paper is to extend the variable projection technique to problems of the form (
+1
+) with
+non-smooth
+regularization terms, which arise in high-dimensional statistics, signal processing, and many machine learning problems; sparse regularization and simple constraints are frequently used in this setting.
+1.3
+Contributions and outline
+Our contributions are as follows:
+1.
+Sufficient conditions under which
+f
+¯
+\overline{f}
+is smooth and its gradient can be evaluated by (
+6
+);
+2.
+Development and analysis of an inexact adaptive version of Algorithm
+1
+based on inexact evaluations of
+y
+¯
+​
+(
+x
+)
+\overline{y}(x)
+.
+In Section
+2
+, we develop derivative formulas for the value function (
+5
+) and design an inexact version of Algorithm
+1
+.
+In Section
+3
+we present a few case studies. Conclusions complete the paper.
+2
+Derivative Formulas and Inexact VP
+In this section, we present derivative formulas and develop the approaches
+briefly described in the introduction. The proofs of the following statements are found in the appendix.
+By
+∥
+⋅
+∥
+\|\cdot\|
+we denote the Euclidean norm. We make the following blanket assumptions on
+f
+f
+and
+F
+⁡
+(
+x
+,
+y
+)
+=
+f
+⁡
+(
+x
+,
+y
+)
++
+r
+2
+​
+(
+y
+)
+F(x,y)=f(x,y)+r_{2}(y)
+:
+A1
+∇
+x
+f
+\nabla_{x}f
+and
+∇
+y
+f
+\nabla_{y}f
+exist and are Lipschitz-continuous for all
+(
+x
+,
+y
+)
+(x,y)
+:
+‖
+∇
+x
+f
+​
+(
+x
+,
+y
+)
+−
+∇
+x
+f
+​
+(
+x
+′
+,
+y
+)
+‖
+\displaystyle\|\nabla_{x}f(x,y)-\nabla_{x}f(x^{\prime},y)\|
+≤
+L
+x
+​
+x
+​
+‖
+x
+−
+x
+′
+‖
+,
+\displaystyle\leq L_{xx}\|x-x^{\prime}\|,
+‖
+∇
+x
+f
+​
+(
+x
+,
+y
+)
+−
+∇
+x
+f
+​
+(
+x
+,
+y
+′
+)
+‖
+\displaystyle\|\nabla_{x}f(x,y)-\nabla_{x}f(x,y^{\prime})\|
+≤
+L
+x
+​
+y
+​
+‖
+y
+−
+y
+′
+‖
+,
+\displaystyle\leq L_{xy}\|y-y^{\prime}\|,
+‖
+∇
+y
+f
+​
+(
+x
+,
+y
+)
+−
+∇
+y
+f
+​
+(
+x
+′
+,
+y
+)
+‖
+\displaystyle\|\nabla_{y}f(x,y)-\nabla_{y}f(x^{\prime},y)\|
+≤
+L
+y
+​
+x
+​
+‖
+x
+−
+x
+′
+‖
+,
+\displaystyle\leq L_{yx}\|x-x^{\prime}\|,
+‖
+∇
+y
+f
+​
+(
+x
+,
+y
+)
+−
+∇
+y
+f
+​
+(
+x
+,
+y
+′
+)
+‖
+\displaystyle\|\nabla_{y}f(x,y)-\nabla_{y}f(x,y^{\prime})\|
+≤
+L
+y
+​
+y
+​
+‖
+y
+−
+y
+′
+‖
+.
+\displaystyle\leq L_{yy}\|y-y^{\prime}\|.
+A2
+F
+⁡
+(
+x
+,
+y
+)
+F(x,y)
+is
+μ
+\mu
+-strongly convex in
+y
+y
+for all
+x
+x
+.
+2.1
+Derivative formulas
+We first establish Lipschitz continuity of the solution
+y
+¯
+\overline{y}
+w.r.t.
+x
+x
+in the following Lemma.
+Lemma 1
+.
+Let
+F
+F
+satisfy assmptions (A1-A2), then
+y
+¯
+​
+(
+x
+)
+=
+argmin
+y
+F
+​
+(
+x
+,
+y
+)
+\overline{y}(x)=\operatornamewithlimits{argmin}_{y}F(x,y)
+is Lipschitz-continuous as a function of
+x
+x
+:
+‖
+y
+¯
+​
+(
+x
+)
+−
+y
+¯
+​
+(
+x
+′
+)
+‖
+≤
+(
+L
+y
+​
+x
+/
+μ
+)
+​
+‖
+x
+−
+x
+′
+‖
+.
+\|\overline{y}(x)-\overline{y}(x^{\prime})\|\leq(L_{yx}/\mu)\|x-x^{\prime}\|.
+Next, we establish that the naive derivative-formula
+eq.
+7
+holds under the aforementioned assumptions.
+Theorem 2
+.
+Let
+F
+F
+satisfy assmptions (A1-A2) and define
+f
+¯
+​
+(
+x
+)
+=
+min
+y
+⁡
+F
+⁡
+(
+x
+,
+y
+)
+\overline{f}(x)=\min_{y}F(x,y)
+. The gradient of the projected function is then given by
+∇
+f
+¯
+​
+(
+x
+)
+=
+∇
+x
+f
+​
+(
+x
+,
+y
+¯
+​
+(
+x
+)
+)
+\nabla\overline{f}(x)=\nabla_{x}f(x,\overline{y}(x))
+, with
+y
+¯
+​
+(
+x
+)
+=
+argmin
+y
+F
+​
+(
+x
+,
+y
+)
+\overline{y}(x)=\operatornamewithlimits{argmin}_{y}F(x,y)
+.
+Finally, we establish Lipschitz continuity of the gradient of the projected function.
+Corollary 3
+.
+The gradient of
+f
+¯
+\overline{f}
+is Lipschitz continuous:
+‖
+∇
+f
+¯
+​
+(
+x
+)
+−
+∇
+f
+¯
+​
+(
+x
+′
+)
+‖
+≤
+L
+¯
+​
+‖
+x
+−
+x
+′
+‖
+,
+\|\nabla\overline{f}(x)-\nabla\overline{f}(x^{\prime})\|\leq\overline{L}\|x-x^{\prime}\|,
+where
+L
+¯
+=
+L
+x
+​
+x
++
+L
+x
+​
+y
+​
+L
+y
+​
+x
+/
+μ
+.
+\overline{L}=L_{xx}+L_{xy}L_{yx}/\mu.
+Remark 4
+.
+Note that the bound in
+corollary
+3
+is consistent with the expression for the Hessian in
+eq.
+8
+in the smooth case.
+These results immediately establish the convergence of
+algorithm
+1
+to a stationary point for a broad class of problems of the form
+eq.
+1
+.
+2.2
+Inexactness
+In many applications, we do not have a closed-form expression for
+y
+¯
+\overline{y}
+and it must be computed with an iterative scheme. An obvious choice is to use a proximal gradient method
+y
+l
++
+1
+=
+prox
+β
+​
+r
+2
+(
+y
+l
+−
+β
+​
+∇
+y
+f
+​
+(
+x
+,
+y
+l
+)
+)
+,
+y_{l+1}={\textstyle\operatornamewithlimits{prox}_{\beta r_{2}}}\left(y_{l}-\beta\nabla_{y}f(x,y_{l})\right),
+with
+β
+∈
+(
+0
+,
+2
+/
+L
+y
+​
+y
+)
+\beta\in(0,2/L_{yy})
+. The resulting approximation,
+y
+~
+​
+(
+x
+)
+\widetilde{y}(x)
+, of
+y
+¯
+​
+(
+x
+)
+\overline{y}(x)
+yields an approximation of the gradient of
+f
+¯
+\overline{f}
+with error
+‖
+∇
+x
+f
+​
+(
+x
+,
+y
+¯
+​
+(
+x
+)
+)
+−
+∇
+x
+f
+​
+(
+x
+,
+y
+~
+​
+(
+x
+)
+)
+‖
+≤
+L
+x
+​
+y
+​
+‖
+y
+¯
+​
+(
+x
+)
+−
+y
+~
+​
+(
+x
+)
+‖
+.
+\|\nabla_{x}f(x,\overline{y}(x))-\nabla_{x}f(x,\widetilde{y}(x))\|\leq L_{xy}\|\overline{y}(x)-\widetilde{y}(x)\|.
+This gives rise to an inexact counterpart of (
+9
+):
+x
+k
++
+1
+=
+prox
+α
+​
+r
+1
+(
+x
+k
+−
+α
+​
+∇
+x
+f
+​
+(
+x
+k
+,
+y
+~
+​
+(
+x
+k
+)
+)
+)
+,
+x_{k+1}={\textstyle\operatornamewithlimits{prox}_{\alpha r_{1}}}\left(x_{k}-\alpha\nabla_{x}f(x_{k},\widetilde{y}(x_{k}))\right),
+(10)
+with
+α
+∈
+(
+0
+,
+2
+/
+L
+¯
+)
+\alpha\in(0,2/\overline{L})
+. We denote the error in the gradient as
+e
+k
+=
+∇
+x
+f
+​
+(
+x
+k
+,
+y
+~
+​
+(
+x
+k
+)
+)
+−
+∇
+x
+f
+​
+(
+x
+k
+,
+y
+¯
+​
+(
+x
+k
+)
+)
+e_{k}=\nabla_{x}f(x_{k},\widetilde{y}(x_{k}))-\nabla_{x}f(x_{k},\overline{y}(x_{k}))
+. We can immediately bound this error as
+‖
+e
+k
+‖
+≤
+L
+x
+​
+y
+​
+‖
+y
+¯
+​
+(
+x
+k
+)
+−
+y
+~
+​
+(
+x
+k
+)
+‖
+.
+\|e_{k}\|\leq L_{xy}\|\overline{y}(x_{k})-\widetilde{y}(x_{k})\|.
+(11)
+Conditions under which such iterations converge in case
+f
+¯
+\overline{f}
+is (strongly) convex have been well-studied
+[
+7
+,
+15
+]
+. The basic gist of these results is that convergence of
+eq.
+10
+can be ensured when the error decays sufficiently fast with
+k
+k
+.
+We did not find any results for general
+f
+¯
+\overline{f}
+in the literature and therefore establish convergence of the inexact prox-gradient method for general Lipschitz-smooth
+f
+¯
+\overline{f}
+in the following theorem.
+Theorem 5
+(Convergence of inexact proximal gradient - general case).
+Denote
+F
+¯
+​
+(
+x
+)
+:=
+f
+¯
+​
+(
+x
+)
++
+r
+1
+​
+(
+x
+)
+,
+\displaystyle\overline{F}(x):=\overline{f}(x)+r_{1}(x),
+and let
+L
+¯
+\overline{L}
+be the Lipschitz constant of
+∇
+f
+¯
+\nabla\overline{f}
+. The iteration
+x
+k
++
+1
+=
+prox
+α
+​
+r
+1
+​
+(
+x
+k
+−
+α
+⁡
+(
+∇
+f
+¯
+​
+(
+x
+k
+)
++
+e
+k
+)
+)
+,
+x_{k+1}=\text{prox}_{\alpha r_{1}}\left(x_{k}-\alpha(\nabla\overline{f}(x_{k})+e_{k})\right),
+(12)
+using stepsize
+α
+=
+1
+/
+L
+¯
+\alpha=1/\overline{L}
+and with errors obeying
+‖
+e
+k
+‖
+≤
+C
+​
+‖
+x
+k
++
+1
+−
+x
+k
+‖
+\|e_{k}\|\leq C\|x_{k+1}-x_{k}\|
+with
+C
+<
+L
+¯
+/
+2
+C<\overline{L}/2
+produces iterates for which
+min
+k
+∈
+{
+0
+,
+1
+,
+…
+,
+n
+−
+1
+}
+⁡
+‖
+x
+k
++
+1
+−
+x
+k
+‖
+≤
+A
+​
+F
+¯
+​
+(
+x
+0
+)
+−
+F
+¯
+​
+(
+x
+∗
+)
+n
+,
+\min_{k\in\{0,1,\ldots,n-1\}}\|x_{k+1}-x_{k}\|\leq A\sqrt{\frac{\overline{F}(x_{0})-\overline{F}(x_{*})}{n}},
+with
+A
+=
+2
+L
+¯
+−
+2
+​
+C
+A=\sqrt{\frac{2}{\overline{L}-2C}}
+.
+The proof of this theorem along with supporting Lemma’s are presented in Appendix
+D
+. This result immediately establishes convergence of
+eq.
+10
+for problems satisfying assumptions (A1-A2) when the errors in the gradient obey
+‖
+e
+k
+‖
+<
+(
+L
+¯
+/
+2
+)
+​
+‖
+x
+k
++
+1
+−
+x
+k
+‖
+\|e_{k}\|<(\overline{L}/2)\|x_{k+1}-x_{k}\|
+. We discuss how to ensure this in practice in a subsequent section.
+Stronger statements on the rate of convergence can be made by making stronger assumptions about
+f
+f
+.
+When
+f
+¯
+\overline{f}
+is convex (i.e., when
+f
+f
+is jointly convex in
+(
+x
+,
+y
+)
+(x,y)
+), a
+sublinear
+convergence rate of
+𝒪
+⁡
+(
+1
+/
+k
+)
+\mathcal{O}(1/k)
+can be ensured when
+‖
+e
+k
+‖
+=
+𝒪
+⁡
+(
+1
+/
+k
+1
++
+δ
+)
+\|e_{k}\|=\mathcal{O}(1/k^{1+\delta})
+for any
+δ
+>
+0
+\delta>0
+[
+15
+, Prop. 1]
+. A
+linear
+convergence for
+strongly
+convex
+f
+¯
+\overline{f}
+can be ensured when
+‖
+e
+k
+‖
+=
+𝒪
+⁡
+(
+γ
+k
+)
+\|e_{k}\|=\mathcal{O}(\gamma^{k})
+for any
+γ
+<
+1
+\gamma<1
+[
+15
+, Prop. 3]
+.
+2.3
+Asymptotic complexity
+In this section we analyse the asymptotic complexity of finding an
+ϵ
+¯
+\overline{\epsilon}
+-optimal estimate
+x
+~
+\widetilde{x}
+of the solution to
+eq.
+1
+which satisfies
+|
+f
+¯
+​
+(
+x
+~
+)
+−
+f
+¯
+​
+(
+x
+¯
+)
+|
+≤
+ϵ
+¯
+.
+|\overline{f}(\widetilde{x})-\overline{f}(\overline{x})|\leq\overline{\epsilon}.
+We measure the complexity in terms of the total number of
+inner
+iterations required to achieve this.
+To usefully analyse the asymptotic complexity we assume that
+f
+¯
+\overline{f}
+is (strongly) convex.
+We first note that we can produce an
+ϵ
+\epsilon
+-optimal estimate of
+y
+¯
+\overline{y}
+for which
+‖
+y
+~
+−
+y
+¯
+‖
+≤
+ϵ
+\|\widetilde{y}-\overline{y}\|\leq\epsilon
+in
+𝒪
+⁡
+(
+log
+⁡
+1
+/
+ϵ
+)
+\mathcal{O}(\log 1/\epsilon)
+inner
+iterations. This follows directly from linear convergence of the proximal gradient method for strongly convex problems. This also implies that we can compute an approximation of the gradient of
+∇
+f
+¯
+\nabla\overline{f}
+with error bounded by
+L
+x
+​
+y
+​
+ϵ
+L_{xy}\epsilon
+in
+𝒪
+⁡
+(
+log
+⁡
+1
+/
+ϵ
+)
+\mathcal{O}(\log 1/\epsilon)
+inner iterations.
+Convex case
+To achieve sublinear convergence of the
+outer
+iterations for convex
+f
+¯
+\overline{f}
+, we need
+‖
+e
+k
+‖
+=
+𝒪
+⁡
+(
+1
+/
+k
+1
++
+δ
+)
+\|e_{k}\|=\mathcal{O}(1/k^{1+\delta})
+for any
+δ
+>
+0
+\delta>0
+[
+15
+, Prop. 1]
+. To achieve this we need to decrease the inner tolerance at the same rate;
+ϵ
+k
+=
+𝒪
+⁡
+(
+1
+/
+k
+1
++
+δ
+)
+\epsilon_{k}=\mathcal{O}(1/k^{1+\delta})
+. Due to linear convergence of the inner iterations, this requires
+𝒪
+⁡
+(
+log
+⁡
+k
+)
+\mathcal{O}(\log k)
+inner iterations. A total of
+K
+K
+outer iterations thus has an asymptotic complexity of
+𝒪
+⁡
+(
+K
+​
+log
+⁡
+K
+)
+\mathcal{O}(K\log K)
+. Due to sublinear convergence of the outer iterations, we require
+K
+=
+𝒪
+⁡
+(
+1
+/
+ϵ
+¯
+)
+K=\mathcal{O}(1/\overline{\epsilon})
+outer iterations, giving a complexity of
+𝒪
+⁡
+(
+1
+/
+ϵ
+¯
+​
+log
+⁡
+1
+/
+ϵ
+¯
+)
+\mathcal{O}(1/\overline{\epsilon}\log 1/\overline{\epsilon})
+.
+Strongly convex case
+To achieve linear convergence of the
+outer
+iterations for strongly convex
+f
+¯
+\overline{f}
+, we need
+‖
+e
+k
+‖
+=
+𝒪
+⁡
+(
+γ
+k
+)
+\|e_{k}\|=\mathcal{O}(\gamma^{k})
+for any
+γ
+<
+1
+\gamma<1
+[
+15
+, Prop. 3]
+. To achieve this we need to decrease the inner tolerance at the same rate;
+ϵ
+k
+=
+𝒪
+⁡
+(
+γ
+k
+)
+\epsilon_{k}=\mathcal{O}(\gamma^{k})
+. Due to linear convergence of the inner iterations, this requires
+𝒪
+⁡
+(
+k
+)
+\mathcal{O}(k)
+inner iterations. A total of
+K
+K
+outer iterations then require
+𝒪
+⁡
+(
+K
+2
+)
+\mathcal{O}(K^{2})
+inner iterations. Due to linear convergence of the outer iterations, we require
+K
+=
+𝒪
+⁡
+(
+log
+⁡
+1
+/
+ϵ
+¯
+)
+K=\mathcal{O}(\log 1/\overline{\epsilon})
+outer iterations, giving an overall complexity of
+𝒪
+⁡
+(
+(
+log
+⁡
+1
+/
+ϵ
+¯
+)
+2
+)
+\mathcal{O}((\log 1/\overline{\epsilon})^{2})
+.
+2.4
+Practical implementation
+A basic proximal gradient method for solving problems of the form
+eq.
+1
+is shown in
+algorithm
+2
+, where we denote
+r
+⁡
+(
+[
+x
+y
+]
+)
+:=
+r
+1
+​
+(
+x
+)
++
+r
+2
+​
+(
+y
+)
+.
+r\left(\begin{bmatrix}x\\
+y\end{bmatrix}\right):=r_{1}(x)+r_{2}(y).
+Algorithm 2
+Prox-gradient for (
+1
+)
+Initial iterates,
+x
+0
+,
+y
+0
+x_{0},y_{0}
+, Lipschitz constant,
+L
+L
+, of
+∇
+f
+\nabla f
+.
+α
+=
+1
+/
+L
+\alpha=1/L
+k
+=
+0
+k=0
+while
+‖
+x
+k
+−
+x
+k
+−
+1
+‖
++
+‖
+y
+k
+−
+y
+k
+−
+1
+‖
+>
+ϵ
+¯
+\|x_{k}-x_{k-1}\|+\|y_{k}-y_{k-1}\|>\overline{\epsilon}
+do
+[
+x
+k
++
+1
+y
+k
++
+1
+]
+=
+prox
+α
+​
+r
+(
+[
+x
+k
+y
+k
+]
+−
+α
+∇
+f
+(
+[
+x
+k
+y
+k
+]
+)
+)
+\begin{bmatrix}x_{k+1}\\
+y_{k+1}\end{bmatrix}=\operatornamewithlimits{prox}_{\alpha r}\left(\begin{bmatrix}x_{k}\\
+y_{k}\end{bmatrix}-\alpha\nabla f\left(\begin{bmatrix}x_{k}\\
+y_{k}\end{bmatrix}\right)\right)
+k
+=
+k
++
+1
+k=k+1
+end
+while
+The conventional VP algorithm with accurate inner solves is given in
+algorithm
+3
+.
+By
+lemma
+9
+the stopping criterion for the inner iterations guarantees that at outer iteration
+k
+k
+, we have
+‖
+y
+l
+−
+y
+¯
+​
+(
+x
+k
+)
+‖
+≤
+(
+2
+​
+L
+y
+​
+y
+/
+μ
+)
+​
+ϵ
+\|y_{l}-\overline{y}(x_{k})\|\leq(2L_{yy}/\mu)\epsilon
+and hence that the error in the gradient is bounded by
+‖
+∇
+f
+​
+(
+x
+k
+,
+y
+¯
+​
+(
+x
+k
+)
+)
+−
+∇
+f
+​
+(
+x
+k
+,
+y
+l
+)
+‖
+≤
+(
+2
+​
+L
+x
+​
+y
+​
+L
+y
+​
+y
+/
+μ
+)
+​
+ϵ
+.
+\|\nabla f(x_{k},\overline{y}(x_{k}))-\nabla f(x_{k},y_{l})\|\leq\left(2L_{xy}L_{yy}/\mu\right)\epsilon.
+We use warmstarts for the inner iterations,
+which is expected to dramatically reduce the required number of inner iterations, especially when
+getting close to the solution.
+Algorithm 3
+Variable projection for (
+1
+) with accurate inner solves
+Initial iterates,
+x
+0
+,
+y
+0
+x_{0},y_{0}
+, Lipschitz constants
+L
+¯
+,
+L
+y
+​
+y
+\overline{L},L_{yy}
+, tolerances
+ϵ
+,
+ϵ
+¯
+\epsilon,\overline{\epsilon}
+.
+α
+=
+1
+/
+L
+¯
+\alpha=1/\overline{L}
+β
+=
+1
+/
+L
+y
+​
+y
+\beta=1/L_{yy}
+k
+=
+0
+k=0
+while
+‖
+x
+k
+−
+x
+k
+−
+1
+‖
+>
+ϵ
+¯
+\|x_{k}-x_{k-1}\|>\overline{\epsilon}
+do
+l
+=
+0
+l=0
+while
+‖
+y
+l
+−
+y
+l
+−
+1
+‖
+>
+ϵ
+\|y_{l}-y_{l-1}\|>\epsilon
+do
+y
+l
++
+1
+=
+prox
+β
+​
+r
+2
+(
+y
+l
+−
+β
+​
+∇
+y
+f
+​
+(
+x
+k
+,
+y
+l
+)
+)
+y_{l+1}=\operatornamewithlimits{prox}_{\beta r_{2}}\left(y_{l}-\beta\nabla_{y}f(x_{k},y_{l})\right)
+l
+=
+l
++
+1
+l=l+1
+end
+while
+y
+0
+=
+y
+l
+y_{0}=y_{l}
+⊳
+\triangleright
+Warmstart
+x
+k
++
+1
+=
+prox
+α
+​
+r
+1
+(
+x
+k
+−
+α
+​
+∇
+x
+f
+​
+(
+x
+k
+,
+y
+l
+)
+)
+x_{k+1}=\operatornamewithlimits{prox}_{\alpha r_{1}}\left(x_{k}-\alpha\nabla_{x}f(x_{k},y_{l})\right)
+k
+=
+k
++
+1
+k=k+1
+end
+while
+An inexact version of
+algorithm
+3
+can be implemented by specifying a decreasing sequence of tolerances
+{
+ϵ
+k
+}
+k
+\{\epsilon_{k}\}_{k}
+. However, in practice it would be hard to figure out exactly how fast to decrease the tolerance. Inspired by the requirement for convergence of the inexact proximal gradient method we therefore propose a stopping criterion based on the progress in the outer iterations.
+theorem
+5
+requires that the error in the gradient
+‖
+e
+k
+‖
+\|e_{k}\|
+is bounded by
+(
+L
+¯
+/
+2
+)
+​
+‖
+x
+k
++
+1
+−
+x
+k
+‖
+(\overline{L}/2)\|x_{k+1}-x_{k}\|
+. We can guarantee this by combining various bounds. By
+eq.
+11
+and
+lemma
+9
+we get
+‖
+y
+l
+−
+y
+l
+−
+1
+‖
+≤
+L
+¯
+​
+μ
+2
+​
+L
+y
+​
+y
+​
+L
+x
+​
+y
+​
+‖
+x
+k
++
+1
+−
+x
+k
+‖
+,
+\|y_{l}-y_{l-1}\|\leq\frac{\overline{L}\mu}{2L_{yy}L_{xy}}\|x_{k+1}-x_{k}\|,
+which guarantees the required bound on the error. Note that
+x
+k
++
+1
+x_{k+1}
+implicitly depends on
+y
+l
+y_{l}
+and
+x
+k
+x_{k}
+through
+x
+k
++
+1
+=
+prox
+α
+​
+r
+1
+(
+x
+k
+−
+α
+​
+∇
+x
+f
+​
+(
+x
+k
+,
+y
+l
+)
+)
+x_{k+1}=\operatornamewithlimits{prox}_{\alpha r_{1}}\left(x_{k}-\alpha\nabla_{x}f(x_{k},y_{l})\right)
+.
+A practical implementation of the inexact method is shown in
+algorithm
+4
+. In practice the constants
+L
+¯
+,
+L
+y
+​
+y
+,
+L
+x
+​
+y
+\overline{L},L_{yy},L_{xy}
+and
+μ
+\mu
+may difficult to estimate. Moreover, the bounds may be very loose. We therefore introduce a parameter,
+ρ
+\rho
+, to use in the stopping criterion instead.
+In particular settings, the structure of the inner problem in
+y
+y
+can be exploited to achieve superlinear convergence of the inner iterations. A further improvement could be to use a line search or an accelerated proximal gradient method for the outer iterations. However, accelerated proximal gradient methods are generally more sensitive to errors or require more information on the function, as pointed out by
+[
+15
+]
+.
+Algorithm 4
+Algorithm for (
+1
+) with adaptive tolerance for the inner solves
+Initial iterates,
+x
+0
+,
+y
+0
+x_{0},y_{0}
+, Lipschitz constants
+L
+¯
+,
+L
+y
+​
+y
+\overline{L},L_{yy}
+, parameter
+ρ
+\rho
+α
+=
+1
+/
+L
+¯
+\alpha=1/\overline{L}
+β
+=
+1
+/
+L
+y
+​
+y
+\beta=1/L_{yy}
+k
+=
+0
+k=0
+while
+‖
+x
+k
+−
+x
+k
+−
+1
+‖
+>
+ϵ
+¯
+\|x_{k}-x_{k-1}\|>\overline{\epsilon}
+do
+x
+k
++
+1
+=
+x
+k
+x_{k+1}=x_{k}
+l
+=
+0
+l=0
+while
+‖
+y
+l
+−
+y
+l
+−
+1
+‖
+>
+ρ
+​
+‖
+x
+k
++
+1
+−
+x
+k
+‖
+\|y_{l}-y_{l-1}\|>\rho\|x_{k+1}-x_{k}\|
+do
+x
+k
++
+1
+=
+prox
+α
+​
+r
+1
+(
+x
+k
+−
+α
+​
+∇
+x
+f
+​
+(
+x
+k
+,
+y
+l
+)
+)
+x_{k+1}=\operatornamewithlimits{prox}_{\alpha r_{1}}\left(x_{k}-\alpha\nabla_{x}f(x_{k},y_{l})\right)
+⊳
+\triangleright
+Prospective update of
+x
+k
+x_{k}
+y
+l
++
+1
+=
+prox
+β
+​
+r
+2
+(
+y
+l
+−
+β
+​
+∇
+y
+f
+​
+(
+x
+k
+,
+y
+l
+)
+)
+y_{l+1}=\operatornamewithlimits{prox}_{\beta r_{2}}\left(y_{l}-\beta\nabla_{y}f(x_{k},y_{l})\right)
+⊳
+\triangleright
+Update of
+y
+l
+y_{l}
+l
+=
+l
++
+1
+l=l+1
+end
+while
+y
+0
+=
+y
+l
+y_{0}=y_{l}
+⊳
+\triangleright
+Warm start
+k
+=
+k
++
+1
+k=k+1
+end
+while
+3
+Case studies
+3.1
+Reproducibility
+The Python code used to conduct the numerical experiments is available at
+https://github.com/TristanvanLeeuwen/VarProNS
+. We implemented
+algorithm
+2
+(hereafter referred to as the
+joint
+approach),
+algorithm
+3
+(
+VP
+) and
+algorithm
+4
+(
+adaptive VP
+). In stead of the absolute tolerance for the inner iterations in
+algorithm
+3
+we use a relative tolerance and stop the inner iterations in
+algorithm
+3
+when
+‖
+y
+l
+−
+y
+l
+−
+1
+‖
+≤
+ϵ
+​
+‖
+y
+l
+−
+1
+‖
+\|y_{l}-y_{l-1}\|\leq\epsilon\|y_{l-1}\|
+. For the outer iterations we use a stopping criterion on the function value. The Lipschitz constants
+L
+,
+L
+¯
+L,\overline{L}
+,
+L
+y
+​
+y
+L_{yy}
+and other algorithmic parameters are specified for each example. We show results for several values of
+ρ
+\rho
+to investigate the sensitivity of the results to this parameter.
+Aside from the example-specific results, we report the convergence history (in terms of the value of the objective) as a function of the number of outer iterations and the total number of iterations. The latter is used as an indication of the computational cost, and will be referred to as
+cost
+.
+3.2
+Exponential data-fitting
+We begin with the general class of
+exponential data-fitting
+problems – one of the prime applications of variable projection
+[
+11
+]
+.
+The general formulation of these problems assumes a model of the form
+d
+i
+=
+∑
+j
+=
+1
+n
+y
+j
+exp
+(
+−
+ϕ
+i
+​
+j
+(
+x
+)
+)
+,
+i
+=
+1
+,
+2
+,
+…
+,
+m
+,
+{d}_{i}=\sum_{j=1}^{n}y_{j}\exp(-\phi_{ij}(x)),\quad i=1,2,\ldots,m,
+where
+y
+∈
+ℝ
+n
+y\in\mathbb{R}^{n}
+are unknown weights,
+d
+∈
+ℝ
+m
+d\in\mathbb{R}^{m}
+are the measurements, and
+ϕ
+i
+​
+j
+\phi_{ij}
+are given functions that depend on an unknown parameter
+x
+∈
+ℝ
+n
+x\in\mathbb{R}^{n}
+. Some examples of this class are given in table
+1
+.
+Table 1:
+Some examples of exponential data-fitting in applications.
+application
+ϕ
+i
+​
+j
+\phi_{ij}
+pharmaco-kinetic modelling
+x
+i
+​
+t
+j
+x_{i}t_{j}
+multiple signal classification
+ı
+​
+x
+i
+​
+h
+j
+\imath x_{i}h_{j}
+radial basis function interpolation
+α
+i
+2
+​
+‖
+x
+i
+−
+ξ
+j
+‖
+2
+\alpha_{i}^{2}\|x_{i}-\xi_{j}\|^{2}
+The exponential data-fitting problem is traditionally formulated as a least-squares problem
+min
+x
+,
+y
+⁡
+‖
+A
+⁡
+(
+x
+)
+​
+y
+−
+d
+‖
+2
+.
+\min_{x,y}\|A(x)y-d\|^{2}.
+In many applications, however, it is natural to include regularization terms and/or use another data fidelity term. For example,
+[
+6
+,
+16
+]
+consider positivity constraints
+y
+i
+≥
+0
+y_{i}\geq 0
+. Another common regularization that enforces sparsity of
+y
+y
+is
+r
+2
+(
+⋅
+)
+=
+λ
+∥
+⋅
+∥
+1
+r_{2}(\cdot)=\lambda\|\cdot\|_{1}
+. This is useful in cases where the system is over-parametrized and we are looking for a fit of the data with as few components as possible. Even with regularization, we expect a highly ill-posed problem where many parameter combinations lead to a nearly identical data-fit.
+For the conditions of the previous theorems to hold we require
+A
+​
+(
+x
+)
+T
+​
+A
+​
+(
+x
+)
+A(x)^{T}\!A(x)
+to be invertible for all
+x
+x
+. Note that this would require
+x
+i
+≠
+x
+j
+x_{i}\not=x_{j}
+for
+i
+≠
+j
+i\not=j
+. As long as we initialize the
+x
+i
+x_{i}
+to be different, we don’t expect any problems. Alternatively, a small quadratic term in
+y
+y
+could be added to ensure that
+f
+⁡
+(
+x
+,
+y
+)
+=
+‖
+A
+⁡
+(
+x
+)
+​
+y
+−
+d
+‖
+2
++
+δ
+​
+‖
+y
+‖
+2
+f(x,y)=\|A(x)y-d\|^{2}+\delta\|y\|^{2}
+is strongly convex in
+y
+y
+.
+3.2.1
+Example 1
+We model the data via a normal distribution with mean
+d
+¯
+i
+=
+∑
+j
+=
+1
+n
+y
+j
+​
+exp
+⁡
+(
+−
+t
+i
+​
+x
+j
+)
+\overline{d}_{i}=\sum_{j=1}^{n}y_{j}\exp(-t_{i}x_{j})
+and variance
+σ
+\sigma
+.
+To generate the data, we set
+m
+=
+11
+m=11
+,
+n
+=
+2
+n=2
+,
+t
+i
+=
+(
+i
+−
+1
+)
+/
+2
+t_{i}=(i-1)/2
+,
+x
+=
+(
+0.1
+,
+1.5
+)
+x=(0.1,1.5)
+,
+y
+=
+(
+2.1
+,
+1.9
+)
+y=(2.1,1.9)
+and
+σ
+=
+0.1
+\sigma=0.1
+. Since the number of components,
+n
+n
+, is not typically known in practice, we attempt the fit the data using
+n
+=
+5
+n=5
+components and use an
+ℓ
+1
+\ell_{1}
+-regularization term with
+λ
+=
+1
+\lambda=1
+(chosen by trial and error) to find a parsimonious solution. The variational problem is then given by
+min
+x
+,
+y
+⁡
+‖
+A
+⁡
+(
+x
+)
+​
+y
+−
+d
+‖
+2
++
+λ
+​
+‖
+y
+‖
+1
+s.t.
+y
+i
+≥
+0
+,
+for
+​
+i
+=
+1
+,
+2
+,
+…
+,
+n
+.
+\min_{x,y}\|A(x)y-d\|^{2}+\lambda\|y\|_{1}\quad\text{s.t.}\quad y_{i}\geq 0,\,\text{for}\,i=1,2,\ldots,n.
+Here,
+A
+⁡
+(
+x
+)
+A(x)
+is an
+m
+×
+n
+m\times n
+matrix with elements
+exp
+⁡
+(
+−
+t
+i
+​
+x
+j
+)
+\exp(-t_{i}x_{j})
+. The Lipschitz-constants of
+f
+f
+and
+f
+¯
+\overline{f}
+are set to
+L
+=
+L
+¯
+=
+1
+⋅
+10
+3
+L=\overline{L}=1\cdot 10^{3}
+(selected by trial and error). For the inner solves we let
+L
+y
+​
+y
+=
+‖
+A
+⁡
+(
+x
+)
+‖
+2
+L_{yy}=\|A(x)\|^{2}
+(for the true
+x
+x
+),
+ϵ
+=
+10
+−
+6
+\epsilon=10^{-6}
+for VP and
+ρ
+∈
+{
+1
+,
+10
+,
+100
+}
+\rho\in\{1,10,100\}
+for adaptive VP. With these settings we run
+algorithm
+2
+(joint),
+algorithm
+3
+(VP) and
+algorithm
+4
+(adaptive VP). The results are shown in
+fig.
+2
+and
+fig.
+3
+. The VP approach gives a slightly better recovery of the modes
+exp
+⁡
+(
+−
+x
+i
+​
+t
+)
+\exp(-x_{i}t)
+while achieving the same level of data-fit as the joint approach. This indicates that the ill-posedness of the problem is effectively dealt with by the VP approach. The VP approach converges much faster than the joint approach. While the exact VP approach is much more expensive than the joint approach, the adaptive VP method is much cheaper than the joint approach.
+Figure 2:
+Top: data and fitted data resulting from the various methods. Bottom: individual components
+exp
+⁡
+(
+−
+x
+i
+​
+t
+)
+\exp(-x_{i}t)
+resulting from the optimization, as well as the ground-truth components (black dashed line)
+Figure 3:
+Convergence history and computational cost for
+algorithm
+2
+,
+algorithm
+1
+,
+algorithm
+4
+. Note that the inexact VP algorithm retains the same favourable rate of convergence of the full VP algorithm while being significantly cheaper than the two alternatives.
+3.2.2
+Example 2
+Here, we model the data via a Poisson distribution with parameter
+d
+¯
+i
+=
+∑
+j
+=
+1
+n
+y
+j
+​
+exp
+⁡
+(
+−
+t
+i
+​
+x
+j
+)
+\overline{d}_{i}=\sum_{j=1}^{n}y_{j}\exp(-t_{i}x_{j})
+. We set
+m
+=
+11
+m=11
+,
+n
+=
+2
+n=2
+,
+t
+i
+=
+(
+i
+−
+1
+)
+/
+2
+t_{i}=(i-1)/2
+,
+x
+=
+(
+0.1
+,
+1.5
+)
+x=(0.1,1.5)
+,
+y
+=
+(
+21
+,
+19
+)
+y=(21,19)
+. The other settings are exactly the same as the previous example.
+The variational problem is now given by
+min
+x
+,
+y
+⁡
+ℓ
+⁡
+(
+A
+⁡
+(
+x
+)
+​
+y
+,
+d
+)
++
+λ
+​
+‖
+y
+‖
+1
+s.t.
+y
+i
+≥
+0
+,
+for
+​
+i
+=
+1
+,
+…
+,
+n
+,
+\min_{x,y}\ell(A(x)y,d)+\lambda\|y\|_{1}\quad\text{s.t.}\quad y_{i}\geq 0,\,\text{for}\,i=1,\ldots,n,
+where
+ℓ
+\ell
+denotes the Poisson log-likelihood function. The Lipschitz-constants of
+f
+f
+and
+f
+¯
+\overline{f}
+are set to
+L
+=
+L
+¯
+=
+5
+⋅
+10
+4
+L=\overline{L}=5\cdot 10^{4}
+(selected by trial and error). For the inner solves we let
+L
+y
+​
+y
+=
+‖
+A
+⁡
+(
+x
+)
+‖
+2
+L_{yy}=\|A(x)\|^{2}
+(for the true
+x
+x
+),
+ϵ
+=
+10
+−
+6
+\epsilon=10^{-6}
+for inexact VP and
+ρ
+∈
+{
+1
+,
+10
+,
+100
+}
+\rho\in\{1,10,100\}
+for adaptive VP. With these settings we run
+algorithm
+2
+(joint),
+algorithm
+3
+(VP) and
+algorithm
+4
+(adaptive VP). The results are shown in
+fig.
+5
+and
+fig.
+4
+. Here again the VP approach gives a slightly better recovery of the modes
+exp
+⁡
+(
+−
+x
+i
+​
+t
+)
+\exp(-x_{i}t)
+while achieving the same level of data-fit as the joint approach. This indicated the ill-posedness of the problem that is effectively dealt with by the VP approach. The VP approach converges much faster than the joint approach. The adaptive VP method is (much) cheaper than the joint approach and even the regular VP approach eventually beats the joint approach.
+Figure 4:
+Top: data and fitted data resulting from the various methods. Bottom: individual components
+exp
+⁡
+(
+−
+x
+i
+​
+t
+)
+\exp(-x_{i}t)
+resulting from the optimization, as well as the ground-truth components (black dashed line)
+Figure 5:
+Convergence history and computational cost for
+algorithm
+2
+,
+algorithm
+3
+and
+algorithm
+4
+. Note that the inexact VP algorithm retains the same favorable rate of convergence of the full VP algorithm while being significantly cheaper than the two alternatives.
+3.3
+Trimmed Robust Formulations in Machine Learning
+Many formulations in high-dimensional regression, machine learning,
+and statistical inference can be formulated as minimization problems
+min
+⁡
+∑
+i
+=
+1
+n
+x
+⁡
+ℓ
+i
+​
+(
+x
+)
+,
+\min_{x}\sum_{i=1}^{n}\ell_{i}(x),
+where the training set comprises
+n
+n
+examples and
+ℓ
+i
+\ell_{i}
+is the error or negative log-likelihood corresponding to the
+i
+i
+th training point. This approach can be made robust to perturbations of input data
+(for example, incorrect features, gross outliers, or flipped labels) using a
+trimming approach
+.
+The idea, first proposed by
+[
+13
+]
+in the context of least squares fitting,
+is to minimize the
+k
+≤
+n
+k\leq n
+best residuals. The general trimmed approach, formulated and studied by
+[
+20
+]
+, considers the equivalent formulation
+min
+⁡
+∑
+i
+=
+1
+n
+x
+,
+y
+⁡
+y
+i
+​
+ℓ
+i
+​
+(
+x
+)
+,
+y
+∈
+Δ
+^
+k
+,
+\min_{x,y}\sum_{i=1}^{n}y_{i}\ell_{i}(x),\quad y\in\hat{\Delta}_{k},
+where
+Δ
+^
+k
+:=
+{
+y
+∈
+[
+0
+,
+1
+]
+n
+:
+1
+T
+y
+=
+k
+}
+\hat{\Delta}_{k}:=\{y\in[0,1]^{n}\,:\,\quad 1^{T}y=k\}
+denotes the
+capped simplex
+and admits an efficient projection
+[
+19
+,
+1
+]
+.
+Jointly solving for
+(
+x
+,
+y
+)
+(x,y)
+selects the
+k
+k
+inliers as the model
+x
+x
+is fit.
+Indeed, the reader can check that the solution in
+y
+y
+for fixed
+x
+x
+selects the smallest
+k
+k
+terms
+f
+i
+f_{i}
+. The problem therefore looks like a good candidate for VP, but the projected function
+f
+¯
+​
+(
+x
+)
+\overline{f}(x)
+is nonsmooth, because the solution for
+y
+y
+may not be unique
+1
+1
+1
+Consider, for example, a case where a number of residuals have the same value.
+. However, the smoothed formulation
+min
+⁡
+∑
+i
+=
+1
+n
+x
+,
+y
+⁡
+y
+i
+​
+ℓ
+i
+​
+(
+x
+)
++
+δ
+2
+​
+‖
+y
+‖
+2
+,
+y
+∈
+Δ
+^
+k
+,
+\min_{x,y}\sum_{i=1}^{n}y_{i}\ell_{i}(x)+\textstyle{\frac{\delta}{2}}\|y\|^{2},\quad y\in\hat{\Delta}_{k},
+(13)
+does lead to a differentiable
+f
+¯
+δ
+​
+(
+x
+)
+\overline{f}_{\delta}(x)
+as the problem is now strongly convex in
+y
+y
+.
+To illustrate the trimming method and the potential benefit of the VP approach we consider the following stylized example.
+3.3.1
+Example 1
+We aim to compute the (trimmed) mean of a set of samples
+{
+d
+i
+}
+i
+=
+1
+n
+\{d_{i}\}_{i=1}^{n}
+by setting
+ℓ
+i
+​
+(
+x
+)
+=
+1
+2
+​
+‖
+x
+−
+d
+i
+‖
+2
+\ell_{i}(x)=\frac{1}{2}\|x-d_{i}\|^{2}
+. We generate data by sampling generating a total of
+n
+=
+1000
+n=1000
+samples
+d
+i
+∈
+ℝ
+2
+d_{i}\in\mathbb{R}^{2}
+;
+k
+=
+200
+k=200
+are drawn from a normal distribution with mean
+(
+−
+1
+,
+−
+1
+)
+(-1,-1)
+and variance
+1
+1
+while the remaining
+800
+800
+are drawn from a normal distribution with mean
+(
+1
+,
+1
+)
+(1,1)
+and variance
+0.5
+0.5
+. We let
+δ
+=
+1
+⋅
+10
+−
+3
+\delta=1\cdot 10^{-3}
+,
+L
+=
+L
+¯
+=
+k
+L=\overline{L}=k
+and
+L
+y
+​
+y
+=
+δ
+L_{yy}=\delta
+,
+ϵ
+=
+10
+−
+6
+\epsilon=10^{-6}
+for VP and
+ρ
+=
+1
+\rho=1
+for adaptive VP. The results for
+algorithm
+2
+(joint),
+algorithm
+1
+(VP),
+algorithm
+4
+(adaptive VP) are shown in figures
+fig.
+6
+and
+fig.
+7
+. We note that the VP approach gives a better recovery of the inliers. Moreover, the VP approach converges much faster than the joint approach. As the inner problem is a simple quadratic, both the exact and adaptive VP approach have essentially the same computational cost.
+Figure 6:
+Samples
+d
+i
+d_{i}
+(black), selected inliers (red) and estimated mean (white) for each method.
+Figure 7:
+Convergence history and computatonal cost for
+algorithm
+2
+,
+algorithm
+1
+,
+algorithm
+4
+. The adaptive VP algorithm retains the same favorable rate of convergence of the full VP algorithm while being significantly cheaper than the two alternatives. The bottom plots show more clearly what happens in the first few iterations.
+3.4
+Tomography
+In computed tomography (CT) the data consists of a set of line integrals of an unknown function
+d
+i
+​
+j
+=
+∫
+ℓ
+i
+​
+j
+u
+⁡
+(
+t
+)
+​
+𝑑
+t
+,
+d_{ij}=\int_{\ell_{ij}}u(t)\mathrm{d}t,
+where
+ℓ
+i
+​
+j
+\ell_{ij}
+represents a line with angle
+θ
+i
+\theta_{i}
+and offset
+o
+j
+o_{j}
+. Collecting measurements for angles
+{
+θ
+i
+}
+i
+=
+1
+k
+\{\theta_{i}\}_{i=1}^{k}
+, offsets
+{
+o
+j
+}
+j
+=
+1
+m
+\{o_{j}\}_{j=1}^{m}
+and representing the function
+u
+u
+as a piecewise continuous function on a grid of
+n
+×
+n
+n\times n
+rectangular pixels leads to a system of linear equations
+d
+=
+A
+​
+y
+d=Ay
+, with
+A
+∈
+ℝ
+m
+⋅
+k
+×
+n
+2
+A\in\mathbb{R}^{m\cdot k\times n^{2}}
+, with
+y
+i
+y_{i}
+representing the gray value of the image in the
+i
+th
+i^{\text{th}}
+pixel. In many applications, the angles and absolute offsets are not known exactly due to calibration issues. To model this we include additional parameters
+x
+i
+=
+(
+Δ
+​
+θ
+i
+,
+Δ
+​
+s
+i
+)
+x_{i}=(\Delta\theta_{i},\Delta s_{i})
+for each angle. This leads to the following signal model
+d
+=
+A
+⁡
+(
+x
+)
+​
+y
++
+e
+,
+d=A(x)y+e,
+where
+x
+∈
+ℝ
+2
+​
+k
+x\in\mathbb{R}^{2k}
+contains the calibration parameters and
+e
+e
+represents measurement noise
+2
+2
+2
+In low-dose applications, a Poisson noise model is more realistic.
+. We can ensure that
+A
+⁡
+(
+x
+)
+A(x)
+depends smoothly on
+x
+x
+by using higher-order interpolation
+[
+18
+]
+. Many alternative methods have been proposed to solve the calibration problem
+[
+18
+,
+3
+]
+and we do not claim that the proposed VP approach is superior; we merely use this problem as an example to compare the joint, VP and adaptive VP approaches amongst each other.
+3.4.1
+Example 1
+We let
+n
+=
+50
+n=50
+, and take
+m
+=
+50
+m=50
+offsets regularly sampled in
+[
+−
+1.5
+,
+1.5
+]
+[-1.5,1.5]
+and
+k
+=
+50
+k=50
+angles regularly sampled in
+[
+0
+,
+2
+​
+π
+]
+[0,2\pi]
+. This does not guarantee an invertible Hessian
+A
+​
+(
+x
+)
+T
+​
+A
+​
+(
+x
+)
+A(x)^{T}\!A(x)
+(e.g., strongly convex
+f
+⁡
+(
+x
+,
+⋅
+)
+f(x,\cdot)
+) for all
+x
+x
+, however, we will see that this does not lead to numerical issues in this particular example. As a safeguard, one could add a small quadratic regularizer
+δ
+​
+‖
+y
+‖
+2
+\delta\|y\|^{2}
+to the objective.
+The data are generated with an additional random perturbation on the offset and angles (both are normally distributed with zero mean and variance
+0.5
+0.5
+) and measurement noise (normally distributed with zero mean and variance
+1
+1
+).
+To regularize the problem we include positivity constraints:
+min
+x
+,
+y
+⁡
+‖
+A
+⁡
+(
+x
+)
+​
+y
+−
+d
+‖
+2
+s.t.
+y
+i
+≥
+0
+.
+\min_{x,y}\|A(x)y-d\|^{2}\quad\text{s.t.}\quad y_{i}\geq 0.
+For the optimization we let
+L
+=
+L
+¯
+=
+1
+⋅
+10
+6
+L=\overline{L}=1\cdot 10^{6}
+and
+L
+y
+​
+y
+=
+‖
+A
+⁡
+(
+x
+)
+‖
+2
+L_{yy}=\|A(x)\|^{2}
+(for the true
+x
+x
+),
+ϵ
+=
+10
+−
+6
+\epsilon=10^{-6}
+for VP and
+ρ
+∈
+{
+1
+,
+10
+,
+100
+}
+\rho\in\{1,10,100\}
+for adaptive VP. With these settings we run
+algorithm
+2
+(joint),
+algorithm
+3
+(VP) and
+algorithm
+4
+(adaptive VP). The results are shown in
+fig.
+8
+. The VP approach gives a much better reconstruction than the joint approach, owing to the much faster convergence. The adaptive VP methods are cheaper than the joint method, again because they converge much faster. The adaptive VP approach, in turn, is much cheaper than the exact VP approach.
+Figure 8:
+Top: ground truth and reconstructed images. Bottom: convergence history and computational cost for
+algorithm
+2
+,
+algorithm
+3
+and
+algorithm
+4
+. The inexact VP algorithm retains the same favorable rate of convergence of the full VP algorithm while being significantly cheaper than the two alternatives.
+3.4.2
+Example 2
+The settings are the same as in the previous example, except that we use a TV-regularization term:
+min
+x
+,
+y
+⁡
+‖
+A
+⁡
+(
+x
+)
+​
+y
+−
+d
+‖
+2
++
+λ
+​
+TV
+​
+(
+y
+)
+,
+\min_{x,y}\|A(x)y-d\|^{2}+\lambda\text{TV}(y),
+with
+TV
+​
+(
+y
+)
+=
+∑
+i
+(
+D
+1
+​
+y
+)
+i
+2
++
+(
+D
+2
+​
+y
+)
+i
+2
+,
+\text{TV}(y)=\sum_{i}\sqrt{(D_{1}y)_{i}^{2}+(D_{2}y)_{i}^{2}},
+where
+D
+k
+​
+y
+D_{k}y
+returns a finite-difference approximation of the first derivative of the image
+y
+y
+in the
+k
+th
+k^{\text{th}}
+direction. We let
+λ
+=
+2
+⋅
+10
+1
+\lambda=2\cdot 10^{1}
+(chosen by trial and error). The results are shown in
+fig.
+9
+. The VP approach gives a much better reconstruction than the joint approach, owing to the much faster convergence. Both exact and adaptive VP are cheaper than the joint method, again because they converge much faster. The adaptive VP approach, in turn, is much cheaper than the exact VP approach.
+Figure 9:
+Top: ground truth and reconstructed images. Bottom: convergence history and computational cost for
+algorithm
+2
+,
+algorithm
+3
+and
+algorithm
+4
+. Note that the inexact VP algorithm retains the same favorable rate of convergence of the full VP algorithm while being significantly cheaper than the two alternatives.
+4
+Conclusions
+Variable projection has been successfully used in a variety of
+contexts; the popularity of the approach is largely due to its
+superior numerical performance when compared to joint optimization schemes.
+In this paper, we extent its use to wide class of non-smooth and constrained problems occurring in various applications. In particular, we give sufficient conditions for the applicability of an inner-outer proximal gradient method. We also propose an inexact algorithm with an adaptive stopping criterion for the inner iterations and show that it retains the same convergence rate as the exact algorithm.
+Numerical examples on a wide range of nonsmooth applications show that:
+i)
+the variable projection approach leads to faster convergence than the joint approach, and
+ii)
+the adaptive variable projection method outperforms both the joint method and exact variable projection method in terms of computational cost. The adaptive method includes a parameter,
+ρ
+\rho
+, that controls the stopping tolerance for the inner iterations. In the numerical experiments we observe that a larger value for
+ρ
+\rho
+leads to a smaller number of outer iterations. There appears to be little danger of setting
+ρ
+\rho
+too large; even when varying it over two orders of magnitude the adaptive VP method is consistently faster than the exact VP method. As
+ρ
+→
+0
+\rho\rightarrow 0
+, the adaptive method coincides with the exact method. Heuristics could be developed to set this parameter automatically, but since this will be highly application-specific, it is outside the scope of this paper.
+Appendix A
+Proof of
+lemma
+1
+Proof.
+Denote
+F
+⁡
+(
+x
+,
+y
+)
+=
+f
+⁡
+(
+x
+,
+y
+)
++
+r
+2
+​
+(
+y
+)
+F(x,y)=f(x,y)+r_{2}(y)
+. For ease of notation we fix
+x
+,
+x
+′
+x,x^{\prime}
+and denote the corresponding (unique) optimal solutions by
+y
+¯
+\overline{y}
+and
+y
+¯
+′
+\overline{y}^{\prime}
+respectively. These optimal solutions are implicitly defined by the first order optimality conditions
+0
+∈
+∂
+y
+F
+⁡
+(
+x
+,
+y
+¯
+)
+0\in\partial_{y}F(x,\overline{y})
+and
+0
+∈
+∂
+y
+F
+⁡
+(
+x
+′
+,
+y
+¯
+′
+)
+0\in\partial_{y}F(x^{\prime},\overline{y}^{\prime})
+, or equivalently
+−
+∇
+y
+f
+​
+(
+x
+,
+y
+¯
+)
+∈
+∂
+r
+2
+​
+(
+y
+¯
+)
+,
+−
+∇
+y
+f
+​
+(
+x
+′
+,
+y
+¯
+′
+)
+∈
+∂
+r
+2
+​
+(
+y
+¯
+′
+)
+.
+-\nabla_{y}f(x,\overline{y})\in\partial r_{2}(\overline{y}),\quad-\nabla_{y}f(x^{\prime},\overline{y}^{\prime})\in\partial r_{2}(\overline{y}^{\prime}).
+(14)
+We start from strong convexity of
+F
+F
+. For
+any
+x
+~
+\widetilde{x}
+we have
+μ
+​
+‖
+y
+¯
+′
+−
+y
+¯
+‖
+2
+≤
+⟨
+g
+x
+~
+′
+−
+g
+x
+~
+,
+y
+¯
+′
+−
+y
+¯
+⟩
+,
+\mu\|\overline{y}^{\prime}-\overline{y}\|^{2}\leq\langle g^{\prime}_{\widetilde{x}}-g_{\widetilde{x}},\overline{y}^{\prime}-\overline{y}\rangle,
+(15)
+with
+g
+x
+~
+∈
+∂
+y
+F
+⁡
+(
+x
+~
+,
+y
+¯
+)
+g_{\widetilde{x}}\in\partial_{y}F(\widetilde{x},\overline{y})
+and
+g
+x
+~
+′
+∈
+∂
+y
+F
+⁡
+(
+x
+~
+,
+y
+¯
+′
+)
+g^{\prime}_{\widetilde{x}}\in\partial_{y}F(\widetilde{x},\overline{y}^{\prime})
+. We note that
+∂
+y
+F
+⁡
+(
+x
+~
+,
+y
+¯
+)
+=
+{
+∇
+y
+f
+​
+(
+x
+~
+,
+y
+¯
+)
++
+h
+|
+h
+∈
+∂
+r
+2
+​
+(
+y
+¯
+)
+}
+\partial_{y}F(\widetilde{x},\overline{y})=\{\nabla_{y}f(\widetilde{x},\overline{y})+h\,|\,h\in\partial r_{2}(\overline{y})\}
+so we can write
+g
+x
+~
+=
+∇
+y
+f
+(
+x
+~
+,
+y
+¯
+)
++
+h
+,
+h
+∈
+∂
+r
+2
+(
+y
+¯
+)
+,
+\displaystyle g_{\widetilde{x}}=\nabla_{y}f(\widetilde{x},\overline{y})+h,\quad h\in\partial r_{2}(\overline{y}),
+g
+x
+~
+′
+=
+∇
+y
+f
+(
+x
+~
+,
+y
+¯
+′
+)
++
+h
+′
+,
+h
+′
+∈
+∂
+r
+2
+(
+y
+¯
+′
+)
+,
+\displaystyle g_{\widetilde{x}}^{\prime}=\nabla_{y}f(\widetilde{x},\overline{y}^{\prime})+h^{\prime},\quad h^{\prime}\in\partial r_{2}(\overline{y}^{\prime}),
+with (
+15
+) holding for any choice of
+h
+h
+and
+h
+′
+h^{\prime}
+.
+Using (
+14
+), we make the particular choices
+h
+=
+−
+∇
+y
+f
+​
+(
+x
+,
+y
+¯
+)
+∈
+∂
+r
+2
+​
+(
+y
+¯
+)
+h=-\nabla_{y}f(x,\overline{y})\in\partial r_{2}(\overline{y})
+and
+h
+′
+=
+−
+∇
+y
+f
+​
+(
+x
+′
+,
+y
+¯
+′
+)
+∈
+∂
+r
+2
+​
+(
+y
+¯
+′
+)
+h^{\prime}=-\nabla_{y}f(x^{\prime},\overline{y}^{\prime})\in\partial r_{2}(\overline{y}^{\prime})
+. From (
+15
+) we now have
+μ
+​
+‖
+y
+¯
+′
+−
+y
+¯
+‖
+2
+≤
+⟨
+∇
+y
+f
+​
+(
+x
+~
+,
+y
+¯
+′
+)
+−
+∇
+y
+f
+​
+(
+x
+′
+,
+y
+¯
+′
+)
+,
+y
+¯
+′
+−
+y
+¯
+⟩
++
+⟨
+∇
+y
+f
+​
+(
+x
+,
+y
+¯
+)
+−
+∇
+y
+f
+​
+(
+x
+~
+,
+y
+¯
+)
+,
+y
+¯
+′
+−
+y
+¯
+⟩
+.
+\mu\|\overline{y}^{\prime}-\overline{y}\|^{2}\leq\langle\nabla_{y}f(\widetilde{x},\overline{y}^{\prime})-\nabla_{y}f(x^{\prime},\overline{y}^{\prime}),\overline{y}^{\prime}-\overline{y}\rangle+\langle\nabla_{y}f(x,\overline{y})-\nabla_{y}f(\widetilde{x},\overline{y}),\overline{y}^{\prime}-\overline{y}\rangle.
+Setting
+x
+~
+=
+x
+\widetilde{x}=x
+, we get
+μ
+​
+‖
+y
+¯
+′
+−
+y
+¯
+‖
+2
+≤
+⟨
+∇
+y
+f
+​
+(
+x
+,
+y
+¯
+′
+)
+−
+∇
+y
+f
+​
+(
+x
+′
+,
+y
+¯
+′
+)
+,
+y
+¯
+′
+−
+y
+¯
+⟩
+.
+\mu\|\overline{y}^{\prime}-\overline{y}\|^{2}\leq\langle\nabla_{y}f(x,\overline{y}^{\prime})-\nabla_{y}f(x^{\prime},\overline{y}^{\prime}),\overline{y}^{\prime}-\overline{y}\rangle.
+Finally, using Cauchy-Schwartz and Lipschitz-smoothness of
+f
+f
+in
+y
+y
+we have
+‖
+y
+¯
+′
+−
+y
+¯
+‖
+≤
+(
+L
+x
+​
+y
+/
+μ
+)
+​
+‖
+x
+′
+−
+x
+‖
+.
+\|\overline{y}^{\prime}-\overline{y}\|\leq(L_{xy}/\mu)\|x^{\prime}-x\|.
+Appendix B
+Proof of
+theorem
+2
+Proof.
+We set out to show that
+lim
+‖
+e
+‖
+→
+0
+|
+f
+¯
+​
+(
+x
++
+e
+)
+−
+f
+¯
+​
+(
+x
+)
+−
+∇
+x
+f
+​
+(
+x
+,
+y
+¯
+​
+(
+x
+)
+)
+⋅
+e
+|
+‖
+e
+‖
+=
+0
+,
+\lim_{\|e\|\rightarrow 0}\frac{|\overline{f}(x+e)-\overline{f}(x)-\nabla_{x}f(x,\overline{y}(x))\cdot e|}{\|e\|}=0,
+(16)
+which would confirm that
+∇
+x
+f
+​
+(
+x
+,
+y
+¯
+​
+(
+x
+)
+)
+\nabla_{x}f(x,\overline{y}(x))
+is indeed the gradient of
+f
+¯
+​
+(
+x
+)
+\overline{f}(x)
+.
+Using the definition of
+f
+¯
+\overline{f}
+we rewrite (
+16
+) as
+lim
+‖
+e
+‖
+→
+0
+|
+F
+⁡
+(
+x
++
+e
+,
+y
+¯
+​
+(
+x
++
+e
+)
+)
+−
+F
+⁡
+(
+x
+,
+y
+¯
+​
+(
+x
+)
+)
+−
+∇
+x
+f
+​
+(
+x
+,
+y
+¯
+​
+(
+x
+)
+)
+⋅
+e
+|
+‖
+e
+‖
+.
+\lim_{\|e\|\rightarrow 0}\frac{|F(x+e,\overline{y}(x+e))-F(x,\overline{y}(x))-\nabla_{x}f(x,\overline{y}(x))\cdot e|}{\|e\|}.
+Writing
+F
+⁡
+(
+x
++
+e
+,
+y
+¯
+​
+(
+x
++
+e
+)
+)
+=
+F
+⁡
+(
+x
+,
+y
+¯
+​
+(
+x
++
+e
+)
+)
++
+∇
+x
+f
+​
+(
+ξ
+,
+y
+¯
+​
+(
+x
++
+e
+)
+)
+F(x+e,\overline{y}(x+e))=F(x,\overline{y}(x+e))+\nabla_{x}f(\xi,\overline{y}(x+e))
+with
+ξ
+=
+x
++
+t
+​
+e
+\xi=x+te
+for
+t
+∈
+[
+0
+,
+1
+]
+t\in[0,1]
+, we get
+lim
+‖
+e
+‖
+→
+0
+|
+F
+⁡
+(
+x
+,
+y
+¯
+​
+(
+x
++
+e
+)
+)
++
+∇
+x
+f
+​
+(
+ξ
+,
+y
+¯
+​
+(
+x
++
+e
+)
+)
+⋅
+e
+−
+F
+⁡
+(
+x
+,
+y
+¯
+​
+(
+x
+)
+)
+−
+∇
+x
+f
+​
+(
+x
+,
+y
+¯
+​
+(
+x
+)
+)
+⋅
+e
+|
+‖
+e
+‖
+.
+\lim_{\|e\|\rightarrow 0}\frac{|F(x,\overline{y}(x+e))+\nabla_{x}f(\xi,\overline{y}(x+e))\cdot e-F(x,\overline{y}(x))-\nabla_{x}f(x,\overline{y}(x))\cdot e|}{\|e\|}.
+(17)
+We now set out to bound the terms in the numerator of
+eq.
+17
+in terms of
+‖
+e
+‖
+2
+\|e\|^{2}
+:
+•
+For the gradient terms we get (by Cauchy-Schwartz):
+|
+(
+∇
+x
+f
+​
+(
+ξ
+,
+y
+¯
+​
+(
+x
++
+e
+)
+)
+−
+∇
+x
+f
+​
+(
+x
+,
+y
+¯
+​
+(
+x
+)
+)
+)
+⋅
+e
+|
+≤
+‖
+∇
+x
+f
+​
+(
+ξ
+,
+y
+¯
+​
+(
+x
++
+e
+)
+)
+−
+∇
+x
+f
+​
+(
+x
+,
+y
+¯
+​
+(
+x
+)
+)
+‖
+⋅
+‖
+e
+‖
+.
+|(\nabla_{x}f(\xi,\overline{y}(x+e))-\nabla_{x}f(x,\overline{y}(x)))\cdot e|\leq\|\nabla_{x}f(\xi,\overline{y}(x+e))-\nabla_{x}f(x,\overline{y}(x))\|\cdot\|e\|.
+Furthermore, by Lipschitz continuinty of
+∇
+x
+f
+\nabla_{x}f
+we have
+‖
+∇
+x
+f
+​
+(
+ξ
+,
+y
+¯
+​
+(
+x
++
+e
+)
+)
+−
+∇
+x
+f
+​
+(
+x
+,
+y
+¯
+​
+(
+x
+)
+)
+‖
+≤
+L
+x
+​
+x
+​
+‖
+ξ
+−
+x
+‖
++
+L
+x
+​
+y
+​
+‖
+y
+¯
+​
+(
+x
++
+e
+)
+−
+y
+¯
+​
+(
+x
+)
+‖
+.
+\|\nabla_{x}f(\xi,\overline{y}(x+e))-\nabla_{x}f(x,\overline{y}(x))\|\leq L_{xx}\|\xi-x\|+L_{xy}\|\overline{y}(x+e)-\overline{y}(x)\|.
+Using that
+ξ
+=
+x
++
+t
+​
+e
+\xi=x+te
+and Lipschitz continuity of
+y
+¯
+\overline{y}
+(
+lemma
+1
+) we find
+OPEN
+‖
+∇
+x
+f
+​
+(
+ξ
+,
+y
+¯
+​
+(
+x
++
+e
+)
+)
+−
+∇
+x
+f
+​
+(
+x
+,
+y
+¯
+​
+(
+x
+)
+)
+‖
+≤
+(
+L
+x
+​
+x
++
+L
+x
+​
+y
+​
+L
+y
+​
+x
+/
+μ
+)
+​
+‖
+e
+‖
+)
+.
+\|\nabla_{x}f(\xi,\overline{y}(x+e))-\nabla_{x}f(x,\overline{y}(x))\|\leq\left(L_{xx}+L_{xy}L_{yx}/\mu)\|e\|\right).
+This results in
+|
+(
+∇
+x
+f
+​
+(
+ξ
+,
+y
+¯
+​
+(
+x
++
+e
+)
+)
+−
+∇
+x
+f
+​
+(
+x
+,
+y
+¯
+​
+(
+x
+)
+)
+)
+⋅
+e
+|
+≤
+(
+L
+x
+​
+x
++
+L
+x
+​
+y
+​
+L
+y
+​
+x
+/
+μ
+)
+​
+‖
+e
+‖
+2
+.
+|(\nabla_{x}f(\xi,\overline{y}(x+e))-\nabla_{x}f(x,\overline{y}(x)))\cdot e|\leq(L_{xx}+L_{xy}L_{yx}/\mu)\|e\|^{2}.
+•
+Next, we need to bound
+|
+F
+⁡
+(
+x
+,
+y
+¯
+​
+(
+x
++
+e
+)
+)
+−
+F
+⁡
+(
+x
+,
+y
+¯
+​
+(
+x
+)
+)
+|
+|F(x,\overline{y}(x+e))-F(x,\overline{y}(x))|
+in terms of
+‖
+e
+‖
+2
+\|e\|^{2}
+. Since
+y
+¯
+​
+(
+x
+)
+\overline{y}(x)
+is the optimal solution at
+x
+x
+we have
+|
+F
+⁡
+(
+x
+,
+y
+¯
+​
+(
+x
++
+e
+)
+)
+−
+F
+⁡
+(
+x
+,
+y
+¯
+​
+(
+x
+)
+)
+|
+=
+F
+⁡
+(
+x
+,
+y
+¯
+​
+(
+x
++
+e
+)
+)
+−
+F
+⁡
+(
+x
+,
+y
+¯
+​
+(
+x
+)
+)
+|F(x,\overline{y}(x+e))-F(x,\overline{y}(x))|=F(x,\overline{y}(x+e))-F(x,\overline{y}(x))
+.
+Using the convexity of
+F
+⁡
+(
+x
+,
+⋅
+)
+F(x,\cdot)
+we have
+F
+(
+x
+,
+y
+¯
+(
+x
++
+e
+)
+)
+−
+F
+(
+x
+,
+y
+¯
+(
+x
+)
+)
+≤
+⟨
+u
+,
+y
+¯
+(
+x
++
+e
+)
+)
+−
+y
+¯
+(
+x
+)
+⟩
+,
+F(x,\overline{y}(x+e))-F(x,\overline{y}(x))\leq\langle u,\overline{y}(x+e))-\overline{y}(x)\rangle,
+with
+u
+∈
+∂
+y
+F
+⁡
+(
+x
+,
+y
+¯
+​
+(
+x
++
+e
+)
+)
+u\in\partial_{y}F(x,\overline{y}(x+e))
+. This can be expressed as
+u
+=
+∇
+y
+f
+​
+(
+x
+,
+y
+¯
+​
+(
+x
++
+e
+)
+)
++
+w
+u=\nabla_{y}f(x,\overline{y}(x+e))+w
+with
+w
+∈
+∂
+r
+2
+​
+(
+y
+¯
+​
+(
+x
++
+e
+)
+)
+w\in\partial r_{2}(\overline{y}(x+e))
+. Choosing
+w
+w
+appropriately as
+w
+=
+−
+∇
+y
+f
+​
+(
+x
++
+e
+,
+y
+¯
+​
+(
+x
++
+e
+)
+)
+w=-\nabla_{y}f(x+e,\overline{y}(x+e))
+we get
+F
+⁡
+(
+x
+,
+y
+¯
+​
+(
+x
++
+e
+)
+)
+−
+F
+⁡
+(
+x
+,
+y
+¯
+​
+(
+x
+)
+)
+≤
+∥
+∇
+y
+f
+(
+x
+,
+y
+¯
+(
+x
++
+e
+)
+)
+−
+∇
+y
+f
+(
+x
++
+e
+,
+y
+¯
+(
+x
++
+e
+)
+)
+∥
+∥
+y
+¯
+(
+x
++
+e
+)
+)
+−
+y
+¯
+(
+x
+)
+∥
+.
+F(x,\overline{y}(x+e))-F(x,\overline{y}(x))\\
+\leq\|\nabla_{y}f(x,\overline{y}(x+e))-\nabla_{y}f(x+e,\overline{y}(x+e))\|\|\overline{y}(x+e))-\overline{y}(x)\|.
+Using Lipschitz continuity of
+∇
+y
+f
+\nabla_{y}f
+and
+y
+¯
+\overline{y}
+we get
+F
+⁡
+(
+x
+,
+y
+¯
+​
+(
+x
++
+e
+)
+)
+−
+F
+⁡
+(
+x
+,
+y
+¯
+​
+(
+x
+)
+)
+≤
+(
+L
+y
+​
+x
+​
+L
+x
+​
+y
+/
+μ
+)
+​
+‖
+e
+‖
+2
+.
+F(x,\overline{y}(x+e))-F(x,\overline{y}(x))\leq(L_{yx}L_{xy}/\mu)\|e\|^{2}.
+We have thus upperbounded the term in
+eq.
+17
+in terms of
+‖
+e
+‖
+\|e\|
+. As this upper bound tends to zero as
+‖
+e
+‖
+→
+0
+\|e\|\rightarrow 0
+and the fraction is always nonnegative we conclude that the limit tends to zero.
+Appendix C
+Proof of
+corollary
+3
+Proof.
+For ease of notation we fix
+x
+,
+x
+′
+x,x^{\prime}
+and denote the corresponding (unique) optimal solutions by
+y
+¯
+\overline{y}
+and
+y
+¯
+′
+\overline{y}^{\prime}
+respectively.
+Using the definition
+∇
+f
+¯
+​
+(
+x
+)
+=
+∇
+x
+f
+​
+(
+x
+,
+y
+¯
+)
+\nabla\overline{f}(x)=\nabla_{x}f(x,\overline{y})
+we have
+‖
+∇
+x
+f
+​
+(
+x
+,
+y
+¯
+)
+−
+∇
+x
+f
+​
+(
+x
+′
+,
+y
+¯
+′
+)
+‖
+≤
+|
+∇
+x
+f
+​
+(
+x
+,
+y
+¯
+)
+−
+∇
+x
+f
+​
+(
+x
+′
+,
+y
+¯
+)
+|
++
+‖
+∇
+x
+f
+​
+(
+x
+′
+,
+y
+¯
+)
+−
+∇
+x
+f
+​
+(
+x
+′
+,
+y
+¯
+′
+)
+‖
+.
+\|\nabla_{x}f(x,\overline{y})-\nabla_{x}f(x^{\prime},\overline{y}^{\prime})\|\leq\|\nabla_{x}f(x,\overline{y})-\nabla_{x}f(x^{\prime},\overline{y})\|+\|\nabla_{x}f(x^{\prime},\overline{y})-\nabla_{x}f(x^{\prime},\overline{y}^{\prime})\|.
+Using Lipschitz continuity of
+∇
+x
+f
+\nabla_{x}f
+and
+y
+¯
+\overline{y}
+we immediately find
+‖
+∇
+x
+f
+​
+(
+x
+,
+y
+¯
+)
+−
+∇
+x
+f
+​
+(
+x
+′
+,
+y
+¯
+′
+)
+‖
+≤
+(
+L
+x
+​
+x
++
+L
+x
+​
+y
+​
+L
+y
+​
+x
+/
+μ
+)
+​
+‖
+x
+−
+x
+′
+‖
+\|\nabla_{x}f(x,\overline{y})-\nabla_{x}f(x^{\prime},\overline{y}^{\prime})\|\leq(L_{xx}+L_{xy}L_{yx}/\mu)\|x-x^{\prime}\|
+Appendix D
+Proximal gradient with errors
+Consider solving
+min
+x
+⁡
+F
+⁡
+(
+x
+)
+,
+\min_{x}F(x),
+with
+F
+⁡
+(
+x
+)
+=
+f
+⁡
+(
+x
+)
++
+g
+⁡
+(
+x
+)
+F(x)=f(x)+g(x)
+, where
+f
+f
+is proper, closed and
+L
+−
+L-
+Lipschitz smooth and
+g
+g
+proper closed and convex. We consider an inexact proximal gradient method of the form
+x
+k
++
+1
+=
+prox
+α
+​
+g
+​
+(
+x
+k
+−
+α
+⁡
+(
+∇
+f
+​
+(
+x
+k
+)
++
+e
+k
+)
+)
+.
+x_{k+1}=\text{prox}_{\alpha g}\left(x_{k}-\alpha(\nabla f(x_{k})+e_{k})\right).
+(18)
+For the following we closely follow
+[
+4
+]
+.
+Lemma 6
+(Sufficient decrease of inexact proximal gradient).
+The iteration
+eq.
+18
+produces iterates that obey
+F
+⁡
+(
+x
+k
+)
+−
+F
+⁡
+(
+x
+k
++
+1
+)
+\displaystyle F(x_{k})-F(x_{k+1})
+≥
+(
+α
+−
+1
+−
+L
+/
+2
+)
+​
+‖
+x
+k
++
+1
+−
+x
+k
+‖
+2
+−
+⟨
+e
+k
+,
+x
+k
++
+1
+−
+x
+k
+⟩
+\displaystyle\geq\left(\alpha^{-1}-L/2\right)\|x_{k+1}-x_{k}\|^{2}-\langle e_{k},x_{k+1}-x_{k}\rangle
+Proof.
+By the smoothness assumption we have
+f
+⁡
+(
+x
+k
++
+1
+)
+≤
+f
+⁡
+(
+x
+k
+)
++
+⟨
+∇
+f
+​
+(
+x
+k
+)
+,
+x
+k
++
+1
+−
+x
+k
+⟩
++
+L
+2
+​
+‖
+x
+k
++
+1
+−
+x
+k
+‖
+2
+.
+f(x_{k+1})\leq f(x_{k})+\langle\nabla f(x_{k}),x_{k+1}-x_{k}\rangle+\frac{L}{2}\|x_{k+1}-x_{k}\|^{2}.
+By
+[
+4
+, Thm. 6.39]
+we have
+⟨
+x
+k
+−
+α
+∇
+f
+(
+x
+k
+)
+−
+α
+e
+k
+−
+x
+k
++
+1
+,
+x
+k
+−
+x
+k
++
+1
+⟩
+≤
+α
+g
+(
+x
+k
+)
+−
+α
+g
+(
+x
+k
++
+1
+)
+,
+\langle x_{k}-\alpha\nabla f(x_{k})-\alpha e_{k}-x_{k+1},x_{k}-x_{k+1}\rangle\leq\alpha g(x_{k})-\alpha g(x_{k+1}),
+which yields
+⟨
+∇
+f
+​
+(
+x
+k
+)
+,
+x
+k
++
+1
+−
+x
+k
+⟩
+≤
+−
+α
+−
+1
+​
+‖
+x
+k
++
+1
+−
+x
+k
+‖
+2
+−
+⟨
+e
+k
+,
+x
+k
++
+1
+−
+x
+k
+⟩
++
+g
+⁡
+(
+x
+k
+)
+−
+g
+⁡
+(
+x
+k
+−
+1
+)
+.
+\langle\nabla f(x_{k}),x_{k+1}-x_{k}\rangle\leq-\alpha^{-1}\|x_{k+1}-x_{k}\|^{2}-\langle e_{k},x_{k+1}-x_{k}\rangle+g(x_{k})-g(x_{k-1}).
+Combining gives the result.
+We let
+α
+<
+2
+/
+L
+\alpha<2/L
+and state a simple corollary that ensures that we can get descent if
+‖
+e
+k
+‖
+\|e_{k}\|
+is small enough.
+Corollary 7
+(Existence of small enough errors).
+At any iterate, we can always take
+‖
+e
+k
+‖
+\|e_{k}\|
+small enough to ensure descent, unless
+x
+k
+x_{k}
+is a stationary point.
+Proof.
+Introduce the prox-gradient mapping
+T
+T
+:
+T
+(
+x
+)
+=
+prox
+α
+​
+g
+(
+x
+−
+α
+∇
+f
+(
+x
+)
+)
+T(x)={\textstyle\operatornamewithlimits{prox}_{\alpha g}}(x-\alpha\nabla f(x))
+If
+x
+k
+x_{k}
+is non-stationary, we know that
+γ
+:=
+‖
+T
+⁡
+(
+x
+k
+)
+−
+x
+k
+‖
+\gamma:=\|T(x_{k})-x_{k}\|
+is bounded away from
+0
+0
+.
+On the other hand, the function
+h
+(
+e
+k
+)
+:=
+∥
+prox
+α
+​
+g
+(
+x
+k
+−
+α
+∇
+f
+(
+x
+k
+)
+−
+α
+e
+k
+)
+−
+x
+k
+∥
+h(e_{k}):=\|\operatornamewithlimits{prox}_{\alpha g}(x_{k}-\alpha\nabla f(x_{k})-\alpha e_{k})-x_{k}\|
+is
+α
+\alpha
+-Lipschitz continuous, since the norm and the prox map are both 1-Lipschitz continuous,
+and we have
+h
+⁡
+(
+0
+)
+=
+‖
+T
+⁡
+(
+x
+k
+)
+−
+x
+k
+‖
+h(0)=\|T(x_{k})-x_{k}\|
+and
+h
+⁡
+(
+e
+k
+)
+=
+‖
+x
+k
++
+1
+−
+x
+k
+‖
+h(e_{k})=\|x_{k+1}-x_{k}\|
+.
+Therefore, if we take
+‖
+e
+k
+‖
+≤
+γ
+2
+​
+α
+\|e_{k}\|\leq\frac{\gamma}{2\alpha}
+,
+we have
+‖
+h
+⁡
+(
+0
+)
+−
+h
+⁡
+(
+e
+k
+)
+‖
+≤
+α
+​
+‖
+e
+k
+‖
+≤
+γ
+2
+\|h(0)-h(e_{k})\|\leq\alpha\|e_{k}\|\leq\frac{\gamma}{2}
+and therefore
+|
+‖
+x
+k
++
+1
+−
+x
+k
+‖
+−
+γ
+|
+<
+γ
+2
+⇒
+‖
+x
+k
++
+1
+−
+x
+k
+‖
+>
+γ
+2
+.
+|\|x_{k+1}-x_{k}\|-\gamma|<\frac{\gamma}{2}\Rightarrow\|x_{k+1}-x_{k}\|>\frac{\gamma}{2}.
+So if we take
+‖
+e
+k
+‖
+≤
+min
+⁡
+(
+γ
+2
+​
+α
+,
+γ
+(
+2
+​
+(
+α
+−
+1
+−
+L
+/
+2
+)
+CLOSE
+)
+\|e_{k}\|\leq\min\left(\frac{\gamma}{2\alpha},\frac{\gamma}{(2(\alpha^{-1}-L/2)}\right)
+,
+we are guaranteed that
+‖
+e
+k
+‖
+<
+(
+α
+−
+1
+−
+L
+/
+2
+)
+​
+‖
+x
+k
++
+1
+−
+x
+k
+‖
+\|e_{k}\|<(\alpha^{-1}-L/2)\|x_{k+1}-x_{k}\|
+, ensuring descent by
+lemma
+6
+.
+Theorem 8
+(Convergence of inexact proximal gradient - general case).
+The iteration
+eq.
+18
+with stepsize
+α
+=
+1
+/
+L
+\alpha=1/L
+and errors obeying
+‖
+e
+k
+‖
+≤
+C
+​
+‖
+x
+k
++
+1
+−
+x
+k
+‖
+\|e_{k}\|\leq C\|x_{k+1}-x_{k}\|
+with
+C
+<
+L
+/
+2
+C<L/2
+produces iterates for which
+min
+k
+∈
+{
+0
+,
+1
+,
+…
+,
+n
+−
+1
+}
+⁡
+‖
+x
+k
++
+1
+−
+x
+k
+‖
+≤
+A
+​
+F
+⁡
+(
+x
+0
+)
+−
+F
+⁡
+(
+x
+∗
+)
+n
+,
+\min_{k\in\{0,1,\ldots,n-1\}}\|x_{k+1}-x_{k}\|\leq A\sqrt{\frac{F(x_{0})-F(x_{*})}{n}},
+with
+A
+=
+2
+L
+−
+2
+​
+C
+A=\sqrt{\frac{2}{L-2C}}
+.
+From
+lemma
+6
+we have
+‖
+x
+k
++
+1
+−
+x
+k
+‖
+2
+≤
+2
+L
+​
+(
+(
+F
+⁡
+(
+x
+k
+)
+−
+F
+⁡
+(
+x
+k
++
+1
+)
+)
++
+cos
+⁡
+θ
+k
+​
+‖
+e
+k
+‖
+​
+‖
+x
+k
++
+1
+−
+x
+k
+‖
+)
+\|x_{k+1}-x_{k}\|^{2}\leq\frac{2}{L}\left((F(x_{k})-F(x_{k+1}))+\cos\theta_{k}\|e_{k}\|\|x_{k+1}-x_{k}\|\right)
+Summing over
+k
+k
+we have
+∑
+k
+=
+0
+n
+−
+1
+‖
+x
+k
++
+1
+−
+x
+k
+‖
+2
+≤
+2
+L
+​
+(
+F
+⁡
+(
+x
+0
+)
+−
+F
+⁡
+(
+x
+∗
+)
+)
++
+2
+L
+​
+∑
+k
+=
+0
+n
+−
+1
+‖
+e
+k
+‖
+​
+‖
+x
+k
++
+1
+−
+x
+k
+‖
+\sum_{k=0}^{n-1}\|x_{k+1}-x_{k}\|^{2}\leq\frac{2}{L}(F(x_{0})-F(x_{*}))+\frac{2}{L}\sum_{k=0}^{n-1}\|e_{k}\|\|x_{k+1}-x_{k}\|
+Assuming that
+‖
+e
+k
+‖
+≤
+C
+​
+‖
+x
+k
++
+1
+−
+x
+k
+‖
+\|e_{k}\|\leq C\|x_{k+1}-x_{k}\|
+we get
+∑
+k
+=
+0
+n
+−
+1
+‖
+x
+k
++
+1
+−
+x
+k
+‖
+2
+≤
+2
+L
+​
+(
+F
+⁡
+(
+x
+0
+)
+−
+F
+⁡
+(
+x
+∗
+)
+)
++
+2
+​
+C
+L
+​
+∑
+k
+=
+0
+n
+−
+1
+‖
+x
+k
++
+1
+−
+x
+k
+‖
+2
+,
+\sum_{k=0}^{n-1}\|x_{k+1}-x_{k}\|^{2}\leq\frac{2}{L}(F(x_{0})-F(x_{*}))+\frac{2C}{L}\sum_{k=0}^{n-1}\|x_{k+1}-x_{k}\|^{2},
+so
+(
+1
+−
+2
+​
+C
+L
+)
+​
+∑
+k
+=
+0
+n
+−
+1
+‖
+x
+k
++
+1
+−
+x
+k
+‖
+2
+≤
+2
+L
+​
+(
+F
+⁡
+(
+x
+0
+)
+−
+F
+⁡
+(
+x
+∗
+)
+)
+.
+\left(1-\frac{2C}{L}\right)\sum_{k=0}^{n-1}\|x_{k+1}-x_{k}\|^{2}\leq\frac{2}{L}(F(x_{0})-F(x_{*})).
+hence
+∑
+k
+=
+0
+n
+−
+1
+‖
+x
+k
++
+1
+−
+x
+k
+‖
+2
+≤
+(
+1
+−
+2
+​
+C
+L
+)
+−
+1
+​
+2
+L
+​
+(
+F
+⁡
+(
+x
+0
+)
+−
+F
+⁡
+(
+x
+∗
+)
+)
+\sum_{k=0}^{n-1}\|x_{k+1}-x_{k}\|^{2}\leq\left(1-\frac{2C}{L}\right)^{-1}\frac{2}{L}(F(x_{0})-F(x_{*}))
+thus
+min
+k
+∈
+{
+0
+,
+1
+,
+…
+,
+n
+−
+1
+}
+⁡
+‖
+x
+k
++
+1
+−
+x
+k
+‖
+≤
+2
+​
+(
+F
+⁡
+(
+x
+0
+)
+−
+F
+⁡
+(
+x
+∗
+)
+)
+(
+L
+−
+2
+​
+C
+)
+​
+n
+\min_{k\in\{0,1,\ldots,n-1\}}\|x_{k+1}-x_{k}\|\leq\sqrt{\frac{2(F(x_{0})-F(x_{*}))}{(L-2C)n}}
+Appendix E
+A stopping criterion for prox gradient descent
+When solving
+min
+x
+⁡
+f
+⁡
+(
+x
+)
++
+g
+⁡
+(
+x
+)
+,
+\min_{x}f(x)+g(x),
+where
+f
+f
+is
+L
+−
+L-
+Lipschitz-smooth and
+f
++
+g
+f+g
+is
+μ
+−
+\mu-
+strongly convex, with a proximal gradient method, we need a practical stopping criterion that can guarantee a certain distance to the optimal solution. The following bound is usefull:
+Lemma 9
+(A stopping criterion for proximal gradient descent).
+Introduce the prox-gradient mapping
+T
+T
+and the gradient mapping,
+G
+⁡
+(
+x
+)
+G(x)
+:
+T
+(
+x
+)
+=
+prox
+α
+​
+g
+(
+x
+−
+α
+∇
+f
+(
+x
+)
+)
+T(x)={\textstyle\operatornamewithlimits{prox}_{\alpha g}}(x-\alpha\nabla f(x))
+G
+⁡
+(
+x
+)
+=
+α
+−
+1
+​
+(
+x
+−
+T
+⁡
+(
+x
+)
+)
+,
+G(x)=\alpha^{-1}(x-T(x)),
+where
+f
+f
+is
+L
+−
+L-
+Lipschitz-smooth and
+μ
+−
+\mu-
+strongly convex,
+g
+g
+is convex and
+α
+∈
+(
+0
+,
+2
+/
+L
+)
+\alpha\in(0,2/L)
+. Define the fixed point of
+G
+G
+by
+x
+¯
+\overline{x}
+. Then,
+‖
+T
+⁡
+(
+x
+)
+−
+x
+¯
+‖
+≤
+1
++
+α
+​
+L
+μ
+​
+‖
+G
+⁡
+(
+x
+)
+‖
+.
+\|T(x)-\overline{x}\|\leq\frac{1+\alpha L}{\mu}\|G(x)\|.
+Proof.
+By strong convexity of
+F
+=
+f
++
+g
+F=f+g
+we have
+μ
+​
+‖
+T
+⁡
+(
+x
+)
+−
+x
+¯
+‖
+2
+≤
+⟨
+d
+,
+T
+⁡
+(
+x
+)
+−
+x
+¯
+⟩
+,
+\mu\|T(x)-\overline{x}\|^{2}\leq\langle d,T(x)-\overline{x}\rangle,
+with
+d
+∈
+∂
+F
+⁡
+(
+T
+⁡
+(
+x
+)
+)
+d\in\partial F(T(x))
+. Note that
+∂
+F
+⁡
+(
+x
+)
+=
+∇
+f
+​
+(
+x
+)
++
+∂
+g
+⁡
+(
+x
+)
+\partial F(x)=\nabla f(x)+\partial g(x)
+and that
+α
+−
+1
+​
+(
+x
+−
+T
+⁡
+(
+x
+)
+)
+−
+∇
+f
+​
+(
+x
+)
+∈
+∂
+g
+⁡
+(
+T
+⁡
+(
+x
+)
+)
+,
+\alpha^{-1}(x-T(x))-\nabla f(x)\in\partial g(T(x)),
+by definition of the proximal operator. Picking this particular element in
+∂
+g
+⁡
+(
+T
+⁡
+(
+x
+)
+)
+\partial g(T(x))
+we obtain
+μ
+​
+‖
+T
+⁡
+(
+x
+)
+−
+x
+¯
+‖
+2
+≤
+⟨
+G
+⁡
+(
+x
+)
+,
+T
+⁡
+(
+x
+)
+−
+x
+¯
+⟩
++
+⟨
+∇
+f
+​
+(
+T
+⁡
+(
+x
+)
+)
+−
+∇
+f
+​
+(
+x
+)
+,
+T
+⁡
+(
+x
+)
+−
+x
+¯
+⟩
+\mu\|T(x)-\overline{x}\|^{2}\leq\langle G(x),T(x)-\overline{x}\rangle+\langle\nabla f(T(x))-\nabla f(x),T(x)-\overline{x}\rangle
+By Lipschitz-smoothness and Cauchy-Schwartz we get
+‖
+T
+⁡
+(
+x
+)
+−
+x
+¯
+‖
+≤
+1
++
+α
+​
+L
+μ
+​
+‖
+G
+⁡
+(
+x
+)
+‖
+.
+\|T(x)-\overline{x}\|\leq\frac{1+\alpha L}{\mu}\|G(x)\|.
+Remark 10
+.
+When applying a standard proximal gradient method
+x
++
+=
+T
+⁡
+(
+x
+)
+x^{+}=T(x)
+we can immediately use this bound to devise a stopping criterion
+‖
+x
++
+−
+x
+‖
+≤
+ϵ
+\|x^{+}-x\|\leq\epsilon
+that guarantees
+‖
+x
++
+−
+x
+¯
+‖
+≤
+ϵ
+⁡
+(
+α
+−
+1
++
+L
+)
+/
+μ
+\|x^{+}-\overline{x}\|\leq\epsilon(\alpha^{-1}+L)/\mu
+.
+References
+[1]
+Aleksandr Aravkin and Damek Davis.
+A smart stochastic algorithm for nonconvex optimization with
+applications to robust machine learning.
+arXiv preprint arXiv:1610.01101
+, 2016.
+[2]
+Aleksandr Y. Aravkin and Tristan van Leeuwen.
+Estimating nuisance parameters in inverse problems.
+Inverse Problems
+, 28(11):115016, nov 2012.
+[3]
+Anthony P. Austin, Zichao Wendy, Sven Leyffer, and Stefan M. Wild.
+Simultaneous Sensing Error Recovery and Tomographic Inversion Using
+an Optimization-Based Approach.
+SIAM Journal on Scientific Computing
+, 41(3):B497–B521, jan
+2019.
+[4]
+Amir Beck.
+First-Order Methods in Optimization
+.
+Society for Industrial and Applied Mathematics, 2017.
+[5]
+B.M. Bell and J.V. Burke.
+Algorithmic differentiation of implicit functions and optimal values.
+In Christian H. Bischof, H. Martin Bücker, Paul D. Hovland, Uwe
+Naumann, and J. Utke, editors,
+Advances in Automatic Differentiation
+,
+pages 67–77. Springer, 2008.
+[6]
+Anastasia Cornelio, E. Loli Piccolomini, and J. G. Nagy.
+Constrained variable projection method for blind deconvolution.
+In
+Journal of Physics: Conference Series
+, volume 386, pages
+6–11, 2012.
+[7]
+Olivier Devolder, François Glineur, and Yurii Nesterov.
+First-order methods of smooth convex optimization with inexact
+oracle.
+Mathematical Programming
+, 146(1-2):37–75, 2014.
+[8]
+G.H. Golub and V. Pereyra.
+The differentiation of pseudo-inverses and nonlinear least squares
+which variables separate.
+SIAM J. Numer. Anal.
+, 10(2):413–432, 1973.
+[9]
+G.H. Golub and V. Pereyra.
+Separable nonlinear least squares: the variable projection method and
+its applications.
+Inverse Problems
+, 19(2):R1, 2003.
+[10]
+M.R. Osborne.
+Separable least squares, variable projection, and the
+Gauss-Newton algorithm.
+Electronic Transactions on Numerical Analysis
+, 28(2):1–15,
+2007.
+[11]
+V. Pereyra and G. Scherer, editors.
+Exponential Data Fitting and its Applications
+.
+Bentham Science and Science Publishers, mar 2012.
+[12]
+R.T. Rockafellar and R.J.B. Wets.
+Variational Analysis
+, volume 317.
+Springer, 1998.
+[13]
+P. J Rousseeuw.
+Least Median of Squares Regression.
+Journal of the American statistical association
+,
+79(388):871–880, 1984.
+[14]
+A. Ruhe and P.A. Wedin.
+Algorithms for separable nonlinear least squares problems.
+SIAM Rev.
+, 22(3):318–337, 1980.
+[15]
+Mark Schmidt, Nicolas L Roux, and Francis R Bach.
+Convergence rates of inexact proximal-gradient methods for convex
+optimization.
+In
+Advances in neural information processing systems
+, pages
+1458–1466, 2011.
+[16]
+Paul Shearer and Anna C Gilbert.
+A generalization of variable elimination for separable inverse
+problems beyond least squares.
+Inverse Problems
+, 29(4):045003, apr 2013.
+[17]
+Ronald L. Smith.
+Some interlacing properties of the Schur complement of a Hermitian
+matrix.
+Linear Algebra and its Applications
+, 177:137–144, 1992.
+[18]
+Tristan van Leeuwen, Simon Maretzke, and K Joost Batenburg.
+Automatic alignment for three-dimensional tomographic
+reconstruction.
+Inverse Problems
+, 34(2):024004, feb 2018.
+[19]
+Weiran Wang and Canyi Lu.
+Projection onto the capped simplex.
+arXiv preprint arXiv:1503.01002
+, 2015.
+[20]
+Eunho Yang, Aurélie C Lozano, Aleksandr Aravkin, et al.
+A general family of trimmed estimators for robust high-dimensional
+data analysis.
+Electronic Journal of Statistics
+, 12(2):3519–3553, 2018.
+Experimental support, please
+view the build logs
+for errors. Generated by
+L
+A
+T
+E
+xml
+.
+Instructions for reporting errors
+We are continuing to improve HTML versions of papers, and your feedback helps enhance accessibility and mobile
+      support. To report errors in the HTML that will help us improve conversion and rendering, choose any of the
+      methods listed below:
+Click the "Report Issue"
+(
+)
+button, located in the page header.
+Tip:
+You can select the relevant text first, to include it in your report.
+Our team has already identified
+the following issues
+. We appreciate your time reviewing and reporting rendering errors we
+      may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability
+      should not be a barrier to accessing research. Thank you for your continued support in championing open access for
+      all.
+Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a
+list of packages that need conversion
+, and welcome
+developer contributions
+.
+We gratefully acknowledge support from
+        our
+major funders
+,
+member institutions
+,
+,
+        and all contributors.
+About
+·
+Help
+·
+Contact
+·
+Subscribe
+·
+Copyright
+·
+Privacy
+·
+Accessibility
+·
+Operational Status
+(opens in new tab)
+Major funding support from

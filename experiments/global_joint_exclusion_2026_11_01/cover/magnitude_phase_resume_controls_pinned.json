@@ -1,0 +1,30 @@
+{
+  "schema": "independent_magnitude_phase_continuation_controls.v1",
+  "status": "PASS",
+  "positive_controls": [
+    "nonuniform_predecessor_masks",
+    "whole_native_removal",
+    "uint64_labels",
+    "exact_weighted_witness"
+  ],
+  "rejected_controls": [
+    "removed_absent_predecessor_phase",
+    "retained_added_predecessor_phase",
+    "duplicate_removed_phase",
+    "overlapping_removed_and_retained_phase",
+    "missing_phase",
+    "unknown_predecessor_key",
+    "empty_retained_mask",
+    "invalid_phase_index",
+    "false_strict_weighted_witness",
+    "cap_outside_integer_overflow_contract"
+  ],
+  "source_hashes": {
+    "experiments\\global_joint_exclusion_2026_11_01\\cover\\check_magnitude_phase_resume.py": "bfdfe36537209b89f23b8263c2f042ae5f07c3a3bc0fc13ecb1a2aec4487eed4",
+    "experiments\\global_joint_exclusion_2026_11_01\\cover\\verify_magnitude_phase_resume.py": "5c25fc14774c5a4825ecd91148b1391d5169719818355183c0964b311071515a",
+    "experiments\\global_joint_exclusion_2026_11_01\\cover\\verify_global_magnitude_phase_scan.py": "0ac9be66b03f86cbbbad45f1b770a46a99322415082d31531fc114eb82bf7bbb",
+    "experiments\\global_joint_exclusion_2026_11_01\\cover\\verify_global_magnitude_scan.py": "8ec92a4e7bfb555afec20724b6ef4e3f874d2bd08b46560da530a7074549f390"
+  },
+  "scientific_proof_scope": "Checker controls only; new optical caps require their separate complete theorem",
+  "global_recovery_proved": false
+}

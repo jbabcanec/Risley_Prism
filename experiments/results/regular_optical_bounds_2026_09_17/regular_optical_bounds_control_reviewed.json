@@ -1,0 +1,250 @@
+{
+  "passed": true,
+  "scope": "Exact scalar and polynomial proof controls; no optical calls, model imports, trajectory construction, inverse decisions or observation inputs.",
+  "check_count": 45,
+  "polynomial_identity_count": 10,
+  "polynomial_degree_count": 2,
+  "checks": [
+    {
+      "name": "extra tangent sharp square inequality",
+      "kind": "polynomial",
+      "passed": true
+    },
+    {
+      "name": "D at least n chi squared identity",
+      "kind": "polynomial",
+      "passed": true
+    },
+    {
+      "name": "rotated positive first component",
+      "kind": "polynomial",
+      "passed": true
+    },
+    {
+      "name": "rotated second component",
+      "kind": "polynomial",
+      "passed": true
+    },
+    {
+      "name": "Snell slope difference numerator",
+      "kind": "polynomial",
+      "passed": true
+    },
+    {
+      "name": "R formula modulo unit-normal identity",
+      "kind": "polynomial",
+      "passed": true
+    },
+    {
+      "name": "terminal derivative cancellation after denominator clearing",
+      "kind": "polynomial",
+      "passed": true
+    },
+    {
+      "name": "W and L recover signed position equation",
+      "kind": "polynomial",
+      "passed": true
+    },
+    {
+      "name": "automatic transmitted-root guard",
+      "kind": "polynomial",
+      "passed": true
+    },
+    {
+      "name": "L equals output leverage over source gain",
+      "kind": "polynomial",
+      "passed": true
+    },
+    {
+      "name": "eliminated face equation degree at most four in m",
+      "kind": "polynomial-degree",
+      "passed": true
+    },
+    {
+      "name": "eliminated generic polynomial has degree four",
+      "kind": "polynomial-degree",
+      "passed": true
+    },
+    {
+      "name": "strictly monotone transmitted h",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "intersection positive prior",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "index lower product",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "extra tangent less than 3/10",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "rotated first component at least 9/10",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "rotated ratio at most 19/27",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "positive derivative braces coefficient",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "q derivative divided by normal factor",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "positive twist per unit G",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "positive twist for full distance prior",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "uniform inverse slope width coefficient",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "deterministic two-sided inverse allowance coefficient",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "critical output outside band",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "positive remaining path numerator",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "quartic leverage denominator bound",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "full-prior per-prism deflection cap",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "first output lower momentum",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "second output lower momentum",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "first output lower slope exceeds minus 1/10",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "first output momentum exceeds minus 1/10",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "second glass lower slope exceeds minus 1/8",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "first glass squared bound",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "first glass bound less than 3/8",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "first position lower cap",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "second flat signed position loss",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "third source offset signed loss",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "terminal slope bound exceeds 24/11",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "terminal large-angle contradiction value",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "terminal large-angle contradiction exceeds 50",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "terminal large-angle contradiction rational slack",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "conditioned vertical square",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "conditioned vertical exceeds 2/5",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "conditioned slope below 11/5",
+      "kind": "rational",
+      "passed": true
+    }
+  ],
+  "constants": {
+    "twist_per_G": "144/2125",
+    "minimum_terminal_twist": "288/85",
+    "inverse_output_interval_width_coefficient": "85/288",
+    "conditioned_terminal_horizontal_cap": "10/11",
+    "conditioned_terminal_vertical_squared_floor": "21/121",
+    "large_angle_output_contradiction_slack": "247/176"
+  },
+  "source_sha256": {
+    "experiments\\regular_optical_bounds_control.py": "683319cc40f3dc53714081416be4ec2162a2fdbcbd7f56fd708a240711fff5e5",
+    "paper\\REGULAR_OPTICAL_BOUNDS_2026_09_17.md": "748dac6fc106ef3f8c185410f3d65a682c483fb98c30532d5fef6cc35bda2ad2",
+    "paper\\RAY_TRANSFER_ELIMINATION.md": "a72b821658350b3999bbb6dd6fbcc8ddc19649bea9b8ed65d00136e67c8daaca",
+    "paper\\ATTACK_RAY_COORDINATES_2026_09_17.md": "47268f7ac99490ae742cc22473862abcae7ead45922261f4481b99ad5d019d3a",
+    "paper\\ATTACK_PRIOR_MARGINS_2026_09_17.md": "08c64c15fb0db902cf9ada18d81eda9aa7a72c727f294cbd09232e67b2c777c1",
+    "paper\\ATTACK_OPTICAL_SEPARATORS_2026_09_17.md": "ee65f237f867e38d7b4baffb73233ae5e189e4fddd57f98fe2320d31359fd467"
+  }
+}

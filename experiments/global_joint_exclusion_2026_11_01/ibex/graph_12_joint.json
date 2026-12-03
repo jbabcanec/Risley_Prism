@@ -1,0 +1,211 @@
+{
+  "record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "candidate_sha256": "7f6615f77cc420dafb73eddd0b5d809df3a16969210e4d4f55600e46ea202497",
+  "graph_sha256": "171ddb5fcba11f8659300a25abc0075f2dd9f71df9b0f000c0933dc99697b27c",
+  "source_hashes": {
+    "experiments\\global_exclusion_continue_2026_11_01\\dreal\\native_smt.py": "a15bda3919d094d7fd2946f4f10fae371a686f7fb5053514304112165ec26cda",
+    "risley_lattice\\exact_native_accuracy.py": "2ae1759e065f9a25e4ff87a70b0d5a9949540228029c9d703f694d438164d190",
+    "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+    "risley_lattice\\fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+    "risley_lattice\\optical_margin_sharpening_2026_09_27.py": "d9d10709644ec87b8a4df9035f4b05f4d51de6ef7c32a08d2c5b121afde4f6c4",
+    "risley_lattice\\output_transmission_refinement_2026_09_27.py": "b3c5aaa217414fd8691f7b33a0e8061aa19968cbe1c173af1417e5ff29fc8886",
+    "risley_lattice\\output_transmission_margins_2026_09_27.py": "58bd0cbdd3db9d3155b2ec5681378a4ed36ccde3ec12b75301e28c50fd41337c"
+  },
+  "exporter_sha256": "1c17504b73e6c4f0587743319735ee32ff4d5dc97914655a45361312926589e6",
+  "indices": [
+    0,
+    1,
+    2,
+    10,
+    20,
+    35,
+    50,
+    75,
+    100,
+    125,
+    150,
+    199
+  ],
+  "native_unknowns": 18,
+  "nodes": 2692,
+  "constants": 20,
+  "all_original_physical_parameters_free": true,
+  "truth_read": false,
+  "exact_native_tolerance": "1/1000",
+  "pi_and_degree": "Outward interval constants; no additional decision variables; dependency is relaxed soundly",
+  "strict_physical_scope": "Closed necessary outer conditions only; survivors are not physical witnesses",
+  "global_recovery_proved": false,
+  "joint_cuts": true,
+  "joint_proof": {
+    "certificate_sha256": "21bb375cbc74be80a009aa2aafe139b034e0bbd727af87a0cbeca55883fbd8fe",
+    "source_hashes": {
+      "experiments/global_joint_exclusion_2026_11_01/algebra/joint_axis_bounds.py": "a59fb1d1ec42a276cfc1ef0b34695440dbc8df220c50d434cb6a38f238fda408",
+      "experiments/global_joint_exclusion_2026_11_01/algebra/check_joint.py": "6e1418b903d4dcbee8a7cd1c8a064ce07f6d305ecdb381fbe8fd6ed016d31d72",
+      "risley_lattice/exterior_relaxation.py": "bb1684a403d54f025643b5c87a9845f6b90a11eac113bc63ae1270c6da8394cc",
+      "risley_lattice/exact_native_accuracy.py": "2ae1759e065f9a25e4ff87a70b0d5a9949540228029c9d703f694d438164d190",
+      "risley_lattice/exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+      "paper/OPTICAL_MARGIN_SHARPENING_2026_09_27.md": "493e4de40a1dbbf0bbc363183020ecc547ced9f7a669f54f85ab7645aff6e1ff"
+    },
+    "exact_replay_passed": true,
+    "first_upper": "418713/500000",
+    "second_lower": "76699/12500000",
+    "bindings": [
+      {
+        "sample": 0,
+        "first_outgoing": [
+          "e74",
+          "e179"
+        ],
+        "second_normalized_roots": [
+          "e105",
+          "e210"
+        ],
+        "first_sum": "e2646",
+        "second_sum": "e2647"
+      },
+      {
+        "sample": 1,
+        "first_outgoing": [
+          "e299",
+          "e398"
+        ],
+        "second_normalized_roots": [
+          "e327",
+          "e426"
+        ],
+        "first_sum": "e2650",
+        "second_sum": "e2651"
+      },
+      {
+        "sample": 2,
+        "first_outgoing": [
+          "e515",
+          "e614"
+        ],
+        "second_normalized_roots": [
+          "e543",
+          "e642"
+        ],
+        "first_sum": "e2654",
+        "second_sum": "e2655"
+      },
+      {
+        "sample": 10,
+        "first_outgoing": [
+          "e731",
+          "e830"
+        ],
+        "second_normalized_roots": [
+          "e759",
+          "e858"
+        ],
+        "first_sum": "e2658",
+        "second_sum": "e2659"
+      },
+      {
+        "sample": 20,
+        "first_outgoing": [
+          "e947",
+          "e1046"
+        ],
+        "second_normalized_roots": [
+          "e975",
+          "e1074"
+        ],
+        "first_sum": "e2662",
+        "second_sum": "e2663"
+      },
+      {
+        "sample": 35,
+        "first_outgoing": [
+          "e1163",
+          "e1262"
+        ],
+        "second_normalized_roots": [
+          "e1191",
+          "e1290"
+        ],
+        "first_sum": "e2666",
+        "second_sum": "e2667"
+      },
+      {
+        "sample": 50,
+        "first_outgoing": [
+          "e1379",
+          "e1478"
+        ],
+        "second_normalized_roots": [
+          "e1407",
+          "e1506"
+        ],
+        "first_sum": "e2670",
+        "second_sum": "e2671"
+      },
+      {
+        "sample": 75,
+        "first_outgoing": [
+          "e1595",
+          "e1694"
+        ],
+        "second_normalized_roots": [
+          "e1623",
+          "e1722"
+        ],
+        "first_sum": "e2674",
+        "second_sum": "e2675"
+      },
+      {
+        "sample": 100,
+        "first_outgoing": [
+          "e1811",
+          "e1910"
+        ],
+        "second_normalized_roots": [
+          "e1839",
+          "e1938"
+        ],
+        "first_sum": "e2678",
+        "second_sum": "e2679"
+      },
+      {
+        "sample": 125,
+        "first_outgoing": [
+          "e2027",
+          "e2126"
+        ],
+        "second_normalized_roots": [
+          "e2055",
+          "e2154"
+        ],
+        "first_sum": "e2682",
+        "second_sum": "e2683"
+      },
+      {
+        "sample": 150,
+        "first_outgoing": [
+          "e2243",
+          "e2342"
+        ],
+        "second_normalized_roots": [
+          "e2271",
+          "e2370"
+        ],
+        "first_sum": "e2686",
+        "second_sum": "e2687"
+      },
+      {
+        "sample": 199,
+        "first_outgoing": [
+          "e2459",
+          "e2558"
+        ],
+        "second_normalized_roots": [
+          "e2487",
+          "e2586"
+        ],
+        "first_sum": "e2690",
+        "second_sum": "e2691"
+      }
+    ]
+  }
+}

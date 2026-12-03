@@ -1,0 +1,8 @@
+{
+  "status": "FAILED_CONTROL_ASSERTION",
+  "source_sha256": "5c38a2e050e0ac57f9be857ea742856a0bf33507738afdb464f5ed2e62b0b91d",
+  "source_snapshot": "experiments\\results\\attack_state_2026_09_17\\state_contraction_control_failed_v1.py",
+  "error": "AssertionError: Illustrative width budgets did not decrease",
+  "explanation": "Strict decrease is not expected when consecutive coarse bounds saturate the same valid global width cap. Replace with nonincrease plus eventual strict improvement. No optical evaluation ran.",
+  "optical_evaluations": 0
+}

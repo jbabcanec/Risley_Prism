@@ -1,0 +1,44 @@
+{
+  "case": 320811,
+  "seed0": 424242,
+  "input_npz": "320811.inputs.npz",
+  "input_npz_sha256": "7efaf9b477e02d6954210f0b72d5c5ec95d3ef20563e018958ec761b3920f9b2",
+  "arrays": {
+    "x0": {
+      "sha256": "f93d3628654e2c85c19490e019eacc4ee1e06bb8f5abca37fd5b295b93e4f896",
+      "shape": [
+        18
+      ],
+      "dtype": "float64"
+    },
+    "observations": {
+      "sha256": "7e96d9bf0b2fa26204ab615c32bfef1043cefef6f44390e37c1ae52387c25102",
+      "shape": [
+        1600,
+        2
+      ],
+      "dtype": "float64"
+    }
+  },
+  "truth_file": "320811.truth.json",
+  "truth_sha256": "e0fc599de9cceb02cd1e5580494888f9680056d1e921d97464be573e68ecb7fa",
+  "original_archived_mse": 1.1705085735852577e-08,
+  "original_archived_error": 24.181706247309304,
+  "source_member": "results/atlas4/sweep_adaptive_atlas4_0320800.jsonl",
+  "source_line": 12,
+  "archive_source": "C:\\Users\\josep\\.codex\\visualizations\\2026\\09\\15\\01a0a318-de6d-7990-bd5a-b7352ee3b92f\\lisa-raw-audit\\unresolved_cases.jsonl",
+  "n_points": 1600,
+  "time_limit": 80.0,
+  "native_tolerance": 0.001,
+  "worker_hard_wall_seconds": 90,
+  "worker_computation_budget_seconds": 75,
+  "selection": "One previously unprocessed archived weak-prism speed failure; selected development case, not a held-out rate",
+  "protocol": "Physical weak-prism dictionary, <=1121 signed-frequency grid, <=5 scalar refinements/candidates; all18 release via existing exact-model completion",
+  "observation_provenance": "Regenerated synthetic observation with current case_at/vec2pat; original cloud observation array/revision unavailable",
+  "truth_enters_worker": false,
+  "source_hashes": {
+    "risley_lattice/model.py": "4422748bd8b979c75503191f1fe44ec336b457a24bd48ecb50bcc6af78b34d8e",
+    "reverse_problem_v2/core.py": "7e25bc358413cabc991b970624fc9125f63b8266b0b922e104d69930dfa2c4a6",
+    "experiments/full18_targeted_recovery.py": "7e713a7a418c820fc5fe9e646844392641faba5cf8235a53d9bd21836658f854"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "status": "pass",
+  "certificate_sha256": "050cbd495e2e27f57ab6a26fe40d5f0e0f1dd22be2e01bb54040ee5e0487c26b",
+  "terminal_leaves": 164771,
+  "exact_counts": {
+    "positive_derivative": 77551,
+    "nonphysical": 87220
+  },
+  "precision_counts": {
+    "96": 164771,
+    "128": 0,
+    "192": 0
+  },
+  "classification_transitions": {
+    "nonphysical->nonphysical": 87220,
+    "positive_derivative->positive_derivative": 77551
+  },
+  "complete_tree_and_every_leaf_replayed": true,
+  "serialized_replay_passed": true,
+  "tampering_rejected": [
+    "completion",
+    "drop_chunk",
+    "lower",
+    "scope",
+    "source"
+  ],
+  "cache_mutation_control_passed": true,
+  "wall_seconds": 176.21312729996862,
+  "python": "3.11.4",
+  "independent_arithmetic": "Exact Fraction/directed dyadic Python,96 bits with128/192 fallback",
+  "first_face_only": true,
+  "global_recovery_proved": false
+}

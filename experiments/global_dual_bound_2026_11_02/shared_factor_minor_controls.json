@@ -1,0 +1,158 @@
+{
+  "status": "PASS",
+  "check_count": 30,
+  "checks": {
+    "one_shared_factor_minor": true,
+    "original_lp_retained": true,
+    "independent_base_unchanged": true,
+    "exact_replay": true,
+    "all125_exact_rank_one_lifts_preserved": true,
+    "zero_factor_allowed": true,
+    "base_admits_strict_false_point": true,
+    "strict_strengthening_upper_v_zero": true,
+    "strict_strengthening_lower_v_zero": true,
+    "false_point_cannot_extend": true,
+    "strict_example_true_-1": true,
+    "strict_example_true_1": true,
+    "canonical_second_layer_product_reuse": true,
+    "zero_cap_no_mutation": true,
+    "nonfactor_does_not_invent_definition": true,
+    "names_do_not_determine_semantics": true,
+    "invalid_{'factors': [True]}": true,
+    "invalid_{'factors': [0, 0]}": true,
+    "invalid_{'factors': [99]}": true,
+    "invalid_{'anchors_per_factor': 0}": true,
+    "invalid_{'anchors_per_factor': True}": true,
+    "invalid_{'max_new_rows': -1}": true,
+    "repeated_closure_rejected": true,
+    "tamper_base_lp_sha256": true,
+    "tamper_source_sha256": true,
+    "tamper_extended_lp_sha256": true,
+    "tamper_product_provenance": true,
+    "tamper_added_row": true,
+    "tamper_base_inequality": true,
+    "no_physical_or_recovery_promotion": true
+  },
+  "exact_rank_one_controls": 125,
+  "strict_strengthening": {
+    "base_false_point": [
+      "0",
+      "1/2",
+      "1",
+      "0"
+    ],
+    "proved_v_lower": "0",
+    "proved_v_upper": "0",
+    "exact_dual_upper": {
+      "verified": true,
+      "sense": "upper",
+      "exact_bound": {
+        "numerator": "0",
+        "denominator": "1"
+      },
+      "bound": 0.0,
+      "display_overflow": false,
+      "dual_constant": {
+        "numerator": "-1",
+        "denominator": "1"
+      },
+      "box_correction": {
+        "numerator": "1",
+        "denominator": "1"
+      },
+      "residual": [
+        [
+          2,
+          {
+            "numerator": "1",
+            "denominator": "1"
+          }
+        ],
+        [
+          5,
+          {
+            "numerator": "1",
+            "denominator": "1"
+          }
+        ]
+      ],
+      "box_support_point": [
+        [
+          2,
+          {
+            "numerator": "1",
+            "denominator": "1"
+          }
+        ],
+        [
+          5,
+          {
+            "numerator": "0",
+            "denominator": "1"
+          }
+        ]
+      ],
+      "feasible_existence_proved": false,
+      "arithmetic": "Exact rational inputs and residual correction; directed binary64 display",
+      "scope": "Objective bound for every feasible point of the supplied LP only"
+    },
+    "exact_dual_lower": {
+      "verified": true,
+      "sense": "lower",
+      "exact_bound": {
+        "numerator": "0",
+        "denominator": "1"
+      },
+      "bound": 0.0,
+      "display_overflow": false,
+      "dual_constant": {
+        "numerator": "1",
+        "denominator": "1"
+      },
+      "box_correction": {
+        "numerator": "-1",
+        "denominator": "1"
+      },
+      "residual": [
+        [
+          2,
+          {
+            "numerator": "-1",
+            "denominator": "1"
+          }
+        ],
+        [
+          5,
+          {
+            "numerator": "1",
+            "denominator": "1"
+          }
+        ]
+      ],
+      "box_support_point": [
+        [
+          2,
+          {
+            "numerator": "1",
+            "denominator": "1"
+          }
+        ],
+        [
+          5,
+          {
+            "numerator": "0",
+            "denominator": "1"
+          }
+        ]
+      ],
+      "feasible_existence_proved": false,
+      "arithmetic": "Exact rational inputs and residual correction; directed binary64 display",
+      "scope": "Objective bound for every feasible point of the supplied LP only"
+    }
+  },
+  "optical_cases": 0,
+  "optimizer_calls": 0,
+  "solver_calls": 0,
+  "source_sha256": "9f4e7fa8f38bd1bd33f0652dce33931d3161e20e7496dd7a32e063e0cad9967e",
+  "test_source_sha256": "47a79db2d8c986c25d7fedcc471c7f9f483d99fcb53fd8d4dd4ad00711c8446d"
+}

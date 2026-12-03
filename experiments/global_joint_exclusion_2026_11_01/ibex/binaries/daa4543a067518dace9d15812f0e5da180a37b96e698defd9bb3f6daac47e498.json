@@ -1,0 +1,28 @@
+{
+  "command": [
+    "g++",
+    "-std=c++17",
+    "-O1",
+    "-frounding-math",
+    "-ffloat-store",
+    "-msse3",
+    "experiments/global_joint_exclusion_2026_11_01/ibex/dag.cpp",
+    "-o",
+    "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/dag",
+    "-I/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_exclusion_continue_2026_11_01/runtime/unpacked/opt/libibex/2.7.4/include",
+    "-I/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_exclusion_continue_2026_11_01/runtime/unpacked/opt/libibex/2.7.4/include/ibex",
+    "-I/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_exclusion_continue_2026_11_01/runtime/unpacked/opt/libibex/2.7.4/include/ibex/3rd",
+    "-I/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_exclusion_continue_2026_11_01/runtime/unpacked/usr/include",
+    "-L/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_exclusion_continue_2026_11_01/runtime/unpacked/opt/libibex/2.7.4/lib",
+    "-Wl,-rpath-link,/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_exclusion_continue_2026_11_01/runtime/unpacked/usr/lib/x86_64-linux-gnu",
+    "-libex"
+  ],
+  "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+  "source_sha256": "8e531761078e1c6b9d4061c44da7a6927a2ce8e623688986de401d75d614fc30",
+  "source_name": "dag.cpp",
+  "binary_sha256": "daa4543a067518dace9d15812f0e5da180a37b96e698defd9bb3f6daac47e498",
+  "ibex_library_sha256": "fa8aa654be5a6caa9d30fcb29257b213b7e624af0be4e01aa08fe480f8a748d5",
+  "dependency_manifest_sha256": "f5a6056812bbef21a9740a6dda45297bd291bbdd50cf1188850d4b9f96040d01",
+  "headers_sha256": "db464370388d2f0dff8205632dc146a2c9638caef26047c9e7d315c5bb501ea4",
+  "clp_header_manifest_sha256": "cbed82c89167e6c28d92c2803586bcb5d04fa52476fcf29dfcd313b8663c1508"
+}

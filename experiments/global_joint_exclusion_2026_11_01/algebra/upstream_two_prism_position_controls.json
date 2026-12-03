@@ -1,0 +1,97 @@
+{
+  "status": "PASS_TWO_PRISM_CORRELATION_WITH_SAVED_OBSTRUCTION_REPLAY",
+  "certificate_sha256": "0d5489a990a916acc34991f6d552396df2525bc8694c6271f633f2ed06bb68df",
+  "source_sha256": "f1255e0eaead37d08ad609abd8e1c5de7ec4a4a1870c703078ff92dfb895265a",
+  "controls_source_sha256": "9a4f793df94b51d0139946bdbe788eef7caab9f361b30ea052a34c74718fd140",
+  "independent_inverse_AD_identities": 360,
+  "negative_E_extension_points": 12,
+  "inverse_endpoint_enclosures": 120,
+  "original_native_two_prism_retention_checks": 48,
+  "precisions": [
+    128,
+    192
+  ],
+  "tampering_rejected": [
+    "second_gain_interval",
+    "incoming_first_abs_cap",
+    "extension",
+    "source",
+    "scope",
+    "promotion"
+  ],
+  "checkpoint_sha256": "eb9dc7f50d7f19414171fc3536c6d3566d5822c1aea8216acbe22f1d4edd9778",
+  "saved_cell_depth": 8078,
+  "saved_cell_float": [
+    [
+      0.3592950426321199,
+      0.3592950426321199
+    ],
+    [
+      0.6847817846521597,
+      0.6847817846521597
+    ],
+    [
+      1.7673992805137442,
+      1.7673992805137442
+    ]
+  ],
+  "saved_cell_fresh_96bit_classification": {
+    "kind": "nonphysical",
+    "reason": "disjoint necessary enclosures"
+  },
+  "nearby_physical_auxiliary_box": [
+    [
+      "505662678048162191547/1407374883553280000000",
+      "505662959523138902203/1407374883553280000000"
+    ],
+    [
+      "481801903104198392711/703687441776640000000",
+      "481802043841686748039/703687441776640000000"
+    ],
+    [
+      "621848303966923301793/351843720888320000000",
+      "621848374335667479457/351843720888320000000"
+    ]
+  ],
+  "old_Qbar2_interval": [
+    "-67/2",
+    "67/2"
+  ],
+  "new_first_ray_interval": [
+    "490962071169122723022372350479041473379894475170547542999/6277101735386680763835789423207666416102355444464034512896",
+    "3808344532628036644212532457777034062903334117525924668249/6277101735386680763835789423207666416102355444464034512896"
+  ],
+  "new_Qbar2_interval": [
+    "-21395863332799833858329198527835715537286634440035689550845/3138550867693340381917894711603833208051177722232017256448",
+    "147846450198084377317906381085781405814478326511708500733441/6277101735386680763835789423207666416102355444464034512896"
+  ],
+  "old_exact_partial_upper": "30408953110696849908278588018839/79228162514264337593543950336",
+  "new_exact_partial_upper_on_nearby_physical_box": null,
+  "new_exact_output_geometry_contradiction": {
+    "kind": "output_strip_impossible",
+    "geometry_coordinate": 0,
+    "current_interval": [
+      "-270053761867160504077694535593/39614081257132168796771975168",
+      "1866084552591585312629743091325/79228162514264337593543950336"
+    ],
+    "required_interval": [
+      "-24957856657423755171260670527917/79228162514264337593543950336",
+      "-39518236180439737674183600747/4951760157141521099596496896"
+    ]
+  },
+  "old_auxiliary_geometry_maximizer": {
+    "Qbar2_gap_screen": [
+      -33.5,
+      2.0,
+      70.24046544161284
+    ],
+    "partial_value": 383.8139055005253,
+    "output": 42.06204280559938,
+    "numerical_auxiliary_only": true
+  },
+  "old_maximizer_excluded_by_new_exact_upstream_correlation": true,
+  "only_saved_or_nearby_auxiliary_regions_checked": true,
+  "complete_cap384_certificate_proved": false,
+  "global_recovery_proved": false,
+  "seconds": 32.24351990001742
+}

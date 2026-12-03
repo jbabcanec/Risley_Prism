@@ -1,0 +1,23 @@
+{
+  "status": "SYMBOLIC_IDENTITIES_PROVED",
+  "model": "Full three-dimensional vector Snell; distinct from canonical per-axis model.",
+  "quadric": {
+    "cubic": "-c1**2 - c2**2 + 4*z**3 + z**2*(4*c5 - 4) + z*(c1**2 + c2**2 + c3**2 - 4*c5)",
+    "root_derivative_lower_at_admissible_root": "69/100",
+    "n_squared_derivative_lower_after_first_admissible_root": "521/45"
+  },
+  "reverse_snell": true,
+  "geometry": {
+    "transfer_determinant": "(1 - (b1*m1 + b2*m2)/v)/(1 - (a1*m1 + a2*m2)/B)"
+  },
+  "cubic": {
+    "mixed_and_virtual_reference_coefficients_verified": 9,
+    "domain": "Simultaneous formal scaling of incoming transverse direction and all wedge sine vectors; not raw fixed-amplitude Fourier coefficients."
+  },
+  "five_state_automatic_rank": {
+    "sphere_quartic_leading_coefficient": "p2**2 + q2**2",
+    "required_physical_nonzero": "incoming transverse direction a != 0, hence p2 != 0"
+  },
+  "optical_trajectories_or_fits": false,
+  "finite_noise_global_recovery_claim": false
+}

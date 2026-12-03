@@ -1,0 +1,99 @@
+{
+  "runtime": {
+    "python": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+    "numpy": "1.26.4",
+    "scipy": "1.10.1"
+  },
+  "cohort": "development controls selected from prior known defects; not held-out performance evidence",
+  "scope": "sampled independent-axis model; local error bounds conditional on truth in certified box; global accuracy unresolved",
+  "all_initial_estimates_incompatible": true,
+  "all_refined_estimates_compatible": true,
+  "all_refined_sampled_physical_branches_certified": true,
+  "source_snapshot_time_utc": "2026-11-01T08:06:38.269818+00:00",
+  "source_snapshot_note": "Hashes taken at summary creation after validation, not an archived process image",
+  "hashes": {
+    "experiments\\solver_finish_2026_11_01\\recovery_checks.py": "ab8882dad9e11907ecf7eb4e8e5abd6529a416be58575a7f80d39aab7823de36",
+    "experiments\\solver_finish_2026_11_01\\agent_completion\\polish_probe.py": "4613f2eef45a76410d3e68cf7b44a0baf4d60926f83498b8884b7614a35a1321",
+    "risley_lattice\\recover.py": "e9669b085072599e0dfcbfd0152493f83a557e166439cb5de57682667843e46f",
+    "risley_lattice\\certify_det2.py": "9386d7a5ba0309ec286ea3b5f485cdd67fa95821a998942e1b8d2eda0022d094",
+    "risley_lattice\\fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+    "risley_lattice\\precision.py": "80233fd353bc9d4ccba1e9e76ba9cf758886eb05efa0c5e372ee9e21514ea1d1",
+    "experiments\\solver_finish_2026_11_01\\recovery_certified_checks.jsonl": "45fde887fdf6df1942fd2272b66d20b12c12113a64342734216ab289fd12e500",
+    "experiments\\solver_finish_2026_11_01\\recovery_physical_checks.jsonl": "5bba4921041de6a916d95023eedcb1ec0bf21a9508947317d9256bce745def40",
+    "experiments\\solver_finish_2026_11_01\\staged_refinement.json": "622400b3791a354ed31865d3061205db54d34a8e9be5bce92c723bcad2a8d886"
+  },
+  "checks": [
+    {
+      "case": "g1_214731",
+      "eta": 1e-08,
+      "samples": 1600,
+      "seconds": 89.49798810001812,
+      "local_status": "certified",
+      "within_tolerance": true,
+      "max_native_bound": 6.022198606142513e-05,
+      "max_native_error": 8.632235637406893e-08,
+      "truth_in_local_box": true,
+      "bound_coverage": true
+    },
+    {
+      "case": "g1_214731",
+      "eta": 1e-07,
+      "samples": 1600,
+      "seconds": 59.89153970000916,
+      "local_status": "certified",
+      "within_tolerance": true,
+      "max_native_bound": 0.0006014523402029853,
+      "max_native_error": 8.632235637406893e-08,
+      "truth_in_local_box": true,
+      "bound_coverage": true
+    },
+    {
+      "case": "ben90",
+      "eta": 1e-08,
+      "samples": 200,
+      "seconds": 3.9940544000128284,
+      "local_status": "certified",
+      "within_tolerance": false,
+      "max_native_bound": 0.0011713364510827823,
+      "max_native_error": 7.416122160819327e-09,
+      "truth_in_local_box": true,
+      "bound_coverage": true
+    },
+    {
+      "case": "ben90",
+      "eta": 1e-07,
+      "samples": 200,
+      "seconds": 34.920874199975515,
+      "local_status": "unresolved",
+      "within_tolerance": false,
+      "max_native_bound": null,
+      "max_native_error": 7.416122160819327e-09,
+      "truth_in_local_box": null,
+      "bound_coverage": null
+    },
+    {
+      "case": "false_accept371451",
+      "eta": 1e-08,
+      "samples": 200,
+      "seconds": 34.2757769000018,
+      "local_status": "unresolved",
+      "within_tolerance": false,
+      "max_native_bound": null,
+      "max_native_error": 6.664188512139901e-08,
+      "truth_in_local_box": null,
+      "bound_coverage": null
+    },
+    {
+      "case": "false_accept371451",
+      "eta": 1e-07,
+      "samples": 200,
+      "seconds": 39.93506009998964,
+      "local_status": "unresolved",
+      "within_tolerance": false,
+      "max_native_bound": null,
+      "max_native_error": 6.664188512139901e-08,
+      "truth_in_local_box": null,
+      "bound_coverage": null
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "status": "PASS_INDEPENDENT_READ_ONLY_SOURCE_AND_MATHEMATICAL_AUDIT",
+  "source_hashes": {
+    "experiments\\global_joint_exclusion_2026_11_01\\cover\\verify_signed_amplitude.py": "e674f9b20c487c66a0c7a57806d5d379508b9e454a5fbb8ea29c5583d6825064",
+    "experiments\\global_joint_exclusion_2026_11_01\\ibex\\signed_amplitude_scan.cpp": "df7595bb5bc9b5cf415553c2053faaa1124d04e53691a8a6b7a5ccf728267078",
+    "experiments\\global_joint_exclusion_2026_11_01\\cover\\verify_magnitude_phase_eighths.py": "e12d584a01b8b2697ab6594c2ca7b2f64911464967854c70cd4114e828bc98b0",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\directed_signed_output_magnitude.py": "aaaf7c81c65f0b4a03d5b55cc3bcd3959e765125b7d6c5c62badb1fd323a77b6"
+  },
+  "checks": [
+    "Unknown amplitude a_i=Q*abs(sin(ax_i)) remains REAL; integer endpoints are outward enclosures, never an amplitude discretization.",
+    "Positive coefficient update floor((rhs-other)/c) is a necessary outward lower endpoint; negative coefficient update ceil((rhs-other)/c) is a necessary outward upper endpoint.",
+    "Rotor endpoint products fit int64, coefficients fit int64, and amplitude supports use C++ signed128 / Python arbitrary precision.",
+    "Q-scaled signed rotor upper h maps monotonically to c=M*h for h>=0 and m*h for h<0; support sum(c*a) >= Q*floor(Q*(abs(dy)-2*eta)) is necessary.",
+    "Shared amplitudes persist across all qualified X/Y rows; zero amplitudes and zero coefficients are retained unless another necessary row proves exclusion.",
+    "Phase-eighth offsets, cosine quarter shift, signed wedge orientation and closed sine extrema agree between independently implemented checker and C++ proposer.",
+    "The maximized support is unchanged by within-row contractions because positive coefficients raise only their lower endpoint, and negative coefficients lower only their upper endpoint.",
+    "Every trace event is exactly replayed against a live parent label; final labels plus strict exclusions partition the pinned predecessor; absent events conservatively retain labels.",
+    "Every surviving amplitude interval equals replay state, and full progress counters and original-cover conservation are checked.",
+    "Pinned predecessor/table bytes, signed optical proof, runtime fixed caps and all current transitive sources are checked before and after replay."
+  ],
+  "new_numerical_campaign_run": false,
+  "full_scan_replayed_here": false,
+  "global_recovery_proved": false
+}

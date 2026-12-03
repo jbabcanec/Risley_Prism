@@ -1,0 +1,151 @@
+{
+  "record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "certificate": {
+    "format": "native_zero_time_signed_cones_v1",
+    "model": "independent_axis",
+    "clock": "ideal_k_over_20",
+    "canonical_record_sha256": "b2bab4f3670832c2430aa52d04cd54393ddb191ff104b667be42129683f509bc",
+    "sample_index": 0,
+    "time": "0",
+    "observed": [
+      "2736435304230079/562949953421312",
+      "7619117874758449/140737488355328"
+    ],
+    "eta": "3022314549036573/302231454903657293676544",
+    "original_prior": [
+      [
+        "-7/2",
+        "7/2"
+      ],
+      [
+        "-7/2",
+        "7/2"
+      ],
+      [
+        "-7/2",
+        "7/2"
+      ],
+      [
+        "-18",
+        "18"
+      ],
+      [
+        "-18",
+        "18"
+      ],
+      [
+        "-18",
+        "18"
+      ],
+      [
+        "-18",
+        "18"
+      ],
+      [
+        "-18",
+        "18"
+      ],
+      [
+        "-18",
+        "18"
+      ],
+      [
+        "5854679515581645/4503599627370496",
+        "8106479329266893/4503599627370496"
+      ],
+      [
+        "5854679515581645/4503599627370496",
+        "8106479329266893/4503599627370496"
+      ],
+      [
+        "5854679515581645/4503599627370496",
+        "8106479329266893/4503599627370496"
+      ],
+      [
+        "50",
+        "200"
+      ],
+      [
+        "2",
+        "15"
+      ],
+      [
+        "-25",
+        "25"
+      ],
+      [
+        "-25",
+        "25"
+      ],
+      [
+        "-5",
+        "5"
+      ],
+      [
+        "-5",
+        "5"
+      ]
+    ],
+    "source_hashes": {
+      "experiments\\global_joint_exclusion_2026_11_01\\algebra\\native_signed_cone.py": "36dea253464a7a2bb4092f0fa2771c7f6bc52e86298a143c40c7f53f06d6e297",
+      "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+      "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3",
+      "risley_lattice\\fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+      "paper\\REGULAR_SIGNED_CONE_2026_09_17.md": "944605be8d71dcb636d24a3ed41f0b5184ec431f36f36918775e401082e6f123",
+      "paper\\RAY_TRANSFER_ELIMINATION.md": "a72b821658350b3999bbb6dd6fbcc8ddc19649bea9b8ed65d00136e67c8daaca",
+      "experiments\\regular_signed_cone_control.py": "0dcfac8671c1aee396b6bb8a32b2e8e57d724336fd89acfcb811394d47c17888"
+    },
+    "x_cones": [
+      {
+        "sign": 1,
+        "observed_upper": "1469112520433314519598621/302231454903657293676544",
+        "allowed_V_upper": "1/5",
+        "exact_squared_cap_slack": "1898929702016624227921000360526185832664440005157/285449538541191976211657193889899027276549324800",
+        "native_indices": [
+          3,
+          4,
+          5,
+          14
+        ],
+        "native_positive_weights": [
+          "1/205",
+          "1/205",
+          "1/205",
+          "1/60"
+        ]
+      },
+      {
+        "sign": -1,
+        "observed_upper": "-1469112514388685421525475/302231454903657293676544",
+        "allowed_V_upper": "3/1000",
+        "exact_squared_cap_slack": "11499629319903263656512262166429157972359511778809/3653754093327257295509212081790707549139831357440000",
+        "native_indices": [
+          3,
+          4,
+          5,
+          14
+        ],
+        "native_positive_weights": [
+          "1/205",
+          "1/205",
+          "1/205",
+          "1/60"
+        ]
+      }
+    ],
+    "y_negative_cone_gap": "14850773770687680159922659/302231454903657293676544",
+    "beam_sine_linear_lower": "1/60",
+    "projected_wedge_linear_lower": "1/205",
+    "sin25_lower": "33483268322688037352546368077/79228162514264337593543950336",
+    "sin18_lower": "12241424325003921587819720721/39614081257132168796771975168",
+    "cos18_lower": "18837615058320629098267657027/19807040628566084398385987584",
+    "sine_comparison": "sin(theta) is concave on[0,25deg] and[0,18deg]; use endpoint chords",
+    "y_sign_identity": "sign(sin(ax_i)*sin(ay_i))=sign(ax_i*ay_i) at ideal t=0",
+    "all_original_parameters_unknown": true,
+    "all_speeds_free": true,
+    "added_travel_assumption": false,
+    "candidate_read": false,
+    "truth_read": false,
+    "global_recovery_proved": false
+  }
+}

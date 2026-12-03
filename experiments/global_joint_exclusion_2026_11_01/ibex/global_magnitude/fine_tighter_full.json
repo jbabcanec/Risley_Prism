@@ -1,0 +1,83 @@
+{
+  "result": {
+    "schema": "directed_magnitude_integer_fine_speed_scan.v1",
+    "input_native_cells": 522264,
+    "input_phase_cells": 1452000,
+    "processed_rows": 22750,
+    "total_rows": 22750,
+    "removed_phase_cells": 1394838,
+    "remaining_phase_cells": 57162,
+    "remaining_native_cells": 28521,
+    "fully_removed_native_cells": 493743,
+    "input_parent_native_cells": 65283,
+    "input_parent_phase_cells": 181500,
+    "closed_speed_children_per_parent": 8,
+    "fine_key_encoding": "parent_key*8+speed_child;childbits=N1,N2,N3",
+    "caps": [
+      1024,
+      768,
+      512
+    ],
+    "predecessor_masks_preserved": true,
+    "phase_half_count": 2,
+    "phase_cell_count_per_native": 8,
+    "phase_index_bit_order": "ay1,ay2,ay3;0=[-18,0],1=[0,18]",
+    "predicate_integer_only": true,
+    "complete_processed_row_prefix": true,
+    "all_untested_survivors_retained": true,
+    "global_recovery_proved": false,
+    "seconds": 43.8126
+  },
+  "command": [
+    "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/binaries/022fee49cf199a03f4f0848e054c421303a308b6276580adb415fd583096ea06",
+    "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/phase_tighter_full.remaining.bin",
+    "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_tables_8000/sin8000_i64le.bin",
+    "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_tables/rows_i64le.bin",
+    "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/fine_tighter_full",
+    "180.0",
+    "22750",
+    "1024",
+    "768",
+    "512"
+  ],
+  "build": {
+    "source_sha256": "315bad344f5991a1afa224bf920880d6fa2c24f96cd6da5d7a1f2b7bbd5c62f2",
+    "binary_sha256": "022fee49cf199a03f4f0848e054c421303a308b6276580adb415fd583096ea06",
+    "command": [
+      "g++",
+      "-std=c++17",
+      "-O3",
+      "-Wall",
+      "-Wextra",
+      "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/directed_magnitude_fine_scan.cpp",
+      "-o",
+      "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/directed_magnitude_fine_scan"
+    ],
+    "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n"
+  },
+  "input_hashes": {
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/phase_tighter_full.remaining.bin": "d79768e8bf2ae5b96444766e976b52c2dc6748cb5dedfbc1aa7a467aead83d48",
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/phase_tighter_full.json": "75a91f928027c4b8ca2fbd6362647b544d2125b2eaaae7e0bb2df9b8aaede960",
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/phase_tighter_full.independent.json": "c39afb44051df5f40ac5da8e53ea4e80492fbe500dd55043fb4cacaa6e54dff9",
+    "experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_tables_8000/sin8000_i64le.bin": "a386c8b1e43f4886b8da21b4db4c5dd1d9f7ce0bc5f2501c3d068b069250e212",
+    "experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_tables/rows_i64le.bin": "9fe0c81bae2b15845de60de9861067344f32053b7ef297c93a6ef49ac9454107",
+    "experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_tables_8000/certificate.json": "b2f18eade0e520182935425882f6191e7f4f62a548889c92a522357d2456b979",
+    "experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_v2_proved/optical_certificate.json": "8db1afa2360a0ee32098b31fb657a79101a00ecd5a93b3b8394ef22ed3bfab41"
+  },
+  "output_hashes": {
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/fine_tighter_full.removed.bin": "9dd6cbaa8155ea207de5bb67c6ded475339accb2e1b7791354dfe89539a7b9db",
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/fine_tighter_full.remaining.bin": "0fa32f214aa8429d22689db8360c3079b7e36f3b627b64d3d4d0be1e76134acf",
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/fine_tighter_full.progress.jsonl": "a5a147aa2fa3a8b46340b7150dee56238a1efd868df49c6cfd6eec60e4f0b1ae"
+  },
+  "runner_source_sha256": "fe3c82a3ea41a26f4606d6d7b7258e64fbb63108f02066189dc4440af3e4a772",
+  "wall_seconds": 44.054377395,
+  "optical_certificate_path": "experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_v2_proved/optical_certificate.json",
+  "optical_binding_not_replayed_here": true,
+  "proof_status": "PROPOSAL_PENDING_OPTICAL_AND_INDEPENDENT_FINE_SPEED_PARTITION_REPLAY",
+  "exact_closed_speed_children_per_parent": 8,
+  "native_child_speed_width": "1/200",
+  "survivor_wire_format": "<QI: fine_key,parent_phase_mask;12bytes",
+  "removal_wire_format": "<QII: fine_key,phase,witness_row;16bytes",
+  "actual_exclusions_proved": false,
+  "global_recovery_proved": false
+}

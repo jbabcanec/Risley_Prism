@@ -1,0 +1,11 @@
+{
+  "status": "failed_before_review_output_write",
+  "error": "KeyError: 'counts'",
+  "line": 61,
+  "source_context": "report.get('check_count', report.get('checks_passed', sum(report['counts'].values())))",
+  "explanation": "A read-only provenance writer used an eager fallback lookup for a nonexistent counts key. The coupled saved report uses total_checks and check_counts. The writer failed before creating its intended review output; no control scripts or optical calculations ran. Corrected by using the observed total_checks field directly.",
+  "optical_forward_evaluations": 0,
+  "optical_inverse_decisions": 0,
+  "archive_reads": 0,
+  "existing_control_reruns": 0
+}

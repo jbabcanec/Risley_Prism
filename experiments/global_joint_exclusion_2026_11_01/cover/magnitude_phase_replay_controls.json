@@ -1,0 +1,28 @@
+{
+  "schema": "independent_magnitude_phase_checker_controls.v1",
+  "status": "PASS",
+  "positive_controls": [
+    "mixed_phase_masks_complete_cover",
+    "uint64_labels_above2^32",
+    "real_strict_integer_witness"
+  ],
+  "rejected_controls": [
+    "duplicate_removal",
+    "key_outside_predecessor",
+    "phase_index8",
+    "mask_outside8bits",
+    "zero_retained_mask",
+    "repeated_native_key",
+    "missing_label",
+    "same_count_wrong_mask_overlap",
+    "false_strict_magnitude_witness"
+  ],
+  "source_hashes": {
+    "experiments\\global_joint_exclusion_2026_11_01\\cover\\check_magnitude_phase_replay.py": "39a94e4213e8a963194b1711b99c437e11a4d903092b75917658f2c9c092170b",
+    "experiments\\global_joint_exclusion_2026_11_01\\cover\\verify_global_magnitude_phase_scan.py": "0ac9be66b03f86cbbbad45f1b770a46a99322415082d31531fc114eb82bf7bbb",
+    "experiments\\global_joint_exclusion_2026_11_01\\cover\\verify_global_magnitude_scan.py": "8ec92a4e7bfb555afec20724b6ef4e3f874d2bd08b46560da530a7074549f390"
+  },
+  "frozen_artifacts_unchanged": true,
+  "proof_scope": "checker branch and tamper controls; full scientific evidence is the separately replayed scan certificate",
+  "global_recovery_proved": false
+}

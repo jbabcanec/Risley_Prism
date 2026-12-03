@@ -1,0 +1,444 @@
+{
+  "status": "PASS",
+  "scope": "Exact Fraction scalar and synthetic affine algebra only",
+  "no_optical_imports_or_evaluations": true,
+  "no_observation_or_archive_inputs": true,
+  "no_T5_completion_claim": true,
+  "check_count": 82,
+  "failure_count": 0,
+  "source_sha256": {
+    "paper/T5_AFFINE_EXTREMUM_COVER_2026_09_17.md": "b48bf864c55c516677daedb739206a204e12bc2923826294d03e8b4460dd0b43",
+    "paper/REGULAR_COUPLED_EXCLUSION_2026_09_17.md": "000e255b7f80f84d1ca3f6f8e9ec7eeb9701e84ae213bceb29e84509e25a97a2",
+    "paper/ATTACK_OBSERVATION_CONTRACTION_2026_09_17.md": "f9e42e0a4f1811a2795013e1bd4ad6049daac0b53a9422fbde44851442d5932f",
+    "experiments/t5_affine_extremum_cover_controls.py": "03e041bfc6431e9746bfccc75d598593f25e1233f97aecd1ce94e05af5b4b8c1"
+  },
+  "checks": [
+    {
+      "name": "all_vertex_charts_t=0",
+      "pass": true,
+      "detail": {
+        "actual_vertices": 4,
+        "expected_vertices": 4
+      }
+    },
+    {
+      "name": "optical_basis_determinant_t=0",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "cauchy_binet_t=0",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "completed_optical_chart_t=0",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "completed_prior_face_t=0",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "all_vertex_charts_t=1",
+      "pass": true,
+      "detail": {
+        "actual_vertices": 1,
+        "expected_vertices": 1
+      }
+    },
+    {
+      "name": "optical_basis_determinant_t=1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "cauchy_binet_t=1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "completed_optical_chart_t=1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "completed_prior_face_t=1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "all_prior_rows_inactive_t=1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "all_vertex_charts_t=1/2",
+      "pass": true,
+      "detail": {
+        "actual_vertices": 1,
+        "expected_vertices": 1
+      }
+    },
+    {
+      "name": "optical_basis_determinant_t=1/2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "cauchy_binet_t=1/2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "completed_optical_chart_t=1/2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "completed_prior_face_t=1/2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "all_prior_rows_inactive_t=1/2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "all_vertex_charts_t=1/1000",
+      "pass": true,
+      "detail": {
+        "actual_vertices": 1,
+        "expected_vertices": 1
+      }
+    },
+    {
+      "name": "optical_basis_determinant_t=1/1000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "cauchy_binet_t=1/1000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "completed_optical_chart_t=1/1000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "completed_prior_face_t=1/1000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "all_prior_rows_inactive_t=1/1000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "all_vertex_charts_t=1/1000000",
+      "pass": true,
+      "detail": {
+        "actual_vertices": 1,
+        "expected_vertices": 1
+      }
+    },
+    {
+      "name": "optical_basis_determinant_t=1/1000000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "cauchy_binet_t=1/1000000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "completed_optical_chart_t=1/1000000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "completed_prior_face_t=1/1000000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "all_prior_rows_inactive_t=1/1000000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "signed_cramer_swap=False_signs=(-1, -1, -1, -1)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "signed_cramer_swap=False_signs=(-1, -1, -1, 1)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "signed_cramer_swap=False_signs=(-1, -1, 1, -1)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "signed_cramer_swap=False_signs=(-1, -1, 1, 1)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "signed_cramer_swap=False_signs=(-1, 1, -1, -1)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "signed_cramer_swap=False_signs=(-1, 1, -1, 1)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "signed_cramer_swap=False_signs=(-1, 1, 1, -1)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "signed_cramer_swap=False_signs=(-1, 1, 1, 1)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "signed_cramer_swap=False_signs=(1, -1, -1, -1)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "signed_cramer_swap=False_signs=(1, -1, -1, 1)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "signed_cramer_swap=False_signs=(1, -1, 1, -1)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "signed_cramer_swap=False_signs=(1, -1, 1, 1)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "signed_cramer_swap=False_signs=(1, 1, -1, -1)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "signed_cramer_swap=False_signs=(1, 1, -1, 1)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "signed_cramer_swap=False_signs=(1, 1, 1, -1)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "signed_cramer_swap=False_signs=(1, 1, 1, 1)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "signed_cramer_swap=True_signs=(-1, -1, -1, -1)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "signed_cramer_swap=True_signs=(-1, -1, -1, 1)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "signed_cramer_swap=True_signs=(-1, -1, 1, -1)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "signed_cramer_swap=True_signs=(-1, -1, 1, 1)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "signed_cramer_swap=True_signs=(-1, 1, -1, -1)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "signed_cramer_swap=True_signs=(-1, 1, -1, 1)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "signed_cramer_swap=True_signs=(-1, 1, 1, -1)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "signed_cramer_swap=True_signs=(-1, 1, 1, 1)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "signed_cramer_swap=True_signs=(1, -1, -1, -1)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "signed_cramer_swap=True_signs=(1, -1, -1, 1)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "signed_cramer_swap=True_signs=(1, -1, 1, -1)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "signed_cramer_swap=True_signs=(1, -1, 1, 1)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "signed_cramer_swap=True_signs=(1, 1, -1, -1)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "signed_cramer_swap=True_signs=(1, 1, -1, 1)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "signed_cramer_swap=True_signs=(1, 1, 1, -1)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "signed_cramer_swap=True_signs=(1, 1, 1, 1)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "selector_path_2_-1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "selector_path_2_1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "selector_fixed_jump_2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "selector_path_10_-1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "selector_path_10_1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "selector_fixed_jump_10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "selector_path_100_-1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "selector_path_100_1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "selector_fixed_jump_100",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "selector_path_1000_-1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "selector_path_1000_1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "selector_fixed_jump_1000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "opposite_band_FJ_(Fraction(1, 1), Fraction(0, 1))",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "opposite_band_FJ_(Fraction(0, 1), Fraction(1, 1))",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "opposite_band_FJ_(Fraction(2, 3), Fraction(-7, 5))",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "singular_equality_FJ_u=-1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "singular_equality_FJ_u=-1/2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "singular_equality_FJ_u=0",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "singular_equality_FJ_u=1/2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "singular_equality_FJ_u=1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "row_endpoint_count_m400",
+      "pass": true,
+      "detail": {
+        "count": 17497080016
+      }
+    }
+  ]
+}

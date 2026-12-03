@@ -1,0 +1,46 @@
+{
+  "protocol": "seed 2026; n=200; T=10 seconds; noiseless; max absolute parameter error < 1e-3; BLAS=1",
+  "numpy": "2.3.5",
+  "scipy": "1.18.1",
+  "measured_component_runs": {
+    "cases": 30,
+    "standard_success": 26,
+    "separable_success": 27,
+    "rescued": [
+      10,
+      11
+    ],
+    "raw_regressions": [
+      30
+    ],
+    "common_success_count": 25,
+    "common_success_median_paired_speedup": 1.8650527822029686,
+    "common_success_median_standard_seconds": 1.5302423000102863,
+    "common_success_median_separable_seconds": 0.7882207999937236,
+    "standard_total_seconds": 788.9476344000286,
+    "separable_total_seconds": 91.24729489990568,
+    "separable_certified": 26,
+    "separable_covered": 26
+  },
+  "measured_hybrid_integration": {
+    "cases": [
+      30,
+      10,
+      11,
+      1
+    ],
+    "success": 4,
+    "certified": 3,
+    "covered": 3
+  },
+  "derived_hybrid_from_measured_components": {
+    "full_hybrid_sweep_run": false,
+    "success": 28,
+    "failed": [
+      4,
+      18
+    ],
+    "median_shared_success_speedup": 1.8327339285105997,
+    "total_seconds": 476.12434029986616
+  }
+}

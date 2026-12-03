@@ -1,0 +1,461 @@
+{
+  "status": "PASS",
+  "controls": [
+    {
+      "name": "Broad whole graph cell supplies terminal ports without fixing upstream hardware",
+      "passed": true
+    },
+    {
+      "name": "Projected sine normals are explicitly distinguished from tangent rotor coordinates",
+      "passed": true
+    },
+    {
+      "name": "Exact sampled step and third physical prism coordinates are bound",
+      "passed": true
+    },
+    {
+      "name": "Reduced graph glass priors retain exact native binary endpoints",
+      "passed": true
+    },
+    {
+      "name": "Rational phase outer cap produces the exact outer tangent sector",
+      "passed": true
+    },
+    {
+      "name": "Physical-order prism selection 0",
+      "passed": true
+    },
+    {
+      "name": "Physical-order prism selection 1",
+      "passed": true
+    },
+    {
+      "name": "Physical-order prism selection 2",
+      "passed": true
+    },
+    {
+      "name": "Signed, zero-speed, zero-phase and zero-amplitude synthetic rotor ports retained",
+      "passed": true,
+      "exact_rotor_assignments": 27
+    },
+    {
+      "name": "Zero wedge retains its entire uncertain speed and phase fiber",
+      "passed": true
+    },
+    {
+      "name": "Synthetic port inconsistency excludes the entire speed cell for both signs",
+      "passed": true,
+      "speed_interval": [
+        "-1/1000",
+        "1/1000"
+      ],
+      "retained_signs": [
+        -1,
+        1
+      ]
+    },
+    {
+      "name": "Missing whole-cell bounds remain unresolved",
+      "passed": true
+    },
+    {
+      "name": "Unjustified floating endpoint conversion is refused",
+      "passed": true
+    },
+    {
+      "name": "Uncertified phase chart is unresolved",
+      "passed": true
+    },
+    {
+      "name": "Changed sampled-time contract is refused",
+      "passed": true
+    },
+    {
+      "name": "Altered recurrence is refused even when all variable names match",
+      "passed": true
+    },
+    {
+      "name": "Physical prism order cannot be silently permuted",
+      "passed": true
+    },
+    {
+      "name": "Exact-decimal glass substitution cannot inherit native-binary metadata",
+      "passed": true
+    },
+    {
+      "name": "Mismatched declared glass prior is refused",
+      "passed": true
+    },
+    {
+      "name": "Absent surviving cell does not become an exclusion",
+      "passed": true
+    },
+    {
+      "name": "All 200 sample ports and all eighteen physical coordinates are retained",
+      "passed": true,
+      "variables": 17243,
+      "graph_constraints": 27424,
+      "rotor_identities_checked": 606,
+      "rows_per_sign": 803
+    },
+    {
+      "name": "Source graph and declared outer bounds are unchanged",
+      "passed": true
+    },
+    {
+      "name": "Rectangle RHS ports yield an exact sign-independent linear feedback cut",
+      "passed": true
+    },
+    {
+      "name": "Local cut can be attached after its scope is checked",
+      "passed": true
+    },
+    {
+      "name": "Local cut refused after scope widening h3",
+      "passed": true
+    },
+    {
+      "name": "Local cut refused after scope widening a3",
+      "passed": true
+    },
+    {
+      "name": "Local cut refused after scope widening p3",
+      "passed": true
+    },
+    {
+      "name": "Local cut refused after scope widening a2_2",
+      "passed": true
+    },
+    {
+      "name": "A sector-supported cut retains its amplitude-sign obligation",
+      "passed": true
+    },
+    {
+      "name": "Cut attachment reconstructs rather than trusting claimed polynomial or proof",
+      "passed": true
+    },
+    {
+      "name": "Cut cannot be reused after graph coordinate reordering",
+      "passed": true
+    }
+  ],
+  "exclusion_witnesses": [
+    {
+      "sign": -1,
+      "rows": [
+        [
+          0,
+          "12/35",
+          "-1",
+          "0"
+        ],
+        [
+          0,
+          "12/35",
+          "1",
+          "0"
+        ],
+        [
+          0,
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          0,
+          "1",
+          "0",
+          "1/5"
+        ],
+        [
+          0,
+          "-1",
+          "0",
+          "-1/5"
+        ],
+        [
+          0,
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          0,
+          "0",
+          "-1",
+          "0"
+        ],
+        [
+          1,
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          1,
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          1,
+          "0",
+          "1",
+          "1/5"
+        ],
+        [
+          1,
+          "0",
+          "-1",
+          "-1/5"
+        ],
+        [
+          2,
+          "1",
+          "0",
+          "1/3"
+        ],
+        [
+          2,
+          "-1",
+          "0",
+          "1/3"
+        ],
+        [
+          2,
+          "0",
+          "1",
+          "1/3"
+        ],
+        [
+          2,
+          "0",
+          "-1",
+          "1/3"
+        ],
+        [
+          3,
+          "1",
+          "0",
+          "1/3"
+        ],
+        [
+          3,
+          "-1",
+          "0",
+          "1/3"
+        ],
+        [
+          3,
+          "0",
+          "1",
+          "1/3"
+        ],
+        [
+          3,
+          "0",
+          "-1",
+          "1/3"
+        ]
+      ],
+      "radius2": "1/9",
+      "interval": [
+        "-1/1000",
+        "1/1000"
+      ],
+      "certificate": {
+        "kind": "rotor_cell_exclusion",
+        "multipliers": [
+          [
+            0,
+            "1"
+          ],
+          [
+            1,
+            "1"
+          ],
+          [
+            4,
+            "24/35"
+          ]
+        ]
+      }
+    },
+    {
+      "sign": 1,
+      "rows": [
+        [
+          0,
+          "-12/35",
+          "1",
+          "0"
+        ],
+        [
+          0,
+          "-12/35",
+          "-1",
+          "0"
+        ],
+        [
+          0,
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          0,
+          "1",
+          "0",
+          "1/5"
+        ],
+        [
+          0,
+          "-1",
+          "0",
+          "-1/5"
+        ],
+        [
+          0,
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          0,
+          "0",
+          "-1",
+          "0"
+        ],
+        [
+          1,
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          1,
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          1,
+          "0",
+          "1",
+          "1/5"
+        ],
+        [
+          1,
+          "0",
+          "-1",
+          "-1/5"
+        ],
+        [
+          2,
+          "1",
+          "0",
+          "1/3"
+        ],
+        [
+          2,
+          "-1",
+          "0",
+          "1/3"
+        ],
+        [
+          2,
+          "0",
+          "1",
+          "1/3"
+        ],
+        [
+          2,
+          "0",
+          "-1",
+          "1/3"
+        ],
+        [
+          3,
+          "1",
+          "0",
+          "1/3"
+        ],
+        [
+          3,
+          "-1",
+          "0",
+          "1/3"
+        ],
+        [
+          3,
+          "0",
+          "1",
+          "1/3"
+        ],
+        [
+          3,
+          "0",
+          "-1",
+          "1/3"
+        ]
+      ],
+      "radius2": "1/9",
+      "interval": [
+        "-1/1000",
+        "1/1000"
+      ],
+      "certificate": {
+        "kind": "rotor_cell_exclusion",
+        "multipliers": [
+          [
+            4,
+            "1"
+          ],
+          [
+            7,
+            "1"
+          ]
+        ]
+      }
+    }
+  ],
+  "feedback_cut": {
+    "terms": [
+      {
+        "monomial": [],
+        "numerator": 85483964500100921507,
+        "denominator": 302231454903657293676544
+      },
+      {
+        "monomial": [
+          55
+        ],
+        "numerator": 1,
+        "denominator": 1
+      },
+      {
+        "monomial": [
+          57
+        ],
+        "numerator": -1,
+        "denominator": 1
+      }
+    ],
+    "gamma": "85483964500100921507/302231454903657293676544",
+    "sign_independent": true,
+    "local_to_source_cell": true
+  },
+  "source_sha256": {
+    "risley_lattice\\reduced_rotor_ports.py": "aa431698344f329e117a3553343fe0b5398455796a8efe284f179f72b49ff9c4",
+    "risley_lattice\\reduced_transfer_graph.py": "7f49f2405f753d6d844625aceced39d50f50af57ff120e13424a8d2e61822d22",
+    "risley_lattice\\rotor_cell_exclusion.py": "90c14473fa84fdfdbe54072c5465fa4cb21439c984f27bfa3d48ba827bd2fac9",
+    "risley_lattice\\rotor_disk_feasibility.py": "c44c6258a23f910111d3ef51c9ad35b60a73c44a5d70f6897d8496267a53f8e4",
+    "risley_lattice\\model.py": "4422748bd8b979c75503191f1fe44ec336b457a24bd48ecb50bcc6af78b34d8e",
+    "experiments\\reduced_rotor_ports_control_2026_09_27.py": "f8639bcc964ba333b7fa10adc0fd56ad78b558f91dc88058c351f5b662e892d9",
+    "paper\\REDUCED_ROTOR_PORTS_2026_09_27.md": "bdc0faf08911643d2c74b2a40c4f794012ec971c9f886ebad4444ab58e320b37"
+  },
+  "optical_record_evaluations": 0,
+  "physical_state_evaluations": 0,
+  "optical_graph_contractor_visits": 0,
+  "full18_recovery_claimed": false
+}

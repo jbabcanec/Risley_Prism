@@ -1,0 +1,448 @@
+{
+  "command": [
+    "g++",
+    "-std=c++17",
+    "-O1",
+    "-frounding-math",
+    "-ffloat-store",
+    "-msse3",
+    "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/first_face_upper_v6_ibex.cpp",
+    "-o",
+    "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/first_face_upper_v6_ibex",
+    "-I/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_exclusion_continue_2026_11_01/runtime/unpacked/opt/libibex/2.7.4/include",
+    "-I/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_exclusion_continue_2026_11_01/runtime/unpacked/opt/libibex/2.7.4/include/ibex",
+    "-I/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_exclusion_continue_2026_11_01/runtime/unpacked/opt/libibex/2.7.4/include/ibex/3rd",
+    "-I/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_exclusion_continue_2026_11_01/runtime/unpacked/usr/include",
+    "-L/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_exclusion_continue_2026_11_01/runtime/unpacked/opt/libibex/2.7.4/lib",
+    "-Wl,-rpath-link,/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_exclusion_continue_2026_11_01/runtime/unpacked/usr/lib/x86_64-linux-gnu",
+    "-libex"
+  ],
+  "source_sha256": "78f05013bed2748bc10698c139e27eb3709f25261d3223a7ef6d6557c5ff89de",
+  "binary_sha256": "78285c6872f24a70f50741588c9e9c2c8bc681db14b20ee9d4c08e2a72dda6c6",
+  "ibex_library_sha256": "fa8aa654be5a6caa9d30fcb29257b213b7e624af0be4e01aa08fe480f8a748d5",
+  "dependency_manifest_sha256": "f5a6056812bbef21a9740a6dda45297bd291bbdd50cf1188850d4b9f96040d01",
+  "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+  "execution_command": [
+    "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/binaries/78285c6872f24a70f50741588c9e9c2c8bc681db14b20ee9d4c08e2a72dda6c6",
+    "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/first_face_upper_v6/input.tsv",
+    "cover",
+    "55.0",
+    "2000000",
+    "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/first_face_upper_v6/cover60.jsonl",
+    "ray_priority"
+  ],
+  "wall_seconds": 55.08343247299996,
+  "result": {
+    "status": "PARTIAL_FIRST_FACE_UPPER_IBEX_COVER",
+    "visited": 1902336,
+    "bounded": 723735,
+    "nonphysical": 189684,
+    "output_infeasible": 37744,
+    "split": 951173,
+    "seconds": 55.001685727,
+    "maximum_proved_upper": 511.99999600204416,
+    "root": [
+      [
+        0,
+        0.42261826174069944
+      ],
+      [
+        -0.8,
+        0.8
+      ],
+      [
+        -0.9600000000000001,
+        0.9600000000000001
+      ],
+      [
+        -0.9375,
+        0.9375
+      ],
+      [
+        1.3,
+        1.8
+      ],
+      [
+        1.3,
+        1.8
+      ],
+      [
+        1.3,
+        1.8
+      ]
+    ],
+    "frontier": [
+      {
+        "path": "1111111",
+        "box": [
+          [
+            0.21130913087034972,
+            0.42261826174069944
+          ],
+          [
+            0,
+            0.8
+          ],
+          [
+            0.48000000000000004,
+            0.9600000000000001
+          ],
+          [
+            0.46875,
+            0.9375
+          ],
+          [
+            1.3,
+            1.8
+          ],
+          [
+            1.3,
+            1.8
+          ],
+          [
+            1.55,
+            1.8
+          ]
+        ]
+      },
+      {
+        "path": "111111011",
+        "box": [
+          [
+            0.21130913087034972,
+            0.42261826174069944
+          ],
+          [
+            0,
+            0.8
+          ],
+          [
+            0.7200000000000001,
+            0.9600000000000001
+          ],
+          [
+            0.703125,
+            0.9375
+          ],
+          [
+            1.3,
+            1.8
+          ],
+          [
+            1.3,
+            1.8
+          ],
+          [
+            1.3,
+            1.55
+          ]
+        ]
+      },
+      {
+        "path": "1111110101",
+        "box": [
+          [
+            0.31696369630552457,
+            0.42261826174069944
+          ],
+          [
+            0,
+            0.8
+          ],
+          [
+            0.7200000000000001,
+            0.9600000000000001
+          ],
+          [
+            0.46875,
+            0.703125
+          ],
+          [
+            1.3,
+            1.8
+          ],
+          [
+            1.3,
+            1.8
+          ],
+          [
+            1.3,
+            1.55
+          ]
+        ]
+      },
+      {
+        "path": "111111010011111",
+        "box": [
+          [
+            0.21130913087034972,
+            0.31696369630552457
+          ],
+          [
+            0.4,
+            0.8
+          ],
+          [
+            0.8400000000000001,
+            0.9600000000000001
+          ],
+          [
+            0.5859375,
+            0.703125
+          ],
+          [
+            1.3,
+            1.8
+          ],
+          [
+            1.55,
+            1.8
+          ],
+          [
+            1.425,
+            1.55
+          ]
+        ]
+      },
+      {
+        "path": "1111110100111101111",
+        "box": [
+          [
+            0.21130913087034972,
+            0.31696369630552457
+          ],
+          [
+            0.6000000000000001,
+            0.8
+          ],
+          [
+            0.7200000000000001,
+            0.8400000000000001
+          ],
+          [
+            0.5859375,
+            0.703125
+          ],
+          [
+            1.55,
+            1.8
+          ],
+          [
+            1.675,
+            1.8
+          ],
+          [
+            1.4875,
+            1.55
+          ]
+        ]
+      },
+      {
+        "path": "111111010011110111011",
+        "box": [
+          [
+            0.26413641358793716,
+            0.31696369630552457
+          ],
+          [
+            0.6000000000000001,
+            0.8
+          ],
+          [
+            0.7200000000000001,
+            0.8400000000000001
+          ],
+          [
+            0.64453125,
+            0.703125
+          ],
+          [
+            1.55,
+            1.8
+          ],
+          [
+            1.675,
+            1.8
+          ],
+          [
+            1.425,
+            1.4875
+          ]
+        ]
+      },
+      {
+        "path": "1111110100111101110101",
+        "box": [
+          [
+            0.26413641358793716,
+            0.31696369630552457
+          ],
+          [
+            0.6000000000000001,
+            0.8
+          ],
+          [
+            0.78,
+            0.8400000000000001
+          ],
+          [
+            0.5859375,
+            0.64453125
+          ],
+          [
+            1.55,
+            1.8
+          ],
+          [
+            1.675,
+            1.8
+          ],
+          [
+            1.425,
+            1.4875
+          ]
+        ]
+      },
+      {
+        "path": "11111101001111011101001",
+        "box": [
+          [
+            0.26413641358793716,
+            0.31696369630552457
+          ],
+          [
+            0.6000000000000001,
+            0.8
+          ],
+          [
+            0.7200000000000001,
+            0.78
+          ],
+          [
+            0.5859375,
+            0.64453125
+          ],
+          [
+            1.675,
+            1.8
+          ],
+          [
+            1.675,
+            1.8
+          ],
+          [
+            1.425,
+            1.4875
+          ]
+        ]
+      },
+      {
+        "path": "111111010011110111010001",
+        "box": [
+          [
+            0.26413641358793716,
+            0.31696369630552457
+          ],
+          [
+            0.6000000000000001,
+            0.8
+          ],
+          [
+            0.7200000000000001,
+            0.78
+          ],
+          [
+            0.5859375,
+            0.64453125
+          ],
+          [
+            1.55,
+            1.675
+          ],
+          [
+            1.7375,
+            1.8
+          ],
+          [
+            1.425,
+            1.4875
+          ]
+        ]
+      },
+      {
+        "path": "1111110100111101110100001",
+        "box": [
+          [
+            0.26413641358793716,
+            0.31696369630552457
+          ],
+          [
+            0.6000000000000001,
+            0.8
+          ],
+          [
+            0.7200000000000001,
+            0.78
+          ],
+          [
+            0.5859375,
+            0.64453125
+          ],
+          [
+            1.55,
+            1.675
+          ],
+          [
+            1.675,
+            1.7375
+          ],
+          [
+            1.45625,
+            1.4875
+          ]
+        ]
+      },
+      {
+        "path": "11111101001111011101000001",
+        "box": [
+          [
+            0.26413641358793716,
+            0.31696369630552457
+          ],
+          [
+            0.7000000000000001,
+            0.8
+          ],
+          [
+            0.7200000000000001,
+            0.78
+          ],
+          [
+            0.5859375,
+            0.64453125
+          ],
+          [
+            1.55,
+            1.675
+          ],
+          [
+            1.675,
+            1.7375
+          ],
+          [
+            1.425,
+            1.45625
+          ]
+        ]
+      }
+    ],
+    "complete_exact_certificate_emitted": false,
+    "global_recovery_proved": false
+  },
+  "input_sha256": "7da9b1bca97670c50b26d4983c55eddec1ded6e066dfdab9f75cabfadf220073",
+  "input_metadata_sha256": "a70e0088b1ab36f077e5e936771d9a1fdff3314f4e330446d7818e05c2c7bea8",
+  "log_sha256": "d93676ad3935e08f2914527e018219eb43633821d38252f6fcb65a4770dd7e68",
+  "exact_python_replay_required_before_promotion": true,
+  "complete_exact_certificate_emitted": false,
+  "global_recovery_proved": false
+}

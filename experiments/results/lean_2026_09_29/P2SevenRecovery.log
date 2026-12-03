@@ -1,0 +1,8 @@
+Risley.P2Seven.recovery (y θ : Vec 14) (truth_in_hardware_box : θ ∈ Domain data.box)
+  (bounded_noise : ∀ (a : Fin 14), |y a - forward data.expressions θ a| ≤ 1 / 100000000) (i : Fin 14) :
+  |run data y 12 i - θ i| ≤ 1 / 1000
+'Risley.P2Seven.recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+Risley.P2Seven.recovery_from_200 (y : Fin 200 → Fin 2 → ℝ) (θ : Vec 14) (truth_in_hardware_box : θ ∈ Domain data.box)
+  (bounded_noise : ∀ (k : Fin 200) (a : Fin 2), |y k a - PrismChain.forwardAxis 2 (↑k) a θ| ≤ 1 / 100000000)
+  (i : Fin 14) : |run data (selectObservations y) 12 i - θ i| ≤ 1 / 1000
+'Risley.P2Seven.recovery_from_200' depends on axioms: [propext, Classical.choice, Quot.sound]

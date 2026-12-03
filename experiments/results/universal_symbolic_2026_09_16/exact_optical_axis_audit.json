@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "method": "Independent serialized-DAG inspection only; no symbolic recompilation or point evaluation",
+  "seconds": 1.0946699000196531,
+  "artifact_sha256": "834447c6d223aeff706dddb74db42c2a49be3b2a6f77436fff3c87e6bd54597c",
+  "report_sha256": "80b9405745315d3d4a51baf47d2f7f651c9cc9e22b29dc1ccc0c6bd34e39c6c7",
+  "source_hashes": {
+    "risley_lattice/exact_optical_predicate.py": "c0f9ced2d0af7706d983365f4de673ae2ef20d08ef864c0d873494dc36bc100c",
+    "risley_lattice/exact_optical_axis.py": "c8bdba1c90ba6b4f5e57b11484b4b10fc8af9240560c618e4e55fd8ca45cc2e5",
+    "experiments/compile_optical_axis.py": "50b2b717f4e834a212f1de8df3cb081c23b055d4d5b94396c7d014e405eeb32a"
+  },
+  "verified": {
+    "reachable_arithmetic_nodes": 119105,
+    "reachable_sign_nodes": 16850,
+    "polynomial_atoms": 11197,
+    "degree_upper": 17408,
+    "physical_guards": 19,
+    "exact_rational_coefficients_checked": 240584,
+    "root_free_arithmetic": true,
+    "polynomial_only_nonnegative_integer_powers": true,
+    "all_dependencies_topological": true,
+    "physical_guards_threshold_independent": true,
+    "comparison_sign_node_exposed": true,
+    "threshold_sign_must_be_constrained_by_substitution_contract": true
+  },
+  "source_review": "axis_relation agrees with EXPLICIT_OPTICAL_RELATION and fmodel strict mathematical branches; four substitutions with eta>=0 and exact original prior are equivalent to two-axis bounded error",
+  "limitations": [
+    "No proof assistant verification of the entire compiler",
+    "Reported degree is a syntactic upper bound, not an expanded polynomial degree",
+    "No CAD, inverse estimate, observation fixture, original archive row or global-identifiability claim"
+  ],
+  "optical_forward_evaluations": 0,
+  "inverse_optimizer_calls": 0,
+  "archive_records_read": 0,
+  "sign_compiler_invocations": 0,
+  "polynomial_point_evaluations": 0
+}

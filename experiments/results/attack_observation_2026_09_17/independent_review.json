@@ -1,0 +1,87 @@
+{
+  "passed": true,
+  "scope": "Independent read-only proof/report review; exact scalar rechecking only, no optical or archive inputs and no existing controls rerun.",
+  "source_sha256": {
+    "experiments/attack_observation_contraction_controls.py": "535f186c13e26accf2d466bc8fe21e6f726a85c4aba923c356da5047db1f39d3",
+    "experiments/attack_observation_independent_review.py": "6cf3cab0fe3cabd9e450a4fce2728743cb9cdbbe94a5a957b80ed354bc90fe92",
+    "experiments/attack_optical_separators_control.py": "19f2ff774f272e984a1c44cef2aeb9150b22b8fc2e7bff2053c67f38792dbd34",
+    "experiments/results/attack_observation_2026_09_17/contraction_controls.json": "07d6a12fa5cf9d7bc74b65eac03bd9e6d07c81a14570c09ff2843a2d5801a877",
+    "experiments/results/attack_optical_separators_2026_09_17/optical_separators_control.json": "8cfc8c2c8105a3071375068b399ded39f2c0cedecddd60be0f58ba86dce861cb",
+    "paper/ATTACK_GLOBAL_EXCLUSION_2026_09_17.md": "293676390375e61dc62eb548b00858c84e954817dfb9d3bbcbb67fc02ae7c548",
+    "paper/ATTACK_OBSERVATION_CONTRACTION_2026_09_17.md": "f9e42e0a4f1811a2795013e1bd4ad6049daac0b53a9422fbde44851442d5932f",
+    "paper/ATTACK_OPTICAL_SEPARATORS_2026_09_17.md": "ee65f237f867e38d7b4baffb73233ae5e189e4fddd57f98fe2320d31359fd467",
+    "paper/ATTACK_PRIOR_MARGINS_2026_09_17.md": "08c64c15fb0db902cf9ada18d81eda9aa7a72c727f294cbd09232e67b2c777c1",
+    "paper/ATTACK_RAY_COORDINATES_2026_09_17.md": "47268f7ac99490ae742cc22473862abcae7ead45922261f4481b99ad5d019d3a",
+    "paper/ATTACK_STATE_CONTRACTION_2026_09_17.md": "86377754f4f84647a2e28e3da85094d363a7d677173c3a25fcf5fbdcc16b7f8e",
+    "paper/RAY_TRANSFER_ELIMINATION.md": "a72b821658350b3999bbb6dd6fbcc8ddc19649bea9b8ed65d00136e67c8daaca"
+  },
+  "review_check_counts": {
+    "source_bindings": 10,
+    "optical_counts": 4,
+    "optical_arithmetic": 6,
+    "contraction_counts": 7,
+    "contraction_arithmetic": 20
+  },
+  "total_review_checks": 47,
+  "findings": [],
+  "original_controls": {
+    "optical": 48,
+    "optical_polynomial_subset": 8,
+    "contraction_pairwise_root": 556,
+    "contraction_homogeneity": 4,
+    "contraction_dyadic_levels": 4,
+    "contraction_declared_total": 564
+  },
+  "root_count_verification": [
+    {
+      "kappa": "1/5",
+      "admitted_rational_circle_points": 17,
+      "pair_checks": 136
+    },
+    {
+      "kappa": "3/3250",
+      "admitted_rational_circle_points": 21,
+      "pair_checks": 210
+    },
+    {
+      "kappa": "1/25",
+      "admitted_rational_circle_points": 21,
+      "pair_checks": 210
+    }
+  ],
+  "verified_budgets": [
+    {
+      "horizon": "10",
+      "constant": "166561021235230484028626023/176359680000",
+      "levels": [
+        51,
+        68
+      ],
+      "sufficient_partition_exponents": [
+        714,
+        952
+      ]
+    },
+    {
+      "horizon": "80",
+      "constant": "1322092643416488087303842323/176359680000",
+      "levels": [
+        54,
+        71
+      ],
+      "sufficient_partition_exponents": [
+        756,
+        994
+      ]
+    }
+  ],
+  "independent_mathematical_review": {
+    "optical_separator": "Independent mathematical read checked the source-gain suppression, second-exit sign reflection, 47/50 momentum and positive-entry-position bounds, every-last-face split, last-root amplitude inequality and strict rational surplus. No findings.",
+    "interval_contraction": "Independent mathematical read checked sound radicand intersection, actual interval-width root secant bound, linear homogeneity, full14 native normalization, full affine fiber retention and midpoint-LP error composition. No findings.",
+    "compactness": "The bounded finite closed auxiliary optical graph with all retained roots bounded below projects to a compact physical domain. Remaining strict sampled guards have positive prior margins. Every original compatible sampled system lies in this domain and every compatible retained closed system is strict. Closed bad-coordinate regions disjoint from compatibility have attained residual minimum strictly above eta, unless empty. No findings.",
+    "scope": "Margins are sample/axis-specific consequences of |y|+eta<=50 in the model origin/units. No between-sample validity, candidate discovery, computed separation gap, uniqueness, exact-threshold decision or useful global runtime follows. The partition counts are conservative sufficient values, not actual work or lower bounds."
+  },
+  "optical_evaluations": 0,
+  "optical_inverse_decisions": 0,
+  "archived_records_read": 0
+}

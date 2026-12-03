@@ -1,0 +1,82 @@
+{
+  "status": "PASS",
+  "source_sha256": "e88577e051d77952fe2e6f252caec826526f3f9757a27aabccb0fb6ae15155ff",
+  "record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "cases": [
+    {
+      "pair": [
+        0,
+        1
+      ],
+      "sigma": -1,
+      "new_nodes": 95,
+      "constraint_ports": 4
+    },
+    {
+      "pair": [
+        0,
+        1
+      ],
+      "sigma": 1,
+      "new_nodes": 87,
+      "constraint_ports": 4
+    },
+    {
+      "pair": [
+        0,
+        2
+      ],
+      "sigma": -1,
+      "new_nodes": 95,
+      "constraint_ports": 4
+    },
+    {
+      "pair": [
+        0,
+        2
+      ],
+      "sigma": 1,
+      "new_nodes": 87,
+      "constraint_ports": 4
+    },
+    {
+      "pair": [
+        1,
+        2
+      ],
+      "sigma": -1,
+      "new_nodes": 95,
+      "constraint_ports": 4
+    },
+    {
+      "pair": [
+        1,
+        2
+      ],
+      "sigma": 1,
+      "new_nodes": 87,
+      "constraint_ports": 4
+    }
+  ],
+  "numerical_identity_checks": 12000,
+  "maximum_binary64_residual": 1.1218803663837207e-13,
+  "numerical_checks_are_diagnostic_only": true,
+  "identities_justified_by_exact_trig_addition": true,
+  "input_tampering_rejected": [
+    "clock",
+    "eta",
+    "observation",
+    "prior",
+    "phase_ast",
+    "source",
+    "duplicate_pair",
+    "invalid_sigma",
+    "unknown_sample"
+  ],
+  "repeat_application_idempotent": true,
+  "original_native_headers_unchanged": true,
+  "conditional_optical_margins_applied": false,
+  "candidate_fit_or_truth_read": false,
+  "seconds": 1.198472199961543,
+  "global_recovery_proved": false
+}

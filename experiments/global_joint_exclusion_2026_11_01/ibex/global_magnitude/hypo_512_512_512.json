@@ -1,0 +1,62 @@
+{
+  "status": "HYPOTHETICAL_OPTICAL_CAPS_ONLY",
+  "caps_assumed_not_proved": [
+    512,
+    512,
+    512
+  ],
+  "result": {
+    "schema": "HYPOTHETICAL_CAPS_NO_PROOF.v1",
+    "original_retained": 933453,
+    "processed_rows": 22750,
+    "total_rows": 22750,
+    "removed": 881625,
+    "remaining": 51828,
+    "predicate_integer_only": true,
+    "complete_processed_row_prefix": true,
+    "all_untested_survivors_retained": true,
+    "global_recovery_proved": false,
+    "seconds": 6.32558
+  },
+  "command": [
+    "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/binaries/fe3be31dd5316de0b42c3f494afd02a2710bc526104fac40a7522a2da75375ce",
+    "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/scan60.remaining.bin",
+    "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_tables/sin4000_i64le.bin",
+    "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_tables/rows_i64le.bin",
+    "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/hypo_512_512_512",
+    "30.0",
+    "22750",
+    "512",
+    "512",
+    "512"
+  ],
+  "build": {
+    "source_sha256": "d747869a3e166398508ae61d54c6a4d101529f84705f720dd24b37600705f621",
+    "binary_sha256": "fe3be31dd5316de0b42c3f494afd02a2710bc526104fac40a7522a2da75375ce",
+    "command": [
+      "g++",
+      "-std=c++17",
+      "-O3",
+      "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/hypothetical_magnitude_scan.cpp",
+      "-o",
+      "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/hypothetical_magnitude_scan"
+    ]
+  },
+  "input_hashes": {
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/scan60.remaining.bin": "4e9ef80c6e53cb4954952b04c3ec301e0daf27ee53d84a25ad768270bd7e666f",
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/scan60.json": "2eb266c5db66a3e60e3717b30fab8fc96d7e1fffe32459d5abcb0fc9930ee50e",
+    "experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_tables/sin4000_i64le.bin": "ebe35b1d9d5a5f537d0989698f6558c3a4ddd06f5860816881505e2f54d8e339",
+    "experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_tables/rows_i64le.bin": "9fe0c81bae2b15845de60de9861067344f32053b7ef297c93a6ef49ac9454107",
+    "experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_tables/certificate.json": "d30084878a2f6f3fe1d9c7ae117255feb5b553651e75daf85064456a2b180b8d"
+  },
+  "output_hashes": {
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/hypo_512_512_512.removed.bin": "b82db126ee37449251d9a9d24f6cf71721cef40589346e2ba2ee338e2c16c04a",
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/hypo_512_512_512.remaining.bin": "d01e741595ee4cf3454b91dfd23653008cd44c25038353e4b4ecceab0108bc73",
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/hypo_512_512_512.progress.jsonl": "02e190e24042e265b2273bbf93eea4d4b0f470a081dca5505df493cd5dbfba38"
+  },
+  "runner_sha256": "6e21d17b9d8b3d1c19567f9babe54c972a3d2cfac2b0e662290b1c2b63d4661a",
+  "seconds": 6.459618380999984,
+  "actual_cells_removed": 0,
+  "actual_exclusions_proved": false,
+  "global_recovery_proved": false
+}
