@@ -1,0 +1,2 @@
+import Risley.P2SevenS033A1PointPart000
+#print axioms Risley.P2SevenS033A1Point.optical_enclosure

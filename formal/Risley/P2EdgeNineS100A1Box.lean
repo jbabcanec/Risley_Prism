@@ -1,0 +1,2 @@
+import Risley.P2EdgeNineS100A1BoxPart004
+#print axioms Risley.P2EdgeNineS100A1Box.optical_enclosure
