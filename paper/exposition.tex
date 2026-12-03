@@ -1,0 +1,649 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.2in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\usepackage{microtype}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+
+\newcommand{\eps}{\bar\varepsilon}
+\newcommand{\R}{\mathbb{R}}
+
+\title{\bfseries Reading a Machine from Its Light:\\
+\large the Risley prism inverse problem, from a ray tracer to
+machine-checked error bounds}
+\author{Joseph Babcanec}
+\date{August 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent
+A Risley prism system spins a few glass wedges in a laser beam and
+draws dense, flower-like curves on a target.  The \emph{forward}
+problem---given the hardware, predict the curve---is a pleasant
+exercise in geometric optics.  This essay is about the opposite
+question: given \emph{only the curve}, recover the complete machine.
+Every rotation speed, every wedge angle, every glass index, the
+layout distances, even where the laser sits and how it is aimed:
+eighteen numbers for three prisms, from one passively observed scan.
+I want to explain, in order: the forward problem (which I first
+solved as an undergraduate); why the inverse problem is genuinely
+hard and what little the literature had to say about it; the
+algebraic observation that cracked it; the algorithm that observation
+produces; what our machine-learning attempts taught us before they
+were retired; how we know---in closed form, for a given sensor and
+observation time---\emph{when} the problem is solvable at all; how
+the error of every answer is controlled deterministically, with no
+statistics anywhere in the guarantee; and how the logic of that
+guarantee is now machine-checked in Lean.  The aim throughout is
+clarity over ceremony.
+\end{abstract}
+
+\tableofcontents
+
+%======================================================================
+\section{The machine}
+
+Take a thin glass wedge---a prism whose two faces are not quite
+parallel---and put it in a laser beam.  The beam refracts on the way
+in and again on the way out, and emerges deflected by a small, fixed
+angle.  Now spin the wedge about the beam axis: the deflected spot
+sweeps a circle.  Stack two or three such wedges, spin each at its
+own speed, and the deflections compose: the spot traces epicycles on
+epicycles---dense rosettes, braids, near-space-filling scribbles.
+This is a Risley prism system (after S.~D.~Risley, who described the
+rotary pair in 1889 for ophthalmic use), and it is a workhorse of
+beam steering: lidar scanners, laser materials processing, infrared
+countermeasures, free-space optical links.
+
+Formally, the machine is a parameter vector.  For $P$ prisms,
+\[
+\theta \;=\;
+[\,\underbrace{N_1,\dots,N_P}_{\text{speeds (Hz, signed)}},\;
+\underbrace{\alpha_{x,1},\dots}_{\text{wedge tilts}},\;
+\underbrace{\alpha_{y,1},\dots}_{\text{wedge orientations}},\;
+\underbrace{n_{g,1},\dots}_{\text{glass indices}},\;
+\underbrace{d_W,\ \delta}_{\text{layout}},\;
+\underbrace{b_{\alpha x},b_{\alpha y},b_{px},b_{py}}_{\text{beam
+source}}\,]
+\]
+---$4P+6$ numbers, eighteen for the reference case $P=3$.  The
+machine's output is a time series: the position $(x(t_j), y(t_j))$ of
+the spot on a workpiece plane, sampled at, say, $20$\,Hz for ten
+seconds.
+
+Two problems attach to any such machine.  The \emph{forward} problem:
+from $\theta$, predict the scan.  The \emph{inverse} problem: from
+the scan, recover $\theta$.  The first is undergraduate physics.  The
+second took us years.
+
+%======================================================================
+\section{The forward problem, or: what I did as an undergraduate}
+
+% TODO(Joseph): personal color welcome here -- course, year, advisor,
+% what the original assignment actually was.
+
+The forward problem is ray tracing, and the honest summary is that I
+solved it the way any patient undergraduate would: follow the light.
+
+A prism is \emph{two} refracting surfaces, not one---an entry face
+and an exit face, rotating together as a rigid body.  A $P$-prism
+system is therefore $2P$ interfaces, with refractive index
+alternating air $\to$ glass $\to$ air at each prism.  Between
+interfaces the ray travels in a straight line; at each interface it
+refracts by the vector form of Snell's law.  The geometry of face
+$i$ at time $t$ is set by the rotation angle
+\begin{equation}
+\label{eq:angle}
+\varphi_i(t) \;=\; 2\pi N_i t + \alpha_{y,i}\cdot\tfrac{\pi}{180},
+\end{equation}
+which is the single most important formula in this whole story,
+though I did not know it at the time: the wedge orientation
+$\alpha_{y,i}$ enters the physics \emph{only} as a phase offset of
+the rotation, and the tilt $\alpha_{x,i}$ only as the magnitude of
+the face's inclination.  Hold that thought for
+Section~\ref{sec:insight}.
+
+Two structural facts make the computation pleasant.  First, in the
+reduced per-axis model the $x$ and $y$ traces decouple: each is a
+chain of scalar refractions and line intersections, so one traces two
+planar problems instead of one spatial one.  Second, everything
+vectorizes over time: the positions at all two hundred sample instants
+are computed in a handful of array operations.  The result is a
+forward map
+\[
+F:\ \theta\ \longmapsto\ \bigl(x(t_1),y(t_1),\dots,
+x(t_M),y(t_M)\bigr)\in\R^{2M}
+\]
+that evaluates in about a millisecond, is exact ray tracing (no
+paraxial approximation), and---after validation against a slow,
+literal, one-ray-at-a-time reference implementation---can be trusted
+to machine precision.
+
+One physical subtlety deserves mention because it returns later with
+teeth.  For some parameter draws the ray meets an exit face beyond
+the critical angle and totally internally reflects.  The map $F$ is
+smooth \emph{except} on this TIR set, where the trace acquires kinks
+and wild excursions.  About one random configuration in fifteen
+crosses it during a ten-second scan.  An early version of our written
+account asserted global smoothness; that was false, and the eventual
+inversion has to detect and handle the TIR samples explicitly.
+
+So: forward problem solved, gallery of pretty rosettes generated
+(Fig.~\ref{fig:hero}a is the flavor), undergraduate satisfied.  The
+obvious next question sat unanswered for years: if I hand you only
+the rosette, can you tell me the machine?
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/hero.pdf}
+  \caption{The whole story in one instance.  (a)~The observed data:
+  200 samples over 10\,s of the workpiece position.  (b)~What the
+  method actually reads: the line spectrum of the complex signal
+  $z=x+iy$, which lives on the integer lattice generated by the three
+  \emph{signed} rotation speeds.  (c)~The pattern regenerated from
+  the recovered 18-parameter vector, overlaid on the observation:
+  maximum parameter error $2\times10^{-11}$, obtained in
+  $2.9$\,s.}
+  \label{fig:hero}
+\end{figure}
+
+%======================================================================
+\section{The inverse problem, and why it is hard}
+
+The inverse problem is: observe one scan---nothing else is known, no
+nominal design, no calibration target, no control over the
+hardware---and recover all $4P+6$ parameters.
+
+Three difficulties stack.
+
+\paragraph{It is nonlinear.}  $F$ composes $2P$ Snell refractions,
+each a ratio of square roots of trigonometric expressions.  There is
+no algebraic inversion.
+
+\paragraph{It is ill-conditioned.}  The Jacobian of $F$ at a typical
+configuration has condition number around $5\times10^{5}$
+(Fig.~\ref{fig:svd}).  Speeds are screamingly visible in the data;
+the layout distances are whispers.  The worst direction is a
+\emph{trade}: increasing the workpiece distance $d_W$ while adjusting
+the inter-prism gap $\delta$ changes the pattern only through
+higher-order, non-paraxial crumbs.  Whatever method one builds, the
+error analysis must eventually face a direction that is five orders
+of magnitude fainter than the loudest one---and must not paper over
+it, because that faint direction is precisely where the residual
+uncertainty of a real recovery lives.
+
+\paragraph{The landscape punishes guessing.}  Here is the fact that
+shaped years of failed attempts: local optimization is \emph{not} the
+bottleneck.  A trust-region Gauss--Newton solver on the exact model,
+started anywhere in the correct basin of attraction, marches to
+essentially machine precision ($\sim\!10^{-11}$ in every parameter).
+The basin, however, is a few degrees wide in the wedge angles, in an
+eighteen-dimensional space.  Initialize blind and you converge,
+beautifully and confidently, to the wrong machine.  The whole game is
+the \emph{global} stage: landing one initialization inside the right
+basin.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.7\textwidth]{figures/svd_fresh.pdf}
+  \caption{Singular values of the (scaled) Jacobian at a
+  representative recovered configuration: five orders of magnitude
+  between the strongest direction (speeds) and the weakest (the
+  $d_W\!\leftrightarrow\!\delta$ layout trade).  Identifiable, but
+  only just---and any honest error bound must carry that weakest
+  direction, not truncate it.}
+  \label{fig:svd}
+\end{figure}
+
+%======================================================================
+\section{What the literature had}
+
+Surprisingly little, once you phrase the question precisely.  The
+phrase ``Risley inverse problem'' in the optics literature almost
+always means \emph{beam steering}: the hardware is known, and one
+solves for the prism orientations that point the beam at a target.
+Closed forms exist for two prisms in the paraxial limit; lookup
+tables and, recently, neural networks handle the rest.  That is a
+pointing problem.  The hardware is an \emph{input}.
+
+A smaller line of work estimates hardware, but only as small
+corrections to a known design: identifying six error parameters of a
+two-prism pointer around its nominal blueprint, compensating
+assembly errors, self-calibrating a main-section orientation from a
+Fourier spectrum.  All of it is near-nominal, none of it recovers
+speeds and wedge magnitudes and indices and geometry together, and
+none of it is blind.
+
+For the full problem---blind identification of the complete physical
+specification, from one passively observed pattern, for $P\ge2$
+prisms---we found no prior solution.  The nearest intellectual
+relative turned out to live in a different field entirely: Laskar's
+frequency-map analysis in celestial and accelerator dynamics, which
+reads the fundamental frequencies of a quasi-periodic orbit as
+\emph{generators} of its spectrum rather than as peaks.  That
+viewpoint, transplanted and sharpened, is exactly what was missing.
+
+%======================================================================
+\section{The insight: the pattern lives on a lattice}
+\label{sec:insight}
+
+Form the complex signal $z(t) = x(t) + i\,y(t)$.  Away from the TIR
+set, the theory says---and this is a theorem about the exact
+non-paraxial model, not an approximation---that $z$ is
+\emph{quasi-periodic on the integer lattice generated by the signed
+speeds}:
+\begin{equation}
+\label{eq:lattice}
+z(t) \;=\; \sum_{k\in\mathbb{Z}^{P}} c_{k}\,
+e^{2\pi i\,(k\cdot N)\,t},
+\end{equation}
+with coefficients decaying fast in $|k|$.  Every line you see in
+Fig.~\ref{fig:hero}b sits at an integer combination
+$k_1N_1+\dots+k_PN_P$ of the three fundamental speeds.  Three facts
+turn this from a curiosity into an algorithm:
+
+\begin{enumerate}
+\item \textbf{The generators are the signed speeds.}  Not
+  frequencies-up-to-sign, as a real FFT would give you: the complex
+  signal knows rotation direction.  The single most stubborn failure
+  mode of our earlier attempts---enumerating $2^{P}$ sign
+  combinations because magnitude spectra are sign-blind---simply
+  evaporates.
+\item \textbf{The phase of the fundamental line of prism $i$ is its
+  wedge orientation $\alpha_{y,i}$.  Exactly.}  This is
+  Eq.~\eqref{eq:angle} doing its work: $\alpha_{y,i}$ is a rotation
+  phase offset, so it appears, undistorted, as the spectral phase at
+  frequency $N_i$ (up to one discrete, decidable flip symmetry).
+\item \textbf{The amplitude of that line determines the wedge
+  magnitude $\alpha_{x,i}$}, through an odd cubic law that is easily
+  inverted.
+\end{enumerate}
+
+In other words: the quantities that make the basin-finding problem
+brutal in position space---speeds, signs, orientations,
+magnitudes---are sitting in the line spectrum, \emph{linearly
+labeled}, waiting to be read off.  The inverse problem does not need
+a search.  It needs a change of coordinates.
+
+One warning kept the design honest.  You might hope to identify the
+generators by fitting candidate lattices and keeping whichever fits
+best.  That provably cannot work: a \emph{finer} lattice (a
+subharmonic, say $N_1/2$) spans a superset of the regressors and
+never fits worse.  Goodness of fit cannot see parsimony.  Generator
+selection must be an \emph{arithmetic} decision---score how much
+amplitude mass each candidate explains at \emph{low} lattice
+order---and making that decision principled (an integer-coverage
+score) is one of the load-bearing details.
+
+%======================================================================
+\section{The algorithm}
+
+With the lattice viewpoint, the pipeline is short.  On the standard
+ten-second, 200-sample observation it runs in about two seconds.
+
+\begin{enumerate}
+\item \textbf{De-glitch.}  Detect and mask the TIR samples (they
+  announce themselves as violent excursions).  Everything downstream
+  works on the retained samples.
+\item \textbf{Harvest lines.}  Estimate the strongest spectral lines
+  of $z$ by a matrix-pencil method (Prony's idea, in its
+  numerically-sane modern form), then grow the line set CLEAN-style:
+  fit, subtract, find the next line in the residual, repeat.
+\item \textbf{Identify generators.}  Among candidate triples of
+  lines, choose the generators by the integer-coverage score:
+  the amplitude-weighted fraction of all observed lines explained at
+  low lattice order.  Refine the winning generators by a
+  variable-projection fit of the full lattice model (frequencies
+  nonlinear, amplitudes linear).  A verified sign test settles the
+  one residual discrete ambiguity.
+\item \textbf{Read the angles.}  Wedge orientations
+  $\alpha_{y,i}$ from the fundamental phases; magnitudes
+  $\alpha_{x,i}$ from the amplitudes through the cubic law.  At this
+  point nine of eighteen parameters are known to a degree or so, and
+  the remaining nine (indices, layout, beam) have sensible nominal
+  starts.
+\item \textbf{Complete.}  One trust-region least-squares solve on
+  the exact forward model, from that initialization.  It lands in
+  the right basin essentially always, and then machine precision
+  does what machine precision does.  A short verified ladder of
+  fallback initializations (re-calibration, a branch flip, an
+  alternative triple) covers the stragglers; every rung is accepted
+  or rejected by a hard mean-squared-error test, never by taste.
+\end{enumerate}
+
+No enumeration of sign patterns, no candidate-triple search over FFT
+peaks, no grids over angle space, no learned components.  On the
+30-configuration development battery, 26 recover to
+$\sim\!10^{-11}$; the four failures are genuinely
+information-limited cases (speeds too close to separate at $T=10$\,s,
+a wedge too faint to see), and they are diagnosed as such, not
+mislabeled as optimizer bad luck.
+
+%======================================================================
+\section{The machine-learning detour}
+
+Before the lattice, we did what one does now: we threw learning at
+it.  It is worth recording both because the design was serious and
+because its failure was diagnostic.
+
+The staged system worked like this.  An FFT front end proposed
+candidate speed triples (top spectral peaks, all
+$\binom{8}{3}$ triples, all $2^{3}$ sign patterns---the
+enumerations the lattice later killed).  For each candidate, a first
+network (\emph{AngleNet}), trained on a million simulated patterns,
+predicted the six wedge angles from spectral features; a second
+(\emph{RemainNet}) predicted indices, layout, and beam given the
+first stage's output.  Each of the $56\times8$ candidates got a
+quick differentiable-model polish; survivors went to the full
+trust-region solve on the exact model.
+
+It worked---sometimes.  The networks landed the initialization inside
+the correct basin on roughly a third of random configurations, and
+when they did, the downstream solver finished the job perfectly.  A
+hard case burned half an hour of screening.  The reliability ceiling
+was structural, and in hindsight the reason is almost funny: the
+networks were being asked to \emph{learn} the map from spectra to
+angles---a map which, on the correct coordinates, is
+Eq.~\eqref{eq:angle}: linear.  Exact.  Two lines of algebra.  Once
+the lattice viewpoint exposed that, there was nothing left for the
+networks to approximate, and the honest summary of our ML chapter
+is: the networks were a numerical bandage over a structure we had
+not yet seen, they taught us that initialization (not optimization)
+was the disease, and they were retired the day the structure was
+found.  I regard that as machine learning used well: it located the
+hard sub-problem, and then mathematics removed it.
+
+%======================================================================
+\section{When can hardware do this at all?}
+\label{sec:hardware}
+
+A solver is not an answer to an engineering question.  The
+engineering question is: \emph{my sensor has worst-case error
+$\eps$, I can observe for $T$ seconds---can the machine be
+identified, and to what accuracy?}  We wanted this answered in
+closed form, and the deterministic framework delivers three pieces.
+
+\paragraph{Floors: what no method can ever do.}  Suppose two
+different admissible machines $a$ and $b$ produce patterns that
+differ by at most $2\eps$ everywhere.  Then the data vector midway
+between the two patterns is consistent---within sensor error---with
+\emph{both} machines, and no estimator, present or future, can be
+right about them both: someone must err by at least half their
+separation.  This two-point argument becomes quantitative the moment
+you can bound how fast the pattern moves along a parameter
+direction, and here Eq.~\eqref{eq:angle} pays off a second time.
+Perturb speed $N_i$ by $\delta$ \emph{and} retard the orientation
+$\alpha_{y,i}$ by $180\,T\delta$ degrees, and the rotation angle
+changes by exactly $2\pi\delta(t-T/2)$: the change is zero at
+mid-observation and grows only linearly toward the ends.  The
+pattern deviation is at most $\pi\,\delta\,T\,W_i$, where $W_i$ (a
+certified, computable constant) is the pattern's sensitivity to
+prism $i$'s phase.  Consequences, all closed-form:
+\[
+\text{err}(N_i)\;\ge\;\frac{\eps}{\pi T W_i},
+\qquad
+g_{\min}\;=\;\frac{2\eps\,(W_i{+}W_j)}{\pi T\,W_iW_j},
+\qquad
+T_{\mathrm{hw}}(g)\;=\;\frac{2\eps\,(W_i{+}W_j)}{\pi g\,W_iW_j}.
+\]
+Speed pairs closer than $g_{\min}$ are unresolvable by any method on
+this hardware; resolving an actual gap $g$ \emph{requires}
+observation time $T_{\mathrm{hw}}(g)$.  (Note the scaling: worst-case
+resolvability costs $T\propto 1/g$, harsher than the
+$T^{-3/2}$ of average-case noise---adversarial error is expensive.)
+Similar floors follow for orientations, magnitudes, prism
+detectability, and---most usefully---for the faint
+$d_W\!\leftrightarrow\!\delta$ direction: a closed-form statement of
+what a given sensor can \emph{never} learn about the layout.
+
+\paragraph{A formula for the achievable error.}  On the positive
+side, the certificate machinery of the next section turns out to be
+\emph{affine in the sensor error}: each certified instance yields two
+coefficient vectors $A, B$ such that the recovered parameters are
+guaranteed within
+\[
+b_i(\eps) \;=\; A_i + B_i\,\eps
+\]
+for every $\eps$ up to a per-instance level $\eps^{*}$ at which
+closure has been certified at this $T$.
+The error bound is not a number you run an experiment to estimate;
+it is a formula you evaluate for your hardware.
+
+\paragraph{The verdict.}  Combining the two: a hardware
+specification $(\eps, T)$ is classified per instance as
+\textsc{impossible} (a floor exceeds the accuracy target;
+witnessed by an explicit confusable pair), \textsc{solved} (the formula
+above meets the requested accuracy), or \textsc{increase}-$T$ (unresolved;
+any necessary time statement must come from the floors). On the development
+battery, with accuracy target $10^{-3}$ of each parameter's box range:
+$\eps=10^{-11}$, $10^{-9}$ and $10^{-7}$ are solved across the board
+(26 of 26 certified instances); $10^{-5}$ solves 16 of 26; $10^{-4}$
+solves 2 of 26; at $10^{-3}$ three instances are impossible by the
+floors and the rest remain unresolved. Certificate closure alone is weaker:
+24 certificates close at $10^{-5}$ and 15 at $10^{-4}$, but several
+of their bounds exceed the accuracy target. The second-order argument
+of the next section moves the confirmed certificate noise reach up by
+about four orders of magnitude. The region between the lower and upper
+bounds remains open; neither recoverability nor impossibility follows
+from failure of this certificate search alone.
+
+%======================================================================
+\section{Error, without statistics}
+\label{sec:error}
+
+Everything above ends with a recovered vector $\hat\theta$.  The last
+question is the one that decides whether any of this is science:
+\emph{how wrong can $\hat\theta$ be?}
+
+We answer it under exactly three assumptions, none statistical:
+(\textbf{A-data}) each retained sample's error is bounded,
+$|y_i - F_i(\theta^{*})|\le\eps$---a hard bound, as quantization and
+calibration specs actually give, with no distribution, no
+independence, no moments; (\textbf{A-phys}) no total internal
+reflection, no grazing intersections on the certification
+region---and these are not assumed but \emph{verified}, per
+instance, by the interval computation itself; (\textbf{A-arith})
+IEEE-754 arithmetic with a stated (generous) bound on the accuracy
+of the library sine and cosine.
+
+The argument has three moves, and each is elementary.
+
+\emph{Move 1: an exact identity.}  If $\theta^{*}$ lies in a box $X$
+around $\hat\theta$, expand each component of the gradient of each
+residual row to first order about $\hat\theta$.  The mean value
+theorem gives
+$\partial_k F_i(x) = \partial_k F_i(\hat\theta) + \sum_l x_l H_{i,kl}
++ \rho_{ik}(x)$, with $H_i$ the Hessian at $\hat\theta$ (a computed
+number) and a remainder $\rho$ controlled by how much the Hessian
+varies over $X$.  We never know where the mean value point hides, so
+we enclose: an interval evaluation of the Hessian over all of $X$,
+every rounding pushed outward, certifies a bound on $|\rho|$.
+Integrating along the segment from $\hat\theta$ to $\theta^{*}$
+turns this into
+$F(\theta^{*})-F(\hat\theta)= J\,\delta + \tfrac12 Q(\delta)
++ \hat\rho$, with $J$ the Jacobian and $Q$ the quadratic form of the
+Hessians at $\hat\theta$, both known, and $\hat\rho$ a certified
+interval.
+
+\emph{Move 2: a contraction.}  Multiply the identity by any fixed
+matrix $C$ (we use a pseudoinverse; \emph{no rigor is required of
+$C$}: a bad choice loosens the result but cannot break it).  Writing
+$\delta$ for the scaled error, the identity becomes
+$\delta = -C(r+\varepsilon) - (CJ-I)\,\delta - \tfrac12 C\,Q(\delta)
+- C\hat\rho$ with $r$ the computed residual.  The products $CJ$ and
+$C H_i$ are computed exactly, so the cancellation in $CJ\approx I$
+is kept; only the remainder pays the price of absolute values.
+Taking absolute values componentwise gives $|\delta|\le\Phi(|\delta|)$
+for a monotone map $\Phi$, quadratic in its argument, and three
+conclusions drop out:
+(i)~if the linearized contraction, measured in the norm the box
+defines (each parameter weighted by its own radius), is below one,
+$F$ is \emph{injective on $X$}: the data has no second explanation
+anywhere in the box;
+(ii)~if $\Phi$ maps the box radii into themselves, every iterate of
+$\Phi$ started from the radii is a valid bound, and the iterates
+decrease: the certificate;
+(iii)~unconditionally, \emph{either} the bounds hold \emph{or}
+$\theta^{*}$ lies outside $X$, which is precisely the quantified
+ambiguity that the failure side then exhibits constructively (find
+an alternative machine by any means whatsoever; certify by interval
+evaluation that it reproduces the data within $\eps$; conclude that
+no method can tell the two apart).
+
+Our first version of this argument enclosed the Jacobian itself over
+$X$ and bounded $|C(\tilde J - J)|$ by $|C|\,|\tilde J - J|$.  That
+product of absolute values throws away the cancellation in $CJ = I$,
+by a factor we measured at 500 to 10000 on the battery, and it
+measured the contraction in a norm blind to the anisotropy of the box
+(radii spanning ten orders of magnitude).  The second-order form
+removes both losses.  On the battery the largest sensor error at
+which a certificate closes rose from a median of $10^{-8}$ to
+$10^{-4}$, a factor of about 8000, and the hardware classes that
+matter went from empty to solved (next section).  The structure of
+the model helps: ray directions depend only on the angles and
+indices, and the workpiece position is exactly affine in the four
+geometry parameters, so the second-order remainder contains no
+geometry-by-geometry curvature at all.
+
+\emph{Move 3: coverage is not a probability.}  Because every step is
+worst-case, a certified bound covers the truth with certainty---or a
+stated assumption is false.  There is no ``99.7\%'', no unlucky
+draw, nothing to calibrate.  On the development battery: 26 of 26
+recovered configurations certify, ground-truth coverage 26 of 26
+with \emph{zero} parameter misses, checked once at the arithmetic
+floor and again at each instance's certifiable threshold (the one
+instance the first-order argument had to refuse now closes).  The
+price of worst-case honesty is bluntness: at the arithmetic floor the
+deterministic bounds run about $7000\times$ wider than the
+statistical ones they replaced.  We pay it without complaint; the
+statistical bounds now serve only as a tightness benchmark.
+
+\begin{remark}[On heuristics]
+The pipeline contains heuristics---where to shape the certification
+box, where to hunt for a confusable alternative, when to stop an
+iteration.  The architecture rule is that a heuristic may only ever
+choose \emph{where to evaluate}; the evaluated claim certifies
+itself.  We tested this adversarially: replacing the box-shaping
+search with random noise across $900$ trials produced ten closed
+certificates and zero false ones; feeding the second-order certifier
+$135$ deliberately corrupted answers (three instances, seven
+parameters and random directions, corruptions from $10^{-7}$ to
+$10^{-3}$ of each parameter's range) produced $93$ bounds that grew to
+cover the actual error and $42$ outright refusals, never a closed
+certificate that missed.  A heuristic here can waste time.  It cannot
+lie.
+\end{remark}
+
+%======================================================================
+\section{Nailing the logic down: Lean}
+\label{sec:lean}
+
+The chain of custody for a certificate now runs: three stated
+assumptions $\to$ a short mathematical argument $\to$ an
+outward-rounded computation.  The computation is mechanical; the
+assumptions are physical and explicit.  The remaining soft spot was
+the \emph{argument}---a page of mathematics checked by human eyes.
+We have begun moving it into Lean~4 (with mathlib), so that the
+deduction itself is verified by a proof assistant's kernel rather
+than by trust.
+
+Machine-checked so far (twelve theorems, no \texttt{sorry}, pinned
+toolchain):
+
+\begin{center}
+\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+\texttt{enclosure\_bound} & the contraction pin:
+$x = c - Ax$, $\|A\|<1 \Rightarrow \|x\| \le \|c\|/(1-\|A\|)$\\
+\texttt{perturbed\_injective} & the exclusion box: near-identity
+maps have trivial kernel\\
+\texttt{fixedpoint\_invariant} & every iterate of
+$d \mapsto \nu + |E|d$ dominates the true error\\
+& (the formal statement that heuristic stopping cannot lie)\\
+\texttt{monotone\_iterate\_bound} & the same for the quadratic map
+$\Phi$ of the\\
+& second-order certificate\\
+\texttt{weighted\_contraction\_zero} & the exclusion box in the norm
+the box defines:\\
+& $\beta_{r}<1$ kills the kernel of $|\Delta|\le K|\Delta|$\\
+\texttt{minimax\_floor} & the two-point argument, end to end:
+close images $\Rightarrow$\\
+& every estimator errs $\ge$ half the separation on admissible
+data\\
+\texttt{phase\_compensation} & Eq.~\eqref{eq:angle}'s consequence:
+the compensated speed\\
+& direction shifts the rotation angle by exactly
+$2\pi\delta(t-T/2)$\\
+\texttt{refraction\_tangent} & the ray-trace algebra
+$\tan(\mathrm{sign}(a)\arccos(b/\sqrt{a^2+b^2})) = a/b$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\noindent
+(plus the midpoint-admissibility, matrix-monotonicity, and
+Lipschitz-deviation lemmas these rest on).  The identities that were
+previously ``validated by parity testing to $10^{-10}$'' are now
+theorems.
+
+What remains is the third tier, and it is the ambitious one: run the
+interval evaluation itself inside Lean, on verified interval
+arithmetic.  At that point assumption A-arith dissolves---no more
+trusting a vendor's sine function---and each recovered instance's
+certificate becomes, literally, a theorem with the instance's data
+as hypotheses.  That is one to three months of work and the subject
+of the next push.
+
+%======================================================================
+\section{What remains open}
+
+Honesty compels a closing list.
+
+\textbf{Global uniqueness.}  The exclusion box is local.  No theorem
+yet forbids a second, distant machine reproducing the same pattern
+within sensor error; the certificate's dichotomy states this rather
+than hiding it.  Paraxial and local injectivity are proved; the
+global question is open, and is the natural companion paper.
+
+\textbf{The middle band.}  Between the minimax floors and the
+certifiable threshold $\eps^{*}$, recovery is neither proven
+possible nor impossible.  The second-order certificate claimed most
+of it: the threshold rose by a factor of about 8000.  What is left
+sits within a factor of 3 to 10 of the limit any Newton-type argument
+on a box can reach, set by the absolute values that remain in the
+second-order remainder; a third-order remainder would close part of
+that.
+
+\textbf{Arrival.}  The certificates are path-independent: they
+validate whatever the solver produces, however it was produced.  But
+no theorem guarantees the solver \emph{arrives}---that remains an
+empirical statement, currently perfect on every configuration whose
+information-theoretic margins are healthy, and the subject of a
+pre-registered large-scale campaign (millions of configurations,
+zero-tolerance certificate checks) awaiting compute.
+
+\textbf{Hardware.}  This is a simulation study.  The framework was
+built so that a physical sensor's spec sheet plugs directly into
+A-data; pointing it at a real bench is the step that matters most.
+
+\bigskip
+\noindent
+The arc, compressed: an undergraduate ray tracer; years of
+increasingly muscular guessing; one change of coordinates that made
+the guessing unnecessary; and then the slower, more valuable work of
+making the answer \emph{accountable}---to closed-form hardware
+limits, to worst-case error bounds with no statistics in them, and
+finally to a proof checker that does not care how confident we
+sound.
+
+\end{document}

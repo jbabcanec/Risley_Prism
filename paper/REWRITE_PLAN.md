@@ -1,162 +1,301 @@
-# Paper rewrite blueprint — "Frequency-Lattice Inversion of Risley Prism Systems"
+# Paper blueprint: full-18 recovery and deterministic resolution
 
-Full rewrite of main.tex. Ground rule: **every claim carries either a proof or a
-named, reproducible test** (paper/test_assumptions.py + batteries). No claim
-ships without its number.
+## November 1, 2026 working-solver update
+
+The user explicitly requested advancement of the actual working solver and
+paper preparation after reviewing Lisa's edits. The current integrated
+independent-axis pipeline and its limits are documented in
+`../experiments/solver_finish_2026_11_01/README.md`. It recovers 30/30 standard
+numerical records, including all 28 physically admissible full records;
+the two TIR-clipped controls are excluded from physical-recovery claims.
+A separate fixed-budget sample recovers 10/12 numerically (9/11 physical),
+with two timeouts. These are finite numerical results, not global guarantees.
+
+`main.tex` now describes the hybrid/raw-line/precision workflow and separates
+full-record compatibility from conditional local accuracy. Draft placeholder
+values and obsolete residual-to-guarantee claims were removed, and the new
+evidence is included through `solver_validation_2026_11_01.tex`. The newer
+coupled-vector inverse remains a distinct model and result. Broader validation,
+the remaining numerical timeouts, mathematical review, journal formatting and
+the existing provenance limitations remain publication work.
+
+Updated September 16, 2026. This supersedes the July blueprint, preserved in
+`archive/REWRITE_PLAN_pre_evidence_2026-09-16.md`.
+
+## Standing scope
+
+**Latest direction, September 16:** the user rejects further case hunting,
+including small targeted recovery cohorts, and requests one mathematical theory
+for the complete eighteen-parameter problem. Stop individual-case repair runs.
+The priority is a universal inverse relation and a complete decision theorem
+over observation space, including singular and ambiguous systems. Distinguish
+finite mathematical decidability from a practical all-case algorithm. The
+earlier numerical allowances and proposed experiments below are historical;
+they do not authorize more recovery trials under this latest direction.
+
+The current theorem is [UNIVERSAL_FULL18_THEORY.md](UNIVERSAL_FULL18_THEORY.md).
+Its structural corollary eliminates a fixed instantaneous optical trace once,
+leaving eighteen shared physical variables for any exact uniform-grid record.
+It gives a fixed-model polynomial decision-complexity bound with potentially
+enormous constants. The instantaneous one-axis threshold sign template is now
+constructed: 11,197 root-free polynomial atoms, 119,105 arithmetic nodes, and
+degree upper bound 17,408, saved in
+[`axis_construction.json`](../experiments/results/universal_symbolic_2026_09_16/axis_construction.json).
+Four substitutions give the two-axis observation band. Exact original-prior
+endpoints are also implemented, with Sturm-validated algebraic root isolation.
+The full-18 binding now explicitly constrains the threshold signs, adds the
+allowance guard, embeds the original prior, and substitutes exact rotors with
+positive denominator clearing. Its saved
+[`full18_binding.json`](../experiments/results/universal_symbolic_2026_09_16/full18_binding.json)
+materializes only symbolic sample k=1: all eighteen physical unknowns remain
+free, alongside two observation symbols and eta. The bound artifact has
+42,541 polynomial atoms and degree upper bound 60,416. The API accepts distinct
+nonnegative indices at exact dt=1/20; degree depends on the largest index, so
+the O(n) theorem requires consecutive indices or largest index O(n).
+No multi-observation inverse decision or data recovery was performed in that
+construction pass. The later decision-query implementation described below
+supersedes its earlier unbuilt-engine status; the universal partition and
+selectors remain uncomputed.
+
+The subsequent exact simplification pass is recorded in
+[EXACT_SIMPLIFICATION_PROGRESS.md](EXACT_SIMPLIFICATION_PROGRESS.md). Prior-based
+and structural sign reductions lower the axis atom count from 11,197 to 9,901.
+The retained plain binding of that template lowers the full-18 k=1 count from
+42,541 to 38,507 and removes 34 constant-true guard entries. Arithmetic nodes
+fall 2.2% to 416,712 and compressed size falls 2.6% to 4,083,364 bytes. The
+degree upper bound remains 60,416. The exact rotor-norm shortcut produces a
+larger arithmetic circuit with the same atom count and degree bound, so it is
+preserved as an ablation and not selected. A distributive variant reached its
+500,000-node cap and produced no complete predicate.
+The remaining bottleneck is high-degree threshold comparison and exact inverse
+decision, rather than merely the number of physical guard slots.
+
+**Current implementation status.**
+[EXACT_DECISION_ENGINE.md](EXACT_DECISION_ENGINE.md) records the implemented
+[`exact_smt_graph.py`](../risley_lattice/exact_smt_graph.py),
+[`exact_native_accuracy.py`](../risley_lattice/exact_native_accuracy.py),
+[`exact_recovery_queries.py`](../risley_lattice/exact_recovery_queries.py) and
+[`exact_real_backend.py`](../risley_lattice/exact_real_backend.py). The code now
+expresses both compatibility and the full18 compatible-center/universal-truth
+accuracy question, with a bounded exact-real solver interface. The small graph
+retains eighteen physical unknowns and adds thirty trace variables per sample;
+it trades auxiliary dimension for shorter expressions. The native tangent
+constants have compact exact circuits, which do not lower their algebraic
+degree.
+
+The complete symbolic optical queries have been parsed, type checked and
+checked for quantifier scope only. **No optical solver check has been run.**
+Backend decision controls used synthetic algebraic examples. There is no
+optical decision-runtime evidence, new archive resolution or recovery result.
+SAT/UNSAT output is trusted solver evidence, not an independent proof
+certificate; construction/isolation budgets can fail and solver resource
+limits can produce UNKNOWN. These outcomes must remain distinct from a proved
+accuracy obstruction.
+
+The query-export example uses exact rational 1/1,000,000 native tolerances as
+an encoding control, not a new research acceptance threshold. Exact rational
+1/1000 is also distinct from the binary64 rational represented by archived
+`0.001`; preserve the intended boundary convention explicitly.
+
+[STRUCTURED_THRESHOLD_ELIMINATION.md](STRUCTURED_THRESHOLD_ELIMINATION.md)
+adds an exact eight-root last-prism threshold construction. Its axis-template
+degree upper bound is 16,896 instead of 17,408, with forty fewer polynomial
+atoms and somewhat larger arithmetic/storage counts. This is a modest local
+representation improvement, not a new full18 degree bound or an inverse
+decision. The priority is useful exact full18 decisions and accountable costs
+using these structures, with no new recovery cohort.
+
+The earlier instruction authorized focused deterministic mathematical and
+numerical development with small, predeclared checks and hard time limits.
+That allowance produced the results below and is superseded by the latest
+direction above. The population replay and its repair pass remain stopped.
+An unfinished queue is not a proof
+obligation to fill by brute force. The first implementation and validation
+results are recorded in [ALGEBRAIC_PROGRESS.md](ALGEBRAIC_PROGRESS.md).
+
+The subsequent bounded global tests and prior-wide optical theorem are in
+[DETERMINISTIC_GLOBAL_PROGRESS.md](DETERMINISTIC_GLOBAL_PROGRESS.md). The tested
+low-order outer relaxations did not narrow parameter intervals within their
+time budgets.
+GLOBAL_OPTICAL_MARGINS.md corrects the earlier unbounded-grazing concern for
+this prior, without providing a positive exit TIR margin or recovery theorem.
+
+[ELIMINATION_PROGRESS.md](ELIMINATION_PROGRESS.md) now supplies a certified
+data-dependent collective bound: the fixed ten-sample scan requires at least
+one wedge above 0.442 degrees, with every other parameter retaining its full
+prior. It also reduces the quadratic graph from 1,730 to 903 variables, while
+retaining all eighteen physical unknowns, and proves a source-position
+amplification bound of 11/2. The small reduced-LP test did not produce a useful
+positive bound by itself. These are supporting results; they do not resolve
+the archived inverse tail. The user's subsequent correction explicitly
+prioritizes recovering all eighteen parameters or resolving archived failures.
+
+[FULL18_RECOVERY_PROGRESS.md](FULL18_RECOVERY_PROGRESS.md) records the resulting
+four additional numerical recoveries: one development case, two successes in a
+frozen three-case pilot, and a separate five-order repair of its retained
+failure. A physical weak-prism response dictionary detects the coupled sideband
+pattern, then full nonlinear completion recovers all eighteen coordinates.
+The earlier mathematical target was a verified frequency/background coverage
+argument for that mechanism, followed by full-18 accuracy certification.
+[PHYSICAL_DICTIONARY_CERTIFICATION.md](PHYSICAL_DICTIONARY_CERTIFICATION.md)
+states the conditional exclusion and separation theorems and their unverified
+numerical obligations. Do not present these numerical recoveries as executions
+of the conditional certificate or as a population guarantee.
 
 ## Working title
-Exact Parameter Recovery for Multi-Prism Risley Systems by Frequency-Lattice
-Inversion, with Information-Theoretic Certificates
 
-## The story in one paragraph
-The scan pattern of a P-prism Risley system is a quasi-periodic signal whose
-frequency module is the rank-P integer lattice generated by the SIGNED prism
-speeds. Working with the analytic signal z = x + iy, every quantity the
-inverse problem needs is a property of that lattice model: the generators are
-the speeds (sign included), the phases of the fundamental lines are the wedge
-orientations, their amplitudes are monotone in the wedge magnitudes, and the
-weakly-identifiable glass/geometry/beam parameters are pinned by the exact
-time-domain model once the lattice stage places the iterate in the correct
-basin. Recovery therefore needs no enumeration of sign combinations, frequency
-triples, or angle grids. Where recovery is impossible, the SAME lattice fit
-yields Fisher bounds that certify impossibility quantitatively (pair
-resolution, prism detectability, lattice degeneracy) and prescribe the
-observation time that would cure it.
+Full-parameter Risley-prism inversion: physical frequency recovery and deterministic limits
 
-## Section plan
+## Central question
 
-### I. Introduction
-Contributions:
-1. Structure theorem for the forward map (lattice support, signed lines,
-   phase/amplitude laws).
-2. Enumeration-free constructive inversion (CLEAN line growth -> integer
-   coverage basis selection -> lattice VarPro -> analytic angles -> TRF).
-3. Certificates: per-case CRB/Fisher error bounds on success; quantitative
-   impossibility statements on failure, with required-T prescriptions.
-   Empirically validated coverage/tightness.
-4. Full 18-parameter recovery (~1e-11) with NOTHING assumed known, including
-   automatic handling of total-internal-reflection glitches.
+Which physically admissible systems can explain the observed time series within
+a declared hard position-error allowance, and how far apart are their parameters?
 
-### II. Physical model  (keep ~80%, add:)
-- Prop 2.1 (exact flip symmetry): F is invariant under
-  (ax, ay) -> (-ax, ay+180). Proof: one line from the interface normal
-  parameterization (cos(g+ay)tan(ax) structure).  TEST A1: max|dF| ~ 1e-15.
-- Prop 2.2 (TIR set): the trace has C0 kinks exactly where 1 - (n r)^2 c^2
-  crosses 0; measure of the set in the random ensemble (2/30 cases; pattern
-  jumps 300-700 units).  TEST: diag_lattice.py clip counts.
+The target is the full eighteen-parameter inverse, with every coordinate unknown
+and assessed at its stated native tolerance. The internal fourteen-plus-four
+affine decomposition does not fix four parameters, remove their uncertainty,
+or replace the target with a fourteen-parameter benchmark.
 
-### III. Structure theory  (rewrite core)
-- Thm 3.1 (lattice support): away from TIR, z(t) = sum_{k in Z^3} c_k
-  e^{2 pi i (k.N) t}, absolutely convergent, coefficients decaying
-  geometrically in |k|_1.  TEST A4: B=4 projection residual med ~4e-4.
-- Prop 3.2 (signed fundamentals & leak inequality): the k = e_i line
-  dominates the k = -e_i line; paraxial proof (leak ratio =
-  |Kx-Ky|/(Kx+Ky) < 1 since both axis gains are positive).
-  TEST A2: med leak/main, violations count.
-- Prop 3.3 (phase readout): arg c_{e_i} = ay_i + 180[ax_i<0] + O(nonparax).
-  TEST A3: median error ~1-2 deg.
-- Prop 3.4 (amplitude law): |c_{e_i}| = a_i tan ax_i + b_i tan^3 ax_i +
-  O(tan^5).  TEST A6: inversion error, true and nominal geometry.
-- Prop 3.5 (finer-lattice lemma / why residual selection fails): if
-  Lambda(B') contains Lambda(B) restricted to observed lines, the LS residual
-  of B' is <= that of B. Hence basis selection MUST use arithmetic
-  parsimony/coverage, not fit residual. (This is the honest theory behind
-  three failed solver generations — documentable.)
-- Identifiability: keep rank-18 local theorem + kappa hierarchy; ADD
-  Def (spectral identifiability): conditions
-    (i)  pair resolvability: min |N_i +- N_j| > 3 sigma_N(T)
-    (ii) prism detectability: |c_{e_i}| > 5 sigma_c(T)
-    (iii) lattice non-degeneracy: min_{k != e_j, |k|_1<=4} |k.N - N_j| >
-          3 sigma(T)
-    (iv) TIR fraction below mask budget
-  Thm 3.6 (certified recovery): under (i)-(iv) the pipeline recovers all 18
-  parameters; the TRF covariance s^2 (J^T J)^{-1} bounds the error.
-  TEST: certify.py battery (coverage, tightness).
+The exact deterministic minimax error, for positive coordinate tolerances and
+unrestricted estimator outputs, is half the compatible-set diameter. Equivalently,
+R*(eta) = omega_tau(2 eta)/2. This elementary identity organizes the evidence;
+it does not claim novelty for a general optimal-recovery principle or provide a
+computable global inverse by itself.
 
-### IV. Algorithm  (all new)
-- 4.1 De-glitch (TIR mask; self-consistent remask).
-- 4.2 CLEAN line growth at order 1 (novelty preference); matrix pencil.
-- 4.3 Basis selection by amplitude-weighted integer coverage (+ consensus
-  reweight); alias handling.
-- 4.4 Lattice VarPro: ridge + merge protections (each justified by a
-  documented failure mode), guarded GN, sharp final pass, sign test,
-  fundamental canonicalization (rank-extension; one extraction only).
-- 4.5 Angles from the spectrum; cubic amplitude calibration (2 evals/prism);
-  beam from DC; nominal-geometry bootstrap for 18-D.
-- 4.6 TRF completion + verified ladder (each rung deterministic, accepted
-  only by pattern-MSE certificate).
-- 4.7 Certificates (success: 3-sigma bounds; failure: (i)-(iv) with
-  required-T formulas from sigma ~ T^{-3/2} scaling).
-- Complexity: zero forward evals for speeds; 6 for angle calibration;
-  one TRF (~2k evals). Wall-clock ~1-3 s/case.
+## Mathematical thread
 
-### V. Results  (all new numbers, all reproducible by named script)
-- Speed extraction battery: 24/30 exact signed (median 3e-4 Hz);
-  FFT top-3 magnitude baseline 13/30.  [spectral_speeds.py]
-- 9-D: 24/30 PERFECT ~1e-12, <1 s/case; grid 16/30 @ ~60 s; ML 9/30.
-  [solve9_spectral.py]
-- 18-D nothing-known: N/30 PERFECT (fill from solve18 battery).
-  [solve18_spectral.py]
-- Certificates: coverage n/n, median tightness Xx; failure certificates fire
-  the correct mode on every failed case.  [certify.py]
-- Information scaling: failed cases solve at the certified T_req.  [A8]
-- Assumption suite table A1-A8.  [test_assumptions.py]
-- TODO (before submission): noise battery for the spectral pipeline (the
-  certificate sigma absorbs noise naturally — bounds inflate, story intact);
-  P=2 and P=4 batteries (machinery is P-agnostic); model-mismatch redo.
+1. **Declare the model and acquisition.** Reduced per-axis physics, ordered
+   calibrated samples, known fixed dimensions, bounded parameter domain, positive
+   branch margins, application-specific coordinate tolerances. Samples do not
+   establish continuous-time physical regularity between them.
+2. **Establish local stability where justified.** A verified weighted bound on
+   C J - I below one gives a quantitative local inverse inequality. The saved
+   audit contains 15,759 admissible truth-centered local boxes; some are tiny.
+   This is conditional on the arithmetic enclosure assumptions and gives neither
+   global uniqueness nor a blind initialization.
+3. **Explain the weak limit algebraically.** A zero wedge removes speed and phase.
+   A zero FIRST wedge additionally allows its glass index to be exchanged for
+   beam-position offsets while preserving the complete downstream ray. Along
+   a compensated fixed-gain family, two integrations bound the output change
+   by K |u| |Delta n|. Later prisms need separate analysis.
+4. **Turn indistinguishability into a negative theorem.** Two physically valid
+   systems compatible with the same y impose a half-separation error floor.
+   Distinguish this actual-observation statement from a midpoint observation
+   constructed for a uniform minimax bound. The saved 723421 example supplies
+   a concrete threshold; the symbolic K is not yet a certified population bound.
+5. **Explain algorithmic repairs without turning them into guarantees.** Gain
+   coordinates are an invertible reparameterization. Spectral collisions merge
+   torus coefficients, while physical local rank can remain full. Search and
+   optimization changes alter which solution is found, not information in the
+   physical data. Saved ablations and negative results delimit these claims.
 
-### VI. Discussion
-- Relation to Prony/matrix-pencil/ESPRIT, super-resolution limits,
-  integer-relation (LLL) literature, CLEAN deconvolution.
-- Why three naive solver generations failed (finer-lattice lemma; ridge
-  splitting; re-extraction hijack) — as designed negative results.
-- Limitations, honestly bounded: close pairs (DfT < ~0.6), exact relations,
-  TIR fraction, weak prisms — each with its certificate threshold, none
-  silent.
+Current self-contained statements and proofs: `failure_geometry.tex`, included
+by `main.tex`. Readable evidence map and outstanding gaps: `FAILURE_THEORY.md`.
 
-### VII. Conclusion
+## Evidence to report
 
-## Assumption -> test map (statuses 2026-07-18, all green)
-A1 flip symmetry exact            PASS  max|dF| = 2.2e-11 (float noise)
-A2 main > conjugate leak          PASS  med ratio 0.095, 1/90 violations
-                                        (explains the one sign-flip case;
-                                        covered by the verified ladder)
-A3 phase readout law              PASS  med err 0.85 deg, p90 8.5
-                                        (max 159 = a weak-prism outlier)
-A4 lattice support floor          PASS  B=4 resid med 5.5e-4; 3/30
-                                        inadequate, all TIR/deep-nonparax
-A5 fundamental dominance          PASS  3/24 violations, rank-extension
-                                        canonicalization tolerates them
-A6 amplitude law inversion        PASS  med 0.26 deg (true geom),
-                                        1.49 deg (nominal geom), p90 5.6
-A7 measured TRF basin             PASS  28/30 at actual init-error scale;
-                                        24/30 even at 4x
-A8 certified T_req rescues        PASS  case 11 (sep 0.007) OK at T=40 s;
-                                        cases 4/18/27 OK at T=20 s
-A9 prism-ordering non-symmetry    (April result; keep test)
-A10 TIR detection = sq<=0 events  diag_lattice.py (2/30 cases, jumps
-                                        300-700 units, masked & solved)
+- Retained archive: 669,574 noiseless cases; 651,172 numerical recoveries and
+  18,402 failures at native max error below 0.001. Do not infer a physical
+  population success rate before auditing admissibility among successes.
+- Failed population: 2,643 proved branch violations; 15,759 local boxes.
+- At eta=1e-5 and native tolerance .001: the frozen stored pairs prove 6,701
+  actual-observation accuracy obstructions. Other stored thresholds differ;
+  this partition does not explain noiseless failure.
+- Completed targeted cohorts: 339 near fits + 30 stratified + 6 exact collisions
+  (375 adaptive development cases), plus 16 fresh frozen-policy cases. Preserve
+  that separation; 391/391 is not the population rate of one solver.
+- The stopped replay is partial evidence. Preserve baseline failures and adaptive
+  repairs separately. Its unfinished queue contributes no success counts.
+- Read-only recount gives 500 distinct saved recoveries before the new physical
+  dictionary work; stale summaries showed 499. Four new recoveries bring the
+  saved total to 504, with 15,255 admissible cases still without a saved recovery.
+  The frozen new pilot is 2/3, not 3/3; its separate adaptive order repair and the
+  selected development case must remain separate. Observations for these four
+  were regenerated with the current model because original cloud arrays and
+  exact executable revision are unavailable.
 
-## Headline results (2026-07-18)
-- FULL 18-D, nothing known:  26/30 PERFECT (~1e-11), 20 s/case avg
-  (1-4 s for clean cases). Failures 4/10/11/18 = exactly the certified
-  information-limited set, all solvable at T=20-40 s per A8.
-- 9-D protocol: 24/30 at 1e-12, <1 s/case (grid 16/30 @ 60 s, ML 9/30).
-- Signed-speed extraction: 24/30 exact, zero forward evals (FFT 13/30).
-- Certificates: 26/26 bound coverage, median tightness 5x (bound / true
-  error). The one subtlety found and fixed: rank(J)=18 means NO covariance
-  truncation is admissible -- the weakest (d_W-gap) eigenvalue sits at
-  ~2e-15 of the largest and carries the dominant bound; an rcond=1e-14
-  pinv silently dropped it (case 22). Failure certificates fire the correct
-  mode on all 4 failed cases with required-T prescriptions confirmed by A8.
+## Proof obligations to prioritize
 
-## Old-paper salvage map
-- Sec II (model): keep, tighten, add Props 2.1/2.2.
-- Sec III smoothness: keep short; quasi-periodicity: subsume into Thm 3.1;
-  Fourier convergence P=1..6: keep (wedge-count determination);
-  sensitivity/SVD: keep, now feeds the certificate story.
-- Sec IV: replace entirely.
-- Sec V: replace entirely (old OOD/noise/mismatch sections redone on the new
-  pipeline).
-- NN content: delete (one historical footnote: raw-pattern ML plateaued and is
-  superseded by working in lattice coordinates).
+The user's request to search for stronger theory led to
+[ALGEBRAIC_INVERSE_THEORY.md](ALGEBRAIC_INVERSE_THEORY.md). That phase's exact
+polynomial representation and native-unit comparison work are now implemented,
+along with the bounded decision-query layer. The current priority is the
+computational and evidentiary gap between those complete formulas and useful
+full18 exact decisions. Real-algebraic theory covers boundary questions in
+principle; no practical all-case runtime follows. Earlier allowances for
+bounded recovery checks do not authorize additional case evaluations.
+
+The user's subsequent priority is an algorithm that can handle the admissible
+tail with a defensible result. The concrete design and direct proofs now live
+in [GLOBAL_INVERSE_DESIGN.md](GLOBAL_INVERSE_DESIGN.md). It is a mathematical
+design, not a complete implemented global solver. Its regional exclusion
+primitive has now passed bounded checks; see ALGEBRAIC_PROGRESS.md. The first
+priority in that earlier phase was recovering or validly resolving actual
+cases while the population replay stayed stopped. The complete-inversion assessment is recorded in
+[FULL18_RECOVERY_TARGET.md](FULL18_RECOVERY_TARGET.md).
+
+**Previous bounded-experiment priority, now superseded.** Start from the newly working physical-dictionary mechanism. Establish
+   deterministic bounds for background/glass uncertainty and the Taylor
+   remainder; turn frequency profile scores into validated lower bounds on
+   continuous cells; preserve all physical orders. Connect any resulting
+   confinement to all-eighteen-coordinate accuracy, rather than treating a
+   small residual as success. The four numerical recoveries are evidence for
+   pursuing this route, not proof that its global hypotheses hold.
+
+1. Develop useful exact decisions from the implemented compatibility and
+   compatible-center/universal-truth queries, preserving all eighteen unknowns,
+   zero wedges, collisions and strict physical branches. Exact native constants
+   and a bounded solver interface now exist; optical query validation has
+   stopped at parsing, types and scope. Assess threshold/affine structure,
+   degree growth and auxiliary-variable costs before interpreting synthetic
+   backend performance as optical evidence. The eight-root threshold identity
+   lowers its instantaneous degree bound modestly; it does not lower the saved
+   full18 bound. Preserve exact rational-versus-binary64 tolerance conventions,
+   construction failures and UNKNOWN, and distinguish trusted SAT/UNSAT from
+   independent certificates. Per-record transformed rational/algebraic model
+   extraction is implemented but unexercised on optical decisions. Universal
+   observation-space success/adversary selectors, useful obstruction certificates
+   and practical decision cost remain open; the failed distributive construction
+   does not justify repeating it at a larger node budget.
+2. Develop global exclusion with exact affine elimination: fourteen nonlinear
+   coordinates, four-variable outer linear programs, verified dual residual
+   lower bounds and affine-coordinate enclosures. Preserve all physical
+   orderings and collision branches. Tight directional bounds, complete domain
+   coverage and arithmetic provenance are needed before claiming a practical
+   global inverse. Conditional convergence needs compact regular domains,
+   convergent arithmetic and strict decision gaps; it gives no useful runtime
+   bound on the whole original prior.
+3. Bound the mixed derivative of the compensated weak-first-wedge family using
+   explicit optical margins and permitted parameter ranges. First derive the
+   formula and dependence on assumptions; do not silently substitute an SVD or
+   fitted sensitivity for a uniform finite-path bound.
+4. Characterize which nuisance directions remain for weak later prisms and when
+   external glass or source calibration removes the first-plate ambiguity.
+5. State collision phase readout for grouped temporal coefficients and sampled
+   frequency aliases. Isolate sufficient initialization conditions from physical
+   identifiability assumptions.
+6. Complete the logical and arithmetic provenance chain: current artifacts omit
+   some runtime/scaling dependencies and store hashes of preconditioners instead
+   of self-contained interval proof objects. Existing replays share primitives.
+
+The latest authorization permits exact symbolic construction, algebraic
+controls and read-only audits; it forbids further archived-case hunting.
+No practical all-case convergence rate, sharp wedge cutoff or guaranteed
+recovery time is asserted while these obligations remain open. The exact
+instantaneous template, full-18 symbolic binding, exact native comparisons and
+bounded decision-query layer are implemented. The full optical queries have
+not undergone a solver check, and no universal partition, practical runtime
+guarantee or additional archive resolution has been obtained.
+
+## Manuscript status
+
+The abstract, principal claim statements, local-identifiability paragraph,
+constructive ambiguity theorem, segment floor, local hardware verdicts,
+validation narrative, limitations and conclusion now follow the evidence.
+The old blueprint's Fisher guarantees and recovered-or-impossible promise are
+retired. Existing Fisher formulas are auxiliary model-dependent diagnostics.
+Historical placeholder figures/values elsewhere remain draft material and must
+be tied to saved evidence or removed before submission. The physical-model
+exposition, literature claims and unreviewed auxiliary results still need a
+complete submission review. The current PDF has not been regenerated by this
+mathematical editing pass.

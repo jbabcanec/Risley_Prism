@@ -1,0 +1,269 @@
+% Evidence-led mathematical synthesis, 2026-09-16.
+% Derived from the model and existing saved results; no new numerical runs.
+\section{Failure geometry and deterministic recoverability}
+\label{sec:failuregeometry}
+
+The archived failures distinguish three questions: whether a proposed system
+belongs to the declared physical model, whether exact observations determine
+parameters locally, and whether bounded observation error permits the requested
+accuracy.  The last two questions need not have the same answer.  We express
+them through the diameter of the set of systems compatible with an observation.
+All statements below concern the sampled, reduced per-axis forward model used
+in this study, not an independently validated three-dimensional instrument.
+
+\subsection{An exact deterministic recovery criterion}
+
+Let $\Theta\subset\mathbb R^p$ be a nonempty bounded set of admissible systems,
+and $F:\Theta\to\mathbb R^m$ the forward map on a fixed sample grid.  Specify
+positive coordinate tolerances $\tau_j$ and define
+\[
+ \begin{aligned}
+ d_\tau(a,b)&=\max_j\frac{|a_j-b_j|}{\tau_j},\\
+ \Theta_\eta(y)&=\{\theta\in\Theta:\|F(\theta)-y\|_\infty\le\eta\}.
+ \end{aligned}
+\]
+Thus $d_\tau\le1$ means that every coordinate meets its stated tolerance.
+The tolerances carry the physical units; they need not equal the parameter-box
+widths used to scale the optimizer.
+
+\begin{proposition}[Feasible-set radius and modulus of continuity]
+\label{prop:feasibleradius}
+For $\Theta_\eta(y)\ne\varnothing$, an estimator allowed to return any vector
+in $\mathbb R^p$ has optimal worst-case error
+\begin{equation}
+ \begin{aligned}
+ R_\eta(y)&:=\inf_z\sup_{\theta\in\Theta_\eta(y)}d_\tau(z,\theta)\\
+ &=\frac12\max_j
+ \frac{\sup_{\theta\in\Theta_\eta(y)}\theta_j-
+       \inf_{\theta\in\Theta_\eta(y)}\theta_j}{\tau_j}.
+ \end{aligned}
+ \label{eq:feasibleradius}
+\end{equation}
+Define the inverse modulus
+\[
+ \omega_\tau(\delta)=\sup\{d_\tau(a,b):a,b\in\Theta,
+                  \ \|F(a)-F(b)\|_\infty\le\delta\}.
+\]
+The uniform deterministic minimax error, with unrestricted estimator outputs
+and no regularity restriction on the estimator, is exactly
+\begin{equation}
+ \inf_{\mathcal A}\sup_{\theta\in\Theta,\ \|e\|_\infty\le\eta}
+ d_\tau\bigl(\mathcal A(F(\theta)+e),\theta\bigr)
+ =\tfrac12\omega_\tau(2\eta).
+ \label{eq:moduluscriterion}
+\end{equation}
+\end{proposition}
+\begin{proof}
+For each coordinate, every proposed estimate is at least half the coordinate
+range from one of its extreme values, or from a sequence approaching that
+extreme.  Choosing the midpoint of each coordinate range attains all these
+bounds simultaneously, proving~\eqref{eq:feasibleradius}.  This is half the
+$d_\tau$-diameter of the feasible set.  Two systems compatible with the same
+$y$ have output distance at most $2\eta$.  Conversely, any pair with output
+distance at most $2\eta$ shares the admissible observation
+$y=(F(a)+F(b))/2$.  Taking suprema over observations proves
+\eqref{eq:moduluscriterion}; the coordinate-midpoint rule supplies one estimator
+attaining the upper bound on every nonempty feasible set.
+\end{proof}
+
+If estimates must themselves satisfy all nonlinear physical constraints,
+the coordinate midpoint need not be an admissible output.  The lower bound
+in~\eqref{eq:moduluscriterion} still holds; equality then requires a further
+argument.  No probability model enters either lower bound.
+
+This identity gives a precise meaning to an accuracy restriction: uniform
+accuracy $d_\tau\le1$ is possible in the unrestricted-output setting exactly
+when $\omega_\tau(2\eta)\le2$.  It is a characterization, not an algorithm for
+computing the entire feasible set.  Saved verified endpoint pairs supply
+lower bounds on this modulus.  Local derivative certificates supply upper
+bounds only after the parameter domain is restricted to their certified boxes.
+
+\subsection{Validated local inverse stability}
+
+\begin{proposition}[Weighted local stability]
+\label{prop:weightedlocal}
+Let $H(s)=F(x+Ds)$ extend to a continuously differentiable map on a convex
+box $B$, where $D$ is a positive diagonal parameter-scaling matrix.
+Let $C\in\mathbb R^{p\times m}$ be any fixed matrix and suppose a verified
+nonnegative matrix $E$ and positive vector $w$ satisfy
+\[
+ |C\,DH(s)-I|\le E\quad(s\in B),\qquad Ew\le qw,\quad q<1.
+\]
+With $W=\operatorname{diag}(w)$ and
+$\|s\|_w=\|W^{-1}s\|_\infty$, every $a,b\in B$ satisfy
+\begin{equation}
+ \|a-b\|_w\le
+ \frac{\|W^{-1}C\|_\infty}{1-q}\,
+ \|H(a)-H(b)\|_\infty.
+ \label{eq:weightedlocal}
+\end{equation}
+In particular, $H$ is injective on $B$.
+\end{proposition}
+\begin{proof}
+Integrate $DH$ along the segment from $b$ to $a$.  Its averaged left-inverse
+defect has weighted operator norm at most $q$, so
+\[
+ \|a-b\|_w\le\|W^{-1}C\|_\infty\|H(a)-H(b)\|_\infty
+                  +q\|a-b\|_w.
+\]
+Rearrangement proves the bound.  This argument also handles a rectangular
+Jacobian: the preconditioned map $CH$ has $p$ input and $p$ output coordinates.
+\end{proof}
+
+Consequently, for the physical parameter set restricted to $x+DB$, its modulus
+is bounded by $L_B\delta$, where
+\[
+L_B=\max_j\frac{D_{jj}w_j}{\tau_j}\,
+             \frac{\|W^{-1}C\|_\infty}{1-q}.
+\]
+Apply the conclusion to the intersection of the box with the admissible
+parameter set if the smooth box extends beyond the prior bounds.
+This is a local upper bound.  It says nothing about another explanation outside
+the box.  Similarly, a bound on the error of a computed estimate is conditional
+on the compatible true system belonging to the certified box.  A small residual
+or a closing enclosure iteration does not establish that membership or the
+existence of a solution to the full overdetermined observation equations.
+
+The saved archive audit verifies explicit local boxes at all $15{,}759$
+admissible failed-case truth centers: $15{,}757$ ordinary max-norm boxes and two
+weighted boxes.  The remaining $2{,}643$ failures have proved violations of a
+signed physical condition.  These implementation-level certificates depend on
+the declared floating-point, elementary-function and matrix-product enclosure
+assumptions.  The local boxes use the first $200$ samples over $10$ seconds.
+Prefix injectivity implies full-record injectivity wherever the latter map is
+defined; it does not certify between-sample physics or an $80$-second physical
+box.  Some boxes are extremely small.  Neither a useful convergence basin nor
+a prescribed noise tolerance follows from their mere existence.
+
+\subsection{An exact degeneracy underlying the weak-prism failures}
+
+Use radians in this subsection.  The two rotating normal coordinates of prism
+$i$ are
+\[
+ \xi_i(t)=\tan(a_i)
+  \bigl(\cos(2\pi N_i t+\phi_i),\sin(2\pi N_i t+\phi_i)\bigr).
+\]
+At $a_i=0$, the forward map is independent of $N_i$ and $\phi_i$ exactly.
+If the operator norm from a perturbation of $\xi_i$ in the Euclidean norm to
+one sampled output in the maximum norm is bounded by $M_i$ on a regular family,
+and $T\ge\max_k|t_k|$,
+the chain rule gives
+\begin{equation}
+ \|\partial_{N_i}F\|_\infty\le2\pi T M_i|\tan a_i|,
+ \qquad
+ \|\partial_{\phi_i}F\|_\infty\le M_i|\tan a_i|.
+ \label{eq:weakrotor}
+\end{equation}
+For phase expressed in degrees, the second bound acquires a factor $\pi/180$.
+These are upper sensitivity bounds, not lower stability bounds.  In particular,
+a uniformly Lipschitz inverse cannot extend to a zero-wedge system with free
+speed and phase.
+
+\begin{proposition}[First-plate glass and beam-position ambiguity]
+\label{prop:plategauge}
+Suppose the first prism has zero wedge and thickness $h$.  For an incident
+per-axis slope $q=\tan\beta$, define
+\[
+ r_n(q)=\frac{q}{\sqrt{n^2+(n^2-1)q^2}}.
+\]
+Within the regular forward branch, the plate's exit slope is $q$ and its exit
+position is $b+\mathrm{SRC}\,q+h r_n(q)$.  Hence changing its index from $n_0$
+to $n$ while setting
+\begin{equation}
+ b(n)=b(n_0)+h\bigl(r_{n_0}(q)-r_n(q)\bigr)
+ \label{eq:plategauge}
+\end{equation}
+independently on the two axes preserves the entire downstream sampled trace,
+provided the compensated parameters remain admissible.
+\end{proposition}
+\begin{proof}
+At flat entry, Snell's law changes the incident slope $q$ to $r_n(q)$.
+At the parallel glass-to-air exit it restores $q$.  Propagation across the
+thickness adds $h r_n(q)$ to the entry position.  Equation~\eqref{eq:plategauge}
+therefore matches both position and direction at the first plate's exit.
+All subsequent interfaces and initial states agree, so their traces agree.
+\end{proof}
+
+At normal incidence on both axes, $r_n(0)=0$, so the zero-wedge index is
+invisible even if the initial beam position is fixed.  Source calibration alone
+does not remove that limiting degeneracy.
+The first plate therefore has an exact index--beam-position ambiguity as well
+as invisible speed and phase.  Where these directions can vary in the parameter
+domain, they give three independent null directions.  This conclusion does
+not apply unchanged to a later flat prism: its incident ray may vary in time,
+and a single fixed beam-position correction need not absorb its index effect.
+
+\begin{proposition}[Weak-wedge continuation of the plate ambiguity]
+\label{prop:weakglass}
+Hold all other parameters fixed, set $u=(n-1)\tan a_1$, and define
+\[
+ \begin{aligned}
+ \Psi(u,n)&=F\bigl(a_1=\arctan(u/(n-1)),\\
+ &\qquad n_1=n,\ b_x(n),b_y(n),\\
+ &\qquad \text{other parameters}\bigr),
+ \end{aligned}
+\]
+using the compensation of~\eqref{eq:plategauge}.  Suppose this parameterized
+family is admissible and $C^2$ on a neighborhood of a compact rectangle containing
+$[\min\{0,u\},\max\{0,u\}]\times[n_-,n_+]$, with $n-1$ bounded away from zero and uniform physical
+branch margins.  If
+$K\ge\sup\|\partial_u\partial_n\Psi\|_\infty$ there, then for $n,n'\in[n_-,n_+]$
+\begin{equation}
+ \|\Psi(u,n')-\Psi(u,n)\|_\infty\le K|u|\,|n'-n|.
+ \label{eq:weakglass}
+\end{equation}
+For $n_\pm=n_0\pm\delta$ in that rectangle and actual data satisfying
+$\|y-\Psi(u,n_0)\|_\infty\le\rho$, both endpoints fit $y$ whenever
+$\eta\ge\rho+K|u|\delta$.  Every estimator then has glass-index error at
+least $\delta$ on one endpoint.
+\end{proposition}
+\begin{proof}
+Proposition~\ref{prop:plategauge} makes $\Psi(0,n)$ constant, hence
+$\partial_n\Psi(0,n)=0$.  Integrating the mixed derivative from $0$ to $u$
+gives $\|\partial_n\Psi(u,n)\|_\infty\le K|u|$.  A second integration in
+$n$ proves~\eqref{eq:weakglass}.  The data bound follows by the triangle
+inequality, and the glass-index floor by the endpoint half-separation.
+\end{proof}
+
+This proves an $O(|u|)$ compensated sensitivity; no $O(u^2)$ cancellation is
+asserted.  The symbolic constant $K$ has not been evaluated or certified for
+the archived population.  It yields no universal minimum wedge or optimal
+sensor threshold.  Concrete limits come from the already verified finite
+endpoints.  The optimized saved endpoints permit additional compensating
+parameter changes and are not asserted to lie on the analytical family $\Psi$.
+For case $723421$, those endpoints fit all $1{,}600$ observations
+over $80$ seconds within $2.31478\times10^{-9}$ and
+$2.53635\times10^{-9}$ model position units.  At
+$\eta=2.54\times10^{-9}$ their glass-index half-separation exceeds $0.0011$.
+Thus a uniform $0.001$ index tolerance fails for this observation at that
+allowance, even though the original noiseless instance was numerically recovered
+and has a certified locally injective neighborhood.
+
+\subsection{Frequency collisions and algorithmic coordinates}
+
+Under the torus regularity assumptions of Theorem~\ref{thm:lattice}, absolute
+convergence permits grouping terms with the same temporal frequency, with
+$\phi$ measured in radians.  The coefficient of the continuous-time expansion
+(not a finite-window DFT coefficient) is
+\begin{equation}
+ c_{\mathrm{obs}}(\omega)=
+ \sum_{k\cdot N=\omega}c_k(0)e^{i k\cdot\phi}.
+ \label{eq:collisioncoefficient}
+\end{equation}
+For samples spaced by $\Delta t$, terms with frequencies differing by an integer
+multiple of $1/\Delta t$ are also indistinguishable as sampled exponentials.
+Consequently, physical prism count, frequency-module rank and the number of
+individually readable spectral lines are different quantities.  A collision
+can defeat independent phase readout without destroying local injectivity of
+the full nonlinear physical model.  The six saved exact-collision examples
+provide explicit instances of this distinction.
+
+Finally, $(a,n)\mapsto(u,n)$ with $u=(n-1)\tan a$ is a smooth invertible
+coordinate change for $n>1$ and $|a|<\pi/2$.  It changes neither exact physical
+identifiability nor the feasible set when the complete domain is transformed
+and the physical loss is kept fixed.  It can change numerical conditioning
+and how a finite-budget optimizer moves through a curved valley.  The saved
+implementation uses a restricted safe rectangle in these coordinates, so it
+does not claim exhaustive coverage of the transformed domain.  The archived
+improvements motivate this parameterization; they do not constitute a global
+convergence theorem.
