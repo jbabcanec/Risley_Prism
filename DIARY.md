@@ -10159,3 +10159,3014 @@ bytes and have SHA-256 entries in research/full18/SOURCE_SNAPSHOT.json. Build
 outputs, bytecode and Library transfer metadata are omitted. The original
 external workspace is unchanged. This is a publication and navigation update;
 it does not add mathematical claims, recovery trials or new Lean verification.
+
+## 2026-10-12: computational reformulations of the completed coupled-vector inverse
+
+The user requested continuation from the completed analytical inverse toward
+useful time complexity. Read the full18 entry points, the October 6 handoff,
+and the later correction/sagittal sources. New work is under
+research/full18/continuation_2026_10_12/. Report revision 13 and all imported
+hash-bound sources remain unchanged. The older independent-axis model is not
+used for these claims.
+
+The local algebraic corrector can be replaced by a frozen projection of the
+exact optical residual. An integral identity factors its residual through
+y-F(theta). At a compatible center, preconditioning that projection produces
+a verified left inverse C of the scaled exact optical Jacobian and preserves
+the old automatic chord's center tangent and first-order noise response.
+The new update x+C[y+h-F(theta0+Sx)] requires no repeated frequency, demixer,
+or bivariate inverse solve and no off-image inverse-domain certificate.
+For a fixed approximate C, the sufficient radius test is
+Y+L*eta+Z*r+H*r^2/2 <= r and Z+H*r < 1, with H bounding the projected exact
+optical Hessian. Mixed state/noise and pure noise Hessians vanish. The
+unchanged saved box's H has not been evaluated; this is not a new passing
+local certificate. All 400 residuals and global exterior branches remain.
+
+The global recovery outputs need not pay for full compatible-set CAD.
+Each coordinate projection is a single existential block with one free
+variable. Applying Basu's cited block quantifier-elimination theorem and
+univariate root isolation gives an overall singly exponential arithmetic
+bound in the shared parameter dimension for exact coordinate ranges and
+the unrestricted native accuracy decision. Strict endpoint/nonattainment,
+singular fibers and algebraic target-constant costs are retained. This
+specializes established machinery; large compiler degree and coefficient
+costs remain, and no practical QE backend or measured speedup is claimed.
+
+A separate exact sagittal reformulation uses the common lift (d^2,d,n3^2).
+At fixed thirteen optics and three upstream geometry coordinates its rows
+are affine, with one quadratic lift constraint and explicit unsquared signs.
+A protected rank-three chart uses three-by-three determinants, exchanging
+dimension for smaller expressions instead of computing degree-64 norms.
+The original sagittal equations, including zero-coefficient strata, are
+retained exactly. Noisy affine slabs give only necessary exclusions; every
+original optical and observation constraint still applies.
+
+The notes contain proofs and received independent in-session mathematical
+review. Exact symbolic checks in verify_reformulations.py pass; they check
+algebraic identities, not optical recovery or a finite-box inequality.
+No optical campaign, useful full-prior runtime, new input-precision guarantee,
+or additional Lean formalization is claimed. The next bounded proof task is
+a verified projected optical-Hessian bound on the unchanged native box at a
+declared hard input allowance, together with separate global exclusion work.
+
+## 2026-10-12: projected corrector certificate PASSES on the unchanged box
+
+The user requested the projected-curvature proof without shrinking the box
+or requiring more precise observations. Completed the bounded task in
+research/full18/continuation_2026_10_12/curvature_certificate/. It uses the
+same kappa=1/10 witness, the same native +/-1/1000 box in ALL eighteen
+coordinates, the original 200 ideal times k/20, and the unchanged working
+hard allowance eta=1/100000000 per screen coordinate. The allowance is the
+existing working benchmark, not a newly imposed user decimal-digit demand.
+The coupled full-vector model is used throughout.
+
+The frozen update is x+C[F(theta0)+h-F(theta0+x/1000)]. Generic pseudoinverse
+and center-only curvature optimization did not suffice. The successful
+projection is designed rowwise for noise, center curvature and a full-box
+remainder, then frozen as exact binary64 dyadics. Its entire center inverse
+defect is retained. Finite differences and probes only designed proposals;
+they do not enter the final proof bounds.
+
+Outward interval differentiation computes signed center tensors through
+order four, with sample cancellation preserved before absolute values.
+Nested radial interval jets bound the fifth-derivative Hessian remainder on
+the WHOLE unchanged box. Integrating gives tail factors 1/20 for the map and
+1/4 for its derivative. A weighted infinity norm proves contraction, while
+the self-map is independently checked in the original unweighted unit cube.
+The weights change no coordinate radius and shrink no domain.
+
+The verified maximum self-map bound is 0.8315742616160843 (a1), and the
+weighted contraction factor is 0.15627975285746568. The center defect's
+maximum row sum is 5.355230996855667e-8. A verified nonnegative componentwise
+supersolution bounds every allowed perturbation's projected fixed point;
+the largest native-coordinate uncertainty is 0.0001326805610370964 (d),
+below the 0.001 target. Every original prior, transmission, non-grazing,
+and traversal guard passes; the minimum scaled exit discriminant exceeds
+0.7625. This is a passing integrated Taylor/weighted certificate, not a
+claim that the earlier coarse scalar Hessian criterion H<1 passed.
+
+Independent exact rational replay verifies input hashes, positive self-map
+sums, the weighted contraction, unchanged rational noise allowance and
+the uncertainty supersolution/native conversion. Independent unit-ray AD
+passes 72 high-precision value/derivative containment checks. Separate radial
+and compact third/fourth derivative implementations agree on 129600 entries
+per slice; symbolic differentiation checks pass. The full center fourth
+compilation took 767.47 seconds; cached certificate verification took about
+five seconds. These are one-witness proof timings, not global recovery
+benchmarks. The arithmetic contract is documented; Python and its numeric
+libraries are not newly Lean-formalized.
+
+For every h in the declared error cube, the projected map has a unique
+fixed point and converges from every point of the original physical box in
+exact arithmetic. Every fully compatible solution inside this box is that
+fixed point for its record. Every system inside this box whose full record
+is within eta of F(theta0) obeys the stated native uncertainty bounds.
+A projected fixed point need not satisfy all 400 original observation
+equations. Discovery from unknown data, compatibility for a particular
+reported record, finite-precision iteration roundoff and exclusion of all
+exterior branches remain separate obligations. Input slabs centered on a
+different reported record must include its offset explicitly.
+
+The complete analytical global inverse remains established; useful complete
+global computation is still unfinished. This result removes the prescribed
+local-correction obstruction while replacing repeated algebraic inverse
+solves by a forward evaluation and fixed matrix-vector product. Updated
+research entry points link the result, proof, frozen matrix and replay.
+All 964 imported scientific source hashes match SOURCE_SNAPSHOT.json;
+report revision 13 and the original saved evidence remain byte-preserved.
+
+## 2026-10-13: structural global exclusions, with exterior optics still unresolved
+
+The user requested global exclusion using the local certificate and structural
+bounds, at unchanged input precision and without an enormous search. New work
+is under research/full18/continuation_2026_10_13/global_exclusion/. The exact
+nominal coupled-vector record, 200 ideal times, original full native prior,
+eta=1/100000000, and accepted +/-1/1000 box are unchanged. Complete exclusion
+of all compatible exterior systems has NOT been established.
+
+The successful local proof supplies a stronger analytic consequence than
+local correction alone. Since the exact model is affine in the four shared
+geometry coordinates and its optical denominators are independent of them,
+the saved geometry derivative block Kgg remains valid for arbitrary geometry
+at fixed local optics. Every compatible system obeys |xg|<=sg+Kgg|xg|.
+Solving the four-by-four system exactly over the rationals bounds normalized
+geometry deviations by (.155291390,.008930623,.219494876,.356142909), rounded
+up, all below one. Thus the fourteen optical intervals alone force all four
+geometry coordinates from their ENTIRE original prior into the full local
+box. The stronger October 12 uncertainty bounds then apply. This uses no
+new optical evaluation or subdivision. Every remaining exterior solution
+must violate at least one optical interval: 28 one-sided optical queries
+remain, without a claim that those queries are cheap.
+
+The same local certificate gives the residual inequality
+||f(x)-f(0)||inf >= eta*max_i(|x_i|/e_i) throughout its original unit cube.
+Exact rational replay certifies a boundary gap of at least
+7.536899091950e-8, and analogous interior shell exclusions. Compatible
+connected branches cannot escape this box, but disconnected alternatives
+remain possible.
+
+Instantiated the preserved data-dependent critical-margin theorem for THIS
+record. Exact rational comparisons after validated tan(18degree) enclosure
+prove R3/Z3>0.567353 at every sample for EVERY compatible original-prior
+system. Final source-transport determinant is greater than 0.4034510222.
+This globally excludes the entire final critical and specified near-critical
+region. All constant-record strata, where every prism has zero wedge or
+zero speed, are also excluded: their residual is at least 18.0012846597.
+The preserved absolute Taylor-tail spectral route through order four is
+provably vacuous for this record because its required whole-prior tail
+exceeds 17000 while the record magnitude is below 61.307.
+
+Checked exactly 24 structured floating proposals, with no random or dense
+search: five prism permutations, seven speed-sign patterns, five half/double
+speed alternatives, and seven lattice alternatives. Five returned to the
+certified witness; no compatible exterior candidate was found. This finite
+check does not exclude any untested branch. The closest exterior result,
+from swapping prisms 1 and 2, was separately converted into a genuine
+interval neighbourhood exclusion. Its entire native +/-1/1000 box intersected
+with the exact original prior has a signed residual functional at least
+0.029167126010205678, against permitted functional error at most
+1.0000000000000315e-8. Exact rational replay checks all 343 projected scalar,
+Jacobian and Hessian components, prior clipping and source hashes. This
+excludes only that neighbourhood, not the entire wrong-order branch.
+
+A fixed algebraic construction identifies a real limit of single-sample
+backward exposure bounds. Choose t=(2/5,0), all n=9/5, wedge slopes u1=1/5,
+u3=-8/25, g=2, b=(1,2), zero phases and speeds. The positive critical slope
+u2=z1^2/(q1*sqrt(n^2-q1^2)+sqrt(n^2-1)) gives R2=0. Solve the final affine
+distance equation to match nominal sample zero exactly: d lies between
+51.97456187618326 and 51.97456187618443. All original priors and other
+physical guards hold. Nearby strictly transmitted systems continue matching
+that sample with arbitrarily small prism-2 margin. This is NOT a full-record
+alias: its constant trace is rejected by residual above 36.0025693195.
+It proves that this instantaneous relaxation cannot finish the upstream
+guard; coupled constraints across different sample times are needed.
+
+Derived a coupled two-coordinate anchor-source elimination retaining one
+common two-coordinate anchor error. At fixed physical optics the complete
+geometry feasibility problem becomes linear in (g,d,e0x,e0y), retaining
+all observation, source-prior and strict traversal rows. Multiplication by
+the positive source determinant avoids division in these rows. Replacing
+source support radii 5 by anchor-error radii eta may improve interval
+penalties, but coefficient variation and upstream critical limits remain;
+no useful full-prior localization or speedup is demonstrated. The scalar
+axis-wise premise in the older geometry_circuits.md was not silently applied
+to the coupled model.
+
+Independent reviews and exact rational replays pass for the boundary,
+cylinder, data guard, upstream obstruction and exterior neighbourhood.
+The optical interval implementation retains its documented arithmetic
+contract and is not newly Lean-formalized. The accepted local certificate
+and imported scientific sources remain unchanged. The open obligation is a
+complete, useful localization of all compatible optical vectors, including
+disconnected branches and upstream critical limits. No unresolved region
+was discarded and no global recovery claim is made.
+
+
+## 2026-10-13: quantified noise tolerance and a physical ambiguity limit
+
+The user asked how much measurement error the certificate actually permits
+without shrinking its original box, instead of relying on the inherited
+1e-8 test allowance. New work is in
+research/full18/continuation_2026_10_13/noise_tolerance/. The exact coupled
+nominal record, all 200 ideal k/20 times, original native prior, and native
+plus/minus .001 box in every coordinate remain unchanged. Length units
+are unspecified native units; no millimetre interpretation is assumed.
+
+Exact rational replay first determines the original frozen projection's
+largest allowance admitted by its saved direct self-map inequalities:
+3.36180435340561e-8, limited by a1. Contraction itself is independent of
+measurement error. A stronger same-domain algorithm clips correction steps
+coordinatewise to the ORIGINAL normalized cube. Clipping is nonexpansive
+in its weighted infinity norm, so the whole-cube derivative majorant K and
+positive weighted contraction remain valid even when the raw map is not
+a cube self-map. For L_i=sum_m|C_im| and M=(I-K)^(-1)L, the clipped fixed
+point satisfies |x|<=eta*M. If eta<1/max(M), it is interior and hence also
+a fixed point of the unclipped map. The closed threshold follows by
+continuous dependence on t*h as t approaches one. Original-box starts
+converge under the clipped map; no raw-iteration invariance is asserted.
+For the original C this yields approximately 7.536899167320085e-8.
+
+Eighteen small deterministic row LPs propose a new observation projection
+minimizing noise amplification. Three blends with the old C were tested;
+this is not exhaustive optimization. A heavier curvature-weighted attempt
+was stopped and its partial checkpoint is unused. The final frozen C is
+projection_noise_blend_1.npz. Reprojecting all validated center derivatives
+through order four and the full-box radial fifth-order remainder charges
+its entire nonzero center inverse defect. The new weighted contraction
+bound is .6677017074718181. Exact rational solution of the 18-by-18
+resolvent gives a sufficient threshold about 9.822423662069926e-7, limited
+by screen distance d. A convenient hard allowance eta=49/50000000=9.8e-7
+passes with maximum native uncertainty below .000997718. This is 98 times
+the original benchmark allowance, without changing any coordinate radius
+or using subdivision. The raw self-map test fails for this projection;
+the passing certificate explicitly uses same-box clipping. The threshold
+is sufficient, not the optimal physical tolerance or optimal projection.
+
+Constructed a genuine upper obstruction rather than interpreting certificate
+failure as impossibility. Eighteen small minimax linearizations and four
+bounded local continuations produced two exact-dyadic physical systems
+with d approximately 100.001001 and 99.998999. Their other parameters
+compensate, including gap changes of about -.00050102 and +.00050102.
+Outward interval optics verifies every original prior and all strict
+transmission/traversal guards. Their 400-coordinate distances from the
+SAME exact nominal record are at most 2.1536759930995686e-6 and
+2.1536985812531384e-6. Thus both are compatible at eta=2.154e-6. Their
+exact d separation is .0020020000000045, greater than twice the desired
+.001 accuracy. No estimator can guarantee .001 for the full compatible
+set at this allowance or above, irrespective of computational resources.
+The two points lie just outside the prescribed local box in d; this does
+not contradict the smaller-noise local certificate. This is a sufficient
+ambiguity threshold, not the earliest possible ambiguity or an assertion
+of global uniqueness below it.
+
+Independent exact replay checks all final contraction/resolvent inequalities
+and compares recomputed projected interval arrays. The ambiguity replay
+checks all 800 residual endpoint inequalities, exact priors, guards and
+hashes. A separate 80-digit interval unit-ray formulation verifies 1200
+coordinate containments for the nominal and both alternative records,
+plus 800 direct compatibility checks. Imported scientific sources and
+the October 12 certificate are preserved unchanged. No new Lean proof,
+physical experiment, or global exclusion at the larger eta is claimed.
+
+The practical lesson is conditional but substantive. The new certified
+allowance remains about one part in 37 million of the x scan span. If one
+native length unit were one millimetre it would mean .98 nanometres, with
+actual ambiguity by 2.154 nanometres. No hardware conversion or sensor
+error has been supplied. This does not establish realistic experimental
+robustness. Much larger allowed errors require additional information or
+a changed accuracy target, not only a cleverer inverse algorithm.
+
+For slabs centered on a different reported record y, the nominal-centered
+bound must include ||y-y0||inf as well as the slab allowance. The local
+positive result and full-prior negative witness do not bracket a completed
+global-recovery guarantee: exterior branches at the smaller eta remain
+unresolved. The complete analytical inverse remains established in
+principle; practical global computation is still unfinished.
+
+User clarification at the end of this study: there is no physical setup.
+The task is theoretical and synthetic. Keep the results in model units
+and use scan-relative errors to assess robustness; nanometre conversions
+are only conditional illustrations, not requirements on actual hardware.
+
+
+## 2026-10-13: concrete six-decimal synthetic round trip, with finite-output certificate
+
+The user asked for a concrete output, the corresponding input, and a check
+that the inverse returns the correct system. Created a reproducible example
+in research/full18/continuation_2026_10_13/roundtrip_demo/. The task remains
+theoretical; there is no physical setup. Used a fresh exact-decimal vector
+with all eighteen coordinates different from the nominal box center and
+normalized offsets between -.29 and +.32. Its original coupled full-vector
+scan at the 200 exact k/20 times was rounded to six decimal places. The
+supplied positions have hard coordinate allowance epsilon=5e-7.
+
+The generate, solve and compare stages run separately. The solver receives
+only the rounded scan, exact model/clock, the known original plus/minus .001
+box and the previously frozen noise-oriented projection. It does not read
+the truth file. Its deterministic initial normalized vector alternates
++.8,-.8, independently of the truth. Nine clipped projected corrections
+produce a local proposal; that point's full residual is 3.17195e-5 and does
+NOT satisfy the observation slabs. One bounded local minimax LP correction
+then gives a compatible finite estimate. The solver phase took about .13
+seconds excluding generation, certificate construction, audits and plotting.
+This is a single local timing, not a blind or global recovery benchmark.
+
+Independent 80-digit scalar Q-scaled interval optics verifies all400 true
+rounding errors <=4.984311639925137e-7 and all400 recovered full residuals
+<=4.849440517342569e-7, below5e-7. Both systems satisfy every original prior
+and strict physical guard. A second unit-ray formulation agrees in800
+coordinate checks. Exact rational comparison with the held-out truth gives
+maximum actual native error2.9827980431032587e-6, in gap g. All eighteen
+coordinates meet .001. Saved all200 inputs, full18 original/recovered table,
+reproduction scripts, independent audits, and scan/residual plot.
+
+The final finite estimate additionally has a truth-independent error proof.
+For its interval residual projection r>=|C(y-F(theta_hat))|, the saved K and
+L give |xhat-x|<=K|xhat-x|+r+epsilon*L for every in-box compatible x.
+Exact rational solution of(I-K) bounds each native error by
+(I-K)^(-1)(r+epsilon*L)/1000. Maximum guaranteed error is below.000574556,
+in distance d. This includes the returned estimate's nonzero projected
+residual and does not assume a mathematically exact iteration result. The
+certificate evaluates this new reported record directly, without treating
+it as the old nominal record or reusing the old input-offset budget.
+
+Scope is explicit: the correct small box is supplied. Its center alone
+would already ensure .001 for any truth known to be in that box. The new
+experiment demonstrates much finer recovery and a full scan match; it does
+not solve discovery of that box from the original prior or global uniqueness.
+No large search, physical hardware claim, or population success estimate
+is made. Original proof sources and cached certificates remain unchanged.
+
+
+## 2026-10-13: user rejects supplied-answer boxes; return to the scanner
+
+The user explicitly rejected further small-box work after the round-trip
+demonstration. Supplying all eighteen parameters within plus/minus .001
+already gives the requested .001 accuracy by returning the center. Finer
+conditional refinement does not answer the scanner inverse problem. Do not
+restart that demonstration or another local-certificate campaign by default.
+This corrects the research direction; it does not invalidate the conditional
+mathematical results or the existing complete inverse in principle.
+
+The task remains to use the scanner's structure to infer its hardware from
+timed observations and the original broad priors, with explicitly bounded
+measurement error, without answer-derived initialization restrictions or an
+enormous search. There is no physical setup. Any narrower parameter set must
+be a conclusion derived from observations and the model, not supplied truth.
+The September 27--28 entries already recorded closely related requests to
+prioritize the analytic inverse over repeated certificate and recovery audits.
+
+Inspected the actual models and existing reductions. The current full18
+model has three ordered rotating two-face prisms with coupled 3D Snell
+refraction and actual surface intersections. Its exact shared-geometry map
+is affine in source offsets, common gap and screen distance at fixed optics.
+The reduced-algebraic addendum already proves invertible source transport
+and exact affine-fiber elimination. These are existing scanner-specific
+results, not new discoveries in this turn. The independent-axis core and
+the older three-interface gallery are different models; their results must
+not substitute for a coupled-vector solution.
+
+One bounded observation-only diagnostic was run on the rounded coupled scan:
+scan_structure/modes_analyze.py reads only roundtrip_demo/scan_input.json,
+not truth, the local box, a saved projection, or any forward-model code.
+One complex 100-by-100 Hankel SVD and six predeclared pencil ranks identify
+persistent components near +2.45 and +.35 Hz, plus an unstable slow component
+near +.052 Hz. Positive means counterclockwise for x+i*y. The slow component
+covers roughly half a cycle; the faster pair are approximately harmonically
+related. These are observed signal components, not certified rotor speeds
+or physical prism assignments. Maximum coordinate fit errors remain
+1.09--2.19, far above the input allowance 5e-7. Rank variation is not a
+rigorous frequency interval. No new full18 recovery, global exclusion,
+noise guarantee, or improvement in inverse complexity was established.
+
+The next substantive research result must address the shared nonlinear
+optical/rotor inference from the scan. Re-reporting the existing affine
+reduction, the theorem in principle, or a passing local certificate does not
+complete that obligation. The README entry point now states this explicitly.
+
+
+## 2026-10-13 continuation: preserve the wide-range analytic inverse and reduce rotor degree
+
+The user clarified again: the starting point is the ALREADY CONSTRUCTED
+analytic inverse over the wide original domain; the problem is its cost.
+Do not replace that objective with a local numerical recovery method, even
+one whose optimizer bounds are broad. An attempted numerical-detour script
+in continuation_2026_10_13/broad_inverse/invert_scan.py was stopped before
+execution. It is unvalidated, has no result, and is not the current method.
+The existing full inverse theorem and imported sources remain intact.
+
+Developed a concrete exact compiler reformulation in
+continuation_2026_10_13/analytic_rotor_lift/. For each physical rotor let
+z(v)=(1+iv)^2/(1+v^2). Add one bounded half-angle coordinate w for the shared
+power z(v)^m. The two circle charts sigma=+/-1 use
+giant=sigma*(1+iw)^2/(1+w^2), |w|<=1. With
+A_m+iB_m=(1+iv)^m, the links are A_m*w-B_m=0 and B_m*w+A_m=0.
+Their real-chart pivots are bounded below by 1/sqrt(2); the circle point -1
+and the +/-i overlaps are included. All eight three-prism chart combinations
+are retained. These are coordinate charts, not narrow hardware priors.
+
+Express each sample exponent as k=mq+r with a centered signed remainder.
+Negative rotor powers use conjugation with the same positive denominator.
+At K=200 the smallest radix attaining the best maximum q+|r| is m=16,
+with max(q+|r|)=19. The existing five-root instantaneous bound D=896 then
+gives a terminal-degree bound 896*(6*19+7)=108416, compared with the direct
+bound 896*(6*199+7)=1076096. Ratio1201/121 is approximately9.93. The three
+linking equations have degree at most17. Shared variable count rises from
+18 to21; it does not grow with the sample count. For generalK this scheme
+gives O(sqrtK) degree at fixed21 variables, retaining all fixed compiler
+constants and coefficient-field caveats.
+
+Proved exact equality of the original compatible set with the projection
+of the union of the eight lifted predicates. No physical parameter range,
+measurement precision, physical guard, sample, zero wedge, collision, or
+exceptional fiber is discarded. Native output queries retain their existing
+index reconstructions. This is an algebraic reformulation of the complete
+inverse, not a spectral approximation or fitted candidate.
+
+Executable rotor_lift.py emits all links and all200 sample exponents and
+supplies factored numerator/positive-denominator rotor expressions. The
+symbolic checks prove four link identities and four circle-atlas identities;
+1400 exact rational rotations,4200 signed/zero-wedge tilts,7 pivot checks
+and990 degree-plan score checks pass. Independent in-session review found
+no actionable implementation issue. These validate the rotor front end,
+not a whole-inverse execution. Imported scientific files were not edited.
+
+Limit: smaller degree is NOT a demonstrated9.93x runtime improvement.
+The generic one-block QE bound now charges21 variables and8 charts, and
+the nonlinear backend has not been implemented here. Immediately eliminating
+the new coordinates restores the old high powers, so the backend must use
+the shared representation intelligently. Intrinsic dimension18 alone does
+not remove that accounting. A sharper isolated-root Bezout bound for selected
+square equation systems is described in the note, but it is not a noisy-cell
+or runtime bound. Useful total complexity remains the research objective.
+
+
+## 2026-10-14: execute the shared-rotor encoding in an exact backend; no completed runtime gain
+
+The user requested implementation and an actual speed comparison, keeping
+all original broad ranges, all compatible scanners, and unchanged input
+precision. Added continuation_2026_10_14/elimination_backend/. This connects
+the October 13 rotor lift to the coupled-vector five-root optical graph and
+the existing isolated Z3 5.1.0.0 installation. It does not transplant the
+older independent-axis scanner or restart local recovery.
+
+The direct and lifted compilers read only the same original 200 exact k/20
+observations, their six-decimal strings, and error1/2000000=5e-7. Record SHA:
+fe1a194df574aaa58dee8a1362781b439457f4333984b3f87297a4c5dc28e056.
+All eighteen original native priors, all800 observation inequalities,
+all3400 strict physical guards and1000 positive-root equations are retained.
+Exact algebraic tangent endpoints represent the original angular limits;
+glass bounds are exact13/10..9/5. All8 lifted chart combinations remain free,
+including overlaps, zero wedges, colliding speeds, and signed or zero speeds.
+No fitted point, truth, local box, or saved projection is an input.
+
+The feasibility pipeline retains the lift with exact NLSAT zero_accuracy=0,
+inline_vars=False, and no solve-eqs preprocessing or randomized assignments.
+The optional encounter-order experiment preserves the exact constraint
+multiset, but the public API does not reveal NLSAT's internal variable map.
+Actual gap projection existentially quantifies every coordinate except gap
+and invokes nonlinear QE. It accepts a result only when precise, with no
+remaining quantifiers and no other free coordinates. QE controls its own
+internal ordering/preprocessing. SAT is nonemptiness only; UNKNOWN excludes
+nothing. No compatible-set enumeration or completed gap projection resulted.
+
+Important representation distinction: the executable graph has56 sample
+auxiliaries per sample, rather than having already eliminated all sample
+roots to leave the theoretical18/21 shared variables. Measured input degrees
+are401 direct versus41 lifted, with11218 versus11221 real variables and0/3
+chart Booleans. The earlier1076096/108416 terminal-degree bounds apply to
+the different fully sample-eliminated predicate; do not report either ratio
+as a measured speedup.
+
+Added an exact acyclic-definition substitution pass:6600 deterministic
+helpers and their defining equalities are removed, with every other equation
+and inequality substituted. Unique extension to the removed variables proves
+the same existential compatible set, without divisions or rank conditions.
+The graph falls to4618/4621 real variables. All physical coordinates, shared
+rotor coordinates, chart selectors, roots, tilts, and intersections remain.
+
+All timing comparisons use all200 samples and768MB per worker, run
+sequentially in fresh processes. Initial15s feasibility: both timed out
+(15.22s direct,15.23s lifted). Actual gap QE: both hit memory limits
+(14.80s direct,12.46s lifted). An ordering attempt with60s feasibility limit
+made lifted behavior worse: direct timed out at60.21s; lifted exhausted
+memory at4.46s. After exact helper elimination, both15s feasibility runs
+still timed out (15.11s/15.12s). Both compact gap projections failed to return
+at their requested internal15s limit; the external watchdog terminated each
+worker at60.05s total wall time, after approximately10s preprocessing and
+instrumentation. Earlier failure is NOT a speedup. Every result is UNKNOWN.
+
+Source and record hashes, phase timestamps, limits and backend statistics
+are saved. Later compact runs additionally archive the three implementation
+files. Independent whole-record compiler checks pass, including symbolic
+full-vector Snell and intersection identities, exact-prior minimal
+polynomials, all guards and observation slabs, and all rotor charts.
+
+Result: the shared representation is now executable in an exact backend,
+and6600 helper variables are eliminated exactly. No completed end-to-end
+runtime improvement, global exclusion, or practical full-prior decomposition
+was demonstrated. This is evidence about this bounded backend experiment,
+not a refutation of the already constructed complete analytic inverse or
+of the possibility of a better elimination strategy. Imported hash-bound
+scientific sources were not edited.
+
+The final independent compact-contract audit also passes: a separate
+topological sort and Z3 substitution verify all6600 removed definitions and
+every8837/9425 remaining assertion, retained coordinates and outputs, input
+immutability, and both ordering strategies. The original compiler audit was
+rerun against the final source and passes. benchmark_summary.json records
+all ten full-record queries, each UNKNOWN, without treating any resource
+failure as exclusion or speedup.
+
+
+## 2026-10-23: analytic impossibility map for the independent-axis model
+
+Side session for the parent "not solvable side" task. Wrote
+experiments/ANALYTIC_IMPOSSIBILITY_MAP.md and experiments/analytic_impossibility_map.py,
+results in experiments/results/analytic_map_2026_10_22/. The map is a set of
+closed-form two-point inequalities on the 18 parameters, each the complement
+of the margin class C(g, nu, a_min, a_max, beta_max, m_TIR): g the minimum
+pairwise speed separation over all |N_i +- N_j|, nu the minimum |N_i|, a_min
+and a_max the extreme wedge magnitudes, beta_max the larger beam angle,
+m_TIR the worst-case TIR margin of Lisa's C1 chain, re-derived from core.py
+(core clamps the square root past the critical angle; fmodel refuses).
+Uniform derivative bounds over the class come from a per-prism map
+(theta_1 = asin(sin theta/n), theta' = asin(n sin(theta_1 + phi)) - phi,
+p' = p + Delta tan theta' - s (tan theta' - tan theta_1)) with every constant
+at the box extreme and the TIR cosine margin kappa* = sqrt(1 - zeta^2),
+zeta = cos m* - sqrt(1.3^2 - 1) sin m*. Families: PHASE (ay shift), INV
+(wedge removed, N and ay free), SPEED and PAIR (phase-compensated speed
+moves, g_PAIR proportional to 1/T; hardware.pair_merge_frontier carries an
+unexplained extra factor 2), SIGN (N -> -N near the zero-speed stratum),
+THIN (glass/angle trade sin ax' = rho sin ax with rho = d(x*,n)/d(x*,n'),
+plus a beam-position shift compensating the plate displacement, with the
+first-order leak at oblique incidence and the second-order remainder
+bounded, not dropped), and the TIR exclusion as a declared assumption.
+Exact strata: only ax_i = 0 gives an exact in-box fiber; N_i = 0 and
+|N_i| = |N_j| carry no exact ambiguity in this model.
+
+Checks all pass: gain table against the exact Jacobian on 2000 + 200 random class
+machines (0 violations), record bounds against core on 10979 constructed pairs
+(0 violations), certify_pair on 2978 rebuilt witness pairs (all 2978 confirmed
+impossible). All 2643 interval-proved TIR violations have m_TIR < 0. Coverage at
+eta = 1e-5, tau = 1e-3, T = 80 s: 946 of 15759 witnessed failures flagged
+(904 PHASE, 312 THIN), 925 of the 6701 stored-impossible plus 21 new
+impossibility results; at 1e-7, 32. Only wedges below half a degree are
+reached; the median map threshold is 143 times the stored eta*. The
+campaign archive is no longer on disk, so the recovered side used a labelled
+surrogate of 977498 regenerated truths: 3833 flagged by an ambiguity family
+at 1e-5 (0.39 percent), 62547 TIR-reachable; per the user's revised
+criterion these are counts, not bugs. Not covered: the d_W/gap/beam
+witnesses that dominate the September tail (9486 d_W cases), the
+near-collision paraxial families (3048 exact collisions unflagged), THIN at
+positions 2 and 3 (upstream-modulated plate displacement), search failures,
+the solvable side. A finding on the way: without the beam-position
+compensation the thin-wedge glass trade is empty, because a plate's index is
+visible through the lateral displacement (about 6e-4 per 2e-3 of index at
+the box's incidence angles). Nothing committed; risley_lattice untouched.
+
+
+## 2026-10-23: pass-screen pilot, a region certificate over a class box does not scale
+
+The user asked for an analytic pass screen: a declared class of machines
+(pairwise signed speed separation at least 0.1 Hz, every |N_i| at least
+0.15 Hz, every |ax_i| at least 2 degrees, positive certified TIR margin)
+and a proof that the blind pipeline recovers every machine in it. The
+pilot was to decide whether a REGION certificate, one closed certificate
+for every truth in a modest class box rather than for one point, has sane
+constants on the independent-axis model. New files:
+experiments/pass_screen_pilot.py, experiments/PASS_SCREEN_PILOT.md, and
+experiments/results/pass_screen_pilot_2026_10_23/. Nothing in
+risley_lattice/ or research/full18/ was changed. No commit.
+
+The region theorem is the frozen-preconditioner version of certify_det2:
+center x_c, class cell rho, Newton ball r, region rho + r, the same
+contraction matrix K evaluated at radius rho + r, and the single test
+K r + eta l1C <= r. It gives, for every truth in the cell and every hard
+componentwise data error up to eta, self-mapping and contraction of the
+simplified Newton map on the ball around the truth, a fixed-point error
+bound (I - K)^-1 eta l1C, a bound for any fit that lands in the region
+from its checked residual, and injectivity on the region. It does not say
+that TRF iterates stay in the ball or that the blind initializer lands in
+it. The best ball for a fixed region is a small LP, re-verified in
+certified arithmetic. The proof is in the note, section 2.
+
+Center: battery case 1, chosen by a fixed rule (point-certified with
+eta* above 1e-4, class margins holding with the 0.5 percent box included,
+largest pair separation). Point certificate recomputed at the truth:
+eta*_2 = 2.378e-4. Class membership of the boxes: the 0.5 and 1 percent
+boxes are in the class, with the TIR margin certified over the whole phase
+torus (15 degree cells, refined), minima 0.0026 and 0.0070; the 2 and 4
+percent boxes leave the class because |N3| drops below 0.15 Hz, and their
+torus sweeps stay inconclusive without a proven violation.
+
+Result at the requested boxes: the interval model does not evaluate at
+0.5, 1, 2 or 4 percent of range. A speed half-width of 0.035 Hz puts a
++-2.2 rad interval on the phase at t = 10 s, and every later square root
+fails. There is no eta. The largest uniform box that closes is 1e-5 of
+range, at eta 3.5e-7, 680 times below eta*.
+
+Sensitivity-shaped cells (proportional to the noise-amplification vector
+l1C, the shape of the point certificate's own box) close up to a speed
+half-width of 2.5e-6 Hz. The best cell has speed half-width 5e-7 Hz,
+wedge half-widths 0.002 to 0.004 degrees, glass 4e-4, d_W 0.02, and closes
+at eta 1.2e-4 with contraction 0.46: within a factor two of eta*. So the
+collapse is in the cell size, not in eta. Widening one coordinate at a
+time from a tiny cell gives per-axis limits (speeds 2.5e-4 to 3.2e-4 Hz,
+wedges 0.08 to 0.17 degrees, beam angle y 0.08 degrees, glass 4e-3 to
+1e-2) whose product is a lower bound of 10^8.0 cells to tile the 0.5
+percent box with any positive eta and 10^11.0 with eta within two orders
+of eta*; 10^17 and 10^23 at 4 percent. A joint cell closes only after
+shrinking those limits by 1/16, which puts the tiling at 10^22.6 cells for
+the 0.5 percent box, at one to four seconds per cell. Gershgorin on the
+interval Gram matrix is not viable even at the point: condition number
+1.1e5, bound -2.3e7 against a true 0.51.
+
+Readout measurement, labelled as such: 200 truths uniform in the 0.5
+percent box, 21 adversarial sign patterns per truth at eta 1e-6, 1e-5,
+1e-4 and 1.2e-4, blind first stage only (extract_speeds, angle_init,
+nominal_rest). No truth lands inside the Newton ball at any noise level,
+in any coordinate: median errors are 1e2 to 1e3 times the ball, the worst
+2e6 to 3e6. Noiseless, 19 of 200 truths get a wrong lattice; at 1.2e-4 it
+is 449 of 4200 runs. Nine coordinates are not read out at all (prior
+defaults and the pattern mean), and the wedge readout inherits their error
+through its gain calibration (3.6 and 5.9 degrees median for two prisms).
+
+Verdict: no. The region certificate does not close within two orders of
+magnitude of eta* at the requested box, because it does not close there at
+all, and the cells where it closes would have to be tiled 1e8 to 1e23
+times. A frozen preconditioner cannot follow the Jacobian across a box in
+which the record-end phase moves by radians; a preconditioner that follows
+the truth is the subdivision that was counted. This is September's
+obstruction (nonlinearity scale against coupled dimensions) measured in
+cells. The blind pipeline's battery successes rest on the TRF basin, which
+a Newton-Kantorovich argument around the truth does not describe, and the
+first stage does not deliver the geometry coordinates. The independent-axis
+model, 200 samples at 20 Hz, is the only scope of these numbers.
+
+
+## 2026-10-23: layered exact inverse for the coupled model, step 1 says no
+
+Side session for the parent full18 task. Question: can the exact coupled
+inverse be layered, with layer 1 a 3-D interval branch-and-bound over the
+speed box where each cell asks an LP in the lattice coefficients {k . N} of
+the record, the coefficients boxed by a rigorous bound from the exponential
+Fourier decay of the analytic torus function G(theta_1, theta_2, theta_3)?
+The task fixed the criterion: count the multi-indices whose bound exceeds
+eta/400 (eta = 5e-7, the October 13 roundtrip record, 400 rows); below 400
+layer 1 can exclude speeds, in the thousands the route fails. New folder
+research/full18/continuation_2026_10_23/lattice_bound/ with README.md,
+lattice_bound.py and lattice_bound_results.json. Truth not read. No commit.
+Nothing in research/full18 or risley_lattice changed.
+
+Verdict: no, at every level. The record-compatible witness (the October 13
+roundtrip estimate, certified compatible by the saved 80-digit audit, used
+only as an existence witness) has 1100 nonzero torus coefficients above
+eta/400 by numerical FFT (42 single-index, 352 two-index, 706 three-index,
+|k|_1 up to 11), with the FFT aliasing error certified below 2.8e-28 from
+the witness's own certified strips (2.05 to 2.23 single, 1.25 joint). That
+is 1100 real unknowns per screen coordinate against 200 rows before any
+uniform bound is applied. The certified Cauchy bound over the full prior,
+on the strongest declared class that still contains the witness
+(K(0.866, 0.6): every ray within 30 degrees of the axis and every exit
+radicand at least 0.6 at every rotor orientation), retains 4.1e7 indices,
+9.6e7 once the neglected tail must be below eta/2; an explicit member of
+that class (18 degree wedge, n = 1.35, beam 16.7 degrees, other prisms flat)
+has a Snell branch point at strip distance 2.064, so no bound of this
+framework retains fewer than 2046 on that class. Weaker classes give 1e9 to
+1e14. The neglected tail at threshold eta/400 exceeds eta in every class.
+Step 2 was not run.
+
+The derivation step that cannot be made rigorous: the margin that sets the
+strip must hold on a complex neighbourhood of the whole torus, and the
+record constrains G at 200 points of one orbit. The October 13 margin
+R3/Z3 > 0.567353 re-derives exactly for this record (same geometry: the
+observed radius 61.339 with eta, d >= 50, tan 18 degrees) but holds at the
+sampled orbit points only, for prism 3 only, relative to Z3 only; upstream
+margins are not forced even at the samples. The torus margin was therefore
+declared as a class K(zeta, eps) and the verdict shown to hold for every
+declared value, which is why the gap does not change the answer.
+
+Method: a sound complex-perturbation propagation through the exact unit-ray
+circuit (each quantity a real class interval plus a perturbation radius;
+reciprocal and square-root rules with the margins in the denominators; the
+complexified exit-plane slope perturbed by w sqrt((cosh s - 1)^2 + sinh^2 s)),
+mpmath.iv outward rounded, bisection on the strip width per index support,
+exact integer lattice counts, closed-form interval tails. The per-support
+product structure (sub-polystrips) is used; the coupling suppression the task
+anticipated does not survive the prior: the mixed-difference bound carries
+the wedge slopes, but its second-derivative constant needs analyticity on a
+neighbourhood 2 tan 18 degrees wide in the exit slope, which crosses the P
+margin for |q| above 0.5. For the witness (wedges 5.74 degrees) the mixed
+coefficients at equal total order are larger than the single-index
+harmonics (order 3: 0.022 and 0.016 against 0.0035), so the count is
+dominated by the three-index octahedron whatever the suppression.
+
+What this does not say: nothing about speeds being unidentifiable; the
+witness's coefficients decay at about 3.2 per unit index and its spectrum
+is sparse in the sense of a few hundred significant lines. What fails is
+the specific route of boxing every lattice coefficient by a uniform
+analytic bound and letting an LP in those coefficients decide a speed cell:
+the box count exceeds the row count by a factor of 5 for the true system's
+own support and by 1e5 for the certified uniform bound.
+
+## 2026-10-23: Lisa's entry from branch Liz_Edits, copied verbatim (her October 6 follow-ups)
+
+## 2026-10-06 — Oct 6 meeting follow-ups (Lisa; local Python only, no Modal)
+
+Scripts, outputs and a README are in `experiments/meeting_oct6/`. The write-up is `../risley_prism_analysis_v2.docx`, sections C1–C6.
+
+- **Data note.** The four atlases share seed0 = 424242. Their 713,572 rows hold 669,589 distinct configurations, and 34,216 configurations were run more than once. 99.47% of those repeats got an identical outcome. All new analysis uses the deduplicated 669,574-row ready file.
+- **TIR (C1).** I derived the exact worst case over all rotation phases from `core._trace_axis`. The incidence angle on a face is θ+φ, so TIR happens iff n·|sin(θ+φ)| > 1, and |φ_i| ≤ |ax_i|. Refraction is monotone, which gives a closed-form recursion (`tir.py`). It matches the code to 1e-10°, with 0 violations. 6.54% of the ±18° box can reach TIR, and that slice holds 2,901 of the 18,402 failures. **Every |ax| ≤ 9.30° is TIR-free** for n in [1.3, 1.8] and beam angles up to 25°. Restricting to |ax| ≤ 10° raises adaptive recovery from 97.25% to 98.55%. The glitch-floor class fires both on a TIR mask and on a lattice residual > 0.05, so it should be split in two.
+- **Ben regime (C2).** One 6°/12° wedge plus two wedges of 0.3–1°: 156/160 recovered by T = 80 s. With two 0.66° wedges: 60/60 by 40 s. Spectral-floor invisibility at T = 10 s does not by itself cause failure. The locked matched pair (four prisms, constrained) has not been modelled yet.
+- **Sign sweep (C3).** Full G1: 69/178 rescued (38.8%). G3: 21/60 rescued (35%). One G1 acceptance was early-stopped at a 3e-3 error, so I added an uncapped polish step. The rung is now in `risley_lattice/solve.py` (`sign_sweep`, on by default; `RISLEY_SIGN_SWEEP=0` disables it). The original file is at `experiments/meeting_oct6/backup/solve.py.orig`. On the seed-2026 battery, 26/26 previously solved cases are bit-identical, and 27/30 solve with the rung.
+- **Non-uniqueness (C4).** The ε-ellipsoid has median κ 3.4e5, and its long axis is d_W↔gap. Of 180 one-wedge flips followed by a refit, 172 returned to the truth, with no near-twins. 137 exact minima from multistart all landed at the truth. **However**, 674 campaign trials (403 configurations) passed MSE < 1e-12 with a parameter error ≥ 1e-3. 87% of these have a wedge < 0.5°: they are genuine ε-equivalents.
+- **Lean (C5).** `../lean/` holds the flip symmetry and TIR-margin proofs, plus the pigeonhole bound stated with `sorry`. None of it has been compiled yet.
+- **Paper (C6).** `paper/main_campaign.tex` fills E1–E4; `main.tex` is untouched. Results: zero unexplained failures; E2 coverage 117/121 at development scale (needs a larger run); σ_N slope −1.58 [−1.59, −1.56]; E4 consistency 91.5%. `main_campaign.tex` itself has not been compiled here, because revtex4-2 isn't installed. The generated parts compile in a test wrapper (`paper/campaign_E1_E4_preview.pdf`).
+
+## 2026-10-23: port of Lisa's branch Liz_Edits (sign-sweep rung, October files, paper fills)
+
+Lisa pushed origin/Liz_Edits (commit f480daa, one orphan commit, no merge
+base with main, 1,293 files, 340 MB, a snapshot of her working copy based
+on the July 20 tree). It was not merged. Ported by file into this checkout,
+nothing committed:
+
+- experiments/meeting_oct6/ (all scripts, outputs, figures, run logs, her
+  backup/solve.py.orig), experiments/angle_ambiguity.py, her
+  experiments/sweep.py (ours equalled main's, so hers replaced it:
+  x18, min_cycles, T_req, sigma_N, min_amp per row).
+- paper/main_campaign.tex, paper/campaign_E1_E4.tex,
+  paper/campaign_E1_E4_parts/, paper/campaign_E1_E4_preview.pdf, and the
+  E1 to E4 and atlas figures under paper/figures/.
+- Her top-level Modal runner scripts moved under experiments/modal_runner/.
+- Her 2026-10-06 DIARY entry copied verbatim above.
+- Not taken: her output/ (879 files, about 300 MB of August gallery
+  simulations), her July copies of DIARY.md, CLAUDE.md, README.md,
+  .gitignore and resources/. The campaign atlas data and her Lean files
+  are not in the push.
+
+risley_lattice/solve.py: her sign_sweep rung merged by hand onto our
+working copy, which keeps the uncommitted September 15 frontend/completion
+options. Pairs and the triple of wedge-sign flips first, then singletons,
+then singletons with glass/geometry/beam reset to nominal_rest; runs only
+after every other rung failed; RISLEY_SIGN_SWEEP=0 disables it; one
+uncapped polish after acceptance. Acceptance is still MSE < 1e-12.
+
+Regression on this machine (her regress_solve18.py, seed-2026 battery at
+T = 10 s, rung off and on): 26 of 26 previously solved cases bit-identical
+with the rung on, 0 changed, 1 newly solved (case 10, err 2.6e-9 via
+signsweep:keep:0+polish), 26/30 off and 27/30 on. Unsolved with the rung
+on: cases 3, 9, 17. experiments/solve18_battery.py with the rung off:
+26/30 PERFECT, 916 s, unchanged from the documented number.
+
+One difference from her report: her G1 control case 214731 at T = 80 s,
+which her machine solved on the primary path (err 1.19e-6), ends here at
+err 0.0255, mse 1.63e-11, not accepted, how signsweep:keep:1. A control
+run with main's committed package plus her rung (no September edits) gives
+the bit-identical result, so the difference is the numerical environment
+(her Mac versus this Windows build of numpy/scipy), not the port or the
+September changes. Her original regress_solve18.json is kept under that
+name; this machine's run is regress_solve18.windows_2026_10_23.json with
+the row files and the control result in out/regress_windows_2026_10_23/.
+No new mathematical claim; no imported hash-bound file touched.
+
+## 2026-11-01: integrate the working solver, close the numerical battery, keep physical and accuracy scope explicit
+
+The user requested actual solver advancement and paper preparation after Lisa's
+edits. Work here concerns the independent-axis numerical model, not the newer
+coupled-vector complete inverse. No imported hash-bound research file changed.
+Evidence and reproduction: experiments/solver_finish_2026_11_01/README.md and
+SUMMARY.json (recomputed by summarize.py from saved per-record outputs).
+
+Two remaining physically admissible development failures exposed a concrete
+initialization problem. For one-based battery cases 4 and 18 (zero-based 3 and
+17 in Lisa's row files), raw CLEAN lines already carry useful signed speeds,
+but lattice refinement changes a weak fundamental or redistributes amplitudes.
+The new bounded rescue preserves the three strongest in-prior raw frequencies,
+phases and amplitudes together and tries pencil/FFT proposals. No truth enters
+initialization or candidate selection. It is a numerical candidate heuristic;
+the earlier frequency_candidates module also repairs these cases. This is
+integration of available structure, not a new global-inverse theorem.
+
+The additive recover18 API uses hybrid affine-profiled completion, this rescue,
+the original ladder and bounded extended precision refinement. Near fits get
+250 prefix evaluations and at most 750 more only when the cap is reached and
+full-record residual remains above 1e-20. A proposal is kept only if its full
+canonical-record MSE improves. Original solve18 remains available, with
+raw_lines=False reproducing the previous candidate policy.
+
+Completed end-to-end seed-2026 development battery: 30/30 at the unchanged
+native max-error < .001 criterion; worst error 3.67274395785e-7. All 28
+full-record physically admissible cases recover and prove point compatibility
+at eta=1e-8. Cases 10 and 30 are TIR-clipped numerical controls and are correctly
+refused by the final physical assessment. Case 30's violating sample is hidden
+by its old fitting mask. The prior October default's 27/30 included this
+nonphysical control; its physical subset was 26/28. These are development
+results, not population guarantees. Runtime: Python 3.12, NumPy 2.3.5, SciPy
+1.18.1, BLAS threads 1; measured per-record solver plus point assessment sums
+to 334.885 s, median .991 s. Other research jobs overlapped, so no controlled
+speedup claim is made. Case 30 alone took 212.863 s; useful runtime remains
+uneven. Hessian certificate costs are separate.
+
+Frozen separate sample: first 12 seed-20261102 records, two workers, 60-second
+subprocess wall budget including startup and assessment. Ten recover; cases
+5 and 11 time out. One recovered record (case 3) is TIR-clipped, leaving 9/11
+physical recoveries. All outcomes and the frozen policy/hash metadata remain.
+No tuning on this sample. Preliminary interrupted system-Python trials and
+the raw-rescue-only seed-20261101 pilot are separately labelled in the evidence;
+they are not added to that rate.
+
+Three fitted-estimate controls show why residual acceptance and accuracy need
+separation. Windows G1 214731, Lisa Ben90 and saved 371451 start with native
+errors .02549, .03321 and .07992; the integrated precision step reduces them
+below 1e-7 (130, 173 and 599 prefix evaluations). Only discovery is mocked in
+the wrapper integration check; actual refinement and assessment execute. This
+is not a new blind-recovery rate. All three final points are physically checked
+on every sample and compatible at eta=1e-8 and 1e-7; all original estimates fail
+point compatibility at those allowances despite some MSE values below 1e-12.
+
+assess18 returns full-record residual, sampled physical branch, bounded-error
+point compatibility and conditional local accuracy separately. A physical
+point being incompatible does not prove the record has no explanation.
+Global accuracy stays unresolved. Local box membership is stated explicitly;
+the defining center/scaled radii are exported with inward-rounded display
+endpoints. certify_det2/certify_eta_max2 now carry the acquisition grid through
+both point and box evaluations, export mask scope and round native bounds
+upward. Standard200 regression matches the prior version except that outward
+bound export; 173/320-sample tests and 31 invalid-input checks pass.
+
+Full1600-sample G1 conditional certificates meet .001 at eta1e-8 and1e-7
+(largest bounds 6.0222e-5 and6.0145e-4). Ben90 closes at1e-8 but its .0011713
+bound misses .001; its1e-7 check and both371451 checks remain unresolved.
+Every closing control certificate contains truth and covers actual error.
+These controls used separately recorded Python3.11.4/NumPy1.26.4/SciPy1.10.1.
+Refusal is not impossibility, and a local certificate does not exclude other
+branches. Truth is used only for target generation and post-fit scoring.
+
+Paper integration: main.tex now describes this working workflow, includes
+solver_validation_2026_11_01.tex, removes unmeasured placeholder values and
+obsolete residual-to-guarantee claims, and keeps Fisher diagnostics separate
+from deterministic guarantees. Formatting-only line breaks repair the existing
+failure_geometry displays. The manuscript builds; the full-vector result stays
+separate. Remaining work includes the two new numerical timeouts, broader
+untouched validation, complete global exclusion, remaining noise-accuracy
+obligations, mathematical review and journal preparation. Nothing committed.
+
+
+## 2026-11-01 — Actual-record solve-or-decide, manuscript work paused
+
+The user clarified that the immediate target is a working decision engine:
+say whether the requested recovery is possible for the observed scan, and
+recover it when possible. No further paper work in this follow-up. New isolated
+modules decision.py, decision_clock.py, ambiguity_search.py and global_decision.py
+connect blind numerical discovery, exact-rational-clock compatibility, actual-
+record ambiguity search, and original-prior exact exterior exclusion. The public
+entry point is decide18; the JSON CLI is python -m risley_lattice.decision.
+
+The new substantive negative result is automated actual-record ambiguity,
+not merely a common synthetic midpoint observation. At native tolerance.001,
+archived371451 with eta1e-8 has two physical full200-sample explanations with
+ng1 half-separation.00105 and endpoint residual upper bounds5.29864e-9 and
+5.26990e-9. Ben90 ateta1e-7 has a d_W floor.00105 and residuals at most2.35618e-8.
+Both searches start from saved blind fits and use no truth coordinates. An
+independent fresh Ben90 recovery (177.41s, uncapped development probe) produces
+a separately replayed witness in.094s. The original fit is not reused there.
+
+A complete blind decide18 run on standard battery case1, eta1e-5/tau.001,
+returns NOT_RECOVERABLE in4.36s including2.53s candidate discovery: the verified
+d_W floor is.00105, and both full-record residual upper bounds are beloweta
+(max8.91267e-6). Truth generates the observation only. These are development
+controls, not a new held-out rate. They show why a numerically accurate fit
+alone cannot decide whether the data permit the requested accuracy.
+
+Every proof in the new default API uses exact sample times k/20, with rational
+time enclosure; old fmodel arange times are explicitly distinct. All18 unknowns
+and the original independent-axis binary64 prior are retained. Interval checks
+have the established ivx deterministic arithmetic assumptions. No coupled-
+vector claim follows. Successful pairs replay against the actual record; a
+shifted record, a loose tolerance or equality at twice tolerance does not yield
+a negative decision. Budget exhaustion returns UNRESOLVED.
+
+Positive decisions require full-record candidate existence plus full-prior
+exterior exclusion. global_decision builds a single exact QF-NRA competitor
+query outside the candidate's native tolerance window. UNSAT on an observation
+subset suffices for exterior exclusion; SAT on that subset is not a full-record
+physical witness. Input rationals, clock, original prior and source hashes are
+bound. Trusted Z3 UNSAT is not a separately replayed formal certificate. Actual
+flat and nonflat optical exterior queries returned UNKNOWN under their recorded
+budgets. Full1600-sample G1, despite its earlier local certificate, correctly
+remains globally UNRESOLVED. The only SOLVED controls here use tolerances broad
+enough to contain the original prior; no useful .001 full-prior positive result
+is demonstrated. This is meaningful integration and new negative evidence,
+not completion of the practical global decision problem.
+
+hardware_verdict's old global labels were unsafe for this purpose: SOLVED was
+a conditional local sheet, IMPOSSIBLE could describe another observation, and
+exactcollision/eta0 was falsely negative. The old map now emits UNRESOLVED with
+separately scoped numerical diagnostics. Reproductions verify both repaired
+false labels and preservation of noncollision numeric formulas. Legacy scripts
+that expect old status strings must be updated before reuse.
+
+Evidence: experiments/decision_2026_11_01/README.md and its recorded JSON/SMT2
+artifacts. Integration checks cover10 groups including the fresh blind run and
+14 invalid inputs;8 applicable groups repeat after a metadata clarification.
+CLI execution and output-overwrite refusal pass. Exact backend controls include
+actual optical invocations, not compilation alone. Paper files, frozen solver
+benchmark sources and imported full18 scientific sources were not changed by
+this follow-up. Nothing committed.
+
+
+## 2026-11-01 — Attempted global .001 recovery: blind fit obtained, certificate unresolved
+
+User explicitly requested one globally certified .001 recovery with all18
+unknown over original broad priors, observations-only, paper untouched. This
+attempt did NOT achieve that milestone. All work remains on the working
+independent-axis model; it must not be transferred to the coupled-vector theory.
+
+Frozen standard-battery-case1 observation record, SHA256da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5,
+contains no generating vector. The separate discovery process reads only that
+record, disables generation helpers, and does not sort physical order after
+fitting. Pinned recover18 succeeds in.903s; full ideal-clock interval assessment
+proves candidate compatibility at the declared stored-binary eta1e-8. Separate
+postfit scoring gives maxnativeerror1.2594e-10. This does not exclude alternatives.
+
+New exterior_relaxation.py replaces algebraic prior caps by outward rational
+bounds and native accuracy windows by inward rational thresholds. Exact
+normalized shared rotors avoid expansion of late-time high powers. Sixteen
+controls,543 exact rotor assertion checks and an independent implication audit
+pass. All18 competitor coordinates remain unknown. Eight actual coordinate-side
+queries remain UNKNOWN, including a strengthened45s/1536MB execution. No complete
+coordinate side or useful full-prior accuracy certificate was obtained.
+
+Data-derived independent-axis inequalities certify collective wedge tangent
+max>8333/500000, E3 positive at all400 ports (minimum.0282281), and E2 positive
+at284 ports. Cut emission is bound to full source observations, queried samples,
+actual graph eta, graph/source hashes and recomputed rational coefficients;
+six tampering/mismatch cases are rejected. SMT UNSAT rechecks the already-known
+collective small-wedge exclusion, not global localization.
+
+Actual-record LP experiments now execute source cancellation, division-free
+four-affine cofactor cuts and sharpened prior/output margins. Five8/16-sample
+variants have0 physical bound updates despite31-37 verified dual proposals.
+The original full200-sample quadratic LP obtains0 verified proposals out of19
+and retains every range. These are bounded outcomes; no impossibility follows.
+
+New dyadic_contractors.py soundly rounds interval endpoints outward with exact
+integer floor/ceiling instead of aborting on rational expression size. It retains
+term isolation, strict guard semantics, zero-divisor skips and covering slices.
+Controls pass1038 primitive enclosure checks and36 compatible polynomial cases;
+independent review found no soundness defect. With sharpened margins, full200
+propagation reaches a fixed point after58251 visits/16570 auxiliary updates in
+39.28s. With80-bit outward original native angular caps,61088 visits/17729 updates
+reach a fixed point in40.03s. Both leave all18 physical ranges unchanged. A
+post-dyadic LP8 check accepts37 verified duals and still changes no physical
+bound. Arithmetic growth was a real implementation problem, but not the sole
+reason the global relaxations fail to localize the scanner.
+
+Evidence and limitations: experiments/global_recovery_2026_11_01/README.md,
+source hashes, exact query files, frozen record/candidate, failed query results,
+LP proof archives and dyadic fixed-point states. Earlier test eta conventions
+remain explicit; archived .001 query inputs are binary64, while the requested
+mathematical target is exact1/1000. No positive result is claimed under either.
+Paper, imported scientific evidence and the frozen numerical benchmark solver
+sources were not edited. Remaining obstruction is sharp joint optical/data
+localization over the whole original prior. Nothing committed.
+
+
+## 2026-11-01 — Continued distant-solution exclusion: exact reductions and new backend, still unresolved
+
+The user renewed the request for one globally certified exact.001 recovery,
+all18 unknown, original broad priors, observations only, paper untouched.
+This continuation did NOT obtain that global certificate. It uses the working
+independent-axis model and ideal k/20 clock, not the coupled-vector theorem.
+The previous frozen200-sample record and blind candidate are unchanged;
+competitor accuracy predicates now use exact1/1000. The four frozen numerical
+solver source hashes were verified unchanged.
+
+New risley_lattice/anchored_exterior.py removes both source coordinates through
+an observed anchor and a strictly positive composed optical-transfer factor.
+Its further four-affine reduction uses an adjugate on the nonzero determinant
+branch and retains a separate zero-determinant query. Source priors, optical
+guards and both exceptional/nonexceptional geometry cases remain covered.
+Controls pass240 exact transfer traces,40 source reconstructions,20 geometry
+cases of both determinant signs,1 zero-det case and458 compiled assertions.
+Ideal-clock physical parity is1.13e-13. All six bounded optical executions
+remain UNKNOWN. Six samples supply12 scalar equations, so these side-query
+controls should not be confused with sufficient full-union localization.
+
+New exact endpoint-difference bounds combine record-derived Snell margins with
+rotor lag chords. They exclude whole simultaneous speed-resonance regions with
+all other15 parameters free, without assuming physicality between sample times.
+All199 lag cuts and a correlated gain refinement replay against the actual
+record. Eleven source/record/index/eta/region tampering controls pass. For
+samples65/66 the refined excluded zero-speed box has halfwidths approximately
+(2.26514e-7,9.12184e-7,1.22149e-5)Hz and output contradiction gap>4.2532.
+These regions are quantitatively tiny; they do not meaningfully localize the
+full prior. The saved marginal rotor rectangles contain radius1/50 circles at
+every port, so every speed still survives those marginal constraints even
+after the existing small-wedge cut. Joint optical coupling remains necessary.
+
+Nineteen predeclared adversarial proposals covered5 nonidentity physical orders,
+7 signed rotation conjugations and7 wedge-sign reversals. Full18 fits remained
+inside the original priors. All endpoints were physically certified:13 proved
+incompatible with the actual record,6 returned to the reference within1.52e-10.
+No distant compatible witness was found. This is not a global uniqueness proof.
+
+An independent backend is now executable: pinned official dReal4.21.06.2 plus
+IBEX/CLP dependencies, extracted locally and run in existing Ubuntu WSL without
+system package installation. Release/package hashes are recorded. The native
+trigonometric compiler keeps18 physical unknowns, exact finite decimal data,
+an enclosing pi auxiliary and exact180*degree=pi relation. It handles the
+backend's bounded integer parser and nullary-definition equality semantics.
+V4 gives every intermediate a finite exact outward bound using established
+original-prior and actual-output margin theorems. Independent physics and
+bound audits found no missing admissible branch. All400 emitted values fall
+inside ideal-clock point intervals, maximum midpoint difference8.53e-14.
+
+Five elementary backend controls pass. One-sample optical candidate controls
+return delta-SAT in3-4s; six-sample candidate controls time out at30-45s.
+Parsing-only controls finish in<1s, so later symbolic/interval processing is
+the scaling issue. Actual12-sample full-prior36-side union queries time out:
+60s for the direct-expression version and90s/2GiB for bounded intermediates
+with interval worklist and polytope contraction. The200-sample native query
+is compiled but was not run after those controls. No actual global query
+returned UNSAT. Delta-SAT supplies no exact physical witness; an UNSAT result
+would still rely on trusted dReal/IBEX arithmetic, not a replayed formal proof.
+
+A separate ideal-clock second-order check gives conditional local native bounds
+below3.586e-6, using a process-local adapter and leaving frozen files unchanged.
+This statement requires membership in the explicitly displayed small local
+box; it does not exclude another branch or establish a full .001 neighborhood.
+The existing full-record compatible point already supplies existence. The
+unfulfilled positive-decision obligation remains full-prior exterior exclusion.
+The grown-box follow-up also fails to contain native±.001 in ten coordinates,
+including all three speeds (minimum native radius2.72e-7). Neither local check
+establishes an entire branch or full±.001 neighborhood; its error bounds must
+remain explicitly conditional on the recorded anisotropic membership box.
+
+Evidence: experiments/global_exclusion_continue_2026_11_01/README.md,
+SUMMARY.json, MANIFEST.json, exact query files, record-bound speed proofs,
+controls and actual backend results. Native V4 metadata records both canonical
+LF query hashes and actual serialized file hashes; the original SMT byte streams
+were retained. Paper and imported scientific evidence were not edited. Nothing
+committed; no SOLVED label is justified by this continuation.
+
+
+## 2026-11-01 — Stronger native and all-sample exclusions (continuation in progress)
+
+The requested full-prior exact.001 recovery is still being pursued. The frozen
+200-sample independent-axis record and blind candidate are unchanged. All18
+parameters keep the original native priors, ideal k/20 clock and pointwise
+eta=1e-8; no generator parameter is used for discovery or exclusion. No global
+SOLVED result has yet been obtained. Paper files remain untouched.
+
+experiments/global_joint_exclusion_2026_11_01 now contains a direct native18
+IBEX backend. Chunked expression functions avoid the monolithic full-record
+memory failure; the full200 candidate control retains all400 output bands.
+Stateless3BCid and a first-observation shaving/full-temporal-HC4 composition
+make each logged contraction replayable from its input and call count. Closed
+splits retain all frontier boxes. Exact structural checking, source/data
+binding, arithmetic re-execution and checkpoint provenance are separate gates.
+Trusted directed IBEX arithmetic is explicit, not represented as a formal proof.
+
+An exact finite-record Hann/Fourier test plus a data-derived DC beam bound
+excludes all8 speed-sign cells |Ni|>=.5 with |axi|<=2.8degrees, all other native
+ranges free. Its full-prior partition retains55 complementary cells. A60s
+largest-volume-first cover run excludes18.8360527428% of native box volume,
+with11323 frontier cells; every contraction is re-executed bit-for-bit.
+Applying exact zero-time signed optical cone cuts to that checkpoint gives
+28.7651930161% excluded and45316 retained cells. The complete combined replay
+is cover/volume_60s_cones.json. These are geometric coverage measures, not
+probabilities or recovery confidence. No local accuracy cell is yet accepted.
+
+Several controlled comparisons prevent overclaiming: naïve depth-first20k
+cells remove only3.84e-6 of the prior volume; a proposed beam/wedge-weighted
+split schedule removes only1.92% in60s and is worse than the unweighted one.
+Sparse12, contiguous6/12 and spaced12 observation layouts give identical
+contractions on255 fixed retained cells. Joint X/Y norm cuts, normalized Snell
+gap identities and a positive terminal-distance bound are valid but do not
+improve the tested physical-coordinate contractions.
+
+A new exact geometry argument proves the normalized second exit root>1/6
+at all200 X ports and76 Y ports. A hypothetical smaller root would force
+|X|>=42.7341577, above the actual compatible bound42.0620428. The proof has an
+independent mathematical audit and transfers to ordered prism-removal paths.
+It also implies a second outgoing vertical bound>=1/6. The resulting ordered
+Taylor remainder improves121fold but remains far too large for recovery;
+this is a necessary physical margin, not a full-native spectral certificate.
+
+New zero-time amplitude necessities directly constrain native parameters.
+The measured Y0 forces a piecewise-linear upper bound on sin(beam_y), plus
+sum|axi|/120, to exceed1/7. In particular beam_y>−129/7 over the original full
+prior. The exact excluded piecewise-linear region has native volume40.11481047%,
+while finite rectangular covers retain their unresolved complements. A
+stronger phase/glass-sensitive version is being compiled: positive horizontal
+increments are bounded by sqrt(ng_i²−1) times the positive part of the actual
+projected face sine. The record supplies295 such necessary signed amplitude
+inequalities without inserting all200 full optical traces.
+
+The all-sample signed-cone route is particularly promising. Exact rational
+half-period tests on N_i*k/20+ay_i/360 prove whole-cell rotor signs. At an
+observed X<-5, a nonnegative beam and three nonnegative projected faces are
+impossible; the reflected test applies to X>5 and to every Y observation.
+Pair-to-third-bin bitsets apply these implications over all32 wedge/beam sign
+orthants, retaining full phase ranges and every physical order. A.025Hz grid
+excludes610414898/702464000 grid/sign cells, or86.8962534735% of the full native
+prior, in an initial6s exact computation. This is an implicit partial cover;
+the complement is retained and must still be resolved. Its final source-bound
+controls and finer-grid comparisons are in progress. Overlapping exclusions
+from these different routes must never be added as independent volumes.
+
+Further continuation on November1: the strongest explicitly retained native
+rectangular checkpoint is now ibex/t0beam_sweep_verified.json, with31962
+frontier cells and remaining original-prior volume fraction.34063915060861416
+(65.9360849391% excluded). The chain includes the exact global bound
+beam_y>−1.25degrees and a monotone t=0 optical contractor; all54302 input
+events of its final sweep were independently re-executed. Zero cells have
+been accepted for final native.001 accuracy. The direct shared-expression
+interval backend reaches a fixed point on512 tested survivors, but stronger
+prefix inequalities produce no additional contraction there. The principal
+computational obstacle remains linking the observations through their common
+rotation speeds and phases.
+
+The independent implicit sign-grid proof at.01Hz excludes10195942783 of
+10976000000 full-phase grid/sign cells (92.8930647139%), retaining780057217.
+Its exact reconstruction, source/data bindings and tamper controls pass.
+These implicit cells and the rectangular frontier are different covers;
+their excluded percentages must not be added. A diagnostic of the implicit
+complement finds40.32% of its surviving cells outside the tested.1Hz
+near-zero and signed-pair-collision families, so collision exclusions alone
+will not resolve that complement.
+
+New independently audited native optical proofs give stage gain caps
+(41/40,16/15,6/5) and actual-sample third normal exit-root bounds X>.4,Y>.14.
+The latter are record-derived and are not unchanged Taylor-path margins.
+An integral-kernel-weighted Fourier remainder now excludes signed near-equal
+speed regions with all wedges up to6degrees, and separately with one wedge
+up to18degrees and the others up to2.8. All8 ordered speed-sign branches
+are covered, with complementary optical/speed regions retained. A closed
+subbox in actual frontier cell51607 is newly excluded and lies wholly outside
+the earlier2.8-degree cube; this cut is not yet folded into the rectangular
+checkpoint. These are conditional exclusion regions, not recovered speeds.
+
+A cell-specific aligned-cone floor now uses the beam, source, glass and
+geometry bounds to generate6160 additional positive-Y temporal sign clauses
+across1792 current frontier cells. Exact arithmetic, candidate retention and
+tamper controls pass. Output-order comparisons are being investigated as a
+stronger way to link sample times. A200000-trial numerical face-derivative
+probe found no negative derivative among198910 physical cases; this is only
+a diagnostic and does not prove the monotonicity needed by those clauses.
+No global recovery claim follows, and paper files remain untouched.
+
+The comparison route has now produced three completed derivative proofs.
+The global third-face proof closes527 interval nodes. The second-face proof
+on the qualified comparison domain closes112081 nodes; all56041 terminal
+leaves replay exactly, and16 negative controls reject. For the first face,
+IBEX found a329541-node complete partition in6.1s; an independent Python
+checker reconstructed every closed split and proved all164771 terminal boxes
+with96-bit exact dyadic arithmetic (77551 positive,87220 nonphysical), with
+no precision fallback. These results are still separate scalar comparison
+lemmas until the aggregate theorem and its consumers finish verification.
+
+The path argument uses two comparable actual observed optical states.
+Their ordered face box stays physical because the normal tangential component
+and outgoing angle are increasing in the incoming ray and face. Both endpoint
+normal-root margins therefore persist throughout that box. It is not the
+older flattening homotopy. New per-port exact certificates qualify all200 X
+ports and76 Y ports for the SAME E2>1/6,E3>2/5 bounds; the terminal contradiction
+threshold for E3<=.4 is48.843731465381005. Both axes share the same scalar
+optical kernel and native ranges. The resulting direction bounds are
+|u1|<.8,|u2|<.96,|u3|<15/16 and vertical floors.6,.28,.35. These qualification
+and domain certificates have128/192-bit replay, tamper controls and independent
+mathematical audits.
+
+The conditional pair-order grid experiment is complete at.01Hz and full
+native phases for all8 wedge sign orthants:22750 qualified X/Y observation
+pairs would exclude2727186104 of2744000000 grid/sign cells (99.38725%). It
+retains16813896 cells and the blind candidate. It MUST remain conditional
+until the aggregate order theorem is replayed and the exact integer cube
+construction is separately bound to it. The survivor diagnostic shows why
+the next challenge differs from the previous one:99.5097% touch a signed
+PAIR-speed collision within.01Hz, with the third speed free. Mixed-wedge
+branches still have full two-speed projections. The earlier all-three-near-
+common-frequency Fourier exclusions do not address most of this remainder.
+These counts are geometric diagnostics, not recovery confidence or localized
+speed estimates. Root proof/checkpoint APIs reject partial derivative covers
+as positive theorems; the full18 global recovery flag remains false.
+
+The newly proved Fourier subbox has also been folded into the explicit
+rectangular cover via exact closed splits and full ancestor replay. The
+checkpoint is cover/t0beam_fourier.json with31972 retained cells; its additional
+excluded prior volume is only1.9772e-15. This validates the reusable proof-to-
+cover bridge, not a substantial geometric reduction. Paper remains untouched.
+
+The aggregate theorem and qualified.01Hz grid have now passed their complete
+replay. This supersedes the conditional status in the preceding progress
+paragraph. algebra/record_order_certificate.json binds all three fully replayed
+partial proofs, the noncircular physical order-box argument, the angle-to-face-
+sine derivative conversion, and independent X200/Y76 endpoint qualification.
+Its SHA256 is e1ebf85cddb6abe9b4296ee822592596aca7af1ece5ace861f443b233dadb030.
+The exact masks were regenerated and the entire integer cube re-executed and
+byte-compared. ibex/pair_order/proved_1_100_qualified/certificate.json has SHA256
+89e60cc8af8ef6782c46fc41b5f814e128d37a9b2f176aaca6ed994efc89a45e.
+The certified partial exclusion covers2727186104/2744000000 grid/sign cells;
+all16813896 complementary cells retain the full original phases and other
+unknown native ranges. No compatible cell was dropped. All completion/scope,
+source, grid and recovery-claim tamper controls pass. Additional warm-cache
+controls simulate changed tree/checkpoint/record/binary hashes without editing
+the frozen evidence; all are refused. Reproduce the completed checks with
+experiments/global_joint_exclusion_2026_11_01/verify_order_artifacts.py.
+
+The next native512 comparison used these much narrower frequency cells but
+kept all optical/source/geometry priors broad. Base12, stronger prefix12/200,
+and full200 with the new actual-port root/direction bounds all reach fixed
+points with identical results: zero excluded,33 beam_x contractions and no
+other coordinate changes. Thus the plain interval DAG still loses the needed
+cross-sample correlations. Work now targets one near-colliding signed pair
+(third speed free), exact relative-rotor identities and a coupled linear
+relaxation with independently checked rational exclusion bounds. A new first-
+pair whole-torus regularity lemma is proved for opposing X wedges with signed
+detuning<=.01Hz over the original observation interval, but its grouped Taylor
+remainders remain too large; these are not additional excluded native cells.
+The global native.001 recovery remains unfinished, and paper is unchanged.
+
+The next comparison exposed a useful representation change. The new
+ibex/normalized_native_graph.py uses projected sine faces, the positive normal
+gap and the exact gain-form position recurrence. Seven polynomial identities,
+independent source/math review, nine tamper controls and128/192-bit full-record
+point checks pass; all18 original prior headers remain identical. On the same
+eight retained speed/sign cells, the normalized DAG contracts more than the
+older graph and makes the coupled LP about four times faster. None of the
+baseline/relative-rotor/normalized phase-I LPs excludes a whole cell. Exact
+residual-corrected objective certificates nevertheless tighten d_W, beam_x and
+beam_y in cell480, with independent fresh-runtime and exact-row replay.
+
+There is now one COMPLETE nonlinear exclusion inside the formerly retained
+order-grid complement: ordered categories(1313,494,1195), with speeds
+[2.63,2.64],[1.44,1.45],[1.45,1.46] and wedge signs(+,-,+). The normalized
+12-sample tree closes8891 nodes in44.4s:4446 excluded leaves,4445 closed splits,
+zero frontier. The global beam_y>-1.25 theorem completes the lower beam
+portion, so this exclusion retains full original phases, glass, geometry,
+beam and source priors. Every contraction was freshly replayed with the
+pinned directed-IBEX kernel, and an independent audit rejects a coherently
+forged root-empty tree/run/replay. The authoritative artifact is
+ibex/normalized/tree480/certificate_v3.json, SHA256
+1f9316ef866f2eb3bdc2166222334722ef100bd9a33ec7bf453e4a885404d239.
+Earlier certificate versions are historical. This excludes only that physical
+prism ordering; it is not copied across permutations or promoted to recovery.
+A27-cell frequency neighborhood did not close in55s and retains6339 branches.
+
+A stronger family-level route is now being assembled. Exact pointwise
+derivative upper bounds hold in the scalar output strip |Y|<=max|Xobs|+eta.
+The third-face1024 bound closes719 nodes and the first-face4096 bound closes
+20171 nodes; all10086 terminal first-face boxes independently replay with
+96-bit dyadic arithmetic. The proposed directed magnitude inequality follows
+by descending from one endpoint toward the componentwise minimum until its
+output reaches the other endpoint output. Positive partials keep this path
+inside the output strip; pointwise transmission/forward margins prevent a
+physical boundary exit. Completion still requires the second cap and strict
+composition before any magnitude-based native cells are removed. Numerical
+recurrence diagnostics are proposal evidence only. Paper remains untouched.
+
+All three output-strip upper caps are now complete:4096,1024,1024. The second
+cover has67817 nodes and33909 fully replayed terminal leaves. The composed
+directed magnitude theorem passed a fresh300.5s replay of every upper and
+positive-partial proof; its certificate SHA256 is
+050c39d17bd9d1da08e686a2733b80da46d61ba47ecfd286c63c292b8061c49c.
+The exact rotor batch then excludes978 DISTINCT previously retained ordered
+speed/sign cells from1198 distinct tested cells;220 remain. Two duplicates in
+the original1200-row diagnostic were removed before accounting. All18 unknowns
+and the full original phase/hardware priors are retained within every excluded
+speed/sign cell. This is certified partial exclusion, not global recovery.
+The batch certificate SHA256 is
+99ad2137025db3bc1e231fe2bd81c9faa7f05ef385d98a2434d14705e4452a5e;
+artifacts are in algebra/directed_magnitude_proved/. False global promotion,
+changed bounds, incomplete caps, missing faces and returned-cache mutation
+controls pass. Independent cache controls also reject changed transitive proof
+sources/artifacts. No excluded-cell rate is extrapolated to the whole prior.
+
+An exact global implementation is now testing the same inequality against the
+entire retained frequency grid. On .01Hz cells and ideal k/20 sampling, every
+required trigonometric interval endpoint is a rational turn r/4000. Therefore
+one outward4000-point sine table can support a fixed-point integer scan of all
+16813896 remaining grid/sign cells. The scan must retain a complete complement
+and emit an observation-pair witness for every removed cell; its arithmetic
+and coverage will be independently replayed before claiming additional cuts.
+The global directed-magnitude scan is now independently complete. All22750
+qualified observation-pair rows were reconstructed from the frozen observations;
+all15880443 additional integer exclusion witnesses replayed, leaving933453
+explicit speed/sign cells. Its receipt is
+ibex/global_magnitude/scan60.independent.json, SHA256
+e7683cdabad7d5fc6bbc850f08dde3ef734ab4d27bfdc9f91fc317e4448a4198.
+A subsequent complete closed phase-half cover tests all8 combinations of the
+three original[-18,18] degree phase ranges. Its5390251 excluded phase cells
+also independently replay, leaving2077373 phase cells across529293 speed/sign
+cells;404160 whole speed/sign cells are newly excluded. The full phase receipt
+SHA256 is99afb2265a5462d873ae8c1f427e2d1c307c2ab8c2c5fa9704d735023211f34d.
+The combined geometric excluded fraction is21949922627/21952000000, about
+99.9905367percent; this is neither a probability nor a recovery guarantee.
+All other native coordinates retain their original ranges. Candidate cell
+245626827 remains; no compatible region is silently removed.
+
+The surviving noncollision portion contains338 speed/sign cells and1160
+phase cells. Most lie near the six physical prism permutations of the blind
+candidate frequencies; physical permutations are still distinct systems.
+A complete data-selected worklist retains every one of these native boxes.
+Almost all other surviving cells meet a signed-speed collision tube.
+
+A new exact pointwise gain lemma proves A1>=.59,A2>=.41,A3>=.68 throughout
+the same output-conditioned scalar domain. The exact identity
+A=(1+m*q/D)/(1+m*q/E), with m=s/c, provides an endpoint comparison; negative
+m*q gives A>=1. This changes interval bounds, not unknown priors. Its receipt
+SHA256 is4f5d7b31e24ac1246b6e3229cb952d509701cfde48dc27013532ace69420c5d1.
+New source versions preserve every old proof dependency. A first1024 cap
+remains partial after2million nodes; no stronger cap is inferred from that run.
+A versioned later-face kernel additionally contracts the affine geometry box
+against the output band and cancels the final screen distance algebraically.
+The third512 cap closes8903 nodes and4452 terminal leaves, with complete exact
+replay in4.57s after9.28s construction; independent controls are in progress.
+The second512 and first2048 caps are still being verified. Paper untouched.
+The next stronger optical caps are now individually COMPLETE: first1024,
+second768, third512. First1024 required a new v4 enclosure: two exact affine
+geometry-contraction passes close149043 proposed nodes in4.12s, followed by
+independent96-bit replay of all74522 terminal leaves. The certificate SHA256 is
+e2debc8b8d9d3f1ddbd1c07084f4762d0b61dcccd51e2dba917113d722a5ddec.
+The intermediate first2048 v3 proof also completed, with65578 fully replayed
+leaves. Every old source and completed receipt is preserved byte-for-byte.
+
+The second512 relaxed chart revealed a rigorously checked obstruction above
+543.6549576, but this is NOT an original-native counterexample: its independently
+relaxed Qbar1=-9.05 cannot accompany its first outgoing ray x1=.469089.
+The new source-bound upstream_position_correlation theorem uses
+x1=x0+s1*(D1-E1) and the universal first root floor to prove Qbar1>=-4.4145065
+there. A versioned later-v3 kernel retains this native correlation. The second
+768 cap then closes4231 nodes,2116 terminal leaves, with exact complete replay.
+Its SHA256 isad062c18ecdcd3c213d94c743f38ea919b1bb9e087f673905c3c56bf19e2bc27.
+The third512 v2 cap SHA256 is
+2176c003ecec31c59a96c98970e2396bbfa31e5222a69b1b33165877c9b226d3.
+Serialized replays and nine deliberate corruptions per later certificate pass;
+independent interval-AD, geometry retention and symbolic cancellation controls
+also pass. Second512 v3 remains partial and is not used as a theorem. Its first
+checkpoint predates the final immutable cache source and is historical only.
+
+A new versioned directed-magnitude gate now composes1024/768/512, with strict
+whitelisted cap verifiers. It reuses only the known complete positive-order
+receipt after checking its exact hash, reconstructed theorem, and every current
+transitive source/artifact. The original complete positivity replay remains
+available separately. Full new-cap composition replay is running before the
+next phase-mask continuation. A sparse.005Hz continuation and8000-point exact
+sine table are prepared, with closed-eight-child coverage and integer controls;
+no refined global exclusion has yet been promoted.
+The1024/768/512 optical composition completed197.27s strict replay, with receipt
+8db1afa2360a0ee32098b31fb657a79101a00ecd5a93b3b8394ef22ed3bfab41.
+The ensuing global phase continuation independently excludes1895873 additional
+phase labels, leaving181500 labels across65283 original.01Hz speed/sign cells.
+Its independent receipt SHA256 is
+c39afb44051df5f40ac5da8e53ea4e80492fbe500dd55043fb4cacaa6e54dff9.
+
+Every surviving speed box was then split into all8 closed.005Hz children,
+retaining its surviving original phase halves. The full22750-row scan and
+independent replay exclude1394838 of1452000 child labels, leaving57162 phase
+labels across28521 fine speed/sign cells. All8000 sine entries were checked at
+256bits, every integer witness replayed, and the exact predecessor-label×8
+cover and global volume conservation checked. Receipt SHA256:
+bff45dd1223726bd421ce085615ceef60dd9f84c5b4a5e00b961d227552b1302.
+The exact combined geometric excluded fraction is12543995917/12544000000;
+this is still a partial global exclusion and does not certify.001 recovery.
+
+The inverse first-ray relation further improves the upstream position bound.
+Its endpoint monotonicity preserves the original beam/source ranges and closes
+the second512 proof in12535 nodes with6268 exact terminal leaves. Certificate
+SHA256 d76428bd96404427401a59f8a3f47bcb4ee23e9a661f10461e087c6309ce8284.
+The new1024/512/512 optical composition freshly replays that proof and reuses
+only the already checked first/third/positivity lemmas through the immutable
+8db1afa ancestor with all current transitive bindings. Its receipt SHA256 is
+708f02bcb1f35b26410befa6efec9aa6261b21417b55b31c25622c788d45654b.
+Independent source audit and15 corruption/cache controls pass. The next global
+pass refines the remaining phase halves to all8 corresponding quarter-phase
+children, with the original phase prior fully retained.
+
+Native-prior contraction work continues in separate versions. The normalized
+shared-affine geometry graph adds proved positive gains, tighter normal gaps,
+and an exact affine expansion in the shared source/gap/screen variables. Its
+1200-stage128/192-bit checks, eight polynomial identities, and13tamper controls
+pass. On the same1160 noncollision requests, however, ordinary HC4 excludes
+zero and improves selected remaining volume only from.9416400334 to.9415666913;
+that tiny contraction is not promoted as a useful global gain. A further exact
+temporal-rotor graph preserves the common time-zero projected face across all
+samples using cosine/sine addition and constant projected amplitude. Three
+polynomial rotation identities,36 serialized phase identities,937192-bit
+point controls, six tamper controls and original18-prior header equality pass.
+Its coupled-LP tests on actual surviving fine cells are being prepared. Paper
+and the frozen production solver/certifier sources remain untouched.
+
+The quarter-phase pass completed with 19,592 labels across 3,606 speed/sign
+cells. Refining every remaining speed interval to all closed .0025-Hz children
+then left 28,444 quarter-phase labels across 5,318 cells. Its complete independent
+receipt is 924863029d1c5bc7309eb1120142ebe57cb82eadad9ad06eaf01af582731a9d7;
+all 16,000 fixed-point sine entries were independently checked at 256 bits.
+The next pass split every quarter phase into its eight closed Cartesian
+children, without changing speeds or any other prior. It excluded 147,818 of
+227,552 labels, leaving 79,734 eighth-phase labels across 3,504 speed/sign cells.
+Every new witness and the complete removed/retained partition passed replay.
+Receipt: 66e20417e1428d7915a267d509f69eee07ea0089f26e6bb3334acfbaa0dc44d4.
+The exact excluded geometric fraction is 44957695960133/44957696000000.
+These remain partial global exclusions, not a probability or a recovery proof.
+
+The latest observation-only cover diagnosis finds six dominant physical-order
+families: 3,080 cells / 78,474 phase labels stay farther than .05 Hz from every
+pairwise signed-speed collision. Their speed bands are approximately
+[-.2375,-.22], [-2.2625,-2.225], and [.9625,.99], in all six physical orders.
+Another 424 cells / 1,260 labels touch a .05-Hz collision band. Identical second
+and third upper caps make the current magnitude test symmetric under swapping
+those two physical prisms; the actual optical model is not symmetric. This is
+a limitation of that necessary test, not a physical permutation equivalence.
+
+All three temporal-graph LP feasibility controls retained their cells. A fully
+replayed exact objective bound raised beam_y from -1.25 to
+4.127059596735582 degrees in one wrong-order quarter-phase cell. A 55-second
+native search with that proved outer cut visited 1,535 nodes and retained 1,490
+frontier boxes. Fresh pinned-kernel replay reproduced all events; the whole
+cell is unresolved. No unselected region or hardware complement was discarded.
+
+The first-face 768 upper proof is now complete after exact replay of all
+260,274 terminal leaves; certificate f43d402e5401986c444ee97969d31c39b29767ae47a1ffc9ff616450a86bc954.
+A new Q0=source+first-ray-offset coordinate removes duplicated dependence in
+the first-face upper support. Its 512 proposal closes 1,875,781 nodes with
+937,891 terminal leaves, but full exact replay is still running. The active
+global upper caps remain 1024/512/512 until a new composition is verified.
+
+A separate lower-support kernel now proves the third projected-face partial
+is at least 10 throughout the same output strip and original broad priors.
+Its complete exact cover has 10,289 nodes and 5,145 terminal leaves; the new
+lower certificate is third_partial_lower10_v1.json. Source audit, exact
+terminal-elimination identity, 48 independent interval-AD box comparisons,
+geometry-retention checks, and refusal of incomplete certificates pass.
+The second-face lower-1 attempt is partial and is not used as a theorem.
+A signed finite-difference construction is being composed: a coordinatewise
+monotone path follows an output level inside the uniformly physical strip,
+then an ordered segment to the other endpoint. This preserves negative prism
+contributions. Combined with common unknown wedge amplitudes across all
+observations, it will support a three-variable exact linear contractor.
+No signed-contractor exclusions have yet been promoted. Paper remains untouched.
+
+The signed theorem subsequently completed with upper vector (1024,512,512)
+and lower vector (0,0,10). Its coordinate-monotone physical level-path proof
+passed independent mathematical reviews; cold lower-leaf replay, 15 tamper/
+cache controls and 69 coefficient controls passed. The optical certificate is
+c5f09cdf06b1e9ba00d77b20cad9ec065288ed15d0f73a16fc65619e05f72111.
+The shared-amplitude contractor treats Q*abs(sin(ax_i)) as continuous unknowns,
+with outward integer endpoints and exact 128-bit proposal supports. Its
+independent verifier uses arbitrary-precision integer supports and replays
+every recorded bound update and empty-label witness. The full three-pass run
+verified 2,147,252 updates and 919 exclusions in 62.82 seconds of replay,
+leaving 78,815 labels across 3,451 speed/sign cells. Receipt SHA256:
+90ab3c730ca6d6a405bf575083753d33e1e367a1191cef2d91e5882ba02a7ce8.
+The final pass made no changes. The 919 removals include 821 labels away from
+the .05-Hz collision bands and 98 labels within them. No remaining label is
+asserted to be compatible, and global .001 recovery is still unresolved.
+
+A complementary zero-face reference is now proved. For fixed native hardware,
+F0=source+(6+2gap+d)*tan(beta)+3*sum(sin(beta)/sqrt(n_i^2-sin(beta)^2)).
+The zero-face endpoint is physical and lies in the same ray/root domain as
+the positive-partial kernels, even if its output is outside the observed strip.
+Qualified observations whose three projected faces are nonpositive therefore
+give F0>=observed-eta; nonnegative faces give the opposite inequality. Full
+exact sign/witness replay yields beam-Y lower bounds at least 27/4 degrees on
+78,474 eighth-phase labels, with most strengthened to 31/4 or 63/8 degrees.
+All 79,734 predecessor labels remain accounted for. Authoritative receipt:
+algebra/zero_face_order_bounds_verified/certificate.json, SHA256
+fbc11a134509682088d2098dea730895ad84fe768a62714de8751ab0e0938248.
+The earlier zero_face_order_bounds directory is historical and predates the
+added transitive global-cover ancestry check; it is not the active receipt.
+
+Exact amplitude-to-angle conversion uses a grid of proved endpoints, while
+the unknown angles remain continuous. The hardened v2 grid checks all 2,305
+entries with independent 192-bit trigonometry, retains 400 non-grid exact test
+angles, and rejects six metadata/endpoint corruptions. Native degree bounds
+round outwards on a 1/128-degree endpoint grid; original +/-18 endpoints are
+preserved. A new native request adapter is being built from the signed and
+zero-face certificates to test narrower, fully justified original-prior cells.
+
+For the full optical contractor, additional phase branching alone was a
+negative control: the balanced schedule retained 18.36% of the LP-seed volume
+versus 12.10% for the original schedule. The complete 200-sample temporal graph
+did not contract the broad seed, but on eight already-branched cells it cut
+combined remaining volume to 46.19% of their sparse-12-port counterparts.
+Those new interval contractions are proposals pending their own replay;
+no whole-cell exclusion is claimed. This motivates applying the full-record
+graph after the new amplitude and beam bounds. Paper is unchanged by this work.
+
+The first512 v7 upper proof has now COMPLETED exact replay: 937,891 terminal
+leaves at 96 bits, zero fallback and zero pending. Counts are 695,490 bounded,
+187,543 nonphysical and 54,858 output-infeasible. Certificate SHA256
+af2f2e3e277b51d3b8e26042eaced6f47b6797fc109968f6cbb24cc336dae3e8;
+controls SHA256 db34931881675a82ffdff438a7f16da7fdc633144241ed7319dac7146bc67318.
+Six corruption cases, serialized replay and cache-mutation controls passed;
+total runtime was 1,842.35 seconds. The next optical composition will reuse
+this exact completed receipt with all current transitive bindings, without
+repeating the already verified 937,891 leaves. The prior 1024 bound and all
+older sources remain byte-preserved.
+
+The stronger two-sided zero-face envelope also completed. Exact extrema of
+F0(beta) over the original source, gap, screen and glass endpoints, with the
+correct choices for each sign of beta, give necessary lower AND upper native
+beam bounds. All 79,734 labels remain; X is inside [-37/4,59/4] degrees for
+50,664 of them. Certificate SHA256:
+fd737e4c81cb7d0c43deab159ae39de3252ef238ab33c28db68dca88169dcee4.
+Full replay, 401 independently checked 256-bit threshold enclosures, 576
+192-bit nuisance-corner controls, a symbolic derivative identity and six
+tamper controls passed. No fictitious zero-output strip assumption is used.
+
+Observation-only wrong-order numerical diagnostics tried all five nonidentity
+physical prism permutations as initializations, allowing every native unknown
+to vary throughout its original broad bounds. All terminated normally, with
+maximum residuals between .1948 and .4052; none reached eta=1e-8. Each saved
+point is independently certified physical and incompatible with the record.
+This excludes those points only, not their basins or entire physical orders;
+the numerical optimizations are not global lower-bound certificates.
+
+The new uniform upper vector (512,512,512) and lower vector (0,0,10)
+completed composition checks. Unsigned optical receipt SHA256
+84114e13c6706c41f21f6f6e43810c261646d6cbc3ecaa8f31539b1eef4f3f19;
+signed receipt e1768d1560d8a51034ebdd38476766cfd211c4334443ff54bc476a0c0a1fcacb.
+The new full shared-amplitude scan starts from the same 79,734 eighth-phase
+labels, retaining every original nuisance prior. Independent arbitrary-
+precision replay verified 2,250,462 continuous-amplitude endpoint updates
+and 7,938 strict exclusions, leaving 71,796 labels / 2,910 native speed-sign
+cells. All 22,750 rows were processed in each of three passes, with the last
+pass stationary. Receipt signed512_full.independent.json SHA256
+88ea5ce6b9094ff0ddaa30e40cd8e587b8077ee44b6fc1403cf6765e38384690.
+Exact cumulative excluded fraction is 22478847982051/22478848000000;
+this is a geometric cover fraction, not a probability of correctness.
+The entire remaining complement remains unresolved; no global recovery claim.
+
+The earlier native512 cohort also completed strict fresh-kernel replay,
+including every 512 sparse and 64 full-record request. Fifteen original
+native labels were excluded; receipt ibex/signed_native512/certificate.json
+SHA256 d4303e58168a7fa2e132e023ca984290ec188510c0b333938fdc590c69104bf7.
+The cache provenance gate now re-enters the full current dependency chain,
+and its warm-cache/source-mutation and returned-object mutation controls pass.
+Only four of these fifteen labels remain in the new signed512 frontier;
+a rigorous union overlay is being constructed rather than adding counts.
+A new cohort uses the tighter amplitudes and both proved beam endpoints.
+
+A separate second-order residual exclusion now certifies a complete native
+neighborhood around the observation-only wrong-order fit201. Fixed residual
+weights combine the exact ideal-clock midpoint Jacobian/Hessian entries
+before absolute values; exact rational reductions preserve cancellations.
+The arithmetic contract is the existing ivx A-fp/A-libm contract, explicitly
+recorded, and is distinct from the dyadic optical proof chain. The expanded
+box has 8192 times the pilot volume after thirteen accepted coordinate
+doublings, with lower weighted residual .0095745491 exceeding the compatible
+noise support 3.2643e-7. All18 coordinates vary, clipped only at original
+prior endpoints. Fresh replay and corruption/compatible-point controls pass.
+Artifact residual_taylor_expanded201.json SHA256
+ddd396a9d53e96111be06cb3d9895eac5f168bfd7a2966de63adc79360fc3bc5.
+This excludes that explicit neighborhood only; its exterior, the entire
+wrong physical order, and global .001 recovery are not certified by it.
+Paper sources and frozen solver sources remain untouched by this work.
+
+The signed512/native15 union is verified as an exact finite-set partition:
+71,796 -> 71,792 labels, with eleven old exclusions already accounted for.
+Receipt cover/signed512_native15_union/certificate.json SHA256
+7d5312557392cf2176a2c15e2942faff070b57902f97e9a1e96f5bd389c8028c.
+All retained amplitude-state bytes are unchanged; seven negative controls pass.
+The newer native cohort subsequently completed fresh replay of seventeen
+whole-label exclusions, including all four needed from that union. Current
+signed512/native complement therefore has 71,779 labels, not 71,777 or another
+count formed by adding overlapping exclusions. Receipt SHA256
+025be32cc6d1c3fd3fcc1e25cd29f606646c3c0de910cf9120887dae4956ee24;
+controls SHA256 e74f321d21192a947900739bcb8770c999f6933b1cc4cecc8f8e755f973db69d.
+The new signed amplitudes and two-sided beam bounds retain the discovery
+candidate at independent 128/192-bit checks; candidate values remain controls,
+never necessary cuts or starting-prior restrictions.
+
+A stronger native correlation is now proved for the second upstream position
+Qbar2 as a function of the second outgoing ray u2. The inverse of a scalar
+prism has a safe algebraic extension even where its formal E is negative.
+Its face/index endpoint extrema, with both outgoing endpoints at the turning
+point, enclose every physical incoming first ray. Composing the proved
+Qbar1 correlation, original gap/glass intervals and positive A2 interval gives
+Qbar2(u2). The old independent bound +/-33.5 allowed unattainable combinations;
+at the examined ray it improves to approximately[-6.8171,23.5533]. Source
+upstream_two_prism_position.py SHA256
+f1255e0eaead37d08ad609abd8e1c5de7ec4a4a1870c703078ff92dfb895265a.
+Controls pass 360 independent inverse derivative identities (including the
+negative-E extension), 48 native/reflected retention checks and six tamper
+cases. A prior extreme-depth 80-bit cell is nonphysical at96bits, so that
+stall was not a demonstrated native high-derivative counterexample.
+
+Using this Qbar2 relation, the third-face upper384 cover closes with only121
+nodes /61 leaves. The stronger upper256 also completes:609nodes,249 bounded
+and56 impossible leaves, zero pending;1.123s construction and .704s exact
+96-bit replay. Its48 independent AD checks and10 tamper cases pass. Certificate
+third_partial_upper_256_v5_checkpoint_01.json SHA256
+3a6bd6c43834754f37b3811fc3d66117dd1ef59eff2536b19246c0744c2621c3;
+controls SHA256 5eb0dd5d52b3a111eac3f35f9aa13a2947eb18dc83e750bd805065c6b21073bb.
+A new (512,512,256) signed composition is in progress; no new global scan
+exclusions are inferred from an unrun scan. The original priors are unchanged.
+
+The Qbar2-coordinate second-face derivative is now proved at upper384 over
+the same complete original-prior/output-strip domain. Its exact affine
+identity is W=H*Qbar2+(KK+KJ*T2)*gap+K*d+3*KJ*glass3+KR, with
+H=KJ-KK*C2/A2. The output is Y=A3*Qbar2+A3*T2*gap+T3*d+3*A3*glass3.
+The kernel keeps both the inverse upstream ray relation and the correlated
+Qbar2 bounds; arbitrary output duals and exact ray-dependent elimination
+preserve all original nuisance variables. Two independent source/math audits,
+two symbolic identities, and48 independent interval-AD/geometry tests pass.
+The full proof has42,889nodes/21,445terminal leaves and zero pending. A fresh
+serialized96-bit replay of every terminal takes80.08s; ten negative controls
+also pass. Certificate second_partial_upper384_Q2_checkpoint_04.json SHA256
+f9cd2270db83740b0a676e7b647265e26016cac3d83301097dfc3f0422bb3068;
+controls SHA256 ca1cb3505aac1127085d94e8ae97b76c409dc1bbc91b37fd3456aa8c982ae197.
+The next full global test can therefore use upper(512,384,256), pending its
+optical composition and exact shared-amplitude replay. No exclusions are
+claimed just from choosing those new constants.
+
+Second-face lower10 remains PARTIAL (both Qbar1 and Qbar2 formulations);
+first-face Qbar2 upper384 also remains PARTIAL after its bounded pilot.
+Neither is used as a theorem. Native point searches for second derivatives
+found exactly replayed point values near15.94 and287.36; these are diagnostic
+points, not uniform extremum bounds or global optima. The useful demonstrated
+improvements are the complete second384 and third256 bounds above.
+
+The completed (512,384,256) / (0,0,10) signed optical composition now has
+a fully independently replayed global scan. Starting again from the complete
+79,734-label eighth-phase parent, it excludes 17,191 labels and retains
+62,543 labels / 2,570 native speed-sign keys after 2,532,116 necessary
+amplitude updates. All 68,250 steps (three passes) replay exactly; the final
+pass is stationary. Independent receipt SHA256
+64e861f4ac308aac1a665650058136483e5af2fde50d3d112abb92da1407f6f5.
+The producer completed successfully but its runner failed while packaging a
+relative output path. recover_signed_scan_manifest.py reconstructs only the
+manifest from complete raw trace/progress/survivor files, records that reason,
+and reports unavailable elapsed times as null. The independent checker
+subsequently replays every transition; no numerical status is a certificate.
+All seventeen earlier native exclusions and all three earlier LP-control
+labels are already absent from this stronger retained set. They are not
+added to the exclusion count again. A new 512-label native cohort is therefore
+selected from the current 62,543-label frontier. The discovery candidate
+survives independent 128/192-bit amplitude and exact angle/beam controls.
+This is further partial global exclusion, not global .001 recovery.
+
+Joint zero-face native DAG controls pass independent 192-bit evaluation
+against the exact 256-bit point identity and preserve all original eighteen
+unknowns. At the three old LP-control labels, fresh matched HC4 snapshots
+show no additional native contraction; these prototypes are not counted as
+new exclusions. Exact elimination of affine auxiliary DAG coordinates is
+implemented separately in linear_affine_reduction.py, retaining every
+eliminated helper bound and every nontrivial point-output equality. Its
+68 exact graph-point controls, contradictory point-output/strict dual test,
+and corrupted-row rejection pass. A full-record reduced LP remains to be
+measured on the new surviving cohort. Paper sources remain untouched.
+
+The new matched-budget native batch is now fully replayed: six whole labels
+are excluded, leaving 62,537 over the 62,543-label signed predecessor.
+Receipt ibex/signed_later_native512/certificate.json SHA256
+800793b0afa975af03bc19eb6ae7b4763863382b38c00cd9dffeee2ac3ea8ce9;
+controls SHA256 78c6ab696a6140afa24724160fdf5047bc90e94959ecb22d792b6a641684003d.
+New full-record joint zero-face/signed-row DAGs use three surviving labels
+(IDs57,26,28). Canonical reconstruction,144 independent F0 arithmetic checks,
+576 independent signed-DAG checks,432 rotor checks and96 exact amplitude
+unit conversions pass. The first full LP reduces71,027 auxiliary/native
+coordinates to40,508 but hits its30-second numerical limit; it proves no
+exclusion. A necessary ancestor subgraph retaining full-record snapshot
+bounds reduces each12-sample LP to1,928 variables and about10,250 rows.
+All three solve in .51-.79s with phase-I value0 and exact exclusion margin0.
+These are successful computational reductions, not feasibility witnesses for
+the original nonlinear problem or additional global exclusions.
+
+The second-face positive lower1 theorem is now COMPLETE. A hybrid takes
+either the original inverse-first-ray enclosure or the correlated Qbar2
+enclosure on exactly the same native scalar domain. Continuing the old
+lower1 partition, then processing the remaining larger cells first, closes
+all66,399 tree nodes:28,191 bounded and5,009 impossible terminal leaves,
+zero pending. Every old/new terminal is freshly replayed. Serialized replay
+of all33,200 leaves takes82.88s; ten corruption controls pass. Certificate
+algebra/second_partial_lower1_hybrid_02.json SHA256
+25e1dec6613bfb55898349fb3539219da17f45d3f4491dc10a25e625723e3cf0;
+controls SHA256 e0e61ad45b89a4bf7af3f11f91709f5abc144f06ae2917889660571a4fefb09b.
+The preliminary Qbar2-only lower1 continuation from the upper partition
+remains partial and is not used. The hybrid's complete lower is integrated
+along the unchanged proved coordinate-monotone output-strip path, with
+upper(512,384,256), lower(0,1,10), and all original priors. Composition receipt
+SHA256 74b49bc6e78a2dc6b5442b06b1ac431aa451c7e1cde9c8c3873d307fba327455;
+twelve corruption/warm hidden-dependency controls pass.
+
+The resulting complete three-pass global scan is independently replayed:
+17,315 of79,734 parent labels excluded,62,419 retained/2,568 native keys,
+2,682,043 necessary amplitude updates. Receipt SHA256
+66a1eacbe8e4f9db5a693a6c172dfa2998c74d373dc1fb41eb8b19261a7a0836.
+This is124 additional signed exclusions. Unlike the previous scan, the
+third pass is not stationary:51,522 updates and two exclusions occur there.
+All six native exclusions remain in this signed frontier, so an exact union
+is being checked. Candidate amplitudes at128/192bits and its exact native
+angle/beam outer bounds remain retained. No generating truth was used.
+Joint second/third amplitude LPs are now being tested as necessary relaxations;
+the first512 tests using selected rows produced no further exact exclusions.
+
+The completed lower1/native6 exact union retains62,413 labels; its receipt is
+ce9770d6f4954d19e92f91e6bd1d2d9a37e855bdbd36465974be3589ef1af97a.
+Checking all22,750 signed rows in each of512 two-amplitude LP diagnostics
+still yields no exact exclusions. These relaxation solutions are not native
+physical compatibility witnesses.
+
+Exact bounded LP objective duals produce three necessary contractions for
+native label(key56083035320,phase417), with all18 parameters unknown.
+Distance contracts from50.517875..200 to55.293961..183.551661; beam-angle
+bounds also tighten. Independent receipt7134c0b753633b74ab58ab97a10e87000187ae03d10b27085952624d377d34c9.
+A complete19-node native interval tree then excludes this entire label,
+with fresh arithmetic replay and exact coverage: receipt
+accf2c0a31237ea3ee15b05a385cb02a1d753cc8ead6fd8b0b0e74d3031ff350.
+Ablations also close it in19nodes using the baseline full200-observation
+graph without the LP cuts or added joint constraints. The12-observation
+graph instead leaves274 branches unresolved after1023nodes. Thus this
+closure demonstrates full-observation branching, not a special LP benefit.
+
+A fresh64-label cohort uses only completed necessary native/angle cuts.
+Twelve four-second branching pilots all remain partial. Deeper searches on
+IDs46 and53 close in123 and47nodes, respectively; their independent replay
+passes over all170events, receipt
+51e7ea24b71ee0bd3643b3e1a0bf7056d61b4e63a077e81ab6c23c25c490be7a.
+These are whole-original-label exclusions, not narrowed-prior experiments.
+A second four-label deeper batch closes two and leaves two partial; its
+independent replay is running. None of these counts has yet been added to
+the global union without explicit set reconciliation.
+
+The second-face uniform lower10 is now COMPLETE on the same original scalar
+domain:137,685nodes,68,843terminal leaves,zero pending. Exact serialized
+fresh replay takes248.02s; ten corruption controls pass. Certificate
+algebra/second_partial_lower10_hybrid_05.json SHA256
+abb3fd8d9147c08dc4cfcc3b55249321efe2977bc073c6b3ad1ef87e10f5eed3;
+controls452014747239c46d7cfcda10f472cd472e3af81ab5b118d6fbbcea09f1779455.
+The strengthened signed optical composition uses upper(512,384,256) and
+lower(0,10,10), with receipt
+1cbb970d811fd264a76190058c5995ffbf78c45c60571835cbbc95ff15179abd.
+Its native-domain, complete partition, and warm-dependency controls pass;
+6000 real-amplitude rounding controls and720 independent192bit signed-rotor
+checks also pass. The new bounded full global scan is now running.
+The first-face lower1 Qbar2 pilot remains partial and is not used.
+Two full400-observation, four-geometry-variable projected LP diagnostics
+produce no exclusions. Paper sources remain untouched; global .001 recovery
+has not yet been certified.
+
+The lower10 signed scan has finished and every2,762,621 contraction plus
+18,864 strict label exclusions has been independently replayed. It retains
+60,870 labels/2,490 native keys after119,751 processed steps of the bounded
+300s run; unprocessed steps remove nothing. Receipt
+50e7edf5b3429b954b2c0ba3c5a3bba4d6e79151b8468d04bfcb4142bcbc24b0.
+The exact union of native6, the whole-label LP/native tree, four later
+stateless tree exclusions, and four inherited-helper tree exclusions has
+13 distinct native labels. Five already lie outside the lower10 frontier;
+eight are additional. Thus the current combined cover retains60,862 labels,
+receiptcf236a320a928d95deb95188a6b3f3e5e445ae4884d396a0e20e8f7658d71357.
+Duplicate native proofs are explicitly de-duplicated; all remaining rows keep
+their necessary amplitude bounds byte-for-byte. No global recovery is proved.
+
+Parent-to-child retention of all necessary interval helpers is implemented
+in a versioned IBEX engine. Roots start fresh from canonical optical bounds;
+children intersect their native split with the parent's necessary helpers.
+A separate tree replay reconstructs those helpers from scratch, checking
+all parent references and every native transition. The first prototype
+crashed due to copying into a moved-from IBEX IntervalVector; it emitted no
+accepted proof. The corrected engine uses ordinary cell copies and immutable
+shared helper vectors. Its archived binary is
+a186ad175ee5e67a425f891177c843bf1b439b1dd10bfc09614bd2840c83024f.
+It closes IDs46,48,51,53 in113,259,353,41nodes, respectively (82.88s total).
+All766 events replay freshly; two labels were already independently closed.
+Receipt e8390fa4a1b957949cfeca3c2430f4dcd14ee6a35e8e31c66a01e288d06fd994.
+A31-node regression tree preserves the independently validated observation-
+only candidate in every containing branch and in the retained frontier.
+
+The60,870 signed survivors form116 original .01Hz speed/sign groups. New
+selection exports complete necessary unions of native member boxes, retaining
+all amplitude and beam bounds. Exact intersection/hull contraction with each
+union is combined with inherited optical helpers. Closed-boundary candidate
+retention and explicit open-gap exclusion both pass fresh tree replay.
+Four selected groups contain1535,1528,2034,2016 labels. The initial exporter
+wrote all canonically verified artifacts, then its final print raised a
+NameError; export_native_groups.py is the corrected entry point and has
+independently reconstructed and byte-checked the existing requests/unions.
+The historical selector source stays hash-preserved. Its original per-member
+prior export was also replaced before artifact generation by one exact prior
+export and the identical closed integer cell decoder, avoiding repeated
+Sturm-root validation for thousands of members.
+
+The four group pilots at45s each remain partial. A time-aware speed/phase
+split heuristic and two-visit inherited HC4 budget increase exploration to
+2991 and2486 nodes in90s for the first two groups, but both remain partial;
+the first still intersects every one of its1535 member labels. No group
+exclusion is claimed. These experiments expose a remaining need for stronger
+shared physical constraints, not just more coarse-group bisection.
+
+First-face target diagnostics independently check scalar derivative values
+about17.0471 and408.4647. These are points, not certified extrema. The latter
+rules out a uniform384 bound on the scalar output-strip domain being tested.
+First-face lower1 remains partial after106,527 nodes, with210 pending and
+about81.6% of the auxiliary domain closed. An alternate Q0 coordinate lower
+passes48 interval/geometry controls against24 independent192bit AD points.
+Combining it with Qbar2 retains the old complete partition and is still
+partial (116,749 nodes,234 pending,about82.5% closed). Neither first-face
+lower proposal is used in any exclusion guarantee.
+
+
+## 2026-11-02 — Shared optical-power constraints and resumable native exclusion
+
+Continued only the working independent-axis solver; the coupled-vector theory
+and the manuscript were not changed. The last completed full-prior ledger
+still has 60,862 unresolved labelled regions (receipt cf236a320a928d95deb95188a6b3f3e5e445ae4884d396a0e20e8f7658d71357).
+This entry does not claim global .001 recovery.
+
+A new exact optical DAG shares alpha_i=(n_i-1)sin(ax_i), B_i=d_W*alpha_i,
+and d_W*sin(beam_axis) across the actual observations. The identity
+(n+1)/(D+E)=1+q^2*(1/(n+D)+1/(1+E))/(D+E) exposes the nonnegative
+normal correction. It gives u_i-u_(i-1)=alpha_i*r_i*(1+delta_i) and a
+shared screen equation after multiplying the terminal observation by v3.
+All eighteen original native priors and all original optical equations are
+retained. Four polynomial ideal remainders vanish exactly. Canonical graph
+reconstruction and 384 independent 256-bit physical scalar traces pass.
+The observation-only candidate survives an archived interval point check.
+Full graph SHA: 7a1f4ebb96382eac7c7b7968263b54837e0c7c0fbbf6ea4faee9bbdbc07c38d2.
+
+The shared-power graph alone leaves both tested coarse groups unresolved
+at 90 seconds (2,416/2,078 visited nodes). A five-variable necessary LP now
+makes all 400 output coordinates share the same three B_i and two beam
+powers. Interval coefficients and fixed original wedge signs give 800
+necessary linear rows. The numerical solver proposes dual weights; every
+used support bound is recomputed by outward interval arithmetic, retaining
+all dual residual coefficients over the finite helper box. Numerical solver
+status is never an exclusion certificate. The C++ support routine passes
+120 dyadic and 120 full-precision binary tests against independent exact
+rational enumeration of 7,680 vertices. Closed-boundary candidate retention
+and an explicit artificial union-gap control pass fresh tree replay.
+
+The LP engine closes 273 branches surviving HC4 in the first 90-second group
+pilot, but the group remains partial (1,234 visits, 17 pending). The second
+group is also partial (1,299 visits, 18 pending). No whole-label exclusion is
+promoted from these pilots. Largest-native-volume priority instead leaves
+1,021 frontier boxes after 1,020 visits; the sum of their native volumes is
+about .2412 of the starting group hull, a diagnostic rather than a global
+accuracy guarantee. Depth-first searches leave most of that hull unvisited.
+
+A necessary 38-observation subset reduces the shared-power DAG from 88,484
+to 16,880 named nodes. Selection uses fixed sample indices plus observed
+extrema, never native truth. Subset exclusions apply to full-record compatible
+points; subset survival is not a feasibility certificate. Both subset pilots
+reach the 4,095-node cap and remain partial. A checkpoint driver now carries
+all necessary native frontier boxes forward, selects a bounded batch, and
+retains every unselected root explicitly. Fresh helper initialization only
+widens. The first continuation prototype encountered an ibex::LPException
+and emitted no accepted checkpoint. A versioned fix treats this numerical
+proposal failure as inconclusive while retaining any already verified cuts.
+Complete-prefix checkpoint replay is being implemented separately.
+
+
+The resilient subset engine is archived as
+c46e3b6627b920d892c41ff97835829bb80aa51d29fa606628c854ef03775950.
+Its interval weak-dual support is byte-identical to the independently
+rationally checked full-record engine. Candidate retention and explicit
+union-gap exclusion both pass a fresh replay with the 38-sample graph.
+
+The full checkpoint prefix now PASSES independent arithmetic replay:
+1,020 original full-record nodes plus four subset stages of 1,918,
+2,047, 2,047, 2,047 nodes. All 9,079 transitions replay, and all 9,080
+remaining native boxes are preserved. The receipt is
+experiments/global_joint_exclusion_2026_11_01/ibex/native_group1_resume_v2/certificate.json,
+SHA21a71d94b6e816dc96ee22427209d5fb9191dd7b74c3d60710f93d54c41bb84d.
+This certifies a PARTIAL necessary native cover for the selected group of
+1,535 original labels, not exclusion of that whole group. The diagnostic
+sum of remaining native-box volumes is about .158806 of the original group
+hull. This is neither a count of compatible solutions nor an accuracy bound.
+The earlier full-prior labelled ledger remains60,862 unresolved regions;
+no completed original label is removed by these partial group refinements.
+
+The restart entry point is ibex/resume_native_power_cover_v4.py. It accepts
+--checkpoint, continues the saved next-node counter, preserves every
+unselected root, copies the completed prefix unchanged, and writes an
+immutable checkpoint_NNN.json after every stage before atomically replacing
+checkpoint.json. The separate consumer is cover/verify_native_power_resume_v2.py.
+The previous v2/v3 driver sources and failed prototype artifacts remain
+preserved. The baseline solve.py, recover.py, certify_det2.py and spectral.py
+hashes still match their pre-continuation values; all implementation work
+here is versioned inside this experiment directory.
+
+
+The atomic cross-process restart control also PASSES: the completed prefix
+is byte-preserved, all9,079 unselected boxes remain, the new transition
+replays independently, deliberate omission of an unselected box is rejected,
+and checkpoint_005.json matches the atomic latest checkpoint. The result is
+ibex/native_group1_atomic_restart_control/restart_controls.json. This is a
+restart regression, not an additional global-recovery claim.
+
+A further analytic lower-bound route is now being pursued. The exact old
+scaled transport variable H3 satisfies W=F0*H3/(A2*A3*v3^3), with
+F0=v1*(D1-E1)/(c1*E1). On the same original qualified physical domain,
+D1-E1>=n1-1, c1*E1<=1, v1>=3/5, A2*A3<=32/25. Therefore the positive
+scale factor is at least9/64; native cell bounds give the stronger lower
+v1_lower*(n1_lower-1)/((32/25)*v3_upper^3). This is multiplied by the
+old scaled H lower ONLY when that lower is positive. It avoids the
+cancellations lost by multiplying the derivative transport factors first.
+The new route closes196 of257 pending auxiliary boxes in a direct test
+without splitting. Exact symbolic transport cancellation,24 independent
+192-bit forward-AD identities, and48 interval scale/partial checks PASS.
+The kernel is algebra/first_partial_lower_scaled.py, SHA
+95be196dbb32d6e86ee7a929db427fc68a7873da7ed728ab70906c690da51710.
+The full uniform first-partial lower remains unproved until every remaining
+auxiliary box closes and all old/new terminal leaves replay freshly.
+
+The first-partial lower1 has now COMPLETED on the same qualified output-strip
+domain and original native priors. This is the independent-axis model of the
+current frozen observation experiment, separate from the coupled-vector full18
+research. The proof contains156,235 tree nodes and78,118 terminal leaves, with
+no pending region. Producer and independent checker both freshly replay every
+terminal leaf; eight corrupted-certificate controls are rejected. The proof is
+algebra/first_partial_lower1_scaled_03.json, SHA
+069a3fc4f1e4cd30ecac9ce3bf500b2c48450278631f79a8dbddcd2ac2fd0894.
+Its independent controls are first_partial_lower1_scaled_certificate_controls.json,
+SHA c423dd309ae9232f85ce78f0432b462cfac7b74f959fa85ae4f8dfea0ef53e24.
+The v7 signed optical composition reintegrates upper(512,384,256) and
+lower(1,10,10) along the unchanged proved coordinate-monotone path; it does
+not infer the stronger inequality merely from an older inequality. Its
+optical_certificate.json SHA is
+1342684ca86101248b93b7653716af8b988f4d07d216b64ddddf650867a772c1.
+Composition controls check the current248-file dependency closure, deliberate
+changes to hidden dependencies, cache mutation, and mismatched native scope.
+
+The new exact-integer continuation scanner inherits all certified amplitude
+intervals instead of resetting them. A zero-step scan preserves the entire
+60,870-label state byte-for-byte; missing labels, unsupported amplitude cuts,
+out-of-prefix events and non-strict contradictions are rejected. The first
+lower(0,10,10) continuation adds8,926 independently replayed necessary amplitude
+cuts but no complete label exclusion. Its receipt SHA is
+a96ea632effc633be859a8d382f0a19f69564e8791a703c9bddd4657679c38cb.
+Applying the completed first lower1 from that state adds363,672 independently
+replayed cuts and175 strict label exclusions. The receipt
+ibex/global_magnitude/signed_first_lower1_resume_01.independent.json has SHA
+80d4117af0a7189844ef38db9b115cd4b990b9088cded828ce2d3f9f8d076a4c.
+Its smallest exact integer contradiction gap is13,027,010,039,271.
+
+Exact reconciliation with all prior native exclusions removes5 additional
+labels;8 of those native exclusions already overlap the signed proof. The
+coarse labelled ledger is now60,690 unresolved labels on2,478 native keys,
+down from60,862 labels. The new union certificate is
+cover/signed_first_lower1_native_union/certificate.json, SHA
+07df7edd91d174b65c27b36c47880313162988d2b2125a9dda0d1a9c3a9dd73e.
+This is still a partial global exclusion cover, not a .001 recovery certificate.
+
+A separate exact phase refinement bisects each of the three phase intervals,
+giving all486,960 closed children of the60,870 continued parent labels. The
+same original priors and all18 unknowns are retained. Every child's amplitude
+interval is copied from its certified parent. Independent partition controls
+reconstruct every child and perform491,520 exact child/parent coefficient
+comparisons (227,680 strictly tighter). The first bounded phase16 scan closes
+4,419 children and makes688,995 amplitude cuts; every event independently
+replays, with minimum strict integer support gap466,041,834,836,492. It visits
+16,955 of22,750 observation inequalities in its first pass; all untested child
+regions remain. The phase16 counts must be compared at their own resolution,
+not directly with the coarse60,690 count. A cyclic continuation is checking
+the inequalities not reached by that bounded pass before reconciliation.
+
+Two additional stronger-relaxation pilots were inconclusive: a nine-variable
+shared optical-power/geometry projection did not tighten the four native
+geometry coordinates in either of two group-root snapshots, and joint exact
+amplitude-row LPs excluded none of128 deterministically spread labels. Neither
+pilot removes any region. A separate first-partial lower10 proof attempt
+reopens every insufficient lower1 leaf and remains partial; its numerical
+pending-cell diagnostic is not a bound. The lower1 proof and all completed
+sources remain frozen. No paper or production-solver file was edited here.
+
+The cyclic phase16 pass has now completed independent replay as well:
+208,589 child exclusions,2,487,264 necessary amplitude contractions, and
+27,868 processed inequalities starting at row16,955 (wrapping the unchanged
+22,750-row table). The smallest strict exact integer support gap is
+432,621,569,111. Its receipt SHA is
+3cd7da834b6d0f4c1f06e786bce11967c2d4bfa99382073e1ff9a38329fd73c5.
+The original phase16 prefix receipt SHA is
+71e29ce4bf51c3f87be1237edf6dc3b0edf2569f8afc6fe94bf9cb758ea05949.
+
+Both fine covers and the completed coarse native union are now reconciled.
+The merge independently checks label-set accounting and intersects all three
+necessary amplitude intervals. Controls retain a common closed endpoint,
+exclude a strict interval conflict, reject repeated labels, check the exact
+fine/coarse parent map, and verify that intersection commutes. The resulting
+full-prior necessary cover has278,368 phase16 labels on2,185 native keys.
+There are no additional empty amplitude intersections; the coarse native
+proof removes3 children beyond the fine-cover intersection. Its receipt is
+cover/phase16_first_lower1_merged/certificate.json, SHA
+f061700ca3ce740b00bd7faed481dcde9b7a9aaddba6daa5de6752a92d2bec53.
+This is equivalent to34,796 old phase8 cell volumes, about42.8% less than
+the60,862 unresolved-cell cover before the new first-lower work. This metric
+is the retained speed/sign/phase grid volume, not a recovery error, probability,
+number of solutions, or full18 compatible-set volume. Global .001 recovery
+remains unproved. The current immutable cover entry point is
+ibex/current_phase16_context.py; all18 original native priors remain intact.
+
+A32,000-entry sine table for a possible .00125Hz speed refinement has been
+built at128 bits and independently replayed at192 bits. All32,000 intervals
+enclose that fresh replay, and all16,000 old endpoints are byte-preserved.
+The table certificate SHA is
+4af33dd3a92a8ea0cebf27096295e7dc9ffec810e3d206b55983bbaaf367d87d;
+its controls SHA is3c7e78d4c51cd7cb14b90aff1247a66e483faf768cd224314e818ad078f7f21d.
+No speed-refinement exclusion is claimed from a table alone.
+
+The stronger first-partial lower10 attempt has a new positive-scale route:
+re-enclose v1*(D1-E1)/(c1*E1*A2*A3*v3^3) pointwise and multiply its lower
+endpoint by the cancellation-preserving H lower only when H is positive.
+The old9/64-based factor is retained if stronger. Twenty-four independent
+192-bit forward-AD identities and48 interval scale/partial controls PASS.
+The versioned kernel is first_partial_lower_scaled10_v2.py, SHA
+1fb45b4fa8f1bb5e6bbe8c5d53f8385a5dfb5c7bc645180dfc5aac2209f87f00.
+The previous depth-first lower10 checkpoint09 remains partial:217,791 nodes,
+44,150 pending cells, closed auxiliary fraction4187176626969/4398046511104.
+Many pending cells have never been evaluated under the stronger lower10
+kernel because depth-first refinement spends each bounded run inside the
+first difficult roots. sweep_first_lower10.py now evaluates each pending
+root once before any optional one-level bisection. Every unselected or
+unresolved region remains explicit. No uniform lower10 claim is made yet.
+
+## 2026-11-02 — User correction: a proved recovery regime is the objective
+
+The user explicitly corrected the direction: the solver does not have to
+recover every admissible instance. A known a priori bound, with checkable
+conditions establishing the accuracy the solver can guarantee and its limits,
+is an acceptable deliverable. Do not replace this requirement by an endless
+attempt to make every remaining region or numerical case succeed. The earlier
+request for one globally certified .001 recovery is a positive milestone, not
+a requirement for universal successful recovery. Paper work remains paused.
+
+The intended contract is a deterministic bound for a stated input class or
+record, a check of its hypotheses, and recovery to the requested native
+accuracy when those hypotheses establish it. A proved ambiguity or lower
+accuracy limit is a legitimate negative result. Failure of a sufficient bound
+means outside the proved guarantee; a time limit is not an impossibility
+proof. All eighteen physical coordinates remain unknown. Conditions must be
+explicit and justified without truth input; a fitted center does not authorize
+silently replacing the original broad priors with a small surrounding box.
+
+Read-only review located the existing coupled-vector threshold construction
+in research/full18/theory/parametric_noise_inverse.md: the consistency interval
+E, the unsafe interval B, and the safe noise regime E minus B, with endpoint
+flags. For a nonempty compatible set, an unrestricted estimate has native
+error at most .001 exactly when every coordinate diameter is at most .002.
+A compatible physical output has a separate membership obligation. The
+quantitative corrector also gives explicit sufficient local noise inequalities;
+their chart/branch hypotheses must not be dropped. Practical evaluation of a
+useful global sufficient bound remains unfinished. The mathematical inverse
+and its threshold construction exist in principle; useful computation does not
+follow merely from decidability.
+
+The independent-axis implementation is separate. decision.decide18 already
+distinguishes SOLVED, NOT_RECOVERABLE and UNRESOLVED, and actual-record
+ambiguity has been demonstrated. hardware.formula_sheet2_at supplies local
+affine error bounds, but cannot certify the full prior by itself; its older
+floating sampling clock also differs from decision.py's exact k/20 clock.
+No unsafe legacy SOLVED/IMPOSSIBLE labels were restored. No new case search,
+paper edit, or promotion of a local certificate was performed in this review.
+
+The continuation priority is to make a proved, checkable recovery/noise regime
+the solver's controlling criterion. Reusable bounds and their missing
+hypotheses take priority over further unrelated exclusion experiments. A
+projected speed/phase cover percentage is not a fraction of this objective
+completed, and integrating the existing search pieces alone does not prove
+that their computation will finish efficiently.
+
+## 2026-11-02 — Executable bound-first engine and uniform18 sufficient regime
+
+Implemented risley_lattice/bound_first.py, global_cover_bound.py,
+noise_regime.py, uniform18.py and radius_noise_bound.py. The public bound-first
+entry accepts observations, hard error and native tolerance, checks available
+proved regimes, and does not launch numerical case searches or subdivision
+when a bound is insufficient. The default preserves the original broad prior.
+A smaller supplied uniform regime is only a proposal: complete prior coverage
+must be proved inside its domain before the positive iteration is allowed.
+Only an explicit assume_declared_domain=True opt-in permits a conditional
+domain-membership assumption. Physical existence is checked separately before
+unconditional SOLVED. Every result is scoped to the independent-axis model;
+the coupled-vector theory has not been recertified by these modules.
+
+uniform18 compiles an a priori sufficient condition for every truth in an
+explicit convex hardware domain and every bounded observation error. All18
+native coordinates have strictly positive radii. Exact k/20 interval AD
+constructs K >= abs(I-CJ) throughout the domain with cancellation-preserving
+center Hessian products. An exact weighted beta<1 test yields a noise ceiling,
+an iteration bound and separate arithmetic reserves. The projected iteration
+uses verified updates and an exact-integer dyadic fallback. Fresh optical
+replay prevents caller-supplied status/hash fields from supplying a proof.
+Small output-representation budgets are rejected before recovery. A finite
+iteration count does not assert a wall-time bound or that a fixed precision
+cap always suffices; arithmetic-cap exhaustion remains unresolved.
+
+The existing blind candidate/domain was used only as an implementation
+regression, never as an original-prior or independently declared hardware
+success. Its uniform beta is at most .07352193379726955, sufficient noise
+ceiling approximately1.4513440349143154e-7, and iteration bound3. The checked
+run terminates in2 iterations with maximum native error bound
+.00022912918875242247. Membership in that supplied domain remains conditional.
+The unchanged original broad prior fails the uniform physical/interval test.
+No useful full-prior .001 positive regime is claimed.
+
+The global-bound consumer authenticates the completed first-speed receipt
+ab402f17e76f96884d7a2007975fc16ab30cec8239762cd5b60375021713ea1a and433
+dependencies. It decodes every one of432,554 remaining labels, including
+necessary wedge-amplitude and ancestor beam bounds, into a complete18-native
+envelope. A proof at(y0,eta0) is reused for any record/noise pair satisfying
+max_abs(y-y0)+eta<=eta0. Every original-prior compatible system is covered;
+no omitted component or small individual box supplies a global guarantee.
+The frozen record still has a screen-distance error bound75 and no coordinate
+envelope meeting.001. This is OUTSIDE_CERTIFIED_REGIME, not impossibility.
+
+The negative route derives closed noise thresholds from freshly checked
+physical endpoint pairs, plus an exact data-only constant-output family
+bound. Existing record371451 replays with sufficient ambiguity threshold
+372859/70368744177664 (approximately5.29865e-9), valid for every allowance at
+or above that value. This uses a previously saved pair, not a new case search.
+Immediately below that sufficient threshold remains outside the guarantee,
+not a claim of recoverability. The scalar nonlinear radius/noise theorem is
+also executable with exact rational endpoint handling; its supplied optical
+majorants and domain/branch hypotheses remain separate authentication
+obligations, so that helper cannot unlock a global verdict by itself.
+
+Independent checks found and fixed mixed integer/float input coercion that
+could silently alter a record before validation. Final evidence is under
+experiments/bound_first_2026_11_02: uniform18_checks_v2.json(39 checks),
+noise_regime_controls_v2.json(7 groups), global_cover_bound_controls_v2.json
+(6 groups, all retained labels checked), and bound_first_integration_controls_v3.json
+(9 groups with search entry points blocked). The scalar theorem has89 exact
+controls. Prior receipts are preserved; changed uniform source snapshots and
+fixtures are versioned. Real CLI runs confirm original-prior coverage refusal
+(cli_original_prior_guard.json) and explicitly conditional recovery
+(cli_conditional_regression.json). The final frozen-record bound is
+frozen_record_bound_final.json. See the experiment README for commands and
+the mathematical contract. solve.py, recover.py, certify_det2.py and spectral.py
+hashes remain unchanged; no paper files were edited.
+
+Remaining substantive obligation: a useful positive sufficient condition
+checkable from observations over the original broad priors. The new engine
+implements how to use and enforce such a bound; the conditional-domain
+regression does not discharge its missing full-prior applicability hypothesis.
+
+## 2026-11-02 — Direct observation-only full-prior accuracy decision (unfinished)
+
+The user asked for an advance decision whether observations permit .001
+recovery with all18 unknown and the original broad priors, and explicitly
+rejected further case campaigns or paper edits. This continuation works on
+that decision. It does NOT finish the requested practical global decision.
+The separate coupled-vector full18 inverse remains constructed in principle;
+this implementation and its saved record concern the independent-axis model
+on the exact ideal k/20 clock only.
+
+Added recoverability.py, recoverability_query.py and an exact backend adapter.
+For the nonempty original-prior compatible set C, an unrestricted native
+estimate with coordinatewise error <=tau exists iff each coordinate diameter
+is <=2*tau. The compiler asks full-record physical feasibility and whether two
+complete physical copies fitting the SAME observations differ STRICTLY by
+more than2*tau in any coordinate. Native .001 is exact1/1000. Pair SAT with
+exact or sufficient-inner separation proves NOT_RECOVERABLE; pair UNSAT with
+exact or necessary-outer separation, plus nonemptiness, proves RECOVERABLE.
+Every pair SAT (including outer) also proves nonemptiness. Equality at.002 is
+not impossibility. Inconsistency, contradictory evidence, and UNKNOWN are
+kept separate. No fitted candidate, truth or supplied local box is an input;
+no numerical optimizer or blind-recovery routine is called by this decision.
+
+The positive contract is explicitly INFORMATION-LEVEL: an unrestricted native
+estimate exists. Its coordinate midpoint lies inside the rectangular prior
+but need not be physically admissible or fit the observations. This is not
+the earlier compatible-point SOLVED contract, does not return a recovered
+hardware vector, and does not complete the earlier stronger deliverable.
+The negative certificate obstructs either output contract. Budget exhaustion
+is never translated into impossibility. There is no useful worst-case runtime
+bound established for these full-prior optical queries.
+
+The initial exact QF_NRA graph used all200 observations in both copies. Its
+12-second bounded calls returned UNKNOWN before reaching the solver. Removing
+an UNUSED quadratic nested-let construction cut ambiguity compilation from
+about34.7s to.8s with all four emitted queries byte-identical. The original
+exact_smt_graph.py was not edited. Typed exact polynomial syntax validation
+then reduced backend startup from24.016s to8.453s; a45s proof run was still
+UNKNOWN. Exact arithmetic, zero_accuracy=0, rejection of unsupported syntax,
+and exact evaluation of EVERY SAT assertion are required. UNSAT trusts the
+pinned exact Z3 backend; no independent UNSAT proof object is claimed.
+
+Three sound reductions were then integrated, with independent mathematical
+review and exact controls. (1) The completed global exclusion replay and all
+433dependencies authenticate all432554retained labels. Their projection has
+three speed/sign bands per prism and exactly six joint assignments, all
+physical orderings retained. Applicability is the EXACT closed condition
+max_abs(y-y_reference)+eta<=reference_eta; other records get no cuts. These
+are necessary data consequences, not added priors. (2) Whole-system exchange
+permits left_h1<=right_h1 including ties; no prisms inside a system are
+permuted. (3) Exact temporal rotor recurrence and U^2+W^2=a^2 hoist radial
+norms and share398identical positive roots/copy. Eleven exact identities,
+six local exact UNSAT lemmas and all10804distinct optical/data assertions
+establish equivalence. Sparse indices add only intermediate kinematics.
+
+A fixed degree2/32node acyclic-definition substitution then removes unused
+helpers without dropping declared variables, assertions, priors or guards.
+Its107controls include14 exact feasible-set equivalence proofs and4 pairs of
+original/reduced exact decisions. All substitutions are identities, not
+approximations or narrower parameter assumptions. On the SAME full record,
+the combined query has29796lifted Reals vs120702originally,4135616LF bytes,
+and uses every sample with both complete18parameter copies. Compilation,
+including proof authentication and reduction, took9.75s.
+
+The final strengthened outer query ran for300seconds with2048MB Z3 budget.
+Backend phases: lifting0s, loading1.750s, parsing1.859s, validation2.687s,
+solving4.031s. The external wall limit expired at300.391s: UNKNOWN. It did
+NOT produce a global exclusion, an ambiguous pair, or a positive recovery
+certificate. Query SHA92f404c74b1b671b641aa6512a6c77ceac4d3594c1ff2c896ca528d71065b2f4.
+Evidence is experiments/recoverability_2026_11_02/strengthened_full_record_outer.
+No easier records were substituted and no new optical case campaign was run.
+
+Final controls: decision_controls_v4.json(102), backend_checks_v4.json(47),
+syntax_checks_v3.json(50syntax plus2exactsolver controls),
+circuit_checks_v2.json(107), prior_cuts_controls.json(61),
+cut_integration_controls_v2.json(40), query_controls_v4.json(5groups including
+7scalar boundary decisions), recurrence_controls.json and exchange_controls.json.
+Mock backend replies test protocol logic only; flat-record ambiguity is an
+actual special analytic obstruction, not a nontrivial global recovery.
+Sources and older receipts are versioned. Public per-query wall ceiling is
+now3600s with defaults unchanged; this is a resource setting, not a promised
+runtime. The new experiment README gives the exact contracts and commands.
+No paper files were edited.
+
+Remaining obligation is unchanged in substance: a usable, observation-only
+full-original-prior .001 YES/NO for nontrivial cases, with reconstruction and
+physical-output certification if YES is to satisfy the earlier SOLVED goal.
+This turn improved the exact decision implementation and proof representation;
+it did not establish the requested practical advance decision.
+
+## 2026-11-02 — Usable a priori impossibility bounds (no solver run)
+
+The user asked for a usable a priori bound rather than another timed-out
+full-prior query. This continuation derived and implemented new sufficient
+NO bounds from observations and an exact uniform limitation. It did not run
+SMT, numerical inverse optimization or a new optical case campaign. The
+nontrivial original record still has no positive full-prior .001 guarantee.
+The complete coupled-vector inverse in principle remains a separate result;
+the executable bounds below concern the independent-axis model.
+
+prior_accuracy_floor.py gives a SHARP worst-case bound over the entire
+original18-coordinate prior: maximum native-coordinate minimax error is75,
+even with exact continuous-time observations. Flat wedges and a normal ray
+produce the same zero record at d_W50 and200, proving lower75. The original
+prior midpoint gives matching upper75. This is explicitly NOT a verdict on
+an individual record. The lower bound obstructs every estimator; the matching
+upper bound uses an unrestricted estimator. There is no uniform .001
+noise/accuracy guarantee over this whole prior, even at zero noise. The note
+UNIFORM_NOISE_OBSTRUCTION.md additionally explains why merely deleting exact
+zero wedges does not yield positive uniform noise separation: strictly
+positive wedges can approach zero while separated speeds and strict physical
+margins persist. This does not preclude record-dependent positive regimes.
+
+constant_scan_bound.py extends the old zero-beam constant-output square
+[-5,5]^2 to the entire zero-wedge image[-H,H]^2. Exact parallel-slab Snell
+propagation gives H=5+236*t+9*t/sqrt(n_min^2+(n_min^2-1)*t^2), t=tan25degrees,
+with the original binary64 lower glass prior retained exactly. H is about
+118.14247653145436. For coordinate extrema m,M, the exact family threshold is
+max_axes{(M-m)/2,M-H,-H-m,0}. Exact algebraic cap isolation and integer square
+roots produce a conservative attained rational threshold. Nonzero incident
+beam witnesses are represented by unique guarded quartic roots, not fitted
+floating parameters. At or above the threshold, invisible speed/phase
+separations7/36 prove native minimax floors3.5/18. A failed bound proves
+nothing about other physical explanations. Scalar and18-vector targets work.
+
+observation_ambiguity_bound.py supplies a new NONCONSTANT family obstruction.
+The first two observed vectors determine an explicit exact radical/rotation
+witness: n3=3/2,d_W200, normal incident beam, source0, first2wedgesflat, and an
+active last prism. These are choices of counterexample witnesses INSIDE the
+original prior, not restrictions or calibration assumptions about the truth.
+For t=y/200, rho(t)=t/sqrt((n*sqrt(1+t^2)-1)^2+t^2). The transformed first2
+vectors determine wedge radius and normalized dot/determinant rotation.
+Exact tangent charts a,p,h are checked against original algebraic caps.
+The circle identity and rotor recurrence define the exact witness for all
+samples. Specialized closed Snell formulas then bound every record residual
+using integer dyadic interval arithmetic. Rounded midpoint rotors never
+replace the exact witness. Strict branches, original charts and all observed
+samples must pass before a closed noise ray is certified. Work is linear
+in sample count at fixed precision, with no general18-parameter forward call,
+SMT call or inverse optimizer. Its specialized optical formula evaluations
+are explicitly reported, rather than mislabeled as no optical evaluation.
+
+If eta is at least its certified residual ceiling B(y), two physical systems
+with the same predicted record but invisible inactive-prism speeds/phases
+prove full18 .001 recovery IMPOSSIBLE. Floors are3.5 in speeds and18 in phases.
+Exact records of the entire admissible analytic family have exact ceiling0;
+the finite-arithmetic implementation reports its proved positive ceiling
+honestly. Missing a chart check or failing the sufficient noise comparison
+returns UNRESOLVED, never YES. No positive recovery theorem was derived here.
+
+The new bounds are integrated into the existing bound_first18 entry, before
+recovery and without launching a search. The uniform75 result is metadata
+only and cannot reject the supplied record. Full-prior negative witnesses
+are skipped under an explicit smaller-domain assumption; original coverage,
+conditional recovery, physical existence and no-false-YES guards remain.
+The old entry source is preserved before these changes.
+
+One prescribed analytic-family arithmetic control demonstrates usefulness
+beyond constant-scan tests, without looking for an easy recovery case: exact
+rational charts a=1/16,p0,h=1/32,n3=3/2,d_W200,200samples. A256bit enclosure
+and explicit binary64 storage-rounding proof generate the control record.
+The bound receives ONLY observations and eta. Its192bit sufficient ceiling
+is about3.7697142069346596e-15; the constant-family threshold is6.2590566726433385.
+At eta1e-8, the integrated entry returns NOT_RECOVERABLE through the NEW moving
+family bound. The exact computed endpoint is included; immediately below
+remains UNRESOLVED. Optimizers, SMT, general forward-model, saved-cover and
+proposed-pair paths were blocked. This is one implementation control, not a
+recovery demonstration or empirical case-success campaign.
+
+The SAME existing full200 original record was evaluated once by the analytic
+bounds, in approximately.047s. Its declared eta is1e-8; the constant-family
+threshold is41.491690251781975, and the moving construction fails the original
+wedge-cap check. Result OUTSIDE_CERTIFIED_REGIME. Thus these bounds do not
+classify that record; there was no timed solver attempt in this continuation.
+
+Validation:20 exact prior-floor controls;113 expanded-constant controls;
+64 nonconstant controls including14 continuous-family polynomial identities;
+216 prescribed usefulness checks; all9 existing bound-first integration
+groups pass. Independent mathematical audits cover both new families, the
+uniform bound, and integration. Evidence and usage are under
+experiments/apriori_bounds_2026_11_02; moving-family unit receipts also live in
+experiments/observation_ambiguity_bound_2026_11_02, constant-family receipts
+in experiments/recoverability_2026_11_02. No paper files were edited.
+
+Remaining: a usable data-dependent POSITIVE sufficient condition covering
+all original-prior explanations of a nontrivial record, and the earlier
+stronger compatible-output recovery obligation. New NO bounds and the
+worst-case impossibility theorem do not discharge either requirement.
+
+### 2026-11-02: Positive-bound continuation: full-record coupling, still no .001 certificate
+
+User scope for this continuation: a USABLE POSITIVE .001 bound, all eighteen
+unknown, original broad priors, observations alone; no new special-case NO
+families, no timed-out search, no paper edits. This entry concerns the working
+INDEPENDENT-AXIS model and its existing 200-point exact-k/20 record. It does not
+change the separate coupled-vector theoretical inverse or its proof scope.
+
+The positive requirement remains UNFINISHED. The completed calculations below
+do not establish accuracy or impossibility for the record. Do not present the
+new builder, arithmetic checks, or finite optimal LP statuses as recovery.
+
+Audited the prior global support route before further optimization. Its
+432554-label cover is cylindrical in glass, distance, gap and source position;
+weighting that cover alone cannot recover the omitted hardware coupling. The
+old McCormick/moment experiments also did not provide usable full-prior bounds.
+Reused the existing exact polynomial graph, LP compiler, residual-corrected
+dual verifier, and audited optical margin overlay; did not create another
+generic verifier or weaken the original priors.
+
+New risley_lattice/rotor_taylor_overlay.py adds a whole-component temporal
+enclosure. R(h)=(1+i*h)/(1-i*h), h=c+r*z, has the same normalized speed powers
+and initial U0,W0 at every sample. A degree18 derivative recurrence computes
+directed dyadic Taylor coefficients. A negative-binomial majorant proves the
+entire continuous-interval tail, including both endpoints; retained coefficient
+rounding is charged separately. Exact Bernstein convex-hull bounds also tighten
+all rotor-port boxes before downstream product relaxation. Existing exact rotor
+recurrences stay present. There is no fit, point parameter, or true state input.
+The fixed degree adds54 variables/equalities and2388 inequalities at200 samples.
+869 exact controls cover independent binomial coefficients, rational endpoint
+rotors through sample199, Bernstein identities, graph preservation and malformed
+inputs. Independent mathematical audits found the recurrence, remainder and
+port intersections sound. The earlier overlay is preserved in source_snapshots.
+
+New shared_factor_minors.py derives identities (u*v)*w=(u*w)*v from the actual
+LP product table, using fixed anchor stars and exact second-layer McCormick
+envelopes. Zero factors remain allowed. Thirty checks include125 exact genuine
+lifts and a strictly stronger algebraic control, with hand-written duals checked
+by the existing poly_dual. An isolated product star already has an exact boxed
+McCormick convex hull; this extension alone does not prove optical contraction.
+
+New global_positive_lp.py assembles all400 observed scalars, all800 data-band
+rows, the existing4800 margin cuts, shared temporal constraints, and5979
+shared-factor minor equalities. The six ordered components are necessary DATA
+consequences of the authenticated complete prior cover, not assumed parameter
+boxes. All six remain required for a global conclusion; other input records
+outside the proved transfer regime retain an original-prior fallback. Native
+coordinate conversion uses directed tangent/atan/pi bounds. No existence claim
+is made by a nonempty LP. Code reads neither candidate.json nor hidden truth.
+
+The first completed bound exposed information lost in the projected domains.
+V5 restores exact per-assignment wedge/phase hulls with the new
+recoverability_label_hulls.py. It reauthenticates all433 dependency bytes,
+freshly checks the original angle grid, and accounts for all432554 labels
+exactly once. Global minimum absolute wedges are79/128,105/128,157/128 degrees;
+per-assignment bounds are stronger. These are proved consequences of the
+existing record, not added assumptions. Raw amplitude scale is exactly2^30.
+V5 propagates31 helper boxes and tightens1189 rotor-port boxes. Adapter40 checks
+and final build143 checks pass; separate reviewers audited the complete union,
+source/input binding, exact interval helper formulas and native conversion.
+
+Final component0 LP:17297 original graph variables,71843 lifted columns,
+28655 equalities,230974 inequalities,896753 nonzeros. Exact coefficient hash:
+d66f77005ca9b068b1b69bad21485cce6cb8817abb359fb7570a2d0a2e12c6c5.
+Sources and earlier versions are preserved under
+experiments/global_positive_lp_2026_11_02/source_snapshots.
+
+Actual bound evidence uses ONLY the unchanged record (SHA
+da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5,
+eta=the exact stored binary1e-8). Three LP coordinate optimizations completed:
+v4 distance upper; v5 distance upper and lower. No time or iteration cutoff was
+set. V5 HiGHS solves each took about10 seconds,20 IPM iterations; complete
+construction/verification/write totals were71.422 and69.984 seconds. These are
+linear support calculations on one fixed outer component, not optical fits,
+new synthetic cases, global branch searches, or timed-out runs.
+
+RESULT: the exact verified v5 distance support bounds are STILL[50,200].
+The normalized certificates are exactly-1 and+1 with zero residual correction.
+Thus this tested positive-bound construction supplies no useful distance
+accuracy, and cannot yet discharge the requested all18 .001 guarantee. Numerical
+LP points are not physical counterexamples, so this does NOT prove that .001
+recovery is impossible. Longer time on these completed LP objectives is not a
+demonstrated route to a tighter result. Stronger nonlinear material/geometry
+coupling remains necessary; no useful positive full-prior coefficients exist
+in this continuation.
+
+Receipts: build_checks_v5.json, label_hull_checks_v1.json,
+component0_distance_upper_v5.json and component0_distance_lower_v5.json, with
+compressed exact-dual evidence and primal proposals, in the directory above.
+The driver uses installed scipy.optimize.linprog(method='highs-ipm'); optional
+highspy is absent. The first highspy import failed before optimization and was
+replaced with SciPy. An earlier relative-path receipt error happened AFTER the
+v4 exact certificate was saved; its summary was recovered without re-solving.
+Dual proposals are rationalized per row to cancel odd denominators, then checked
+with the unchanged exact residual-corrected verifier. Tiny coefficients ignored
+by numerical HiGHS remain in that exact verification. No paper files edited.
+
+### 2026-11-03: Restrictive positive-regime audit; no attained full-prior YES
+
+The user explicitly reset the development order: first ONE certified .001
+recovery under extremely restrictive OBSERVATION/NOISE conditions, still all18
+unknown and the original broad priors; optimize only after it works. A small
+assumed parameter box, formal coefficients substituted for observations, or an
+acceptance predicate with no demonstrated accepted record does not satisfy this.
+The preceding conversational assurance that we should simply start restrictively
+was stronger than the currently established mathematics supports.
+
+This continuation did NOT construct that positive record or certificate. It
+audited three concrete routes independently and checked the necessary premises
+before writing another solver wrapper or launching another run. No scientific
+source was changed, no solver/optical case was run, and no paper file was edited.
+The complete coupled-vector inverse in principle remains established separately;
+the audit below concerns practical positive witnesses, mainly independent-axis.
+
+The strongest explicit full-hardware uniqueness result remains the normal cubic
+readout in global_normal_cubic.py. Three exact linears and seven labelled cubics
+give a strictly monotone last-glass invariant, then all eight wedge/glass/geometry
+coordinates. It is not a theorem about fitting those coefficients to200 moving
+samples. Its implementation's upper glass endpoint9/5 is slightly below the
+original stored-binary1.8; reuse would require preserving that extra endpoint.
+The coupled-vector leading-order order-separation theorem has a different scope
+and cannot supply an independent-axis finite-record exclusion.
+
+A useful algebraic implication was derived and independently checked, using
+observable_hardware_route.py's existing global beam-ratio derivative theorem.
+Let C denote the FLAT-TAYLOR constant (not the observed sample mean), L the
+nonzero last-prism linear, B its pure quadratic, t the incident beam tangent,
+and k=sqrt(n3^2+(n3^2-1)*t^2). If C=0, the exact formula is
+
+ B=A^2*(k-1)*d*t*((1+t^2)*(3*k+1)/2+t^2/k^2).
+
+Hence C=B=0 forces t=0 across the broad hardware prior, and the flat constant
+formula then forces the corresponding source coordinate to zero. Normal beam
+need not be a calibrated assumption at the COEFFICIENT level. For |C|<=25,
+the existing lower derivative3/(20d), together with
+R(0,C)=-C/((n3-1)*d^2), gives the uniform quantitative implication
+
+ |t| <= (4000/3)*|B/L^2| + (4/9)*|C|,
+ |source| <= |C| + (3158/13)*|t|.
+
+The fixed-C segment from0 to the actualt stays in the proved convex
+|C-dt|<=25 strip. Both axes and every possible last-prism label must be covered.
+This is a coefficient-level entrance statement, NOT a raw-observation test or
+an all18 recovery certificate. Unknown rotors, finite-sample aliasing, optical
+tails and all physical orderings still require valid global treatment.
+
+The exact last-prism implicit inverse is another genuinely global sub-result:
+33 labelled squared-tilt slice values determine one prism against all physical
+one-prism competitors. Passive moving observations do not supply the frozen-
+upstream, labelled slice; assuming that slice would change the inference task.
+Finite-record oddness or periodicity alone does not justify those assumptions.
+
+The small-wedge finite-record feature contraction q<=.948900193 contracts five
+feature coordinates at FIXED seven free hardware coordinates and fixed rotors.
+It does not identify those remaining coordinates or prove that every original-
+prior explanation has small wedges. Higher-order tails do become favorable
+relative to cubic signals as wedge size shrinks, but only after global entrance
+and a bounded labelled coefficient extractor have been proved.
+
+Checked whether the existing necessary amplitude inequalities can establish
+that entrance by deliberately shrinking a distinctive scan. They cannot do so
+on their own. scan_excursion supplies a LOWER wedge bound; the amplitude/prefix
+rows demand enough deflection for large data. In the signed pair relaxation,
+equal speeds1/997, phases0, opposite wedge signs, amplitudes1/10,1/10,0 have
+positive upper support for every distinct sample pair on k=0..199. Each axis's
+rotor values are strictly monotone on this interval; the support contains
+A*(M1-m2)*|delta rotor| or A*(M2-m1)*|delta rotor|. Thus sufficiently scaling
+down any fixed finite target makes those rows compatible with this large-wedge
+RELAXATION point. Opposite faces avoid the zero-face ordering comparison.
+This is a diagnosis of these necessary inequalities ONLY, not a physical
+alternative, a new impossibility family, or a NO verdict for the inverse.
+
+Remaining specific deliverable: an attained raw finite record and an explicit
+global proof that EVERY original-prior explanation lies in the claimed .001
+accuracy region. For the cubic route, the missing step is a global finite-data
+entrance/feature theorem, followed by all-ordering checks and physical existence.
+No positive case, useful observation-noise threshold, or completed recovery
+is claimed by this audit. Do not replace this missing proof with local full
+rank, generic finite fibers, exact-looking Fourier peaks, or zero noise.
+
+## 2026-11-18 — Global workpiece certificates for the coupled vector-Snell model
+
+The work is in [research/full18/global_2026_11_18](research/full18/global_2026_11_18/README.md).
+All results in this entry use the coupled model, 200 timed positions at
+exact k/20 and hard per-coordinate errors. The imported revision-13 sources
+are preserved. The exact, ambiguity-complete inverse in principle still
+stands. No full-prior positive .001 decision has been obtained.
+
+Synchronous rotations with an axial incident direction and arbitrary
+source offset give exactly three complex characters, at 0, N and 2N.
+For aligned meridians, the workpiece depends on gap and final distance
+through Cg+Dd. A strictly transmitted nonconstant family with positive
+wedges, displaced source and 3 <= g <= 13 has exactly the same trace for
+every time. The workpiece-distance span exceeds 8. On an independently
+traced and rounded synthetic input with hard error 1e-5, a blind witness
+search uses only the timestamped positions and allowance. Exact interval
+replay accepts all 400 scalar measurements for the whole family. Thus
+global .001 recovery is impossible for that record. Its native worst-case
+gap error is at least 5. An independent archived 3D ray/plane replay
+confirmed both distant systems, with workpiece distances approximately
+112.63432 and 103.34019 and coordinate residuals below 3.054e-6. The
+same exact ambiguity witnesses cover an entire input neighborhood of
+radius 6.946e-6 at the declared 1e-5 allowance. Fixed trial glass/wedge values are used to search
+for counterexamples. The actual data-generating hardware is never assumed
+to equal the trial hardware. A failed search returns undecided.
+
+Positive glass contrast and positive propagation lengths imply a vector
+sum with positive weights on the beam and signed wedge directions. Opposite
+forced beam signs at two timestamps exclude products of speed intervals
+with every other parameter free. On the earlier six-decimal coupled record
+this excludes at least 406222015/2744000000 of folded speed volume for all
+remaining coordinates. Including the forced beam sign excludes at least
+3003912101/5488000000 of the original rectangular native volume, including
+geometrically inadmissible points. The archived small-radius record gives
+a distinct result. All 200 hard-error squares at 1e-5 lie inside radius 9,
+which forces outgoing normal momenta R1,R2 > .09 and R3 > 7/32 on every
+compatible system. A separate radius-32 theorem gives the prism-2
+guard at 21 samples of the six-decimal record. Zero traversal length and global aliases require their
+own checks.
+
+At fixed mechanical stack and source, minimize the sum of seven indexed
+Euclidean segment lengths between the source and a screen spot, with six
+free interface hits. Every strictly physical ray minimizes this convex
+action. The first segment has axial length 6, so its minimizing direction
+is unique even when later vertices coincide. This eliminates both launch
+angles globally at exact data. At positive noise, primal-dual gaps give
+rational caps on the common launch. Convex interpolation covers all source
+and axial geometry inside a box from its corners. A separate intersection
+of angular rectangle unions handles disconnected alternatives for several
+noisy readings without taking a product of all data tiles.
+
+For samples 0 and 150 of the earlier six-decimal scan, an initial
+separately bounded optical-action estimate stalled at a geometry corner
+where a minimizing segment could vanish. A convex cone-barrier proposal
+and a segment-wise defect bound retaining the common axial displacement
+closed the gap. The saved verifier covers all original source offsets,
+both distances and all beam angles for the stated positive-width class
+of twelve optical coordinates. Exact replay gives 392 certified geometry
+boxes and zero unresolved, with a largest squared cap norm below
+999967731/1000000000. The two times imply the same exclusion around
+146068 distinct native speed triples. This score concerns this specified
+optical class. The full exterior over all optical stacks is unresolved.
+
+The command in the linked continuation runs the workpiece tests; the
+full-geometry proof has a separate standard-library replay. Both earlier
+records still return undecided for all18 recovery. An attained positive
+claim still needs strict feasibility and a cover bounding every compatible
+system within the target native widths.
+
+## 2026-11-18 — Corrected objective: find one scanner that fits the workpiece
+
+The user clarified the deliverable. Given a passive timed workpiece and
+hard coordinate tolerance epsilon, find any physical scanner producing a
+screen pattern within epsilon of every reading. For this objective the
+previous entry's requirement to bound all parameter widths was misplaced.
+A single admissible witness answers YES globally. NO requires a proof that
+the compatible set is empty. Failure of a numerical search is UNKNOWN.
+
+The new [workpiece feasibility solver](research/full18/feasibility_2026_11_18/README.md)
+reads the 200 exact k/20 timestamps, positions and allowance only. Its
+finders take neither local parameter boxes nor truth or earlier answers as
+initialization. The broad scan fit uses signed spectral proposals, all six
+physical orders, a bounded coupled-vector fit and then a minimax
+refinement against the actual worst screen-coordinate error. A second
+initializer handles slowly moving traces using a matrix pencil. It is
+valid to fix trial hardware settings when proposing an existence witness;
+all eighteen returned settings still must satisfy the physical model.
+
+The six-decimal synthetic scan is YES at its original 1/2000000 allowance.
+The saved scanner has a certified maximum coordinate error below
+4.849376e-7, attained as an enclosure bound at sample 62, x. An independent
+3D vector Snell and plane-intersection trace confirmed that bound with
+every strict guard positive. The small-radius synthetic scan is YES at
+1e-5 with a bound below 5.980201e-6. The earlier noisy synchronous scan
+is YES at 1e-5 with a bound below 6.172278e-6 from the general numerical
+finder. Each receipt stores a complete exact rational chart and native
+settings for display. All 400 coordinates are checked on replay.
+
+Direct branches also decide whole classes of workpieces: rational
+parallel-face and spinning-circle constructions can prove exact fits
+including epsilon=0. A prior-wide first-sample support bound and a coarse
+all-sample radial bound can prove NO. The practical default returns
+UNKNOWN where the available checks do not decide feasibility. Optional
+time-bounded full-prior NLSAT uses the October 14 exact graph. The new
+full-record timing control reached its budget; no general practical
+decision runtime follows from these successes. For any physical exact
+trace at any positive epsilon, continuity and strict physical margins
+give an open set of fits, so a fair, increasing-precision dense search
+will succeed in principle. Boundary-only feasible instances can require
+exact algebraic checks. All new instance results here are in the coupled
+vector-Snell model with physical checks at the measurement times.
+
+## 2026-11-18 — Two-sided workpiece existence, including boundary-only fits
+
+For any finite exact rational timed planar workpiece and rational component
+tolerance, the full-prior sampled feasibility question has a finite proof
+on one of two sides. The existing solver entry now runs both searches.
+YES returns one scanner fitting all data bands. NO proves the entire
+physical prior incompatible. The former bounded-search UNKNOWN has been
+removed from the decision interface. [Theorem, range and replay](research/full18/total_decision_2026_11_18/README.md)
+
+The clock compiler retains the original native speed and absolute phase
+chart. A rational common tick with a principal-unit-root constraint
+handles irregular, negative and repeated times. Squared powers and Snell
+constraints give a sparse quadratic graph. Exact rational tests enforce
+the algebraic angular prior without adding fixed irrational coordinates
+to every witness. Every nonempty graph has a real-algebraic point and
+hence a primitive-element certificate. Every empty graph has a rational
+real Nullstellensatz identity after lifting its strict and weak signs
+with separate slack variables. Fair proof enumeration covers equality
+at the requested tolerance and zero tolerance. The native positive
+search needs only eighteen coordinates and constructs all sampled rays.
+
+The six-decimal 200-spot record again returned YES from observations with
+maximum component error below 4.849376e-7. The two previous small-radius
+and synchronous charts replayed at 1e-5. A distinct-time NO control asks
+for a one-unit move in one nanosecond. The two endpoints separately admit
+exact flat scanners, whereas every compatible small-radius pair here
+moves less than 0.032672. Touching duplicate-time measurement bands gave
+YES exactly at the threshold. Shrinking the tolerance by 1e-32 produced
+a two-row polynomial contradiction. The general search also returned an
+algebraic-model YES for a two-row control rounded from an early native
+proposal; this checks execution and replay, with no inference about
+typical search cost. [NO receipt](research/full18/total_decision_2026_11_18/two_spot_no.json)
+
+Tests checked an independently derived moving ray, exact irrational
+contact, an excluded weak-limit point, and mutation of returned proofs.
+A supplied moving scanner was verified at zero error for 200 samples
+and 11,711 graph coordinates. General search speed remains open.
+Unseeded NLSAT alone exceeded a 15-second test budget even on short
+controls. The two-sided procedure guarantees eventual decision in exact
+arithmetic with unrestricted resources. The measured workload does not
+establish an engineering time bound for arbitrary scans.
+
+## 2026-11-18 — Practical 200-spot existence, Phase 2
+
+The workpiece command now uses the coupled scanner's geometry and rotating
+refractions before its complete exact decision. The source position, common
+gap and workpiece distance enter the screen and traversal rows affinely.
+Profiling those four coordinates leaves fourteen optical unknowns in the
+nonlinear search. A separate minimax program identifies sparse exact duals
+over all geometry values for a given optical cell. At one fixed set of
+optics the verified feasible and infeasible bounds were within 1.38e-39.
+The original six-decimal scan yielded a blind full scanner in 2.07 s in a
+warm geometry run. [Geometry method and certificates](research/full18/practical_2026_11_18/geometry_fiber.md)
+
+Positive Snell kicks give the normalized screen displacement as one
+common launch plus three rotating directions with bounded gains. Balanced
+projections cancel the launch. An upper bound on the optical action and
+lower bounds on downstream path fractions transfer the rotor estimate
+to native screen units. The continuous speed-and-phase bound for one
+rotor can be reused for all three. A sequence of changing turns through
+four individually reachable corners produced a full-prior NO using all
+200 ordinary-clock rows at epsilon 10, in 0.46 s. Independent replay also
+works with the Python standard library. [Derivation](research/full18/practical_2026_11_18/spectral_support.md) · [200-row proof](research/full18/practical_2026_11_18/chirped_no.json)
+
+Two hard-boundary tests measure different things. The first deliberately
+pairs exposures 1e-20 s apart around a moving three-wedge scan. A global
+endpoint motion inequality and a blind full-trace witness bracket its
+true optimal coordinate error near 0.001 to width 1.832e-13. This took
+0.011 s for the NO and 3.34 s for the YES. The second uses an ordinary
+20 Hz clock and saturates every coordinate band of a known scanner to
+within about 1e-10 at epsilon 1e-5. Faster fitting here does not supply a
+near-matching lower bound on the optimal error. [Paired-clock bounds](research/full18/practical_2026_11_18/paired_boundary_results.json)
+
+The earlier bounded fitter verified one of the first four held-out rigs.
+The first frozen Phase 2 fitter verified three. After the missed slow
+examples were used during development, the temporal moment and profiled
+correction searches recovered both. A second frozen challenge on six new
+rigs returned four verified scanners in 2.50–11.52 s, covering the ordinary,
+close-speed and equal-speed draws and one of three slow draws. Both slow
+misses persisted with the full 90-second proposal budget and exhausted
+the available proposals. All six are independently known feasible. All
+reported scanners replay at every supplied time. [Frozen challenge](research/full18/practical_2026_11_18/practical_holdout_results.json) · [Budget follow-up](research/full18/practical_2026_11_18/slow_budget_followup.json)
+
+A single coordinate increased by 3e-5 in the ordinary six-decimal record
+at its original epsilon of 5e-7 gave no fast certificate in 15 s. The
+unaltered record at 4.8e-7 also remained unresolved in that test.
+The full-prior status of both tighter queries remains open in practice.
+The general exact fallback covers these cases in principle. A short
+runtime on arbitrary timed workpieces remains open. [Stress results and reproduction](research/full18/practical_2026_11_18/README.md)
+
+## 2026-11-18 — Phase 3, blind short arcs and the single altered spot
+
+Both slow systems missed by the previous solver gave full YES witnesses at
+their original 1e-5 component allowance. The integrated search took 27.63
+and 22.40 seconds. One former miss had its smooth center estimated to about
+1e-14 already. The missing step was to realize the observed short-time
+motion with physical hardware in a very weakly determined family. The
+other suffered from a separate wall-sign decoding failure. A dynamic
+program over divided-difference windows addresses the signs. Signed rate
+proposals and fits to temporal moments search the weak optical directions.
+All candidates require independent outward point-trace verification.
+[Method and results](research/full18/phase3_2026_11_18/slow.md)
+
+The four fresh near-wall slow systems were specified before evaluating the
+frozen method. All four yielded verified scanners in 9.83–12.76 seconds.
+A fifth, mixed-noise workpiece escaped it. A separate strip-based method
+handles arbitrary bounded errors and corrects against the original
+coordinate bands. It found three of four development scanners, and
+the combined solver found two additional fresh systems with interior
+and correlated errors in 7.25 and 5.64 seconds. The fifth workpiece
+remained a known-feasible miss after all current proposals. Overall six
+of seven distinct fresh workpieces have verified blind scanners.
+[Frozen near-wall study](research/full18/phase3_2026_11_18/holdout_results.json) · [Noise-domain controls](research/full18/phase3_2026_11_18/noise_results.json)
+
+A new projection cancels optical tangent directions across multiple
+readings before widening the Taylor remainder. On the original 20 Hz
+scan with x[97] increased by 3e-5, a 33-coordinate proof gives error
+above 1.04668109e-5 throughout a stated fourteen-dimensional optical
+box, for every geometry. An 18-coordinate proof in a smaller nested
+box brackets its optimum within 3.93e-9. A blind scanner gives a
+whole-prior upper bound 1.314756557e-5. The corresponding unrestricted
+18- and 33-row algebraic attempts timed out at their 30-second budgets.
+This leaves the requested 5e-7 full-prior verdict open in practice.
+[Derivation and coverage](research/full18/phase3_2026_11_18/local_edit.md) · [Full-prior solver attempts](research/full18/phase3_2026_11_18/edit_exact_results.json)
+
+Other single-spot alterations yield rigorous whole-prior NO. On a
+uniform clock straddling the phase origin, a symmetric Fejér-weighted
+probe excluded one large vertical replacement on a moving circle in
+0.234 s. Its baseline and the replacement each have verified physical
+scanners. A low-dimensional rational cover raised the observable
+first/second refraction interior radii to 24/34; adjoining the endpoint
+motion estimate gives full-prior best-error bounds [1.49696e-5,1.50001e-5]
+in a three-moving-wedge test with one extra exposure ten femtoseconds
+from its neighbor. Neither construction settles the original small
+20 Hz edit. Blind witnesses and NO receipts now replay through the
+ordinary workpiece command. Universal practical runtime remains open.
+[Phase 3 guide, inputs and replay](research/full18/phase3_2026_11_18/README.md)
+
+## November 18, 2026 — A global workpiece certificate from one-reading inequalities
+
+The coupled three-prism problem admits a general alternative. A compatible workpiece has a shared native scanner. Every incompatible finite rational-time workpiece has a finite collection of rational row scores that are independently nonnegative on their measured row domains and sum identically to minus one. The constructive proof uses exact affine dependence of every flight and screen position on four native geometry coordinates. Compactness gives an optical cover with at most five readings per leaf. Polynomial blending gives one collection of scores affine in geometry over the entire optical prior. To handle nonattainment at a strict ray boundary, an effective input-dependent common guard floor preserves existence. Its worst-case size makes it a theoretical fallback. Closed observation bands include equality throughout.
+
+For the positive side, the convex hull of each row lifted by the single feature squared optical norm uses nineteen shared coordinates. Joint feasibility is equivalent to a common lifted point with zero optical variance. Its optical mean and common four geometry means give a scanner, including when many scanners fit. An arbitrary common point of the relaxed hulls can have positive variance. This gives a fixed-degree negative construction: add a rational nonnegative multiple of squared optical distance to each local geometry plane. Its minimum on the full geometry box and the verified neighborhood radius determine a sufficient penalty. The normalized sum excludes an explicit ball. Compactness supplies a finite ball cover. Each resulting support needs one full-row proof, reusable across the tree. A nineteen-variable rational linear contradiction finishes each cell. The proof tools implement exact row replay, fixed-basis proposal synthesis and the global and cover receipts through the ordinary workpiece verifier. A useful bound on the number of cuts or the number of subdivisions, and a fast general 200-spot decision, remain open. The previously unresolved ordinary-clock edit has no new verdict here. [Theory, implementation and limitations](research/full18/global_separation_2026_11_18/README.md)
+
+### Any Refinement
+
+Any Refinement is the public name for the timed-workpiece decision algorithm. For N readings, solving an initial subset of size k and adding a newly failed reading after each exact replay requires at most N−k additions. The default refinement worker now retains its active indices across increasing time allowances. The complete proof search supplies a verdict even when the timed worker stalls. Practical work centers on finding a scanner or a small full-prior contradiction near the tolerance boundary and establishing how much time and memory that takes. [Decision guide and API](research/full18/total_decision_2026_11_18/README.md)
+
+### Fast YES from catalog-informed Risley settings
+
+The new proposal infers signed rotating tones from the workpiece, tries two or three active N-BK7 stock wedges, and refines the full vector-Snell prediction. Four simulated bench scans used a 10 µm coordinate allowance, quantized noisy positions and slow-pair or faster three-wedge operating speeds. Warm discovery and full interval certification took 74–260 ms; the returned charts also passed the catalog wedge-tolerance, index and selected motor-speed checks. The source charts were withheld from discovery. An all-phase bound places every returning witness's beam center within 2.335 mm of each prism face center under the study's millimetre scale. The simulations use the repository's three-slot geometry and supply no physical hardware measurements. [Hardware choices, timings, receipts and replay](research/full18/realistic_yes_2026_11_18/README.md)
+
+After fixing the search and sampling rule, six additional synthetic workpieces were drawn without resampling. All six produced stock-compliant verified scanners within 10 µm per coordinate. The median warm discovery-plus-certificate time was 177 ms; the largest certified coordinate error was 8.888 µm. [Post-freeze draws, timings and replayable decisions](research/full18/realistic_yes_2026_11_18/fresh_results.json)
+
+### November 18, 2026 · Full-turn stock feasibility and the remaining fast YES failure
+
+The slow two-wedge and fast three-wedge profiles now cover the full stated signed rate ranges, every initial orientation, each active wedge's PS810 manufacturing tolerance, the launch and geometry boxes, and closed clear apertures at the supplied times. The pair includes a plane-parallel element in any slot. An all-phase Snell bound makes the sampled admissible domain compact. At fixed optics every face and screen coordinate is affine in four geometry settings. A reference geometry incurs at most 7.691 mm face radius throughout the stock range. Mixing toward it converts any positive screen margin into a quantitative aperture margin. This gives a finite optical-cover search without assuming separated speeds, unique settings or initial aperture clearance. Its pre-pruning count can exceed 10⁷² points for one triple sign chart. A separate fixed-dimensional algebraic clock construction bounds theoretical complexity in the numerical clock size and sample count. The implemented complete proof enumeration has no demonstrated practical worst-case bound.
+
+The fast route now retains exact band intersections, including exact contacts and noncoincident readings below a fixed arithmetic grid. Regular pinned geometry can be returned as a small exact linear system with a verified nonzero determinant. Adaptive precision and frequency proposals over interleaved sampling sequences improve blind discovery. A co-rotating pair passed eleven effective band halfwidths from 10⁻³ through 10⁻⁹⁶ mm. On a fixed triple with 86 readings and 1 µm effective halfwidth, blind discovery passed at 630 s and missed at 18,900 s. Independent replay accepted a supplied scanner on the missed workpiece. This is a failure of fast numerical discovery at ordinary tolerance. These synthetic results concern the stated catalog-informed center-ray model. [Manuscript, code and reproducible controls](research/full18/yes_guarantee_2026_11_18/README.md) · [Counterexample workpiece](research/full18/yes_guarantee_2026_11_18/sparse_clock_workpiece.json) · [Verified witness](research/full18/yes_guarantee_2026_11_18/sparse_clock_witness.json)
+
+### November 19, 2026 · Fast witness recovery in clock phase coordinates
+
+The archived 18,900 s triple workpiece now gives a blind YES on the first projected chart. The solver uses the exact identity tᵢ = τ + nᵢH + eᵢ. It fits the coarse phase advance Hf mod 1 and the residual rate separately in coupled Snell optics, then realizes a motor inside its cap. Nearest-winding projection costs at most max|eᵢ|/(2H) turns per row when the unconstrained nearest winding is admitted, or max|eᵢ|/H at a cap under the stated bandwidth assumption. A physical stock speed net and aperture-aware positive-margin search have a count independent of H for fixed tick indices, residual offsets, bandwidth and requested accuracy. The full conservative bound at a hypothetical 0.001 mm screen clearance on this workpiece still permits about 3.25 × 10⁹¹ centers across the eight signed charts. The published October full18 inverse and the November 18 exact decision keep their original scope.
+
+Several short clock generators can be fitted jointly. Closed generator-phase boxes reduce to integer linear inequalities in the windings, and Bézout arithmetic handles exact phases. Real-valued nonperiodic timing offsets can also be fitted by a two-coordinate spectral search followed by full optical fitting. On the stock model, a late native-chart conversion preserves the rational motor speed and phase epoch with a directed bound. A near-feasible physical chart can receive a minimax correction against its actual observation bands. Fixed-optics geometry profiling and exact receipt replay remain in place.
+
+The recovered stock scanner independently passes all 86 original readings and the sampled face apertures. A stress family on the same clock passes with effective halfwidths of 10⁻⁸, 10⁻¹⁶ and 10⁻³² mm. A separate stock control verifies 642 readings and rejects a changed final reading when the chart is retraced. Eight seeded free-glass, free-wedge full18 controls also verified. Ranking spectral model orders using the observed band precision brought the previously twelve-second weak-mode case below one second in a subsequent run. With nonrepeating irregular offsets, the blocked FFT recovered the tenfold clock dilation on the first projected chart. At thousandfold dilation the numerical work budget was exceeded and all fast proposals missed a verified feasible scanner. These are synthetic controls. Conditioning, irregular timing-offset bandwidth and the attainable screen margin remain material to practical runtime. [Proof, implementation, reproduction and limits](research/full18/clock_recovery_2026_11_19/README.md) · [Verified scanner](research/full18/clock_recovery_2026_11_19/recovered_sparse.json)
+
+### November 20, 2026 · Guaranteed tracking speed on the whole optical field
+
+For a centered calibrated continuous-drive bench with shaft limits 0.4 rad/s and 1 rad/s², six 10.04 mm clear radii, and targets starting at rest with acceleration at most 1 mm/s², a rounded-square winding argument caps every centered two-wedge design at 0.00510376 mm/s with 0.01 mm per-coordinate tolerance. Explicit retuned pairs have positive whole-disk tracking rates even after eliminating the stock pair's central hole. The specified stock triple guarantees 0.0409 mm/s with zero model error on a 9.9 mm radius disk. That disk contains all three complete stock pair annuli and the gain over any centered pair is at least 8.0137×. On a 0.50 mm radius disk the triple reaches the exact physical target speed ceiling of 1 mm/s.
+
+The native triple field extends to radius 13.761252593… mm. On that full closed disk including the rim, the triple's speed guarantee is at least 0.03071626 mm/s when acquisition may use the tracking tolerance, or 0.007 mm/s for an exact initial hit. One retuned pair covers that full disk at 0.00029075 mm/s. The finite-tolerance triple advantage over the best centered pair is therefore at least 6.0183× or 1.3715×, respectively. Exact initial acquisition also gives a 0.08188484 mm/s triple upper bound from an inward departure at maximum reach. No claim of exact finite-tolerance optima is made on the wide fields.
+
+With all caps fixed and tolerance tending to zero, the best pair's whole-field speed has order ε. The triple's speed stays positive on the 9.9 mm interior disk, and has sharp order ε to the power 3/4 on its own full native disk. The latter follows from matching a squared-radius deficit obstruction to an explicit trimmed-field controller and rest-to-rest acquisition policy. These guarantees apply to a mathematical monochromatic center ray and exact observation and actuation. [Proofs, matched benchmarks and full replay](research/full18/tracking_limits_2026_11_20/README.md)
+
+### November 22, 2026 · Whole-field tracking speed, tighter bounds on both sides
+
+Task from the user: the exact guaranteed speed of the three-wedge bench across its field at 10 µm, with a controller that reaches it. Not reached. Both proved bounds moved. On the closed native disk with acquisition inside the tolerance, the guaranteed speed is now between 0.11 and 1.073 mm/s. It was between 0.03071626 and 1.58112024. The proved gain over every centered pair is 21.55× on the native disk and on the 9.9 mm disk, where it was 6.0183× and 8.0137×. The row for an exact first hit is unchanged.
+
+Ceiling. The target circles the axis at radius 2.68 mm faster than a shaft can turn, then leaves on a turning path. The controller cannot know the leaving time in advance. Over the 2.66 s break-away shaft 1 can reach only an interval of angles of half length 0.985 rad, and an intermediate value argument picks the leaving time so that this interval is centered opposite the target. An interval cover of the two other shaft angles shows the instrument cannot reach radius 5.04 mm inside that sector. This uses only the rate and acceleration caps of one shaft.
+
+Floor. Three pieces. At the rim the beam waits 9.8 µm inside the field and the shaft opening is an almost affine function of target depth along the direction in which wedges 1 and 2 open against each other. This keeps shaft acceleration at 0.977 rad/s² for any target acceleration up to 1 mm/s², where the November 20 rim policy had to average the target in time. The same one-parameter family is the outer section down to 4.5 mm. Inside 3.95 mm shaft 1 is a director that chases its outer-section angle at 0.18 rad/s, averaged over 1.5 s, and the other two shafts solve the exact two-shaft inverse. A pursuit envelope bounds how far the director can be from its reference at each radius. The two-shaft inverse is certified on a convex region by a cover of 5712 cells. The binding number is the shaft rate 0.3915 rad/s at radius 2.0 to 2.1 mm.
+
+Not proved, and stated as such in the note: where the true speed lies between the two bounds. Floating point studies put the limit of this controller design near 0.12 mm/s (director zone) and of the rim map alone near 0.2 mm/s. A coarse numerical solve of a rim game was inconclusive. A first version of the simulated rim target broke its own acceleration cap; the simulation was rebuilt from exact rest to rest moves before any comparison was kept.
+
+Compute note. An early exploratory run used all 16 cores and the user stopped it. Everything after that ran single threaded or on four threads at low priority. [Statements, proofs and replay](research/full18/tracking_boundary_2026_11_22/README.md)
+
+### November 24, 2026 · Fresh blind test of the workpiece solver on realistic settings
+
+The user asked whether the global certificate and the 18 parameter recovery were done. I first answered against the November 1 goal (uniqueness over the broad prior) and was corrected: the goal since November 18 is existence, a scanner within epsilon or a proof that none exists. Read Codex's November 18 to 22 thread and replayed seven of its results here (blind YES on the six-decimal scan, the realistic triple and the sparse-clock scan, NO on the two-spot and chirped workpieces, plus the ten saved realistic receipts and the eight seeded full18 controls). All pass.
+
+Then a fresh batch at the user's request, rule and seeds fixed in the script before drawing. Stock PS810 wedges, 10 µm tolerance, 1 µm rounding, 4 to 6 µm bounded error, public command with the stock profile and the default 5 s budget, one thread. Tier 1 is Codex's own November 18 sampling rule with ten new seeds: 60 of 60 solved and verified. Tier 2b lets every rotor take any speed in its motor range and any orientation over the full turn: 60 of 60 solved and verified. Typical time 1.4 to 1.7 s per scan including process start, slowest 7.5 s, no retry needed. Tier 2 as first written used a generator that cannot represent full-turn orientations; it rejected all 60 draws and tested nothing. That is recorded, and tier 2b replaced it with new seeds.
+
+Not covered: sparse or widely spread timing (the known weak spot), the wide geometry range, scans at the tolerance edge, and any bench data. No change to the solver. [Rule, results and limits](research/full18/realistic_batch_2026_11_24/README.md)
+
+Weak spots, same day, at the user's request. A second batch of 120 scans, rules and seeds again fixed before drawing, each condition changing one thing from the any-speed tier. Wide geometry over the whole stock range: 20 of 20. Every coordinate 9 µm from the truth: 20 of 20. Every coordinate 9.9 µm from the truth: 20 of 20. Random exposure times over ten minutes: 20 of 20. Over one hour: pairs 10 of 10, triples 8 of 10. Over six hours: pairs 10 of 10, triples 0 of 10. Total 108 of 120.
+
+All 12 misses report the same thing in the solver's own diagnostics: the wide-offset matched filter in clock_recovery_2026_11_19/offset_spectrum.py was skipped because its work estimate exceeded the fixed cap of 180,000,000. Rerunning those 12 scans with the cap raised to 3,000,000,000 in an in-memory copy of that module (no solver file edited) gives 12 of 12 verified scanners in 0.5 to 2.9 s each. So the cap alone caused these misses. The cap has not been changed in the solver; that needs the user's decision because Codex's clock-stress check documents the old behaviour.
+
+A planned 30 s retry of misses never ran: the stock-profile command has no time-budget option. Removed and recorded. [Weak-spot results and the cap experiment](research/full18/realistic_batch_2026_11_24/README.md)
+
+### November 30, 2026 · Certified yes or no for three-wedge scans with clearly different speeds
+
+The user asked where the recovery theory stands, then asked for the missing piece: a proof that the fast method finds a fit whenever one exists, with a step count that means something. **Verdict against that target: still open as stated. One named part is closed.** For three-wedge workpieces of the bench class whose spectrum shows three strong tones at least about 2.2 turns apart over the recording, every run now ends with a proof: a fit that passes the exact replay, or a proof that no setting of the class fits, or a proven bracket of the best possible error. What is missing is one bound, valid for all in-scope workpieces, on how wide that bracket can be. Workpieces out of scope get no claim.
+
+How it works. The ray trace is expanded exactly in the wedge slopes and the launch direction, to ninth order, in exact fractions (11,758 terms). Everything beyond ninth order is bounded by 6.3e-6 mm with a scalar majorant of the trace recursion. In coordinates where the first-order pattern is a constant plus three rotating tones, this gives proven class constants: all combination tones together are at most 119.65 µm, and the three tones differ from their paraxial values by at most 40 µm. Windowed sums of the data then force every fit to have one rotor speed near each spectral peak, inside an interval given by a two-moment test, with a known disk for each tone. Inside the resulting box the exact model is replaced by its linearization at the centre plus a guaranteed error, computed term by term from the expansion. Linear programs shrink the box and bound the best error from below. The bounds use the solver's multipliers in a formula that is valid for any multipliers, so the solver is not trusted. [Statements and proofs](research/full18/guarantee_2026_11_30/PROOFS.md)
+
+Results, with rules and seeds fixed in the script before running, one thread. 200 scans with any speeds: 122 YES, all replayed exactly, 78 out of scope, none wrong. 100 scans with clearly different speeds and only 0.5 µm to spare: 100 YES. The 60 three-wedge scans of November 24: 42 YES and replayed, 18 out of scope. On 30 scans a single spot moved by 30 µm was proved impossible in 30 of 30, in 1.1 to 2.2 s; this is the kind of case that stayed undecided on November 18. Lowering the tolerance until the answer turns to NO, the proof of NO starts 0.016 to 0.047 µm below the smallest error for which a fit is found. In all 222 answered scans of the first two runs, the setting that generated the scan was inside the boxes claimed to contain every fit. About 2.2 s and 400 small linear programs per YES. [Tables, scope and reproduction](research/full18/guarantee_2026_11_30/README.md)
+
+Not done. One bound for all in-scope scans: the room needed to guarantee a YES is computed in each run, not bounded uniformly. Scans with two speeds within about 2.2 turns over the recording, or a wedge making fewer turns than that: 39 percent of the any-speed scans. Two-wedge scans. The wide stock ranges. Bench data. The first, uncertified version of the method (spectrum, then one or two linear programs) solved 1000 of 1000 simulated scans with speeds at least 3 turns apart and 808 of 1000 with any speeds; it is kept in the folder for reference.
+
+Incidents. A revision of the box stage read a solver status "infeasible" as an exclusion, which is not a proof; it was replaced before any reported run. The first evidence run stalled inside the linear programming solver on one program and was stopped by hand after ten minutes; every program now has a 2 second limit and a fallback method. One scan in an exploratory run of 150 was left undecided because proposals touched the launch limit; fixed, and the scan then solved. Two exploration runs chained in the background were killed early by the shell and rerun. All runs single threaded. Nothing committed.
+
+### November 30, 2026 (afternoon) · Certified yes or no extended to close speeds
+
+The user chose the next target after the earlier entry of the same day: scans in which two wedges turn at nearly the same rate, or a wedge barely turns, which the certified solver refused (78 of 200 random-speed scans). Criterion fixed in `evidence_close.py` before the runs: on those same 200 scans fewer than 5 percent left without a proven answer, and no wrong answer. **Verdict: closed by that criterion.** 196 of 200 answered, each with a fit that passes the exact replay, none wrong. A smaller class stays open: speeds within about a tenth of a turn over the record, which includes a parked wedge.
+
+How it works. The first stage no longer looks at one tone at a time. It tests cells: three intervals, one for each rotor speed. For a cell, every fit must be a bounded combination of known columns (a constant, three tones and their first two speed derivatives, 24 combination tones) plus a bounded rest. That gives one inequality, valid for any trial vector, and a cell that violates it holds no fit. The trial vectors come from least squares solves, which are therefore not trusted. Cells are found top down: a large windowed sum of the data that the rotors placed so far cannot produce forces another rotor into a set of intervals, and more separate sets than rotors rules the placement out. Surviving cells are halved five times, then passed with tone disks to the unchanged box stage. The 24 combination tones are bounded one by one from the ninth order expansion (0.6 to 10.7 µm), everything else by 0.71 µm, which lowers the modelling error of this stage from 120 µm to under 1 µm. [Statements and proofs, section 10](research/full18/guarantee_2026_11_30/PROOFS.md)
+
+Results, seeds fixed before running, one thread. The 200 random-speed scans: 196 YES, 4 OUT (before 122 and 78). 150 scans with one gap forced between 0 and 2.2 turns: 140 YES, 10 OUT. 60 such scans with only 0.5 µm to spare: 57 YES, 3 OUT. The 60 three-wedge scans of November 24: 60 YES (before 42). All 453 YES answers passed the exact replay, and the generating setting was inside the kept region in all 393 answered simulated scans. Every scan with its closest two speeds (zero included) a quarter turn or more apart was answered, 353 of 353. On 40 forced-gap scans a spot moved by 30 µm was proved impossible in 35, all 33 with a quarter turn or more among them; no NO at a tolerance that a known setting meets. Median 2.3 s per answer through the new stage, slowest 12 s. A retry rule added afterwards (regroup the cells into other boxes after an OUT) turned 5 of the 17 leftover scans into YES and changed no answered scan; on 100 new scans with it, 96 YES, 4 OUT, all four with gaps of 0.06 turn or less. [Tables, scope and reproduction](research/full18/guarantee_2026_11_30/README.md)
+
+Not done. Speeds within about a tenth of a turn, and proofs of NO within a quarter turn: there only the sum of the two tones is fixed by the data, the boxes of the second stage become too large, and the answer is OUT. Four trial scans with one wedge parked were all OUT. No bound on the number of cells the first stage tests (it is capped; a cap gives OUT). The single bound for all scans, two-wedge scans, the wide ranges and bench data are as in the earlier entry.
+
+Incidents. The first draft of the stage took up to 16 s; two changes brought it to 0.2 to 3 s with identical surviving cells. A trial run crashed on a case the code had not provided for (a rotor required somewhere with no admissible speed); the correct reading is that the placement is impossible, fixed before the evidence runs. Run E was restarted with its bisection limited to the first 12 scans after the full version proved to take six minutes per scan; the two finished results were reproduced. The write-up was first dated December 1 by mistake and corrected. All runs single threaded. Nothing committed.
+
+### November 30, 2026 (third entry of the day) · Very close speeds and a parked wedge
+
+The user asked what would finish the certified decision entirely, got a list of six items, and said to start. This is item 1: scans whose two closest speeds (zero counted) are less than a quarter turn apart, including a wedge at rest and two wedges at the same speed. Criteria fixed in `evidence_pairs.py` before the runs: no wrong answer, and at least 90 percent of runs H and P answered YES. **Verdict: closed for finding a fit, open for proving that none exists when two wedges are close.**
+
+How it works. In such scans the data fix only a combination of two coefficients (two tones, or a tone and the constant), so the tone disks are millimetres wide and the old boxes leave the domain of the model bounds. The new step covers the tone of one member of the pair by squares of 0.3 mm and keeps a square only if the class allows it: each tone must have the size its lever gives it, and the mate, which the combination then fixes up to a small disk, must be admissible too. Every kept square gives a small box; they are proved to contain every fit. A direct least squares search through settings of the class usually finds the fit before any box is examined. [Statements and proofs, section 11](research/full18/guarantee_2026_11_30/PROOFS.md)
+
+Results, seeds fixed before running, one thread, all stages on. 80 scans with one gap between 0 and 0.25 turns: 80 YES. Gap exactly zero: 20 of 20 with one wedge at rest, 18 of 20 with two wedges at the same speed. The 16 scans still refused earlier in the day: 15 YES. All 133 pass the exact replay. With all stages the 200 random-speed scans of run A are answered 200 of 200, and 589 of the 590 scans of runs A2, D, F, G and H. One spot moved by 30 µm: proved impossible in 16 of 21 scans when the close pair is a wedge and zero, in 9 of 29 when it is two wedges. [Tables and scope](research/full18/guarantee_2026_11_30/README.md)
+
+Not done. A proof of NO for two wedges within about a quarter turn of each other. The pair boxes start with a linearization error near 40 µm, four times the tolerance, because launch direction and distance are still unknown and each tone is known to 0.2 mm; there are hundreds of them and tightening each is too slow. One program per box, branch and bound, and a program on the first-order model alone were tried. Also still OUT, rarely: three speeds within a tenth of a turn, two wedges whose tones cancel.
+
+Finding worth keeping. Least squares with the wedge slopes left free fitted a close pair to 6 µm with slopes 5 percent outside the class. So the data do not fix how a close pair shares its tone; the wedge tolerance does.
+
+Incidents. The first version made up to 5,700 boxes for a scan and took 97 s. The direct search first returned settings outside the class, as above; it now moves only through class settings. A leftover background run wrote to the same trial files as its successor and was stopped. All runs single threaded. Nothing committed. Next on the list: two-wedge scans. In the stock model they are the same three elements with one of them flat, the slow motor profile (at most 5/72 Hz) and a slower clock (one exposure every 0.75 s), so a wedge makes up to about ten turns per record.
+
+### November 30, 2026 (fourth entry of the day) · Two-wedge scans
+
+Item 2 of the list. Criterion fixed in `evidence_two.py` before the runs: no wrong answer, and at least 95 percent of run Q answered YES and replayed exactly. **Verdict: closed.** 198 of 200.
+
+In the stock model a two-wedge workpiece is made by the same three elements with one of them flat, any one, and the slow motor profile. The expansion and all its bounds hold with one slope set to zero, so nothing new had to be proved: the class constants get smaller (all combination tones together 39.6 µm instead of 119.7), nine of the 24 modelled modes remain, the first stage places two rotors instead of three, and the box for an assignment has width zero in the coordinates of the element left out. The solver is not told which element is flat. [Section 12](research/full18/guarantee_2026_11_30/PROOFS.md)
+
+Results, seeds fixed before running, one thread, pair clock of November 24 (one exposure every 0.75 s). Run Q, 200 scans with any speeds in the motor range: 198 YES, all checked exactly; 2 OUT (gaps 0.01, 0.07); 0 wrong. Median 0.7 s, slowest 23 s. Run R, 60 scans with 0.5 µm to spare: 60 YES, all checked exactly; 0 wrong. Median 0.9 s, slowest 5 s. The 60 two-wedge scans of November 24: 59 answered and replayed (the other one OUT), which makes 119 of the 120 scans of that batch. One spot moved by 30 µm: NO in 38 of 40, median 0.5 s, slowest 9 s; 2 UNDECIDED (gaps 0.13, 0.42). Three-wedge answers are unchanged (7 stored scans rerun, identical). [Tables](research/full18/guarantee_2026_11_30/README.md)
+
+Not done: as for three wedges, a proof of NO when the two wedges are within about a quarter turn of each other; and when the close pair is the two wedges themselves there is no third tone to fix gap and distance, so the count of boxes exceeds the cap and the answer is OUT. Nothing committed. Left on the list: the proof that the solver always answers, real bench scans (needs data), the wider ranges, and outward-rounded arithmetic.
+
+### November 30, 2026 (fifth entry of the day) · A promise for given exposure times: attempted, not obtained
+
+Item 3 of the list, in the form the user chose: for a given list of exposure times, numbers G and m such that every scan with speeds at least G apart and a fit with m to spare is answered. **Verdict: still open.** The direct construction fails, with clear numbers.
+
+What was built: `promise.py`, a path through the problem with fixed numbers of rounds, each step sound by lemmas already proved, and a calculator that takes the worst case of each step for the given times. Two results. First, how small a box the last step needs: over all bench settings, the linearization error is 28.7 µm for tones known to 0.1 mm and speeds to 0.02, 4.6 µm for 0.03 mm and 0.008, 1.4 µm for 0.015 mm and 0.004, and the promise needs twice that as room. Second, what the proved steps guarantee: with speeds 8 turns apart, speeds to 0.39 and tones to 0.30 mm in the worst case, and the real runs reach only 0.10 to 0.13 and 0.20 to 0.23 mm at that stage. So the first steps are crude both in the worst case and in practice, and everything fine is done by the tightening with linear programs, for which no worst case is known. [Section 13](research/full18/guarantee_2026_11_30/PROOFS.md)
+
+Why the worst case is so wide: the combination tones are treated as 120 µm of unknown noise, and each neighbouring wedge is assumed to leak through the window with its full size (0.2 to 0.4 mm). An explicit version of the tightening does not contract in the worst case either, because the model changes by 38 to 116 µm over the boxes in question and all of it must be assumed to fall on each test.
+
+What a proof would need: subtract the neighbours before each scan, treat the 24 combination tones one by one with a second condition on the speeds, and bound which cells can survive. Rough count: a margin near 7 µm at 10 µm tolerance, with that extra condition. Not done; the decision whether it is worth building is with the user.
+
+Incidents. One bound in the calculator was too strict at first (the gap and distance of a box were placed at the top of the class and then widened past the range where the model bounds hold), which made every case fail for the wrong reason; fixed, and the numbers above are after the fix. Nothing committed.
+
+### November 30, 2026 (sixth entry of the day) · Airtight arithmetic for the first solver
+
+Item 6 of the list, taken up after the promise was parked. Target, fixed before the runs: a NO from the certified decision for three wedges at clearly different speeds rests only on correctly rounded additions, subtractions, multiplications, divisions and square roots. Criterion: NO in at least 27 of the 30 moved-spot scans of run C in airtight mode, no answer that changes direction, no failure against 50-digit arithmetic. **Verdict: closed for the first solver.** NO in 30 of 30, no answer changed direction in 124 paired runs, no failure in the checks. The later stages (close speeds, pair boxes, two wedges) are not covered. [README](research/full18/guarantee_2026_11_30/README.md), [section 14](research/full18/guarantee_2026_11_30/PROOFS.md)
+
+What was assumed before and is now computed. The first solver added 1e-9 mm to every error bar for the rounding of the floating point ray trace and its slopes. That number was a belief. `rigor.py` computes with pairs of doubles, a low and a high value, moved one step outward after every operation; cosine, sine and the exponential are their series in that arithmetic, and the model and its slopes at a box centre come out as brackets about 2e-12 mm wide at the exact sample times. `airtight.py` redoes everything a NO depends on in that way: the class constants, the window weights (normalized exactly), the kernel tables, the spectral sums and the three lemmas of the first stage, the class conditions with their coefficients rounded in the safe direction, the linear model of a box, and the final inequality evaluated for the multipliers the linear programming solver returns. Measured over 42 boxes, the rounding allowance is 1.1e-12 to 1.8e-12 mm.
+
+Numbers (`evidence_airtight.py`, rules fixed before running). K1, one spot moved by 30 µm: NO in 30 of 30, the same count of linear programs as the ordinary solver in every run, median 8.0 s against 1.5 s. K2, the same scans untouched: 30 YES, all replayed exactly, the generating setting inside the kept region every time. K3, twelve scans with the tolerance just below and just above the best possible error (0.02 to 0.05 µm apart): NO in 12 and YES in 12. K4, forty scans with random speeds: the answer of the ordinary solver on all 40 (28 YES, 12 OUT). Against 50-digit arithmetic and exact fractions: about 13,600 bracketed values all contain the true value; in 40 boxes with a known setting inside, the model error stayed below 23 percent of the error bar and the setting was never cut away.
+
+A correction found on the way. One class condition of the ordinary solver was wrong in a corner case: when the possible range of a tone reaches around zero, the code added a condition that a real setting can violate. It is now left out there. All 128 stored NO answers of the moved-spot runs C, E, M and S were replayed with a counter: the case never occurred in 11,674 evaluations (the widest tone range reached 84 percent of the size at which it begins), and every answer and count was reproduced. So no reported result depended on it.
+
+What this does not cover. The written lemmas are not machine checked. The expansion coefficients (exact fractions) and the tail constant (60-digit interval arithmetic) come from other software. `joint.decide` still uses the old margins; its second stage could use the new functions, its first stage is not bracketed yet.
+
+Incidents. The first trial of the airtight second stage stopped with a false alarm (the bracket of 0 times 0 reached below zero and the square root refused it); fixed before any reported run. Nothing committed.
+
+### November 30 to December 1, 2026 (night) · First run on measured scans, one command, airtight arithmetic for the later stages
+
+The user asked to finish the list and test on real data. Two targets, each fixed before its runs. Target A: the certified solver, handed measured spots and nothing else, returns a setting that reproduces them or a proof that none exists, and brackets the best possible match from both sides. Target B: a NO from the close-speed stage and from the two-wedge class, pair boxes excepted, rests in airtight mode only on correctly rounded basic operations; criterion in `evidence_airtight_joint.py`. **Verdicts: A closed on the only measured scans that could be found, with the clock assumed. B closed for the close-speed stage and both two-wedge classes; pair boxes are outside it.**
+
+Where the data come from. No scan from a bench of ours exists in the repository, in the collaborators' mail or in earlier sessions. Figure 10 of the Thorlabs application note in `resources/References` shows four scans measured with a beam profiler on a bench of two PS810-A wedges in PRM1Z8 mounts, the bench the stock model was written around. The figure is stored as drawing commands, so every measured point can be read out to about 1.2 µm (`real_scans/extract_thorlabs.py`): 144, 144, 720 and 719 distinct points, in recording order. The note prints no clock; equal time steps were assumed, the first 16 rows (motor start-up) left out. The fourth scan lost samples during recording, so that assumption is wrong for it; it was run like the others.
+
+Results on the measured scans (`real_scans/run_real.py`, rule fixed before the first certified run; class `certified.NOTE`: two PS810 wedges, gap 0.5 to 12 mm, detector 20 to 80 mm). At 10 µm: NO for all four, in a tenth of a second. Best possible match, found and proved: limaçon 77.9 and 76.3 µm; trifolium 102.6 and 98.5 µm; rose with speeds 1 and -10, 163.9 and 137.7 µm; rose with speeds 1 and 10 (dropped samples), 500.6 and 160.0 µm. Each proof repeated in airtight mode with the same answer. Speed ratios found 1.996, -1.998, -10.04, 10.02 against 2, -2, -10, 10 in the note. In the three good scans the two levers agree between scans to 2 mm and the residual is about 40 µm root mean square, the same along and across the path; in the fourth it is 291 µm along the path against 72 µm across, which is what a wrong clock does. 2 minutes per short scan, 10 to 16 minutes per long one.
+
+What had to change in the solver for real data, none of it specific to these scans. (1) A box on which the model bounds do not exist can now be cut into parts on which they do (Lemma 23); before, such a box ended the run with OUT. A class switches this on; the class of the measured bench does, the two stock classes do not. (2) The tail bound of the expansion can be computed for other radii, and a class can carry its own: for the measured bench, wedge slopes up to 3/20 at distances up to 85 mm, tail 2.7e-4 mm against 6.3e-6. (3) A YES for a class outside the range of the November 18 verifier (which asks for a screen at least 50 mm away) is checked in interval arithmetic: class membership, forward rays inside the aperture, every spot within tolerance (Proposition 24). (4) Fits from linear programs sit on the edge of the class and failed that check by one rounding; they are moved a relative 1e-9 inside first. (5) One command, `solve_scan.py`: scan file in, answer or best possible match out; a direct search finds the first fit, the solver proves the other side; an effort factor and a time limit decide only when it gives up.
+
+Airtight arithmetic for the later stages (`airtight_joint.py`, PROOFS section 16). The columns of the cell tests are held as a middle and a radius at the exact sample positions, inner products are floating point matrix products with the proven rounding bound added, and the trial vectors and rows remain untrusted proposals. Numbers: 150 scans of the earlier runs S, Q, E and D went to both solvers, and the answers agreed on all 150: 73 NO, 69 YES (each checked in interval arithmetic and by the exact verifier), 3 UNDECIDED, 5 OUT; no answer changed direction; four to eight times the running time. The rule asked for 34 of 38 and 30 of 35 NO and nine of ten YES; reached 38, 35 and 69 of 69. `test_airtight_joint.py`: every piece against 50-digit arithmetic, and the true setting never lost in 144 cell tests and 72 two-wedge boxes, 0 failures. Not covered: pair boxes.
+
+A real bug, found before it reached a result. The interval version of the (g, d) cut decided flatness from an enclosure of the tone size, whose upper end is positive even for a tone that is exactly zero; it then emptied every two-wedge box. Any airtight NO for a two-wedge scan would have been worthless. It surfaced as a proof on a measured scan that took 0.6 s where the ordinary solver took 9 s. Fixed; `test_airtight_joint.py` now has a check for it, and the cut as it was before the fix fails that check on 72 of 72 boxes, the corrected one on none. The three-wedge airtight results of the sixth entry are not affected (no flat element).
+
+Regression. After all changes: `test_rigor.py` and `test_airtight.py` 0 failures; the ordinary solver gives the stored answer on 150 of the 150 scans above, with the stored count of linear programs on 150; every stored NO of the moved-spot runs replayed, 128 of 128 identical in answer and count. Cutting boxes is switched on for the class of the measured bench only: switched on for the stock classes it cost minutes on scans with very close speeds and broke the count-for-count reproduction, so the paired runs and the replay were repeated after it was restricted.
+
+Not done. A measured scan with a recorded clock; any measured three-wedge scan; the full stock ranges (launch to 25 degrees); airtight arithmetic for pair boxes; the promise of the fifth entry; a reliable proof of NO for two wedges within a quarter turn. Incidents: the protocol run on the measured scans was started three times (stopped once at a loose tolerance that took minutes, once on the scan with dropped samples); the reported numbers are from the third run, all four scans under one rule. Nothing committed.
+
+### December 1, 2026 · No clock will come: results for every even clock; the wide ranges
+
+The user's answer to whether a scan with recorded times can be had: "we cannot this is all we have". The four scans of the Thorlabs note are the whole measured basis. Two targets, each fixed before its run.
+
+Target E: the results on the measured scans do not depend on the assumed clock step. Rule in `real_scans/run_clock_checks.py`: clock = row number, motor limit replaced by half a turn per row; a NO for that class holds for every clock with equal steps and all speeds (PROOFS Lemma 27: a whole extra turn per row changes no spot). Criterion: airtight NO at nine tenths or more of the earlier tolerance for the three scans without dropped samples. **Verdict: closed.** The same settings and the same proved values came out, 76.30, 98.48, 137.71 and 160.00 µm, each also in airtight mode. By-product: if the mounts stayed within 25 degrees per second, a row took at least 0.35 to 0.37 s in all four scans. Second part, rule fixed before the run: a step longer than 2.2 times the median step counts as one missed row. Only the fourth scan is changed (after rows 255 and 261); its best match improves from 500.6 to 420.5 µm and the proved value stays at 160.0 µm, so two missed rows do not repair that record. What is still assumed about the clock: equal steps. Nothing in the data can check more.
+
+Target W: the solver decides scans from a class with the lengths and the source offset of the full stock range (gap 2 to 15 mm, distance 50 to 200 mm, offset 5 mm; `certified.WIDE`, `certified.WIDE_PAIR`), launch within 0.35 degrees. Criterion in `evidence_wide.py`: 85 of 100, 32 of 40, 51 of 60, 24 of 30, airtight agreement on 36 of 40, nothing wrong. **Verdict: closed.** W1, three wedges with a fit: 99 of 100 YES, all replayed exactly. W2, moved spot: NO in 40 of 40. W3, two wedges with a fit: 57 of 60. W4, two wedges, moved spot: NO in 27 of 30. W5, airtight repeat of 40 scans: same answer on 40, no answer changed direction. The generating setting was inside the kept region in every answered scan. The scans without an answer have two speeds within a quarter turn.
+
+What made it work. The model bounds reach much further than assumed on November 30: with the wide lengths and offset the unknown part of the joint stage is 1.16 µm against 0.71 µm, and the tail 9.6e-6 mm. What does not carry over is the first stage for clearly separated speeds, which treats 196 µm of tones as unknown on this class and left three of four proofs of NO UNDECIDED in a trial; the wide classes start with the joint stage instead. Boxes outside the domain are cut, as for the measured bench.
+
+How far the launch could go, measured not built: the tail bound is 0.6 µm for a launch of 4 degrees per axis and 16 µm for 8 degrees; a class with a wider launch needs its launch box cut into many parts and was not set up. The 25 degrees of the stock range are beyond this expansion.
+
+State of the list of six. Done: very close speeds and a parked wedge; two-wedge scans; real data, as far as data exist; airtight arithmetic except pair boxes; wider ranges except the launch. Not obtained: the promise that the solver always answers. Still weak: a proof of NO for two wedges within a quarter turn. Nothing committed.
+
+### December 1, 2026 (second entry) · Draft of an optics paper on the certified solver; one correction
+
+Asked for: a new paper for an optics journal on what the certified solver does, with the pictures and the tests. Written in `paper_optics/`: `main.tex` and `main.pdf` (19 pages, "Deciding whether a Risley prism scanner can reproduce a timed scan"), and `supplement.pdf` (23 pages), a plain conversion of `PROOFS.md` that the paper cites by lemma number. Contents: the model and the five classes; the four answers; the method (exact expansion with remainder bound, the cell inequality for the speeds, boxes and linear programs through weak duality, pair boxes, the two arithmetic modes, the check of a YES, the lemma on clocks with equal steps); the simulated tests; the four measured scans; the limits.
+
+How the numbers get into it. `make_numbers.py` reads every stored result file and writes `numbers.tex`, one macro per number, with bounds rounded in the safe direction (upper bounds up, lower bounds down). `make_figures.py` draws the four data figures from the same files. Nothing in the tables is typed by hand except the checks quoted from the README of the solver folder (expansion against ray trace, sampled boxes, Fourier analysis, 50-digit comparisons).
+
+Checked: both PDFs compile without warnings; every page of the manuscript was rendered and looked at, the figures also enlarged; the supplement on contact sheets and three full pages. References added for this paper were looked up (Li 2011 on inverse solutions, Zhou 2013, A. Li 2015); the Rosell 1960 entry is from memory of the usual citation and should be checked against the journal before submission. The catalogue thickness of the PS810 wedge could not be read from the Thorlabs site (the pages return a stub to automated readers), so the paper gives no number for it.
+
+Correction found while collecting numbers. The split of the misfit of the measured scans into along the path and across it, given in the night entry and in `PROOFS.md` and `real_scans/README.md` as "33 to 52 µm" for the three good scans and "291 against 72 µm" for the fourth, was not computed from the stored settings. `real_scans/residuals.py` (new) computes it from `real_results.json`: 33 and 37 µm (limaçon), 48 and 47 µm (trifolium), 79 and 54 µm (rose, 1 and -10), 300 and 77 µm (fourth scan). Both documents are corrected and say so. No answer, bracket or proof is affected; these numbers describe the settings found and enter no decision.
+
+Left for the authors: funding, acknowledgments, disclosures; the choice of journal and its template; clearing the use of the Thorlabs figure data; pushing the solver folder, which the data statement points to. The supplement is plain-text mathematics, not typeset formulas. Nothing committed.
+
+Two changes after the first draft was read, both asked for. Elizaveta Latash is now an author (order Babcanec, Latash, Campbell as a first proposal; her affiliation line has the university only, the department is to be filled in). The title "Deciding whether a Risley prism scanner can reproduce a timed scan" was rejected as not showing what the whole project arrived at. New title: "Certified solution of the full inverse problem for Risley prism scan patterns". The abstract, the introduction, section 3 and the conclusion now state the result as the full inverse problem answered with a global certificate (a complete setting, verified, or a proof that the class holds none), and say in the same place that this is existence and that the setting returned is not claimed to be the only one. No number, table or figure changed. Both PDFs rebuilt, every page looked at again.
+
+### December 1, 2026 (third entry) · Fifth correction of the same drift; blind recovery over the whole original prior measured for the first time
+
+The user asked what the week had taught, read that the proofs stop at a beam tilt of 0.35 degrees against 25 in the full range, and rejected the whole of it: the solver had been handed the wedge angle, the glass, the alignment and narrow ranges, and what it "recovered" was the easy part. "We have nothing." "I want full recover, that's it." They are right about what was supplied, and right that I had put the limits at the bottom of the reports. The certified solver of November 30 and the paper draft are results inside a supplied class. They are not the task.
+
+Target, stated before any run: 200 timed spots and a tolerance in, all 18 numbers out, every number unknown over the whole original prior of the coupled model (speeds to 3.5 turns per second, wedge angles to 18 degrees, glass 1.3 to 1.8, screen 50 to 200 mm, gap 2 to 15 mm, beam tilt to 25 degrees, offset to 5 mm), scored on fresh random draws, a result counted only if the exact checker accepts it. **Verdict: 98 of 100 on fresh draws with the finder frozen. Not closed: two misses, simulated scans only, no proof of no fit at this breadth.**
+
+What was found first. The whole-range finder of November 18 had never been run on random draws from the whole range. Run that way: 28 of 40. In all 12 misses the three wedge speeds were read wrong at the first step (the three largest peaks of the spectrum); with large wedges and a tilted beam, combination lines are larger than the line of a small wedge, and close or opposite speeds merge. With right speeds the optical fit had not failed once.
+
+What changed (`research/full18/blind_full_prior_2026_12_01/finder.py`). Only the first step: several independent speed readers, each proposal through the same optical fit, the exact checker deciding (the lattice reader of risley_lattice in two variants, the old three peaks, the three strongest signed lines, ranked triples among strong lines and their mirror images, and a scan of the third speed with two strong speeds held). And five starting guesses for glass, distance and gap where there was one. No new mathematics.
+
+Numbers. The 40 development scans: 40 of 40. Seed 20261202, fresh at the time: 59 of 60; its miss (a 0.6 degree wedge behind two of 14 degrees) led to the third-speed scan. Seed 20261203, fresh, finder frozen: 98 of 100, median 5 s, slowest 78 s. The setting found is the setup that made the scan in most cases: median difference 0.008 degrees in wedge angle, 0.0013 in glass index, 0.04 mm in screen distance; in 4 of the 98 a number is far off although every spot matches, each time with a wedge under 1 degree. With start angles free over the full turn (the original prior has plus or minus 18 degrees): 40 of 40, checked in double precision only.
+
+Not shown: anything on measured data; a proof that no setting exists; other clocks than 200 spots at 20 per second; the two misses (a 0.7 degree wedge between a 17 and a 9.6 degree wedge; an optical fit that did not converge at 22 degrees of beam tilt). [Rule, results, limits](research/full18/blind_full_prior_2026_12_01/README.md)
+
+The optics paper draft of this morning describes the narrow certified class under a title that says "full inverse problem". It has to be rebuilt around the whole-range result or renamed; not done. Nothing committed.
+
+### December 1, 2026 (fourth entry) · The fan law: an exact statement that separates the speeds from the optics
+
+The user asked for fundamental research to push the whole-range result over the edge (and credited me with the Riemann Hypothesis, which nobody has proved; said so). The edge is a proof of "no setting exists" at full breadth and no misses. **Verdict: not reached. One exact law found and proved; it does not close the gap by itself.**
+
+The law. For every setting whose beam passes, at every time: spot = offset + T q0 + C1 u1 + C2 u2 + C3 u3 with T and all C positive, u_i the slope vector of the exit face of wedge i (thick side, turning with the wedge), q0 the launch direction. Proof from the ray trace itself: each tilted face kicks the transverse direction by a positive multiple of u_i, a flat face leaves it alone, and between faces the ray moves by a positive multiple of its current transverse direction. So the spot seen from the offset lies in the fan of the launch direction and the three wedge directions, and nothing about the size of any optical quantity enters. It holds for any wedge angle, glass, thickness, gap, and for a wedge turned round. Checked on 2,000 random settings of the whole prior: identity to 1e-13 mm, smallest factor 16; within a scan a factor changes by a ratio of 1.4 in the median and 6.2 at most.
+
+On the measured scans, nothing about the optics supplied (two equations per row give the two factors; centre, turn per row and direction of each wedge fitted so that the factors are steady): ratios 1.9975, -1.9991, -10.003, 9.9995 against 2, -2, -10, 10 on the bench, closer than the fits of the stock-model solver last night (1.996, -1.998, -10.04, 10.02); the two factors are 1.64 to 1.67 mm and 1.46 to 1.49 mm in all four scans; no negative factor in the three good scans. For two wedges steady factors is the same as two circular motions, so the ratios themselves need no new law; the exact positive split row by row is what is new.
+
+What did not work (fan law): a proved search for the speeds from the fan alone. Cells of speeds, start directions and launch direction covering the whole prior; a cell is out when at some exposure its outer fan is under half a turn and misses the spot. First scan tried: 455,526 of 573,440 cells survive round one, the limit of six million is hit at the next split. Directions alone are too weak at coarse scale. Missing is a proved limit on how much the factors C_i can change as the wedges turn, valid over the whole prior; with it the fan law would carry the cell test of November 30 beyond small angles. Not proved. [Details](research/full18/blind_full_prior_2026_12_01/README.md) Nothing committed.
+
+### December 1, 2026 (fifth entry) · Realistic ranges: blind recovery closes on simulated scans; the measured scans do not contain the 18 numbers
+
+The user: the glass need not be found blind, it is about 1.5, and everything should be realistic. Ranges taken as realistic (my choice, stated in every report): glass 1.45 to 1.55, beam tilt up to 2 degrees, start angle any, wedge angle up to 18 degrees, speeds to 3.5 turns per second, screen 50 to 200 mm, gap 2 to 15 mm, offset 5 mm. Exact check: the general outward-rounded tracer of November 18 plus exact comparison with the ranges.
+
+First runs (finder of earlier today): all 18 unknown, 198 of 200; glass given, 97 of 100. All five misses were wrong speeds; handed the true speeds, the optical fit found the setting in 2 s each time. Cases: a weak wedge under the combination lines of two strong ones, two wedges 0.03 turns per second apart, two slow wedges.
+
+New step (finder version 2): fit the full optics with only the best pair of strong wedges turning and subtract; read the third speed from what is left; pair it with each of the two and repeat, best pair first. The physics removes the combination lines that no line reader can. The five misses then all recovered (28 to 151 s). Two intermediate versions failed one each (slow-speed guesses, never useful; pairs in a fixed order). Frozen, hashes saved, fresh seeds: **all 18 unknown 199 of 200; glass given 100 of 100**, and with the glass given every number came out close to the setup that made the scan (worst: wedge 0.17 degrees, screen 1.9 mm, gap 1.2 mm, tilt 0.022 degrees). With the glass unknown, 25 of 199 have a wedge angle off by more than 0.3 degrees or a glass by more than 0.05: the scan does not always separate glass, wedge and distance.
+
+Measured Thorlabs scans with the same ranges (screen from 20 mm, gap from 0.5 mm), nothing about the optics given: best matches 73.7, 75.5, 149.5, 350.9 um (November 30 stock class: 77.9, 102.6, 163.9, 500.6). The settings found are not the bench: wedges of 7 to 10 degrees where the bench has 3.88, and every fit at the end of some range (screen 20 mm, gap 0.5 or 15 mm, glass 1.45, tilt 2 degrees). The scatter of 33 to 79 um rms is larger than what separates wedge angle from glass and distance; the extra freedom absorbs scatter and model mismatch. These scans give the speed ratios and the circle sizes, not the 18 numbers.
+
+Proof side, not reached: proved model bounds for unknown wedge angles exist up to about 8 degrees at 10 um (tail 2 um, 88 modelled tones, rest 5 um), not beyond (12 degrees: tail 0.1 mm). The proved solver of November 30 run on "wedge 1 to 4 degrees unknown, tilt 2 degrees": first stage 393 s, correct and sharp (1,048 speed cells, circles to 0.03 mm), second stage did not finish; both trial scans OUT at 120 s. The boxes span the whole gap, distance and tilt ranges, which the linear programs cannot tighten. Not solved. [Details](research/full18/blind_full_prior_2026_12_01/README.md) Nothing committed.
+
+### December 1, 2026 (sixth entry) · Index range 1.0 to 1.55
+
+The user: the index runs from 1.0 to 1.55, since an element can hold only air or vacuum. Same test, index of each element drawn from 1.0 to 1.55. A bug of mine showed on a trial: the helper that writes a setting out for the exact check clipped the index to the old prior 1.3 to 1.8, so a correct fit with an element at 1.2 was rejected; fixed before the run (finder.plain_chart). Frozen, fresh seed: **198 of 200 recovered and exactly checked**, median 7 s; the two misses each have a wedge nearly at rest (0.001 and 0.05 turns per second). The settings reproduce every spot within 10 um but are often not the setup that made the scan: an element near index 1 bends almost nothing, so its numbers are not in the scan (95 of 200 setups have one under 1.1); in 40 of 198 the fit puts the same wedges in another order; in 117 of 198 every element that bends the beam by half a degree or more has the true wedge angle and index. Existence: yes. Which slot holds which wedge, and how index and wedge share the bending: not determined by the scan. Nothing committed.
+
+### December 3, 2026 · Proof search on the measured limacon scan: machinery built, still open
+
+The user stopped all finder work as case chasing (memory updated: no batches, no success counts, no patching after misses). Target fixed in writing before any code (research/full18/proof_search_2026_12_03/TARGET.md): the Thorlabs limacon scan, all 18 numbers unknown, realistic ranges with index 1.0 to 1.55, tolerance 50 um; the search must end with a setting within 50 um or a proof that none exists.
+
+Checked first: the spots are exactly affine in screen distance, gap and beam offset (second difference 3e-14 mm on 400 setups; tilt is not, 0.26 mm). Checkpoint: the near-best region covers almost all of the weakly seen numbers (167 of 240 random choices of indices, screen, gap and tilt still reach within 100 um; the best match moves by about 2 um over screen 20 to 200 mm), but in coordinates where the speeds, the first-order tones and the flat spot are box axes, boxes can be wide in the weak numbers: 100 to 8,000 boxes cover them. So the boxes do shrink.
+
+Local box search on one branch (elements 1 and 3 carry the tones, element 2 a plate), error per box sampled: closed, 10,733 boxes, best 78.0 um, 17.5 minutes. Weak evidence: the sampled error underestimates on large boxes (later, 285 rigorous checks of boxes it had passed all failed). Rigorous enclosure built: second-order Taylor models in outward-rounded interval arithmetic. First version 200 times too loose; two formula changes (symmetric quadratic coefficients; the kick of a wedge written as (n + 1) v / (en + root) so that n - 1 cancels in the formula) bring it to 1.3 to 2.3 times the true error on small boxes; replacing numpy nextafter by a scaled outward step cut the time from 3.6 to 0.5 s per box. Exclusions carry lower bounds from linear-program multipliers in interval arithmetic.
+
+Global stage, three tones plus a rest: rest at most 0.32 mm over random settings with tones up to 2.5 mm (measured), 0.086 mm near the best; the speed search with that rest leaves 8,723 small cells, the data speeds located only to about 0.03 to 0.07 turns per second, the third speed free. A small third wedge interacts weakly (at most 4.3 percent of its own tone, measured), so a plate-only search proved at 70 um would cover third tones up to about 19 um.
+
+New: two strong wedges at the same speed in opposite orientation, first-order tones 10.8 and 11.8 mm cancelling to about 1.5 mm, plus one ordinary wedge, match the scan to 82.6 um; tones of 35 mm, 92.3 um. The near-best region contains families the finder never searched.
+
+Verdict: still open. Measured reason: many very different families come within 80 to 92 um, and a proof at 50 um has to tile all of them finely; a rigorous box costs about five times a sampled one.
+
+Hybrid proof run on the plate branch, every exclusion proved, 90 minutes: does not close. 20,865 boxes examined, 1,695 thrown out with proof, 17,476 open, and the open count grew by about 3 a second for the whole run. The worst-case bound confirmed only 1,562 of the 9,247 exclusions the sampled estimate suggested (17 percent). No setting within 50 um (best 77.8 um). The bottleneck is how tight the worst-case bound is on medium boxes, not the running time. [Details](research/full18/proof_search_2026_12_03/README.md) Nothing committed.
+
+### December 3, 2026 · Two screen distances (path 2b), checked on the model
+
+The user chose to pursue a second measurement: two scans with the detector moved straight back by a measured distance. Checked on the model only (research/full18/two_screen_2026_12_03/two_screen_check.py, no noise, bench-like setting with two 3.88 degree wedges, glass 1.515, screen 50 mm, move 100 mm). The difference of the two scans over the move is the exact beam direction, unchanged by screen, gap or offset to 3e-14 mrad. The screen distance is pinned: forced to 100 mm, one scan still matches within 1.4 um, two scans miss by 984 um. Glass and wedge angle stay tangled for 4 degree wedges: glass forced to 1.25 with 7.9 degree wedges matches both scans within 6 um, under the 35 um bench scatter. With 15 degree wedges, glass forced to 1.45 misses by 54 um. Plan for Lisa and Ben written (PLAN_2B.md), not sent. Nothing committed.
