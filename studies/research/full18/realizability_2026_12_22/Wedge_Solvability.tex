@@ -1,0 +1,354 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.94in,top=1.02in,bottom=1in,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,booktabs,array,xcolor,fancyhdr,hyperref}
+\definecolor{navy}{HTML}{12344D}
+\definecolor{accent}{HTML}{006B66}
+\definecolor{graytext}{HTML}{506473}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdftitle={Can one Risley scanner produce a prescribed scan?},pdfsubject={Finite-horizon realizability with latent exposure times}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{graytext}WEDGE\quad / \quad COUPLED VECTOR SNELL}
+\fancyhead[R]{\small\sffamily\color{graytext}RESEARCH NOTE\quad 22 DEC 2026}
+\fancyfoot[L]{\small\sffamily\color{graytext}Physical realizability \quad / \quad Research draft for review}
+\fancyfoot[R]{\sffamily\color{navy}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newcommand{\pg}[2]{\clearpage\phantomsection\addcontentsline{toc}{section}{#2}{\sffamily\bfseries\color{accent}#1\par}\vspace{3pt}{\LARGE\sffamily\bfseries\color{navy}#2\par}\vspace{3pt}}
+\newcommand{\head}[1]{\par\vspace{3pt}{\large\bfseries\sffamily\color{navy}#1}\par\nobreak}
+\newcommand{\key}[1]{\textbf{\color{accent}#1}}
+\newcommand{\R}{\mathbb R}\newcommand{\Q}{\mathbb Q}
+\newcommand{\T}{\mathbb T}\newcommand{\eps}{\varepsilon}
+\newcommand{\abs}[1]{\left|#1\right|}
+\newcommand{\norm}[1]{\left\|#1\right\|}
+\newcommand{\yes}{\textsf{YES}}\newcommand{\no}{\textsf{NO}}
+\newcommand{\done}{\hfill\(\square\)}
+\begin{document}
+{\sffamily\bfseries\color{accent}INVERSE PROBLEMS \quad / \quad THREE ROTATING WEDGES\par}
+\vspace{6pt}
+{\fontsize{26}{30}\selectfont\sffamily\bfseries\color{navy}Can one Risley scanner produce\\a prescribed scan?\par}
+\vspace{3pt}
+{\large\color{graytext}An exact decision with unknown exposure times and a finite deadline\par}
+\vspace{6pt}
+Give the scanner a finite list of target spots, a coordinate tolerance and a time budget. Its three motors must each run at one constant speed. The scanner may choose when to hit each spot. Can one choice of all eighteen settings do it?
+
+\head{The main result}
+\key{Theorem A.} For either of the two hardware ranges on page 2, this problem has a terminating mathematical decision procedure for every finitely encoded rational input with a finite deadline. It covers exact hits, equality at the tolerance, strict forward traversal, repeated target spots, stationary motors and unspecified order. A positive answer gives a finite exact description of the scanner and exposure times. A negative answer excludes every admissible scanner.
+
+This result uses the complex Schanuel statement and Miller's decidability theorem. Pages 4--5 supply the reduction between them. Its exact implementation cost could be prohibitive. The argument here has not been formalized or independently reviewed.
+
+\head{What controls the computation}
+\key{Theorem B.} At a fixed horizon and motor bound, the record can be processed using polynomially many exact queries of bounded format. Each query mentions a bounded number of readings, independent of the length of the scan. Its bit cost can still depend heavily on the precision of the input.
+
+\key{Theorem C.} Given any positive error allowance \(\eta\), a separate algorithm constructs a strict physical scanner within \(\eps+\eta\) or proves that none fits at \(\eps\). It takes polynomial bit time in record length, input bits, numerical motor travel and \(\log^+(1/\eta)\) for the fixed model. It uses real algebraic computation alone. The exponent and constants are large.
+
+\key{Theorems D and E.} A single optical design covers any ordered list in a centered 78 mm radius disk under the December assumptions. For long enough lists and small positive tolerances, the worst required physical duration has sharp order \(m/\eps\), even allowing the hardware to be redesigned per list. See pages 12--14.
+
+\head{Where the result stops}
+With unlimited waiting the infimum is algebraic for algebraic data. Page 10 gives a finite waiting bound above that infimum. Exact attainment at the infimum without any deadline is a separate problem. No practical worst-case runtime for a full hardware search is claimed. No recovery of the original instrument is required.
+
+\pg{01 \quad / \quad MODEL}{What a physical hit means}
+Write the twelve static settings as three signed wedge tangents, three indices, a common gap \(g\), a screen distance \(d\), a two-component launch slope \(b\) and a two-component source position \(p_0\). Three independent starting phases and speeds complete the scanner \(s\). The \(j\)th instantaneous slope vector is
+\[
+ u_j(t)=\tan(a_j)(\cos(\phi_j+2\pi N_j t),\sin(\phi_j+2\pi N_j t)).
+\]
+Angles in formulas are radians. Speeds are turns per second. Both ranges allow \(\abs{N_j}\le 3.5\), source offsets up to 5 per axis, thickness 3 and source distance 6. Lengths are in consistent model units, millimetres for December.
+\begin{center}\small
+\begin{tabular}{@{}lcc@{}}\toprule
+Setting & October & December\\\midrule
+Wedge and starting phase & both \([-18^\circ,18^\circ]\) & \([0^\circ,18^\circ]\), full phase\\
+Index of each element & \([1.3,1.8]\) & \([1,1.55]\)\\
+Gap and screen distance & \([2,15]\), \([50,200]\) & \([0.5,15]\), \([20,200]\)\\
+Launch angle per axis & \(\pm25^\circ\) & \(\pm2^\circ\)\\\bottomrule
+\end{tabular}
+\end{center}
+The entry position and transverse momentum at stage one are \(p=p_0+6b\) and \(q=b/\sqrt{1+\norm b^2}\). At each stage take \(G=g,g,d\) respectively. For the current slope \(u\), index \(n\) and input \(p,q\), set
+\[
+ H=\sqrt{n^2-\norm q^2},\quad \nu=n^2-1,\quad P=H-u\cdot q,\quad
+ D=P^2-\nu(1+\norm u^2).
+\]
+Use the forward root. Compute the kick, new momentum and axial travel by
+\[
+ k=\frac{\nu}{P+\sqrt D},\quad q'=q+ku,\quad z'=H-k,\quad
+ S=\frac{3+u\cdot p}{1-u\cdot q/H},\qquad
+ p'=p+S q/H+(3+G-S)q'/z'.
+\]
+Require \(H,P,D,z',S,3+G-S>0\) and forward unit external rays. The third \(p'\) is \(F\). These formulas include the actual tilted exit intersection. In particular an air element has zero kick when allowed. All instantaneous tests are semialgebraic in static settings and unit phase pairs by introducing nonnegative roots and retaining denominator signs.
+
+\key{Timing.} For \(m\ge1\), seek \(0\le t_1<\cdots<t_m\le T\) with
+\(\norm{F(s,t_i)-y_i}_\infty\le\eps\) at every hit. An unordered scan allows a permutation, still with distinct times. All guards apply at exposures. Transit through unobserved orientations is unrestricted. A deadline means time from the phase origin, not an unlimited delay before starting a bounded scan. Input numbers are rational unless stated otherwise. A finite empty list is trivially feasible.
+
+\pg{02 \quad / \quad ELIMINATING THE EXPOSURE LIST}{Replace times by a sequence of sets}
+For a fixed scanner define
+\[
+ A_i(s)=\{t\in[0,T]:\text{all physical guards hold and }
+                         \norm{F(s,t)-y_i}_\infty\le\eps\}.
+\]
+At a finite deadline each set is definable using only bounded trigonometric arguments. Such sets on a line are finite unions of intervals and points, by o-minimality of restricted analytic functions. A tangency can leave a single admissible instant. Dropping it would change the answer.
+
+\head{Construct the sequence}
+Sort the union of the boundaries of the \(A_i\), including \(0,T\). Retain each distinct boundary as its own point and every nonempty open interval between consecutive boundaries as a separate atom. For each atom store the indices \(i\) that accept it. Membership is constant throughout every open atom. Each point can supply one hit. An open interval can supply up to \(m\) distinct hits.
+
+\key{Ordered readings.} Process atoms from left to right. Keep the largest prefix length \(r\) already assigned. At a point take reading \(r+1\) if accepted. On an open interval take the longest consecutive block starting at \(r+1\) that it accepts. Stop successfully when \(r=m\).
+
+\emph{Proof.} Suppose a competing assignment enters with prefix \(r'\le r\). At a point it can gain at most one. If it overtakes \(r\), it had to enter with \(r\) and take the same accepted point. In an interval any assignment that overtakes \(r\) accepts every index from \(r+1\) through its new endpoint. Greedy reaches at least that far. Induction proves the invariant. For \(k\) hits in \((a,b)\), use the ordered times \(a+j(b-a)/(k+1)\) for \(1\le j\le k\). \done
+
+\key{Unordered readings.} Join each reading to its accepted atoms. A capacitated matching of size \(m\) is necessary and sufficient. A failed matching has a Hall obstruction, a subset of readings whose neighboring atoms have insufficient total capacity. A successful allocation is realized by the same interval construction. Equal coordinates in different input rows remain different vertices.
+
+\head{Why this eliminates growing dimension}
+We next decide which sequences can arise as the eighteen settings vary. Each row contributes finitely many endpoints, each anchored to that row alone. Comparing two endpoints involves just their two rows. This makes it possible to keep the expensive continuous search independent of the number of unknown exposure times. The sequence test by itself says nothing about other scanners.
+
+\pg{03 \quad / \quad EXACT DECISION}{How to certify an exact zero}
+Miller's characterization [1, Theorem 0.1 and Definition 11.2] applies to sine and cosine restricted to rational compact boxes. Its approximation oracle is effective by Taylor bounds and subdivision. Its precision oracle asks if a coordinate on a nonsingular implicit section vanishes identically. We give the reduction explicitly because a numerical approximation cannot settle that question.
+
+\head{An isolated regular point}
+Let \(x^*\in\R^n\) be the unique root in a specified open box of a square system \(P(x)=0\) with invertible Jacobian. Each entry is a rational polynomial in \(x,\sin x,\cos x\) componentwise. To decide if a further such expression \(h\) vanishes, search in parallel for a nonzero enclosure and a zero certificate. For the former the root can be enclosed arbitrarily tightly by enumerating smaller certified contraction boxes. For the latter proceed as follows.
+
+Enumerate integers \(0\le r\le n\), full column rank integer matrices \(B\) of size \(n\times r\), and \(r\) equation indices \(I\). Put \(x=Bu\). Lift to \(p=(u,c,s)\) with \(c_j^2+s_j^2=1\). Replace \(\exp(i(Bu)_a)\) by \(\prod_j(c_j+i s_j)^{B_{aj}}\), using conjugates for negative powers. Denote the lifted polynomials by tildes. Search for
+\begin{enumerate}
+\item a rational box certifying a root of \(P_I(Bu)=0\) by contraction, mapped inside the specified root box, and
+\item a rational open neighborhood enclosing its lift on which the following implication holds, as decided by real algebraic elimination:
+\[
+ \widetilde P_I=0,\quad c_j^2+s_j^2=1\ (\forall j)
+ \ \Longrightarrow\ \widetilde P=0,\quad\widetilde h=0 .
+\]
+\end{enumerate}
+These tests certify the correct root by uniqueness. Test the zero vector directly for \(r=0\). No guessed rational dependence needs to be trusted.
+
+\head{Why the search succeeds}
+When \(h(x^*)=0\), take a rational basis of the coordinates of \(x^*\), scaled to clear denominators, giving \(x^*=Bu^*\) with \(\Q\)-independent entries of \(u^*\). Some \(r\) rows give an invertible restricted Jacobian because \(DP(x^*)B\) has rank \(r\). A contraction certificate then exists on a small enough box with an approximate inverse. The circle equations and selected lifted equations have joint rank \(2r\) at the lift, by restricting their differentials to the genuine trigonometric graph.
+
+\pg{04 \quad / \quad EXACT DECISION}{From a regular point to any record}
+Near the lift the selected algebraic equations thus define a smooth manifold of dimension \(r\) in \(3r\) variables. Complex Schanuel [2,3] applied to \(i u^*_j\) gives
+\[
+ \operatorname{trdeg}_{\Q}\Q(u^*,\cos u^*,\sin u^*)\ge r .
+\]
+Indeed adjoining \(i\) is algebraic. On a rational neighborhood where the rank holds, the relative boundary of the common extra zero set in this manifold is a rational semialgebraic set of dimension less than \(r\). Every point of such a set has transcendence degree less than \(r\), by semialgebraic cell decomposition. The lift therefore lies in its relative interior. This proves that the required rational neighborhood exists, completing the zero test.
+
+\head{The precision oracle}
+Take an implicit graph over an open connected rational box. Include coordinates fixed on faces by their rational fixing equations. Choose a rational base point and append equations fixing the base there for the isolated test only. This gives a square nonsingular anchor. Sine and cosine derivatives in Miller's input reduce to signed coordinate sines and cosines, including at fixed slots.
+
+Use formal variables \(x,c,s\) and polynomial derivations \(L_j=\partial_{x_j}-s_j\partial_{c_j}+c_j\partial_{s_j}\). For the original graph equations \(P\) with dependent slots \(D\), put \(J=(L_jP)_{j\in D}\) in columns. For each free slot \(a\) form
+\[
+ V_a=(\det J)L_a-\sum_{j\in D}(\operatorname{adj}(J)L_aP)_j L_j .
+\]
+On the graph this is the base derivative scaled by \(\det J\ne0\). Start with the tested coordinate and close its polynomial ideal under all \(V_a\), appending derivatives of generators until no change occurs. Ideal membership is effective and the polynomial ring is Noetherian. Leibniz's rule gives differential closure.
+
+Test the finite generating list at the anchor by page 4. Vanishing of all generators there is equivalent to vanishing of all iterated derivatives there. Induction on order removes the nonzero scaling factors. Analyticity on the connected base gives precisely the required identity. The point case needs only the anchor test.
+
+\head{Conclusion of Theorem A}
+Miller's two oracles are now supplied. Restrict trig to integer boxes covering the required arguments and define \(\pi\) as the unique sine zero in \((3,4)\). The finite-horizon formula on page 2 is decidable. Algebraic data use isolating predicates. A witness can be defined coordinate by coordinate in the projected feasible set, choosing the first component and a point in it by definable endpoints. Bisection with exact queries evaluates it. This also permits a universal physical guard on \([0,T]\) in Theorem A alone.
+
+\pg{05 \quad / \quad BOUNDED FORMAT}{How many continuous queries are needed?}
+Fix the motor bound and a finite upper bound on the deadline. This keeps the analytic function family fixed. The input length \(m\), spots, tolerance and deadline inside this range can vary.
+
+\key{Lemma.} For \(s\) instances of a fixed finite list of definable predicates on \(k\) real variables, all realizable truth vectors can be enumerated with witnesses using \(O(s^k)\) candidates and \(O((s+1)^{k+1})\) bounded-format exact queries, with constants depending on the families and \(k\). Each output candidate can be described using a bounded number of input instances.
+
+\emph{Proof.} Write a point as \((x,y)\), with \(y\) scalar. Every one-predicate fiber in \(y\) has a uniformly bounded number of boundary points by o-minimality [4]. A bound can be found by asking successive universal first-order questions, with all family parameters quantified. The \(j\)th such point is a definable partial function of \(x\) and one predicate instance.
+
+For any sought point, use as anchor either the last boundary of the combined fibers at or below \(y\), or the region near \(-\infty\) if none exists. In the first case choose one defining instance, its boundary index and either evaluation at that point or truth immediately to its right. In the second case take eventual truth at \(-\infty\). There are \(O(s+1)\) choices. For each, recurse in \(k-1\) dimensions on these \(s\) induced predicates and anchor existence. Each predicate uses the same anchor and its own instance. This is a fixed finite list of new formula templates. The zero-dimensional base directly tests each predicate.
+
+At a returned base point discard undefined anchors. For a right-hand region take the midpoint to the next larger boundary or advance by one if none exists. For a leftmost region use one below the minimum boundary or zero if there are none. Finding the neighbor takes \(O(s+1)\) comparisons since each fiber has boundedly many boundaries. The chosen neighbor adds at most one witness parameter per level. Thus every reported vector is realized and every sought vector is recovered. Induction gives the bounds, allowing repeated outputs. \done
+
+\head{Application to the scanner}
+Encode each row's boundary list and membership on and between its own boundaries, then compare endpoints from pairs of rows. With \(s=O(m^2)\) these predicates determine the entire sequence on page 3. If any speed is nonzero, increase all speeds by one common factor until a cap is reached and divide all times by that factor. This preserves the hits. Six faces of dimension 17 and the stationary family of dimension 15 suffice. Thus \(O(m^{34})\) candidates and \(O(m^{36})\) queries suffice. This proves Theorem B. These large bounds count queries, not bit operations. A prescribed nonzero time or minimum spacing would preclude this normalization.
+
+\pg{06 \quad / \quad A SEPARATE ALGEBRAIC ALGORITHM}{Decide to a requested error margin}
+Here is a route independent of the transcendence result. Use a positive rational \(\eta\) and seek one of two valid outcomes, a physical fit at \(\eps+\eta\) or impossibility at \(\eps\). Both can be correct in the overlap. The timing constraints stay exact throughout. Let \(V\) be the common speed cap.
+
+\head{Step 1. Approximate only the rotations}
+Choose rational \(\rho>0\) from pages 8--9 so that a change of chord at most \(\rho\) per rotor can be absorbed within \(\eta\) by one common wedge contraction. Use a rational polynomial pair \(C_j(N_j,t)\) within \(\rho/2\) of \(\exp(2\pi iN_jt)\) on the entire box. Use exact unit starting orientations, multiplied into these pairs. This requires degree
+\[
+ d_0=O(1+VT+\log^+(1/\rho)).
+\]
+Indeed approximate \(\pi\) to error \(\rho/[16(1+VT)]\) or smaller. The resulting angular error is at most \(\rho/8\). For \(\abs x\le 8(1+VT)\), the complex Taylor remainder through degree \(l-1\) is at most \(\abs x^l/l!\le(e\abs x/l)^l\) by the real integral remainder. Choose \(l\ge 16e(1+VT)\) and \(2^{-l}\le\rho/4\). Rational bounds on \(\pi\) follow for example from the arctangent series and Machin's identity. Total degree in \((N,t)\) is at most twice the series degree.
+
+\head{Step 2. Use an outer test on each row}
+Allow a triple of true unit phases within \(\rho/2\) per rotor of those polynomial pairs. Ask whether \emph{some} such triple gives a weak physical hit at the original tolerance. Denote this predicate by \(U_i(s,t)\). A weak hit retains the forward branch and allows the three guards on page 8 to be zero. Eliminate its local phase and ray variables once using the six approximate components as placeholders. The number of variables and degrees before substitution are absolute constants. Substitute the rational polynomials only afterwards.
+
+\head{Step 3. Decide the joint sequence}
+A sign-invariant cylindrical algebraic decomposition with time last gives a stack of points and intervals above every scanner cell [5]. Include \(t\) and \(t-T\) in the sign list. Use page 3 on each stack. If all fail, every true scanner fails at \(\eps\). Otherwise choose an algebraic sample scanner, hits and witnessing phases. The true phases at \emph{these same times} are within \(\rho\) of the witnesses. Contract once for the whole scan. Page 8 proves strict feasibility at \(\eps+\eta\).
+
+\pg{07 \quad / \quad UNIFORM PHYSICAL CONTROL}{One change works for the entire scan}
+For a unit phase pair use Euclidean chord distance. For any static setting and any family of weak rays, change the phases by at most \(\rho\) in each coordinate pair. There is a common contraction of the three wedge tangents giving strict rays with screen displacement at most \(C\rho^{\alpha^3}\), for all sufficiently small \(\rho>0\). Here \(\alpha=1/2\) in October and \(1\) in December. The constants depend only on the prior.
+
+\head{The three guards}
+At fixed input \(p,q\) define
+\[
+ f=P-\sqrt{\nu}\sqrt{1+\norm u^2},\quad A=3+u\cdot p,\quad
+ B=GH-u\cdot(Hp+(G+3)q).
+\]
+These are positive for a strict hit and nonnegative for a weak one. Indeed \(B=P(3+G-S)\). In October \(P\) is bounded below on the weak branch by \(\sqrt{\nu}\), and \(k\le\sqrt{\nu}\). Thus \(z'\ge\sqrt{\nu+z^2}-\sqrt{\nu}>0\) with \(z=\sqrt{1-\norm q^2}\). Induction over three stages gives a uniform positive bound. In December page 9 bounds \(P,D,z'\) away from zero even at \(n=1\). In both cases the weak graph is compact, with bounded positions and continuous outputs.
+
+The first guard is concave in \(u\), the others affine. At zero slope each is uniformly at least some \(a>0\). Consequently replacing \(u\) by \((1-\lambda)u\) buys margin \(a\lambda\) at the original input. Let \(L\ge1\) bound the Lipschitz constants of the guards in state and slope. A stage on weak inputs is uniformly H\"older with exponent \(\alpha\) and constant \(M\ge1\), since only \(\sqrt D\) can lose a half power. These constants admit rational upper bounds by fixed-dimensional real elimination. Use a rational lower bound for \(a\), and let \(U\ge1\) bound slope magnitudes.
+
+\head{Propagate a bound, without knowing any actual clearance}
+With initial state error \(E_0=0\) set
+\[
+ \lambda_j=2L(E_{j-1}+U\rho)/a,\qquad
+ E_j=M(E_{j-1}+U\rho+U\lambda_j)^\alpha .
+\]
+Take \(\rho\) small enough that all \(\lambda_j<1\). After contraction the new input and phase cost at most \(L(E_{j-1}+U\rho)\) in any guard, leaving strict clearance. Comparing the two weak-domain outputs now gives the stated \(E_j\). Induction yields \(E_3\le C\rho^{\alpha^3}\). Round bounds upwards if needed. Thus \(\rho=c\min(1,\eta)^8\) in October or \(c\min(1,\eta)\) in December suffices for some positive rational \(c\). No data-dependent minimum clearance enters.
+
+\pg{08 \quad / \quad EXPLICIT CONSTANTS}{A checked bound for December}
+\small
+For \(0<\rho\le1/100\) multiply the wedge tangents respectively by
+\[
+             1-5\rho,\qquad 1-32\rho,\qquad 1-50\rho.
+\]
+The resulting screen displacement is at most \(20{,}000\rho\) mm. The constants are conservative. Here are the details behind the rational checker.
+
+Use \(U=.325\) as the actual slope bound on this page, and \(N=1.55\) for the largest index. Momentum and axial bounds \(Q,Z\) start at stage zero. The kick bounds \(K\) start at stage one.
+\[
+ Q=(.050,.238,.445,.6935),\quad Z=(.998,.971,.895,.720),\quad K=(1.051,1.157,1.390).
+\]
+At stage \(j\), write \(q_*=Q_{j-1},\,z_*=Z_{j-1},\,Q'=Q_j,\,Z'=Z_j\).
+For \(n=1,N\) the checker verifies
+\[
+ 2K_j(\sqrt{n^2-q_*^2}-Uq_*)>n+1+(1+U^2)K_j^2(n-1).
+\]
+Concavity extends this to the full index interval. The kick quadratic is negative at \(K_j(n-1)\) for \(n>1\), hence \(0\le k\le C=.55K_j\) with positive discriminant. At \(n=1\) use \(P>0\) directly. The inequalities \(q_*+UC<Q'\), \(z_*>C\), \(Q'^2+Z'^2<1\) propagate the bounds. Entry norms are at most \(A=(7.4,11.9,21)\), by the source box followed by increments bounded by \(18Q'/Z'\) for the first two physical stages.
+
+Let \(e,x\) bound the entering position and momentum errors divided by \(\rho\), starting at zero. Write \(a=A_j,\ v=q_*/z_*,\ b=z_*^{-3},\ [l,L]=\operatorname{range}(G),\ r=1+3/l\). Normalize the traversal guards to \(1+u\cdot p/3\) and \(1-u\cdot(p/G+(1+3/G)q/H)\). Contraction by \(1-\lambda\rho\) leaves both positive if
+\[
+ \lambda>\max\{(Ue+aU)/3,\ Ue/l+Urbx+(a/l+rv)U\}.
+\]
+Indeed the slope direction change costs at most \(U\rho\) and the map \(q\mapsto q/H\) has derivative norm at most \(b\). For total slope error \(w\rho=U(1+\lambda)\rho\) put \(R=Z'-UQ'>0,\ B_0=1-Uv>0\). The following bound the outgoing momentum, axial travel and position errors divided by \(\rho\):
+\begin{align*}
+ y&=x+Cw+(UC/R)((U+v)x+(q_*+CU)w),\\
+ D_S&=(Ue+aw+(3+Ua)(vw+Ubx)/B_0)/B_0,\\
+ e'&=e+(v+Q'/Z')D_S+(3+L)\max(bx,y/(Z')^3).
+\end{align*}
+Differentiate the kick quadratic using \(\sqrt D=z'-u\cdot q'\ge R\) along the segment of input momenta and slopes, which remains inside the same norm bounds. For \(D_S\) subtract the two quotients for \(S\). For \(e'\) the two nonnegative flight lengths sum to \(3+G\). Successive upper bounds for \((e',y)\) are \((30,1.25),(420,10),(20000,33)\). The checker verifies all inequalities with fractions.
+\normalsize
+
+\pg{09 \quad / \quad COST AND DURATION}{What the error allowance buys}
+\head{Bit complexity of Theorem C}
+The local real quantifier elimination on page 7 has fixed format. After substitution there are \(O(m)\) polynomial tests of degree \(O(d_0+1)\), with coefficient bit size polynomial in \(d_0\), input bits and \(\log^+(1/\eta)\). Factorials, rational powers and the bounds on \(\pi\) have this size. Use finitely many rational circle charts or retain unit pairs as separate variables. The dimension of the global algebraic problem is constant, including its one time coordinate. Fixed-dimensional cylindrical decomposition has polynomial bit cost [5]. Reading assignments and exact samples have polynomial cost as well. This proves Theorem C.
+
+For an interval of possible optimal errors, let \(e_T\) be the strict physical infimum and \(b_T\) the infimum of the outer test with the same timing rule. Both are finite for a nonempty time domain, since the flat centered scanner works at sufficiently large tolerance. Then
+\[
+                         b_T\le e_T\le b_T+\eta .
+\]
+Carry tolerance as a first projection variable to compute \(b_T\) and its endpoint status. A strict time order can make an infimum unattained. Testing at \(\eps\) and at \(\eps-\eta\) when nonnegative, or comparing these brackets at successively smaller \(\eta\), decides every strict separation from \(e_T\). Use Theorem A for the remaining contact. If \(T=0\) and \(m>1\), strict time order fails immediately.
+
+\head{A finite wait above the free-time infimum}
+When any waiting is allowed, minimize the maximum error over common static settings and independent unit phases per row, using weak physical guards. Call the minimum \(e_\infty\). Compactness gives a minimizer. Real elimination per row and then in the twelve common settings computes it. It is a lower bound for every finite duration.
+
+Take \(\rho\) from page 8 or 9 for allowance \(\eta\). Choose integer \(D_0\ge 4/\rho\), phases initially zero, and speeds \(V(1,1/D_0,1/D_0^2)\) with \(V>0\). For target turns \((a,b,c)\in[0,1)^3\) choose \(q\) modulo \(D_0\) nearest to \(D_0 b-a\), then \(p\) modulo \(D_0\) nearest to \(D_0 c-(a+q)/D_0\), using residues from zero. At
+\[
+                  t=(a+q+D_0p)/V
+\]
+the first coordinate is exact and each other chord error is at most \(\pi/D_0\). Ties can be taken either way. Put successive rows in successive periods of length \(D_0^2/V\). The same contraction works for them all. Thus \(T\ge mD_0^2/V\) implies \(e_T\le e_\infty+\eta\) with a physical witness, proving equality of the unrestricted infimum with this minimum. The construction can use rational approximations to the target turns inside the spare chord margin.
+
+\pg{10 \quad / \quad OTHER CLOCKS}{An exact solution for an unknown tick}
+An equal-step recording with missing timestamps is different from one in which each exposure can be chosen independently. Suppose integer tick indices \(0=k_1<\cdots<k_m=K\) are known, with a common unknown duration per step. Assume the phase prior applies at the first reading. Allow a permutation when the rows are unordered. For \(K=0\) use the one-reading test.
+
+\head{The entire duration frontier}
+Use unit complex steps \(w_j\). Orientations at tick \(k\) are initial orientations multiplied by \(w_j^k\). Every optical predicate is semialgebraic, including equality and strict guards. Put
+\[
+                  c=\min_{1\le j\le3}\operatorname{Re} w_j .
+\]
+Project the feasible step and hardware set onto \(c\), retaining endpoint information. If empty, there is no scan on this pattern of ticks. Otherwise let \(c_*\) be its supremum. The infimum total duration is exactly
+\[
+                        T_*=\frac{K\arccos c_*}{2\pi V}.
+\]
+For a given step duration \(\Delta>0\), the least absolute speed producing \(w_j\) is \(\arccos(\operatorname{Re} w_j)/(2\pi\Delta)\), by the principal argument. Taking the largest of these three requirements proves the formula. Slowing every motor together preserves the pattern at any longer duration. A positive endpoint is feasible precisely when \(c_*\) is attained. Zero is excluded if \(K>0\). For a positive rational deadline \(T\), the extra test is \(c\ge\cos(2\pi VT/K)\) if \(VT/K<1/2\), and no extra test otherwise. The threshold is algebraic for rational \(V,T\). Its encoding cost matters.
+
+\head{Shuffled rows}
+At every setting form the bipartite graph of compatible readings and ticks. A perfect matching exactly characterizes feasibility. A sign decomposition for all row--tick predicates, with \(c\) first, fixes that graph on each cell. Keep projected cells with a successful matching. No enumeration of all permutations is needed. For fixed clock algebraic description this is polynomial in \(m\), bit size and numerical \(K\) at fixed dimension. Large binary tick indices can make the degree costly.
+
+\head{What remains without any timing bound}
+For independently timed readings, if \(\eps>e_\infty\) use page 10. If \(\eps<e_\infty\), no fit exists. At equality a sequence of ever better fits need not yield a timed witness. Searching integer deadlines by Theorem A semidecides existence. It gives no finite general stopping rule for rejection at that unbounded endpoint. The separate notes examine additional exact tests for this case.
+
+\pg{11 \quad / \quad A DIRECT CONSTRUCTION}{Every ordered list in a 78 mm disk}
+\key{Theorem D.} Use the December model. For any \(\eps>0\) in millimetres, put \(D_0=\lceil200/\eps\rceil\). One fixed optical design with two active elements can reproduce every ordered list of \(m\) targets in the centered closed disk of radius 78 mm, within \(\eps\) Euclidean error per spot, by time
+\[
+                 T=\frac{mD_0}{V},\qquad V=3.5\ \text{turns per second}.
+\]
+Only the exposure times depend on the pattern. Continuous validity of all ray guards holds for this design. No aperture or acceleration limit has been added. The bound is conservative, about 95 minutes per spot at \(10\,\mu\mathrm m\).
+
+\head{Geometry}
+Launch on axis at the center. Take indices \(1.55\), gap \(0.5\), screen distance \(200\), and slopes \(0,0.30,w\) with \(0.3168\le w\le0.317\). The middle wedge points along \(+x\) for the reference calculation. Apply page 2. At the final entrance \(q,p\) point along \(+x\), with \(\norm q<.18,\ \norm p<.10,\ H>1.539\). For all relative angles, \(k<.64,\ \norm{q'}<.39,\ z'>.92,\ 0<S<3.2\) at the final stage. Indeed at slopes at most \(.32\) the quadratic for the kick is negative at \(.64\) since
+\[
+        2(1.539-.32\cdot.18)\cdot.64>1.55^2-1+(1+.32^2)\cdot.64^2.
+\]
+The first active kick is similarly bounded by \(.60\). Both axial travels there are positive, since the beam hits its exit vertex.
+
+With the active elements opposed, the signed \(x\)-spot is positive at \(w=.3168\) and negative at \(w=.317\). With them aligned, it exceeds \(78\) throughout the interval. These are directed interval inequalities checked by \texttt{disk.py} using page 2. Take any intermediate root giving zero in opposition. It is selectable algebraically. As relative angle varies continuously from opposition to alignment, every radius from 0 to 78 is reached. Simultaneous rotation rotates the entire result. This proves disk coverage with free phase pairs.
+
+\head{Constant speeds}
+Fix zero initial phases and speeds \(0,V,V/D_0\). If the desired active phases in turns are \(a,b\in[0,1)\), choose \(r\in\{0,\ldots,D_0-1\}\) nearest to \(D_0 b-a\) modulo \(D_0\). At time \((a+r)/V\) the middle wedge has its exact phase, the last misses by at most \(\pi/D_0\) radians. Add successive periods \(D_0/V\) for the ordered list. The following bound finishes the proof.
+
+\pg{12 \quad / \quad SHARP WORST-CASE ORDER}{How much waiting can be avoided?}
+\head{Sensitivity of the last stage}
+Use dots for derivatives with respect to the final angle in radians. Let \(R_0=.92-.32\cdot.39\). Differentiating the kick quadratic at constant slope magnitude gives \(\abs{\dot k}\le .64\cdot .18\cdot .32/R_0\), since \(\sqrt D=z'-u\cdot q'\). Thus
+\[
+ Y=.64\cdot.32+.32\cdot.64\cdot.18\cdot.32/R_0\ \ge\norm{\dot q'} .
+\]
+The travel derivative is at most \((.032+3.2\cdot.12\cdot.32)/.96\). Hence
+\[
+ \norm{\dot p'}\le(.12+.39/.92)(.032+3.2\cdot.12\cdot.32)/.96
+                 +203Y/.92^3 <58 .
+\]
+The error is less than \(58\pi/D_0<\eps\). This leaves room to approximate all desired phases. The construction is deterministic and permits arbitrarily many repeated targets. \done
+
+\head{A lower bound for all admissible designs}
+\key{Theorem E.} Let \(T_{\rm all}(m,\eps)\) be the infimum deadline that allows \emph{every} ordered length-\(m\) list in this disk to be reproduced within coordinate error \(\eps\), with a separately chosen scanner for each list. For sufficiently small \(\eps>0\) and \(m\ge\log(1/\eps)\), in the stated units,
+\[
+               T_{\rm all}(m,\eps)=\Theta(m/\eps).
+\]
+This is a deterministic counting argument. Its constants need not be close.
+
+\emph{Proof.} The page 9 angular bounds apply independently of traversal. Extend page 2 to all phases, evaluating even negative flight lengths. This is a smooth function on a neighborhood of compact static and angular boxes since all radical arguments and denominators are uniformly positive there. It agrees at every physical hit. Consequently a uniform constant \(C\ge1\) bounds the time derivative, and the parameter Lipschitz constant over \([0,T]\) is at most \(C(1+T)\) by the rotation law, increasing \(C\) as needed.
+
+Cover the eighteen settings by at most \((C'(1+T)/\eps)^{18}\) representatives with uniform trajectory discrepancy at most \(\eps\). Round each hit time down to a grid of step \(\eps/C\), giving \(J\le1+CT/\eps\) instants. Every ordered list is now encoded by a representative and a nondecreasing string of \(m\) indices. For targets on a square grid of spacing \(7\eps\) in \([-50,50]^2\), each code represents at most one list, since the total coordinate error is at most \(3\eps\). The grid has at least \(c_0/\eps^2\) points for an absolute \(c_0>0\).
+
+\pg{13 \quad / \quad INTERPRETATION}{The price of an arbitrary ordered pattern}
+If a deadline covers every such list, then
+\[
+ \left(\frac{c_0}{\eps^2}\right)^m
+ \le\left(\frac{C'(1+T)}{\eps}\right)^{18}
+ \binom{J+m-1}{m}
+ \le\left(\frac{C'(1+T)}{\eps}\right)^{18}
+ \left(e\left(1+\frac{CT}{m\eps}\right)\right)^m.
+\]
+If \(T\ge m/\eps\), the lower bound already holds. Otherwise
+\((C'(1+T)/\eps)^{18/m}\) is bounded by an absolute constant \(C''\), since \(\log m/m\) is bounded and \(m\ge\log(1/\eps)\). Taking \(m\)th roots yields
+\[
+                 c_0\le C''e\big(\eps^2+CT\eps/m\big).
+\]
+For sufficiently small \(\eps\) this forces \(T\ge c\,m/\eps\) for some \(c>0\). Theorem D gives the other direction even for the stronger Euclidean error. \done
+
+\head{What this establishes}
+The lower bound allows all three wedges to be active and the hardware to change with the requested list. The upper bound uses the same scanner for every list at a fixed tolerance. Thus allowing an extra active wedge and individually optimized optics cannot improve the asymptotic worst-case order in this regime. This leaves room for large constant-factor improvements and for faster schedules on structured records. The result concerns physical duration, separate from computer time. Unordered targets, trajectories constrained between hits, and hardware with finite apertures change the question.
+
+\head{Constructing rational exposure times}
+The supplied program approximates an opposing root by bisection, then bisects the relative phase for each desired radius and refines a common rotation on dyadic grids. Only a final outward-rounded replay accepts a schedule. There is a positive spare angular error budget since \(58\pi<200\).
+
+For clarity, increasing precision in these searches is sufficient. Every subsequence admits a further subsequence with a limiting wedge and stabilized choices at each fixed bisection depth. Interval widths at those depths tend to zero. A stopped search therefore tends to an exact zero, and every retained limiting bracket contains a zero, including an endpoint in a tie. Nested bracket lengths tend to zero. At fixed angular refinement depth, maximizing the dot product on the nearest dyadic grid selects a nearest angle for a nonzero pair, allowing ties. A nearest finer point lies among the current point and its two finer neighbors. At zero radius any rotation works. The residuals before the final phase rounding thus tend to zero. The strict spare budget and convergence of the replay enclosures ensure termination for finite lists.
+
+\pg{14 \quad / \quad EVIDENCE}{Scope, checks and sources}
+\head{What has been checked}
+The accompanying \texttt{check\_transfer.py} verifies the inequalities on page 9 using rational arithmetic. It checks the angular bounds, kick inequalities, input positions, both traversal margins, and all three propagation steps. It contains no measured or simulated records.
+
+The accompanying \texttt{word.py} implements the assignment and obstruction tests on page 3. Its tests compare both order rules with exhaustive assignments for every sequence up to three atoms and three readings, including the empty cases. There are 5,054 sequences and 10,108 decisions. The suite also checks malformed evidence, exact rational hit times and a long alternating matching path.
+
+The disk construction in \texttt{disk.py} uses the repository's dyadic arithmetic to certify the two opposite signs and the entire aligned interval. It also constructs rational schedules with a replay test. These checks do not implement the full analytic decision procedure or the global algebraic decomposition. They do not verify the continuous proofs in Lean. Neither the \(m^{34}\) candidate bound nor the phase estimate on page 9 establishes quick recovery on hardware.
+
+\head{Relation to earlier Wedge work}
+The October model and the November timed decision already give exact semialgebraic feasibility on rational clocks. The December free-time argument used independent instantaneous phases with strictly positive slack. This note treats arbitrary continuous exposure times under a finite deadline, including exact contact, and gives a separate accuracy-dependent algorithm. The December angular estimates adapt the project's positive-series bounds. The local and global uniqueness arguments are unnecessary here.
+
+\head{External mathematical inputs}
+\small
+[1] D. J. Miller, \href{https://arxiv.org/abs/1008.2789}{\emph{Characterizing decidability in a quasianalytic setting}} (2010), Theorem 0.1, Definitions 10.4--10.5 and 11.1--11.2, Proposition 11.3. The only named functions needed here are restricted ordinary sine and cosine.
+
+[2] OpenAI, \href{https://mathcommunity.github.io/oai-math-revised/papers/Schanuels-conjecture-December-11-2026/}{\emph{Schanuel's conjecture}} (December 2026). We use the complex transcendence-degree statement on page 5 solely for termination of the exact zero test.
+
+[3] A. Sutherland, \href{https://math.mit.edu/~drew/schanuel/index.html}{\emph{Schanuel's conjecture, verification status}} (December 19, 2026). See the precise complex statement and the individual challenge checks. This is external verification of the input theorem only.
+
+[4] L. van den Dries, \emph{Tame Topology and O-minimal Structures}, Cambridge University Press (1998). We use one-dimensional finiteness and uniform finiteness in definable families. The restricted analytic system in [1] is o-minimal.
+
+[5] S. Basu, \href{https://www.math.purdue.edu/~sbasu/raag_survey2011_final.pdf}{\emph{Algorithms in Real Algebraic Geometry: A Survey}}, Theorems 2.4 and 2.18 in the linked version. Cost statements use fixed dimension and rational input encodings.
+\end{document}

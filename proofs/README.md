@@ -1,0 +1,48 @@
+# The proofs
+
+All statements are about exact spots and three prisms of equal, known thickness. The light must pass all six faces at every exposure. Lengths are in prism thicknesses, and no length is bounded unless a line says so.
+
+## Any three wedges
+
+Both faces of every prism may be tilted in any direction. There are 24 unknowns.
+
+**23 consecutive exposures.** Take speeds below half a turn per exposure. In the connected family of setups that contains `examples/exact.csv`, every setup outside a set of dimension at most 23 is the only one with its record. The comparison is with all setups, inside that family or not.
+
+This has a written proof, and its computed steps are certified by interval arithmetic. It has not been checked by Lean. It will appear with the paper.
+
+## First faces square to the axis
+
+There are 18 unknowns. Wedges go up to 18 degrees. These statements are checked by [Lean 4](https://lean-lang.org) from the definitions.
+
+| Statement | Where |
+|---|---|
+| **17 consecutive exposures.** Take speeds below half a turn per exposure. Outside a closed set of records, every setup is the only one with its record. The setups left out have dimension at most 17 | `carrier` in [TheoremOne.lean](../studies/research/full18/alignment_2026_12_24/TheoremOne.lean) |
+| **10 chosen times.** Fix any nine different times. For all but countably many tenth times, the ten spots determine every setup outside a meagre set, which is a countable union of nowhere dense sets | `resolved_ten` in [LowerResolved.lean](../studies/research/full18/alignment_2026_12_24/LowerResolved.lean) |
+| **The same with bounds.** Take any bound on the speeds, a screen distance from 20/3 to 200/3, a gap from 1/6 to 5, a beam position up to 5/3, a beam tilt up to 25 degrees and an index up to 1.8. Then only finitely many tenth times in a given interval fail, and the setups left out have dimension at most 17 | `theorem_two` in [VerifiedTiming.lean](../studies/research/full18/finite_2026_12_24/VerifiedTiming.lean) |
+| **9 are not enough.** For any nine times there is an open set of setups, each with a different setup that draws the same nine spots. So 10 is the smallest number | `resolved_lower` in [LowerResolved.lean](../studies/research/full18/alignment_2026_12_24/LowerResolved.lean) and `theorem_two` |
+
+The Lean files give the prisms thickness 3 and report the beam 6 units before the first one. Dividing every length by 3 turns their statements into the ones above. Whether ten consecutive exposures are enough is open.
+
+A separate result concerns twelve published drawings. Two active wedges redraw each of them to within 5 percent of its radius, and one wedge does not: [Results.lean](../studies/research/full18/end_to_end_2026_12_23/Results.lean). It relies on the Lean compiler for twelve numerical decisions.
+
+## How the 17-exposure proof goes
+
+Changing the starting angle of a prism and changing its speed move the spots in related ways: the second motion is the first one multiplied by the exposure number. Only the three starting angles have this property, so a second explanation of the same spots has to turn the same way as the first.
+
+Now hold the first two prisms and turn the last one. At every angle the spot lies on a line through one fixed point, and its place on that line contains a square root. An explanation that mixed up the prisms would have to reproduce this whole family of lines. That identifies the last prism, and the argument repeats for the one before it.
+
+## Check the saved evidence
+
+```sh
+python -B proofs/check.py
+```
+
+This verifies the saved logs of 366 Lean modules and recomputes the certificate of the nine-spot counterexample. It does not run Lean.
+
+## Compile it yourself
+
+You need Lean 4.33.0 and a built Mathlib at commit `db584cd6d46c92f209a44c0f1c829460d327499d`.
+
+```sh
+python -B proofs/check.py --mathlib-root /absolute/path/to/mathlib --jobs 2
+```

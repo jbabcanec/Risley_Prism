@@ -1,2 +1,0 @@
-import Risley.P3NativeS063A1PointPart000
-#print axioms Risley.P3NativeS063A1Point.optical_enclosure

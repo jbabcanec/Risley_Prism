@@ -1,0 +1,159 @@
+Fresh base replay through Train.lean, with Lean 4.33.0
+Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)
+Optic.lean  0 checks  SHA256 55568cb0397e9b0cb40becf8af6e0ce6f52d360a26d26e6f4215574a358c6d6e
+
+SnellMargins.lean  5 checks  SHA256 98700758bad4a708109106ce69c9ba565e0e6138f2ea7369a337f37e32293aff
+'PhaseScan.snell_incidence_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.snell_discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.snell_transverse_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.snell_transmitted_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.snell_margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+OvalSupport.lean  1 checks  SHA256 8c507bd1f4b9a172fe513033fe184bc1027b1d42663903935c7d742907def25d
+'PhaseScan.oval_supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+OvalBounds.lean  2 checks  SHA256 8b639b952da79017ba16dfadb3015c40aa60ba0bbe75dd95155e0e57f80cec9c
+'PhaseScan.rounded_oval_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.oval_gains_supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+GainJet.lean  23 checks  SHA256 dc20acc5d01e0f33ab8b4971112a6c1f1b4a997ea710776e0f0f3ddd15b57695
+'PhaseScan.gain_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.gain_add_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.G1.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.G1.const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.G1.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.G1.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.G1.neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.G1.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.G1.adjust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.G2.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.G2.const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.G2.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.G2.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.G2.neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.G2.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.G2.adjust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.G2.change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.G2.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.gain_recip_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.G1.recipD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.G1.recip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.G2.recip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.G2.sqrtShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+GainKick.lean  3 checks  SHA256 33e35d61f99e50e33875a1ca6726422abb0f0219e81e144902b80621f90b22d8
+'PhaseScan.gain_c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.gain_kick_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.gain_kick' depends on axioms: [propext, Classical.choice, Quot.sound]
+GainField.lean  8 checks  SHA256 6d3c3e26fff5e5c24280b36852bb3a79cb6e9843094fc5413dc1d8e1958d28ee
+'PhaseScan.gain_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.gain_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.gain_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.gain_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.gain_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.gain_axial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.gain_inv_axial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.gain_secant' depends on axioms: [propext, Classical.choice, Quot.sound]
+GainBounds.lean  4 checks  SHA256 558f21c6514a0080e82d500b9778bf124f62fb491b42afd0bb604bc9e52a0c74
+'PhaseScan.gain_g' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.gain_j' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.gain_g_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.snell_gain_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+SnellRay.lean  6 checks  SHA256 2f4100fc4a1f0b1888129c64e6d65bebd4546f34ca22c14c8ca0d8573ba96b84
+'PhaseScan.snell_scale_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.snell_kick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.snell_outgoing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.snell_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.snell_axial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.snell_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+SnellScreen.lean  3 checks  SHA256 e1b7af04eab8d6eaec2c491a712465a8efad529b71e0bed6d5f8f60309a3c3e6
+'PhaseScan.snell_flight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.snell_screen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.snell_parametrized' depends on axioms: [propext, Classical.choice, Quot.sound]
+Launch.lean  3 checks  SHA256 928886e305df0fbe3a38646b4fe984d86a6cc74e811c550683acaab3a862c753
+'PhaseScan.snell_p_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.snell_r_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.snell_q_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+MinimumCount.lean  19 checks  SHA256 73158f65186da55b7f14a89bf83d21c8a58b8a30ae8628f2718b3b7931bd2b24
+'PhaseScan.lower_of_rejection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.countSweep_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.count_no_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.count_minimum_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.countResult_code_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.countSweep_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.countResolve_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.countResolve_uncertainty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.countSearch_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.countSearch_uncertainty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.countSearch_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.countSearch_terminates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.count_threshold_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.count_certificate_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.contactReply_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.contact_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.contact_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.count_no_oracle_only_algorithm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.countSearch_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+SingularBounds.lean  7 checks  SHA256 b73305d02115a1b23170d8d076f384036f8621952551a7fd51451092847a53b4
+'PhaseScan.weighted_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.rayleigh_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.svd_strip_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.dot_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.svd_support_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.weighted_radius_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.weighted_radius_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+WitnessBridge.lean  16 checks  SHA256 a2a6b632061ff3d6816707693d2b7fe8f50c25642eb99e62617f8ce18e2dc091
+'PhaseScan.cell_scan_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.spectral_no_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.spectral_minimum_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.drive_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.drive_speed_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.drive_instantaneous_speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.drive_winding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.drive_cell_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.smooth_tick_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.smooth_tick_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.tickLine_knots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.tickLine_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.tickLine_nonexpanding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.oval_minimum_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.tick_program' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.gains_minimum_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+SnellBridge.lean  2 checks  SHA256 bd6dc40206f27e5b6ecbd6711d2c1f78b1544ad2fbd5d20269f57d2d8b3cdd0f
+'PhaseScan.snell_one_supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.snell_minimum_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+SnellSlots.lean  4 checks  SHA256 a58d8db3bdd805f9918a35486cc9346a8ce8efcb5ca2dcbce4346f01cc808a04
+'PhaseScan.snell_pre_axial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.snell_inactive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.snell_post' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.snell_step_screen' depends on axioms: [propext, Classical.choice, Quot.sound]
+Train.lean  7 checks  SHA256 9cb56718f0f094ecfe1ca2c37e2885b9645db12a805a10eb34d3b4c338478aa8
+'PhaseScan.train_launch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.train_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.train_one_supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.train_zero_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.train_spectral_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.train_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.train_minimum_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS  113 axiom reports across 17 proofs
+
+Separate pinned checker run against compiled Train.lean
+Registration.lean  4 checks  SHA256 dbe1aa24db9f3f1264edcf229b5259bafc4059c2bb4bddb015311abee6c26dc8
+'PhaseScan.registered_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.registered_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.train_registered_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.train_registered_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Total of 117 axiom reports across 18 modules. Source hashes checked against current files.
+The current verify_slots.py rebuilds both portions together.
+
+audit_registration.py
+D1 4234 anchor -1 PASS
+D2 4083 anchor -1 PASS
+D3 8501 anchor -1 PASS
+D4 7758 anchor -1 PASS
+S1 12842 anchor -1 PASS
+S2 22833 anchor -1 PASS
+S3 10890 anchor -1 PASS
+S4 17948 anchor -1 PASS
+T1 4158 anchor 2296 PASS
+T2 21667 anchor -1 PASS
+T3 4164 anchor -1 PASS
+T4 22819 anchor -1 PASS
+PASS 12 panels, 141897 points

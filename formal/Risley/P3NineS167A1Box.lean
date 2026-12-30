@@ -1,2 +1,0 @@
-import Risley.P3NineS167A1BoxPart017
-#print axioms Risley.P3NineS167A1Box.optical_enclosure

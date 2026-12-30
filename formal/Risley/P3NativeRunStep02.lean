@@ -1,2 +1,0 @@
-import Risley.P3NativeRunStep02Part001
-#print axioms Risley.P3NativeRunStep02.optical_enclosure

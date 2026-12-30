@@ -1,0 +1,79 @@
+{
+ "source": {
+  "raster_hash": "1502609486198d756031d747f7ffe6b037ea313cb1d20214f7b46bb451221771",
+  "file": "Duma 2021 Exact Scan Patterns of Rotational Risley Prisms.pdf",
+  "page": 24,
+  "xref": 703,
+  "origin": [
+   163,
+   161
+  ],
+  "pixels": 4083,
+  "scale": "773791/20000000",
+  "radius_px": 155.08062419270823
+ },
+ "cap": 10,
+ "epsilon": "3/10",
+ "result": {
+  "format": "wedge_blind_shape_1",
+  "model": "december_centered_normal_full_motor_cycle",
+  "epsilon_mm": "3/10",
+  "status": "MINIMUM",
+  "lower_count": 2,
+  "upper_count": 2,
+  "exclusion": {
+   "test": "symmetry",
+   "receipt": {
+    "format": "wedge-closed-lower-1",
+    "count": 1,
+    "input_sha256": "4a9dd043aa9d333e89bf5d3a064c837d2190404058842180b37cc28d456b7729",
+    "epsilon_mm": "3/10",
+    "kind": "radial_spread"
+   }
+  },
+  "witness": {
+   "count": 2,
+   "period_s": 8,
+   "hardware": {
+    "v1_hz": "-1/8",
+    "v2_hz": "1/2",
+    "v3_hz": "0",
+    "r1": "31645259455161/312500000000000",
+    "r2": "11058177863031979/100000000000000000",
+    "r3": "0",
+    "phase1_turns": "-972170097386021/2500000000000000",
+    "phase2_turns": "-3903211704208547/10000000000000000",
+    "phase3_turns": "0",
+    "n1": "3/2",
+    "n2": "3/2",
+    "n3": "1",
+    "screen_mm": "45",
+    "gap_mm": "4",
+    "tx": "0",
+    "ty": "0",
+    "bx_mm": "0",
+    "by_mm": "0"
+   },
+   "path": {
+    "kind": "closed_snell_cloud_v1",
+    "bits": 88,
+    "metric": "euclidean",
+    "input_sha256": "c07b160c534915a724ebd56fca7e70b91e972a74f943dda6787dafad67873d35",
+    "unique_points": 4083,
+    "turns": [
+     -1,
+     4,
+     0
+    ],
+    "global_travel": true,
+    "initial": 118,
+    "depth": 0,
+    "nodes": 118,
+    "leaves": 118,
+    "curve_to_points_mm": "87815626137879799250219781/309485009821345068724781056",
+    "points_to_curve_mm": "35149228412828027829858615/154742504910672534362390528",
+    "upper_mm": "87815626137879799250219781/309485009821345068724781056"
+   }
+  }
+ }
+}

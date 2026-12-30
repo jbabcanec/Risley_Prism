@@ -1,2 +1,0 @@
-import Risley.P2SevenRunStep09Part000
-#print axioms Risley.P2SevenRunStep09.optical_enclosure

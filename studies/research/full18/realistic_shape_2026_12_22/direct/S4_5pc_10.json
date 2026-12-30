@@ -1,0 +1,62 @@
+{
+ "format": "wedge_blind_shape_1",
+ "model": "december_centered_normal_full_motor_cycle",
+ "epsilon_mm": "3/10",
+ "status": "MINIMUM",
+ "lower_count": 2,
+ "upper_count": 2,
+ "exclusion": {
+  "test": "symmetry",
+  "receipt": {
+   "format": "wedge-closed-lower-1",
+   "count": 1,
+   "input_sha256": "278ede018b838860949bdc3cc9c45c4d1b2fcffb3c00fa0c85e84069f8811721",
+   "epsilon_mm": "3/10",
+   "kind": "radial_spread"
+  }
+ },
+ "witness": {
+  "count": 2,
+  "period_s": 8,
+  "hardware": {
+   "v1_hz": "-1/8",
+   "v2_hz": "5/4",
+   "v3_hz": "0",
+   "r1": "1011571219232997/10000000000000000",
+   "r2": "10694331164675157/100000000000000000",
+   "r3": "0",
+   "phase1_turns": "-1831104751908763/25000000000000000",
+   "phase2_turns": "-845235238136409/12500000000000000",
+   "phase3_turns": "0",
+   "n1": "3/2",
+   "n2": "3/2",
+   "n3": "1",
+   "screen_mm": "45",
+   "gap_mm": "4",
+   "tx": "0",
+   "ty": "0",
+   "bx_mm": "0",
+   "by_mm": "0"
+  },
+  "path": {
+   "kind": "closed_snell_cloud_v1",
+   "bits": 88,
+   "metric": "euclidean",
+   "input_sha256": "6f6e45d215558fe11b6bfdfc698a3d83e8c0ce193a4994c23ad6be0b1f712f5f",
+   "unique_points": 17948,
+   "turns": [
+    -1,
+    10,
+    0
+   ],
+   "global_travel": true,
+   "initial": 282,
+   "depth": 0,
+   "nodes": 282,
+   "leaves": 282,
+   "curve_to_points_mm": "1217438081531788044555569/4835703278458516698824704",
+   "points_to_curve_mm": "1320872758737987218681559/4835703278458516698824704",
+   "upper_mm": "1320872758737987218681559/4835703278458516698824704"
+  }
+ }
+}

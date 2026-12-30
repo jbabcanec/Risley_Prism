@@ -1,2 +1,0 @@
-import Risley.SharedDerivativeTermControlPart000
-#print axioms Risley.SharedDerivativeTermControl.optical_enclosure

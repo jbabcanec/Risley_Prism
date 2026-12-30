@@ -1,0 +1,88 @@
+{
+ "format": "wedge_blind_shape_1",
+ "model": "december_centered_normal_full_motor_cycle",
+ "epsilon_mm": "1495683/20000000",
+ "status": "MINIMUM",
+ "lower_count": 3,
+ "upper_count": 3,
+ "exclusion": {
+  "test": "symmetry",
+  "receipt": {
+   "format": "wedge-closed-lower-1",
+   "count": 2,
+   "input_sha256": "9790faef8ee297c4630182c9ced23153400f82867262ed8070083b7ca9fd8504",
+   "epsilon_mm": "1495683/20000000",
+   "kind": "no_reflection",
+   "charts": [
+    [
+     9574,
+     8153,
+     7544,
+     5514,
+     9777
+    ],
+    [
+     9574,
+     8153,
+     7544,
+     5514,
+     9777
+    ]
+   ]
+  }
+ },
+ "witness": {
+  "count": 3,
+  "period_s": 8,
+  "hardware": {
+   "v1_hz": "-1/8",
+   "v2_hz": "3/8",
+   "v3_hz": "5/8",
+   "r1": "1893486964338501/50000000000000000",
+   "r2": "673421974548023/10000000000000000",
+   "r3": "13951935559056433/100000000000000000",
+   "phase1_turns": "-4841355699754833/10000000000000000",
+   "phase2_turns": "-2209221192501393/5000000000000000",
+   "phase3_turns": "-481107380741809/1000000000000000",
+   "n1": "3/2",
+   "n2": "3/2",
+   "n3": "3/2",
+   "screen_mm": "45",
+   "gap_mm": "4",
+   "tx": "0",
+   "ty": "0",
+   "bx_mm": "0",
+   "by_mm": "0"
+  },
+  "path": {
+   "kind": "closed_snell_cloud_v1",
+   "bits": 88,
+   "metric": "euclidean",
+   "input_sha256": "a346272ba1800f9b37e59cbf8d9429ff29c4441594b47bb613ff09efda56bd79",
+   "unique_points": 9778,
+   "turns": [
+    -1,
+    3,
+    5
+   ],
+   "global_travel": true,
+   "initial": 332,
+   "depth": 0,
+   "nodes": 332,
+   "leaves": 332,
+   "curve_to_points_mm": "1729828962526677174371983/77371252455336267181195264",
+   "points_to_curve_mm": "222682773685129377659921/4835703278458516698824704",
+   "upper_mm": "222682773685129377659921/4835703278458516698824704"
+  }
+ },
+ "image": {
+  "origin_px": [
+   "256",
+   "256"
+  ],
+  "mm_per_pixel": "498561/20000000",
+  "contrast": 128,
+  "calibrated": false,
+  "foreground": 9778
+ }
+}

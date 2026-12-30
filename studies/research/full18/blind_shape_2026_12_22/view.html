@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wedge · Pattern recovery</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#f6f5ef;--ink:#102f31;--muted:#516664;--line:#c5d0c9;--orange:#c94d25;--green:#0c5b63}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.45 "Segoe UI",sans-serif}
+main{max-width:1220px;margin:0 auto;padding:24px 38px 32px}
+header,.spread,.tools,.labels,.num,nav{display:flex;align-items:center;justify-content:space-between;gap:15px}
+header{padding-bottom:17px;border-bottom:1px solid var(--ink)}
+h1,h2,p,figure{margin:0}
+h1{font:normal clamp(23px,3vw,36px)/1.2 Georgia,serif;letter-spacing:-1px}
+h1 small{color:var(--muted);font:500 14px "Segoe UI",sans-serif;letter-spacing:0;margin-left:14px}
+.mono,.eyebrow,th,small,.rate,figcaption{font:12px/1.5 Consolas,monospace}
+.eyebrow,th{letter-spacing:1.2px;text-transform:uppercase}
+button,select{font:inherit;color:inherit;background:transparent;border:1px solid var(--line);cursor:pointer;padding:7px 13px;border-radius:4px}
+button:hover,select:hover{border-color:var(--green)}
+:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
+[aria-pressed=true]{color:white;background:var(--ink);border-color:var(--ink)}
+#case{min-width:140px}
+nav{gap:7px}
+nav button{font-size:18px;padding:4px 11px}
+#number{font:14px Consolas,monospace;padding:0 9px}
+.layout{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(335px,1fr);gap:clamp(26px,4vw,64px);margin-top:22px}
+figure{min-width:0}
+.plot{background:#fffefa;border:1px solid var(--line);position:relative}
+canvas{display:block;width:100%;aspect-ratio:1}
+.tools{margin:13px 0 4px}
+.tools div{display:flex;gap:4px}
+.tools button{font-size:14px;padding:6px 12px}
+#motion{color:var(--green);border-color:#87aca9}
+#motion:disabled{opacity:.35}
+figcaption{font-size:12px;display:flex;gap:20px;align-items:center;flex-wrap:wrap;color:var(--muted);padding:8px 0}
+.key{display:inline-block;width:19px;height:3px;vertical-align:middle;margin:0 6px 3px 0}
+#count{font:normal clamp(42px,4.5vw,63px)/1.05 Georgia,serif;letter-spacing:-2px;margin:8px 0 16px}
+#status{color:var(--green);font-weight:bold}
+aside{padding-top:12px}
+#why{font-size:16px;line-height:1.5;color:#2b4948}
+#note{margin-top:12px;font-size:14px;color:#904422}
+#note:empty{display:none}
+.section{border-top:1px solid var(--line);padding-top:16px;margin-top:22px}
+.num{align-items:baseline;margin:6px 0}
+#bound{font:normal 30px Georgia,serif}
+.help{font-size:13px;color:var(--muted);line-height:1.5}
+#tolerance{text-align:right}
+table{width:100%;border-collapse:collapse;margin:12px 0}
+th,td{text-align:right;padding:6px 0 6px 6px;border-bottom:1px solid #dae0d9;white-space:nowrap}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+td{font:15px/1.3 Consolas,monospace}
+th{font-size:11px;color:var(--muted)}
+#save{margin-top:18px;border-color:var(--green);color:var(--green)}
+footer{border-top:1px solid var(--line);padding-top:15px;margin-top:18px;display:flex;justify-content:space-between;gap:26px}
+footer p{max-width:78ch}
+#casebar{display:grid;grid-template-columns:repeat(16,1fr);gap:5px;margin-top:20px}
+.sample{display:flex;flex-direction:column;padding:3px;align-items:center;background:#fffefa;min-width:0}
+.sample img{width:100%;opacity:.9}
+.sample span{font:11px Consolas,monospace;color:var(--muted);padding-bottom:2px}
+.sample[aria-current=true]{outline:2px solid var(--green);background:#e5efec}
+[hidden]{display:none!important}
+@media(max-width:880px){main{padding:16px 22px}.layout{grid-template-columns:minmax(0,1.2fr) minmax(290px,1fr);gap:20px}h1 small{display:none}.tools{flex-wrap:wrap}.tools button{padding:5px 8px}#casebar{grid-template-columns:repeat(8,1fr)}}
+@media(max-width:710px){main{padding:16px}.layout{display:block;margin-top:14px}header{flex-wrap:wrap;gap:10px}aside{padding:14px 0 0}#count{font-size:43px}figcaption{gap:8px;font-size:11px}footer{display:block}#casebar{grid-template-columns:repeat(4,1fr)}h1 small{display:inline;font-size:12px}.tools button{font-size:13px}th{font-size:10px}#number{padding:0}}
+</style></head>
+<body><main>
+<header><h1>Wedge <small>Pattern recovery</small></h1><nav aria-label="Drawings"><span id="number"></span><button id="prev" aria-label="Previous drawing">←</button><select id="case" aria-label="Choose drawing"></select><button id="next" aria-label="Next drawing">→</button></nav></header>
+<section class="layout">
+<figure>
+<div class="plot"><canvas id="drawing" width="1600" height="1600" aria-label="Target and recovered optical trajectory"></canvas></div>
+<div class="tools"><div id="layers"><button data-mode="in">Input</button><button data-mode="both" aria-pressed="true">Overlay</button><button data-mode="out">Recovered</button></div><button id="motion">▶ Trace cycle</button></div>
+<figcaption><span><i class="key" style="background:#0c5b63"></i>Foreground pixels</span><span><i class="key" style="background:#c94d25"></i>Optical path</span><span id="cal"></span></figcaption>
+</figure>
+<aside>
+<div id="status" class="eyebrow"></div><h2 id="count"></h2>
+<p id="why"></p><p id="note"></p>
+<div class="section">
+<div class="eyebrow">Whole-pattern error</div>
+<div class="num"><span id="bound"></span><span id="tolerance" class="mono"></span></div>
+<p class="help" id="coverage"></p>
+</div>
+<div class="section" id="settings"><div class="spread"><div class="eyebrow">Recovered design</div><div class="rate" id="period"></div></div>
+<table><thead><tr><th>Slot</th><th>Wedge</th><th>Phase</th><th>Turns</th><th>°/s</th></tr></thead><tbody id="hardware"></tbody></table>
+<p class="help" id="geometry"></p></div>
+<button id="save">Save settings and proof ↓</button>
+</aside></section>
+<section id="casebar" aria-label="Drawing thumbnails"></section>
+<footer class="help"><p>Minimum count assumes a centered, normal beam, a known optical origin and a complete repeating scan. Different hardware can draw the same pattern. Positions alone do not determine speed or direction of travel.</p><span id="source"></span></footer>
+</main>
+<script>
+const runs=/*__RUNS__*/[];
+const $=s=>document.getElementById(s);
+const ctx=$("drawing").getContext("2d"), W=1600, tau=2*Math.PI;
+const num=x=>{const s=String(x).split("/");return Number(s[0])/Number(s[1]||1)};
+let index=0,mode="both",spot=[],photo=null,play=0,stamp=0;
+function forward(x,t){
+ let a=0,b=0,q=0,w=0;
+ for(let j=0;j<3;j++){
+  const f=tau*(x[6+j]+t*x[j]),u=x[3+j]*Math.cos(f),v=x[3+j]*Math.sin(f);
+  const n=x[9+j],h=Math.sqrt(n*n-q*q-w*w),inc=h-u*q-v*w;
+  const k=(n*n-1)/(inc+Math.sqrt(inc*inc-(1+u*u+v*v)*(n*n-1)));
+  const len=(3+u*a+v*b)/inc;
+  a+=len*q;b+=len*w;q+=k*u;w+=k*v;
+  const air=(x[j===2?12:13]-u*a-v*b)/(h-k);
+  a+=air*q;b+=air*w;
+ }
+ return [a,b]
+}
+function draw(f=1){
+ const r=runs[index],n=r.proof.image;
+ if(!photo || !photo.naturalWidth)return;
+ const scale=W/r.box[2],dx=-r.box[0]*scale,dy=-r.box[1]*scale;
+ const ox=dx+(r.cx+.5)*scale,oy=dy+(r.cy+.5)*scale;
+ ctx.clearRect(0,0,W,W);ctx.save();ctx.strokeStyle="#dfe7e3";ctx.lineWidth=1.4;
+ ctx.beginPath();ctx.moveTo(ox,0);ctx.lineTo(ox,W);ctx.moveTo(0,oy);ctx.lineTo(W,oy);ctx.stroke();
+ if(mode!=="out")ctx.drawImage(photo,dx,dy,photo.width*scale,photo.height*scale);
+ if(mode!=="in" && spot.length){
+  ctx.beginPath();let i=0;
+  for(const [x,y] of spot){ctx.lineTo(ox+x*scale/r.scale,oy-y*scale/r.scale);if(i++>=f*(spot.length-1))break}
+  ctx.lineWidth=(mode==="both"?3.0:4.4);ctx.lineJoin="round";ctx.strokeStyle="#c94d25";ctx.stroke();
+  if(f<1){const [x,y]=spot[Math.min(spot.length-1,i-1)];ctx.fillStyle="#c94d25";ctx.beginPath();ctx.arc(ox+x*scale/r.scale,oy-y*scale/r.scale,14,0,tau);ctx.fill()}
+ }
+ ctx.restore()
+}
+function stop(){if(play)cancelAnimationFrame(play);play=0;$("motion").textContent="▶ Trace cycle"}
+function cycle(t){
+ const f=(t-stamp)/(1000*runs[index].proof.witness.period_s);draw(Math.min(1,f));
+ if(f<1)play=requestAnimationFrame(cycle);else stop()
+}
+function layers(m){mode=m;stop();document.querySelectorAll("[data-mode]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.mode===m));draw()}
+function show(i){
+ index=(i+runs.length)%runs.length;
+ const r=runs[index],d=r.proof,j=d.witness,x=r.hardware,cal=d.image.calibrated,g=d.lower_count;
+ stop();$("case").selectedIndex=index;$("number").textContent=runs.length>1?(index+1)+" / "+runs.length:"";
+ [...$("casebar").children].forEach((b,k)=>b.setAttribute("aria-current",index===k));
+ $("status").textContent=d.status==="MINIMUM"?"Proved minimum":j?"Verified design":"Search inconclusive";
+ $("count").textContent=j?j.count+(j.count===1?" wedge":" wedges"):(g>1?"At least "+g:"Unresolved");
+ const test=d.exclusion?.test;
+ $("why").textContent=(!j?"No design was verified within the search limits. ":"")+
+  (g===3?(test==="radial"?"The radial bands split into more separate arcs than any compatible two-wedge symmetry allows.":"Every two-wedge cycle has a mirror axis. All possible axes fail the tolerance test for this drawing."):
+   g===2?"A single wedge traces a circle or a fixed spot. Neither covers these pixels within tolerance.":
+   j?"One rotating wedge covers the drawing. Additional wedges can also produce a circle.":"The data have not ruled out one wedge.")+
+   (j&&g<j.count?" A smaller design could still work.":"");
+ $("note").textContent=r.note;
+ $("period").textContent=j?"Cycle "+j.period_s+" s":"";
+ $("motion").disabled=!j;$("settings").hidden=!j;
+ const unit=cal?" µm":" px",factor=cal?1000:1/r.scale;
+ $("bound").textContent=j?"≤ "+(Math.ceil(num(j.path.upper_mm)*factor*100)/100).toFixed(2)+unit:"No bound";
+ $("tolerance").textContent="Allowed "+Number((num(d.epsilon_mm)*factor).toFixed(3))+unit;
+ $("coverage").textContent=j?"Checked both ways. Every foreground pixel center lies near the trace, and the full trace stays near the pixels, including between samples.":"An unsuccessful search does not establish impossibility.";
+ $("hardware").replaceChildren();
+ if(j){
+  for(let k=0;k<3;k++){
+   if(!x[k+3]||x[k+9]===1)continue;
+   const row=$("hardware").insertRow();
+   [k+1,(Math.atan(x[3+k])*360/tau).toFixed(3)+"°",(x[6+k]*360).toFixed(2)+"°",j.path.turns[k],x[k]*360].forEach(s=>row.insertCell().textContent=s);
+  }
+  $("geometry").textContent="Refractive index "+x[9].toFixed(2)+" · gap "+x[13]+" mm · screen "+x[12]+" mm. Inactive slots are air. The "+j.period_s+" s period is a design choice.";
+ }
+ $("cal").textContent=cal?r.scale+" mm/px":"Scale normalized to 6 mm radius";
+ $("source").textContent=r.proof.image.foreground.toLocaleString()+" pixels · "+(runs.length>1?"Synthetic drawing":"Imported drawing");
+ spot=j?Array.from({length:6001},(_,i)=>forward(x,j.period_s*i/6000)):[];
+ photo=new Image();photo.onload=()=>draw();photo.src=r.img;
+ layers(!j?"in":"both")
+}
+runs.forEach((r,i)=>{
+ $("case").add(new Option((runs.length>1?(i<12?"Drawing ":"Control "):"")+r.tag,String(i)));
+ const b=document.createElement("button");b.className="sample";b.onclick=()=>show(i);
+ const im=document.createElement("img");im.src=r.thumb;im.alt="";
+ const label=document.createElement("span");label.textContent=r.tag;
+ b.append(im,label);$("casebar").append(b)
+});
+if(runs.length===1){["casebar","prev","next"].forEach(k=>$(k).hidden=true);$("case").disabled=true;$("case").style.maxWidth="240px"}
+$("prev").onclick=()=>show(index-1);$("next").onclick=()=>show(index+1);$("case").onchange=e=>show(+e.target.value);
+$("motion").onclick=()=>{if(play){stop();draw();return}if(mode==="in")layers("both");stamp=performance.now();$("motion").textContent="■ Stop";play=requestAnimationFrame(cycle)};
+document.querySelectorAll("[data-mode]").forEach(b=>b.onclick=()=>layers(b.dataset.mode));
+$("save").onclick=()=>{const u=URL.createObjectURL(new Blob([JSON.stringify(runs[index].proof,null,2)],{type:"application/json"}));const a=document.createElement("a");a.download=runs[index].tag+"_proof.json";a.href=u;a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)};
+if(runs.length)show(0);
+</script></body></html>

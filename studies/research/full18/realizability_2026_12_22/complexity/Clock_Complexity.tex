@@ -1,0 +1,304 @@
+\documentclass[12pt,letterpaper]{article}
+\usepackage[margin=0.89in,top=0.95in,bottom=0.94in,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,booktabs,array,xcolor,fancyhdr,hyperref}
+\definecolor{ink}{HTML}{12344D}
+\definecolor{accent}{HTML}{006B66}
+\definecolor{soft}{HTML}{506473}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdftitle={The cost of deciding a Risley scan},pdfsubject={Graph coloring, observation support and coupled vector Snell equations}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{soft}WEDGE\quad / \quad INVERSE PROBLEMS}
+\fancyhead[R]{\small\sffamily\color{soft}COUPLED VECTOR SNELL\quad / \quad 22 DEC 2026}
+\fancyfoot[L]{\small\sffamily\color{soft}Clock complexity and observation support \quad / \quad Research draft}
+\fancyfoot[R]{\sffamily\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newcommand{\pg}[2]{\clearpage\phantomsection\addcontentsline{toc}{section}{#2}{\sffamily\bfseries\color{accent}#1\par}\vspace{3pt}{\LARGE\sffamily\bfseries\color{ink}#2\par}\vspace{3pt}}
+\newcommand{\head}[1]{\par\vspace{2pt}{\large\bfseries\sffamily\color{ink}#1}\par\nobreak}
+\newcommand{\key}[1]{\textbf{\color{accent}#1}}
+\newcommand{\R}{\mathbb R}\newcommand{\Q}{\mathbb Q}\newcommand{\T}{\mathbb T}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\abs}[1]{\left|#1\right|}
+\newcommand{\norm}[1]{\left\|#1\right\|}
+\newcommand{\mm}{\,\mathrm{mm}}
+\newcommand{\um}{\,\mu\mathrm m}
+\newcommand{\file}[1]{\texttt{\small #1}}
+\begin{document}
+{\small\sffamily\bfseries\color{accent}RESEARCH NOTE\quad / \quad DECEMBER HARDWARE RANGES\par}
+\vspace{6pt}
+{\fontsize{26}{30}\selectfont\sffamily\bfseries\color{ink}The cost of deciding a Risley scan\par}
+\vspace{3pt}
+{\large\color{soft}What the exposure clock changes, and how many readings matter\par}
+\vspace{5pt}
+Given rational times and two screen coordinates per reading, does \emph{one} allowed three-prism scanner hit every coordinate band with strict physical traversal? All eighteen settings are unknown. The number of hardware parameters is fixed. The information carried by the clock can still grow without bound.
+
+\head{Main results}
+\key{1. A lower bound for arbitrary clocks.} Even with just two target positions, deciding whether a scan fits at \(10\um\) is NP-hard when prescribed integer exposure times are written in binary. Hardness persists under the promise that either a \(9.5\um\) fit exists or even a \(10.5\um\) fit is impossible. The distinction is therefore independent of exact equality at a tolerance boundary. The reduction uses exponentially long physical time spans.
+
+\key{2. A positive result for bounded spans.} On a fixed time span, with any explicit extra error \(\eta>0\), one can select \(O_T(1+\eta^{-1/2})\) original readings in \(O(m\log m)\) rational operations. Every full solution fits this subset. A solution of the reduced problem at the original error can be turned into a full physical solution within the extra allowance. The construction permits arbitrarily small initial traversal clearance.
+
+\key{3. A matching lower bound.} For some fixed finite time span, examples with \(N\) essential readings have a tolerance gap of order \(1/N^2\). Even if the subset may use a different scanner, the exponent \(1/2\) cannot be improved uniformly. With no span bound a fixed positive gap can require a linear fraction of the rows.
+
+\head{What the statements settle}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.39\linewidth}>{\raggedright\arraybackslash}p{.565\linewidth}@{}}
+\toprule
+\textbf{Input regime} & \textbf{Conclusion}\\ \midrule
+Prescribed integer times in binary & A universal exact solver running in polynomial time would imply \(\mathsf P=\mathsf{NP}\).\\[3pt]
+Dense readings over a bounded time span & Fewer rows can control error and physical travel. The smaller search remains nonlinear.\\[3pt]
+Regular clock with a modest tick range & For a fixed algebraic clock arc, exact decision is polynomial in the numerical tick range and input size.\\[3pt]
+Freely chosen exposures & The graph reduction does not apply. The 162 mm disk guarantee holds with sufficient time and positive tolerance.\\
+\bottomrule
+\end{tabular}
+
+{\small\color{soft}These are mathematical arguments for review. The accompanying programs check inequalities, a rank witness and implementation behavior. No measured scan, statistical model or claim of priority enters the results.}
+
+\pg{01\quad / \quad EQUATIONS}{Separate linear geometry from rotating directions}
+Write \(v_j\) for turns per second and \(a_j\) for initial turns. At time \(t\) the exit slope is \(u_j=r_j(\cos 2\pi(a_j+v_jt),\sin 2\pi(a_j+v_jt))\). The ranges are \(\abs{v_j}\le V=7/2\), unrestricted initial phase, \(0\le r_j\le\tan18^\circ\), \(1\le n_j\le1.55\), \(20\le d\le200\), \(0.5\le g\le15\), launch slopes \(\abs{\ell_k}\le\tan2^\circ\), and source offsets \(\abs{b_k}\le5\). Lengths are in mm. The order of the three elements is fixed.
+
+Start with \(p=b+6\ell,\ q=\ell/\sqrt{1+\norm{\ell}^2}\). At each stage use \(G=g,g,d\) in sequence. For the incident transverse momentum \(q\) and position \(p\), put
+\[
+ H=\sqrt{n^2-q\cdot q},\quad I=H-u\cdot q,\quad
+ D=I^2-(1+r^2)(n^2-1),\quad k=\frac{n^2-1}{I+\sqrt D}.
+\]
+Then
+\[
+ q'=q+ku,\quad z'=H-k,\quad e=p+\frac{3+u\cdot p}{I}q,\qquad
+ p'=e+(G-u\cdot e)\frac{q'}{z'} .
+\]
+Use positive roots and require \(H,I,D,z',3+u\cdot p,G-u\cdot e>0\). The last \(p'\) is \(F_\theta(t)\). For assigned times the test is \(\norm{F_\theta(t_i)-y_i}_\infty\le\eps\) at all rows, with all travel signs strict. Between exposures the same algebraic expression may be continued without imposing travel signs.
+
+\head{The exact linear part}
+Fix the fourteen parameters other than \(b_x,b_y,g,d\). Directions no longer depend on those four unknowns. If \(w=q'/z'\), then
+\[
+ p'=(I_2-wu^\top)\big[(I_2+qu^\top/I)p+3q/I\big]+G w .
+\]
+Thus all coordinate bands and travel guards become linear inequalities in the same four variables. By Helly's theorem an empty geometry fiber has an obstruction involving at most five convex constraints, including prior constraints if used. Strict half-spaces cause no difficulty for a finite family. \emph{The five can change as the directions change.}
+
+\head{Two uniform bounds used below}
+Across this prior the analytic extension has no angular singularity. The [W1] and [W2] interval checks bound \(\norm{F'}_2\le L=7747\) and \(\norm{F''}_2\le M=269017\) for every real time. The same bounds hold with any other permitted rates and phases. Page 7 explains the majorant and its use in traversal repair.
+
+\pg{02\quad / \quad HARDNESS}{Encode a graph in the exposure clock}
+\key{Theorem A.} On the December prior, distinguishing existence at \(0.0095\mm\) from nonexistence at \(0.0105\mm\) is NP-hard. All times can be distinct nonnegative integers, and all targets lie on one axis. The middle tolerance \(0.01\mm\) gives an NP-hard exact decision as an immediate consequence.
+
+\head{The graph problem}
+By Wrochna and \v{Z}ivn\'y [1, Theorem 2.6], it is NP-hard to distinguish graphs admitting a 64-coloring from graphs with no \(\binom{64}{32}-1\) coloring. We use only
+\(\binom{64}{32}-1>2^{54}\).
+Let a simple graph have vertices \(0,\ldots,n-1\), set \(B=256\), \(a_i=B^i\) and \(C=B^n\). Supply the following rows.
+\[
+\begin{array}{ccl}
+\text{Times}&\text{Target (mm)}&\text{Multiplicity}\\ \hline
+0,\ C &(0.01745,0)&\text{two anchors}\\
+C\pm(a_j-a_i)&(-0.00375,0)&\text{two per edge }i<j
+\end{array}
+\]
+The lowest nonzero base-\(B\) place of \(a_j-a_i\) determines \(i\), and then \(j\) is determined. All times are distinct. Each needs at most \(8n+1\) bits. The construction is polynomial in the graph input size, even though the elapsed time is exponential in \(n\).
+
+\head{A coloring supplies three speeds}
+Write each vertex color as three base-four digits \(d_{i\ell}\in\{0,1,2,3\}\). Put
+\[
+ v_\ell=\sum_{i=0}^{n-1}64\,d_{i\ell} B^{-i-1},\qquad \ell=1,2,3 .
+\]
+These rates are less than one. At time \(C\) each motor has turned an integer number of turns. At time \(a_i\), its fractional turn is \(d_{i\ell}/4\) plus a nonnegative tail less than \(1/B\). On every edge at least one digit differs. At both edge times at least one rotor is therefore at circular distance at least \(1/4-1/B\) from zero. Its cosine is at most \(\sin(2\pi/B)<0.025\).
+
+Take zero starting phases, normal centered launch, all three wedge tangents equal to \(r=1/20000\), all three indices \(3/2\), \(g=5,\ d=100\). The next page verifies feasibility on the coupled optical model, with a uniform remainder. This construction changes only the three motor speeds across graph colorings.
+
+\head{Corollary for a missing common step}
+Use the same integers as assigned tick indices in increasing order, with an unknown positive step and no deadline. Step one realizes every positive example above. Conversely, for any step \(s\) and rates \(v_\ell\), replace each \(s v_\ell\) by its representative in \([-1/2,1/2]\). These are legal rates at step one, with exactly the same orientations and travel at every sampled tick. Thus Theorem A also holds in this mode. The gaps between ticks are essential to this argument.
+
+\pg{03\quad / \quad BOTH DIRECTIONS}{Check the color construction against exact optics}
+\head{Completeness for a 64-colorable graph}
+Identify the screen with the complex plane. For the specific hardware on page 3, all phases are physical and
+\[
+ \left|F-\frac r2(114e^{2\pi i\phi_1}+107e^{2\pi i\phi_2}
+                  +100e^{2\pi i\phi_3})\right| <3\cdot10^{-9}\mm.
+\]
+Here \(\phi_j\) denotes instantaneous turns. This is an inequality for the exact spot. To verify it induct on the stages starting at \(q=p=0\). Assume \(\norm q\le10^{-4},\norm p\le0.02\). Direct substitution bounds \(\abs{H-1.5}<10^{-8}\), \(\abs{I-1.5}<1.5\cdot10^{-8}\), \(\abs{D-1}<5\cdot10^{-8}\), \(\abs{k-0.5}<2\cdot10^{-8}\), and \(\abs{z'-1}<3\cdot10^{-8}\). Thus the transverse momentum stays within \(10^{-4}\) and differs from \(\tilde q_j=\frac12\sum_{\ell\le j}u_\ell\) by less than \(3\cdot10^{-12}\).
+
+The two positive multipliers of \(q,q'\) in the displacement differ from \(2,G\) by at most \(8\cdot10^{-7},5\cdot10^{-6}\). Summing the three displacements preserves the \(0.02\mm\) position bound. Their total error against \(\sum_j(2\tilde q_{j-1}+G_j\tilde q_j)\) is less than \(3\cdot10^{-9}\mm\). Collecting the three kicks gives the displayed coefficients. The rational inequalities are implemented in \file{graph.py}.
+
+The aligned leading radius is \(0.008025\mm\). At both anchors this gives horizontal error below \(0.0095\mm\). At an edge the leading horizontal component drops by at least
+\(0.0025(1-0.025)=0.0024375\mm\).
+Even including the remainder, it lies in the required band \([-0.01325,0.00575]\). The vertical component always has magnitude below \(0.0095\mm\).
+
+\head{Soundness against every allowed scanner}
+Now allow all eighteen parameters. Color vertex \(i\) by the three bins containing the fractional turns of \(a_i v\), using \(J=2^{18}\) equal half-open bins per circle. If two endpoints of an edge have the same color, choose representatives of their phase differences \(\Delta\) with \(\norm\Delta_\infty<1/J\). The two edge spots are the values at \(\pm\tau\), \(\tau=1/(VJ)\), of the analytic scan starting at the phases at \(C\) with rates \(\Delta/\tau\). These rates are allowed. Symmetric Taylor interpolation gives
+\[
+ F_x(C)-\tfrac12\{F_x(C+a_j-a_i)+F_x(C-a_j+a_i)\}
+ \ \le\ M\tau^2/2 < 1.6\cdot10^{-7}\mm .
+\]
+The bands at \(0.0105\mm\) demand a drop of at least \(0.01745+0.00375-2(0.0105)=0.0002\mm\). Thus a fit gives a proper \(J^3=2^{54}\) coloring. This proves Theorem A.
+
+\pg{04\quad / \quad INPUT SIZE}{Where a polynomial algorithm is possible}
+\head{Why the encoding matters}
+The reduction has only two distinct spatial targets. It places many bits of the coloring in one real speed per motor and uses large times to read them out. The construction supplies explicit rational speeds of polynomial bit length. A solver polynomial in \emph{numerical} elapsed time can cost exponentially much on these inputs. An ordinary 200-row experiment with one short, regular clock is a different complexity regime.
+
+\head{A certificate for the gap problem}
+For the fixed gap in Theorem A the promise problem also has polynomial-size positive certificates with polynomial-time verification. To see this, start with a \(9.5\um\) solution. Apply the repair on page 7 with a sufficiently small fixed positive \(h^2\) and all times retained. It leaves a uniform positive traversal margin and uses less than \(0.2\um\) of displacement. The analytic formula on the compact static and phase domain has bounded first derivatives. Round the static settings and phases to a sufficiently fine fixed rational grid inside the prior. Round each speed with additional precision \(O(\log(2+\max_i |t_i|))\) bits so that phase errors are uniformly small. These changes can keep the errors below \(10\um\) with strict clearance.
+
+A verifier reduces each rational turn modulo one exactly and then evaluates directed intervals to sufficient fixed accuracy. The spare error and uniform clearance make the required output precision independent of the number and size of the times. All rational turn computations have polynomial bit cost. A verified fit at \(10\um\) is impossible on the negative side of the promise. This argument does not establish NP membership for arbitrary exact contact.
+
+\head{An algebraic algorithm for modest ticks}
+At \(t_i=k_i/20\) write \(z_j=e^{2\pi i v_j/20}\), \(w_j=e^{2\pi i a_j}\). The face orientation is \(w_j z_j^{k_i}\). Replace complex numbers by real pairs on unit circles. Restrict \(z_j\) to the allowed arc by \(\Re z_j\ge\cos(7\pi/20)\). The bound is a fixed algebraic number. A negative exponent uses the conjugate on the circle.
+
+Eliminate one row's auxiliary ray variables with its three unit orientations left as placeholders. The local formula has fixed size. Positive-root signs and strict travel inequalities remain. Substitution gives \(O(m)\) polynomial tests of degree \(O(1+\max |k_i|)\) in a fixed number of hardware variables. Coefficient bit size is polynomial in that tick range and input size. Fixed-dimensional real algebraic decomposition [2] is therefore polynomial in these quantities, including at equality. This is a complexity statement, with potentially very large exponents. The same construction permits a fixed algebraic clock arc or unrestricted increments. A varying clock endpoint with a large algebraic encoding must be charged separately.
+
+\pg{05\quad / \quad BOUNDED SPANS}{Select the readings that control the error}
+\key{Theorem B.} Fix assigned times spanning \(T\) seconds in the December prior. For any \(\eta>0\), an algorithm using \(O(m\log m)\) rational operations and linear storage selects original rows \(S\) such that
+\[
+ \text{full fit at }\eps\ \Longrightarrow\
+ \text{fit on }S\text{ at }\eps\ \Longrightarrow\
+ \text{full fit at }\eps+\eta .
+\]
+The last implication may change the scanner. In fact the implementation reserves \(\eta/3\) for the reduced solve, so even a subset fit at \(\eps+\eta/3\) suffices. The size is \(O_T(1+\eta^{-1/2})\) for fixed \(T\). The count is a worst-case upper bound and may exceed the input length.
+
+\head{Four directional envelopes}
+Translate the argument of the analytic scan by the earliest exposure so the new times are \(x_i\in[0,T]\). Write \(f\) for either coordinate with this change of time origin, \(y_i\) for the corresponding measurement and \(s\in\{-1,1\}\). Define
+\[
+ G(x)=s f(x)+Mx^2/2,\quad Y_i=s y_i+Mx_i^2/2,\qquad
+ H(p)=\max_i\{p x_i-Y_i\}.
+\]
+Here \(G\) is convex and \(G'\in[-L,L+MT]\). For \(p=G'(x_i)\), the supporting tangent gives, for every \(j\),
+\[
+ G(x_i)-Y_i\le G(x_j)-Y_j+(p x_i-Y_i)-(p x_j-Y_j).
+\]
+Retaining the upper-envelope winners on the stated slope interval preserves the exact maximum signed residual. A tie needs only one winner. Apply this to both signs of both coordinates. This step by itself preserves no untested travel guard.
+
+\head{Thin the envelope to loss \(\delta=\eta/3\)}
+Partition the rectangle of slopes and times into \(q\times q\) bins, where
+\[
+ q=\max\{1,\lceil\sqrt{(2L+MT)T/\delta}\rceil\}.
+\]
+Sort the lines by \(x_i\), discard dominated parallels and maintain increasing intersection points on a stack. In increasing slope order record each winner's first slope in the domain. Its time is nondecreasing. Keep the last such start per occupied bin pair, at most \(2q-1\) for each envelope. Empty bins need never be enumerated.
+
+If a winner at \(p\) was discarded, its representative begins at \(p_0\ge p\) in the same slope bin as its first winning slope. At \(p_0\) the representative is at least as good. At \(p\) the loss is bounded by \(|p-p_0||x_i-x_j|\le(2L+MT)T/q^2\le\delta\), using \(i\) here for the winning line. Combining with the tangent bound proves the claim for coordinates. For \(T=0\) the coordinate extrema alone suffice.
+
+\pg{06\quad / \quad TRAVERSAL}{Restore strict travel at every omitted time}
+For \(h^2=\min(1/3200,\eta/(3\cdot145000))\), partition the time span into at most \(\max(1,\lceil T/h\rceil)\) equal bins and add the earliest and latest reading in each occupied bin. Each omitted time is now bracketed within width \(h\), or coincides with a retained time. The combined support has at most
+\[
+ \min\{m,\,4(2q-1)+2\max(1,\lceil T/h\rceil)\}
+\]
+rows. To see why a common repair suffices, express positive glass and air travel by
+\[
+ A_j=1+u_j\cdot p/3>0,\qquad
+ B_j=G-u_j\cdot p-(3+G)u_j\cdot q/H>0.
+\]
+A guard with second derivative bounded by \(K\) lies at most \(Kh^2/8\) below linear interpolation on a bracket. It suffices to create more than that much clearance at the endpoints. Put \(b=h^2\). All modifications below are common to every exposure.
+
+\head{The two repairs}
+For \(g<15/4\), increase \(g\) by \(800b\) and multiply \(r_3\) by \(1-264b\). The gap stays at most 4. The gap derivatives of \(B_1,B_2\) exceed \(0.84\). Their gains exceed \(5120b/8\). The gap change costs at most \(0.085(800)b\) in \(A_3\), so the net lower bound is \(196b>1567b/8\). Here \(A_2\) is automatically positive after the first stage.
+
+For \(g\ge15/4\), multiply \(r_2,r_3\) by \(1-149b,1-540b\). Now \(B_1,B_2\) hold in physical order without a correction. The retained \(A_2\) is at least \(149b>1184b/8\), and \(A_3\) is at least \((540-0.941\cdot149)b>3191b/8\). In both regimes \(A_1,B_3\) follow from the prior bounds in physical order. The indicated curvature bounds give strict traversal throughout each bracket.
+
+\head{How the constants are checked}
+The positive series in [W1] bounds the absolute coefficients of the phase dependence. The second time derivative is controlled by second moments of that series, maximized over the eight signed rate corners by convexity. Differentiating the majorant also bounds sensitivity to the shared gap and to wedge scale factors. The directed calculation [W2] gives the guard bounds above and screen costs at most
+\[
+ b\max\{1.04\cdot800+213\cdot264,\quad196\cdot149+213\cdot540\}<145000b .
+\]
+This costs at most \(\eta/3\). Adding the two other allowances proves Theorem B. The implementation verifies the final scanner on every original row regardless of this theorem.
+
+\pg{07\quad / \quad SHARPNESS}{Why a fixed number of rows cannot suffice}
+\key{Theorem C.} For any fixed rational \(\eps>0\) there are constants \(T<\infty,\ c>0\) and, for every sufficiently large \(N\), a record of \(N+O(1)\) distinct times in \([0,T]\). No scanner fits all rows at \(\eps+c/N^2\). Deleting \emph{any one} of \(N\) designated rows admits a physically strict fit at \(\eps-c/N^2\). All data need only \(O(\log N)\) bits per row. This is an existential obstruction, even when one is free to change scanners after each deletion.
+
+\head{Make eighteen spot coordinates into a chart}
+Let \(A(\theta)\) consist of both coordinates of the analytic continuation at \(0,1/20,\ldots,8/20\). With columns ordered as rates, tangents, starting turns, indices, \(d,g,\ell,b\), the interval certificate [W3] uses
+\[
+\begin{split}
+ \theta={}&(1.12,-.45,2.09,\ .125,.098,.061,\ .02,-.035,.044,\\
+          &1.47,1.51,1.40,\ 117,7,\ .014,-.011,\ 1,-.3).
+\end{split}
+\]
+Differentiating the exact optical recursion and enclosing Gaussian elimination at 256 bits gives \(2.252\cdot10^{-17}<\det DA<2.253\cdot10^{-17}\). Only the nonvanishing matters. Analyticity on the connected prior interior implies full rank is dense.
+
+With small equal positive wedges \(r\), centered normal launch and interior indices \(n_j>1\), the horizontal output \(P(\xi,\phi)\) as a function of static settings and instantaneous phases satisfies
+\[
+ P=r\sum_j a_j\cos(2\pi\phi_j)+O(r^2),\qquad
+ a_j=(n_j-1)\left[G_j+\sum_{k>j}(3/n_k+G_k)\right]>0 .
+\]
+The expansion holds with two phase derivatives by analyticity. The leading terms sum each kick over its subsequent glass and air segments. The nondegenerate maximum of \(P/r\) near zero phase persists on an open region where every phase is strictly physical.
+
+\head{Account for all competing scanners}
+Choose a regular point in this region. In its open image choose a regular value outside the image of the prior boundary, possible by Sard's theorem and dimension. Compactness gives finitely many inverse branches over a smaller ball. For each branch the set of values where its entire trajectory agrees with the chosen branch on \([0,1]\) is closed. Avoid the finitely many relative boundaries of these sets and choose rationally independent speeds on the chosen branch. These restrictions leave available values. Shrinking the ball again, each competing branch agrees for every time by analyticity or can be excluded by a narrow band at one fixed rational time. The number of such tests is independent of \(N\).
+
+\pg{08\quad / \quad SHARPNESS}{Move one peak and make each reading essential}
+Write the local measurement coordinates around this value as \((u,z)\) with \(u\in\R^{17}\). The rate derivative has rank three, so \(z\) can be chosen with \(d=\partial_z v\) satisfying \(v^\top H d\ne0\), where \(H\) is the negative definite angular Hessian at the selected maximum. Put \(f(z,t)=P(\xi(0,z),\alpha(0,z)+t v(0,z))\), where \(\alpha\) denotes initial turns. At \(z=0\) the chain rule gives
+\[
+ \frac{f_z}{t}=P_\phi d+O(t^{-1}),\qquad
+ \frac{f_{zt}}t=v^\top P_{\phi\phi}d+O(t^{-1}),\qquad
+ \frac{f_{zz}}{t^2}=d^\top P_{\phi\phi}d+O(t^{-1}).
+\]
+The phase orbit returns arbitrarily close to that maximum at arbitrarily large times. Indeed, every nonconstant Fourier monomial has time average zero by rate independence. Trigonometric approximation then gives the spatial mean for each continuous test function. Apply this to a positive bump.
+
+Near those returns, as a function of a small time offset, the first limiting expression crosses zero with nonzero derivative. The second is bounded away from zero and the third is negative. Fix a single finite time with \(f_z=0,f_{zt}\ne0,f_{zz}<0\). Local inversion supplies \(t(z)\) with \(f_z(z,t(z))=0\), \(t'(z)\ne0\). On a sufficiently short fixed segment \([-a,a]\) take \(a<\eps\), \(-2\kappa\le f_{zz}(z,t(z'))\le-\kappa\) for all pairs, \(\kappa>0\). Let \(B_0\ge1\) bound horizontal sensitivity to the chart in max norm. At each time ensure the variation of both outputs along the segment is below \(\eps/2\).
+
+\head{Cover the segment by incompatible readings}
+Put \(\Delta=2a/N\), take the \(N\) subinterval midpoints \(z_i\), and set \(t_i=t(z_i)\), \(P_i=f(z_i,t_i)\), \(h=\kappa\Delta^2/8\), \(b=h/[8(1+B_0)]\). Pin \(\norm{u}_\infty\le2b,\ |z|\le a\) with paired readings at the original nine times. Any interval of half-width \(w\le\eps\) is the intersection of two radius-\(\eps\) intervals centered at offsets \(\pm(\eps-w)\). Use the same device for the branch tests. At \(t_i\) prescribe horizontal center \(P_i-3h-\eps\), and vertical center equal to the chosen output at \(z_i\).
+
+Taylor's theorem gives
+\[
+ \tfrac12\kappa(z-z_i)^2\le P_i-f(z,t_i)\le\kappa(z-z_i)^2 .
+\]
+At \(\eps+b\) the anchors give \(\norm u_\infty\le3b,\ |z|\le a+b\). Clamp \(z\) to the segment and use the nearest midpoint. The output is at least \(P_i-2h-3B_0b>P_i-3h+b\), impossible. After deleting row \(i\), choose \((0,z_i)\). At every other midpoint the horizontal loss is at least \(4h\), enough at \(\eps-b\). The other faces have slack.
+
+Round coordinates and separate repeated times on a grid of width \(1/(C N^2)\). The finite anchors require only a fixed number of adjacent ticks. The designated times are separated by order \(1/N\). Choosing a sufficiently large fixed integer \(C\) changes each residual by less than \(b/2\) by the uniform speed bound. This proves Theorem C.
+
+\pg{09\quad / \quad CONSEQUENCES}{What can be compressed, and what cannot}
+\head{A sharp dependence on the allowance}
+In Theorem C take \(N=\lfloor\sqrt{c/\eta}\rfloor\) for small \(\eta>0\). Any subset omitting a designated reading is feasible at \(\eps\), although the full record fails at \(\eps+\eta\). Thus the worst-case number of original rows required by Theorem B has order \(\eta^{-1/2}\) on a sufficiently large fixed span. The constants are existential. At zero extra allowance no constant-size subset can always certify impossibility, even for bounded times. These results concern subsets of readings. An algebraic statistic combining all rows is a different object.
+
+\head{With longer clocks even fixed slack can cost linearly many rows}
+Use the graph reduction with \(K_0=2^{54}\), \(d_0=32K_0^2\), \(c_0=1/(100d_0^2)\). For arbitrarily large \(n\) divisible by \(K_0\) there is a graph on \(n\) vertices with at most \(d_0 n\) edges, chromatic number above \(K_0\), and fewer than \(2s\) edges on every set of \(1\le s\le c_0n\) vertices.
+
+To prove existence, take independent edge probability \(d_0/n\). The chance of an independent set of size \(n/K_0\) is at most \(2^n\exp(-d_0 n/(4K_0^2))=o(1)\). For each \(s\), the probability of a violating set of that size is at most
+\[
+ \binom{n}{s}\binom{\binom{s}{2}}{2s}(d_0/n)^{2s}
+ \le \left(\frac{e^3 d_0^2 s}{16n}\right)^s .
+\]
+Sum below and above \(\sqrt n\) to obtain \(o(1)\), using \(s\le c_0n\) in the second sum. Markov's inequality puts the edge count within the stated bound with probability at least \(1/2\). This is an existence argument for graphs. No probability enters the optical verdict.
+
+Any selection of at most \(c_0 n/2\) edge readings touches at most \(c_0n\) vertices. Every induced subgraph there has a vertex of degree at most three. Removing and reinserting such vertices gives a four-coloring. The corresponding scanner fits the selected rows, including either anchor, at \(9.5\um\). The full graph rules out \(10.5\um\). Since the full record has at most \(2d_0n+2\) rows, a constant fraction can be indispensable at fixed slack.
+
+\head{The clock distinction}
+The lower bound on subset size still grows without bound if all intermediate 20 Hz ticks are inserted with target zero. The positive scanners have norm below \(9.5\um\) at every phase. Padding preserves impossibility but uses exponentially many rows. It gives no NP-hardness proof for dense clocks.
+
+\pg{10\quad / \quad PRACTICAL ROUTES}{Keep computation tied to the right parameter}
+\head{A cubic dependence on elapsed time for assigned clocks}
+For the December ranges and a positive extra allowance \(\eta\), the previous polynomial approximation method [W4] admits a refinement. Shift the origin to the first reading and absorb the shift into the unrestricted starting phases. Split each rate interval into \(O(1+T)\) pieces of width at most \(1/(1+T)\). On a piece centered at rational \(v_0\), write the rotation as
+\[
+ e^{2\pi i v_0 x_i}\ e^{2\pi i(v-v_0)x_i}.
+\]
+The first factor uses exact rational reduction modulo one before approximation. The second argument has magnitude at most \(2\pi\). Rational polynomial enclosures to chord error \(\rho/2\) now use degree \(O(1+\log^+(1/\rho))\) by Taylor remainder bounds. Coefficient bit lengths are polynomial in the input bits and this precision. There are only \(O((1+T)^3)\) triples of pieces.
+
+At each row allow exact unit orientations within \(\rho/2\) of the approximation and require weak optical feasibility at \(\eps\). Each row can eliminate its auxiliary variables in fixed format before polynomial substitution. Every true fit survives. For the reverse implication [W4] gives a common contraction returning to the actual phases with strict guards and screen displacement at most \(20000\rho\mm\) for \(0<\rho\le0.01\). Take \(\rho\le\eta/40000\). Global decomposition per triple is polynomial in the bit length of the record and \(\log^+(1/\eta)\) at fixed dimension [2]. This gives an overall factor \(O((1+T)^3)\) times that polynomial. The exponent in the polynomial can be large. This argument concerns an algorithm in principle.
+
+\head{Free times admit a different bound}
+For freely chosen exposures a very long deadline can be capped in a gap decision. For ideal turns \(a,b,c\in[0,1)\) set
+\[
+ j=\operatorname{round}(Db-a)\bmod D,\quad
+ k=\operatorname{round}(Dc-(a+j)/D)\bmod D .
+\]
+Speeds \(V(1,1/D,1/D^2)\) at time \((a+j+Dk+iD^2)/V\) for row \(i\) realize the first phase exactly and the others within \(1/(2D)\) turns. With \(D=\lceil\pi/\rho\rceil\) the contraction applies to the entire list. For deadlines at least \(mD^2/V\), test independent phases per row with shared static settings by fixed-dimensional elimination. Below this threshold the bounded-horizon polynomial approximation in [W4] has numerical time polynomial in \(m,1/\eta\). Hence the free-time gap problem is polynomial in input size and \(1/\eta\) at fixed model dimension, even for a binary deadline. This says nothing about equality at zero extra allowance.
+
+\pg{11\quad / \quad REPRODUCIBILITY}{Evidence and limits}
+\head{Implementation}
+The command \file{research/full18/solve\_scan.py} accepts \file{--compress} for December timed data or an ordered normalized tick grid. Specify \file{--margin} in millimetres to use positive-loss thinning. Zero is the default. Restriction preserves the original assigned times. A reduced NO is checked against the corresponding subset of the original record. A scanner obtained on fewer rows is replayed on the complete input. If needed and permitted by the allowance, it is repaired first. A result requiring extra error is labeled \file{RELAXED}. A resource stop is \file{UNKNOWN}.
+
+The support algorithm can reduce repeated optical work on dense records. It adds rational preprocessing, and the last replay still scales with the number of rows. The algebraic decompositions on pages 5 and 11 are separate theoretical bounds. They are not implemented in this option. The lower bounds concern guaranteed algorithms across all instances in the stated regimes.
+
+\head{Arithmetic and analytic dependencies}
+\textbf{[W1]} Wedge, \emph{A uniform spectrum and a test for hidden cancellation}, sections 1--3, December 13. The positive Laurent-series comparison underlies the derivative bounds. The angular bounds are checked separately by \file{check\_transfer.py}.
+
+\textbf{[W2]} \file{engine/guard\_bounds.md} gives the guard and derivative proof. \file{guard\_bounds.py} checks its constants by dyadic interval arithmetic. \file{envelope.py} and \file{support.py} implement the selection and reconstruction.
+
+\textbf{[W3]} \file{complexity/graph.py} checks the two implications' scalar inequalities and constructs explicit coloring witnesses. \file{rank.py} verifies an 18 by 18 Jacobian. \file{fold.md} expands the moving-maximum argument, and \file{fold.py} checks its scalar separation inequalities. Finite tests do not establish the compactness, density or complexity arguments.
+
+\textbf{[W4]} Wedge, \emph{Can one Risley scanner produce a prescribed scan?}, December 22, pages 7--11. Only the positive-allowance arguments and the clock representation are used here. No transcendence conjecture is needed for the results in this note.
+
+\head{External results}
+\textbf{[1]} M. Wrochna and S. \v{Z}ivn\'y, \href{https://doi.org/10.1137/1.9781611975994.86}{\emph{Improved hardness for H-colourings of G-colourable graphs}}, SODA 2020, pp. 1426--1435. See \href{https://arxiv.org/pdf/1907.00872}{Theorem 2.6 of the full text}.
+
+\textbf{[2]} S. Basu, \href{https://www.math.purdue.edu/~sbasu/raag_survey2011_final.pdf}{\emph{Algorithms in Real Algebraic Geometry: A Survey}}, Theorems 2.4 and 2.18. Used for fixed-dimensional sign decomposition and quantifier elimination.
+
+\textbf{[3]} \href{https://encyclopediaofmath.org/wiki/Sard_theorem}{Sard's theorem}, \emph{Encyclopedia of Mathematics}. Applied to the analytic coordinate map on the compact hardware domain, treating its boundary separately.
+\end{document}

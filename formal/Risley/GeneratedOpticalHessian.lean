@@ -1,2 +1,0 @@
-import Risley.GeneratedOpticalHessianPart030
-#print axioms Risley.GeneratedOpticalHessian.optical_enclosure

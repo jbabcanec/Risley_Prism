@@ -1,0 +1,45 @@
+PASS  rational bounds for the three angular columns
+PASS  interval rank for all three pairs and the full torus
+PASS  five exact rational rotors in the original 192-bit outward tracer
+      all guards positive, coordinate widths at most 1e-45 mm
+verify_snell.py SHA256 9d2840d5d2b01d2ea647450089bbf09288ab6de9d6930fa37dd76b2de4382833
+verify_nonvanishing.py SHA256 d917dec0cf1ecff0a2dba1d44894164a898047c7ac9632b9262e57abb9f758d3
+rank_two.py SHA256 d0b86e6d5cda98204c475a520caa373d24998367a736651534f5c759ac829e96
+rank_three.py SHA256 6224d5b8995de6c76955e2dc7ffdbfd9e8d4cd3f7d6f4dcdf1c93751fca18819
+timed_trace.py SHA256 ee8e8f0305456204579efeaa283d2e8447556a30491f18f0f786f625608e55d6
+Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)
+SharpExamples.lean  22 checks  SHA256 1929e0ce62ea0ad2a10ad5f2ef2e7b06b3b96bbf8b7a558c0be8eb2cbd12e2eb
+'PhaseScan.turnSpot_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.cylSpot_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.turnSpot_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.cylSpot_thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.turnSpot_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.turnSpot_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.cyl_winding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.cyl_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.cyl_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.cyl_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.cyl_ratio_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.cyl_diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.cyl_length_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.cyl_near_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.cyl_fixed_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.cyl_uniform_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.cyl_unrestricted_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.cylCharacter_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.cyl_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.cyl_ambient_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.cyl_isometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.cyl_no_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+SnellSharp.lean  10 checks  SHA256 7d79bf81b6fbad8b020967e3deb2268dcf677ace5a07d65c4e6c7dd21fd4e671
+'PhaseScan.axial_snell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.slot_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.slot_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.slot_no_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.slot_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.slot_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.slot_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.slot_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.slot_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseScan.slot_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS  32 axiom reports across 2 modules, including 10 in SnellSharp.lean

@@ -1,0 +1,172 @@
+\documentclass[12pt,letterpaper]{article}
+\usepackage[margin=0.9in,top=0.94in,bottom=0.96in,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,booktabs,array,xcolor,fancyhdr,hyperref}
+\definecolor{ink}{HTML}{103354}
+\definecolor{accent}{HTML}{00685F}
+\definecolor{soft}{HTML}{506473}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdftitle={A 14 + 4 solver for timed Risley scans},pdfsubject={Certified feasibility on a regular clock}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{soft}WEDGE\quad / \quad INVERSE PROBLEMS}
+\fancyhead[R]{\small\sffamily\color{soft}COUPLED VECTOR SNELL\quad / \quad 22 DEC 2026}
+\fancyfoot[L]{\small\sffamily\color{soft}One scanner for a prescribed scan\quad / \quad Solver and verification}
+\fancyfoot[R]{\sffamily\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\setlength{\abovedisplayskip}{4pt}\setlength{\belowdisplayskip}{4pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newcommand{\pg}[2]{\clearpage\phantomsection\addcontentsline{toc}{section}{#2}{\sffamily\bfseries\color{accent}#1\par}\vspace{3pt}{\LARGE\sffamily\bfseries\color{ink}#2\par}\vspace{3pt}}
+\newcommand{\head}[1]{\par\vspace{2pt}{\large\bfseries\sffamily\color{ink}#1}\par\nobreak}
+\newcommand{\key}[1]{\textbf{\color{accent}#1}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\um}{\,\mu\mathrm m}
+\newcommand{\file}[1]{\texttt{\small #1}}
+\begin{document}
+{\small\sffamily\bfseries\color{accent}IMPLEMENTATION NOTE\quad / \quad DECEMBER HARDWARE RANGES\par}
+\vspace{7pt}
+{\fontsize{25}{30}\selectfont\sffamily\bfseries\color{ink}A 14 + 4 solver for timed Risley scans\par}
+\vspace{3pt}
+{\large\color{soft}Linear geometry, exact contact and the limits of a timed search\par}
+\vspace{5pt}
+Given screen positions \(y_i\), assigned times \(t_i\) and an inclusive coordinate error \(\eps\), does a single scanner satisfy every observation? The solver now uses a fourteen-dimensional search over the optical directions. At every trial it solves for both source offsets, the shared gap and the final distance as four linear unknowns.
+
+\head{What changed}
+\key{Feasible scans.} A floating-point search proposes hardware. The verifier checks the original times and the full coupled ray path with directed arithmetic. For a band of zero width, it can instead prove the existence of a real root inside a small box. The supplied nine-sample example at 20 Hz uses all eighteen variables and no starting scanner.
+
+\key{Infeasible scans.} A box of directional parameters gives necessary linear inequalities in the same four geometric variables across every sample. If they conflict, the solver can exclude the entire box. Geometric and timing bounds sometimes exclude all hardware before any subdivision.
+
+\key{Difficult records.} A bounded search can return UNKNOWN. A separate uncapped route converts the original rational data to a polynomial system and searches for a proof of existence or contradiction. This completes the decision procedure in principle. Its computational cost can be prohibitive.
+
+\head{The evidence in this run}
+Across 30 selected inputs the 14 + 4 solver gave verified decisions on 24, compared with 14 for the previous implementation under the same one-second search budget. The comparison includes synthetic tests, deliberately difficult boundaries and four archived measured patterns at two tolerances. These counts describe this suite only.
+
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+\textbf{Engine} & \textbf{YES} & \textbf{NO} & \textbf{UNKNOWN}\\
+\midrule
+Previous & 13 & 1 & 16\\
+14 + 4 & 20 & 4 & 6\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+{\small\color{soft}Every counted decision was checked after a JSON round trip. The measurements have assumed equal spacing. Pages 5 and 6 give the protocol and limitations. No statistical estimate or claim of hardware identification is made.}
+
+\pg{01\quad / \quad OPTICS}{Four parameters are linear at every stage}
+Use three ordered prisms of axial thickness 3 mm. The wedges range from flat through \(18^\circ\), the indices from 1 to 1.55, and the motor speeds from \(-3.5\) to \(3.5\) turns per second. Initial phases are unrestricted. The launch slopes \(\ell\) are bounded by \(\tan 2^\circ\) in each coordinate. The common gap \(g\) is in \([0.5,15]\), the screen distance \(d\) in \([20,200]\) and the source coordinates \(b\) in \([-5,5]^2\). Distances are in mm.
+
+At time \(t\) use exit slope \(u=r(\cos\phi,\sin\phi)\), where \(r\) is the wedge tangent and \(\phi=2\pi(a+vt)\). Start with \(p=b+6\ell\) and transverse momentum \(q=\ell/\sqrt{1+\ell^\top\ell}\). Compute
+\[
+ H=\sqrt{n^2-q^\top q},\quad I=H-u^\top q,\quad
+ D=I^2-(1+r^2)(n^2-1),\quad k=\frac{n^2-1}{I+\sqrt D}.
+\]
+The outgoing transverse and axial components are \(Q=q+ku\), \(Z=H-k\). For \(G=g,g,d\) successively, the axial travel in glass and air and the next position are
+\[
+ L=H\frac{3+u^\top p}{I},\qquad R=3+G-L,\qquad
+ p'=p+\frac{q}{H}L+\frac{Q}{Z}R .
+\]
+Take the positive roots and require \(H,I,D,Z,L,R>0\) at all three stages. Update \(q\) to \(Q\) and \(p\) to \(p'\). These are the actual surface intersections. The final \(p'\) is the screen reading.
+
+\head{Eliminate geometry inside each nonlinear iteration}
+The directions depend only on the fourteen components \(s=(v,r,a,n,\ell)\). For fixed \(s\), induction makes every \(L,R,p'\) affine in \(h=(d,g,b_x,b_y)\). The stacked residual is \(A(s)h+c(s)-y\), with four columns regardless of the length of the record.
+
+Solve bounded least squares in \(h\). For a local correction, let \(B\) contain the free columns of \(A\) on the current face and \(J_s\) denote the directional Jacobian. The projected linearized subproblem is
+\[
+ \min_{\Delta s}\left\|(I-BB^\dagger)(A h+c-y+J_s\Delta s)\right\|_2 .
+\]
+The solver recomputes the geometry at every trial and can polish the largest coordinate errors by linear programming. Both steps generate proposals. A positive verdict requires independent verification. See \file{projected.py} and \file{proof.py}.
+
+\pg{02\quad / \quad EXACT CONTACT}{Prove an equality without rounding it away}
+Suppose the input consists of nine positions at \(t_i=i/20\), with zero measurement error. The eighteen rational coordinate targets require eighteen exact equalities. A tiny numerical residual cannot establish a hit. Instead, use the proposed scanner to center a box and prove that an actual solution lies inside it.
+
+For each coordinate at each distinct time intersect its closed bands. Pin the midpoints of very narrow intersections, currently those of width at most \(10^{-8}\) mm. Write \(F\) for the residual vector of these \(n\) equalities. With \(1\le n\le18\), select \(n\) parameters and freeze the rest. All other bands, the hardware prior and the strict traversal requirements must hold on the entire resulting box. A failed test is inconclusive.
+
+\head{An integer inclusion test}
+Let \(z\) be the rational center, \(X\) the box, and \(w_i/R\) its half-widths with fixed positive integer weights and \(R=2^{74}\). Let \(S=2^{192}\). Compute outward interval bounds \(f\) for \(SF(z)\) and \(J\) for \(S\,DF(X)\), using interval differentiation through every refraction and travel segment. Let \(A\) be the integer midpoint of \(J\) rounded down.
+
+Eliminate the available geometry columns first by fraction-free pivots, then eliminate the remaining columns. Compute integer \(B,d\) and check \(BA=dI,\ d>0\) exactly. Write \(|f_k|\) for the upper absolute bound of the interval, and likewise for interval differences. Require
+\[
+ \sum_k |B_{ik}|\Big(R |f_k|+\sum_j |J_{kj}-A_{kj}|w_j\Big)<d\,w_i
+ \quad\text{for every }i.
+\]
+The map \(N(x)=x-BS F(x)/d\) has derivative \(B(A-S\,DF(x))/d\). Integration on segments from \(z\) shows that \(N(X)\) lies in the interior of \(X\). The derivative term gives a contraction in the weighted maximum norm. Its unique fixed point in this slice solves \(F=0\), since \(B\) is invertible.
+
+\head{How to interpret the receipt}
+The box and equations describe a real scanner implicitly. Its center is an approximation. Uniqueness holds only on this small slice. A singular root, an active prior boundary or more than eighteen pinned coordinates may require a different method. The standard-library checker in \file{contact.py} reconstructs all arithmetic from the problem and receipt.
+
+\pg{03\quad / \quad REJECTION AND COMPLETENESS}{Prove impossibility or continue exactly}
+\head{One geometry must serve every reading}
+Over a box in the fourteen directions, enclose the constant and four coefficients of each affine row using directed intervals. Replace a coefficient of a nonnegative distance by its favorable endpoint. For a source offset in \([-5,5]\), replace its coefficient by the midpoint and allow five times the radius of the coefficient interval. Relax strict travel signs to weak inequalities for exclusion only.
+
+These replacements give necessary inequalities in four common unknowns. An integer dual-simplex pivot can prove inconsistency. A pivot limit leaves the box alive. Bisection covers only the fourteen directions. A NO requires exclusion of the full prior. The verifier regenerates the tree.
+
+\head{Two short proofs before subdivision}
+Write \(q_0\) for the launch momentum. At stage \(j\) let \(L_j\) be the total axial length, bounded by \(18,18,203\) mm respectively. Both glass and air slopes lie in a disk of center \(c_j q_0\) and radius \(r_j\), with
+\[
+ c=(1.0571,1.29345,2.25165),\qquad r=(.1922,.43225,.85001).
+\]
+Positive travel makes each average slope a convex combination. Every spot therefore lies within \(183.79213\) mm of one common center \(b+6\ell+q_0\sum_jL_jc_j\). This center depends on the scanner. Over one 20 Hz tick each wedge turns at most \(7\pi/20\) radians. Bounding the changes of the three refraction kicks gives a spot displacement below 209.859 mm. The full inequalities and endpoint checks are in \file{fiber\_cover.md}. These bounds concern true spots. Each measured error box is included when testing them.
+
+\head{The uncapped route}
+At 20 Hz represent the motor step by \((1+i z)/(1-i z)\), where \(z=\tan(\pi v/20)\). Unit rotations, principal arcs, positive Snell branches, travel and coordinate bands become rational polynomial constraints. Other rational clocks use a common denominator with a principal-root condition. The graph preserves all four linear unknowns and adds local flight variables.
+
+The search alternates algebraic witness enumeration and polynomial contradiction certificates. The two searches cover nonempty and empty semialgebraic sets respectively. See \file{algebraic.md} for the construction and links to the proof routines. This is a termination argument with unbounded resources. Even a short input may exceed practical limits.
+
+\pg{04\quad / \quad PAIRED RUNS}{Where the reduced search helps}
+All trials use the December prior. Each pair uses the same rational input, a one-second cooperative search limit, at most 2,048 boxes and no extra tolerance. The baseline uses the earlier joint fit and eighteen-dimensional cover. The new pipeline combines the projected search, exact contact checks, stronger exclusions and the older fallback. These timings measure the combined change.
+
+\head{Selected synthetic records}
+The following are median milliseconds over three warm, alternating pairs. Time starts with a parsed record and includes solving, serializing, parsing and independently replaying the result. UNKNOWN has no proof to replay. A time limit is an observed cutoff, so its ratio to a successful solve is not a measured speedup.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrll@{}}
+\toprule
+\textbf{Record} & \textbf{Rows} & \textbf{Error} & \textbf{Previous, ms} & \textbf{14 + 4, ms}\\
+\midrule
+Clean & 200 & \(10\um\) & YES 55.04 & YES 50.22\\
+Perturbed & 200 & \(10\um\) & YES 163.00 & YES 62.31\\
+Dense & 1001 & \(9.5\um\) & YES 260.81 & YES 262.43\\
+Exact contact & 9 & \(0\um\) & UNKNOWN 1000.33 & YES 334.98\\
+Circle & 200 & \(0\um\) & UNKNOWN 1001.07 & YES 11.02\\
+Opposite targets & 2 & \(10\um\) & UNKNOWN 1000.44 & NO 1.29\\
+One tick & 2 & \(10\um\) & UNKNOWN 980.82 & NO 1.34\\
+Triangle & 3 & \(10\um\) & UNKNOWN 1000.41 & NO 1.45\\
+\bottomrule
+\end{tabular}
+\end{center}
+The first two records use 20 Hz over 9.95 s. The perturbed one adds deterministic seeded errors bounded by \(9.9\um\) per coordinate. The dense trace spans 1 ms. The exact nine-point case treats the supplied finite decimals as the rational targets, even though their generator uses floating arithmetic. Only the record goes into the solver.
+
+The circular example uses rational rotations \(3/5+4i/5\) and a radius of 164 mm. Alignment of three equal wedges gives a continuous, strictly physical path from zero to more than 164.5656 mm. A root on that path fixes the radius. Equal motor speeds give the verified rotations. This special construction has an independent proof in \file{algebraic.md}.
+
+\head{Twelve further noisy inputs}
+Ten records use independently drawn settings with no sorting or minimum speed separation. Two additional records force equal speeds or a difference of \(0.0001\) Hz. All have 200 readings at 20 Hz and a \(10\um\) coordinate tolerance. In one trial per record the previous solver verified 8 of 12 and the new solver verified 12 of 12. The procedure used only the positions, times, prior and tolerance. These constructed examples have known positive feasibility up to numerical generation error. Their receipts supply the actual proofs.
+
+\pg{05\quad / \quad MEASUREMENTS}{Where the search still stops}
+The four archived traces contain positions digitized from Figure 10 of the Thorlabs \emph{Risley Prism Scanner} application note. The bench used two wedges and the figure supplies no time stamps. This experiment asks whether the broader December model can reproduce the given coordinates under an assumed regular schedule.
+
+The extraction protocol takes the first copy of each trace, omits the first sixteen positions for start-up and assigns equal 0.4 s steps. The positive-ratio rose contains reported gaps. It is kept under the same clock convention. The archived record and protocol are in \file{guarantee\_2026\_11\_30/real\_scans}. No hardware settings from the earlier fits are supplied.
+
+\head{Checks on the measured coordinates}
+\begin{center}
+\small
+\begin{tabular}{@{}lrrll@{}}
+\toprule
+\textbf{Trace} & \textbf{Rows} & \textbf{At \(10\um\)} & \textbf{At \(100\um\)} & \textbf{Upper bound}\\
+\midrule
+Lima\c con & 128 & UNKNOWN & YES & \(97.5\um\)\\
+Trifolium & 128 & UNKNOWN & YES & \(96.6\um\)\\
+Rose \(1:-10\) & 704 & UNKNOWN & UNKNOWN & ---\\
+Rose \(1:10\) & 703 & UNKNOWN & UNKNOWN & ---\\
+\bottomrule
+\end{tabular}
+\end{center}
+The table gives one 14 + 4 run at each tolerance. An upper bound is the verified worst coordinate error of a successful scanner, rounded up. No optimum or hardware recovery is implied. A negative verdict for a narrower two-wedge class would not transfer to the full eighteen-parameter range.
+
+\head{How to reproduce the evidence}
+Run \file{research/full18/solve\_scan.py} on one of the supplied JSON inputs. The \file{--verify} option checks the companion receipt using the standard library. See the guide in \file{regular/README.md} for complete commands. The paired comparison uses one numerical thread, Python 3.11.4, NumPy 1.26.4 and SciPy 1.10.1. The input identifiers, code digests, individual times, results and error fractions are in \file{paired\_results.json}.
+
+\head{What remains open}
+The general proof search can be far too expensive when the fast tests fail. A useful computational bound covering every ordinary clock and exact tolerance contact has not been established. The present data give direct evidence for a faster search on some records and verified decisions on some previous timeouts. They do not establish uniform efficiency.
+\end{document}
