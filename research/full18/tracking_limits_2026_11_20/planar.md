@@ -6,11 +6,11 @@ An acquired start permits the controller to set the initial angles using the ini
 
 ## The pair obstruction
 
-Use a target circle of radius $\epsilon<r\le R$. Its speed and acceleration are $r\omega$ and $r\omega^2$. A beam within $\epsilon<r$ has a continuous argument differing from that of the target by less than a quarter turn, since their scalar product stays positive. A nonzero pair output has each shaft less than a quarter turn from its argument, since $u_j\cdot(u_1+u_2)=1+u_1\cdot u_2>0$. Each shaft must therefore accrue mean rotation $\omega$ for indefinitely many cycles. This gives the upper bound $V_2\le\epsilon\Omega$ if $R>\epsilon$ and the allowed target acceleration satisfies $B>\epsilon\Omega^2$ (or has no cap). For each $V>\epsilon\Omega$, choose $r$ just above $\epsilon$ and $\omega$ just above $\Omega$. Strict slack allows a smooth ramp from rest along the circle before sustained circulation. In particular $V_2=0$ for exact tracking on every nonempty centered disk for any $B,\Omega>0$. This obstruction permits free choice of initial angles and even preview.
+Use a target circle of radius $\epsilon< r\le R$. Its speed and acceleration are $r\omega$ and $r\omega^2$. A beam within $\epsilon< r$ has a continuous argument differing from that of the target by less than a quarter turn, since their scalar product stays positive. A nonzero pair output has each shaft less than a quarter turn from its argument, since $u_j\cdot(u_1+u_2)=1+u_1\cdot u_2>0$. Each shaft must therefore accrue mean rotation $\omega$ for indefinitely many cycles. This gives the upper bound $V_2\le\epsilon\Omega$ if $R>\epsilon$ and the allowed target acceleration satisfies $B>\epsilon\Omega^2$ (or has no cap). For each $V>\epsilon\Omega$, choose $r$ just above $\epsilon$ and $\omega$ just above $\Omega$. Strict slack allows a smooth ramp from rest along the circle before sustained circulation. In particular $V_2=0$ for exact tracking on every nonempty centered disk for any $B,\Omega>0$. This obstruction permits free choice of initial angles and even preview.
 
 ## Sharp triple theorem inside one kick
 
-For $0<R<a$ and pure motor rate caps, the exact isotropic speed guaranteed **from every acquired configuration** is
+For $0< R< a$ and pure motor rate caps, the exact isotropic speed guaranteed **from every acquired configuration** is
 
 $$
 V_{3,\mathrm{all}}=a\Omega\sqrt{4-(1+R/a)^2}.
@@ -47,14 +47,14 @@ $$
 
 This establishes $V_3\ge a\Omega/L$ for exact tracking of every absolutely continuous path throughout the full closed disk $R=2a$. At positive $\epsilon$, the same policy still satisfies the tolerance. When the pair circle bound applies, $V_3/V_2\ge a/(L\epsilon)$ if $V_2>0$. This lower bound on the advantage and the inner-disk every-initial-state equality have different quantifiers.
 
-There is a topological reason to retain memory. If $a<R\le2a$, a continuous single-valued exact triple inverse on the whole disk would make each shaft's winding around the outer boundary zero, because its phase extends over the disk. No shaft there can point opposite the output: the two remaining kicks can supply at most $2a$, so the resulting radius would be at most $a$. Each shaft must therefore have winding one along that boundary. The contradiction excludes a global continuous position-only inverse. Our policy uses the past and the chosen initial configuration.
+There is a topological reason to retain memory. If $a< R\le2a$, a continuous single-valued exact triple inverse on the whole disk would make each shaft's winding around the outer boundary zero, because its phase extends over the disk. No shaft there can point opposite the output: the two remaining kicks can supply at most $2a$, so the resulting radius would be at most $a$. Each shaft must therefore have winding one along that boundary. The contradiction excludes a global continuous position-only inverse. Our policy uses the past and the chosen initial configuration.
 
 ## Acceleration limits for the same full disk
 
 For any $\epsilon>0$, use the preceding Lipschitz lift with initial phases extended constantly into the past. Command the trailing time average of the **unwrapped shaft angles** over a window of length $\tau$. The motor speed stays within $Lv$ and the motor acceleration within $2Lv/\tau$ almost everywhere. The angular error per shaft is at most $Lv\tau/2$; the Euclidean spot error is at most the sum of the three kick chord lengths and hence at most $3aLv\tau/2$. The smoothed commands start acquired and at rest. Choosing $\tau=2Lv/\Lambda$ proves the positive speed bound
 
 $$
-V_3\ \ge\ \frac aL\min\!\left(\Omega,\sqrt{\frac{\epsilon\Lambda}{3a}}\right)
+V_3\ \ge\ \frac aL\min\negthinspace\left(\Omega,\sqrt{\frac{\epsilon\Lambda}{3a}}\right)
 $$
 
 with motor acceleration cap $\Lambda$, even for a speed-bounded target with no specified acceleration cap. For $v=0$ constant phases suffice. The comparison assumes the optical aperture admits the smoothed angle histories too.

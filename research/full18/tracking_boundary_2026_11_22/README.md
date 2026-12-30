@@ -30,7 +30,7 @@ Both new bounds are proved with rational and outward dyadic interval arithmetic 
 1. On the circle, $\dot\varphi \ge s/r_c - \Omega > 0$, so $\varphi$ sweeps through every value. The shaft history on the circle does not depend on $T$, because the controller is causal.
 2. During the break-away shaft 1 has rate at most $\Omega$ and acceleration at most $\Gamma = 1$ rad/s². Whatever its rate at time $T$, the set of angles it can reach after time $\tau \ge \Omega/\Gamma$ is an interval of half length at most $\Omega\tau - \Omega^2/(2\Gamma)$, and the center of that interval depends continuously on its rate at $T$.
 3. The bearing change over the break-away is a fixed number. So the center of the reachable interval for $\varphi$ at the end is a continuous function of $T$ that tends to infinity. By the intermediate value theorem some $T$ puts it at $\pi$ modulo $2\pi$.
-4. For that $T$, at the end of the break-away the spot is within $\mu = \Omega\tau - \Omega^2/(2\Gamma) + \iota < 0.98765$ rad of the direction opposite shaft 1, where $\iota = \arcsin(\sqrt2\,\epsilon/r_2)$ is the angle the tolerance subtends. The spot radius must be at least $r_2 - \sqrt2\,\epsilon > 5.0413$ mm.
+4. For that $T$, at the end of the break-away the spot is within $\mu = \Omega\tau - \Omega^2/(2\Gamma) + \iota < 0.98765$ rad of the direction opposite shaft 1, where $\iota = \arcsin(\sqrt2\thinspace\epsilon/r_2)$ is the angle the tolerance subtends. The spot radius must be at least $r_2 - \sqrt2\thinspace\epsilon > 5.0413$ mm.
 5. An interval cover of the whole two-torus of the other two shaft angles proves that every spot in that sector has radius below 5.0413 mm. No admissible configuration is within tolerance of the target.
 
 The cover uses 1808 cells with mean value enclosures and takes about 8 s. Reproduce with `escape_upper.py`. The circle-only winding argument of November 20 gave 1.5811 mm/s.
@@ -64,7 +64,7 @@ $$\ddot q_j = \frac{a_t}{r} - \frac{2v_rv_t}{r^2} + (u_j - \beta')\left[-T'\left
 
 with $T' = (1 + e')/Y'$ and $T'' = e''/Y' - (1 + e')^2Y''/Y'^3$. So with $W_j = |u_j - \beta'|$ and $w = \min(V^2, 2Ax)$,
 
-$$|\ddot q_j| \le A\sqrt{r^{-2} + W_j^2T'^2} + \frac{2\sqrt w\,V}{r^2} + W_j\left(\frac{|T'|V^2}{r} + |T''|w\right) + |\beta''|T'^2w,\qquad |\dot q_j| \le \frac Vr + W_j|T'|\sqrt w .$$
+$$|\ddot q_j| \le A\sqrt{r^{-2} + W_j^2T'^2} + \frac{2\sqrt w\thinspace V}{r^2} + W_j\left(\frac{|T'|V^2}{r} + |T''|w\right) + |\beta''|T'^2w,\qquad |\dot q_j| \le \frac Vr + W_j|T'|\sqrt w .$$
 
 `outer_zone.py` evaluates these on 3685 cells in $\tau$ (mean value enclosures of $Y'$ and $\beta'$, natural enclosures of the second derivatives) and gets rate at most 0.1149 rad/s and acceleration at most 0.9767 rad/s² for all depths down to radius 4.5 mm at $V = 0.11$.
 
@@ -72,9 +72,9 @@ $$|\ddot q_j| \le A\sqrt{r^{-2} + W_j^2T'^2} + \frac{2\sqrt w\,V}{r^2} + W_j\lef
 
 Inside radius $r_{t1} = 3.95$ mm shaft 1 is a director with angle $g(t)$ and shafts 2 and 3 solve the exact two-shaft inverse for the present target:
 
-$$q = \big(g,\ g + P_2(y),\ g + P_3(y)\big),\qquad y = \mathrm{Rot}(-g)\,z .$$
+$$q = \big(g,\ g + P_2(y),\ g + P_3(y)\big),\qquad y = \mathrm{Rot}(-g)\thinspace z .$$
 
-$P$ is the inverse of the map $(a, b) \mapsto$ spot for shaft angles $(0, a, b)$, on the sheet that contains the outer section. `pair_zone.py` proves that this map has no critical point over the convex region $D = \{|y| \le 4.7\} \cap \{|y - (4.924, 0)| \le 7.8\} \cap \{y_1 \le 3.5\}$, so over $D$ it is a covering and $P$ is a smooth single-valued inverse there. The spot is exactly the target in this zone.
+$P$ is the inverse of the map $(a, b) \mapsto$ spot for shaft angles $(0, a, b)$, on the sheet that contains the outer section. `pair_zone.py` proves that this map has no critical point over the convex region $D = \lbrace|y| \le 4.7\rbrace \cap \lbrace|y - (4.924, 0)| \le 7.8\rbrace \cap \lbrace y_1 \le 3.5\rbrace$, so over $D$ it is a covering and $P$ is a smooth single-valued inverse there. The spot is exactly the target in this zone.
 
 **Reference.** $G(z) = \theta + c(r)$ is the angle of shaft 1 on the outer section, where $c(r) = \tau(r) - \beta(\tau(r))$ and $\tau(r) = Y^{-1}(R - r)$. Below $r = 3.4$ mm $c$ is continued affinely.
 
@@ -94,11 +94,11 @@ With $V = 0.11$ the bound gives $r_a < 0.62$ mm and $E = 0$ from radius 3.3 mm o
 
 So in the frame of shaft 1 the target sits at radius $r$ and at an angle within $E(r) + 0.135$ rad of the direction $-c(r)$. For each 0.1 mm band of radius the checker selects every cell of the two-shaft cover that can meet that sector, proves the sector lies inside $D$, and bounds
 
-$$|\dot q_j| \le |\nabla P_j|V + |Q_g|\,|\dot g|,\qquad |\ddot q_j| \le |\nabla P_j|A + |Q_g|\,|\ddot g| + \|\nabla^2P_j\|V^2 + 2|Q_{zg}|V|\dot g| + |Q_{gg}|\dot g^2 ,$$
+$$|\dot q_j| \le |\nabla P_j|V + |Q_g|\thinspace|\dot g|,\qquad |\ddot q_j| \le |\nabla P_j|A + |Q_g|\thinspace|\ddot g| + \Vert\nabla^2P_j\Vert V^2 + 2|Q_{zg}|V|\dot g| + |Q_{gg}|\dot g^2 ,$$
 
 where $Q_j(z, g) = g + P_j(\mathrm{Rot}(-g)z)$ and, with $J$ the quarter turn,
 
-$$Q_g = 1 - \nabla P_j\cdot Jy,\qquad Q_{zg} = -\nabla^2P_j\,Jy + J\nabla P_j,\qquad Q_{gg} = (Jy)^{\top}\nabla^2P_j\,Jy - \nabla P_j\cdot y .$$
+$$Q_g = 1 - \nabla P_j\cdot Jy,\qquad Q_{zg} = -\nabla^2P_j\thinspace Jy + J\nabla P_j,\qquad Q_{gg} = (Jy)^{\top}\nabla^2P_j\thinspace Jy - \nabla P_j\cdot y .$$
 
 These are the exact first and second time derivatives of $q_j$, term by term. The worst band is 2.0 to 2.1 mm, where the director can still be 1.9 rad from its reference: rate at most 0.3915 rad/s, acceleration at most 0.958 rad/s². The two-shaft cover has 5712 cells on the director sheet.
 

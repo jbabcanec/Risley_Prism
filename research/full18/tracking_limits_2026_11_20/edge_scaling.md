@@ -1,9 +1,9 @@
 # Sharp tolerance exponent at the native three-prism rim
 
-Fix the calibrated axial three-wedge instrument and the **entire closed disk of its own static radius** $R=13.761252\ldots$ mm. Let $V_{\rm rim}^*(\epsilon)$ be its greatest guaranteed target speed, with fixed positive shaft rate, shaft acceleration and target acceleration caps $\Omega,\Gamma,B$. The target starts at rest, remains in that disk, and the shafts start at rest. Initial poses can use the initial target position. With Euclidean tracking tolerance, as $\epsilon\downarrow0$ there exist instrument-dependent constants $0<c<C<\infty$ such that
+Fix the calibrated axial three-wedge instrument and the **entire closed disk of its own static radius** $R=13.761252\ldots$ mm. Let $V_{\rm rim}^\ast(\epsilon)$ be its greatest guaranteed target speed, with fixed positive shaft rate, shaft acceleration and target acceleration caps $\Omega,\Gamma,B$. The target starts at rest, remains in that disk, and the shafts start at rest. Initial poses can use the initial target position. With Euclidean tracking tolerance, as $\epsilon\downarrow0$ there exist instrument-dependent constants $0< c< C<\infty$ such that
 
 $$
-c\epsilon^{3/4}\ \le\ V_{\rm rim}^*(\epsilon)\ \le\ C\epsilon^{3/4}.
+c\epsilon^{3/4}\ \le\ V_{\rm rim}^\ast(\epsilon)\ \le\ C\epsilon^{3/4}.
 $$
 
 The same exponent holds for coordinatewise tolerance by norm equivalence. The lower bound permits an exact initial beam hit. The upper bound permits any initial hit within tolerance and even preview. These statements are about the *static outer rim of this design*. The 9.9 mm interior field has a positive exact-tracking speed at $\epsilon=0$. The exponent gives the asymptotic order. A numerical bound at a given tolerance requires constants. Length and time units are fixed in the estimates below. [Static radius and derivatives](radial_optics.md) · [Interior disk policy](extension_exact.md) · [Native edge trajectory and physical guards](native_edge.py)
@@ -12,14 +12,14 @@ The same exponent holds for coordinatewise tolerance by norm equivalence. The lo
 
 Write $F(q)$ for the two-coordinate optical output on the three-angle torus. Its smoothness and uniform physical guards give a finite global Hessian bound $H>0$ on the nonnegative squared-radius deficit $E(q)=R^2-|F(q)|^2$. Use the ordinary periodic lift to Euclidean angle coordinates. Taylor's upper bound at $q-\nabla E(q)/H$ gives $|\nabla E|^2\le2HE$. Applying this to $\sqrt{E+\delta}$ and taking $\delta\downarrow0$ shows that $\sqrt E$ is globally $\sqrt{H/2}$-Lipschitz, including at aligned configurations.
 
-Start the target at the positive rim. Any allowed initial pose has $E(q(0))\le2R\epsilon$ for sufficiently small $\epsilon$. From motor rest, $|q(t)-q(0)|_2\le\sqrt3\,\Gamma t^2/2$. Consequently, at $t=\epsilon^{1/4}$,
+Start the target at the positive rim. Any allowed initial pose has $E(q(0))\le2R\epsilon$ for sufficiently small $\epsilon$. From motor rest, $|q(t)-q(0)|_2\le\sqrt3\thinspace\Gamma t^2/2$. Consequently, at $t=\epsilon^{1/4}$,
 
 $$
 R-|F(q(t))|\le \frac{E(q(t))}{R}
 \le \frac{1}{R}\left(\sqrt{2R}+\Gamma\sqrt{3H/8}\right)^2\epsilon = K\epsilon .
 $$
 
-Tracking to tolerance requires the target's radial depth to be at most $(K+1)\epsilon$ at that time. A target can accelerate straight inward from rest with acceleration $B$ until it reaches $v=M\epsilon^{3/4}$ and then coast. Since $v/B<t$ for all sufficiently small $\epsilon$, its displacement at $t$ is $v t-v^2/(2B)=M\epsilon-O(\epsilon^{3/2})$. Choose any fixed $M>K+1$. The target can brake and remain inside the disk after this excursion. Any requested speed at least $M\epsilon^{3/4}$ therefore fails on an admissible motion. At zero tolerance the same rest-at-rim argument gives $O(t^4)$ available radial displacement against an allowed $B t^2/2$ departure.
+Tracking to tolerance requires the target's radial depth to be at most $(K+1)\epsilon$ at that time. A target can accelerate straight inward from rest with acceleration $B$ until it reaches $v=M\epsilon^{3/4}$ and then coast. Since $v/B< t$ for all sufficiently small $\epsilon$, its displacement at $t$ is $v t-v^2/(2B)=M\epsilon-O(\epsilon^{3/2})$. Choose any fixed $M>K+1$. The target can brake and remain inside the disk after this excursion. Any requested speed at least $M\epsilon^{3/4}$ therefore fails on an admissible motion. At zero tolerance the same rest-at-rim argument gives $O(t^4)$ available radial displacement against an allowed $B t^2/2$ departure.
 
 ## A matching construction for all target histories
 

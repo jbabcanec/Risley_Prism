@@ -43,7 +43,7 @@ Here $|G(z)-b|\le D$ follows by integrating the history of the locked angle and 
 $$
 \begin{aligned}
 |g'|&\le SV,\qquad S=\max(G_1,G_s)+pD,\\
-|g''-w\,DG(z)\,z''|&\le W V^2,\qquad
+|g''-w\thinspace DG(z)\thinspace z''|&\le W V^2,\qquad
 W=\max(J,D_2)+2p(G_s+G_1)+(2p/k+p/h+p_2)D .
 \end{aligned}
 $$
@@ -60,7 +60,7 @@ These follow by differentiating $\mathrm{Rot}(-g)z$ and its angular derivative, 
 In the second derivative of $Q(z,g)$ the coefficient multiplying the **actual** target acceleration is
 
 $$
-       Q_z(z,g)+w Q_g(z,g)\, DG(z).
+       Q_z(z,g)+w Q_g(z,g)\thinspace DG(z).
 $$
 
 At $g=G(z)$ it is a convex combination of $Q_z(z,G(z))$ and the derivative of the true radial inverse $q_{\rm outer}(z)$. Thus its operator norm at that point is at most $\max(L,L_o)$. Changing the director to $g$ costs at most $(M+NG_1)D$ by the mean-value theorem on the angular lift. Each intermediate parked inverse in that argument remains in the certified disk. The remaining terms of the second derivative have magnitude at most $[TW+C+2MS+N S^2]V^2$. This cancellation lets ordinary target accelerations be tracked from the actual measurement while the director repositions smoothly.

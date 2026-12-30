@@ -28,7 +28,7 @@ $$
 L_j=d+(3-j)g+\sum_{i>j} h_i/n_i,\qquad B_0=L+2g+d+\sum_i h_i/n_i .
 $$
 
-The ordered quadratic coefficients to check are $c_{jj}=1/((n_j-1)L_j^2)$ and $c_{ij}=1/(L_i n_j L_j)$ for $i<j$. The derivative of $h_i/n_i$ is $-h_i/n_i^2$. Evaluate the rational coefficient matrices at $h_i=0$ **only as a limit**. A zero-thickness flat ray fails the strict glass test.
+The ordered quadratic coefficients to check are $c_{jj}=1/((n_j-1)L_j^2)$ and $c_{ij}=1/(L_i n_j L_j)$ for $i< j$. The derivative of $h_i/n_i$ is $-h_i/n_i^2$. Evaluate the rational coefficient matrices at $h_i=0$ **only as a limit**. A zero-thickness flat ray fails the strict glass test.
 
 * At $n=(4/3,7/5,3/2)$, $g=6$, $d=100$, horizontal offset $(1,0)$ and the rank script's phases and advances, the ordinary and augmented minors reduce to 638 and 498 modulo 1009.
 * For the fold use $\lambda=(1,5,25)$, $A_j=(1,j/10)$, and replace $A_3$ by $\delta A_3$. Write $e=(u,0)$ for the scaled launch variation. At $\delta=1$ the limiting Jacobian determinant is $70u^2+356u+729$ modulo 1009. Its roots are 741 and 753, with the script's adjugate and second derivative pairing equal to 443 and 968. This gives a nonzero resultant at this witness. The first attempted prime 1019 gave no roots in the prime field, so the split-root check used 1009.

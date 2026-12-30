@@ -4,7 +4,7 @@ The frozen phase-two proposal missed two feasible 200-spot records, 11 and 15, w
 
 ## A short-memory global minimization
 
-For a sorted clock and a moving window of $b$ points, let $D_i$ be its highest divided-difference row, normalized to Euclidean norm one. Its entries are proportional to $1/\prod_{k\ne j}(t_j-t_k)$. It annihilates every polynomial of degree at most $b-2$ on the window, including at irregular times. For the observation model $y_j=f(t_j)+a s_j$ with $s_j\in\{-1,1\}$, the decoder minimizes
+For a sorted clock and a moving window of $b$ points, let $D_i$ be its highest divided-difference row, normalized to Euclidean norm one. Its entries are proportional to $1/\prod_{k\ne j}(t_j-t_k)$. It annihilates every polynomial of degree at most $b-2$ on the window, including at irregular times. For the observation model $y_j=f(t_j)+a s_j$ with $s_j\in\lbrace-1,1\rbrace$, the decoder minimizes
 
 $$
   \sum_i \bigl[D_i(y-a s)\bigr]^2

@@ -7,8 +7,8 @@ On the centered, axial, equal-wedge bench of [the optical study](optical_theory.
 The setup is axially symmetric. Simultaneously adding $\gamma$ to the shaft phases rotates the screen point by $\gamma$ and preserves the aperture radii. Park the first wedge and write $F(p)$ for its screen map with the other two angles as inputs. The interval cover in [radial_optics.py](radial_optics.py) certifies that all preimages of the 2 mm disk are regular. Its torus is compact, all optical guards pass, and a nonempty inverse sheet extends over that simply connected disk by proper covering. Its lift to angles in $\mathbb R^2$ satisfies the uniform bounds
 
 $$
-\|DP\|_{2\to\infty}\le0.507,\qquad
-\sup_{|d|=1}\|D^2P[d,d]\|_\infty\le1.097.
+\Vert DP\Vert_{2\to\infty}\le0.507,\qquad
+\sup_{|d|=1}\Vert D^2P[d,d]\Vert_\infty\le1.097.
 $$
 
 With the same first wedge parked, rotate the other two through the actual angles $\phi_2-s,\phi_3+s$, where $\phi_i$ are the calibrated mount angles. Denote the screen output of this configuration by $h(s)$. The exact interval calculation for $0.2\le s\le1.2$ proves that $r=|h(s)|$ increases strictly from below 2 mm to above 9.9 mm. Let $\beta(r)=\arg h(s(r))$. On the whole arc, $|\beta'|\le0.017$ and $|\beta''|\le0.022$. The inverse using the common rotation $\arg z-\beta(r)$ has Euclidean gradient norm at most 0.668 and Hessian norm at most 0.520 in each shaft coordinate.
@@ -29,8 +29,8 @@ $$
 Use the continuous angular lift matching the preceding angle. On falling to $r=0.40$ enter the fixed state with the current angle. At startup use the fixed state below 0.50, or the active state with $\delta=0$ elsewhere. Radii here and below are in mm. Each successive state change requires at least $0.1/V$ seconds. By $r=1.50$ every reference is locked to $\theta-\widetilde\beta(r)$ modulo a turn. Since the angular and radial unit directions are perpendicular, its speed is at most $KV$, with
 
 $$
-K=\max\left\{\sqrt{(1/0.50)^2+(\pi+0.017)^2},
-                  \sqrt{(1/0.40)^2+0.017^2}\right\}.
+K=\max\left\lbrace\sqrt{(1/0.50)^2+(\pi+0.017)^2},
+                  \sqrt{(1/0.40)^2+0.017^2}\right\rbrace.
 $$
 
 To meet the motor acceleration limit, average **the continuous real angle** $\gamma_0$ over the trailing window $c/V$ with $c=0.10$ mm. Call this average $\bar\gamma$. Its discrepancy from $\gamma_0$ is at most $D=Kc/2$, its speed is at most $KV$, and its acceleration is bounded by $(2K/c)V^2$ almost everywhere. Extend the initial angle constantly into the past.

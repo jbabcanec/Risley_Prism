@@ -29,7 +29,7 @@ transmission is known only at nine ticks has a different domain.
 |---|---|
 | Original scanner | Three ordered 3 mm prisms, common gap, one screen. All 18 native parameters are unknown. Each index exceeds one. Signed wedge and launch angles lie strictly between $-\pi/2$ and $\pi/2$. |
 | Generic | Open and dense in the strict chart `allowedAt s`. The result does not give an exceptional-set dimension bound or certify a specific instrument. |
-| Competitors | One, two or three stages with the same optical equations, principal angles, initial phases in $[0,2\pi)$, rates $|N_j|<s/2$ and indices at least one. Each competitor may choose its own launch, entrance point, distances and rotor settings. |
+| Competitors | One, two or three stages with the same optical equations, principal angles, initial phases in $[0,2\pi)$, rates $\lvert N_j\rvert< s/2$ and indices at least one. Each competitor may choose its own launch, entrance point, distances and rotor settings. |
 | Finiteness | Counted in native coordinates inside the comparison window. When the original also lies in that window, it belongs to the finite set. Signed angles may give more than one representation of the same optical face. |
 | Data | Exact, ordered, calibrated positions of constant-speed rotors. No conclusion about noisy samples, unlabelled pictures, unknown timing or programmable motion follows. |
 
