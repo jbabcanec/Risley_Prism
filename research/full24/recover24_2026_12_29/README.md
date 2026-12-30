@@ -79,12 +79,12 @@ Both setups were chosen before any run ([one_scan.py](one_scan.py)). "Reference"
 
 Logs: `one_scan_exact.log`, `one_scan_noisy.log`, `one_scan_crooked_exact.log`, `one_scan_crooked_noisy.log`, with the full numbers in the JSON files beside them. In every run the first speed proposal was accepted.
 
-With exact spots the 24 numbers come back because of Theorem 1: for a generic setup no other setup has the same exact scan. With errors of 5 um the search returns a setup that reproduces the scan, and the glass index in particular is not pinned down. In the reference run the first index ended on the lower limit of the search.
+With exact spots the 24 numbers come back because of the [theorem on consecutive exposures](../audit_2026_12_29/general_wedge_proof.md): for a generic setup no other setup has the same exact scan. With errors of 5 um the search returns a setup that reproduces the scan, and the glass index in particular is not pinned down. In the reference run the first index ended on the lower limit of the search.
 
 ## Other checks
 
 - [check_model24.py](check_model24.py): the fitting model agrees with the independent tracer of the audit folder to 1e-12 mm on general wedges, and with the 18-number model of the December 25 edition to 5e-13 mm on square entrance faces.
-- [sens24.py](sens24.py) with `sens24.log`: the sensitivity numbers of Section 7 of the manuscript for 24 unknowns at the reference setup (singular values, exposure counts, screen distance, index shifts with the other 23 numbers refitted, ranks in the special operating conditions).
+- [sens24.py](sens24.py) with `sens24.log`: the sensitivity numbers of Section 7 of the edition of December 29 for 24 unknowns at the reference setup (singular values, exposure counts, screen distance, index shifts with the other 23 numbers refitted, ranks in the special operating conditions).
 
 ## Not done
 

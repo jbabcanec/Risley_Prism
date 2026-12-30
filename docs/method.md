@@ -25,11 +25,11 @@ Write $\omega$ for the wedge of a prism (exit slope minus entrance slope), $\alp
 q=(n-1)\,\omega ,\qquad \kappa=\omega+\Bigl(1+\frac1n\Bigr)\alpha ,
 ```
 
-and through $1/n$, but only in terms that are multiplied by the direction the beam has when it reaches that prism. The bend $q$ sets the circle and the shape $\kappa$ sets the fine structure. If the beam arrives nearly along the axis, the terms with $1/n$ are tiny.
+and through $1/n$, but only in terms that are multiplied by the direction the beam has when it reaches that prism. The bend $q$ sets the circle and the shape $\kappa$ sets the fine structure. If the beam arrives nearly along the axis, the terms with $1/n$ are tiny. The [derivation](../research/full24/optics_paper_2026_12_30/third_order.md) lists every term.
 
 So more glass with less wedge draws almost the same pattern. In the example scan each glass can be set to 1.45 or to 1.55, in any combination, and the other 21 numbers can be adjusted until no coordinate is off by more than 0.0013 thicknesses. The errors in `noisy.csv` are larger than that.
 
-**What to do on a bench.** Send the laser in at an angle and off the axis. [examples/noisy_tilted_laser.csv](../research/full24/solver24_2026_12_30/examples/noisy_tilted_laser.csv) is the same three prisms with the same errors and the laser tilted by 10 degrees and moved off the axis by 8/3 thicknesses:
+**What to do on a bench.** Send the laser in at an angle and off the axis. The error of the first index is roughly inversely proportional to the tilt of the beam, to its distance from the axis at the first prism and to the bend of that prism. [examples/noisy_tilted_laser.csv](../research/full24/solver24_2026_12_30/examples/noisy_tilted_laser.csv) is the same three prisms with the same errors and the laser tilted by 10 degrees and moved off the axis by 8/3 thicknesses:
 
 | Glass | True value | Laser near the axis | Laser tilted |
 |---|---:|---:|---:|

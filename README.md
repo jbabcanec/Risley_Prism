@@ -7,15 +7,15 @@
 
 A laser passes through three spinning glass wedges and draws a pattern on a screen. This project runs that backwards: from the spots alone it finds the prisms, in the order the beam meets them.
 
-**The paper:** [Unique identification of three-element Risley prism scanners from a single untimed scan](manuscript/edition_2026_12_29/main.pdf), by J. Babcanec (Benedict College), B. Campbell (Robert Morris University) and E. Latash (Georgia State University). Draft of December 30, 2026, 59 pages, with the [full proofs](manuscript/edition_2026_12_29/supplement.pdf) on 30 more. Not yet submitted and not peer reviewed. [Abstract and citation](manuscript/README.md).
+**The paper:** [Unique identification of three-element Risley prism scanners from a single timed scan](manuscript/edition_2026_12_30/main.pdf), by J. Babcanec (Benedict College), B. Campbell (Robert Morris University) and E. Latash (Georgia State University). Draft of December 30, 2026, 11 pages, with a [supplement](manuscript/edition_2026_12_30/supplement.pdf) of 33 pages that contains the proofs. Not yet submitted and not peer reviewed. [Abstract and citation](manuscript/README.md).
 
-Both faces of every prism may be tilted. That makes 24 unknowns: three speeds, twelve face slopes, three glass indices, the gap, the screen distance and the incoming beam. The only inputs are the spots, one per exposure, measured in prism thicknesses. The three prisms are taken to be equally thick. No other length or time enters, so nothing here depends on the size of a setup.
+Both faces of every prism may be tilted. That makes 24 unknowns: three speeds, twelve face slopes, three glass indices, the gap, the screen distance and the incoming beam. The only inputs are the spots and their exposure times, with lengths measured in prism thicknesses. The three prisms are taken to be equally thick. No other length or time enters, so nothing here depends on the size of a setup.
 
 ## What is here
 
 | Folder | Contents |
 |---|---|
-| [manuscript](manuscript/) | The paper: PDF, proofs, LaTeX source, figures and the edition of December 25 |
+| [manuscript](manuscript/) | The paper: PDF, supplement with the proofs, LaTeX source, figures and the two earlier editions |
 | [research](research/full24/) | The current work on all 24 unknowns: [solver](research/full24/solver24_2026_12_30/), [proofs](docs/proofs.md) and one dated folder per study |
 | [docs](docs/) | [Model](docs/model.md), [method](docs/method.md), [proofs](docs/proofs.md), [timeline](docs/timeline.md) and the collected notes |
 | [tools](tools/) | The review command |
@@ -56,24 +56,33 @@ Real spots carry errors, and then many setups fit. The answer becomes a range fo
 
 ## What is proved
 
-| Three prisms | Exact spots | Do they determine the setup? |
-|---|---|---|
-| Any wedges, both faces tilted (24 unknowns) | 23, at consecutive exposures | Yes, for almost every setup |
-| Any wedges, both faces tilted (24 unknowns) | 23, at unknown times and in unknown order | Yes, for almost every setup and choice of times. Only the zero, speed and direction of the clock stay unknown |
-| First faces square to the axis (18 unknowns) | 17, at consecutive exposures | Yes, for almost every setup |
-| First faces square to the axis (18 unknowns) | 10, at suitably chosen times | Yes, for almost every setup. No smaller number works |
-| First faces square to the axis (18 unknowns) | 9, at any times | No. Some patterns are drawn by two different setups |
+How many exact spots determine almost every setup, when both faces of every wedge may be tilted by any amount in any direction:
 
-The first two lines have written proofs ([consecutive exposures](research/full24/audit_2026_12_29/general_wedge_proof.md), [unknown times](research/full24/unknown_times_2026_12_30/unknown_times.md)) whose computed steps are certified by interval arithmetic. The other three are checked by the [Lean](https://lean-lang.org) proof assistant. At consecutive exposures no prism may turn half a turn or more from one exposure to the next.
+| | Two wedges, 18 unknowns | Three wedges, 24 unknowns |
+|---|---:|---:|
+| Not enough, whatever the times | 9 | 12 |
+| Enough at suitably chosen times | 10 | 13 |
+| Enough at consecutive exposures, with less than half a turn per exposure | 17 | 23 |
+| Enough at unknown times and in unknown order, for almost every choice of the times. The zero, speed and direction of the clock stay unknown | not studied | 23 |
 
-"Almost every" has an exact meaning: the setups left out form a set of lower dimension, like a line on a sheet of paper, or a countable collection of such sets. A beam that runs exactly along the rotation axis is one of them. The [guide to the proofs](docs/proofs.md) gives the exact conditions and shows how to check them.
+"Almost every" has an exact meaning: a setup drawn at random from any continuous distribution is covered with probability one. The setups left out are special. A beam that runs exactly along the rotation axis is one of them.
+
+The proofs are written out in the [supplement](manuscript/edition_2026_12_30/supplement.pdf), and their computed steps are certified by interval arithmetic. They have not been checked by Lean or by anyone outside the project. For three wedges whose first faces are exactly square to the axis the [Lean](https://lean-lang.org) proof assistant has checked that 17 consecutive exposures or 10 chosen times are enough and 9 are not. The [guide to the proofs](docs/proofs.md) gives the exact conditions and shows how to check them.
+
+## What a scan with errors shows
+
+- The speeds, the bending by each prism and the order of the prisms come out well. In a test with 200 simulated scans the search found a verified setup for 193, with a median error of 0.06 percent in the bending.
+- The wedge angle and the glass index come out poorly, because a scan shows mainly their combined effect. It helps to send the laser in at an angle and off the axis, or to take the index from the glass catalogue.
+- The fitted scanners still point correctly, also at prism angles that did not occur in the scan. In that test this held whenever every prism, and every pair relative to each other, had made at least half a turn.
+- One model with catalogue prisms and six fitted numbers describes four measured scans of a bench with two prisms. The root-mean-square distance is 0.9 percent of the scan radius.
 
 ## Limits
 
-- The solver needs the spots in order and equally spaced in time. The theorem for unknown times comes without a solver.
+- The solver is for three prisms. It needs the spots in order and equally spaced in time. The theorem for unknown times comes without a solver.
 - The solver has been tested on a few setups, not on a large random set.
 - It starts from the three largest circles in the pattern. A prism so weak that its circle is smaller than the fine structure made by the other two is misread.
 - Both ends of every range are proved to fit. That no setup lies outside a range is not proved.
 - The theorems are about exact spots. With errors, the ranges say what a scan fixes.
+- We found no measured scan of a scanner with three prisms. The results for three prisms with errors are simulations.
 
 Questions and corrections are welcome as [issues](https://github.com/jbabcanec/Risley_Prism/issues).

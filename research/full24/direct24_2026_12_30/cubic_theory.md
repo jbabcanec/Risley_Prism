@@ -49,7 +49,7 @@ The formulas hold in any unit of length. The examples use the thickness 3 mm of 
 |---|---|---|
 | Center and three circles | 9 to 14 mm | three speeds, three arrows $A_j\approx L_jq_j$, center: 11 numbers |
 | Lines at $2N_i-N_j$, $2N_j$, $N_i\pm N_j$ and the like | up to 0.16 mm | three shapes $\kappa_j$, screen distance, gap, offset of the beam: 10 numbers |
-| Changes of those lines with $1/n_j$ at fixed bend and shape | about 1 um over the whole range 1.45 to 1.55 | three indices |
+| Changes of those lines with $1/n_j$ at fixed bend and shape | 0.2 to 3 um over the whole range 1.45 to 1.55 | three indices |
 
 With the first-order center the incident slope follows from the offset. Together that is 24.
 
@@ -65,10 +65,10 @@ Divide the first by $A_i^2\bar A_j$. The result is a positive real number close 
 
 $$\omega'=\omega\thinspace\frac{n-1}{n'-1},\qquad \alpha'=\frac{\kappa-\omega'}{1+1/n'} .$$
 
-This reproduces the refitted wedge angles of Table 7 of the manuscript to 0.06 degrees and the face tilts to 0.4 degrees, for index shifts up to 0.2.
+This reproduces the refitted wedge angles of Table 7 of the edition of December 29 to 0.06 degrees and the face tilts to 0.4 degrees, for index shifts up to 0.2.
 
 **5. Choice of unknowns.** The December 29 search used the slopes and indices themselves. A change of an index alone changes the bend, and with it the strongest lines of the scan. In those unknowns the straight-line prediction along the weakest direction holds for 0.004 units of 0.01 in the index. In the unknowns of this note (arrow, shape, distances, offset, index) it holds for 1.7 units, about 400 times farther. The middle layer is moreover linear in $\kappa_j/L_j$ and in $1/L^2$, which is why the solver uses those.
 
 ## Not proved here
 
-The remainder is measured on examples and not bounded. The statement that the ten middle numbers are determined by the middle lines is a count supported by the singular values and by the runs. The uniqueness statement for exact spots is Theorem 1 of the manuscript.
+The remainder is measured on examples and not bounded. The statement that the ten middle numbers are determined by the middle lines is a count supported by the singular values and by the runs. The uniqueness statement for exact spots is the [theorem on consecutive exposures](../audit_2026_12_29/general_wedge_proof.md).

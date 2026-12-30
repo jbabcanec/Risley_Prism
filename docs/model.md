@@ -21,6 +21,8 @@ Multiply every length of a setup by the same factor and no ray changes direction
 
 A face with slope $s$ is the plane $z=c+s\cdot(x,y)$, and $s$ turns with its prism. The starting angle of a prism is contained in its slope vectors. The three thicknesses are equal and given, and so is the calibration of the screen.
 
+The [paper](../manuscript/README.md) treats scanners with two prisms as well. They have 18 unknowns: two speeds, eight face slopes, two indices and the same six numbers for the gap, the screen and the beam.
+
 ## Refraction at one face
 
 A ray carries the momentum $(q,Z)$: its direction times the index of the medium. At a face with slope $s$, from index $m$ to index $m'$, put

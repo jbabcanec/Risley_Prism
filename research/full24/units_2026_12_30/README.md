@@ -4,6 +4,8 @@
 
 The optical model has no built-in length and no built-in time. Multiplying every length by one factor multiplies every spot by it and changes no ray direction and no ray test. Speeds enter only through the angle a rotor turns between exposures. So the manuscript now measures lengths in prism thicknesses and time in exposures, and every condition is a pure number. Distances on published scans are shares of the outer radius of the scan. This folder holds the calculations behind that change.
 
+The numbers of theorems, sections, tables and figures on this page are those of the [edition of December 29](../../../manuscript/edition_2026_12_29/README.md). In the [paper of December 30](../../../manuscript/edition_2026_12_30/README.md) Theorem 1 of this page is the part of Theorem 2 on three prisms, Theorem 2 is in Section 8, and Theorem 4 is not there.
+
 | File | What it does |
 |---|---|
 | [certificates.py](certificates.py) | The two interval certificates of Theorem 1, which Theorem 2 uses as well, at the reference setup written in thicknesses and exposures. It runs the code of the audit folder on the new numbers. Logs `certificate_rank.log`, `certificate_generic.log`. Both pass, and a second run of each was identical |

@@ -1,20 +1,22 @@
 # The proofs
 
-All statements are about exact spots and three prisms of equal, known thickness. The light must pass all six faces at every exposure. Lengths are in prism thicknesses, and no length is bounded unless a line says so.
+All statements are about exact spots and prisms of equal, known thickness. The light must pass every face at every exposure. Lengths are in prism thicknesses, and no length is bounded unless a line says so. "Almost every setup" means all setups outside a set of measure zero.
 
-## Any three wedges
+## Both faces tilted
 
-Both faces of every prism may be tilted in any direction. There are 24 unknowns.
+Both faces of every prism may be tilted by any amount in any direction. Two prisms then have 18 unknowns and three have 24. These are the statements of the [paper](../manuscript/README.md).
 
-**23 consecutive exposures.** Take speeds below half a turn per exposure. Every setup outside a set of dimension at most 23 is the only one with its record. The [written proof](../research/full24/audit_2026_12_29/general_wedge_proof.md) treats the connected family of setups that contains the [example scan](../research/full24/solver24_2026_12_30/examples/exact.csv). Proposition D of the [second note](../research/full24/unknown_times_2026_12_30/unknown_times.md) extends it to all setups.
+**Chosen times.** Take any 9 different times for two prisms, or any 12 for three. For every further time outside a countable set, the 10 or 13 spots determine almost every setup. The speeds are not limited. The first 9 or 12 spots alone are not enough: there is an open set of setups, each with a second setup that draws the same spots. [Written proof](../research/full24/timed_positions_2026_12_30/timed_positions.md), Theorem E.
 
-**23 spots without times.** Take 23 spots made at unknown times and in unknown order. For almost every setup and almost every choice of the times they determine the setup, the order and the relative times. Only the zero, the speed and the direction of the clock stay unknown, and no record without times can show them. With 21 spots this is false. Whether 22 are enough is open. Equally spaced times are a special case that this statement does not cover. [Written proof](../research/full24/unknown_times_2026_12_30/unknown_times.md).
+**Consecutive exposures.** Take speeds below half a turn per exposure. Then 17 consecutive spots determine almost every setup with two prisms, and 23 determine almost every setup with three. The [proof for three](../research/full24/audit_2026_12_29/general_wedge_proof.md) treats the connected family of setups that contains the [example scan](../research/full24/solver24_2026_12_30/examples/exact.csv), and Proposition D of the [note on unknown times](../research/full24/unknown_times_2026_12_30/unknown_times.md) extends it to all setups. The [proof for two](../research/full24/timed_positions_2026_12_30/timed_positions.md) is Theorem F.
 
-The computed steps of both proofs are certified by interval arithmetic, with the logs beside the [certificates in pure numbers](../research/full24/units_2026_12_30/README.md). Neither proof has been checked by Lean or by anyone outside the project.
+**Spots without times.** Take 23 spots of three prisms made at unknown times and in unknown order. For almost every setup and almost every choice of the times they determine the setup, the order and the relative times. Only the zero, the speed and the direction of the clock stay unknown, and no record without times can show them. With 21 spots this is false. Whether 22 are enough is open. Equally spaced times are a special case that this statement does not cover. [Written proof](../research/full24/unknown_times_2026_12_30/unknown_times.md).
+
+The computed steps of these proofs are certified by interval arithmetic, with the logs beside the [certificates for chosen times](../research/full24/timed_positions_2026_12_30/README.md) and for [consecutive exposures](../research/full24/units_2026_12_30/README.md). None of the proofs has been checked by Lean or by anyone outside the project.
 
 ## First faces square to the axis
 
-There are 18 unknowns. Wedges go up to 18 degrees. These statements are checked by [Lean 4](https://lean-lang.org) from the definitions.
+Three prisms then have 18 unknowns, as many as two prisms of general shape. Wedges go up to 18 degrees. These statements are checked by [Lean 4](https://lean-lang.org) from the definitions. They are Theorems 3 and 4 of the [edition of December 29](../manuscript/edition_2026_12_29/README.md). The current paper does not contain them.
 
 | Statement | Where |
 |---|---|
@@ -27,19 +29,20 @@ The Lean files give the prisms thickness 3 and report the beam 6 units before th
 
 A separate result concerns twelve published drawings. Two active wedges redraw each of them to within 5 percent of its radius, and one wedge does not: [Results.lean](../archive/full18/research/full18/end_to_end_2026_12_23/Results.lean). It relies on the Lean compiler for twelve numerical decisions.
 
-## Outline of the proof for 17 exposures
+## Outline of the proof for chosen times
 
-Changing the starting angle of a prism and changing its speed move the spots in related ways: the second motion is the first one multiplied by the exposure number. Only the three starting angles have this property, so a second explanation of the same spots has to turn the same way as the first.
+Twelve spots of three prisms give 24 equations for 24 unknowns. If a second setup draws the same twelve spots, it is therefore isolated and changes smoothly with the first. Suppose that second setups also agreed at a thirteenth time, for uncountably many choices of that time. Two different scanners would then draw a common piece of path.
 
-Now hold the first two prisms and turn the last one. At every angle the spot lies on a line through one fixed point, and its place on that line contains a square root. An explanation that mixed up the prisms would have to reproduce this whole family of lines. That identifies the last prism. The same argument then identifies the prism before it.
+When the speeds have no rational relation, two scanners with a common piece of path have the same spot at every combination of prism angles. Hold the first two prisms and turn the last one, and let its angle take complex values. The square roots in Snell's law change sign on closed paths around certain complex angles, so each of the two faces has two branches. The limits of the spot on these branches give both slopes, the glass index and the distance to the screen. The last prism can then be removed, and the same argument identifies the prism before it. A second scanner is impossible, so one further spot is enough at all but countably many times.
 
 ## Basis of each statement
 
 | Statement | Basis |
 |---|---|
-| 23 consecutive exposures determine almost every setup of three general wedges | Written proof with certified computed steps. Not checked by Lean |
+| 10 or 13 spots at chosen times determine almost every setup of two or three general wedges, and 9 or 12 do not | Written proof with certified computed steps. Not checked by Lean |
+| 17 or 23 consecutive exposures determine almost every setup of two or three general wedges | Written proof with certified computed steps. Not checked by Lean |
 | 23 spots at unknown times determine almost every setup of three general wedges, up to an affine change of time | Written proof with certified computed steps. Not checked by Lean |
-| 17 consecutive or 10 chosen exposures determine almost every setup with square first faces, and 9 do not | Proved, and checked by Lean from the definitions |
+| 17 consecutive or 10 chosen exposures determine almost every setup of three wedges with square first faces, and 9 do not | Proved, and checked by Lean from the definitions |
 | A setup found by the solver redraws the scan within the tolerance | Proved for that setup by interval arithmetic |
 | No other setup redraws it | Not proved for a particular scan. With errors it is usually false |
 | The printed ranges are at least that wide | Proved by the setups at both ends |
@@ -47,7 +50,16 @@ Now hold the first two prisms and turn the last one. At every angle the spot lie
 
 ## Reproducing the checks
 
-From the root of a full copy, with Python 3.11 and Git:
+The certificates for general wedges need Python 3.11 with NumPy, mpmath and gmpy2. Each command takes less than 20 seconds:
+
+```sh
+cd research/full24/timed_positions_2026_12_30
+python -B certify.py taylor 3
+python -B certify.py example 3
+python -B certify.py rank 2
+```
+
+The [guide of that folder](../research/full24/timed_positions_2026_12_30/README.md) lists all of them. From the root of a full copy, with Python 3.11 and Git:
 
 ```sh
 python -B tools/review.py

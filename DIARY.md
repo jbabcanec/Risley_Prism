@@ -13718,3 +13718,23 @@ The saved verification records of the closed studies name files by path and hash
 The blind search of December 29 is fixed by a hash list and loads two programs of the closed studies. Exact copies are in `research/full24` under the old folder names, and the hash list still passes.
 
 Commit 5e86708f on GitHub has the earlier layout.
+
+## 2026-12-30 - Spots at chosen times
+
+For three prisms with two tilted faces each, [13 exact spots](research/full24/timed_positions_2026_12_30/README.md) determine almost every setup when the times are chosen suitably, and 12 never do. For two such prisms the numbers are 10 and 9. For two prisms 17 consecutive exposures are also enough. The proofs are written, with eight new interval certificates. A separate AI review repeated every certificate, found no fatal error and named gaps in the wording. The study lists the corrections. The proofs have not been checked in Lean or by anyone outside the project.
+
+## 2026-12-30 - The paper as an optics paper about timed scans
+
+J. Babcanec asked for a paper that an optics journal can publish: timed scans as the subject, scans without times only as a discussion, and no theorem that assumes a square entrance face. The [new edition](manuscript/edition_2026_12_30/README.md) was written from the start. It has 11 pages, a supplement of 33 pages with the proofs, and the title *Unique identification of three-element Risley prism scanners from a single timed scan*. The edition of December 29 stays as it was.
+
+The [new computations](research/full24/optics_paper_2026_12_30/README.md) are the following.
+
+- The third-order expansion of the spot for three prisms with two tilted faces, and the line of a scan in which each unknown appears.
+- The largest change of every quantity that errors of a given size allow, for several beams. The bending of a prism is determined well. Wedge and index are not, unless the beam enters tilted and off the axis or the index is known. Exactly traced setups confirm the first-order values for the indices within 6 percent.
+- The pointing of the 193 stored fits at prism angles that did not occur in the scan. 183 stay within the tolerance everywhere. In the other ten a prism, or a pair relative to each other, had made at most 0.30 turns.
+- One model with catalogue prisms, mounted as on the bench, for the four measured Thorlabs scans. Six fitted numbers give an RMS distance of 0.87 percent of the scan radius.
+- Limits on timing, exposure duration, start-up and motor control.
+
+No search was run on new random scans. The seven scans of the blind test without an accepted fit were not looked at.
+
+Still open: a funding statement and a statement on conflicts of interest from the authors, a measured scan of a scanner with three prisms, and a check of the proofs by someone outside the project.

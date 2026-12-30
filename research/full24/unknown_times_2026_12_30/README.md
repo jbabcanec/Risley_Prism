@@ -2,7 +2,7 @@
 
 **December 30, 2026.** What do exact spots determine when their times and their order are unknown?
 
-**Result.** For three prisms with two tilted faces each, 23 spots determine almost every setup, for almost every choice of the times, up to an affine change of time: the origin, the unit and the direction of time remain undetermined. 21 spots are not sufficient. The case of 22 is open. [Statements and proof](unknown_times.md). This is Theorem 2 of the manuscript.
+**Result.** For three prisms with two tilted faces each, 23 spots determine almost every setup, for almost every choice of the times, up to an affine change of time: the origin, the unit and the direction of time remain undetermined. 21 spots are not sufficient. The case of 22 is open. [Statements and proof](unknown_times.md). The [paper](../../../manuscript/edition_2026_12_30/README.md) reports it in Section 8. In the [edition of December 29](../../../manuscript/edition_2026_12_29/README.md) it is Theorem 2.
 
 This is a written proof. It has not been checked in Lean or by anyone outside the project. It concerns exact spots, includes no error bound and is not constructive.
 

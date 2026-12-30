@@ -2,7 +2,7 @@
 
 **Closed on December 30, 2026.** In these studies the first face of every prism is square to the axis, which leaves 18 unknowns. The current work is [research/full24](../../research/full24/README.md), where both faces of every prism may be tilted.
 
-The [paper](../../manuscript/README.md) still uses these results:
+The [current paper](../../manuscript/README.md) does not use this case. The [edition of December 29](../../manuscript/edition_2026_12_29/README.md) contains these results:
 
 | Result | Study |
 |---|---|

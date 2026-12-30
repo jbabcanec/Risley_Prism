@@ -1,6 +1,6 @@
 # Checking the paper
 
-The newest edition is that of [December 29](../manuscript/edition_2026_12_29/README.md). Its page lists every change, the status of each statement and what was not done. The [audit](../research/full24/audit_2026_12_29/README.md) gives the reasons and the evidence.
+The newest edition is that of [December 30](../manuscript/edition_2026_12_30/README.md). Its page lists the changes, the status of each statement, the program and log behind every number, and the limits. The proofs are in its [supplement](../manuscript/edition_2026_12_30/supplement.pdf), and the [guide to the proofs](../docs/proofs.md) shows how to repeat the certificates. The [audit of December 29](../research/full24/audit_2026_12_29/README.md) explains why the model changed to prisms with two tilted faces.
 
 The rest of this page is about the [December 25 edition](../manuscript/README.md#edition-of-december-25-2026), *Identifying three rotating Risley prisms from one screen*. Theorem and table numbers here are those of that edition. The [revision notes](Manuscript-review.md) explain what changed in it on December 25 and what its proofs cover.
 

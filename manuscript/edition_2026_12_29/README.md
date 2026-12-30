@@ -2,6 +2,8 @@
 
 J. Babcanec, B. Campbell and E. Latash. Draft of December 29, 2026. On December 30 it was rewritten in pure numbers. Later that day the theorem without times and the present title were added, and headings, wording and figure labels were revised.
 
+**Replaced on December 30, 2026** by a [shorter paper about timed scans](../edition_2026_12_30/README.md). The files here are kept as they were. The two notes from which `supplement.tex` was generated have been edited since: in Note 1 Lemma 6.4 is now Lemma 6.3 and Proposition 6.3 is now Proposition 6.4, and Lemma 7.3 and the definition of a setup are written out more fully. The supplement in this folder is the record of the earlier wording.
+
 This folder is a revision of the December 25 edition. The December 25 files in `manuscript/edition/` are unchanged, keep their own title and still pass their hash check. The paper has not been submitted and has not been peer reviewed. It has been on GitHub since December 30, 2026.
 
 ## Files

@@ -4,7 +4,7 @@ Read [AGENTS.md](AGENTS.md) for the model, research log and preservation rules. 
 
 ## Find the edition
 
-The newest edition is [manuscript/edition_2026_12_29](manuscript/edition_2026_12_29/README.md). The questions below were written for the December 25 edition: open [review/README.md](review/README.md), then `manuscript/edition/main.tex`, and compare its tables and figures with `Risley_Working.docx` and `Risley_Paper.pdf` in that folder. Theorems 1 and 2 there are Theorems 3 and 4 of the newest edition. The [archive](archive/README.md) holds the historical projects.
+The newest edition is [manuscript/edition_2026_12_30](manuscript/edition_2026_12_30/README.md). Its page gives the status of every statement and the program and log behind every number. Its theorems are about timed scans of two or three prisms with two tilted faces. The questions below were written for the December 25 edition: open [review/README.md](review/README.md), then `manuscript/edition/main.tex`, and compare its tables and figures with `Risley_Working.docx` and `Risley_Paper.pdf` in that folder. Theorems 1 and 2 there are Theorems 3 and 4 of the [edition of December 29](manuscript/edition_2026_12_29/README.md) and are not in the newest one. The [archive](archive/README.md) holds the historical projects.
 
 ## Reproduce before interpreting
 

@@ -85,4 +85,4 @@ The general theorem was first proved only for the setups that can be reached fro
 - No random scans. Three setups say nothing about how often the solver succeeds.
 - The speeds are read as the three strongest lines. A prism so weak that its circle is smaller than the lines of the second layer will be misread. The December readers handle more of those cases and are not connected here.
 - Other setups are not excluded, near or far. A fit is certified, its uniqueness is not.
-- The manuscript still describes the December 29 search.
+- The edition of December 29 describes only the search of that day. The [paper of December 30](../../../manuscript/edition_2026_12_30/README.md) describes both programs in Sections 3C and 5.
