@@ -1,4 +1,4 @@
-# The model
+# Optical model
 
 Three wedge prisms turn about one axis, each at its own constant speed. A laser enters from the left, passes all six glass faces and hits a flat screen. Every refraction follows Snell's law in three dimensions, and the order of the prisms matters.
 
@@ -21,7 +21,7 @@ Multiply every length of a setup by the same factor and no ray changes direction
 
 A face with slope $s$ is the plane $z=c+s\cdot(x,y)$, and $s$ turns with its prism. The starting angle of a prism is contained in its slope vectors. The three thicknesses are equal and given, and so is the calibration of the screen.
 
-## One face
+## Refraction at one face
 
 A ray carries the momentum $(q,Z)$: its direction times the index of the medium. At a face with slope $s$, from index $m$ to index $m'$, put
 
@@ -31,6 +31,6 @@ P=Z-s\cdot q,\qquad D=1+s\cdot s,\qquad E=\sqrt{P^2+D\,(m'^2-m^2)},\qquad \mu=\f
 
 The refracted ray has momentum $(q-\mu s,\ Z+\mu)$. The light passes if $P$, the number under the root and the new $Z$ are positive and the ray moves forward between faces. [`risley/model.py`](../research/full18/solver24_2026_12_30/risley/model.py) is this law applied six times.
 
-## What it leaves out
+## Effects not modeled
 
 Diffraction, dispersion, the finite size of the prisms, wobble of the axis and changes of speed during a scan.

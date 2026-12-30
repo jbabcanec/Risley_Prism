@@ -1,4 +1,4 @@
-# What each layer of a scan shows
+# Third-order expansion of the spot
 
 **December 30, 2026.**
 
@@ -39,7 +39,7 @@ $$\sum_jD_j\Big[\frac{q_j}{2n_j}|Q_j|^2+\tfrac12q_j\kappa_j\bar Q_j\Big]-\sum_j\
 
 with the glass thickness left out of the small terms. Each product is a line of the spectrum. [cubic.py](cubic.py) compares the lines with a three-angle Fourier transform of the exact trace. With the thickness kept, the difference shrinks 34 to 37 times when all slopes are halved, as a fifth-order remainder should (32 in the limit). The short formula above agrees with the full third-order one to about 2 percent for lines above 20 um.
 
-## What follows
+## Consequences
 
 The formulas hold in any unit of length. The examples use the thickness 3 mm of the runs.
 
@@ -67,7 +67,7 @@ $$\omega'=\omega\thinspace\frac{n-1}{n'-1},\qquad \alpha'=\frac{\kappa-\omega'}{
 
 This reproduces the refitted wedge angles of Table 7 of the manuscript to 0.06 degrees and the face tilts to 0.4 degrees, for index shifts up to 0.2.
 
-**5. Why the December search crawled.** Its unknowns were the slopes and indices themselves. Changing an index alone breaks the bend, which the scan feels at once. In those unknowns the straight-line prediction along the weakest direction holds for 0.004 units of 0.01 in the index. In the unknowns of this note (arrow, shape, distances, offset, index) it holds for 1.7 units, about 400 times farther. The middle layer is moreover linear in $\kappa_j/L_j$ and in $1/L^2$, which is why the solver uses those.
+**5. Choice of unknowns.** The December 29 search used the slopes and indices themselves. A change of an index alone changes the bend, and with it the strongest lines of the scan. In those unknowns the straight-line prediction along the weakest direction holds for 0.004 units of 0.01 in the index. In the unknowns of this note (arrow, shape, distances, offset, index) it holds for 1.7 units, about 400 times farther. The middle layer is moreover linear in $\kappa_j/L_j$ and in $1/L^2$, which is why the solver uses those.
 
 ## Not proved here
 

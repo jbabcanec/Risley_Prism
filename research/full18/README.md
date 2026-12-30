@@ -6,9 +6,9 @@
 |---|---|
 | [Solver](solver24_2026_12_30/README.md) | Finds all 24 numbers from the spots. Runs in a second |
 | [Written proof](audit_2026_12_29/general_wedge_proof.md) | 23 consecutive exposures determine almost every setup |
-| [Without times](unknown_times_2026_12_30/README.md) | 23 spots at unknown times and in unknown order determine almost every setup, up to a change of clock |
+| [Without times](unknown_times_2026_12_30/README.md) | 23 spots at unknown times and in unknown order determine almost every setup, up to an affine change of time |
 | [Guide to all proofs](../../docs/proofs.md) | What is proved, by what means, and how to check it |
-| [What a scan shows](direct24_2026_12_30/cubic_theory.md) | The theory behind the solver |
+| [Third-order theory](direct24_2026_12_30/cubic_theory.md) | The theory behind the solver |
 | [Study index](DECEMBER.md) | Every December study in order |
 
 The rest of this page describes the earlier model, in which the first face of every prism is square to the axis.

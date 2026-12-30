@@ -6,7 +6,7 @@
 
 Use `research/full18/` for the coupled model and `tools/` for checks. `manuscript/` and `review/` hold the paper, which is private until it is submitted. GitHub has the same folders. [What stays private](../LOCAL_ONLY.md) lists the differences. Open the editor workspace for a scoped search. The archive keeps the earlier models together. Opening their data may download it from Dropbox.
 
-## Where things are
+## Contents of the folders
 
 The [path map](storage/paths.tsv) gives the original and current locations.
 
@@ -68,7 +68,7 @@ runs the coupled feasibility solver.
 | `global_recovery_2026_11_01`, `global_exclusion_continue_2026_11_01`, `global_joint_exclusion_2026_11_01` | Global recovery and exclusion attempts over the full prior (unresolved) |
 | `apriori_bounds_2026_11_02`, `bound_first_2026_11_02`, `recoverability_2026_11_02`, `observation_ambiguity_bound_2026_11_02`, `global_dual_bound_2026_11_02`, `global_positive_lp_2026_11_02` | Accuracy decisions from the observations alone |
 
-## How far we have come
+## Main steps
 
 | When | What changed |
 |---|---|
@@ -88,9 +88,11 @@ runs the coupled feasibility solver.
 | December 22, 2026 | Feasibility engine, blind and unordered scans, and tests of the effect of the observation window. |
 | December 23, 2026 | Two active wedges suffice for all twelve decoded drawings under the stated model. The lower bound holds through 5% in the comparison class. See the [proof scope](../research/full18/end_to_end_2026_12_23/README.md). |
 | December 24, 2026 | Indexed the studies, separated review outputs from proof inputs and checked the frozen sources. |
+| December 29, 2026 | Both faces of every prism may be tilted, which makes 24 unknowns. [Written proof](../research/full18/audit_2026_12_29/general_wedge_proof.md) that 23 consecutive exact positions determine almost every setup. A [blind search](../research/full18/recover24_2026_12_29/README.md) found verified fits for 193 of 200 simulated scans with errors. |
+| December 30, 2026 | [Written proof](../research/full18/unknown_times_2026_12_30/unknown_times.md) that 23 exact positions also determine almost every setup when their times and their order are unknown, up to an affine change of time. [Results in pure numbers](../research/full18/units_2026_12_30/README.md). [Direct solver](../research/full18/solver24_2026_12_30/README.md) for all 24 unknowns, tested on a few setups. |
 
-## Where it stands
+## Status
 
-The [two timed theorems](../research/full18/finite_2026_12_24/README.md) concern generic identification on one calibrated screen. Seventeen consecutive uniform exposures suffice. Ten is sharp for designable times. The minimum number of consecutive uniform exposures remains open.
+For three prisms with both faces tilted, 23 exact positions on one calibrated screen determine almost every setup, at consecutive exposures or at unknown times. In the second case an affine change of time remains undetermined. When the entrance faces are perpendicular to the axis, 17 consecutive exposures suffice, and ten is the smallest number when the times can be chosen ([timed theorems](../research/full18/finite_2026_12_24/README.md), checked by Lean). The smallest number of consecutive exposures remains open in both cases. The [guide to the proofs](proofs.md) gives the exact conditions.
 
 The [compatible-set inverse](../research/full18/REPORT.md) is constructive in principle. A practical complete search across the full prior remains open. Noise can leave widely separated scanner settings compatible with the same record. Programmable reproduction has its own [decoded-mask evidence](../research/full18/end_to_end_2026_12_23/README.md).

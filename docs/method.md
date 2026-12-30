@@ -1,4 +1,4 @@
-# How the solver works
+# Method of the solver
 
 A scan does not show the 24 numbers of a setup one by one. It shows certain combinations of them. Some move the spots a lot and some hardly at all. The solver takes these combinations as its unknowns and reads the ones with the largest effect first.
 
@@ -17,7 +17,7 @@ One spinning wedge draws a circle. Three wedges draw three circles added togethe
 | Fine structure | how each wedge is shared between its two faces, the screen distance, the gap, the beam position | 10 |
 | Tiny changes of the fine structure | the three glass indices | 3 |
 
-## Why the glass is hard to see
+## Sensitivity to the glass index
 
 Write $\omega$ for the wedge of a prism (exit slope minus entrance slope), $\alpha$ for its entrance slope and $n$ for its index. Expanding Snell's law to third order in the slopes, a prism enters the pattern through
 
@@ -37,11 +37,11 @@ So more glass with less wedge draws almost the same pattern. In the example scan
 | Prism 2 | 1.525 | 1.477 to 1.550 | 1.518 to 1.534 |
 | Prism 3 | 1.500 | 1.476 to 1.532 | 1.488 to 1.508 |
 
-## How the order of the prisms shows
+## Order of the prisms
 
 Take prism $i$ before prism $j$, with speeds $N_i$ and $N_j$. The line at frequency $2N_i-N_j$ comes from the two bends and the distances and hardly depends on how the prisms are shaped. The line at $2N_j-N_i$ also contains the shape of the later prism. The two are built differently, so the order can be told. The solver simply tries all six orders. In the example the five wrong ones stop at a misfit of 0.02 thicknesses or more, and the right one goes to zero.
 
-## The steps
+## Steps of the solver
 
 1. Read the three circles from the spectrum: 11 numbers.
 2. For each of the six orders, start from those circles with symmetric prisms, the glass at 1.5 and the screen far away. Improve the 11 numbers, then 21, by Newton steps on the exact ray trace.
@@ -50,6 +50,6 @@ Take prism $i$ before prism $j$, with speeds $N_i$ and $N_j$. The line at freque
 
 Each step solves one linear least-squares problem, the way a calculator finds a square root by repeated correction. There are no random starts. The choice of unknowns is what makes this short. A standard least-squares fit in the slopes and indices themselves needed 150 to 400 steps on this example, because changing the glass alone breaks the circles at once.
 
-## When the spots carry errors
+## Spots with errors
 
 If every coordinate is known to within a tolerance, the answer is the whole set of setups that stay within it. [`risley/ranges.py`](../research/full18/solver24_2026_12_30/risley/ranges.py) walks to both ends of that set for each number, one linear program per step. Each end is an explicit setup, and [`risley/check.py`](../research/full18/solver24_2026_12_30/risley/check.py) proves with interval arithmetic that it fits. The true range is therefore at least as wide as the one printed. That it is not wider is not proved.

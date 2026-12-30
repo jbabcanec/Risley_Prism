@@ -57,7 +57,7 @@ Real spots carry errors, and then many setups fit. The answer becomes a range fo
 | Three prisms | Exact spots | Do they determine the setup? |
 |---|---|---|
 | Any wedges, both faces tilted (24 unknowns) | 23, at consecutive exposures | Yes, for almost every setup |
-| Any wedges, both faces tilted (24 unknowns) | 23, at unknown times and in unknown order | Yes, for almost every setup and choice of times. Only the speed and direction of the clock stay unknown |
+| Any wedges, both faces tilted (24 unknowns) | 23, at unknown times and in unknown order | Yes, for almost every setup and choice of times. Only the zero, speed and direction of the clock stay unknown |
 | First faces square to the axis (18 unknowns) | 17, at consecutive exposures | Yes, for almost every setup |
 | First faces square to the axis (18 unknowns) | 10, at suitably chosen times | Yes, for almost every setup. No smaller number works |
 | First faces square to the axis (18 unknowns) | 9, at any times | No. Some patterns are drawn by two different setups |

@@ -13693,7 +13693,9 @@ All [results and certificates](research/full18/units_2026_12_30/README.md) are n
 
 ## 2026-12-30 - Spots without times
 
-[Twenty-three exact spots](research/full18/unknown_times_2026_12_30/README.md) at unknown times and in unknown order determine almost every setup of three general wedges, for almost every choice of the times. Only the speed and the direction of the clock stay unknown. Twenty-one spots are not enough and 22 are open. The proof is written, with one new interval certificate. A separate AI review replayed the computations and found no serious error. Its seven small corrections are in the text. The same note removes the restriction of the December 29 theorem to one connected family of setups.
+[Twenty-three exact spots](research/full18/unknown_times_2026_12_30/README.md) at unknown times and in unknown order determine almost every setup of three general wedges, for almost every choice of the times. Only the zero, the speed and the direction of the clock stay unknown. Twenty-one spots are not enough and 22 are open. The proof is written, with one new interval certificate. A separate AI review replayed the computations and found no serious error. Its seven small corrections are in the text. The same note removes the restriction of the December 29 theorem to one connected family of setups.
+
+The theorem is now Theorem 2 of the manuscript, with its steps in an appendix and the full proof in the supplement. The theorems for square entrance faces are Theorems 3 and 4 there. A second AI review found no gap in the proof and two sentences of the manuscript that claimed too much. Both are corrected.
 
 ## 2026-12-30 - GitHub has the layout of this folder
 

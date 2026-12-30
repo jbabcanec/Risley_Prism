@@ -8,11 +8,11 @@
 
 The numbers below are in the units of the code: thickness 3 mm and 20 exposures per second. Divide lengths by 3 and speeds by 20 for the pure numbers of the manuscript.
 
-## Why it exists
+## Motivation
 
-The December 29 search ([recover24_2026_12_29](../recover24_2026_12_29/README.md)) tries 60 starting setups and lets a standard fit work from each. On the reference scan with exact spots only the 10 starts with the prisms in the right order arrive, and the first of them needs 240 steps ([old_solver_trace.log](old_solver_trace.log)). The reason is its choice of unknowns. The scan does not feel the glass or a face tilt alone. It feels certain combinations. [cubic_theory.md](cubic_theory.md) works out which, by writing Snell's law to third order, and the solver uses those combinations as its unknowns.
+The December 29 search ([recover24_2026_12_29](../recover24_2026_12_29/README.md)) tries 60 starting setups and lets a standard fit work from each. On the reference scan with exact spots only the 10 starts with the prisms in the right order arrive, and the first of them needs 240 steps ([old_solver_trace.log](old_solver_trace.log)). The reason is its choice of unknowns. The scan does not depend on the glass or on a face tilt separately. It depends on certain combinations. [cubic_theory.md](cubic_theory.md) works out which, by writing Snell's law to third order, and the solver uses those combinations as its unknowns.
 
-## How it works
+## Method
 
 1. The three strongest lines of the spectrum give the speeds, the three circles and the center: 11 numbers.
 2. For each of the six prism orders there is one start: symmetric prisms, middle gap, middle glass, screen at the far end of its range. Newton steps on the 11 big numbers, then on 21, with the glass held at 1.5.
@@ -48,7 +48,7 @@ The December 29 search took 17 s and 18 s on the first two.
 
 The window is 1.45 to 1.55. With exact spots and the three glasses set to any corner of the window, the other 21 numbers can be retuned to match every spot of the reference scan within 3.8 um and of the tilted scan within 4.3 um ([check_theory.log](check_theory.log)).
 
-## Making the glass visible
+## Effect of the laser direction on the glass index
 
 The theory says the glass of a prism shows only through the direction the beam has when it reaches that prism. For the first prism that is the tilt of the laser. [run_beam.py](run_beam.py) repeats the reference scan with the laser tilted and shifted, same errors:
 
@@ -60,7 +60,7 @@ The theory says the glass of a prism shows only through the direction the beam h
 
 Apertures are not modeled. Whether 10 degrees and 8 mm fit through real mounts was not checked.
 
-## What "almost every setup" leaves out
+## Exceptional setups
 
 [exceptions.py](exceptions.py), logs `exceptions_part*.log`. The table counts how many of the 24 numbers 23 exact spots fix locally. 24 means no other setup close by gives the same spots. It does not rule out a distant one.
 
@@ -78,7 +78,7 @@ Apertures are not modeled. Whether 10 degrees and 8 mm fit through real mounts w
 
 Two more from [sens24.log](../recover24_2026_12_29/sens24.log): first prism not turning 19, speeds 5, 10, -5 at 20 spots per second 11.
 
-Theorem 1 covers the setups that can be reached from the reference setup without the light ever being cut off. [family.py](family.py) finds such a route for all 200 random setups of the December 29 test, in floating point at 1,000 points per leg ([family.log](family.log)).
+The general theorem was first proved only for the setups that can be reached from the reference setup without the light ever being cut off. That restriction is gone since Proposition D of [unknown_times.md](../unknown_times_2026_12_30/unknown_times.md). Before that, [family.py](family.py) found such a route for all 200 random setups of the December 29 test, in floating point at 1,000 points per leg ([family.log](family.log)).
 
 ## Not done
 
