@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "audits": [
+    {
+      "file": "experiments\\results\\constructive_turbo_2026_09_22\\direct_feature_a160_final.json",
+      "wedge_sine_upper": {
+        "exact": "1/160",
+        "lower": 0.0062499999999999995,
+        "upper": 0.00625
+      },
+      "complete_cover_exactly_verified": true,
+      "geometry_leaves": 36,
+      "independent_beam_pair_bounds_recomputed": 2304,
+      "maximum_contraction_upper": {
+        "exact": "12918632617620803477307984829/19807040628566084398385987584",
+        "lower": 0.6522242701410582,
+        "upper": 0.6522242701410583
+      },
+      "gram_bound_bound_to_exact_sampling_proof": true,
+      "physical_interval_recursions_independently_read_and_separately_controlled": true,
+      "physical_interval_recursions_rerun_here": false,
+      "optical_record_evaluations": 0,
+      "report_sha256": "f7b4564f8983d9263bfdce11e6d7d2cf541f3efd899556e74f46b7703fc2285f"
+    },
+    {
+      "file": "experiments\\results\\constructive_turbo_2026_09_22\\direct_feature_a80_final.json",
+      "wedge_sine_upper": {
+        "exact": "1/80",
+        "lower": 0.012499999999999999,
+        "upper": 0.0125
+      },
+      "complete_cover_exactly_verified": true,
+      "geometry_leaves": 181,
+      "independent_beam_pair_bounds_recomputed": 11584,
+      "maximum_contraction_upper": {
+        "exact": "75179618632443089803281048627/79228162514264337593543950336",
+        "lower": 0.948900192136952,
+        "upper": 0.9489001921369521
+      },
+      "gram_bound_bound_to_exact_sampling_proof": true,
+      "physical_interval_recursions_independently_read_and_separately_controlled": true,
+      "physical_interval_recursions_rerun_here": false,
+      "optical_record_evaluations": 0,
+      "report_sha256": "1387e5e5246c417b55ecf121639631f3731105eaa0f07b615d377ca13f013ccf"
+    }
+  ],
+  "optical_record_evaluations": 0,
+  "source_sha256": {
+    "experiments\\direct_feature_cover_audit.py": "e37f764e12b4917c2c93984c2dae914e543f3764f6e3b5d20d755cc75328819b"
+  }
+}

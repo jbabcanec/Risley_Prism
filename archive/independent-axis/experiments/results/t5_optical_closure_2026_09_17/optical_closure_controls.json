@@ -1,0 +1,414 @@
+{
+  "passed": false,
+  "scope": "Exact polynomial, rational, rotor-congruence and formal signed-replication controls only. No optical imports/evaluations, inverse decisions, observation inputs or archive reads.",
+  "completion_verdict": "T5 remains open. New exact regular-family ambiguity, not complete confinement.",
+  "check_count": 72,
+  "polynomial_identity_count": 9,
+  "checks": [
+    {
+      "name": "glass radicand unchanged by reflection",
+      "kind": "polynomial",
+      "passed": true
+    },
+    {
+      "name": "normal cosine radicand unchanged by reflection",
+      "kind": "polynomial",
+      "passed": true
+    },
+    {
+      "name": "h reverses under simultaneous incoming and normal reflection",
+      "kind": "polynomial",
+      "passed": true
+    },
+    {
+      "name": "exit radicand unchanged by reflection",
+      "kind": "polynomial",
+      "passed": true
+    },
+    {
+      "name": "outgoing lateral component reverses",
+      "kind": "polynomial",
+      "passed": true
+    },
+    {
+      "name": "outgoing vertical component unchanged",
+      "kind": "polynomial",
+      "passed": true
+    },
+    {
+      "name": "intersection denominator unchanged",
+      "kind": "polynomial",
+      "passed": true
+    },
+    {
+      "name": "gain numerator unchanged",
+      "kind": "polynomial",
+      "passed": true
+    },
+    {
+      "name": "signed position recurrence reverses",
+      "kind": "polynomial",
+      "passed": true
+    },
+    {
+      "name": "native physical speed order",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "all speeds nonzero",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "all speeds strictly inside original prior",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "exactly two distinct speeds and two magnitudes",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "cycle count divisible by four",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "prism 1 common signed odd residue",
+      "kind": "congruence",
+      "passed": true
+    },
+    {
+      "name": "prism 1 quadrature shift modulo integer cycles",
+      "kind": "congruence",
+      "passed": true
+    },
+    {
+      "name": "prism 1 half-cycle sign reversal",
+      "kind": "congruence",
+      "passed": true
+    },
+    {
+      "name": "prism 1 full-cycle return",
+      "kind": "congruence",
+      "passed": true
+    },
+    {
+      "name": "prism 2 common signed odd residue",
+      "kind": "congruence",
+      "passed": true
+    },
+    {
+      "name": "prism 2 quadrature shift modulo integer cycles",
+      "kind": "congruence",
+      "passed": true
+    },
+    {
+      "name": "prism 2 half-cycle sign reversal",
+      "kind": "congruence",
+      "passed": true
+    },
+    {
+      "name": "prism 2 full-cycle return",
+      "kind": "congruence",
+      "passed": true
+    },
+    {
+      "name": "prism 3 common signed odd residue",
+      "kind": "congruence",
+      "passed": true
+    },
+    {
+      "name": "prism 3 quadrature shift modulo integer cycles",
+      "kind": "congruence",
+      "passed": true
+    },
+    {
+      "name": "prism 3 half-cycle sign reversal",
+      "kind": "congruence",
+      "passed": true
+    },
+    {
+      "name": "prism 3 full-cycle return",
+      "kind": "congruence",
+      "passed": true
+    },
+    {
+      "name": "twenty distinct formal joint rotor configurations",
+      "kind": "congruence",
+      "passed": true
+    },
+    {
+      "name": "formal 200-point two-axis operator has 400 rows",
+      "kind": "formal-replication",
+      "passed": true
+    },
+    {
+      "name": "each formal row is a signed basis coordinate",
+      "kind": "formal-replication",
+      "passed": true
+    },
+    {
+      "name": "first ten horizontal rows form identity minor",
+      "kind": "formal-replication",
+      "passed": true
+    },
+    {
+      "name": "formal operator rank is exactly ten via identity minor and ten columns",
+      "kind": "formal-replication",
+      "passed": true
+    },
+    {
+      "name": "formal quarter-cycle relation for all retained indices",
+      "kind": "formal-replication",
+      "passed": true
+    },
+    {
+      "name": "formal half-cycle output reflection for all retained indices",
+      "kind": "formal-replication",
+      "passed": true
+    },
+    {
+      "name": "formal full-cycle output replication for all retained indices",
+      "kind": "formal-replication",
+      "passed": true
+    },
+    {
+      "name": "eleven original coordinates vary",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "speed and beam-source coordinates do not vary",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "Borsuk sphere dimension matches compressed target",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "native antipodal separation and estimator floor",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "wedge cube positive and inside prior",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "phase cube inside prior",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "index cube strictly inside original interval",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "geometry cube strictly inside original interval",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "wedge radian upper below one fiftieth",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "zero-time wedge sine lower positive",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "zero-time phase cosine lower positive",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "zero-time projected normal lower above one sixtieth",
+      "kind": "rational",
+      "passed": false
+    },
+    {
+      "name": "three-stage incoming and h induction bound",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "exit-root strict lower ninety-nine hundredths",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "normal-cosine strict lower ninety-nine hundredths",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "outgoing vertical bound exact",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "outgoing vertical above nineteen twentieths",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "glass root greater than one",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "air slope below one ninth",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "normal slope below one fortieth",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "intersection margin exact",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "gain below one hundred one hundredths",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "first downstream entry magnitude below one",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "second downstream entry magnitude below two",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "both outputs all-time magnitude below fourteen",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "zero-time horizontal momentum strict lower",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "zero-time output strict lower exact",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "zero-time output exceeds two",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "moderate output class retained with large strict slack",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "normal sensitivity weighted by actual speed magnitudes",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "all-time Lipschitz coefficient exact",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "all-time Lipschitz coefficient below seven hundred sixteen",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "at most two distinct allowed harmonics at cycle 4",
+      "kind": "congruence",
+      "passed": true
+    },
+    {
+      "name": "at most two distinct allowed harmonics at cycle 8",
+      "kind": "congruence",
+      "passed": true
+    },
+    {
+      "name": "at most two distinct allowed harmonics at cycle 12",
+      "kind": "congruence",
+      "passed": true
+    },
+    {
+      "name": "at most two distinct allowed harmonics at cycle 16",
+      "kind": "congruence",
+      "passed": true
+    },
+    {
+      "name": "at most two distinct allowed harmonics at cycle 20",
+      "kind": "congruence",
+      "passed": true
+    },
+    {
+      "name": "M20 allowed harmonics exactly minus three and one",
+      "kind": "congruence",
+      "passed": true
+    }
+  ],
+  "constants": {
+    "speed_order": [
+      "1",
+      "1",
+      "-3"
+    ],
+    "native_cube_halfwidth": "1/100",
+    "native_cube_dimension": 11,
+    "formal_joint_rotor_configurations": 20,
+    "formal_replication_rank": 10,
+    "direction_h_cap": "453/5000",
+    "vertical_strict_lower": "9781/10000",
+    "gain_strict_upper": "190/189",
+    "first_position_strict_upper": "8737/9000",
+    "second_position_strict_upper": "17827/9000",
+    "output_magnitude_strict_upper": "120917/9000",
+    "zero_time_output_strict_lower": "489951/200000",
+    "time_lipschitz_upper": "125158/175",
+    "allowed_harmonics": {
+      "4": [],
+      "8": [
+        1
+      ],
+      "12": [
+        1
+      ],
+      "16": [
+        1
+      ],
+      "20": [
+        -3,
+        1
+      ]
+    }
+  },
+  "source_sha256": {
+    "experiments\\t5_optical_closure_controls.py": "8933f6b5103869223ad3226fb42501684d40df0ee5b84fe9ab5c788b9daa73d7",
+    "paper\\T5_OPTICAL_CLOSURE_ATTACK_2026_09_17.md": "dcc6fdaaaf15dfef946f54816f7a76a168a7a7ac8db2a531d4e4b6ffa20922ec",
+    "experiments\\regular_optical_bounds_control.py": "683319cc40f3dc53714081416be4ec2162a2fdbcbd7f56fd708a240711fff5e5",
+    "paper\\ATTACK_FINITE_DATA_2026_09_17.md": "497ee834a819e7ca6dd251e39a0cdab6120dca59709c9a826542dd0cc65bed9c",
+    "paper\\OUTSIDE_OBSERVABILITY_2026_09_17.md": "ee3f63528ea69da4c0b768e37652568966ce18cb89638b4987b2831d33b16e52",
+    "paper\\REGULAR_SIGNED_CONE_2026_09_17.md": "944605be8d71dcb636d24a3ed41f0b5184ec431f36f36918775e401082e6f123",
+    "paper\\RAY_TRANSFER_ELIMINATION.md": "a72b821658350b3999bbb6dd6fbcc8ddc19649bea9b8ed65d00136e67c8daaca",
+    "risley_lattice\\fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed"
+  }
+}

@@ -1,0 +1,1329 @@
+{
+  "schema": "verified_joint_signed_native_rows.v1",
+  "dependency_binding": "c5b5c3fb0a39e9c697937aa5f036cf9df32fa4de96d3bb30696de50bd5703470",
+  "input_and_source_hashes": {
+    "experiments\\global_joint_exclusion_2026_11_01\\cover\\verify_signed_amplitude_v2.py": "5d877baebd8bc8c743ff63f43e1083ab41d919170064e73d68e4e146aff1024b",
+    "experiments\\global_joint_exclusion_2026_11_01\\cover\\verify_magnitude_phase_eighths.py": "e12d584a01b8b2697ab6594c2ca7b2f64911464967854c70cd4114e828bc98b0",
+    "experiments\\global_joint_exclusion_2026_11_01\\cover\\verify_magnitude_speed_depth2.py": "a5f26fce8247b97d444344caffdfba0dd080d7ffb8f8c330662df0353f34be45",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\directed_signed_output_magnitude_v2.py": "e5f44aa74fd8193ef33aa3460fdd731a21c43e2eafe055d46b1e9e82ff4cd759",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\directed_output_magnitude_v4.py": "91024a74f42de689f896ad3f1d1b983752eb41770a5d1f95b625ef3e37cbf02c",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\completed_first512_receipt.py": "3fe204b711b8cd0efd7033d52ab756122dcb52d6c6507b4df8ecf98fc3683845",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\directed_signed_output_magnitude.py": "aaaf7c81c65f0b4a03d5b55cc3bcd3959e765125b7d6c5c62badb1fd323a77b6",
+    "experiments\\global_joint_exclusion_2026_11_01\\ibex\\run_signed_amplitude_scan.py": "539fa23a03c2c82a5e58e535eb95ed3a11c7ee4357d8ba55617e7e9bb837571d",
+    "experiments\\global_joint_exclusion_2026_11_01\\ibex\\signed_amplitude_scan.cpp": "df7595bb5bc9b5cf415553c2053faaa1124d04e53691a8a6b7a5ccf728267078",
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/phase_eighth_full.remaining.bin": "1a2219fcbdecd456f842d636be5f1ba4c53060d9caab9fd4c256ab770c0f8c64",
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/phase_eighth_full.json": "00faaf7e7d7e9092f807290c060b4e6eff4c2237352e030208b8dbb9329da1cb",
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/phase_eighth_full.independent.json": "66e20417e1428d7915a267d509f69eee07ea0089f26e6bb3334acfbaa0dc44d4",
+    "experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_tables_16000/sin16000_i64le.bin": "33596a4790f368291798fe1cd10ac118bcc10d76fe5fe046350bade37f4d7fa9",
+    "experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_tables/rows_i64le.bin": "9fe0c81bae2b15845de60de9861067344f32053b7ef297c93a6ef49ac9454107",
+    "experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_tables_16000/certificate.json": "22e67e2918659643783b96c6e33af4c61c6fd6ee3cab29566aba3c422a46c4d0",
+    "experiments/global_joint_exclusion_2026_11_01/algebra/directed_signed_magnitude_v2_proved/optical_certificate.json": "e1768d1560d8a51034ebdd38476766cfd211c4334443ff54bc476a0c0a1fcacb",
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/signed512_full.trace.bin": "b0381b18e1a434290b0dfcabd1c3c459697299c259a5cf46a32fc22aedadcc74",
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/signed512_full.remaining.bin": "ae6f53e2056706040c80a80a71862c6dcd161a5169486a763d8759066021f840",
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/signed512_full.progress.jsonl": "8d2a3c1ef61dedfa792d01b2aa85449b260d6a6b11fe2be0532ba386191105ea",
+    "experiments\\global_joint_exclusion_2026_11_01\\ibex\\signed_native_joint_rows.py": "b19bdb603725d9e8ecc9afa02d36db42a4bfbdd468bccbec76c0ba626fb4b59f",
+    "experiments\\global_joint_exclusion_2026_11_01\\ibex\\global_magnitude\\signed512_full.independent.json": "88ea5ce6b9094ff0ddaa30e40cd8e587b8077ee44b6fc1403cf6765e38384690",
+    "experiments\\global_joint_exclusion_2026_11_01\\ibex\\global_magnitude\\signed512_full.json": "f6464fdd47d5fefe7a1c9d2a9e9f55a392dc76bb652cf93a9355a52793dd1d91",
+    "experiments\\global_joint_exclusion_2026_11_01\\ibex\\global_magnitude\\signed512_full.remaining.bin": "ae6f53e2056706040c80a80a71862c6dcd161a5169486a763d8759066021f840",
+    "experiments\\global_recovery_2026_11_01\\discovery\\record.json": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\directed_signed_magnitude_v2_proved\\optical_certificate.json": "e1768d1560d8a51034ebdd38476766cfd211c4334443ff54bc476a0c0a1fcacb",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\third_partial_lower10_v1.json": "30e140c4be44def59482957586c1b81535af06603f257e6882df9ec70c299521"
+  },
+  "completed_signed_receipt_sha256": "88ea5ce6b9094ff0ddaa30e40cd8e587b8077ee44b6fc1403cf6765e38384690",
+  "record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "labels": [
+    {
+      "native_key": 15772047861,
+      "phase": 220,
+      "wedge_signs": [
+        -1,
+        1,
+        -1
+      ],
+      "amplitude_integer_bounds": [
+        [
+          328545167,
+          331804472
+        ],
+        [
+          329963549,
+          331804472
+        ],
+        [
+          81229092,
+          87503862
+        ]
+      ],
+      "rows": [
+        {
+          "row_index": 8481,
+          "observation_row": [
+            0,
+            103,
+            14,
+            -1,
+            22030048715
+          ],
+          "integer_coefficients": [
+            2127944704,
+            3791822848,
+            818064180736
+          ],
+          "native_signed_sine_coefficients": [
+            "-2078071/1048576",
+            "462869/131072",
+            "-1597781603/2097152"
+          ],
+          "lower": "22030048715/1073741824",
+          "absolute_support_upper": "49889653119/209715200",
+          "relative_box_support_slack": "48724019370280409/5026445951233506",
+          "integer_support_gap": 49893395835167138816,
+          "integer_box_support_width": 5147080654063110144
+        },
+        {
+          "row_index": 9720,
+          "observation_row": [
+            0,
+            124,
+            35,
+            -1,
+            19593426957
+          ],
+          "integer_coefficients": [
+            2510188544,
+            2866816000,
+            713038418432
+          ],
+          "native_signed_sine_coefficients": [
+            "-612839/262144",
+            "2799625/1048576",
+            "-1392653161/2097152"
+          ],
+          "lower": "19593426957/1073741824",
+          "absolute_support_upper": "43497808813/209715200",
+          "relative_box_support_slack": "14042788906775897/1460810916148480",
+          "integer_support_gap": 43139447521615555584,
+          "integer_box_support_width": 4487611134408130560
+        },
+        {
+          "row_index": 10477,
+          "observation_row": [
+            0,
+            155,
+            66,
+            1,
+            18083974269
+          ],
+          "integer_coefficients": [
+            3001524736,
+            4317761536,
+            643788267520
+          ],
+          "native_signed_sine_coefficients": [
+            "-5862353/2097152",
+            "1054141/262144",
+            "-78587435/131072"
+          ],
+          "lower": "18083974269/1073741824",
+          "absolute_support_upper": "39422527671/209715200",
+          "relative_box_support_slack": "76845726793792664/7924521207981009",
+          "integer_support_gap": 39345012118421843968,
+          "integer_box_support_width": 4057354858486276608
+        },
+        {
+          "row_index": 10724,
+          "observation_row": [
+            0,
+            104,
+            15,
+            -1,
+            17605539747
+          ],
+          "integer_coefficients": [
+            4374315008,
+            3928214528,
+            607873738240
+          ],
+          "native_signed_sine_coefficients": [
+            "-266987/65536",
+            "3836147/1048576",
+            "-1187253395/2097152"
+          ],
+          "lower": "17605539747/1073741824",
+          "absolute_support_upper": "37307547463/209715200",
+          "relative_box_support_slack": "36174132590708681/3745856116940316",
+          "integer_support_gap": 37042311772885689344,
+          "integer_box_support_width": 3835756663746883584
+        },
+        {
+          "row_index": 11129,
+          "observation_row": [
+            1,
+            109,
+            20,
+            -1,
+            16900106567
+          ],
+          "integer_coefficients": [
+            4718433280,
+            873927168,
+            635388417024
+          ],
+          "native_signed_sine_coefficients": [
+            "-4607845/1048576",
+            "1706889/2097152",
+            "-620496501/1048576"
+          ],
+          "lower": "16900106567/1073741824",
+          "absolute_support_upper": "38809383011/209715200",
+          "relative_box_support_slack": "8530416517861092/868902739430393",
+          "integer_support_gap": 39308159314303911936,
+          "integer_box_support_width": 4003903823295250944
+        },
+        {
+          "row_index": 13837,
+          "observation_row": [
+            0,
+            156,
+            67,
+            1,
+            12513890810
+          ],
+          "integer_coefficients": [
+            6270786048,
+            4317761536,
+            383809287680
+          ],
+          "native_signed_sine_coefficients": [
+            "-12247629/2097152",
+            "1054141/262144",
+            "-749627515/2097152"
+          ],
+          "lower": "6256945405/536870912",
+          "absolute_support_upper": "1492472277/13107200",
+          "relative_box_support_slack": "2200654244806434/226627797144359",
+          "integer_support_gap": 23661434440158778368,
+          "integer_box_support_width": 2436702074896147968
+        },
+        {
+          "row_index": 14111,
+          "observation_row": [
+            1,
+            109,
+            21,
+            -1,
+            12059785800
+          ],
+          "integer_coefficients": [
+            0,
+            0,
+            467965304320
+          ],
+          "native_signed_sine_coefficients": [
+            "0",
+            "0",
+            "-913994735/2097152"
+          ],
+          "lower": "1507473225/134217728",
+          "absolute_support_upper": "5666767357/41943040",
+          "relative_box_support_slack": "1822895508337499/191170224777865",
+          "integer_support_gap": 27999675008063984640,
+          "integer_box_support_width": 2936374652588006400
+        },
+        {
+          "row_index": 14221,
+          "observation_row": [
+            0,
+            105,
+            16,
+            -1,
+            11876436348
+          ],
+          "integer_coefficients": [
+            4672922624,
+            4044986880,
+            340807042560
+          ],
+          "native_signed_sine_coefficients": [
+            "-4563401/1048576",
+            "7900365/2097152",
+            "-665638755/2097152"
+          ],
+          "lower": "2969109087/268435456",
+          "absolute_support_upper": "10581321791/104857600",
+          "relative_box_support_slack": "3544450879580158/383729189612805",
+          "integer_support_gap": 19962347353795449856,
+          "integer_box_support_width": 2161162795899317760
+        },
+        {
+          "row_index": 14588,
+          "observation_row": [
+            1,
+            29,
+            20,
+            -1,
+            11266478548
+          ],
+          "integer_coefficients": [
+            786701312,
+            0,
+            429578505216
+          ],
+          "native_signed_sine_coefficients": [
+            "-768263/1048576",
+            "0",
+            "-419510259/1048576"
+          ],
+          "lower": "2816619637/268435456",
+          "absolute_support_upper": "6514317091/52428800",
+          "relative_box_support_slack": "8383307300081582/878278130434215",
+          "integer_support_gap": 25753520025850619904,
+          "integer_box_support_width": 2698070416693908480
+        },
+        {
+          "row_index": 14892,
+          "observation_row": [
+            1,
+            110,
+            21,
+            -1,
+            10797668020
+          ],
+          "integer_coefficients": [
+            3040382976,
+            576466944,
+            373676511232
+          ],
+          "native_signed_sine_coefficients": [
+            "-742281/262144",
+            "140739/262144",
+            "-91229617/262144"
+          ],
+          "lower": "2699417005/268435456",
+          "absolute_support_upper": "2855491747/26214400",
+          "relative_box_support_slack": "2722694957855707/287561636849946",
+          "integer_support_gap": 22304317094753951744,
+          "integer_box_support_width": 2355704929074757632
+        },
+        {
+          "row_index": 15896,
+          "observation_row": [
+            0,
+            187,
+            98,
+            -1,
+            9331690477
+          ],
+          "integer_coefficients": [
+            2839675392,
+            2868083712,
+            294831531008
+          ],
+          "native_signed_sine_coefficients": [
+            "-5546241/2097152",
+            "2800863/1048576",
+            "-287921417/1048576"
+          ],
+          "lower": "9331690477/1073741824",
+          "absolute_support_upper": "18196714831/209715200",
+          "relative_box_support_slack": "34517443837111828/3641670576753783",
+          "integer_support_gap": 17672931244601255936,
+          "integer_box_support_width": 1864535335297936896
+        },
+        {
+          "row_index": 16882,
+          "observation_row": [
+            0,
+            136,
+            47,
+            1,
+            7899704195
+          ],
+          "integer_coefficients": [
+            4742961152,
+            1122977792,
+            250429943808
+          ],
+          "native_signed_sine_coefficients": [
+            "-2315899/524288",
+            "548329/524288",
+            "-61140123/262144"
+          ],
+          "lower": "7899704195/1073741824",
+          "absolute_support_upper": "1939739347/26214400",
+          "relative_box_support_slack": "1251439552924918/129306345308547",
+          "integer_support_gap": 15377689226341392384,
+          "integer_box_support_width": 1588916371151425536
+        },
+        {
+          "row_index": 18291,
+          "observation_row": [
+            0,
+            191,
+            14,
+            -1,
+            5892198318
+          ],
+          "integer_coefficients": [
+            19096153088,
+            0,
+            17287021056
+          ],
+          "native_signed_sine_coefficients": [
+            "-18648587/1048576",
+            "0",
+            "-33763713/2097152"
+          ],
+          "lower": "2946099159/536870912",
+          "absolute_support_upper": "2202887497/209715200",
+          "relative_box_support_slack": "1486494461065699/166711199562540",
+          "integer_support_gap": 1522170328131275776,
+          "integer_box_support_width": 170712268352040960
+        },
+        {
+          "row_index": 18688,
+          "observation_row": [
+            0,
+            106,
+            17,
+            -1,
+            5375275794
+          ],
+          "integer_coefficients": [
+            3007302656,
+            4141556736,
+            41852430336
+          ],
+          "native_signed_sine_coefficients": [
+            "-2936819/1048576",
+            "4044489/1048576",
+            "-20435757/524288"
+          ],
+          "lower": "2687637897/536870912",
+          "absolute_support_upper": "741718741/52428800",
+          "relative_box_support_slack": "128229672313550/136738465787961",
+          "integer_support_gap": 262614368898150400,
+          "integer_box_support_width": 280040377933744128
+        },
+        {
+          "row_index": 20099,
+          "observation_row": [
+            0,
+            192,
+            14,
+            -1,
+            3493200798
+          ],
+          "integer_coefficients": [
+            4292493824,
+            7599747584,
+            -2229651150
+          ],
+          "native_signed_sine_coefficients": [
+            "-8383777/2097152",
+            "14843257/2097152",
+            "1114825575/536870912"
+          ],
+          "lower": "1746600399/536870912",
+          "absolute_support_upper": "218889334649/53687091200",
+          "relative_box_support_slack": "3497636610986306/10492911212774463",
+          "integer_support_gap": 13990546443945224,
+          "integer_box_support_width": 41971644851097852
+        },
+        {
+          "row_index": 20787,
+          "observation_row": [
+            1,
+            193,
+            104,
+            -1,
+            2563131483
+          ],
+          "integer_coefficients": [
+            2629388288,
+            2492436992,
+            28558019584
+          ],
+          "native_signed_sine_coefficients": [
+            "-1283881/524288",
+            "4868041/2097152",
+            "-27888691/1048576"
+          ],
+          "lower": "2563131483/1073741824",
+          "absolute_support_upper": "2039209357/209715200",
+          "relative_box_support_slack": "2824687624355548/375690170944803",
+          "integer_support_gap": 1446240063670040576,
+          "integer_box_support_width": 192353367523739136
+        }
+      ],
+      "row_selection": "smallest exact support-slack / box-width; strongest collinear row; quarter quota per observed axis",
+      "every_returned_row_is_necessary_on_full_original_label": true,
+      "continuous_native_angles": true,
+      "global_recovery_proved": false
+    },
+    {
+      "native_key": 15646518257,
+      "phase": 173,
+      "wedge_signs": [
+        -1,
+        1,
+        -1
+      ],
+      "amplitude_integer_bounds": [
+        [
+          202461812,
+          331804472
+        ],
+        [
+          331275626,
+          331804472
+        ],
+        [
+          141361906,
+          151822243
+        ]
+      ],
+      "rows": [
+        {
+          "row_index": 16040,
+          "observation_row": [
+            1,
+            191,
+            106,
+            1,
+            9131667766
+          ],
+          "integer_coefficients": [
+            209575044608,
+            12350511616,
+            -268625380
+          ],
+          "native_signed_sine_coefficients": [
+            "-409326259/2097152",
+            "24122093/2097152",
+            "67156345/268435456"
+          ],
+          "lower": "4565833883/536870912",
+          "absolute_support_upper": "1722004907431/26843545600",
+          "relative_box_support_slack": "15948216251816753566/6779083792471251369",
+          "integer_support_gap": 63792865007267014264,
+          "integer_box_support_width": 27116335169885005476
+        },
+        {
+          "row_index": 18515,
+          "observation_row": [
+            0,
+            135,
+            131,
+            -1,
+            5577365351
+          ],
+          "integer_coefficients": [
+            198608180736,
+            0,
+            -939816580
+          ],
+          "native_signed_sine_coefficients": [
+            "-387906603/2097152",
+            "0",
+            "234954145/268435456"
+          ],
+          "lower": "5577365351/1073741824",
+          "absolute_support_upper": "1546496979199/26843545600",
+          "relative_box_support_slack": "293027342332611322/125972260746568555",
+          "integer_support_gap": 59777577835852709688,
+          "integer_box_support_width": 25698341192299985220
+        },
+        {
+          "row_index": 19285,
+          "observation_row": [
+            0,
+            192,
+            156,
+            1,
+            4555465812
+          ],
+          "integer_coefficients": [
+            0,
+            15090897920,
+            -762953070
+          ],
+          "native_signed_sine_coefficients": [
+            "0",
+            "14737205/1048576",
+            "381476535/536870912"
+          ],
+          "lower": "1138866453/268435456",
+          "absolute_support_upper": "49146938069/10737418240",
+          "relative_box_support_slack": "3990373020612866/7980753614392455",
+          "integer_support_gap": 7980746041225732,
+          "integer_box_support_width": 15961507228784910
+        },
+        {
+          "row_index": 19372,
+          "observation_row": [
+            0,
+            193,
+            73,
+            1,
+            4469771593
+          ],
+          "integer_coefficients": [
+            200044354048,
+            0,
+            -672599100
+          ],
+          "native_signed_sine_coefficients": [
+            "-390711629/2097152",
+            "0",
+            "168149775/268435456"
+          ],
+          "lower": "4469771593/1073741824",
+          "absolute_support_upper": "1555556386897/26843545600",
+          "relative_box_support_slack": "15370287669399153106/6470326120950496095",
+          "integer_support_gap": 61481150677596612424,
+          "integer_box_support_width": 25881304483801984380
+        },
+        {
+          "row_index": 19384,
+          "observation_row": [
+            1,
+            192,
+            105,
+            1,
+            4447665427
+          ],
+          "integer_coefficients": [
+            122419658752,
+            0,
+            -423121860
+          ],
+          "native_signed_sine_coefficients": [
+            "-7471903/65536",
+            "0",
+            "105780465/268435456"
+          ],
+          "lower": "4447665427/1073741824",
+          "absolute_support_upper": "952031549743/26843545600",
+          "relative_box_support_slack": "8945983133474738734/3959627574130906785",
+          "integer_support_gap": 35783932533898954936,
+          "integer_box_support_width": 15838510296523627140
+        },
+        {
+          "row_index": 19552,
+          "observation_row": [
+            0,
+            185,
+            81,
+            1,
+            4231930014
+          ],
+          "integer_coefficients": [
+            152382297600,
+            0,
+            -356543930
+          ],
+          "native_signed_sine_coefficients": [
+            "-297621675/2097152",
+            "0",
+            "178271965/536870912"
+          ],
+          "lower": "2115965007/536870912",
+          "absolute_support_upper": "473490408743/10737418240",
+          "relative_box_support_slack": "22983362907762315542/9856630639079360205",
+          "integer_support_gap": 45966725815524631084,
+          "integer_box_support_width": 19713261278158720410
+        },
+        {
+          "row_index": 19584,
+          "observation_row": [
+            0,
+            162,
+            104,
+            -1,
+            4205872033
+          ],
+          "integer_coefficients": [
+            199390987264,
+            0,
+            -810916580
+          ],
+          "native_signed_sine_coefficients": [
+            "-194717761/1048576",
+            "0",
+            "202729145/268435456"
+          ],
+          "lower": "4205872033/1073741824",
+          "absolute_support_upper": "1551564754791/26843545600",
+          "relative_box_support_slack": "15382041957277608734/6449560783364392425",
+          "integer_support_gap": 61528167829110434936,
+          "integer_box_support_width": 25798243133457569700
+        },
+        {
+          "row_index": 19754,
+          "observation_row": [
+            0,
+            134,
+            132,
+            -1,
+            3981631269
+          ],
+          "integer_coefficients": [
+            130857215488,
+            0,
+            -492848320
+          ],
+          "native_signed_sine_coefficients": [
+            "-255580499/2097152",
+            "0",
+            "7700755/16777216"
+          ],
+          "lower": "3981631269/1073741824",
+          "absolute_support_upper": "63622687157/1677721600",
+          "relative_box_support_slack": "122106547791345218/52908049034150631",
+          "integer_support_gap": 39074095293230469760,
+          "integer_box_support_width": 16930575690928201920
+        },
+        {
+          "row_index": 19881,
+          "observation_row": [
+            0,
+            143,
+            123,
+            -1,
+            3805155162
+          ],
+          "integer_coefficients": [
+            145391300608,
+            0,
+            -115436180
+          ],
+          "native_signed_sine_coefficients": [
+            "-35495923/262144",
+            "0",
+            "28859045/268435456"
+          ],
+          "lower": "1902577581/536870912",
+          "absolute_support_upper": "1127677210107/26843545600",
+          "relative_box_support_slack": "3678284267412972034/1567208755236927495",
+          "integer_support_gap": 44139411208955664408,
+          "integer_box_support_width": 18806505062843129940
+        },
+        {
+          "row_index": 19954,
+          "observation_row": [
+            0,
+            136,
+            130,
+            -1,
+            3709281796
+          ],
+          "integer_coefficients": [
+            170829554176,
+            0,
+            -1299295760
+          ],
+          "native_signed_sine_coefficients": [
+            "-333651473/2097152",
+            "0",
+            "81205985/67108864"
+          ],
+          "lower": "927320449/268435456",
+          "absolute_support_upper": "333499646751/6710886400",
+          "relative_box_support_slack": "3282220506181545038/1381821250953138705",
+          "integer_support_gap": 52515528098904720608,
+          "integer_box_support_width": 22109140015250219280
+        },
+        {
+          "row_index": 19958,
+          "observation_row": [
+            0,
+            194,
+            72,
+            1,
+            3697004370
+          ],
+          "integer_coefficients": [
+            139607179776,
+            0,
+            -190833990
+          ],
+          "native_signed_sine_coefficients": [
+            "-272670273/2097152",
+            "0",
+            "95416995/536870912"
+          ],
+          "lower": "1848502185/536870912",
+          "absolute_support_upper": "2166869213373/53687091200",
+          "relative_box_support_slack": "2351426761158277914/1003286676398472155",
+          "integer_support_gap": 42325681700849002452,
+          "integer_box_support_width": 18059160175172498790
+        },
+        {
+          "row_index": 20346,
+          "observation_row": [
+            0,
+            154,
+            112,
+            -1,
+            3164349863
+          ],
+          "integer_coefficients": [
+            148405992960,
+            0,
+            -242997460
+          ],
+          "native_signed_sine_coefficients": [
+            "-289855455/2097152",
+            "0",
+            "60749365/268435456"
+          ],
+          "lower": "3164349863/1073741824",
+          "absolute_support_upper": "230405935151/5368709120",
+          "relative_box_support_slack": "3817477229829832354/1599813977059118135",
+          "integer_support_gap": 45809726757957988248,
+          "integer_box_support_width": 19197767724709417620
+        },
+        {
+          "row_index": 20412,
+          "observation_row": [
+            0,
+            163,
+            103,
+            -1,
+            3082867915
+          ],
+          "integer_coefficients": [
+            135232520192,
+            0,
+            -344005290
+          ],
+          "native_signed_sine_coefficients": [
+            "-4126969/32768",
+            "0",
+            "172002645/536870912"
+          ],
+          "lower": "3082867915/1073741824",
+          "absolute_support_upper": "2101436144971/53687091200",
+          "relative_box_support_slack": "6918653582977373154/2915822048566695575",
+          "integer_support_gap": 41511921497864238924,
+          "integer_box_support_width": 17494932291400173450
+        },
+        {
+          "row_index": 21783,
+          "observation_row": [
+            0,
+            185,
+            82,
+            1,
+            1197058816
+          ],
+          "integer_coefficients": [
+            0,
+            0,
+            9092492800
+          ],
+          "native_signed_sine_coefficients": [
+            "0",
+            "0",
+            "-17758775/2097152"
+          ],
+          "lower": "4676011/4194304",
+          "absolute_support_upper": "22020881/8388608",
+          "relative_box_support_slack": "61920921113431/61920923735725",
+          "integer_support_gap": 95110534830230016,
+          "integer_box_support_width": 95110538858073600
+        },
+        {
+          "row_index": 21902,
+          "observation_row": [
+            1,
+            189,
+            188,
+            1,
+            1066963454
+          ],
+          "integer_coefficients": [
+            51713751552,
+            0,
+            -1003797470
+          ],
+          "native_signed_sine_coefficients": [
+            "-101003421/2097152",
+            "0",
+            "501898735/536870912"
+          ],
+          "lower": "533481727/536870912",
+          "absolute_support_upper": "817122009841/53687091200",
+          "relative_box_support_slack": "7935656010007031314/3349647122065377855",
+          "integer_support_gap": 15871312020014062628,
+          "integer_box_support_width": 6699294244130755710
+        },
+        {
+          "row_index": 22150,
+          "observation_row": [
+            1,
+            184,
+            122,
+            1,
+            756364087
+          ],
+          "integer_coefficients": [
+            4979878400,
+            0,
+            -1387187380
+          ],
+          "native_signed_sine_coefficients": [
+            "-9726325/2097152",
+            "0",
+            "346796845/268435456"
+          ],
+          "lower": "756364087/1073741824",
+          "absolute_support_upper": "9868951959/5368709120",
+          "relative_box_support_slack": "161027679184195958/164655291552372765",
+          "integer_support_gap": 644110716736783832,
+          "integer_box_support_width": 658621166209491060
+        }
+      ],
+      "row_selection": "smallest exact support-slack / box-width; strongest collinear row; quarter quota per observed axis",
+      "every_returned_row_is_necessary_on_full_original_label": true,
+      "continuous_native_angles": true,
+      "global_recovery_proved": false
+    },
+    {
+      "native_key": 128838108686,
+      "phase": 36,
+      "wedge_signs": [
+        1,
+        -1,
+        -1
+      ],
+      "amplitude_integer_bounds": [
+        [
+          327810521,
+          331804472
+        ],
+        [
+          325054438,
+          331804472
+        ],
+        [
+          57883230,
+          90383292
+        ]
+      ],
+      "rows": [
+        {
+          "row_index": 7202,
+          "observation_row": [
+            0,
+            183,
+            94,
+            -1,
+            25019065772
+          ],
+          "integer_coefficients": [
+            1542069760,
+            1857126912,
+            1026084876288
+          ],
+          "native_signed_sine_coefficients": [
+            "3011855/2097152",
+            "-3627201/2097152",
+            "-250509003/262144"
+          ],
+          "lower": "6254766443/268435456",
+          "absolute_support_upper": "1558301087/5242880",
+          "relative_box_support_slack": "43622903861000032/21722992654609809",
+          "integer_support_gap": 67004780330496049152,
+          "integer_box_support_width": 33366516717480666624
+        },
+        {
+          "row_index": 7295,
+          "observation_row": [
+            0,
+            152,
+            63,
+            1,
+            24775616469
+          ],
+          "integer_coefficients": [
+            4177862656,
+            2296273920,
+            1026379342848
+          ],
+          "native_signed_sine_coefficients": [
+            "509993/131072",
+            "-2242455/1048576",
+            "-1002323577/1048576"
+          ],
+          "lower": "24775616469/1073741824",
+          "absolute_support_upper": "3908503157/13107200",
+          "relative_box_support_slack": "16677996996461417/8151752535118497",
+          "integer_support_gap": 68313075697505964032,
+          "integer_box_support_width": 33389578383845363712
+        },
+        {
+          "row_index": 7345,
+          "observation_row": [
+            0,
+            173,
+            84,
+            1,
+            24617651166
+          ],
+          "integer_coefficients": [
+            2149574144,
+            2503852032,
+            1023183655936
+          ],
+          "native_signed_sine_coefficients": [
+            "4198387/2097152",
+            "-152823/65536",
+            "-999202789/1048576"
+          ],
+          "lower": "12308825583/536870912",
+          "absolute_support_upper": "62232323331/209715200",
+          "relative_box_support_slack": "132011197448892800/64998083272374297",
+          "integer_support_gap": 67589733093833113600,
+          "integer_box_support_width": 33279018635455640064
+        },
+        {
+          "row_index": 7728,
+          "observation_row": [
+            0,
+            184,
+            95,
+            -1,
+            23698187061
+          ],
+          "integer_coefficients": [
+            1823057408,
+            4249504768,
+            970124898816
+          ],
+          "native_signed_sine_coefficients": [
+            "3560659/2097152",
+            "-4149907/1048576",
+            "-1894775193/2097152"
+          ],
+          "lower": "23698187061/1073741824",
+          "absolute_support_upper": "29552852823/104857600",
+          "relative_box_support_slack": "125492677133360340/61650556372829351",
+          "integer_support_gap": 64252250692280494080,
+          "integer_box_support_width": 31565084862888627712
+        },
+        {
+          "row_index": 8069,
+          "observation_row": [
+            0,
+            187,
+            9,
+            -1,
+            22943269447
+          ],
+          "integer_coefficients": [
+            5184902144,
+            5386889728,
+            788218897920
+          ],
+          "native_signed_sine_coefficients": [
+            "5063381/1048576",
+            "-10521269/2097152",
+            "-1539490035/2097152"
+          ],
+          "lower": "22943269447/1073741824",
+          "absolute_support_upper": "24182140023/104857600",
+          "relative_box_support_slack": "48939881490487454/25072493150285989",
+          "integer_support_gap": 50114438646259152896,
+          "integer_box_support_width": 25674232985892852736
+        },
+        {
+          "row_index": 8293,
+          "observation_row": [
+            0,
+            186,
+            8,
+            -1,
+            22468041229
+          ],
+          "integer_coefficients": [
+            4684230144,
+            6685067776,
+            789748242944
+          ],
+          "native_signed_sine_coefficients": [
+            "9148887/2097152",
+            "-13056773/2097152",
+            "-1542477037/2097152"
+          ],
+          "lower": "22468041229/1073741824",
+          "absolute_support_upper": "48505163607/209715200",
+          "relative_box_support_slack": "99663192130697516/50255273204139113",
+          "integer_support_gap": 51027554370917128192,
+          "integer_box_support_width": 25730699880519225856
+        },
+        {
+          "row_index": 8743,
+          "observation_row": [
+            1,
+            193,
+            15,
+            -1,
+            21479372798
+          ],
+          "integer_coefficients": [
+            5314141696,
+            5013995008,
+            737630730752
+          ],
+          "native_signed_sine_coefficients": [
+            "10379183/2097152",
+            "-9792959/2097152",
+            "-1440685021/2097152"
+          ],
+          "lower": "10739686399/536870912",
+          "absolute_support_upper": "45286572053/209715200",
+          "relative_box_support_slack": "91861552236416860/46929909259503941",
+          "integer_support_gap": 47033114745045432320,
+          "integer_box_support_width": 24028113540866017792
+        },
+        {
+          "row_index": 9337,
+          "observation_row": [
+            0,
+            185,
+            96,
+            -1,
+            20303858740
+          ],
+          "integer_coefficients": [
+            2094940160,
+            4742562816,
+            822470741504
+          ],
+          "native_signed_sine_coefficients": [
+            "127865/65536",
+            "-4631409/1048576",
+            "-1606388167/2097152"
+          ],
+          "lower": "5075964685/268435456",
+          "absolute_support_upper": "10042404523/41943040",
+          "relative_box_support_slack": "17840242492785390/8714430221571641",
+          "integer_support_gap": 54805224937836718080,
+          "integer_box_support_width": 26770729640668081152
+        },
+        {
+          "row_index": 10062,
+          "observation_row": [
+            1,
+            104,
+            15,
+            -1,
+            18916241294
+          ],
+          "integer_coefficients": [
+            2550246912,
+            2382301696,
+            802527479296
+          ],
+          "native_signed_sine_coefficients": [
+            "4980951/2097152",
+            "-4652933/2097152",
+            "-1567436483/2097152"
+          ],
+          "lower": "9458120647/536870912",
+          "absolute_support_upper": "48889181377/209715200",
+          "relative_box_support_slack": "105196401866176596/50993084008739069",
+          "integer_support_gap": 53860557755482417152,
+          "integer_box_support_width": 26108459012474403328
+        },
+        {
+          "row_index": 10477,
+          "observation_row": [
+            0,
+            155,
+            66,
+            1,
+            18083974269
+          ],
+          "integer_coefficients": [
+            4313734144,
+            3001524736,
+            710498420736
+          ],
+          "native_signed_sine_coefficients": [
+            "4212631/1048576",
+            "-5862353/2097152",
+            "-346923057/524288"
+          ],
+          "lower": "18083974269/1073741824",
+          "absolute_support_upper": "43461375133/209715200",
+          "relative_box_support_slack": "23060010898621742/11293326153144575",
+          "integer_support_gap": 47226902320377327616,
+          "integer_box_support_width": 23128731961640089600
+        },
+        {
+          "row_index": 11592,
+          "observation_row": [
+            1,
+            191,
+            102,
+            -1,
+            16111227510
+          ],
+          "integer_coefficients": [
+            3196972032,
+            4621336064,
+            619798670848
+          ],
+          "native_signed_sine_coefficients": [
+            "3122043/1048576",
+            "-9026047/2097152",
+            "-1210544279/2097152"
+          ],
+          "lower": "8055613755/536870912",
+          "absolute_support_upper": "9500061693/52428800",
+          "relative_box_support_slack": "40345991235084862/19714314409452341",
+          "integer_support_gap": 41314295024726898688,
+          "integer_box_support_width": 20187457955279197184
+        },
+        {
+          "row_index": 12023,
+          "observation_row": [
+            0,
+            186,
+            97,
+            -1,
+            15368076961
+          ],
+          "integer_coefficients": [
+            2356359680,
+            3444335104,
+            597078367744
+          ],
+          "native_signed_sine_coefficients": [
+            "4602265/2097152",
+            "-6727217/2097152",
+            "-1166168687/2097152"
+          ],
+          "lower": "15368076961/1073741824",
+          "absolute_support_upper": "36502443239/209715200",
+          "relative_box_support_slack": "76932144416506036/37964344794332987",
+          "integer_support_gap": 39389257941251090432,
+          "integer_box_support_width": 19437744534698489344
+        },
+        {
+          "row_index": 15896,
+          "observation_row": [
+            0,
+            187,
+            98,
+            -1,
+            9331690477
+          ],
+          "integer_coefficients": [
+            2606010880,
+            2839675392,
+            315251394048
+          ],
+          "native_signed_sine_coefficients": [
+            "5089865/2097152",
+            "-5546241/2097152",
+            "-615725379/2097152"
+          ],
+          "lower": "9331690477/1073741824",
+          "absolute_support_upper": "3883441207/41943040",
+          "relative_box_support_slack": "39610420910212196/20068878979202307",
+          "integer_support_gap": 20280535506028644352,
+          "integer_box_support_width": 10275266037351581184
+        },
+        {
+          "row_index": 20099,
+          "observation_row": [
+            0,
+            192,
+            14,
+            -1,
+            3493200798
+          ],
+          "integer_coefficients": [
+            7254590976,
+            4292493824,
+            -891520740
+          ],
+          "native_signed_sine_coefficients": [
+            "14169123/2097152",
+            "-8383777/2097152",
+            "222880185/268435456"
+          ],
+          "lower": "1746600399/536870912",
+          "absolute_support_upper": "19279838587/5368709120",
+          "relative_box_support_slack": "3621809839657481/10865429933032759",
+          "integer_support_gap": 28974478717259848,
+          "integer_box_support_width": 86923439464262072
+        },
+        {
+          "row_index": 20787,
+          "observation_row": [
+            1,
+            193,
+            104,
+            -1,
+            2563131483
+          ],
+          "integer_coefficients": [
+            2761379840,
+            2629388288,
+            31836492800
+          ],
+          "native_signed_sine_coefficients": [
+            "674165/262144",
+            "-1283881/524288",
+            "-31090325/1048576"
+          ],
+          "lower": "2563131483/1073741824",
+          "absolute_support_upper": "1126997157/104857600",
+          "relative_box_support_slack": "133511894787634/74181449914837",
+          "integer_support_gap": 1914026523675521024,
+          "integer_box_support_width": 1063465265979103232
+        },
+        {
+          "row_index": 21062,
+          "observation_row": [
+            0,
+            142,
+            124,
+            1,
+            2165231552
+          ],
+          "integer_coefficients": [
+            0,
+            0,
+            40165340672
+          ],
+          "native_signed_sine_coefficients": [
+            "0",
+            "0",
+            "-78447931/2097152"
+          ],
+          "lower": "33831743/16777216",
+          "absolute_support_upper": "2431885861/209715200",
+          "relative_box_support_slack": "1274781287314474/1274781310635861",
+          "integer_support_gap": 1305376038210021376,
+          "integer_box_support_width": 1305376062091121664
+        }
+      ],
+      "row_selection": "smallest exact support-slack / box-width; strongest collinear row; quarter quota per observed axis",
+      "every_returned_row_is_necessary_on_full_original_label": true,
+      "continuous_native_angles": true,
+      "global_recovery_proved": false
+    }
+  ],
+  "requested_rows_per_label": 16,
+  "original_native_unknowns": 18,
+  "only_necessary_label_conditional_constraints": true,
+  "unselected_labels_remain_unresolved": true,
+  "candidate_or_truth_read": false,
+  "global_recovery_proved": false
+}

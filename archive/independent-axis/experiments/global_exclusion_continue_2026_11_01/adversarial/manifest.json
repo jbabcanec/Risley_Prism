@@ -1,0 +1,67 @@
+{
+  "record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "candidate_sha256": "7f6615f77cc420dafb73eddd0b5d809df3a16969210e4d4f55600e46ea202497",
+  "inputs_read": [
+    "discovery/record.json",
+    "discovery/candidate.json"
+  ],
+  "truth_read": false,
+  "exact_native_tolerance": "1/1000",
+  "eta": "3022314549036573/302231454903657293676544",
+  "proposal_count": 19,
+  "per_proposal_wall_cap_seconds": 12,
+  "overall_wall_cap_seconds": 180,
+  "nfev_cap": 250,
+  "reference": {
+    "grid": "ideal_k_over_20",
+    "all_samples": true,
+    "n_samples": 200,
+    "eta": 1e-08,
+    "parameters": [
+      -2.247456312179565,
+      0.9793919920921315,
+      -0.2291211485862729,
+      -4.661980748178964,
+      -5.222975492477394,
+      10.458656072609676,
+      14.585178852076085,
+      -11.615285217760436,
+      5.500253677368594,
+      1.4491513848301367,
+      1.7834811091425053,
+      1.7599250853073463,
+      145.38062214838786,
+      11.785517275415296,
+      0.7576853036912913,
+      16.294762492180894,
+      -0.5161944031810896,
+      -1.611875593676586
+    ],
+    "status": "proved_compatible",
+    "arithmetic_assumptions": "ivx A-fp and A-libm",
+    "physical_branch": "certified",
+    "margins": {
+      "tir": 0.5888938399901195,
+      "fwd": 0.8633503798682175,
+      "graze": 0.9644326408190054
+    },
+    "residual_upper": 1.977102479137948e-10,
+    "residual_lower": 1.7197092664747012e-10
+  },
+  "runtime": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "numpy": "2.3.5",
+    "scipy": "1.18.1"
+  },
+  "source_hashes_before_run": {
+    "experiments\\global_exclusion_continue_2026_11_01\\adversarial\\search.py": "e27376e30a70a0d44b2fe232f838040adca4ae7a395fe9e5d2f3194736bd78ec",
+    "risley_lattice\\model.py": "4422748bd8b979c75503191f1fe44ec336b457a24bd48ecb50bcc6af78b34d8e",
+    "risley_lattice\\separable.py": "a4e60662ad8659ad823b00d2b9c80117e89a3924108b8ee08b1637487c982119",
+    "risley_lattice\\solve.py": "40136ea33bf4b6c205b1dec3d694f38ac3795b410ea7e32bd55a591460fb2557",
+    "risley_lattice\\precision.py": "80233fd353bc9d4ccba1e9e76ba9cf758886eb05efa0c5e372ee9e21514ea1d1",
+    "risley_lattice\\decision_clock.py": "ed99e05620168b5d883cb061e098e4cfa246e9e5d9bd8abb66b2a2bc4f5ea43c",
+    "risley_lattice\\fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+    "risley_lattice\\ivx.py": "1660e66726502a2cca811da006f06ba767d95ed228a7d48cfc538a2a1acd8f8b"
+  },
+  "scope": "Numerical proposals only; failures do not exclude branches"
+}

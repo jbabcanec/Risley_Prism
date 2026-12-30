@@ -1,6 +1,6 @@
 """Draw the pictures of the README and of docs/method.md, once for light and once for dark pages.
 
-Run from the repository root: python docs/images/make_images.py   (needs matplotlib)
+Run from the root: python -B docs/images/make_images.py   (needs matplotlib)
 """
 import json
 import sys
@@ -14,11 +14,11 @@ from matplotlib.collections import LineCollection
 from matplotlib.patches import Polygon
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[1]
-sys.path.insert(0, str(ROOT))
+SOLVER = HERE.parents[1] / "research/full18/solver24_2026_12_30"
+sys.path.insert(0, str(SOLVER))
 from risley.model import spots                            # noqa: E402
 
-SETUP = np.array(list(json.loads((ROOT / "examples" / "truth.json").read_text(encoding="utf-8"))["exact.csv and noisy.csv"].values()))
+SETUP = np.array(list(json.loads((SOLVER / "examples" / "truth.json").read_text(encoding="utf-8"))["exact.csv and noisy.csv"].values()))
 THEMES = {
     "light": dict(page="#ffffff", ink="#1f2d3d", soft="#5b6b7b", grid="#e4eaef", glass="#d6ece9", edge="#1f8a80", beam="#c8472b", dots="#1f2d3d", map=("#9fc9d8", "#1c5d85")),
     "dark": dict(page="#0d1117", ink="#e6edf3", soft="#9aa7b4", grid="#222b35", glass="#143c3a", edge="#4fc3b5", beam="#ff8a65", dots="#ffffff", map=("#1f4e63", "#6cc4e8")),

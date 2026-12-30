@@ -1,0 +1,98 @@
+{
+  "model": "independent_axis",
+  "tolerance": 0.001,
+  "eta": 1e-08,
+  "battery": {
+    "records": 30,
+    "numerical_recoveries": 30,
+    "physically_admissible_recoveries": 28,
+    "branch_invalid_controls": [
+      10,
+      30
+    ],
+    "max_native_error": 3.672743957849889e-07,
+    "median_seconds": 0.9906823000201257,
+    "sum_seconds": 334.8849823999917,
+    "physical_compatibility_counts": {
+      "proved_compatible": 28
+    },
+    "timing_scope": "per-record solver plus point assessment; no Hessian certificate; other jobs overlapped"
+  },
+  "validation": {
+    "seed": 20261102,
+    "records": 12,
+    "seconds_per_record": 60,
+    "numerical_recoveries": 10,
+    "physically_admissible_records": 11,
+    "physically_admissible_recoveries": 9,
+    "timeouts": [
+      5,
+      11
+    ],
+    "invalid_truth_controls": [
+      3
+    ]
+  },
+  "conditional_certificates": [
+    {
+      "case": "g1_214731",
+      "eta": 1e-08,
+      "status": "certified",
+      "meets_tolerance": true,
+      "max_native_bound": 6.022198606142513e-05
+    },
+    {
+      "case": "g1_214731",
+      "eta": 1e-07,
+      "status": "certified",
+      "meets_tolerance": true,
+      "max_native_bound": 0.0006014523402029853
+    },
+    {
+      "case": "ben90",
+      "eta": 1e-08,
+      "status": "certified",
+      "meets_tolerance": false,
+      "max_native_bound": 0.0011713364510827823
+    },
+    {
+      "case": "ben90",
+      "eta": 1e-07,
+      "status": "unresolved",
+      "meets_tolerance": false,
+      "max_native_bound": null
+    },
+    {
+      "case": "false_accept371451",
+      "eta": 1e-08,
+      "status": "unresolved",
+      "meets_tolerance": false,
+      "max_native_bound": null
+    },
+    {
+      "case": "false_accept371451",
+      "eta": 1e-07,
+      "status": "unresolved",
+      "meets_tolerance": false,
+      "max_native_bound": null
+    }
+  ],
+  "unresolved": [
+    "global exterior-branch exclusion",
+    "global convergence",
+    "two fixed-sample timeout records",
+    "some conditional noise-accuracy checks"
+  ],
+  "stopped_exploratory_runs": {
+    "battery.jsonl": "system Python; stopped after nine completed records during case 10",
+    "battery_hybrid.jsonl": "system Python; stopped after nine completed records during case 10",
+    "case10_integration.jsonl": "system Python; interrupted with no completed output",
+    "holdout_final.jsonl": "uncapped preliminary seed20261101 run; interrupted during first record; excluded from rates"
+  },
+  "source_sha256": {
+    "risley_lattice/solve.py": "40136ea33bf4b6c205b1dec3d694f38ac3795b410ea7e32bd55a591460fb2557",
+    "risley_lattice/recover.py": "e9669b085072599e0dfcbfd0152493f83a557e166439cb5de57682667843e46f",
+    "risley_lattice/certify_det2.py": "9386d7a5ba0309ec286ea3b5f485cdd67fa95821a998942e1b8d2eda0022d094",
+    "risley_lattice/spectral.py": "2dd26815eda35a6dcb4d0c2b2f8ef5622c7d45ca679162d7a2b75eb4f58aa42a"
+  }
+}

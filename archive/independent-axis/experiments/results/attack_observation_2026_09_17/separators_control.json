@@ -1,0 +1,1022 @@
+{
+  "scope": "Exact scalar/algebra controls only; no optical imports, evaluations, observations or archive inputs.",
+  "source_sha256": {
+    "experiments/attack_observation_separators_control.py": "b03bec05ef0693fc8752b5a5efa3eb992660a2d2d7c75bd4376a224501c43d64",
+    "paper/ATTACK_OBSERVATION_SEPARATORS_2026_09_17.md": "59fe41ab43d61a7a9a44496644b0b3547892269a14a70c14e00cdba661b11f7f",
+    "paper/SCAN_EXCURSION_BOUND.md": "595b9c084b7384873cd88a5de0388e2392fb91ab4d382314ccf3de4a04a05930",
+    "paper/RAY_TRANSFER_ELIMINATION.md": "a72b821658350b3999bbb6dd6fbcc8ddc19649bea9b8ed65d00136e67c8daaca",
+    "paper/ATTACK_EXACT_AMBIGUITY_2026_09_17.md": "4c7035a83a3d07ca003e702a08f1b80656289fd2db439a3085ae44363641ffe2",
+    "risley_lattice/fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed"
+  },
+  "check_counts": {
+    "formal_polynomial": 3,
+    "scalar_margin": 13,
+    "synthetic_linear_recurrence": 100,
+    "synthetic_exact_lp": 100,
+    "reported_budget": 4,
+    "reported_threshold": 5
+  },
+  "total_checks": 225,
+  "failures": [],
+  "seed": 170926031,
+  "budgets": {
+    "full_beam_simplex": {
+      "caps": [
+        {
+          "numerator": 2,
+          "denominator": 25,
+          "approximate": 0.08
+        },
+        {
+          "numerator": 2,
+          "denominator": 25,
+          "approximate": 0.08
+        },
+        {
+          "numerator": 2,
+          "denominator": 25,
+          "approximate": 0.08
+        }
+      ],
+      "bcap": {
+        "numerator": 1,
+        "denominator": 2,
+        "approximate": 0.5
+      },
+      "wedge_budget": {
+        "numerator": 2,
+        "denominator": 25,
+        "approximate": 0.08
+      },
+      "response": {
+        "weights": [
+          {
+            "numerator": 1660817883813782022294257,
+            "denominator": 2591943928582392200704,
+            "approximate": 640.7615016279038
+          },
+          {
+            "numerator": 1333572797521845701869,
+            "denominator": 2397727963535977984,
+            "approximate": 556.1818595780978
+          },
+          {
+            "numerator": 1064857040738059875,
+            "denominator": 2218064721124864,
+            "approximate": 480.08384543352315
+          }
+        ],
+        "stages": [
+          {
+            "prism": 1,
+            "entry_cap": {
+              "numerator": 8,
+              "denominator": 1,
+              "approximate": 8.0
+            },
+            "exit_cap": {
+              "numerator": 5500,
+              "denominator": 551,
+              "approximate": 9.98185117967332
+            },
+            "alpha": {
+              "numerator": 1198,
+              "denominator": 1081,
+              "approximate": 1.1082331174838114
+            },
+            "beta": {
+              "numerator": 101,
+              "denominator": 94,
+              "approximate": 1.074468085106383
+            },
+            "angular_coefficients": [
+              {
+                "numerator": 101,
+                "denominator": 94,
+                "approximate": 1.074468085106383
+              },
+              {
+                "numerator": 0,
+                "denominator": 1,
+                "approximate": 0.0
+              },
+              {
+                "numerator": 0,
+                "denominator": 1,
+                "approximate": 0.0
+              }
+            ],
+            "position_coefficients": [
+              {
+                "numerator": 84750844375,
+                "denominator": 1826463616,
+                "approximate": 46.40160561238358
+              },
+              {
+                "numerator": 0,
+                "denominator": 1,
+                "approximate": 0.0
+              },
+              {
+                "numerator": 0,
+                "denominator": 1,
+                "approximate": 0.0
+              }
+            ]
+          },
+          {
+            "prism": 2,
+            "entry_cap": {
+              "numerator": 48115,
+              "denominator": 2204,
+              "approximate": 21.83076225045372
+            },
+            "exit_cap": {
+              "numerator": 29649725,
+              "denominator": 1214404,
+              "approximate": 24.41504227588183
+            },
+            "alpha": {
+              "numerator": 1198,
+              "denominator": 1081,
+              "approximate": 1.1082331174838114
+            },
+            "beta": {
+              "numerator": 101,
+              "denominator": 94,
+              "approximate": 1.074468085106383
+            },
+            "angular_coefficients": [
+              {
+                "numerator": 60499,
+                "denominator": 50807,
+                "approximate": 1.1907611155943079
+              },
+              {
+                "numerator": 101,
+                "denominator": 94,
+                "approximate": 1.074468085106383
+              },
+              {
+                "numerator": 0,
+                "denominator": 1,
+                "approximate": 0.0
+              }
+            ],
+            "position_coefficients": [
+              {
+                "numerator": 211877429436311255,
+                "denominator": 2175796700123392,
+                "approximate": 97.37924017638939
+              },
+              {
+                "numerator": 136826591531125,
+                "denominator": 2012762904832,
+                "approximate": 67.97948789827561
+              },
+              {
+                "numerator": 0,
+                "denominator": 1,
+                "approximate": 0.0
+              }
+            ]
+          },
+          {
+            "prism": 3,
+            "entry_cap": {
+              "numerator": 90181507,
+              "denominator": 2428808,
+              "approximate": 37.12994481243474
+            },
+            "exit_cap": {
+              "numerator": 54040293725,
+              "denominator": 1338273208,
+              "approximate": 40.380613914972734
+            },
+            "alpha": {
+              "numerator": 1198,
+              "denominator": 1081,
+              "approximate": 1.1082331174838114
+            },
+            "beta": {
+              "numerator": 101,
+              "denominator": 94,
+              "approximate": 1.074468085106383
+            },
+            "angular_coefficients": [
+              {
+                "numerator": 72477802,
+                "denominator": 54922367,
+                "approximate": 1.3196409033135807
+              },
+              {
+                "numerator": 60499,
+                "denominator": 50807,
+                "approximate": 1.1907611155943079
+              },
+              {
+                "numerator": 101,
+                "denominator": 94,
+                "approximate": 1.074468085106383
+              }
+            ],
+            "position_coefficients": [
+              {
+                "numerator": 1660817883813782022294257,
+                "denominator": 2591943928582392200704,
+                "approximate": 640.7615016279038
+              },
+              {
+                "numerator": 1333572797521845701869,
+                "denominator": 2397727963535977984,
+                "approximate": 556.1818595780978
+              },
+              {
+                "numerator": 1064857040738059875,
+                "denominator": 2218064721124864,
+                "approximate": 480.08384543352315
+              }
+            ]
+          }
+        ]
+      },
+      "return_distance": {
+        "numerator": 1,
+        "denominator": 1000,
+        "approximate": 0.001
+      },
+      "return_bound": {
+        "numerator": 18268996721951602245236827,
+        "denominator": 56698773437739829390400000,
+        "approximate": 0.3222114979614602
+      },
+      "maximizing_allocation": [
+        {
+          "numerator": 2,
+          "denominator": 25,
+          "approximate": 0.08
+        },
+        {
+          "numerator": 0,
+          "denominator": 1,
+          "approximate": 0.0
+        },
+        {
+          "numerator": 0,
+          "denominator": 1,
+          "approximate": 0.0
+        }
+      ]
+    },
+    "full_beam_equal": {
+      "caps": [
+        {
+          "numerator": 2,
+          "denominator": 75,
+          "approximate": 0.02666666666666667
+        },
+        {
+          "numerator": 2,
+          "denominator": 75,
+          "approximate": 0.02666666666666667
+        },
+        {
+          "numerator": 2,
+          "denominator": 75,
+          "approximate": 0.02666666666666667
+        }
+      ],
+      "bcap": {
+        "numerator": 1,
+        "denominator": 2,
+        "approximate": 0.5
+      },
+      "wedge_budget": {
+        "numerator": 2,
+        "denominator": 25,
+        "approximate": 0.08
+      },
+      "response": {
+        "weights": [
+          {
+            "numerator": 3034076356979287296499,
+            "denominator": 5808487375522008576,
+            "approximate": 522.3522340369407
+          },
+          {
+            "numerator": 92879280426489787,
+            "denominator": 190886567929344,
+            "approximate": 486.5679205928661
+          },
+          {
+            "numerator": 2067257423907125,
+            "denominator": 4573147590144,
+            "approximate": 452.04257749355315
+          }
+        ],
+        "stages": [
+          {
+            "prism": 1,
+            "entry_cap": {
+              "numerator": 8,
+              "denominator": 1,
+              "approximate": 8.0
+            },
+            "exit_cap": {
+              "numerator": 5500,
+              "denominator": 567,
+              "approximate": 9.700176366843033
+            },
+            "alpha": {
+              "numerator": 1166,
+              "denominator": 1127,
+              "approximate": 1.0346051464063886
+            },
+            "beta": {
+              "numerator": 101,
+              "denominator": 98,
+              "approximate": 1.030612244897959
+            },
+            "angular_coefficients": [
+              {
+                "numerator": 101,
+                "denominator": 98,
+                "approximate": 1.030612244897959
+              },
+              {
+                "numerator": 0,
+                "denominator": 1,
+                "approximate": 0.0
+              },
+              {
+                "numerator": 0,
+                "denominator": 1,
+                "approximate": 0.0
+              }
+            ],
+            "position_coefficients": [
+              {
+                "numerator": 1383445625,
+                "denominator": 32006016,
+                "approximate": 43.2245495659316
+              },
+              {
+                "numerator": 0,
+                "denominator": 1,
+                "approximate": 0.0
+              },
+              {
+                "numerator": 0,
+                "denominator": 1,
+                "approximate": 0.0
+              }
+            ]
+          },
+          {
+            "prism": 2,
+            "entry_cap": {
+              "numerator": 15985,
+              "denominator": 756,
+              "approximate": 21.144179894179896
+            },
+            "exit_cap": {
+              "numerator": 9871775,
+              "denominator": 428652,
+              "approximate": 23.02981206199901
+            },
+            "alpha": {
+              "numerator": 1166,
+              "denominator": 1127,
+              "approximate": 1.0346051464063886
+            },
+            "beta": {
+              "numerator": 101,
+              "denominator": 98,
+              "approximate": 1.030612244897959
+            },
+            "angular_coefficients": [
+              {
+                "numerator": 58883,
+                "denominator": 55223,
+                "approximate": 1.06627673252087
+              },
+              {
+                "numerator": 101,
+                "denominator": 98,
+                "approximate": 1.030612244897959
+              },
+              {
+                "numerator": 0,
+                "denominator": 1,
+                "approximate": 0.0
+              }
+            ],
+            "position_coefficients": [
+              {
+                "numerator": 41188637078485,
+                "denominator": 504990920448,
+                "approximate": 81.5631240299226
+              },
+              {
+                "numerator": 739580225375,
+                "denominator": 12098274048,
+                "approximate": 61.131052449358435
+              },
+              {
+                "numerator": 0,
+                "denominator": 1,
+                "approximate": 0.0
+              }
+            ]
+          },
+          {
+            "prism": 3,
+            "entry_cap": {
+              "numerator": 9927697,
+              "denominator": 285768,
+              "approximate": 34.74040830323899
+            },
+            "exit_cap": {
+              "numerator": 5965616975,
+              "denominator": 162030456,
+              "approximate": 36.81787438159157
+            },
+            "alpha": {
+              "numerator": 1166,
+              "denominator": 1127,
+              "approximate": 1.0346051464063886
+            },
+            "beta": {
+              "numerator": 101,
+              "denominator": 98,
+              "approximate": 1.030612244897959
+            },
+            "angular_coefficients": [
+              {
+                "numerator": 68657578,
+                "denominator": 62236321,
+                "approximate": 1.1031753949594802
+              },
+              {
+                "numerator": 58883,
+                "denominator": 55223,
+                "approximate": 1.06627673252087
+              },
+              {
+                "numerator": 101,
+                "denominator": 98,
+                "approximate": 1.030612244897959
+              }
+            ],
+            "position_coefficients": [
+              {
+                "numerator": 3034076356979287296499,
+                "denominator": 5808487375522008576,
+                "approximate": 522.3522340369407
+              },
+              {
+                "numerator": 92879280426489787,
+                "denominator": 190886567929344,
+                "approximate": 486.5679205928661
+              },
+              {
+                "numerator": 2067257423907125,
+                "denominator": 4573147590144,
+                "approximate": 452.04257749355315
+              }
+            ]
+          }
+        ]
+      },
+      "return_distance": {
+        "numerator": 1,
+        "denominator": 1000,
+        "approximate": 0.001
+      },
+      "return_bound": {
+        "numerator": 31115273147371151912239,
+        "denominator": 127060661339543937600000,
+        "approximate": 0.24488518176543936
+      },
+      "maximizing_allocation": [
+        {
+          "numerator": 2,
+          "denominator": 75,
+          "approximate": 0.02666666666666667
+        },
+        {
+          "numerator": 2,
+          "denominator": 75,
+          "approximate": 0.02666666666666667
+        },
+        {
+          "numerator": 2,
+          "denominator": 75,
+          "approximate": 0.02666666666666667
+        }
+      ]
+    },
+    "beam_tenth_equal": {
+      "caps": [
+        {
+          "numerator": 9,
+          "denominator": 100,
+          "approximate": 0.09
+        },
+        {
+          "numerator": 9,
+          "denominator": 100,
+          "approximate": 0.09
+        },
+        {
+          "numerator": 9,
+          "denominator": 100,
+          "approximate": 0.09
+        }
+      ],
+      "bcap": {
+        "numerator": 1,
+        "denominator": 10,
+        "approximate": 0.1
+      },
+      "wedge_budget": {
+        "numerator": 27,
+        "denominator": 100,
+        "approximate": 0.27
+      },
+      "response": {
+        "weights": [
+          {
+            "numerator": 33422966637086087472215877877,
+            "denominator": 50703081400383168173834240,
+            "approximate": 659.1900475073198
+          },
+          {
+            "numerator": 3337906951260774590985287,
+            "denominator": 5910138874039301570560,
+            "approximate": 564.7763990661479
+          },
+          {
+            "numerator": 8283102796859690725,
+            "denominator": 17222691671638016,
+            "approximate": 480.9412462803441
+          }
+        ],
+        "stages": [
+          {
+            "prism": 1,
+            "entry_cap": {
+              "numerator": 28,
+              "denominator": 5,
+              "approximate": 5.6
+            },
+            "exit_cap": {
+              "numerator": 1030,
+              "denominator": 137,
+              "approximate": 7.518248175182482
+            },
+            "alpha": {
+              "numerator": 9632,
+              "denominator": 8579,
+              "approximate": 1.1227415782725259
+            },
+            "beta": {
+              "numerator": 404,
+              "denominator": 373,
+              "approximate": 1.0831099195710456
+            },
+            "angular_coefficients": [
+              {
+                "numerator": 404,
+                "denominator": 373,
+                "approximate": 1.0831099195710456
+              },
+              {
+                "numerator": 0,
+                "denominator": 1,
+                "approximate": 0.0
+              },
+              {
+                "numerator": 0,
+                "denominator": 1,
+                "approximate": 0.0
+              }
+            ],
+            "position_coefficients": [
+              {
+                "numerator": 9676942725,
+                "denominator": 224026784,
+                "approximate": 43.195472220857305
+              },
+              {
+                "numerator": 0,
+                "denominator": 1,
+                "approximate": 0.0
+              },
+              {
+                "numerator": 0,
+                "denominator": 1,
+                "approximate": 0.0
+              }
+            ]
+          },
+          {
+            "prism": 2,
+            "entry_cap": {
+              "numerator": 105631,
+              "denominator": 5480,
+              "approximate": 19.275729927007298
+            },
+            "exit_cap": {
+              "numerator": 13133965,
+              "denominator": 600608,
+              "approximate": 21.867782313921893
+            },
+            "alpha": {
+              "numerator": 9632,
+              "denominator": 8579,
+              "approximate": 1.1227415782725259
+            },
+            "beta": {
+              "numerator": 404,
+              "denominator": 373,
+              "approximate": 1.0831099195710456
+            },
+            "angular_coefficients": [
+              {
+                "numerator": 3891328,
+                "denominator": 3199967,
+                "approximate": 1.2160525405418243
+              },
+              {
+                "numerator": 404,
+                "denominator": 373,
+                "approximate": 1.0831099195710456
+              },
+              {
+                "numerator": 0,
+                "denominator": 1,
+                "approximate": 0.0
+              }
+            ],
+            "position_coefficients": [
+              {
+                "numerator": 64348716682680034227,
+                "denominator": 674057809539153920,
+                "approximate": 95.46468533118036
+              },
+              {
+                "numerator": 127825593693225,
+                "denominator": 1964266842112,
+                "approximate": 65.07547292087138
+              },
+              {
+                "numerator": 0,
+                "denominator": 1,
+                "approximate": 0.0
+              }
+            ]
+          },
+          {
+            "prism": 3,
+            "entry_cap": {
+              "numerator": 1662187811,
+              "denominator": 48048640,
+              "approximate": 34.59385762011162
+            },
+            "exit_cap": {
+              "numerator": 199800353465,
+              "denominator": 5266130944,
+              "approximate": 37.94063527657698
+            },
+            "alpha": {
+              "numerator": 9632,
+              "denominator": 8579,
+              "approximate": 1.1227415782725259
+            },
+            "beta": {
+              "numerator": 404,
+              "denominator": 373,
+              "approximate": 1.0831099195710456
+            },
+            "angular_coefficients": [
+              {
+                "numerator": 37481271296,
+                "denominator": 27452516893,
+                "approximate": 1.3653127486302428
+              },
+              {
+                "numerator": 3891328,
+                "denominator": 3199967,
+                "approximate": 1.2160525405418243
+              },
+              {
+                "numerator": 404,
+                "denominator": 373,
+                "approximate": 1.0831099195710456
+              }
+            ],
+            "position_coefficients": [
+              {
+                "numerator": 33422966637086087472215877877,
+                "denominator": 50703081400383168173834240,
+                "approximate": 659.1900475073198
+              },
+              {
+                "numerator": 3337906951260774590985287,
+                "denominator": 5910138874039301570560,
+                "approximate": 564.7763990661479
+              },
+              {
+                "numerator": 8283102796859690725,
+                "denominator": 17222691671638016,
+                "approximate": 480.9412462803441
+              }
+            ]
+          }
+        ]
+      },
+      "return_distance": {
+        "numerator": 1,
+        "denominator": 1000,
+        "approximate": 0.001
+      },
+      "return_bound": {
+        "numerator": 171159265591194453254487123219,
+        "denominator": 177460784901341088608419840000,
+        "approximate": 0.964490637671585
+      },
+      "maximizing_allocation": [
+        {
+          "numerator": 9,
+          "denominator": 100,
+          "approximate": 0.09
+        },
+        {
+          "numerator": 9,
+          "denominator": 100,
+          "approximate": 0.09
+        },
+        {
+          "numerator": 9,
+          "denominator": 100,
+          "approximate": 0.09
+        }
+      ]
+    },
+    "beam_tenth_simplex": {
+      "caps": [
+        {
+          "numerator": 27,
+          "denominator": 100,
+          "approximate": 0.27
+        },
+        {
+          "numerator": 27,
+          "denominator": 100,
+          "approximate": 0.27
+        },
+        {
+          "numerator": 27,
+          "denominator": 100,
+          "approximate": 0.27
+        }
+      ],
+      "bcap": {
+        "numerator": 1,
+        "denominator": 10,
+        "approximate": 0.1
+      },
+      "wedge_budget": {
+        "numerator": 27,
+        "denominator": 100,
+        "approximate": 0.27
+      },
+      "response": {
+        "weights": [
+          {
+            "numerator": 6570419473922700383787407,
+            "denominator": 4766563868415164907520,
+            "approximate": 1378.4394073601911
+          },
+          {
+            "numerator": 599931093483707485639,
+            "denominator": 649661151480872960,
+            "approximate": 923.452313742621
+          },
+          {
+            "numerator": 2686036190533675,
+            "denominator": 4427294203904,
+            "approximate": 606.6992765389572
+          }
+        ],
+        "stages": [
+          {
+            "prism": 1,
+            "entry_cap": {
+              "numerator": 28,
+              "denominator": 5,
+              "approximate": 5.6
+            },
+            "exit_cap": {
+              "numerator": 2060,
+              "denominator": 247,
+              "approximate": 8.34008097165992
+            },
+            "alpha": {
+              "numerator": 10496,
+              "denominator": 7337,
+              "approximate": 1.4305574485484531
+            },
+            "beta": {
+              "numerator": 404,
+              "denominator": 319,
+              "approximate": 1.2664576802507836
+            },
+            "angular_coefficients": [
+              {
+                "numerator": 404,
+                "denominator": 319,
+                "approximate": 1.2664576802507836
+              },
+              {
+                "numerator": 0,
+                "denominator": 1,
+                "approximate": 0.0
+              },
+              {
+                "numerator": 0,
+                "denominator": 1,
+                "approximate": 0.0
+              }
+            ],
+            "position_coefficients": [
+              {
+                "numerator": 658934175,
+                "denominator": 11976536,
+                "approximate": 55.01876126786577
+              },
+              {
+                "numerator": 0,
+                "denominator": 1,
+                "approximate": 0.0
+              },
+              {
+                "numerator": 0,
+                "denominator": 1,
+                "approximate": 0.0
+              }
+            ]
+          },
+          {
+            "prism": 2,
+            "entry_cap": {
+              "numerator": 4043,
+              "denominator": 190,
+              "approximate": 21.278947368421054
+            },
+            "exit_cap": {
+              "numerator": 499145,
+              "denominator": 18772,
+              "approximate": 26.589867888344344
+            },
+            "alpha": {
+              "numerator": 10496,
+              "denominator": 7337,
+              "approximate": 1.4305574485484531
+            },
+            "beta": {
+              "numerator": 404,
+              "denominator": 319,
+              "approximate": 1.2664576802507836
+            },
+            "angular_coefficients": [
+              {
+                "numerator": 4240384,
+                "denominator": 2340503,
+                "approximate": 1.8117404677541538
+              },
+              {
+                "numerator": 404,
+                "denominator": 319,
+                "approximate": 1.2664576802507836
+              },
+              {
+                "numerator": 0,
+                "denominator": 1,
+                "approximate": 0.0
+              }
+            ],
+            "position_coefficients": [
+              {
+                "numerator": 187835672386828749,
+                "denominator": 1068521630725120,
+                "approximate": 175.7902385741688
+              },
+              {
+                "numerator": 686096068425,
+                "denominator": 7281733888,
+                "approximate": 94.221524567886
+              },
+              {
+                "numerator": 0,
+                "denominator": 1,
+                "approximate": 0.0
+              }
+            ]
+          },
+          {
+            "prism": 3,
+            "entry_cap": {
+              "numerator": 4993273,
+              "denominator": 115520,
+              "approximate": 43.22431613573407
+            },
+            "exit_cap": {
+              "numerator": 595019995,
+              "denominator": 11413376,
+              "approximate": 52.13356635232205
+            },
+            "alpha": {
+              "numerator": 10496,
+              "denominator": 7337,
+              "approximate": 1.4305574485484531
+            },
+            "beta": {
+              "numerator": 404,
+              "denominator": 319,
+              "approximate": 1.2664576802507836
+            },
+            "angular_coefficients": [
+              {
+                "numerator": 44507070464,
+                "denominator": 17172270511,
+                "approximate": 2.591798820982363
+              },
+              {
+                "numerator": 4240384,
+                "denominator": 2340503,
+                "approximate": 1.8117404677541538
+              },
+              {
+                "numerator": 404,
+                "denominator": 319,
+                "approximate": 1.2664576802507836
+              }
+            ],
+            "position_coefficients": [
+              {
+                "numerator": 6570419473922700383787407,
+                "denominator": 4766563868415164907520,
+                "approximate": 1378.4394073601911
+              },
+              {
+                "numerator": 599931093483707485639,
+                "denominator": 649661151480872960,
+                "approximate": 923.452313742621
+              },
+              {
+                "numerator": 2686036190533675,
+                "denominator": 4427294203904,
+                "approximate": 606.6992765389572
+              }
+            ]
+          }
+        ]
+      },
+      "return_distance": {
+        "numerator": 1,
+        "denominator": 1000,
+        "approximate": 0.001
+      },
+      "return_bound": {
+        "numerator": 177401325795912910362259989,
+        "denominator": 75831697906604896256000000,
+        "approximate": 2.339408594205582
+      },
+      "maximizing_allocation": [
+        {
+          "numerator": 27,
+          "denominator": 100,
+          "approximate": 0.27
+        },
+        {
+          "numerator": 0,
+          "denominator": 1,
+          "approximate": 0.0
+        },
+        {
+          "numerator": 0,
+          "denominator": 1,
+          "approximate": 0.0
+        }
+      ]
+    }
+  },
+  "short_lag_speed_coefficient": {
+    "numerator": 18268996721951602245236827,
+    "denominator": 1133975468754796587808000,
+    "approximate": 16.11057489807301
+  },
+  "no_new_recovery_or_classification": true
+}

@@ -1,0 +1,38 @@
+{
+  "source_hashes": {
+    "risley_lattice/exterior_relaxation.py": "bb1684a403d54f025643b5c87a9845f6b90a11eac113bc63ae1270c6da8394cc",
+    "risley_lattice/global_decision.py": "0a3898ac9ebcf085bf632469a57327637e9e9eb11aecf954293c75c2db9589b4",
+    "risley_lattice/exact_native_accuracy.py": "2ae1759e065f9a25e4ff87a70b0d5a9949540228029c9d703f694d438164d190",
+    "risley_lattice/exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+    "risley_lattice/exact_smt_graph.py": "8dc49da4319524bca7f94097e69b4fc53e7ac9b65d9fe456c18ba6128b1b4930",
+    "risley_lattice/exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07"
+  },
+  "audit_script_sha256": "a41c56adc067a597ee5fd145a99f81f06447ee26fe86927e5cadf9e0ea40ccd4",
+  "record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "candidate_sha256": "7f6615f77cc420dafb73eddd0b5d809df3a16969210e4d4f55600e46ea202497",
+  "query_sha256": "1ae9adc984f371d4c2afc753f9605c730e20b55a7ed552fd3a9e4578cf3ee384",
+  "samples": [
+    0,
+    1,
+    2,
+    50,
+    100,
+    199
+  ],
+  "removed_prior_labels_match_exact_expected_set": true,
+  "removed_prior_constraints": 48,
+  "replaced_rotor_constraints": 54,
+  "retained_original_constraints": 349,
+  "retained_constraints_identical": true,
+  "all_native_threshold_directions_preserve_original_exterior": true,
+  "native_exterior_sides_checked": 36,
+  "outward_prior_refinement_containment_checked": true,
+  "declaration_names_unique": true,
+  "algebraic_cap_symbols_absent": true,
+  "candidate_used_only_for_exterior_definition": true,
+  "native_prior_replaced_by_candidate_box": false,
+  "backend_calls": 0,
+  "global_recovery_proved": false,
+  "rotor_equivalence": "C+hS=1 and S=h(1+C) uniquely give ((1-h*h)/(1+h*h),2*h/(1+h*h)); binary complex multiplication and phase composition recover the original normalized rotor; omitted denominators are strictly positive.",
+  "scope": "Structural controls and mathematical implication review, not a global exclusion result or formal proof checker"
+}

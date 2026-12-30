@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "exact_partition": true,
+  "retained_rows": 71792,
+  "source_sha256": "3bdd84e6c2ad7489d20a063f528a21a89aa1dc2cbfd2e70c6e0512b5aff6ac10",
+  "certificate_sha256": "7d5312557392cf2176a2c15e2942faff070b57902f97e9a1e96f5bd389c8028c",
+  "wire_sha256": "debca19d881614f3225cf3f55f0051a9275c424002899f180c139df344161bf7",
+  "seconds": 133.17868769995403,
+  "negative_controls": [
+    "duplicated_native_exclusion",
+    "unordered_signed_input",
+    "invalid_amplitude_interval",
+    "omitted_retained_label",
+    "duplicated_retained_label",
+    "changed_retained_amplitude_bound",
+    "false_global_conclusion"
+  ],
+  "unchanged_signed_trace_and_native_batch_calls_forbidden": true,
+  "actual_full_dependency_gates_checked_before_and_after": true,
+  "cached_expected_proof_used_only_for_output_tamper_controls": true,
+  "global_recovery_proved": false
+}

@@ -1,0 +1,278 @@
+{
+  "status": "PASS",
+  "symbolic": {
+    "q_a": true,
+    "q_s": true,
+    "constant_q_boundary_derivative": true,
+    "outgoing_face_sine_derivative": true,
+    "outgoing_input_sine_derivative": true,
+    "clipping_expansion_identity": true,
+    "upper_endpoint_concave": true,
+    "lower_endpoint_convex": true
+  },
+  "whole_box": {
+    "independent_index_intervals": [
+      [
+        {
+          "exact": "1799/1000",
+          "approx": 1.799
+        },
+        {
+          "exact": "9/5",
+          "approx": 1.8
+        }
+      ],
+      [
+        {
+          "exact": "1799/1000",
+          "approx": 1.799
+        },
+        {
+          "exact": "9/5",
+          "approx": 1.8
+        }
+      ],
+      [
+        {
+          "exact": "1799/1000",
+          "approx": 1.799
+        },
+        {
+          "exact": "9/5",
+          "approx": 1.8
+        }
+      ]
+    ],
+    "incoming_sine_interval": [
+      {
+        "exact": "399/1000",
+        "approx": 0.399
+      },
+      {
+        "exact": "401/1000",
+        "approx": 0.401
+      }
+    ],
+    "independent_first_two_amplitude_intervals": [
+      [
+        {
+          "exact": "199/1000",
+          "approx": 0.199
+        },
+        {
+          "exact": "201/1000",
+          "approx": 0.201
+        }
+      ],
+      [
+        {
+          "exact": "199/1000",
+          "approx": 0.199
+        },
+        {
+          "exact": "201/1000",
+          "approx": 0.201
+        }
+      ]
+    ],
+    "third_face_squared_margin": {
+      "exact": "1/100",
+      "approx": 0.01
+    },
+    "first_face_quantity": [
+      {
+        "exact": "270323339694069772336526765244341296362829816179/365375409332725729550921208179070754913983135744",
+        "approx": 0.7398509390321403
+      },
+      {
+        "exact": "1089957398683945104054775144810325904214517621367/1461501637330902918203684832716283019655932542976",
+        "approx": 0.7457791157008226
+      }
+    ],
+    "second_face_quantity": [
+      {
+        "exact": "1337444063414386909760270841164187512934372046421/1461501637330902918203684832716283019655932542976",
+        "approx": 0.9151163633705682
+      },
+      {
+        "exact": "1356521993265637290714193404797075117508652978931/1461501637330902918203684832716283019655932542976",
+        "approx": 0.9281700126884656
+      }
+    ],
+    "third_amplitude_upper_boundary": [
+      {
+        "exact": "149707374338265182863731357509673432759868333891/1461501637330902918203684832716283019655932542976",
+        "approx": 0.10243394226480056
+      },
+      {
+        "exact": "21142868907906294616682021739319414267493506735/182687704666362864775460604089535377456991567872",
+        "approx": 0.11573230364089848
+      }
+    ],
+    "boundary_A1_derivative_magnitude": [
+      {
+        "exact": "1301061236393998603013110920818266317124938033889/1461501637330902918203684832716283019655932542976",
+        "approx": 0.8902222229255167
+      },
+      {
+        "exact": "786988178377409208225630431324515593527183163443/730750818665451459101842416358141509827966271488",
+        "approx": 1.0769583259785631
+      }
+    ],
+    "certified_boundary_slope_magnitude_lower": {
+      "exact": "89/100",
+      "approx": 0.89
+    },
+    "certified_clipping_Euclidean_expansion_lower": {
+      "exact": "4/3",
+      "approx": 1.3333333333333333
+    },
+    "native_wedge_sine_cap": [
+      {
+        "exact": "378264458189754904310518859657274033331929441227/1461501637330902918203684832716283019655932542976",
+        "approx": 0.25881904510252074
+      },
+      {
+        "exact": "378264458189754904310518859657274033331929441265/1461501637330902918203684832716283019655932542976",
+        "approx": 0.25881904510252074
+      }
+    ],
+    "native_beam_sine_cap": [
+      {
+        "exact": "308828640749986155804206116722335933210048147191/730750818665451459101842416358141509827966271488",
+        "approx": 0.42261826174069944
+      },
+      {
+        "exact": "617657281499972311608412233444671866420096294421/1461501637330902918203684832716283019655932542976",
+        "approx": 0.42261826174069944
+      }
+    ],
+    "all_independent_rotor_components_covered_by_monotonicity": true,
+    "actual_native_rotors_can_be_distinct_separated_speeds": true,
+    "indices_are_continuous_independent_unknowns": true
+  },
+  "global_nonexpansive_metric": {
+    "common_margin_squared": {
+      "exact": "1/100",
+      "approx": 0.01
+    },
+    "native_glass_interval": [
+      {
+        "exact": "13/10",
+        "approx": 1.3
+      },
+      {
+        "exact": "8106479329266893/4503599627370496",
+        "approx": 1.8
+      }
+    ],
+    "native_wedge_cap_degrees": 15,
+    "native_beam_cap_degrees": 25,
+    "direction_input_global_Lipschitz_bound": 16,
+    "direction_face_global_Lipschitz_bound": 18,
+    "incoming_sine_endpoint_derivative_bound": {
+      "exact": "5/4",
+      "approx": 1.25
+    },
+    "uniform_safe_face_halfwidths": [
+      {
+        "exact": "9/50",
+        "approx": 0.18
+      },
+      {
+        "exact": "9/1000",
+        "approx": 0.009
+      },
+      {
+        "exact": "9/20000",
+        "approx": 0.00045
+      }
+    ],
+    "endpoint_Lipschitz_constants": {
+      "L21": {
+        "exact": "650",
+        "approx": 650.0
+      },
+      "L31": {
+        "exact": "208000",
+        "approx": 208000.0
+      },
+      "L32": {
+        "exact": "13000",
+        "approx": 13000.0
+      }
+    },
+    "weighted_max_norm_coordinate_scales": [
+      {
+        "exact": "1",
+        "approx": 1.0
+      },
+      {
+        "exact": "650",
+        "approx": 650.0
+      },
+      {
+        "exact": "8658000",
+        "approx": 8658000.0
+      }
+    ],
+    "prefix_retraction_global_Lipschitz_bound": 1,
+    "all_candidate_rotor_speeds_phases_allowed": true,
+    "no_time_sampling_condition_required": true,
+    "weighted_data_operator_contraction_unproved": true
+  },
+  "full_native_arbitrary_positive_margin": {
+    "margin_parameter": "delta=d^2, 0<d<=1/10",
+    "face_sine_cap": "0<h<=1/3, including native |ax_i|<=18 degrees",
+    "direction_input_bound": "5/(2*d)",
+    "direction_face_bound": "20/(9*d)",
+    "conditional_safe_face_halfwidths": [
+      "9/50",
+      "9*d/100",
+      "9*d^2/200"
+    ],
+    "L21": "2500/(243*d^2)",
+    "L32": "5000/(243*d^3)",
+    "L31": "12500/(243*d^4)",
+    "coordinate_scales": [
+      "1",
+      "L21",
+      "L31+L32*L21"
+    ],
+    "formal_fold_sine_floor": [
+      {
+        "exact": "179587934561341953707106360025717723365035749455/182687704666362864775460604089535377456991567872",
+        "approx": 0.9830324098127899
+      },
+      {
+        "exact": "1436703476490735629656850880205741786920285995807/1461501637330902918203684832716283019655932542976",
+        "approx": 0.9830324098127899
+      }
+    ],
+    "sine18_interval": [
+      {
+        "exact": "225814421621030038663818424102398070989948750289/730750818665451459101842416358141509827966271488",
+        "approx": 0.30901699437494745
+      },
+      {
+        "exact": "56453605405257509665954606025599517747487187577/182687704666362864775460604089535377456991567872",
+        "approx": 0.30901699437494745
+      }
+    ],
+    "every_strict_finite_native_record_has_a_suitable_margin_class": true,
+    "no_uniform_margin_or_conditioning_claim_as_d_tends_to_zero": true
+  },
+  "claims": {
+    "prefix_clipping_Euclidean_nonexpansiveness_disproved": true,
+    "weighted_max_norm_nonexpansiveness_proved": true,
+    "other_feasible_retractions_ruled_out": false,
+    "full_data_operator_contraction_disproved": false,
+    "fifteen_degree_inverse_proved": false
+  },
+  "optical_observation_evaluations": 0,
+  "rotor_time_sequence_evaluations": 0,
+  "source_sha256": {
+    "experiments\\wide_angle_operator_control_2026_09_27.py": "6df4f2c7fe89eb488d9186e2bbac4f540ce88c1ef78b591e27eb563780db4173",
+    "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3"
+  }
+}

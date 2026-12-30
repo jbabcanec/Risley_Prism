@@ -1,0 +1,75 @@
+{
+  "passed": true,
+  "seconds": 2.4163165999925695,
+  "source_hashes": {
+    "risley_lattice/exact_rotor_binding.py": "5943a1af0c45d9aec7c392f3799cccc855ed26404813593a654946cfd52e6bb0",
+    "risley_lattice/exact_rotor_simplify.py": "3d91cf61acda9f042a892c1f75d30a74375696a3a8b96d80a04c8d06c9f099c3",
+    "experiments/bind_simplified_predicate.py": "600e6608075c35378454b4a26eaf875a12161d96d5c103e4bafdf46d9d04b90f"
+  },
+  "input_hashes": {
+    "experiments/results/simplification_2026_09_16/prior_structural.polynomial.json.gz": "00e6ac6c2ee6eaa4a4f64a3c2bcf28d39c11e3390a38cbede6a3deeeb577b53f",
+    "experiments/results/universal_symbolic_2026_09_16/transformed_prior.json": "f979acf34849903c650925c0bac8a97b3ec537f86975649e09ef6c7df86f1d5f"
+  },
+  "output_sha256": "bcc4bcf78ba39b53f496247192e914c209108880a63e469909ff043611eeba56",
+  "report_sha256": "bd045b18375b73a0777ff7cc8906437aaccb5292951d3f36b79bdfd885f8b1ba",
+  "audit_source_sha256": "252d83bfd42c21f25378fb2945dd84bad3e30821764da36288266b100c72d354",
+  "verified_stats": {
+    "arithmetic_nodes": 473588,
+    "sign_nodes": 58712,
+    "polynomial_atoms": 38507,
+    "conjunction_entries": 9,
+    "physical_unknowns": 18,
+    "max_degree_upper": 60416,
+    "constructed_arithmetic_nodes": 473590,
+    "internal_ray_variables": 0,
+    "verified_radial_node_count": 3,
+    "removed_constant_guard_count": 34,
+    "radical_nodes": 0,
+    "field_divisions": 0
+  },
+  "exact_rational_coefficients_checked": 903702,
+  "all18_live_variables": true,
+  "embedded_original_prior_identical": true,
+  "all_four_observation_bounds_retained": true,
+  "retained_later_exit_guards": 4,
+  "removed_guards_verified_accepted_constants": 34,
+  "verified_radial_source_nodes": {
+    "23": 1,
+    "62": 2,
+    "102": 3
+  },
+  "reachable_radial_replacement_nodes": {
+    "a1": 22,
+    "a2": 24,
+    "a3": 26
+  },
+  "original_full18_comparison": {
+    "arithmetic_nodes": {
+      "original": 426042,
+      "simplified": 473588
+    },
+    "sign_nodes": {
+      "original": 64156,
+      "simplified": 58712
+    },
+    "polynomial_atoms": {
+      "original": 42541,
+      "simplified": 38507
+    },
+    "max_degree_upper": {
+      "original": 60416,
+      "simplified": 60416
+    },
+    "compressed_bytes": {
+      "original": 4191046,
+      "simplified": 4448047
+    }
+  },
+  "interpretation": "Fewer sign atoms and nontrivial guards; more saved arithmetic nodes/bytes and unchanged degree upper bound in this materialization",
+  "scope": "Source review and independent saved-DAG audit, not a replay of all substituted expressions or a machine proof of the complete compiler",
+  "compiler_invocations": 0,
+  "optical_forward_evaluations": 0,
+  "inverse_optimizer_calls": 0,
+  "archive_records_read": 0,
+  "polynomial_point_evaluations": 0
+}

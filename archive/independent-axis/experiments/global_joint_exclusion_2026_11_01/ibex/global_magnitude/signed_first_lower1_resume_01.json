@@ -1,0 +1,84 @@
+{
+  "result": {
+    "schema": "signed_shared_amplitude_integer_resume.v1",
+    "input_phase_cells": 60870,
+    "removed_phase_cells": 175,
+    "remaining_phase_cells": 60695,
+    "remaining_native_cells": 2478,
+    "bound_updates": 363672,
+    "processed_steps": 128389,
+    "rows_per_pass": 22750,
+    "requested_passes": 8,
+    "total_rows": 22750,
+    "upper_caps": [
+      512,
+      384,
+      256
+    ],
+    "lower_caps": [
+      1,
+      10,
+      10
+    ],
+    "initial_amplitude_global_envelope": [
+      0,
+      331804472
+    ],
+    "integer_scale": 1073741824,
+    "integer_support_bits": 128,
+    "inherited_necessary_amplitude_bounds": true,
+    "all_untested_survivors_retained": true,
+    "global_recovery_proved": false,
+    "seconds": 300.327
+  },
+  "command": [
+    "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/binaries/689b30f9fca118f0e3fc7e1f1422956204d1c4390cdb09d89b3a346d036eda6e",
+    "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/signed_lower10_resume_01.remaining.bin",
+    "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_tables_16000/sin16000_i64le.bin",
+    "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_tables/rows_i64le.bin",
+    "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/signed_first_lower1_resume_01",
+    "300.0",
+    "22750",
+    "8",
+    "512",
+    "384",
+    "256",
+    "1",
+    "10",
+    "10"
+  ],
+  "build": {
+    "source_sha256": "e015d3489984c8e1efe917f51b7274bf9638cd5a84fe7f60d611b0659749acc0",
+    "binary_sha256": "689b30f9fca118f0e3fc7e1f1422956204d1c4390cdb09d89b3a346d036eda6e",
+    "command": [
+      "g++",
+      "-std=c++17",
+      "-O3",
+      "-Wall",
+      "-Wextra",
+      "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/signed_amplitude_resume.cpp",
+      "-o",
+      "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/signed_amplitude_resume"
+    ],
+    "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n"
+  },
+  "input_hashes": {
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/signed_lower10_resume_01.remaining.bin": "19e3d4a14325ace6b495b0c1a78d41d17c38e7709a3f1654f675ec81a9967e42",
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/signed_lower10_resume_01.independent.json": "a96ea632effc633be859a8d382f0a19f69564e8791a703c9bddd4657679c38cb",
+    "experiments/global_joint_exclusion_2026_11_01/algebra/directed_signed_magnitude_v7_proved/optical_certificate.json": "1342684ca86101248b93b7653716af8b988f4d07d216b64ddddf650867a772c1",
+    "experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_tables_16000/sin16000_i64le.bin": "33596a4790f368291798fe1cd10ac118bcc10d76fe5fe046350bade37f4d7fa9",
+    "experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_tables/rows_i64le.bin": "9fe0c81bae2b15845de60de9861067344f32053b7ef297c93a6ef49ac9454107"
+  },
+  "output_hashes": {
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/signed_first_lower1_resume_01.trace.bin": "6e7d6294b3de7457ca6b65e7fa173aca1b7bb1db0ba3a7cbf265b949a89264f8",
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/signed_first_lower1_resume_01.remaining.bin": "836308f231f8f29eedcbd311e2c9107261d08546b86da0bf9e8722d2223209be",
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/signed_first_lower1_resume_01.progress.jsonl": "76741ff217af1b551bb268c85f37147e90d5304fa58c151b360512fae34ef405"
+  },
+  "runner_source_sha256": "799081c474ed23e43f0f6275819f110a34c6ed24f8a6699db763726d153190d7",
+  "parent_independent_receipt_sha256": "a96ea632effc633be859a8d382f0a19f69564e8791a703c9bddd4657679c38cb",
+  "optical_certificate_path": "experiments/global_joint_exclusion_2026_11_01/algebra/directed_signed_magnitude_v7_proved/optical_certificate.json",
+  "original_amplitude_constraints_inherited": true,
+  "global_recovery_proved": false,
+  "wall_seconds": 300.656489577,
+  "proof_status": "PROPOSAL_PENDING_COMPLETE_EXACT_RESUMED_TRACE_REPLAY"
+}

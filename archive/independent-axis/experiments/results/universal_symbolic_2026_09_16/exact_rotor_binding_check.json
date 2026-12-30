@@ -1,0 +1,83 @@
+{
+  "passed": true,
+  "seconds": 0.0,
+  "source_sha256": "5943a1af0c45d9aec7c392f3799cccc855ed26404813593a654946cfd52e6bb0",
+  "checker_sha256": "498438ec0e839bc97d33a8d47f76dfba6a882670d8e4db0a9f37d72f5530feac",
+  "prior_sha256": "f979acf34849903c650925c0bac8a97b3ec537f86975649e09ef6c7df86f1d5f",
+  "source_unchanged": true,
+  "rotor_free_polynomial_checks": [
+    {
+      "k": 0,
+      "equality_to_independent_binomial_formula": true,
+      "free_polynomial_norm_identity": true,
+      "denominator_positive_even_monomials_with_constant_one": true,
+      "numerator_term_counts": [
+        2,
+        1
+      ],
+      "denominator_terms": 2,
+      "dag_nodes": 13
+    },
+    {
+      "k": 1,
+      "equality_to_independent_binomial_formula": true,
+      "free_polynomial_norm_identity": true,
+      "denominator_positive_even_monomials_with_constant_one": true,
+      "numerator_term_counts": [
+        5,
+        4
+      ],
+      "denominator_terms": 4,
+      "dag_nodes": 22
+    },
+    {
+      "k": 2,
+      "equality_to_independent_binomial_formula": true,
+      "free_polynomial_norm_identity": true,
+      "denominator_positive_even_monomials_with_constant_one": true,
+      "numerator_term_counts": [
+        8,
+        7
+      ],
+      "denominator_terms": 6,
+      "dag_nodes": 28
+    },
+    {
+      "k": 7,
+      "equality_to_independent_binomial_formula": true,
+      "free_polynomial_norm_identity": true,
+      "denominator_positive_even_monomials_with_constant_one": true,
+      "numerator_term_counts": [
+        23,
+        22
+      ],
+      "denominator_terms": 16,
+      "dag_nodes": 45
+    }
+  ],
+  "synthetic_substitution": {
+    "exact_value_and_sign_checks": 72,
+    "signs_seen": [
+      -1,
+      0,
+      1
+    ],
+    "sum_constant_scaling": true,
+    "mixed_denominator_exponents": true,
+    "product_powers_and_negative_coefficients": true,
+    "exact_zero_canonicalization": true,
+    "fraction_json_roundtrip": true
+  },
+  "invalid_input_rejections": 17,
+  "prior_coordinate_order_and_closed_endpoint_metadata_checked": true,
+  "optical_template_loaded": false,
+  "optical_template_point_evaluations": 0,
+  "optical_forward_evaluations": 0,
+  "inverse_optimizer_calls": 0,
+  "archive_records_read": 0,
+  "limitations": [
+    "No full optical predicate evaluation or inverse decision.",
+    "Generic substitution controls are finite exact rational checks; rotor controls are free-polynomial identities.",
+    "The independent existing algebraic-prior certificate supplies endpoint values; this check verifies interface metadata only."
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "status": "DATA_ONLY_FINE_SURVIVOR_DIAGNOSTIC",
+  "proof_status": "PROPOSAL_PENDING_OPTICAL_AND_INDEPENDENT_FINE_SPEED_PARTITION_REPLAY",
+  "summary_sha256": "a4dd77757e617f8f15d500a3a1869ea233e0ad34257654bd8243071166bf2e90",
+  "survivor_sha256": "0fa32f214aa8429d22689db8360c3079b7e36f3b627b64d3d4d0be1e76134acf",
+  "source_sha256": "9120e9760813ff00cab66d6390fc32b68c2d199a71d0af726002e3aff5d68014",
+  "native_cells": 28521,
+  "phase_cells": 57162,
+  "touches_zero": 28,
+  "touches_some_signed_pair_distance_at_most_001": 27451,
+  "physical_pair_order": [
+    "1,2",
+    "2,3",
+    "1,3"
+  ],
+  "pair_tube_counts": [
+    20911,
+    3317,
+    4955
+  ],
+  "noncollision_native_cells": 1070,
+  "noncollision_phase_cells": 3086,
+  "old_two_noncollision_parents_remaining_counts": [
+    0,
+    0
+  ],
+  "selection_rule": "Among all cells avoiding exact zero and closed .01 signed-pair tubes, minimize max absolute native speed endpoint then fine_key",
+  "selected": [
+    {
+      "fine_key": 5766541320,
+      "parent_key": 720817665,
+      "speed_child": 0,
+      "fine_bin_lower_n_over_200": [
+        34,
+        38,
+        30
+      ],
+      "speed_intervals": [
+        [
+          "17/100",
+          "7/40"
+        ],
+        [
+          "19/100",
+          "39/200"
+        ],
+        [
+          "3/20",
+          "31/200"
+        ]
+      ],
+      "wedge_signs": [
+        -1,
+        1,
+        1
+      ],
+      "phase_mask": 128,
+      "retained_phase_labels": [
+        7
+      ]
+    },
+    {
+      "fine_key": 5766541322,
+      "parent_key": 720817665,
+      "speed_child": 2,
+      "fine_bin_lower_n_over_200": [
+        34,
+        39,
+        30
+      ],
+      "speed_intervals": [
+        [
+          "17/100",
+          "7/40"
+        ],
+        [
+          "39/200",
+          "1/5"
+        ],
+        [
+          "3/20",
+          "31/200"
+        ]
+      ],
+      "wedge_signs": [
+        -1,
+        1,
+        1
+      ],
+      "phase_mask": 128,
+      "retained_phase_labels": [
+        7
+      ]
+    }
+  ],
+  "candidate_or_truth_read": false,
+  "surviving_cells_are_not_compatibility_witnesses": true,
+  "no_cells_excluded_here": true,
+  "global_recovery_proved": false
+}

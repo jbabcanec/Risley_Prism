@@ -1,0 +1,631 @@
+{
+  "status": "PASS",
+  "controls": [
+    {
+      "name": "Multiple samples contract the same shared coordinate to two",
+      "passed": true,
+      "shared_before": [
+        "1",
+        "3"
+      ],
+      "shared_after": [
+        "2",
+        "2"
+      ]
+    },
+    {
+      "name": "All eighteen shared coordinates remain present",
+      "passed": true
+    },
+    {
+      "name": "Each sample alone leaves a wider shared interval sample_0:shared_index",
+      "passed": true
+    },
+    {
+      "name": "Each sample alone leaves a wider shared interval sample_1:shared_index",
+      "passed": true
+    },
+    {
+      "name": "Common hardware rejects incompatible sample intervals",
+      "passed": true
+    },
+    {
+      "name": "Independent per-sample hardware incorrectly admits a witness",
+      "passed": true
+    },
+    {
+      "name": "Positive square branch retains its exact boundary root",
+      "passed": true
+    },
+    {
+      "name": "Two square roots retained by their hull",
+      "passed": true
+    },
+    {
+      "name": "Irrational square root enclosed with exact endpoint inequalities",
+      "passed": true
+    },
+    {
+      "name": "Closed inequality retains equality boundary",
+      "passed": true
+    },
+    {
+      "name": "Strict guard rejects a zero-only box",
+      "passed": true
+    },
+    {
+      "name": "Unproved strict boundary is retained in the closed outer box",
+      "passed": true
+    },
+    {
+      "name": "Nonzero guard rejects only identically zero range",
+      "passed": true
+    },
+    {
+      "name": "Nonzero guard containing zero remains unresolved",
+      "passed": true
+    },
+    {
+      "name": "Exact zero coefficients never cause division",
+      "passed": true
+    },
+    {
+      "name": "Zero-containing divisor is skipped and compatible axes retained",
+      "passed": true
+    },
+    {
+      "name": "Zero product cannot equal one",
+      "passed": true
+    },
+    {
+      "name": "Unsplit propagation remains unresolved on a dependency obstruction",
+      "passed": true
+    },
+    {
+      "name": "Two shared-coordinate CID slices prove whole-cell exclusion",
+      "passed": true
+    },
+    {
+      "name": "CID contracts both shared coordinates through all sample constraints",
+      "passed": true,
+      "shared_before": [
+        [
+          "-1",
+          "1"
+        ],
+        [
+          "-1",
+          "1"
+        ]
+      ],
+      "shared_after": [
+        [
+          "1",
+          "1"
+        ],
+        [
+          "1",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "Zero resource budget preserves the input unresolved",
+      "passed": true
+    },
+    {
+      "name": "CID retains unprocessed or resource-limited slices",
+      "passed": true
+    },
+    {
+      "name": "Rational bit limit preserves unresolved cells",
+      "passed": true
+    },
+    {
+      "name": "Exhaustive scalar quadratic controls preserve every compatible grid point",
+      "passed": true,
+      "polynomials": 729,
+      "contractor_runs": 2916,
+      "exact_compatible_points": 118098,
+      "points_per_polynomial": 81
+    },
+    {
+      "name": "Queued networks and CID preserve exact witnesses on asymmetric and singleton boxes",
+      "passed": true,
+      "contractor_or_cid_runs": 540,
+      "retained_witness_checks": 669
+    },
+    {
+      "name": "Actual reduced graph adapter retains all eighteen coordinates and every constraint",
+      "passed": true,
+      "graph_variables": 215,
+      "graph_constraints": 298,
+      "graph_interval_constraint_visits": 0
+    }
+  ],
+  "shared_contraction": {
+    "status": "unresolved",
+    "termination": "fixed_point",
+    "box": [
+      [
+        "-5",
+        "5"
+      ],
+      [
+        "-5",
+        "5"
+      ],
+      [
+        "-5",
+        "5"
+      ],
+      [
+        "-5",
+        "5"
+      ],
+      [
+        "-5",
+        "5"
+      ],
+      [
+        "-5",
+        "5"
+      ],
+      [
+        "-5",
+        "5"
+      ],
+      [
+        "-5",
+        "5"
+      ],
+      [
+        "-5",
+        "5"
+      ],
+      [
+        "2",
+        "2"
+      ],
+      [
+        "-5",
+        "5"
+      ],
+      [
+        "-5",
+        "5"
+      ],
+      [
+        "-5",
+        "5"
+      ],
+      [
+        "-5",
+        "5"
+      ],
+      [
+        "-5",
+        "5"
+      ],
+      [
+        "-5",
+        "5"
+      ],
+      [
+        "-5",
+        "5"
+      ],
+      [
+        "-5",
+        "5"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "1"
+      ]
+    ],
+    "compatible_points_preserved": true,
+    "physical_existence_claimed": false,
+    "constraint_visits": 5,
+    "bound_updates": 4,
+    "changed_indices": [
+      9,
+      18,
+      19
+    ],
+    "changed_shared_indices": [
+      9
+    ],
+    "skipped_zero_containing_divisions": 0,
+    "pending_constraint_count": 0,
+    "exclusion": null,
+    "retained_coordinate_count": 20,
+    "shared_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "events": [
+      {
+        "constraint": 0,
+        "variable": 9,
+        "before": [
+          "1",
+          "3"
+        ],
+        "after": [
+          "1",
+          "2"
+        ],
+        "method": "linear_term"
+      },
+      {
+        "constraint": 1,
+        "variable": 9,
+        "before": [
+          "1",
+          "2"
+        ],
+        "after": [
+          "2",
+          "2"
+        ],
+        "method": "linear_term"
+      },
+      {
+        "constraint": 1,
+        "variable": 19,
+        "before": [
+          "0",
+          "1"
+        ],
+        "after": [
+          "1",
+          "1"
+        ],
+        "method": "linear_term"
+      },
+      {
+        "constraint": 0,
+        "variable": 18,
+        "before": [
+          "0",
+          "1"
+        ],
+        "after": [
+          "0",
+          "0"
+        ],
+        "method": "linear_term"
+      }
+    ]
+  },
+  "shared_exclusion": {
+    "status": "excluded",
+    "termination": "proved_exclusion",
+    "box": null,
+    "compatible_points_preserved": true,
+    "physical_existence_claimed": false,
+    "constraint_visits": 2,
+    "bound_updates": 1,
+    "changed_indices": [
+      9
+    ],
+    "changed_shared_indices": [
+      9
+    ],
+    "skipped_zero_containing_divisions": 0,
+    "pending_constraint_count": 1,
+    "exclusion": {
+      "constraint": 1,
+      "label": "sample_1:shared_index",
+      "reason": "polynomial_range",
+      "detail": {
+        "relation": "eq",
+        "enclosure": [
+          "-3",
+          "-1"
+        ]
+      }
+    },
+    "retained_coordinate_count": 20,
+    "shared_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ]
+  },
+  "cid_exclusion": {
+    "status": "excluded",
+    "box": null,
+    "termination": "proved_exclusion",
+    "compatible_points_preserved": true,
+    "physical_existence_claimed": false,
+    "coordinate": 0,
+    "slices": 2,
+    "surviving_slices": 0,
+    "constraint_visits": 6,
+    "branches": [
+      {
+        "status": "excluded",
+        "termination": "proved_exclusion",
+        "box": null,
+        "compatible_points_preserved": true,
+        "physical_existence_claimed": false,
+        "constraint_visits": 3,
+        "bound_updates": 1,
+        "changed_indices": [
+          1
+        ],
+        "changed_shared_indices": [
+          1
+        ],
+        "skipped_zero_containing_divisions": 2,
+        "pending_constraint_count": 1,
+        "exclusion": {
+          "constraint": 0,
+          "label": "sample_a",
+          "reason": "polynomial_range",
+          "detail": {
+            "relation": "eq",
+            "enclosure": [
+              "-2",
+              "-1"
+            ]
+          }
+        },
+        "retained_coordinate_count": 2,
+        "shared_indices": [
+          0,
+          1
+        ]
+      },
+      {
+        "status": "excluded",
+        "termination": "proved_exclusion",
+        "box": null,
+        "compatible_points_preserved": true,
+        "physical_existence_claimed": false,
+        "constraint_visits": 3,
+        "bound_updates": 1,
+        "changed_indices": [
+          1
+        ],
+        "changed_shared_indices": [
+          1
+        ],
+        "skipped_zero_containing_divisions": 2,
+        "pending_constraint_count": 1,
+        "exclusion": {
+          "constraint": 0,
+          "label": "sample_a",
+          "reason": "polynomial_range",
+          "detail": {
+            "relation": "eq",
+            "enclosure": [
+              "-2",
+              "-1"
+            ]
+          }
+        },
+        "retained_coordinate_count": 2,
+        "shared_indices": [
+          0,
+          1
+        ]
+      }
+    ],
+    "changed_indices": [],
+    "retained_coordinate_count": 2,
+    "shared_indices": [
+      0,
+      1
+    ]
+  },
+  "cid_contraction": {
+    "status": "unresolved",
+    "box": [
+      [
+        "1",
+        "1"
+      ],
+      [
+        "1",
+        "1"
+      ]
+    ],
+    "termination": "survivor_hull",
+    "compatible_points_preserved": true,
+    "physical_existence_claimed": false,
+    "coordinate": 0,
+    "slices": 4,
+    "surviving_slices": 1,
+    "constraint_visits": 9,
+    "branches": [
+      {
+        "status": "excluded",
+        "termination": "proved_exclusion",
+        "box": null,
+        "compatible_points_preserved": true,
+        "physical_existence_claimed": false,
+        "constraint_visits": 2,
+        "bound_updates": 1,
+        "changed_indices": [
+          1
+        ],
+        "changed_shared_indices": [
+          1
+        ],
+        "skipped_zero_containing_divisions": 1,
+        "pending_constraint_count": 1,
+        "exclusion": {
+          "constraint": 1,
+          "label": "sample_b",
+          "reason": "polynomial_range",
+          "detail": {
+            "relation": "ge",
+            "enclosure": [
+              "-2",
+              "-3/2"
+            ]
+          }
+        },
+        "retained_coordinate_count": 2,
+        "shared_indices": [
+          0,
+          1
+        ]
+      },
+      {
+        "status": "excluded",
+        "termination": "proved_exclusion",
+        "box": null,
+        "compatible_points_preserved": true,
+        "physical_existence_claimed": false,
+        "constraint_visits": 1,
+        "bound_updates": 0,
+        "changed_indices": [],
+        "changed_shared_indices": [],
+        "skipped_zero_containing_divisions": 0,
+        "pending_constraint_count": 1,
+        "exclusion": {
+          "constraint": 0,
+          "label": "sample_a",
+          "reason": "polynomial_range",
+          "detail": {
+            "relation": "eq",
+            "enclosure": [
+              "-3/2",
+              "-1/2"
+            ]
+          }
+        },
+        "retained_coordinate_count": 2,
+        "shared_indices": [
+          0,
+          1
+        ]
+      },
+      {
+        "status": "excluded",
+        "termination": "proved_exclusion",
+        "box": null,
+        "compatible_points_preserved": true,
+        "physical_existence_claimed": false,
+        "constraint_visits": 1,
+        "bound_updates": 0,
+        "changed_indices": [],
+        "changed_shared_indices": [],
+        "skipped_zero_containing_divisions": 0,
+        "pending_constraint_count": 1,
+        "exclusion": {
+          "constraint": 0,
+          "label": "sample_a",
+          "reason": "polynomial_range",
+          "detail": {
+            "relation": "eq",
+            "enclosure": [
+              "-3/2",
+              "-1/2"
+            ]
+          }
+        },
+        "retained_coordinate_count": 2,
+        "shared_indices": [
+          0,
+          1
+        ]
+      },
+      {
+        "status": "unresolved",
+        "termination": "fixed_point",
+        "box": [
+          [
+            "1",
+            "1"
+          ],
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "compatible_points_preserved": true,
+        "physical_existence_claimed": false,
+        "constraint_visits": 5,
+        "bound_updates": 2,
+        "changed_indices": [
+          0,
+          1
+        ],
+        "changed_shared_indices": [
+          0,
+          1
+        ],
+        "skipped_zero_containing_divisions": 1,
+        "pending_constraint_count": 0,
+        "exclusion": null,
+        "retained_coordinate_count": 2,
+        "shared_indices": [
+          0,
+          1
+        ]
+      }
+    ],
+    "changed_indices": [
+      0,
+      1
+    ],
+    "retained_coordinate_count": 2,
+    "shared_indices": [
+      0,
+      1
+    ]
+  },
+  "source_sha256": {
+    "risley_lattice\\polynomial_contractors.py": "ad2f8a8bc0ca4c126fb08d381f664b6990d46ce647714fe1df99176bd590b14d",
+    "risley_lattice\\poly_dual.py": "78702e7026a3a4e91b4f84c7273378eb86b5a8b63068fc93a1c5393a65e92a35",
+    "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3",
+    "risley_lattice\\algebraic_graph.py": "900bbeff4c091fe035cb865296faa3db96ce4acbf8bd402cd18477255113550e",
+    "risley_lattice\\reduced_transfer_graph.py": "7f49f2405f753d6d844625aceced39d50f50af57ff120e13424a8d2e61822d22",
+    "paper\\SHARED_POLYNOMIAL_CONTRACTORS_2026_09_27.md": "e5b0cd5c022e83658c7cdf4a8111e7086ac435e1520aa167134f0d3cf813bd51",
+    "experiments\\polynomial_contractor_control_2026_09_27.py": "07060cd9db33388a02f70255bf5d41cb9e7e5bd82b06d139b4538f4a248a0dd5"
+  },
+  "optical_records_evaluated": 0,
+  "optical_forward_calls": 0,
+  "physical_recovery_claimed": false,
+  "native_priors_narrowed": false
+}

@@ -1,0 +1,51 @@
+{
+  "exact_scaling_controls_passed": true,
+  "native_normalized": {
+    "D": "c*B-s*x",
+    "chi": "c*t-s*u",
+    "w": "D-chi",
+    "invariant": "w^2+2*chi*w=n^2-1",
+    "lower": "w>=n-1",
+    "glass_deflection": "C=B-t=c*w"
+  },
+  "reduced_scaled": {
+    "R2": "1+a^2",
+    "Q": "R*c",
+    "V": "R*s",
+    "D": "Q*B-V*x",
+    "E": "Q*t-V*u",
+    "w": "D-E",
+    "invariant": "w^2+2*E*w=R^2*(n^2-1)",
+    "lower": "w>=R*(n-1)",
+    "glass_deflection": "C=(Q/R^2)*w"
+  },
+  "original_homogeneous": {
+    "X": "sqrt(H)*x",
+    "B": "sqrt(H)*B_unit",
+    "D": "sqrt(H)*D_reduced",
+    "E": "sqrt(H)*E_reduced",
+    "w": "D-E",
+    "invariant": "w^2+2*E*w=R^2*H*(n^2-1)",
+    "lower": "w>=sqrt(H)*R*(n-1)"
+  },
+  "H_factor_omission_rejected": true,
+  "false_C_ge_n_minus_one_counterexample": {
+    "n": "3/2",
+    "s": "7/25",
+    "c": "24/25",
+    "incoming_horizontal": "-21/50",
+    "glass_vertical": "36/25",
+    "outgoing_horizontal": "-7/25",
+    "outgoing_vertical": "24/25",
+    "C": "12/25",
+    "n_minus_one": "1/2",
+    "native_first_prism_prior_verified": true,
+    "strict_transmission": true,
+    "used_for_initialization": false
+  },
+  "record_or_candidate_read": false,
+  "global_recovery_proved": false,
+  "source_hashes": {
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\scaling_and_branch_controls.py": "6e3617593923e30723beb88b7761a512f9a7d1731f72e2114dd14038f664ee3f"
+  }
+}

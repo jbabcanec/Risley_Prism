@@ -1,0 +1,15 @@
+m = 17: c = 0.04981 um/unit, K >= 1.274e+05 um/unit^2 (largest along N1)
+   inequality (18) requires eps < c^2/(4K) <= 4.87e-09 um RMS; its ball has radius c/K <= 3.91e-07 scaled units
+   affine-invariant constant omega >= 3515 per um (along sv18); linearization is trustworthy only for residual changes well below 1/omega = 0.000284 um
+   along the weakest direction v18: |L v18| = c, second derivative |D2G[v18,v18]| = 8.72 um/unit^2, so the quadratic term equals the linear one at t = 2c/|D2G| = 0.0114 units
+m = 200: c = 0.1403 um/unit, K >= 1.9e+07 um/unit^2 (largest along N1)
+   inequality (18) requires eps < c^2/(4K) <= 2.59e-10 um RMS; its ball has radius c/K <= 7.38e-09 scaled units
+   affine-invariant constant omega >= 445.7 per um (along sv18); linearization is trustworthy only for residual changes well below 1/omega = 0.00224 um
+   along the weakest direction v18: |L v18| = c, second derivative |D2G[v18,v18]| = 8.769 um/unit^2, so the quadratic term equals the linear one at t = 2c/|D2G| = 0.032 units
+
+Expansion check. eps scales the wedge sines and the launch direction cosines.
+  eps  0.1000  |f - first order| 1.605e-02  |f - (first - H2)| 1.567e-02
+  eps  0.0500  |f - first order| 2.049e-03  |f - (first - H2)| 1.954e-03
+  eps  0.0250  |f - first order| 2.685e-04  |f - (first - H2)| 2.441e-04
+  eps  0.0125  |f - first order| 3.690e-05  |f - (first - H2)| 3.051e-05
+  ratios should approach 4 and 8 when eps halves (second- and third-order remainders).

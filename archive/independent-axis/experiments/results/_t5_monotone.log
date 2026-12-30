@@ -1,0 +1,101 @@
+validate done in 18s
+  parity 6.82e-10  tests 36000  dir_viol 0  pos_viol 0
+search done in 110s
+  full_prior                   processed 5001 excluded 2487 {'pretest': 2273, 'lp': 214} survivors 0 pending 28 depth 41
+  tir_free_subprior            processed 5002 excluded 2492 {'pretest': 520, 'lp': 1972} survivors 0 pending 19 depth 38
+  oracle_speeds_fixed          processed 5000 excluded 2493 {'pretest': 251, 'lp': 2242} survivors 0 pending 15 depth 32
+  oracle_speeds_phases_fixed   processed 5002 excluded 2493 {'pretest': 96, 'lp': 2397} survivors 0 pending 17 depth 38
+radius done in 1s
+   all_free
+    w=0.03  N1:2 N2:1 N3:1 ax1:8 ax2:4 ax3:4 ay1:>32 ay2:32 ay3:16 ng1:>32 ng2:32 ng3:16 bm_ax:2 bm_ay:1
+    w=0.01  N1:1 N2:1 N3:1 ax1:8 ax2:4 ax3:4 ay1:>32 ay2:32 ay3:16 ng1:32 ng2:32 ng3:16 bm_ax:2 bm_ay:1
+    w=0.003  N1:1 N2:1 N3:1 ax1:8 ax2:4 ax3:4 ay1:>32 ay2:32 ay3:16 ng1:32 ng2:32 ng3:16 bm_ax:2 bm_ay:1
+   speeds_fixed
+    w=0.03  N1:fixed N2:fixed N3:fixed ax1:4 ax2:2 ax3:2 ay1:32 ay2:16 ay3:8 ng1:32 ng2:32 ng3:16 bm_ax:1 bm_ay:1
+    w=0.01  N1:fixed N2:fixed N3:fixed ax1:4 ax2:2 ax3:2 ay1:32 ay2:16 ay3:8 ng1:32 ng2:32 ng3:16 bm_ax:1 bm_ay:1
+    w=0.003  N1:fixed N2:fixed N3:fixed ax1:4 ax2:2 ax3:2 ay1:32 ay2:16 ay3:8 ng1:32 ng2:32 ng3:16 bm_ax:1 bm_ay:1
+mvlp done in 20s
+   all_free
+    w=0.5    off=0  excl 0 undec 0 refused 6 slack None
+    w=0.5    off=1  excl 0 undec 0 refused 6 slack None
+    w=0.5    off=2  excl 0 undec 0 refused 6 slack None
+    w=0.5    off=4  excl 0 undec 0 refused 6 slack None
+    w=0.25   off=0  excl 0 undec 0 refused 6 slack None
+    w=0.25   off=1  excl 0 undec 0 refused 6 slack None
+    w=0.25   off=2  excl 0 undec 0 refused 6 slack None
+    w=0.25   off=4  excl 0 undec 0 refused 6 slack None
+    w=0.125  off=0  excl 0 undec 0 refused 6 slack None
+    w=0.125  off=1  excl 0 undec 0 refused 6 slack None
+    w=0.125  off=2  excl 0 undec 0 refused 6 slack None
+    w=0.125  off=4  excl 0 undec 0 refused 6 slack None
+    w=0.0625 off=0  excl 0 undec 0 refused 6 slack None
+    w=0.0625 off=1  excl 0 undec 0 refused 6 slack None
+    w=0.0625 off=2  excl 0 undec 0 refused 6 slack None
+    w=0.0625 off=4  excl 0 undec 0 refused 6 slack None
+    w=0.03   off=0  excl 0 undec 0 refused 6 slack None
+    w=0.03   off=1  excl 0 undec 0 refused 6 slack None
+    w=0.03   off=2  excl 0 undec 0 refused 6 slack None
+    w=0.03   off=4  excl 0 undec 0 refused 6 slack None
+    w=0.01   off=0  excl 0 undec 0 refused 6 slack None
+    w=0.01   off=1  excl 0 undec 0 refused 6 slack None
+    w=0.01   off=2  excl 0 undec 0 refused 6 slack None
+    w=0.01   off=4  excl 0 undec 0 refused 6 slack None
+   all_free_single_coordinate_radius
+    w=0.03  N1:refused N2:refused N3:refused ax1:refused ax2:refused ax3:refused ay1:refused ay2:refused ay3:refused ng1:refused ng2:refused ng3:refused bm_ax:refused bm_ay:refused
+    w=0.01  N1:refused N2:refused N3:refused ax1:refused ax2:refused ax3:refused ay1:refused ay2:refused ay3:refused ng1:refused ng2:refused ng3:refused bm_ax:refused bm_ay:refused
+   speeds_fixed
+    w=0.5    off=0  excl 0 undec 0 refused 6 slack None
+    w=0.5    off=1  excl 0 undec 0 refused 6 slack None
+    w=0.5    off=2  excl 0 undec 0 refused 6 slack None
+    w=0.5    off=4  excl 0 undec 0 refused 6 slack None
+    w=0.25   off=0  excl 0 undec 0 refused 6 slack None
+    w=0.25   off=1  excl 0 undec 0 refused 6 slack None
+    w=0.25   off=2  excl 0 undec 0 refused 6 slack None
+    w=0.25   off=4  excl 0 undec 0 refused 6 slack None
+    w=0.125  off=0  excl 0 undec 0 refused 6 slack None
+    w=0.125  off=1  excl 0 undec 0 refused 6 slack None
+    w=0.125  off=2  excl 0 undec 0 refused 6 slack None
+    w=0.125  off=4  excl 0 undec 0 refused 6 slack None
+    w=0.0625 off=0  excl 0 undec 0 refused 6 slack None
+    w=0.0625 off=1  excl 0 undec 0 refused 6 slack None
+    w=0.0625 off=2  excl 0 undec 0 refused 6 slack None
+    w=0.0625 off=4  excl 2 undec 0 refused 4 slack 15.236501568483241
+    w=0.03   off=0  excl 0 undec 6 refused 0 slack 3.477304793284471
+    w=0.03   off=1  excl 0 undec 6 refused 0 slack 3.5270169338950597
+    w=0.03   off=2  excl 1 undec 5 refused 0 slack 3.590500975804163
+    w=0.03   off=4  excl 3 undec 0 refused 3 slack 3.34010383987815
+    w=0.01   off=0  excl 0 undec 6 refused 0 slack 0.3043299400599668
+    w=0.01   off=1  excl 0 undec 6 refused 0 slack 0.3020509801398621
+    w=0.01   off=2  excl 4 undec 2 refused 0 slack 0.30494948081286105
+    w=0.01   off=4  excl 6 undec 0 refused 0 slack 0.30272994975796474
+   speeds_fixed_single_coordinate_radius
+    w=0.03  N1:fixed N2:fixed N3:fixed ax1:2 ax2:2 ax3:2 ay1:16 ay2:8 ay3:4 ng1:16 ng2:16 ng3:8 bm_ax:1 bm_ay:2
+    w=0.01  N1:fixed N2:fixed N3:fixed ax1:1 ax2:1 ax3:1 ay1:4 ay2:2 ay3:2 ng1:8 ng2:16 ng3:8 bm_ax:1 bm_ay:1
+   speeds_phases_fixed
+    w=0.5    off=0  excl 0 undec 0 refused 6 slack None
+    w=0.5    off=1  excl 0 undec 0 refused 6 slack None
+    w=0.5    off=2  excl 0 undec 0 refused 6 slack None
+    w=0.5    off=4  excl 0 undec 0 refused 6 slack None
+    w=0.25   off=0  excl 0 undec 0 refused 6 slack None
+    w=0.25   off=1  excl 0 undec 0 refused 6 slack None
+    w=0.25   off=2  excl 0 undec 0 refused 6 slack None
+    w=0.25   off=4  excl 0 undec 0 refused 6 slack None
+    w=0.125  off=0  excl 0 undec 0 refused 6 slack None
+    w=0.125  off=1  excl 0 undec 0 refused 6 slack None
+    w=0.125  off=2  excl 0 undec 0 refused 6 slack None
+    w=0.125  off=4  excl 0 undec 0 refused 6 slack None
+    w=0.0625 off=0  excl 0 undec 0 refused 6 slack None
+    w=0.0625 off=1  excl 0 undec 0 refused 6 slack None
+    w=0.0625 off=2  excl 0 undec 0 refused 6 slack None
+    w=0.0625 off=4  excl 1 undec 0 refused 5 slack 13.479685766171436
+    w=0.03   off=0  excl 0 undec 6 refused 0 slack 2.6701695935599976
+    w=0.03   off=1  excl 0 undec 6 refused 0 slack 2.6908156238020933
+    w=0.03   off=2  excl 0 undec 6 refused 0 slack 2.5884344708295908
+    w=0.03   off=4  excl 6 undec 0 refused 0 slack 2.6722774803679368
+    w=0.01   off=0  excl 0 undec 6 refused 0 slack 0.23895338533215793
+    w=0.01   off=1  excl 0 undec 6 refused 0 slack 0.23709721360807184
+    w=0.01   off=2  excl 5 undec 1 refused 0 slack 0.23871963092391743
+    w=0.01   off=4  excl 6 undec 0 refused 0 slack 0.23705228437126724
+   speeds_phases_fixed_single_coordinate_radius
+    w=0.03  N1:fixed N2:fixed N3:fixed ax1:2 ax2:2 ax3:2 ay1:fixed ay2:fixed ay3:fixed ng1:16 ng2:16 ng3:8 bm_ax:1 bm_ay:2
+    w=0.01  N1:fixed N2:fixed N3:fixed ax1:1 ax2:1 ax3:1 ay1:fixed ay2:fixed ay3:fixed ng1:8 ng2:8 ng3:8 bm_ax:1 bm_ay:1

@@ -1,0 +1,89 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "free_complex_product_norm_identity",
+      "passed": true
+    },
+    {
+      "check": "rotor_norm_free_polynomial_k0",
+      "passed": true
+    },
+    {
+      "check": "rotor_norm_free_polynomial_k1",
+      "passed": true
+    },
+    {
+      "check": "rotor_norm_free_polynomial_k2",
+      "passed": true
+    },
+    {
+      "check": "rotor_norm_free_polynomial_k3",
+      "passed": true
+    },
+    {
+      "check": "all3_patterns_verified",
+      "passed": true
+    },
+    {
+      "check": "reject_wrong_radial_constant",
+      "passed": true
+    },
+    {
+      "check": "reject_wrong_prism_annotation",
+      "passed": true
+    },
+    {
+      "check": "allow_previously_removed_radial_node",
+      "passed": true
+    },
+    {
+      "check": "override_applied_before_any_denominator_clearing",
+      "passed": true
+    },
+    {
+      "check": "original_prior_implies_required_domain",
+      "passed": true
+    },
+    {
+      "check": "reject_changed_native_prior",
+      "passed": true
+    },
+    {
+      "check": "synthetic_binding_retains_all18_unknowns_and_prior",
+      "passed": true
+    },
+    {
+      "check": "synthetic_binding_embeds_prior_and_domain",
+      "passed": true
+    },
+    {
+      "check": "drop_only_accepted_constant_guards",
+      "passed": true
+    },
+    {
+      "check": "retain_constant_false_guards",
+      "passed": true
+    },
+    {
+      "check": "frozen_binding_source_unchanged",
+      "passed": true
+    },
+    {
+      "check": "no_optical_package_or_model_import",
+      "passed": true
+    }
+  ],
+  "source_hashes": {
+    "risley_lattice/exact_rotor_simplify.py": "3d91cf61acda9f042a892c1f75d30a74375696a3a8b96d80a04c8d06c9f099c3",
+    "risley_lattice/exact_rotor_binding.py": "5943a1af0c45d9aec7c392f3799cccc855ed26404813593a654946cfd52e6bb0",
+    "risley_lattice/exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+    "experiments/exact_rotor_simplify_check.py": "d273c5a21094a672411a9a4eb685466094b5b340161cad9cf768174af5c745b5"
+  },
+  "seconds": 0.1720000000204891,
+  "optical_model_evaluations": 0,
+  "inverse_solver_calls": 0,
+  "archive_records_read": 0,
+  "polynomial_point_evaluations": 0,
+  "scope": "Free polynomial identities and synthetic interface controls only; no optical fixture or inverse decision"
+}

@@ -1,0 +1,711 @@
+{
+  "id": 102872,
+  "certificate": {
+    "format": "conditional_native_signed_cone_triggers_v1",
+    "binding": "c0e963724ca67974644b23763632a946fe57be4555623664f037af53f813bd26",
+    "record_binding": "b2bab4f3670832c2430aa52d04cd54393ddb191ff104b667be42129683f509bc",
+    "source_hashes": {
+      "experiments\\global_joint_exclusion_2026_11_01\\algebra\\conditional_signed_cone.py": "8e89c669392ff9f7f5c408ebe094185783ae181bc0d212a58732b2c264c94ceb",
+      "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+      "risley_lattice\\fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+      "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3",
+      "paper\\RAY_TRANSFER_ELIMINATION.md": "a72b821658350b3999bbb6dd6fbcc8ddc19649bea9b8ed65d00136e67c8daaca",
+      "paper\\REGULAR_SIGNED_CONE_2026_09_17.md": "944605be8d71dcb636d24a3ed41f0b5184ec431f36f36918775e401082e6f123"
+    },
+    "bits": 96,
+    "cell": [
+      [
+        "-7/2",
+        "-1/2"
+      ],
+      [
+        "-7/2",
+        "-1/2"
+      ],
+      [
+        "-7/2",
+        "-1/2"
+      ],
+      [
+        "-18",
+        "-3152519739159347/1125899906842624"
+      ],
+      [
+        "-18",
+        "0"
+      ],
+      [
+        "-18",
+        "0"
+      ],
+      [
+        "0",
+        "18"
+      ],
+      [
+        "0",
+        "18"
+      ],
+      [
+        "0",
+        "18"
+      ],
+      [
+        "5854679515581645/4503599627370496",
+        "6980579422424269/4503599627370496"
+      ],
+      [
+        "5854679515581645/4503599627370496",
+        "6980579422424269/4503599627370496"
+      ],
+      [
+        "5854679515581645/4503599627370496",
+        "6980579422424269/4503599627370496"
+      ],
+      [
+        "50",
+        "125"
+      ],
+      [
+        "2",
+        "15"
+      ],
+      [
+        "0",
+        "25"
+      ],
+      [
+        "125/8",
+        "25"
+      ],
+      [
+        "-5",
+        "5"
+      ],
+      [
+        "-5",
+        "5"
+      ]
+    ],
+    "cell_binding": "1ae30a68a232718439e33b891fccf926b21c7b019d5a7d4bad56ec68b70ac1b6",
+    "wedge_signs": [
+      -1,
+      -1,
+      -1
+    ],
+    "envelopes": [
+      {
+        "axis": 0,
+        "sign": 1,
+        "reflected_beam_lower": "0",
+        "reflected_source_lower": "-5",
+        "beam_horizontal_lower": "0",
+        "beam_air_slope_lower": "0",
+        "stages": [
+          {
+            "prism": 0,
+            "glass_slope_lower": "0",
+            "source_argument_lower": "-5",
+            "distance_lower": "2",
+            "position_lower": "-5"
+          },
+          {
+            "prism": 1,
+            "glass_slope_lower": "0",
+            "source_argument_lower": "-5",
+            "distance_lower": "2",
+            "position_lower": "-5"
+          },
+          {
+            "prism": 2,
+            "glass_slope_lower": "0",
+            "source_argument_lower": "-5",
+            "distance_lower": "50",
+            "position_lower": "-5"
+          }
+        ],
+        "conditional_output_lower": "-5",
+        "baseline_output_lower": "-5"
+      },
+      {
+        "axis": 1,
+        "sign": 1,
+        "reflected_beam_lower": "125/8",
+        "reflected_source_lower": "-5",
+        "beam_horizontal_lower": "5334829391551728948797298727/19807040628566084398385987584",
+        "beam_air_slope_lower": "11079084849105239839269814257/39614081257132168796771975168",
+        "stages": [
+          {
+            "prism": 0,
+            "glass_slope_lower": "13979983946817246789546761977/79228162514264337593543950336",
+            "source_argument_lower": "-221251842541607069527841694665/79228162514264337593543950336",
+            "distance_lower": "2",
+            "position_lower": "-176935503145186110170762437637/79228162514264337593543950336"
+          },
+          {
+            "prism": 1,
+            "glass_slope_lower": "13979983946817246789546761977/79228162514264337593543950336",
+            "source_argument_lower": "-67497775652367184901061075853/39614081257132168796771975168",
+            "distance_lower": "2",
+            "position_lower": "-45339605954156705222521447339/39614081257132168796771975168"
+          },
+          {
+            "prism": 2,
+            "glass_slope_lower": "13979983946817246789546761977/79228162514264337593543950336",
+            "source_argument_lower": "-48739260067861670076402608747/79228162514264337593543950336",
+            "distance_lower": "50",
+            "position_lower": "1059169224842662313850578816953/79228162514264337593543950336"
+          }
+        ],
+        "conditional_output_lower": "1059169224842662313850578816953/79228162514264337593543950336",
+        "baseline_output_lower": "177941918084800573989815418505/19807040628566084398385987584"
+      }
+    ],
+    "triggers": [
+      {
+        "sample": 44,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-10000095025952426436311523/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "8488937751434139967928803/302231454903657293676544"
+      },
+      {
+        "sample": 125,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-9913815732978425197476323/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "8402658458460138729093603/302231454903657293676544"
+      },
+      {
+        "sample": 124,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-9657189085844569927956963/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "8146031811326283459574243/302231454903657293676544"
+      },
+      {
+        "sample": 45,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-9452955705803161479920099/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "7941798431284875011537379/302231454903657293676544"
+      },
+      {
+        "sample": 43,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-9444694839136143899343331/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "7933537564617857430960611/302231454903657293676544"
+      },
+      {
+        "sample": 143,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-9341421075473923018570211/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "7830263800955636550187491/302231454903657293676544"
+      },
+      {
+        "sample": 142,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-9047730579019123449641443/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "7536573304500836981258723/302231454903657293676544"
+      },
+      {
+        "sample": 126,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-8854641758450498448898531/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "7343484483932211980515811/302231454903657293676544"
+      },
+      {
+        "sample": 144,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-8305686768857876378663395/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "6794529494339589910280675/302231454903657293676544"
+      },
+      {
+        "sample": 42,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-8291510446937460028455395/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "6780353172419173560072675/302231454903657293676544"
+      },
+      {
+        "sample": 123,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-8270365108633585200904675/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "6759207834115298732521955/302231454903657293676544"
+      },
+      {
+        "sample": 46,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-7742689672598729563552227/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "6231532398080443095169507/302231454903657293676544"
+      },
+      {
+        "sample": 141,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-7590582430801319571208675/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "6079425156283033102825955/302231454903657293676544"
+      },
+      {
+        "sample": 41,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-7182042099206159285598691/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "5670884824687872817215971/302231454903657293676544"
+      },
+      {
+        "sample": 127,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-6857205461771524281711075/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "5346048187253237813328355/302231454903657293676544"
+      },
+      {
+        "sample": 38,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-6832112811579581212899811/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "5320955537061294744517091/302231454903657293676544"
+      },
+      {
+        "sample": 37,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-6762722060348365503707619/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "5251564785830079035324899/302231454903657293676544"
+      },
+      {
+        "sample": 62,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-6731648460841675282430435/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "5220491186323388814047715/302231454903657293676544"
+      },
+      {
+        "sample": 39,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-6592056563360646130285027/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "5080899288842359661902307/302231454903657293676544"
+      },
+      {
+        "sample": 40,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-6591837882840175457319395/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "5080680608321888988936675/302231454903657293676544"
+      },
+      {
+        "sample": 122,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-6355172331636178293340643/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "4844015057117891824957923/302231454903657293676544"
+      },
+      {
+        "sample": 145,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-6329683688168265007741411/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "4818526413649978539358691/302231454903657293676544"
+      },
+      {
+        "sample": 63,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-6248887778459174402767331/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "4737730503940887934384611/302231454903657293676544"
+      },
+      {
+        "sample": 61,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-6021457448287516265789923/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "4510300173769229797407203/302231454903657293676544"
+      },
+      {
+        "sample": 36,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-5910096123741995803326947/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "4398938849223709334944227/302231454903657293676544"
+      },
+      {
+        "sample": 140,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-5584968476796539160213987/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "4073811202278252691831267/302231454903657293676544"
+      },
+      {
+        "sample": 47,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-5320075183994931551648227/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "3808917909476645083265507/302231454903657293676544"
+      },
+      {
+        "sample": 128,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-4624608118941627621816803/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "3113450844423341153434083/302231454903657293676544"
+      },
+      {
+        "sample": 60,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-4621133073353789562927587/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "3109975798835503094544867/302231454903657293676544"
+      },
+      {
+        "sample": 121,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-4590966146079236133730787/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "3079808871560949665348067/302231454903657293676544"
+      },
+      {
+        "sample": 64,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-4539820973960717029325283/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "3028663699442430560942563/302231454903657293676544"
+      },
+      {
+        "sample": 35,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-4142129683179139179723235/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "2630972408660852711340515/302231454903657293676544"
+      },
+      {
+        "sample": 134,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-4108049725591163310160355/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "2596892451072876841777635/302231454903657293676544"
+      },
+      {
+        "sample": 146,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-4092160931226268222339555/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "2581003656707981753956835/302231454903657293676544"
+      },
+      {
+        "sample": 135,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-3789558752650481482840547/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "2278401478132195014457827/302231454903657293676544"
+      },
+      {
+        "sample": 133,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-3784151210939539045988835/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "2272993936421252577606115/302231454903657293676544"
+      },
+      {
+        "sample": 139,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-3761778830666393985726947/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "2250621556148107517344227/302231454903657293676544"
+      },
+      {
+        "sample": 54,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-3603948407474242019899875/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "2092791132955955551517155/302231454903657293676544"
+      },
+      {
+        "sample": 120,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-3450880593352362859936227/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "1939723318834076391553507/302231454903657293676544"
+      },
+      {
+        "sample": 55,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-3450218859993022836750819/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "1939061585474736368368099/302231454903657293676544"
+      },
+      {
+        "sample": 59,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-3216356089694601519544803/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "1705198815176315051162083/302231454903657293676544"
+      },
+      {
+        "sample": 136,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-3096506123470940628564451/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "1585348848952654160181731/302231454903657293676544"
+      },
+      {
+        "sample": 53,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-3059662644575326389647843/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "1548505370057039921265123/302231454903657293676544"
+      },
+      {
+        "sample": 119,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-2994235904479952896506339/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "1483078629961666428123619/302231454903657293676544"
+      },
+      {
+        "sample": 132,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-2987320150760919235279331/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "1476162876242632766896611/302231454903657293676544"
+      },
+      {
+        "sample": 48,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-2891092975828471242013155/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "1379935701310184773630435/302231454903657293676544"
+      },
+      {
+        "sample": 118,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-2877752652137949039147491/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "1366595377619662570764771/302231454903657293676544"
+      },
+      {
+        "sample": 129,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-2866044353066556839148003/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "1354887078548270370765283/302231454903657293676544"
+      },
+      {
+        "sample": 56,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-2859581130928466019465699/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "1348423856410179551082979/302231454903657293676544"
+      },
+      {
+        "sample": 138,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-2691053725311855783033315/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "1179896450793569314650595/302231454903657293676544"
+      },
+      {
+        "sample": 117,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-2580797060511155492469219/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "1069639785992869024086499/302231454903657293676544"
+      },
+      {
+        "sample": 137,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-2556423228184757453437411/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "1045265953666470985054691/302231454903657293676544"
+      },
+      {
+        "sample": 58,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-2383464130737996873316835/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "872306856219710404934115/302231454903657293676544"
+      },
+      {
+        "sample": 57,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-2339547250244397237254627/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "828389975726110768871907/302231454903657293676544"
+      },
+      {
+        "sample": 26,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-2264116150632326866909667/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "752958876114040398526947/302231454903657293676544"
+      },
+      {
+        "sample": 147,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-2242423212411084457097699/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "731265937892797988714979/302231454903657293676544"
+      },
+      {
+        "sample": 131,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-2219669964240220443884003/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "708512689721933975501283/302231454903657293676544"
+      },
+      {
+        "sample": 27,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-2152876344203446309075427/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "641719069685159840692707/302231454903657293676544"
+      },
+      {
+        "sample": 65,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-2060597149090728963979747/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "549439874572442495597027/302231454903657293676544"
+      },
+      {
+        "sample": 130,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-2052436110144740679727587/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "541278835626454211344867/302231454903657293676544"
+      },
+      {
+        "sample": 19,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-1992068894585157319113187/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "480911620066870850730467/302231454903657293676544"
+      },
+      {
+        "sample": 52,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-1991709252105747818854883/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "480551977587461350472163/302231454903657293676544"
+      },
+      {
+        "sample": 20,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-1836597322142521737329123/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "325440047624235268946403/302231454903657293676544"
+      },
+      {
+        "sample": 34,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-1786166107785215263357411/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "275008833266928794974691/302231454903657293676544"
+      },
+      {
+        "sample": 25,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-1684653820434007057742307/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "173496545915720589359587/302231454903657293676544"
+      },
+      {
+        "sample": 116,
+        "axis": 0,
+        "sign": 1,
+        "reflected_observed_upper": "-1661731119025353593960931/302231454903657293676544",
+        "conditional_output_lower": "-5",
+        "exact_contradiction_gap": "150573844507067125578211/302231454903657293676544"
+      },
+      {
+        "sample": 25,
+        "axis": 1,
+        "sign": 1,
+        "reflected_observed_upper": "3704444717692069097260573/302231454903657293676544",
+        "conditional_output_lower": "1059169224842662313850578816953/79228162514264337593543950336",
+        "exact_contradiction_gap": "88071268767992552418303168441/79228162514264337593543950336"
+      }
+    ],
+    "trigger_count": 67,
+    "necessary_relation": "for each trigger, at least one sign*s_i(sample)<0",
+    "fixed_wedge_sign_phase_relation": "at least one sign*wedge_sign_i*rotor_i(sample)<0",
+    "zero_wedge_rotor_alternative_is_only_a_safe_relaxation": true,
+    "mixed_wedge_cells_require_sign_partition_or_a_more_general_mapper": true,
+    "all_native_coordinates_free_inside_declared_cell": true,
+    "cell_excluded": false,
+    "global_recovery_proved": false
+  }
+}

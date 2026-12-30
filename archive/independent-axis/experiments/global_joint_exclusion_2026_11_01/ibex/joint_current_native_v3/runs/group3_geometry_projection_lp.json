@@ -1,0 +1,355 @@
+{
+  "schema": "four_native_geometry_projection_proposal.v1",
+  "original_native_unknowns": 18,
+  "graph_sha256": "2eb91225c18854e219d2d158579d4669ca781d5e42483f11662b26b8e1d1f132",
+  "snapshot_sha256": "a8a3cecb985b999d6f9cac327cb7be9d97deb73919c208b5cff1cb8ac9d40909",
+  "source_sha256": "cfbb77148ce3dbb62c6b97751dd80aa6d45bd258bc95ed83569e65fdbc0039a7",
+  "all_400_observations_used": true,
+  "stored_helper_snapshot_used_no_new_live_replay": true,
+  "orthants": [
+    {
+      "signs": [
+        -1,
+        -1
+      ],
+      "empty_native_orthant": false,
+      "rows_binding": "668f6d5d9a206c98b242d16ad684058a8beb12cc226745225b088b6eb0949eae",
+      "bounds": [
+        [
+          {
+            "numerator": 50,
+            "denominator": 1
+          },
+          {
+            "numerator": 200,
+            "denominator": 1
+          }
+        ],
+        [
+          {
+            "numerator": 2,
+            "denominator": 1
+          },
+          {
+            "numerator": 15,
+            "denominator": 1
+          }
+        ],
+        [
+          {
+            "numerator": -5,
+            "denominator": 1
+          },
+          {
+            "numerator": 0,
+            "denominator": 1
+          }
+        ],
+        [
+          {
+            "numerator": -5,
+            "denominator": 1
+          },
+          {
+            "numerator": 0,
+            "denominator": 1
+          }
+        ]
+      ],
+      "result": {
+        "numerical_status": 0,
+        "numerical_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "numerical_phase_one_optimum": 0.0,
+        "numerical_seconds": 0.02120489999651909,
+        "numerical_status_used_as_proof": false,
+        "exact_dual": {
+          "schema": "exact_bounded_linear_infeasibility.v1",
+          "infeasibility_proved": false,
+          "exact_margin": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "exact_box_minimum": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "exact_weighted_rhs": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "active_weights": [],
+          "weighted_coefficients": [],
+          "row_count": 800,
+          "variables": 4,
+          "rows_binding": "668f6d5d9a206c98b242d16ad684058a8beb12cc226745225b088b6eb0949eae",
+          "bounds_binding": "7d19d8e49ff6a317fc76b06674fb96b44b5a6d1000a966c988e8a0e372e344fd",
+          "requires_stationarity": false,
+          "numerical_optimality_assumed": false,
+          "global_recovery_proved": false
+        },
+        "status": "NO_EXACT_EXCLUSION",
+        "native_recovery_proved": false,
+        "global_recovery_proved": false
+      }
+    },
+    {
+      "signs": [
+        -1,
+        1
+      ],
+      "empty_native_orthant": false,
+      "rows_binding": "115f4b4534fd4b2c1ec9cfc7fa7e01900c50075e9db24e3da327a6022878c026",
+      "bounds": [
+        [
+          {
+            "numerator": 50,
+            "denominator": 1
+          },
+          {
+            "numerator": 200,
+            "denominator": 1
+          }
+        ],
+        [
+          {
+            "numerator": 2,
+            "denominator": 1
+          },
+          {
+            "numerator": 15,
+            "denominator": 1
+          }
+        ],
+        [
+          {
+            "numerator": -5,
+            "denominator": 1
+          },
+          {
+            "numerator": 0,
+            "denominator": 1
+          }
+        ],
+        [
+          {
+            "numerator": 0,
+            "denominator": 1
+          },
+          {
+            "numerator": 5,
+            "denominator": 1
+          }
+        ]
+      ],
+      "result": {
+        "numerical_status": 0,
+        "numerical_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "numerical_phase_one_optimum": 0.0,
+        "numerical_seconds": 0.02276940003503114,
+        "numerical_status_used_as_proof": false,
+        "exact_dual": {
+          "schema": "exact_bounded_linear_infeasibility.v1",
+          "infeasibility_proved": false,
+          "exact_margin": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "exact_box_minimum": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "exact_weighted_rhs": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "active_weights": [],
+          "weighted_coefficients": [],
+          "row_count": 800,
+          "variables": 4,
+          "rows_binding": "115f4b4534fd4b2c1ec9cfc7fa7e01900c50075e9db24e3da327a6022878c026",
+          "bounds_binding": "bb5e869061153d338ef5ee5172d89623a2c17bd723c015ed24ae6b12350345c4",
+          "requires_stationarity": false,
+          "numerical_optimality_assumed": false,
+          "global_recovery_proved": false
+        },
+        "status": "NO_EXACT_EXCLUSION",
+        "native_recovery_proved": false,
+        "global_recovery_proved": false
+      }
+    },
+    {
+      "signs": [
+        1,
+        -1
+      ],
+      "empty_native_orthant": false,
+      "rows_binding": "07820ae8be5196eb238cf05f556785ee826e3c4eaca28b7e936bb2cf3c727de8",
+      "bounds": [
+        [
+          {
+            "numerator": 50,
+            "denominator": 1
+          },
+          {
+            "numerator": 200,
+            "denominator": 1
+          }
+        ],
+        [
+          {
+            "numerator": 2,
+            "denominator": 1
+          },
+          {
+            "numerator": 15,
+            "denominator": 1
+          }
+        ],
+        [
+          {
+            "numerator": 0,
+            "denominator": 1
+          },
+          {
+            "numerator": 5,
+            "denominator": 1
+          }
+        ],
+        [
+          {
+            "numerator": -5,
+            "denominator": 1
+          },
+          {
+            "numerator": 0,
+            "denominator": 1
+          }
+        ]
+      ],
+      "result": {
+        "numerical_status": 0,
+        "numerical_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "numerical_phase_one_optimum": 0.0,
+        "numerical_seconds": 0.11466249998193234,
+        "numerical_status_used_as_proof": false,
+        "exact_dual": {
+          "schema": "exact_bounded_linear_infeasibility.v1",
+          "infeasibility_proved": false,
+          "exact_margin": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "exact_box_minimum": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "exact_weighted_rhs": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "active_weights": [],
+          "weighted_coefficients": [],
+          "row_count": 800,
+          "variables": 4,
+          "rows_binding": "07820ae8be5196eb238cf05f556785ee826e3c4eaca28b7e936bb2cf3c727de8",
+          "bounds_binding": "f94013f976d55d841d28665df2b0fbd6761639964dbf3ec1ce6e1e50a54ce9f0",
+          "requires_stationarity": false,
+          "numerical_optimality_assumed": false,
+          "global_recovery_proved": false
+        },
+        "status": "NO_EXACT_EXCLUSION",
+        "native_recovery_proved": false,
+        "global_recovery_proved": false
+      }
+    },
+    {
+      "signs": [
+        1,
+        1
+      ],
+      "empty_native_orthant": false,
+      "rows_binding": "3b17e19fc9bb8c3c70d0c77b551c204869728d36f6bf9c68c312ef6c0b6a565e",
+      "bounds": [
+        [
+          {
+            "numerator": 50,
+            "denominator": 1
+          },
+          {
+            "numerator": 200,
+            "denominator": 1
+          }
+        ],
+        [
+          {
+            "numerator": 2,
+            "denominator": 1
+          },
+          {
+            "numerator": 15,
+            "denominator": 1
+          }
+        ],
+        [
+          {
+            "numerator": 0,
+            "denominator": 1
+          },
+          {
+            "numerator": 5,
+            "denominator": 1
+          }
+        ],
+        [
+          {
+            "numerator": 0,
+            "denominator": 1
+          },
+          {
+            "numerator": 5,
+            "denominator": 1
+          }
+        ]
+      ],
+      "result": {
+        "numerical_status": 0,
+        "numerical_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "numerical_phase_one_optimum": 0.0,
+        "numerical_seconds": 0.021814900042954832,
+        "numerical_status_used_as_proof": false,
+        "exact_dual": {
+          "schema": "exact_bounded_linear_infeasibility.v1",
+          "infeasibility_proved": false,
+          "exact_margin": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "exact_box_minimum": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "exact_weighted_rhs": {
+            "numerator": 0,
+            "denominator": 1
+          },
+          "active_weights": [],
+          "weighted_coefficients": [],
+          "row_count": 800,
+          "variables": 4,
+          "rows_binding": "3b17e19fc9bb8c3c70d0c77b551c204869728d36f6bf9c68c312ef6c0b6a565e",
+          "bounds_binding": "c75ae6de21be79d58f599d6928a7e3691ac022c767884eccce02aa107ee5a7e2",
+          "requires_stationarity": false,
+          "numerical_optimality_assumed": false,
+          "global_recovery_proved": false
+        },
+        "status": "NO_EXACT_EXCLUSION",
+        "native_recovery_proved": false,
+        "global_recovery_proved": false
+      }
+    }
+  ],
+  "proposed_whole_label_exclusion": false,
+  "no_native_labels_removed": true,
+  "global_recovery_proved": false,
+  "seconds": 2.337248800031375
+}

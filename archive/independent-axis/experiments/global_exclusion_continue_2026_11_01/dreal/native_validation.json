@@ -1,0 +1,74 @@
+{
+  "record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "candidate_sha256": "7f6615f77cc420dafb73eddd0b5d809df3a16969210e4d4f55600e46ea202497",
+  "source_hashes": {
+    "experiments\\global_exclusion_continue_2026_11_01\\dreal\\native_smt.py": "c5be0f49f0ff8b29a2ab438cd9b2b2616e4a7668521171bb56b9a6417562a435",
+    "risley_lattice\\exact_native_accuracy.py": "2ae1759e065f9a25e4ff87a70b0d5a9949540228029c9d703f694d438164d190",
+    "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+    "risley_lattice\\fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed"
+  },
+  "truth_read": false,
+  "all200_emitted_outputs_inside_decision_clock_intervals": true,
+  "max_absolute_dag_vs_interval_midpoint": 8.526512829121202e-14,
+  "min_interval_radius": 4.365557956913746e-12,
+  "max_interval_radius": 1.0379997928735336e-10,
+  "actual_candidate_point_check": {
+    "grid": "ideal_k_over_20",
+    "all_samples": true,
+    "n_samples": 200,
+    "eta": 1e-08,
+    "parameters": [
+      -2.247456312179565,
+      0.9793919920921315,
+      -0.2291211485862729,
+      -4.661980748178964,
+      -5.222975492477394,
+      10.458656072609676,
+      14.585178852076085,
+      -11.615285217760436,
+      5.500253677368594,
+      1.4491513848301367,
+      1.7834811091425053,
+      1.7599250853073463,
+      145.38062214838786,
+      11.785517275415296,
+      0.7576853036912913,
+      16.294762492180894,
+      -0.5161944031810896,
+      -1.611875593676586
+    ],
+    "status": "proved_compatible",
+    "arithmetic_assumptions": "ivx A-fp and A-libm",
+    "physical_branch": "certified",
+    "margins": {
+      "tir": 0.5888938399901195,
+      "fwd": 0.8633503798682175,
+      "graze": 0.9644326408190054
+    },
+    "residual_upper": 1.977102479137948e-10,
+    "residual_lower": 1.7197092664747012e-10
+  },
+  "finite_decimal_exact_roundtrips": 6,
+  "invalid_controls": {
+    "empty_indices": true,
+    "duplicate_indices": true,
+    "out_of_range_sample": true,
+    "invalid_side": true,
+    "invalid_tolerance": true,
+    "outside_prior": true,
+    "nonfinite_parameter": true,
+    "wrong_clock": true
+  },
+  "all18_native_exterior_sides": 36,
+  "exact_target": [
+    1,
+    1000
+  ],
+  "declarations": 20,
+  "unary_dummy_functions": true,
+  "candidate_control_hashes": {
+    "six_samples": "13af20d317759b7a7f74e6a4ae9d7744fcbbf043016db6e722efb82b90f0e0f9",
+    "all200": "4cde6832c2d2bde56783d806c5b86bd20e262c5b102a65d90ca87af7243afc23"
+  },
+  "global_recovery_proved": false
+}

@@ -1,0 +1,55 @@
+{
+  "status": "PASS_EXACT_POINTWISE_GAIN_LOWERS",
+  "lower_gain_bounds": [
+    "59/100",
+    "41/100",
+    "17/25"
+  ],
+  "independent_endpoint_precisions": [
+    128,
+    192
+  ],
+  "positive_mq_branch_points": 261,
+  "negative_mq_physical_branch_points": 138,
+  "nonforward_comparison_points_not_used": 6,
+  "exact_derivative_identity_checks": 81,
+  "serialized_proof_replay": true,
+  "tampering_rejected": [
+    "gain_floor",
+    "normal_floor",
+    "scope",
+    "source",
+    "tangent",
+    "endpoint",
+    "promotion",
+    "eta"
+  ],
+  "certificate_sha256": "4f5d7b31e24ac1246b6e3229cb952d509701cfde48dc27013532ace69420c5d1",
+  "source_sha256": "3d97deb7268e0fd361d00490ad41ecbb3d05c727d41330a4e8f52d3593e72f81",
+  "theorem_source_hashes": {
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\native_gain_cap.py": "0065cec7a28ee9952832241b1e5a0793966648a430b450debed9797bef9c2172",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\native_direction_caps.py": "ce778ac3248cced6e1bc142b23a5cae72ebc93e98cf3b43b8a3b9ffd34cf2866",
+    "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+    "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3",
+    "risley_lattice\\fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+    "paper\\RAY_TRANSFER_ELIMINATION.md": "a72b821658350b3999bbb6dd6fbcc8ddc19649bea9b8ed65d00136e67c8daaca",
+    "paper\\OPTICAL_SHARED_CUT_2026_09_27.md": "6e7f14d81d24e0a45a7afc66ba5807d2e54ab6f1da0c6cb6669d5aef7eb606f1",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\native_stage_gain_caps.py": "da9026868121011f3b50b64f4078a0a1239c479410e6b69bc50d43549c1ee6e3",
+    "experiments\\global_joint_exclusion_2026_11_01\\spectral\\critical_second_margin.py": "b055bb48ed9ce0e484f7c9d034122eccfeb6ee1050ced60d5ee74786163cba28",
+    "risley_lattice\\optical_margin_sharpening_2026_09_27.py": "d9d10709644ec87b8a4df9035f4b05f4d51de6ef7c32a08d2c5b121afde4f6c4",
+    "paper\\OPTICAL_MARGIN_SHARPENING_2026_09_27.md": "493e4de40a1dbbf0bbc363183020ecc547ced9f7a669f54f85ab7645aff6e1ff",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\pointwise_partial_upper.py": "7cf800f236a713d74cfccdc63bf6f3b0a16cdd0bc58c9f8118c733276eb6ba64",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\terminal_exit_margin.py": "c6370b3553505b9b134e1eb3fa3623ad7774da8ca536cdb382714b4a4fc3f6c6",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\comparison_direction_caps.py": "64a542a648ac4b57196e662934c933dc5eaee170ff73da8ec8e4cae958d90021",
+    "experiments\\global_joint_exclusion_2026_11_01\\spectral\\first_face_air_chart_probe.py": "d8688d05d80d94e0117336257d2ef25e59d0f4e9602ac4bcea4d1c6d8efeb208",
+    "experiments\\global_joint_exclusion_2026_11_01\\spectral\\first_face_x_capped_probe.py": "cc6f3377467cc1673acf9e60a9d8d3f7b9993d239deb92cf2f09db50bb31b593",
+    "experiments\\global_joint_exclusion_2026_11_01\\spectral\\first_face_x_order_probe.py": "fa7d3786498f2deee18a0d463ed5628828e6b95385c8bfeeb7328a0fec72293f",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\first_face_monotonicity.py": "2376a3bad4f695c799d21efc666ad5b254ba8834385c7eaa1376514255f87307",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\pointwise_partial_upper_certificate.py": "4fea96342cd2501ff5eb02537137f9e879c85d5aedab775ed60c2db7ad8c2a54",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\pointwise_gain_lowers.py": "d5dd768c3d0bd6ce1684db83395e2ad6283d75c4a17605062744e2c3214e9f57"
+  },
+  "seconds": 8.409014000033494,
+  "helper_gain_lower_bounds_proved": true,
+  "first_partial_upper_proved_here": false,
+  "global_recovery_proved": false
+}

@@ -1,0 +1,1865 @@
+{
+  "complete": true,
+  "controls": [
+    {
+      "name": "signed_equality_asymmetric_box_lower_serialization_replay",
+      "passed": true
+    },
+    {
+      "name": "signed_equality_asymmetric_box_lower_directed_display",
+      "passed": true
+    },
+    {
+      "name": "signed_equality_asymmetric_box_lower_exact_vertex_extremum",
+      "passed": true,
+      "true_extreme": {
+        "numerator": "-1",
+        "denominator": "4"
+      },
+      "gap": {
+        "numerator": "0",
+        "denominator": "1"
+      }
+    },
+    {
+      "name": "signed_equality_asymmetric_box_lower_defective_duals_serialization_replay",
+      "passed": true
+    },
+    {
+      "name": "signed_equality_asymmetric_box_lower_defective_duals_directed_display",
+      "passed": true
+    },
+    {
+      "name": "signed_equality_asymmetric_box_lower_defect_supported_over_box",
+      "passed": true
+    },
+    {
+      "name": "signed_equality_asymmetric_box_upper_serialization_replay",
+      "passed": true
+    },
+    {
+      "name": "signed_equality_asymmetric_box_upper_directed_display",
+      "passed": true
+    },
+    {
+      "name": "signed_equality_asymmetric_box_upper_exact_vertex_extremum",
+      "passed": true,
+      "true_extreme": {
+        "numerator": "5",
+        "denominator": "1"
+      },
+      "gap": {
+        "numerator": "0",
+        "denominator": "1"
+      }
+    },
+    {
+      "name": "signed_equality_asymmetric_box_upper_defective_duals_serialization_replay",
+      "passed": true
+    },
+    {
+      "name": "signed_equality_asymmetric_box_upper_defective_duals_directed_display",
+      "passed": true
+    },
+    {
+      "name": "signed_equality_asymmetric_box_upper_defect_supported_over_box",
+      "passed": true
+    },
+    {
+      "name": "rational_polygon_lower_serialization_replay",
+      "passed": true
+    },
+    {
+      "name": "rational_polygon_lower_directed_display",
+      "passed": true
+    },
+    {
+      "name": "rational_polygon_lower_exact_vertex_extremum",
+      "passed": true,
+      "true_extreme": {
+        "numerator": "-35",
+        "denominator": "6"
+      },
+      "gap": {
+        "numerator": "0",
+        "denominator": "1"
+      }
+    },
+    {
+      "name": "rational_polygon_lower_defective_duals_serialization_replay",
+      "passed": true
+    },
+    {
+      "name": "rational_polygon_lower_defective_duals_directed_display",
+      "passed": true
+    },
+    {
+      "name": "rational_polygon_lower_defect_supported_over_box",
+      "passed": true
+    },
+    {
+      "name": "rational_polygon_upper_serialization_replay",
+      "passed": true
+    },
+    {
+      "name": "rational_polygon_upper_directed_display",
+      "passed": true
+    },
+    {
+      "name": "rational_polygon_upper_exact_vertex_extremum",
+      "passed": true,
+      "true_extreme": {
+        "numerator": "3",
+        "denominator": "1"
+      },
+      "gap": {
+        "numerator": "0",
+        "denominator": "1"
+      }
+    },
+    {
+      "name": "rational_polygon_upper_defective_duals_serialization_replay",
+      "passed": true
+    },
+    {
+      "name": "rational_polygon_upper_defective_duals_directed_display",
+      "passed": true
+    },
+    {
+      "name": "rational_polygon_upper_defect_supported_over_box",
+      "passed": true
+    },
+    {
+      "name": "no_constraints_box_bounds",
+      "passed": true
+    },
+    {
+      "name": "duplicate_sparse_columns_coalesced",
+      "passed": true
+    },
+    {
+      "name": "zero_objective_redundant_equalities_fixed_box_serialization_replay",
+      "passed": true
+    },
+    {
+      "name": "zero_objective_redundant_equalities_fixed_box_directed_display",
+      "passed": true
+    },
+    {
+      "name": "redundant_equalities_cancel_exactly",
+      "passed": true
+    },
+    {
+      "name": "float_is_not_intended_decimal",
+      "passed": true
+    },
+    {
+      "name": "fraction_rounding_serialization_replay",
+      "passed": true
+    },
+    {
+      "name": "fraction_rounding_directed_display",
+      "passed": true
+    },
+    {
+      "name": "subnormal_lower_serialization_replay",
+      "passed": true
+    },
+    {
+      "name": "subnormal_lower_directed_display",
+      "passed": true
+    },
+    {
+      "name": "subnormal_upper_serialization_replay",
+      "passed": true
+    },
+    {
+      "name": "subnormal_upper_directed_display",
+      "passed": true
+    },
+    {
+      "name": "overflow_exact_only_serialization_replay",
+      "passed": true
+    },
+    {
+      "name": "overflow_preserves_json_safe_exact_value",
+      "passed": true
+    },
+    {
+      "name": "catastrophic_float_cancellation_control",
+      "passed": true
+    },
+    {
+      "name": "negative_inequality_multiplier",
+      "passed": true,
+      "rejection": "ValueError"
+    },
+    {
+      "name": "nonfinite_coefficient",
+      "passed": true,
+      "rejection": "ValueError"
+    },
+    {
+      "name": "nan_multiplier",
+      "passed": true,
+      "rejection": "ValueError"
+    },
+    {
+      "name": "unbounded_coordinate",
+      "passed": true,
+      "rejection": "ValueError"
+    },
+    {
+      "name": "reversed_box",
+      "passed": true,
+      "rejection": "ValueError"
+    },
+    {
+      "name": "fractional_column_index",
+      "passed": true,
+      "rejection": "ValueError"
+    },
+    {
+      "name": "outside_column_index",
+      "passed": true,
+      "rejection": "ValueError"
+    },
+    {
+      "name": "rhs_length_mismatch",
+      "passed": true,
+      "rejection": "ValueError"
+    },
+    {
+      "name": "malformed_rational_encoding",
+      "passed": true,
+      "rejection": "ValueError"
+    },
+    {
+      "name": "unknown_witness_version",
+      "passed": true,
+      "rejection": "ValueError"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "signed_equality_asymmetric_box_lower",
+      "certificate": {
+        "verified": true,
+        "sense": "lower",
+        "exact_bound": {
+          "numerator": "-1",
+          "denominator": "4"
+        },
+        "bound": -0.25,
+        "display_overflow": false,
+        "dual_constant": {
+          "numerator": "-1",
+          "denominator": "4"
+        },
+        "box_correction": {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        "residual": [],
+        "box_support_point": [],
+        "feasible_existence_proved": false,
+        "arithmetic": "Exact rational inputs and residual correction; directed binary64 display",
+        "scope": "Objective bound for every feasible point of the supplied LP only",
+        "witness": {
+          "schema": "risley.poly_dual.v1",
+          "sense": "lower",
+          "objective": [
+            [
+              0,
+              {
+                "numerator": "2",
+                "denominator": "1"
+              }
+            ],
+            [
+              1,
+              {
+                "numerator": "-1",
+                "denominator": "1"
+              }
+            ]
+          ],
+          "eq_rows": [
+            [
+              [
+                0,
+                {
+                  "numerator": "1",
+                  "denominator": "1"
+                }
+              ],
+              [
+                1,
+                {
+                  "numerator": "1",
+                  "denominator": "1"
+                }
+              ]
+            ]
+          ],
+          "eq_rhs": [
+            {
+              "numerator": "1",
+              "denominator": "1"
+            }
+          ],
+          "ub_rows": [
+            [
+              [
+                0,
+                {
+                  "numerator": "-1",
+                  "denominator": "1"
+                }
+              ]
+            ]
+          ],
+          "ub_rhs": [
+            {
+              "numerator": "-1",
+              "denominator": "4"
+            }
+          ],
+          "bounds": [
+            [
+              {
+                "numerator": "-2",
+                "denominator": "1"
+              },
+              {
+                "numerator": "3",
+                "denominator": "1"
+              }
+            ],
+            [
+              {
+                "numerator": "-1",
+                "denominator": "1"
+              },
+              {
+                "numerator": "2",
+                "denominator": "1"
+              }
+            ]
+          ],
+          "eq_mult": [
+            {
+              "numerator": "-1",
+              "denominator": "1"
+            }
+          ],
+          "ub_mult": [
+            {
+              "numerator": "3",
+              "denominator": "1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "signed_equality_asymmetric_box_lower_defective_duals",
+      "certificate": {
+        "verified": true,
+        "sense": "lower",
+        "exact_bound": {
+          "numerator": "-6761",
+          "denominator": "2294"
+        },
+        "bound": -2.9472537053182215,
+        "display_overflow": false,
+        "dual_constant": {
+          "numerator": "423",
+          "denominator": "2294"
+        },
+        "box_correction": {
+          "numerator": "-3592",
+          "denominator": "1147"
+        },
+        "residual": [
+          [
+            0,
+            {
+              "numerator": "-970",
+              "denominator": "1147"
+            }
+          ],
+          [
+            1,
+            {
+              "numerator": "-11",
+              "denominator": "37"
+            }
+          ]
+        ],
+        "box_support_point": [
+          [
+            0,
+            {
+              "numerator": "3",
+              "denominator": "1"
+            }
+          ],
+          [
+            1,
+            {
+              "numerator": "2",
+              "denominator": "1"
+            }
+          ]
+        ],
+        "feasible_existence_proved": false,
+        "arithmetic": "Exact rational inputs and residual correction; directed binary64 display",
+        "scope": "Objective bound for every feasible point of the supplied LP only",
+        "witness": {
+          "schema": "risley.poly_dual.v1",
+          "sense": "lower",
+          "objective": [
+            [
+              0,
+              {
+                "numerator": "2",
+                "denominator": "1"
+              }
+            ],
+            [
+              1,
+              {
+                "numerator": "-1",
+                "denominator": "1"
+              }
+            ]
+          ],
+          "eq_rows": [
+            [
+              [
+                0,
+                {
+                  "numerator": "1",
+                  "denominator": "1"
+                }
+              ],
+              [
+                1,
+                {
+                  "numerator": "1",
+                  "denominator": "1"
+                }
+              ]
+            ]
+          ],
+          "eq_rhs": [
+            {
+              "numerator": "1",
+              "denominator": "1"
+            }
+          ],
+          "ub_rows": [
+            [
+              [
+                0,
+                {
+                  "numerator": "-1",
+                  "denominator": "1"
+                }
+              ]
+            ]
+          ],
+          "ub_rhs": [
+            {
+              "numerator": "-1",
+              "denominator": "4"
+            }
+          ],
+          "bounds": [
+            [
+              {
+                "numerator": "-2",
+                "denominator": "1"
+              },
+              {
+                "numerator": "3",
+                "denominator": "1"
+              }
+            ],
+            [
+              {
+                "numerator": "-1",
+                "denominator": "1"
+              },
+              {
+                "numerator": "2",
+                "denominator": "1"
+              }
+            ]
+          ],
+          "eq_mult": [
+            {
+              "numerator": "-26",
+              "denominator": "37"
+            }
+          ],
+          "ub_mult": [
+            {
+              "numerator": "110",
+              "denominator": "31"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "signed_equality_asymmetric_box_upper",
+      "certificate": {
+        "verified": true,
+        "sense": "upper",
+        "exact_bound": {
+          "numerator": "5",
+          "denominator": "1"
+        },
+        "bound": 5.0,
+        "display_overflow": false,
+        "dual_constant": {
+          "numerator": "2",
+          "denominator": "1"
+        },
+        "box_correction": {
+          "numerator": "3",
+          "denominator": "1"
+        },
+        "residual": [
+          [
+            1,
+            {
+              "numerator": "-3",
+              "denominator": "1"
+            }
+          ]
+        ],
+        "box_support_point": [
+          [
+            1,
+            {
+              "numerator": "-1",
+              "denominator": "1"
+            }
+          ]
+        ],
+        "feasible_existence_proved": false,
+        "arithmetic": "Exact rational inputs and residual correction; directed binary64 display",
+        "scope": "Objective bound for every feasible point of the supplied LP only",
+        "witness": {
+          "schema": "risley.poly_dual.v1",
+          "sense": "upper",
+          "objective": [
+            [
+              0,
+              {
+                "numerator": "2",
+                "denominator": "1"
+              }
+            ],
+            [
+              1,
+              {
+                "numerator": "-1",
+                "denominator": "1"
+              }
+            ]
+          ],
+          "eq_rows": [
+            [
+              [
+                0,
+                {
+                  "numerator": "1",
+                  "denominator": "1"
+                }
+              ],
+              [
+                1,
+                {
+                  "numerator": "1",
+                  "denominator": "1"
+                }
+              ]
+            ]
+          ],
+          "eq_rhs": [
+            {
+              "numerator": "1",
+              "denominator": "1"
+            }
+          ],
+          "ub_rows": [
+            [
+              [
+                0,
+                {
+                  "numerator": "-1",
+                  "denominator": "1"
+                }
+              ]
+            ]
+          ],
+          "ub_rhs": [
+            {
+              "numerator": "-1",
+              "denominator": "4"
+            }
+          ],
+          "bounds": [
+            [
+              {
+                "numerator": "-2",
+                "denominator": "1"
+              },
+              {
+                "numerator": "3",
+                "denominator": "1"
+              }
+            ],
+            [
+              {
+                "numerator": "-1",
+                "denominator": "1"
+              },
+              {
+                "numerator": "2",
+                "denominator": "1"
+              }
+            ]
+          ],
+          "eq_mult": [
+            {
+              "numerator": "2",
+              "denominator": "1"
+            }
+          ],
+          "ub_mult": [
+            {
+              "numerator": "0",
+              "denominator": "1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "signed_equality_asymmetric_box_upper_defective_duals",
+      "certificate": {
+        "verified": true,
+        "sense": "upper",
+        "exact_bound": {
+          "numerator": "28495",
+          "denominator": "4588"
+        },
+        "bound": 6.2107672188317355,
+        "display_overflow": false,
+        "dual_constant": {
+          "numerator": "9911",
+          "denominator": "4588"
+        },
+        "box_correction": {
+          "numerator": "4646",
+          "denominator": "1147"
+        },
+        "residual": [
+          [
+            0,
+            {
+              "numerator": "288",
+              "denominator": "1147"
+            }
+          ],
+          [
+            1,
+            {
+              "numerator": "-122",
+              "denominator": "37"
+            }
+          ]
+        ],
+        "box_support_point": [
+          [
+            0,
+            {
+              "numerator": "3",
+              "denominator": "1"
+            }
+          ],
+          [
+            1,
+            {
+              "numerator": "-1",
+              "denominator": "1"
+            }
+          ]
+        ],
+        "feasible_existence_proved": false,
+        "arithmetic": "Exact rational inputs and residual correction; directed binary64 display",
+        "scope": "Objective bound for every feasible point of the supplied LP only",
+        "witness": {
+          "schema": "risley.poly_dual.v1",
+          "sense": "upper",
+          "objective": [
+            [
+              0,
+              {
+                "numerator": "2",
+                "denominator": "1"
+              }
+            ],
+            [
+              1,
+              {
+                "numerator": "-1",
+                "denominator": "1"
+              }
+            ]
+          ],
+          "eq_rows": [
+            [
+              [
+                0,
+                {
+                  "numerator": "1",
+                  "denominator": "1"
+                }
+              ],
+              [
+                1,
+                {
+                  "numerator": "1",
+                  "denominator": "1"
+                }
+              ]
+            ]
+          ],
+          "eq_rhs": [
+            {
+              "numerator": "1",
+              "denominator": "1"
+            }
+          ],
+          "ub_rows": [
+            [
+              [
+                0,
+                {
+                  "numerator": "-1",
+                  "denominator": "1"
+                }
+              ]
+            ]
+          ],
+          "ub_rhs": [
+            {
+              "numerator": "-1",
+              "denominator": "4"
+            }
+          ],
+          "bounds": [
+            [
+              {
+                "numerator": "-2",
+                "denominator": "1"
+              },
+              {
+                "numerator": "3",
+                "denominator": "1"
+              }
+            ],
+            [
+              {
+                "numerator": "-1",
+                "denominator": "1"
+              },
+              {
+                "numerator": "2",
+                "denominator": "1"
+              }
+            ]
+          ],
+          "eq_mult": [
+            {
+              "numerator": "85",
+              "denominator": "37"
+            }
+          ],
+          "ub_mult": [
+            {
+              "numerator": "17",
+              "denominator": "31"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "rational_polygon_lower",
+      "certificate": {
+        "verified": true,
+        "sense": "lower",
+        "exact_bound": {
+          "numerator": "-35",
+          "denominator": "6"
+        },
+        "bound": -5.833333333333334,
+        "display_overflow": false,
+        "dual_constant": {
+          "numerator": "-35",
+          "denominator": "6"
+        },
+        "box_correction": {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        "residual": [],
+        "box_support_point": [],
+        "feasible_existence_proved": false,
+        "arithmetic": "Exact rational inputs and residual correction; directed binary64 display",
+        "scope": "Objective bound for every feasible point of the supplied LP only",
+        "witness": {
+          "schema": "risley.poly_dual.v1",
+          "sense": "lower",
+          "objective": [
+            [
+              0,
+              {
+                "numerator": "3",
+                "denominator": "1"
+              }
+            ],
+            [
+              1,
+              {
+                "numerator": "-5",
+                "denominator": "1"
+              }
+            ]
+          ],
+          "eq_rows": [],
+          "eq_rhs": [],
+          "ub_rows": [
+            [
+              [
+                0,
+                {
+                  "numerator": "-1",
+                  "denominator": "1"
+                }
+              ]
+            ],
+            [
+              [
+                1,
+                {
+                  "numerator": "-1",
+                  "denominator": "1"
+                }
+              ]
+            ],
+            [
+              [
+                0,
+                {
+                  "numerator": "1",
+                  "denominator": "1"
+                }
+              ],
+              [
+                1,
+                {
+                  "numerator": "2",
+                  "denominator": "1"
+                }
+              ]
+            ],
+            [
+              [
+                0,
+                {
+                  "numerator": "2",
+                  "denominator": "1"
+                }
+              ],
+              [
+                1,
+                {
+                  "numerator": "-1",
+                  "denominator": "1"
+                }
+              ]
+            ]
+          ],
+          "ub_rhs": [
+            {
+              "numerator": "0",
+              "denominator": "1"
+            },
+            {
+              "numerator": "0",
+              "denominator": "1"
+            },
+            {
+              "numerator": "7",
+              "denominator": "3"
+            },
+            {
+              "numerator": "2",
+              "denominator": "1"
+            }
+          ],
+          "bounds": [
+            [
+              {
+                "numerator": "-1",
+                "denominator": "1"
+              },
+              {
+                "numerator": "3",
+                "denominator": "1"
+              }
+            ],
+            [
+              {
+                "numerator": "-2",
+                "denominator": "1"
+              },
+              {
+                "numerator": "4",
+                "denominator": "1"
+              }
+            ]
+          ],
+          "eq_mult": [],
+          "ub_mult": [
+            {
+              "numerator": "11",
+              "denominator": "2"
+            },
+            {
+              "numerator": "0",
+              "denominator": "1"
+            },
+            {
+              "numerator": "5",
+              "denominator": "2"
+            },
+            {
+              "numerator": "0",
+              "denominator": "1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "rational_polygon_lower_defective_duals",
+      "certificate": {
+        "verified": true,
+        "sense": "lower",
+        "exact_bound": {
+          "numerator": "-577",
+          "denominator": "62"
+        },
+        "bound": -9.306451612903226,
+        "display_overflow": false,
+        "dual_constant": {
+          "numerator": "-509",
+          "denominator": "62"
+        },
+        "box_correction": {
+          "numerator": "-34",
+          "denominator": "31"
+        },
+        "residual": [
+          [
+            0,
+            {
+              "numerator": "34",
+              "denominator": "31"
+            }
+          ]
+        ],
+        "box_support_point": [
+          [
+            0,
+            {
+              "numerator": "-1",
+              "denominator": "1"
+            }
+          ]
+        ],
+        "feasible_existence_proved": false,
+        "arithmetic": "Exact rational inputs and residual correction; directed binary64 display",
+        "scope": "Objective bound for every feasible point of the supplied LP only",
+        "witness": {
+          "schema": "risley.poly_dual.v1",
+          "sense": "lower",
+          "objective": [
+            [
+              0,
+              {
+                "numerator": "3",
+                "denominator": "1"
+              }
+            ],
+            [
+              1,
+              {
+                "numerator": "-5",
+                "denominator": "1"
+              }
+            ]
+          ],
+          "eq_rows": [],
+          "eq_rhs": [],
+          "ub_rows": [
+            [
+              [
+                0,
+                {
+                  "numerator": "-1",
+                  "denominator": "1"
+                }
+              ]
+            ],
+            [
+              [
+                1,
+                {
+                  "numerator": "-1",
+                  "denominator": "1"
+                }
+              ]
+            ],
+            [
+              [
+                0,
+                {
+                  "numerator": "1",
+                  "denominator": "1"
+                }
+              ],
+              [
+                1,
+                {
+                  "numerator": "2",
+                  "denominator": "1"
+                }
+              ]
+            ],
+            [
+              [
+                0,
+                {
+                  "numerator": "2",
+                  "denominator": "1"
+                }
+              ],
+              [
+                1,
+                {
+                  "numerator": "-1",
+                  "denominator": "1"
+                }
+              ]
+            ]
+          ],
+          "ub_rhs": [
+            {
+              "numerator": "0",
+              "denominator": "1"
+            },
+            {
+              "numerator": "0",
+              "denominator": "1"
+            },
+            {
+              "numerator": "7",
+              "denominator": "3"
+            },
+            {
+              "numerator": "2",
+              "denominator": "1"
+            }
+          ],
+          "bounds": [
+            [
+              {
+                "numerator": "-1",
+                "denominator": "1"
+              },
+              {
+                "numerator": "3",
+                "denominator": "1"
+              }
+            ],
+            [
+              {
+                "numerator": "-2",
+                "denominator": "1"
+              },
+              {
+                "numerator": "4",
+                "denominator": "1"
+              }
+            ]
+          ],
+          "eq_mult": [],
+          "ub_mult": [
+            {
+              "numerator": "375",
+              "denominator": "62"
+            },
+            {
+              "numerator": "17",
+              "denominator": "31"
+            },
+            {
+              "numerator": "189",
+              "denominator": "62"
+            },
+            {
+              "numerator": "17",
+              "denominator": "31"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "rational_polygon_upper",
+      "certificate": {
+        "verified": true,
+        "sense": "upper",
+        "exact_bound": {
+          "numerator": "3",
+          "denominator": "1"
+        },
+        "bound": 3.0,
+        "display_overflow": false,
+        "dual_constant": {
+          "numerator": "3",
+          "denominator": "1"
+        },
+        "box_correction": {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        "residual": [],
+        "box_support_point": [],
+        "feasible_existence_proved": false,
+        "arithmetic": "Exact rational inputs and residual correction; directed binary64 display",
+        "scope": "Objective bound for every feasible point of the supplied LP only",
+        "witness": {
+          "schema": "risley.poly_dual.v1",
+          "sense": "upper",
+          "objective": [
+            [
+              0,
+              {
+                "numerator": "3",
+                "denominator": "1"
+              }
+            ],
+            [
+              1,
+              {
+                "numerator": "-5",
+                "denominator": "1"
+              }
+            ]
+          ],
+          "eq_rows": [],
+          "eq_rhs": [],
+          "ub_rows": [
+            [
+              [
+                0,
+                {
+                  "numerator": "-1",
+                  "denominator": "1"
+                }
+              ]
+            ],
+            [
+              [
+                1,
+                {
+                  "numerator": "-1",
+                  "denominator": "1"
+                }
+              ]
+            ],
+            [
+              [
+                0,
+                {
+                  "numerator": "1",
+                  "denominator": "1"
+                }
+              ],
+              [
+                1,
+                {
+                  "numerator": "2",
+                  "denominator": "1"
+                }
+              ]
+            ],
+            [
+              [
+                0,
+                {
+                  "numerator": "2",
+                  "denominator": "1"
+                }
+              ],
+              [
+                1,
+                {
+                  "numerator": "-1",
+                  "denominator": "1"
+                }
+              ]
+            ]
+          ],
+          "ub_rhs": [
+            {
+              "numerator": "0",
+              "denominator": "1"
+            },
+            {
+              "numerator": "0",
+              "denominator": "1"
+            },
+            {
+              "numerator": "7",
+              "denominator": "3"
+            },
+            {
+              "numerator": "2",
+              "denominator": "1"
+            }
+          ],
+          "bounds": [
+            [
+              {
+                "numerator": "-1",
+                "denominator": "1"
+              },
+              {
+                "numerator": "3",
+                "denominator": "1"
+              }
+            ],
+            [
+              {
+                "numerator": "-2",
+                "denominator": "1"
+              },
+              {
+                "numerator": "4",
+                "denominator": "1"
+              }
+            ]
+          ],
+          "eq_mult": [],
+          "ub_mult": [
+            {
+              "numerator": "0",
+              "denominator": "1"
+            },
+            {
+              "numerator": "7",
+              "denominator": "2"
+            },
+            {
+              "numerator": "0",
+              "denominator": "1"
+            },
+            {
+              "numerator": "3",
+              "denominator": "2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "rational_polygon_upper_defective_duals",
+      "certificate": {
+        "verified": true,
+        "sense": "upper",
+        "exact_bound": {
+          "numerator": "602",
+          "denominator": "93"
+        },
+        "bound": 6.473118279569893,
+        "display_overflow": false,
+        "dual_constant": {
+          "numerator": "500",
+          "denominator": "93"
+        },
+        "box_correction": {
+          "numerator": "34",
+          "denominator": "31"
+        },
+        "residual": [
+          [
+            0,
+            {
+              "numerator": "-34",
+              "denominator": "31"
+            }
+          ]
+        ],
+        "box_support_point": [
+          [
+            0,
+            {
+              "numerator": "-1",
+              "denominator": "1"
+            }
+          ]
+        ],
+        "feasible_existence_proved": false,
+        "arithmetic": "Exact rational inputs and residual correction; directed binary64 display",
+        "scope": "Objective bound for every feasible point of the supplied LP only",
+        "witness": {
+          "schema": "risley.poly_dual.v1",
+          "sense": "upper",
+          "objective": [
+            [
+              0,
+              {
+                "numerator": "3",
+                "denominator": "1"
+              }
+            ],
+            [
+              1,
+              {
+                "numerator": "-5",
+                "denominator": "1"
+              }
+            ]
+          ],
+          "eq_rows": [],
+          "eq_rhs": [],
+          "ub_rows": [
+            [
+              [
+                0,
+                {
+                  "numerator": "-1",
+                  "denominator": "1"
+                }
+              ]
+            ],
+            [
+              [
+                1,
+                {
+                  "numerator": "-1",
+                  "denominator": "1"
+                }
+              ]
+            ],
+            [
+              [
+                0,
+                {
+                  "numerator": "1",
+                  "denominator": "1"
+                }
+              ],
+              [
+                1,
+                {
+                  "numerator": "2",
+                  "denominator": "1"
+                }
+              ]
+            ],
+            [
+              [
+                0,
+                {
+                  "numerator": "2",
+                  "denominator": "1"
+                }
+              ],
+              [
+                1,
+                {
+                  "numerator": "-1",
+                  "denominator": "1"
+                }
+              ]
+            ]
+          ],
+          "ub_rhs": [
+            {
+              "numerator": "0",
+              "denominator": "1"
+            },
+            {
+              "numerator": "0",
+              "denominator": "1"
+            },
+            {
+              "numerator": "7",
+              "denominator": "3"
+            },
+            {
+              "numerator": "2",
+              "denominator": "1"
+            }
+          ],
+          "bounds": [
+            [
+              {
+                "numerator": "-1",
+                "denominator": "1"
+              },
+              {
+                "numerator": "3",
+                "denominator": "1"
+              }
+            ],
+            [
+              {
+                "numerator": "-2",
+                "denominator": "1"
+              },
+              {
+                "numerator": "4",
+                "denominator": "1"
+              }
+            ]
+          ],
+          "eq_mult": [],
+          "ub_mult": [
+            {
+              "numerator": "17",
+              "denominator": "31"
+            },
+            {
+              "numerator": "251",
+              "denominator": "62"
+            },
+            {
+              "numerator": "17",
+              "denominator": "31"
+            },
+            {
+              "numerator": "127",
+              "denominator": "62"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "zero_objective_redundant_equalities_fixed_box",
+      "certificate": {
+        "verified": true,
+        "sense": "lower",
+        "exact_bound": {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        "bound": 0.0,
+        "display_overflow": false,
+        "dual_constant": {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        "box_correction": {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        "residual": [],
+        "box_support_point": [],
+        "feasible_existence_proved": false,
+        "arithmetic": "Exact rational inputs and residual correction; directed binary64 display",
+        "scope": "Objective bound for every feasible point of the supplied LP only",
+        "witness": {
+          "schema": "risley.poly_dual.v1",
+          "sense": "lower",
+          "objective": [],
+          "eq_rows": [
+            [
+              [
+                0,
+                {
+                  "numerator": "1",
+                  "denominator": "1"
+                }
+              ]
+            ],
+            [
+              [
+                0,
+                {
+                  "numerator": "2",
+                  "denominator": "1"
+                }
+              ]
+            ]
+          ],
+          "eq_rhs": [
+            {
+              "numerator": "1",
+              "denominator": "1"
+            },
+            {
+              "numerator": "2",
+              "denominator": "1"
+            }
+          ],
+          "ub_rows": [],
+          "ub_rhs": [],
+          "bounds": [
+            [
+              {
+                "numerator": "1",
+                "denominator": "1"
+              },
+              {
+                "numerator": "1",
+                "denominator": "1"
+              }
+            ]
+          ],
+          "eq_mult": [
+            {
+              "numerator": "-7",
+              "denominator": "1"
+            },
+            {
+              "numerator": "7",
+              "denominator": "2"
+            }
+          ],
+          "ub_mult": []
+        }
+      }
+    },
+    {
+      "name": "fraction_rounding",
+      "certificate": {
+        "verified": true,
+        "sense": "lower",
+        "exact_bound": {
+          "numerator": "1",
+          "denominator": "3"
+        },
+        "bound": 0.3333333333333333,
+        "display_overflow": false,
+        "dual_constant": {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        "box_correction": {
+          "numerator": "1",
+          "denominator": "3"
+        },
+        "residual": [
+          [
+            0,
+            {
+              "numerator": "1",
+              "denominator": "3"
+            }
+          ]
+        ],
+        "box_support_point": [
+          [
+            0,
+            {
+              "numerator": "1",
+              "denominator": "1"
+            }
+          ]
+        ],
+        "feasible_existence_proved": false,
+        "arithmetic": "Exact rational inputs and residual correction; directed binary64 display",
+        "scope": "Objective bound for every feasible point of the supplied LP only",
+        "witness": {
+          "schema": "risley.poly_dual.v1",
+          "sense": "lower",
+          "objective": [
+            [
+              0,
+              {
+                "numerator": "1",
+                "denominator": "3"
+              }
+            ]
+          ],
+          "eq_rows": [],
+          "eq_rhs": [],
+          "ub_rows": [],
+          "ub_rhs": [],
+          "bounds": [
+            [
+              {
+                "numerator": "1",
+                "denominator": "1"
+              },
+              {
+                "numerator": "1",
+                "denominator": "1"
+              }
+            ]
+          ],
+          "eq_mult": [],
+          "ub_mult": []
+        }
+      }
+    },
+    {
+      "name": "subnormal_lower",
+      "certificate": {
+        "verified": true,
+        "sense": "lower",
+        "exact_bound": {
+          "numerator": "1",
+          "denominator": "13582985290493858492773514283592667786034938469317445497485196697278130927542418487205392083207560592298578262953847383475038725543234929971155548342800628721885763499406390331782864144164680730766837160526223176512798435772129956553355286032203080380775759732320198985094884004069116123084147875437183658467465148948790552744165376"
+        },
+        "bound": 0.0,
+        "display_overflow": false,
+        "dual_constant": {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        "box_correction": {
+          "numerator": "1",
+          "denominator": "13582985290493858492773514283592667786034938469317445497485196697278130927542418487205392083207560592298578262953847383475038725543234929971155548342800628721885763499406390331782864144164680730766837160526223176512798435772129956553355286032203080380775759732320198985094884004069116123084147875437183658467465148948790552744165376"
+        },
+        "residual": [
+          [
+            0,
+            {
+              "numerator": "1",
+              "denominator": "13582985290493858492773514283592667786034938469317445497485196697278130927542418487205392083207560592298578262953847383475038725543234929971155548342800628721885763499406390331782864144164680730766837160526223176512798435772129956553355286032203080380775759732320198985094884004069116123084147875437183658467465148948790552744165376"
+            }
+          ]
+        ],
+        "box_support_point": [
+          [
+            0,
+            {
+              "numerator": "1",
+              "denominator": "1"
+            }
+          ]
+        ],
+        "feasible_existence_proved": false,
+        "arithmetic": "Exact rational inputs and residual correction; directed binary64 display",
+        "scope": "Objective bound for every feasible point of the supplied LP only",
+        "witness": {
+          "schema": "risley.poly_dual.v1",
+          "sense": "lower",
+          "objective": [
+            [
+              0,
+              {
+                "numerator": "1",
+                "denominator": "13582985290493858492773514283592667786034938469317445497485196697278130927542418487205392083207560592298578262953847383475038725543234929971155548342800628721885763499406390331782864144164680730766837160526223176512798435772129956553355286032203080380775759732320198985094884004069116123084147875437183658467465148948790552744165376"
+              }
+            ]
+          ],
+          "eq_rows": [],
+          "eq_rhs": [],
+          "ub_rows": [],
+          "ub_rhs": [],
+          "bounds": [
+            [
+              {
+                "numerator": "1",
+                "denominator": "1"
+              },
+              {
+                "numerator": "1",
+                "denominator": "1"
+              }
+            ]
+          ],
+          "eq_mult": [],
+          "ub_mult": []
+        }
+      }
+    },
+    {
+      "name": "subnormal_upper",
+      "certificate": {
+        "verified": true,
+        "sense": "upper",
+        "exact_bound": {
+          "numerator": "1",
+          "denominator": "13582985290493858492773514283592667786034938469317445497485196697278130927542418487205392083207560592298578262953847383475038725543234929971155548342800628721885763499406390331782864144164680730766837160526223176512798435772129956553355286032203080380775759732320198985094884004069116123084147875437183658467465148948790552744165376"
+        },
+        "bound": 5e-324,
+        "display_overflow": false,
+        "dual_constant": {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        "box_correction": {
+          "numerator": "1",
+          "denominator": "13582985290493858492773514283592667786034938469317445497485196697278130927542418487205392083207560592298578262953847383475038725543234929971155548342800628721885763499406390331782864144164680730766837160526223176512798435772129956553355286032203080380775759732320198985094884004069116123084147875437183658467465148948790552744165376"
+        },
+        "residual": [
+          [
+            0,
+            {
+              "numerator": "1",
+              "denominator": "13582985290493858492773514283592667786034938469317445497485196697278130927542418487205392083207560592298578262953847383475038725543234929971155548342800628721885763499406390331782864144164680730766837160526223176512798435772129956553355286032203080380775759732320198985094884004069116123084147875437183658467465148948790552744165376"
+            }
+          ]
+        ],
+        "box_support_point": [
+          [
+            0,
+            {
+              "numerator": "1",
+              "denominator": "1"
+            }
+          ]
+        ],
+        "feasible_existence_proved": false,
+        "arithmetic": "Exact rational inputs and residual correction; directed binary64 display",
+        "scope": "Objective bound for every feasible point of the supplied LP only",
+        "witness": {
+          "schema": "risley.poly_dual.v1",
+          "sense": "upper",
+          "objective": [
+            [
+              0,
+              {
+                "numerator": "1",
+                "denominator": "13582985290493858492773514283592667786034938469317445497485196697278130927542418487205392083207560592298578262953847383475038725543234929971155548342800628721885763499406390331782864144164680730766837160526223176512798435772129956553355286032203080380775759732320198985094884004069116123084147875437183658467465148948790552744165376"
+              }
+            ]
+          ],
+          "eq_rows": [],
+          "eq_rhs": [],
+          "ub_rows": [],
+          "ub_rhs": [],
+          "bounds": [
+            [
+              {
+                "numerator": "1",
+                "denominator": "1"
+              },
+              {
+                "numerator": "1",
+                "denominator": "1"
+              }
+            ]
+          ],
+          "eq_mult": [],
+          "ub_mult": []
+        }
+      }
+    },
+    {
+      "name": "overflow_exact_only",
+      "certificate": {
+        "verified": true,
+        "sense": "lower",
+        "exact_bound": {
+          "numerator": "10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "denominator": "1"
+        },
+        "bound": null,
+        "display_overflow": true,
+        "dual_constant": {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        "box_correction": {
+          "numerator": "10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "denominator": "1"
+        },
+        "residual": [
+          [
+            0,
+            {
+              "numerator": "10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+              "denominator": "1"
+            }
+          ]
+        ],
+        "box_support_point": [
+          [
+            0,
+            {
+              "numerator": "1",
+              "denominator": "1"
+            }
+          ]
+        ],
+        "feasible_existence_proved": false,
+        "arithmetic": "Exact rational inputs and residual correction; directed binary64 display",
+        "scope": "Objective bound for every feasible point of the supplied LP only",
+        "witness": {
+          "schema": "risley.poly_dual.v1",
+          "sense": "lower",
+          "objective": [
+            [
+              0,
+              {
+                "numerator": "10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+                "denominator": "1"
+              }
+            ]
+          ],
+          "eq_rows": [],
+          "eq_rhs": [],
+          "ub_rows": [],
+          "ub_rhs": [],
+          "bounds": [
+            [
+              {
+                "numerator": "1",
+                "denominator": "1"
+              },
+              {
+                "numerator": "1",
+                "denominator": "1"
+              }
+            ]
+          ],
+          "eq_mult": [],
+          "ub_mult": []
+        }
+      }
+    }
+  ],
+  "tiny_lp_solves": 4,
+  "optical_model_evaluations": 0,
+  "inverse_or_population_runs": 0,
+  "hard_budget_seconds": 60,
+  "lp_time_limit_seconds": 3,
+  "blas_threads": 1,
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "scipy": "1.18.1",
+  "elapsed_seconds": 0.7189999999973224,
+  "source_hashes": {
+    "risley_lattice/poly_dual.py": "78702e7026a3a4e91b4f84c7273378eb86b5a8b63068fc93a1c5393a65e92a35",
+    "experiments/poly_dual_check.py": "ea11b2b1e6870155937322620c07e83cec65e91b31dd0e545ca02e665864f0cb"
+  },
+  "scope": "Exact bounds on supplied finite rational LPs only; no original polynomial feasible-set containment claim"
+}

@@ -1,0 +1,490 @@
+{
+  "status": "pass",
+  "record_file_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "check_script_sha256": "b5a62132cae9721a76dd8ab8528d6c6367c6f369d149be614e8bfbc8b54459f5",
+  "source_hashes": {
+    "experiments\\global_joint_exclusion_2026_11_01\\spectral\\weighted_fourier_collision.py": "76fea87117d3e878981e73666c5ec6a9f1911a8338c7492879dfb0f1bccb249b",
+    "experiments\\global_joint_exclusion_2026_11_01\\spectral\\anisotropic_torus_probe.py": "296719a20f209d06da6178534ba8fa6d160469741a915b7c475762ed028e6aa2",
+    "experiments\\global_joint_exclusion_2026_11_01\\spectral\\anisotropic_weighted_tail.py": "50578ae970a7ef37d15e32f798e4eb851c2593767a751c46182cd900f1ff9a59",
+    "experiments\\global_joint_exclusion_2026_11_01\\spectral\\fourier_cell.py": "39ffe7cf3a0f68304d8b8f7c2d6e7f75a49449d3cad3f7b83de945a42425ce60",
+    "experiments\\global_joint_exclusion_2026_11_01\\spectral\\sampled_sign_cones.py": "d94c0c542887fd86514440d8a0c4712a73aae559438879d854deda3cf0bb9f39",
+    "risley_lattice\\global_hardware_tail.py": "4bf17c822c5ba61a045bdd037973fd356a2dd9b26d094e8662e0e5b165cbfa3d",
+    "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3",
+    "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8"
+  },
+  "exact_finite_hann_identities": 7,
+  "offgrid_finite_interval_response_controls": 18,
+  "numerator_zero_and_pole_controls": 2,
+  "certificate_runs": [
+    {
+      "name": "moderate6",
+      "file": "weighted_fourier_moderate6.json",
+      "strict_gap": {
+        "numerator": 3856064798416405101201911783000042029227604739710987406405,
+        "denominator": 6277101735386680763835789423207666416102355444464034512896
+      },
+      "upper": {
+        "numerator": 57969713492145635498169669957411297147222050452562228409275,
+        "denominator": 6277101735386680763835789423207666416102355444464034512896
+      },
+      "remainder": {
+        "numerator": 769527945634744873825276045318352119,
+        "denominator": 10633823966279326983230456482242756608
+      },
+      "seconds": 3.8418358999770135
+    },
+    {
+      "name": "large_prism_0",
+      "file": "weighted_fourier_large_prism_0.json",
+      "strict_gap": {
+        "numerator": 18233593116796344687409251180812048761305395790068559481685,
+        "denominator": 6277101735386680763835789423207666416102355444464034512896
+      },
+      "upper": {
+        "numerator": 43592185173765695911962330559599290415144259402204656333995,
+        "denominator": 6277101735386680763835789423207666416102355444464034512896
+      },
+      "remainder": {
+        "numerator": 12665156698291143305156460841955957463,
+        "denominator": 10633823966279326983230456482242756608
+      },
+      "seconds": 3.7589170000283048
+    },
+    {
+      "name": "large_prism_1",
+      "file": "weighted_fourier_large_prism_1.json",
+      "strict_gap": {
+        "numerator": 3696085813532907051019099895437322076649534997215869314151,
+        "denominator": 1569275433846670190958947355801916604025588861116008628224
+      },
+      "upper": {
+        "numerator": 11760358759107603098823795539665512717462878800852434639769,
+        "denominator": 1569275433846670190958947355801916604025588861116008628224
+      },
+      "remainder": {
+        "numerator": 4190687147448174632643789719027075485,
+        "denominator": 2658455991569831745807614120560689152
+      },
+      "seconds": 4.689188799995463
+    },
+    {
+      "name": "large_prism_2",
+      "file": "weighted_fourier_large_prism_2.json",
+      "strict_gap": {
+        "numerator": 10127392068369394110766164675635740897961212666362914776807,
+        "denominator": 6277101735386680763835789423207666416102355444464034512896
+      },
+      "upper": {
+        "numerator": 51698386222192646488605417064775598278488442525910301038873,
+        "denominator": 6277101735386680763835789423207666416102355444464034512896
+      },
+      "remainder": {
+        "numerator": 11334147860898871224495478428557010231,
+        "denominator": 5316911983139663491615228241121378304
+      },
+      "seconds": 3.4483966999687254
+    }
+  ],
+  "all_eight_sign_patterns_enumerated": true,
+  "tampering_rejected": [
+    "source",
+    "delta",
+    "kernel_weight",
+    "numerator_response",
+    "record_binding"
+  ],
+  "changed_eta_rejected": true,
+  "changed_prior_rejected": true,
+  "frontier_checkpoint_sha256": "876c1fa3b27a25591274afc28b0cf68c0ec2792c2d2b79d5981b944ca584aad9",
+  "frontier_subboxes_examined": 1836,
+  "actual_frontier_exclusion_witness": {
+    "frontier_id": 51607,
+    "parent_cell": [
+      [
+        {
+          "numerator": -7,
+          "denominator": 2
+        },
+        {
+          "numerator": -1,
+          "denominator": 2
+        }
+      ],
+      [
+        {
+          "numerator": -7,
+          "denominator": 2
+        },
+        {
+          "numerator": -1,
+          "denominator": 2
+        }
+      ],
+      [
+        {
+          "numerator": -7,
+          "denominator": 2
+        },
+        {
+          "numerator": -1,
+          "denominator": 2
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": -3152519739159347,
+          "denominator": 1125899906842624
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": 0,
+          "denominator": 1
+        },
+        {
+          "numerator": 18,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": 0,
+          "denominator": 1
+        },
+        {
+          "numerator": 18,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": 5854679515581645,
+          "denominator": 4503599627370496
+        },
+        {
+          "numerator": 6980579422424269,
+          "denominator": 4503599627370496
+        }
+      ],
+      [
+        {
+          "numerator": 6980579422424269,
+          "denominator": 4503599627370496
+        },
+        {
+          "numerator": 8106479329266893,
+          "denominator": 4503599627370496
+        }
+      ],
+      [
+        {
+          "numerator": 5854679515581645,
+          "denominator": 4503599627370496
+        },
+        {
+          "numerator": 6980579422424269,
+          "denominator": 4503599627370496
+        }
+      ],
+      [
+        {
+          "numerator": 50,
+          "denominator": 1
+        },
+        {
+          "numerator": 125,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": 2,
+          "denominator": 1
+        },
+        {
+          "numerator": 15,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -25,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": 25,
+          "denominator": 4
+        },
+        {
+          "numerator": 25,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -5,
+          "denominator": 1
+        },
+        {
+          "numerator": 5,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -5,
+          "denominator": 1
+        },
+        {
+          "numerator": 5,
+          "denominator": 1
+        }
+      ]
+    ],
+    "excluded_subbox": [
+      [
+        {
+          "numerator": -201,
+          "denominator": 200
+        },
+        {
+          "numerator": -199,
+          "denominator": 200
+        }
+      ],
+      [
+        {
+          "numerator": -201,
+          "denominator": 200
+        },
+        {
+          "numerator": -199,
+          "denominator": 200
+        }
+      ],
+      [
+        {
+          "numerator": -201,
+          "denominator": 200
+        },
+        {
+          "numerator": -199,
+          "denominator": 200
+        }
+      ],
+      [
+        {
+          "numerator": -6,
+          "denominator": 1
+        },
+        {
+          "numerator": -3,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -6,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": 0,
+          "denominator": 1
+        },
+        {
+          "numerator": 6,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": 0,
+          "denominator": 1
+        },
+        {
+          "numerator": 18,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": 5854679515581645,
+          "denominator": 4503599627370496
+        },
+        {
+          "numerator": 6980579422424269,
+          "denominator": 4503599627370496
+        }
+      ],
+      [
+        {
+          "numerator": 6980579422424269,
+          "denominator": 4503599627370496
+        },
+        {
+          "numerator": 8106479329266893,
+          "denominator": 4503599627370496
+        }
+      ],
+      [
+        {
+          "numerator": 5854679515581645,
+          "denominator": 4503599627370496
+        },
+        {
+          "numerator": 6980579422424269,
+          "denominator": 4503599627370496
+        }
+      ],
+      [
+        {
+          "numerator": 50,
+          "denominator": 1
+        },
+        {
+          "numerator": 125,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": 2,
+          "denominator": 1
+        },
+        {
+          "numerator": 15,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -5,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": 25,
+          "denominator": 4
+        },
+        {
+          "numerator": 25,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -5,
+          "denominator": 1
+        },
+        {
+          "numerator": 5,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -5,
+          "denominator": 1
+        },
+        {
+          "numerator": 5,
+          "denominator": 1
+        }
+      ]
+    ],
+    "signs": [
+      -1,
+      -1,
+      -1
+    ],
+    "common_speed_center": {
+      "numerator": 1,
+      "denominator": 1
+    },
+    "speed_radius": {
+      "numerator": 1,
+      "denominator": 200
+    },
+    "old_sign_oracle": "retained",
+    "outside_old_uniform_2p8_cube": true,
+    "old_cube_complement_has_positive_volume": true,
+    "original_frontier_not_mutated": true,
+    "physical_existence_claimed": false
+  },
+  "all_complementary_regions_retained": true,
+  "only_declared_conditional_regions_excluded": true,
+  "runtime_seconds": 67.25703099998645,
+  "candidate_or_generator_read": false,
+  "global_recovery_proved": false
+}

@@ -1,0 +1,90 @@
+{
+  "schema": "isolated_directed_magnitude_cache_controls.v1",
+  "status": "PASS",
+  "gate_source_sha256": "80e4d8cab7bbb9a5ce614b34740df1c444e922082ebb7fe4f9c1002c0f196673",
+  "controls_source_sha256": "02a7633014a97402a7b485c9e31cfea704795b7528730708da6494738e22d521",
+  "record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "partial_certificate_sha256": [
+    "276af75f4d972a65e1e566fb5ae35f705427ba991ba233e9a106da2caabe71f7",
+    "5ca017843a8b47193042a1c8b8aacebf0465be7d102ffe8c76aa0d9cdb38aff2",
+    "b6f0fd1f96abc79a1acfa9ac2de5cf6dcfa3c9215f542152e088f2eb73a71e16"
+  ],
+  "warm_hit_control": true,
+  "returned_nested_mutation_isolated": true,
+  "changed_binding_controls": [
+    {
+      "control": "upper_kernel_source",
+      "result": "rejected_or_cold_verification",
+      "exception": "ValueError",
+      "read_hits": 1
+    },
+    {
+      "control": "upper_verifier_source",
+      "result": "rejected_or_cold_verification",
+      "exception": "ValueError",
+      "read_hits": 1
+    },
+    {
+      "control": "upper_tree",
+      "result": "rejected_or_cold_verification",
+      "exception": "ValueError",
+      "read_hits": 1
+    },
+    {
+      "control": "upper_input",
+      "result": "rejected_or_cold_verification",
+      "exception": "ValueError",
+      "read_hits": 1
+    },
+    {
+      "control": "upper_archived_binary",
+      "result": "rejected_or_cold_verification",
+      "exception": "ValueError",
+      "read_hits": 1
+    },
+    {
+      "control": "positive_tree",
+      "result": "rejected_or_cold_verification",
+      "exception": "ValueError",
+      "read_hits": 1
+    },
+    {
+      "control": "positive_checkpoint",
+      "result": "rejected_or_cold_verification",
+      "exception": "ValueError",
+      "read_hits": 1
+    },
+    {
+      "control": "frozen_record_file",
+      "result": "rejected_or_cold_verification",
+      "exception": "ValueError",
+      "read_hits": 1
+    },
+    {
+      "control": "aggregate_source",
+      "result": "rejected_or_cold_verification",
+      "exception": "ColdVerificationReached",
+      "read_hits": 1
+    },
+    {
+      "control": "embedded_upper_leaf",
+      "result": "rejected_or_cold_verification",
+      "exception": "ColdVerificationReached"
+    },
+    {
+      "control": "record_payload",
+      "result": "rejected_or_cold_verification",
+      "exception": "ColdVerificationReached"
+    },
+    {
+      "control": "certificate_payload",
+      "result": "rejected_or_cold_verification",
+      "exception": "ColdVerificationReached"
+    }
+  ],
+  "frozen_evidence_files_modified": false,
+  "scope": "Cache mechanics only; sentinel setup is not a scientific proof or a real cold replay",
+  "mathematical_proofs_replayed_in_this_control": false,
+  "seconds": 21.526330700027756,
+  "global_recovery_proved": false
+}

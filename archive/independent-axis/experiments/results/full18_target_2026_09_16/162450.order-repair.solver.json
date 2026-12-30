@@ -1,0 +1,194 @@
+{
+  "case": 162450,
+  "seed0": 424242,
+  "x18": [
+    -2.418706438359864,
+    1.9557396077895017,
+    0.14999999999998015,
+    -17.10815979196666,
+    -6.687446020825378,
+    0.02138987062748941,
+    7.3170491890191505,
+    13.960489357449378,
+    4.419916756447498,
+    1.3433166101153464,
+    1.734968055705021,
+    1.3305986317226692,
+    100.96711861301307,
+    12.546146174359592,
+    8.527674338161836,
+    7.865714017899411,
+    4.312390067136879,
+    0.24517538826082297
+  ],
+  "mse": 5.459981509901538e-24,
+  "physical": {
+    "status": "certified_admissible",
+    "n_points": 1600,
+    "retained_samples": 1600,
+    "all_samples": true,
+    "margins": {
+      "tir": 0.7143291651071129,
+      "fwd": 0.9354965546502948,
+      "graze": 0.9658139056990748
+    }
+  },
+  "stages": [
+    {
+      "stage": "frozen-pilot-estimate",
+      "info": null,
+      "seconds": 0.0,
+      "unmasked_canonical_mse": 1.978818156511527e-08,
+      "physical": {
+        "status": "certified_admissible",
+        "n_points": 1600,
+        "retained_samples": 1600,
+        "all_samples": true,
+        "margins": {
+          "tir": 0.71476994961204,
+          "fwd": 0.9356471923759005,
+          "graze": 0.9658402479382655
+        }
+      }
+    },
+    {
+      "stage": "order-(0, 2, 1)/all18",
+      "info": {
+        "accepted": true,
+        "nfev": 74,
+        "message": "`ftol` termination condition is satisfied.",
+        "prefix_points": 200,
+        "baseline_mse": 2.716095824255057,
+        "proposal_mse": 0.004479097840809941,
+        "accuracy_certified": false
+      },
+      "seconds": 4.297000000005937,
+      "unmasked_canonical_mse": 0.004479097840809941,
+      "physical": {
+        "status": "certified_admissible",
+        "n_points": 1600,
+        "retained_samples": 1600,
+        "all_samples": true,
+        "margins": {
+          "tir": 0.6622152621281234,
+          "fwd": 0.944182369079207,
+          "graze": 0.9524173980465054
+        }
+      }
+    },
+    {
+      "stage": "order-(1, 0, 2)/all18",
+      "info": {
+        "accepted": true,
+        "nfev": 155,
+        "message": "`xtol` termination condition is satisfied.",
+        "prefix_points": 200,
+        "baseline_mse": 1.5358121753774032,
+        "proposal_mse": 4.702103922421525e-09,
+        "accuracy_certified": false
+      },
+      "seconds": 5.889999999999418,
+      "unmasked_canonical_mse": 4.702103922421525e-09,
+      "physical": {
+        "status": "certified_admissible",
+        "n_points": 1600,
+        "retained_samples": 1600,
+        "all_samples": true,
+        "margins": {
+          "tir": 0.7143587744628811,
+          "fwd": 0.9351038244155339,
+          "graze": 0.9657983099922678
+        }
+      }
+    },
+    {
+      "stage": "order-(1, 2, 0)/all18",
+      "info": {
+        "accepted": true,
+        "nfev": 42,
+        "message": "`xtol` termination condition is satisfied.",
+        "prefix_points": 200,
+        "baseline_mse": 2.6419510869272607,
+        "proposal_mse": 5.459981509901538e-24,
+        "accuracy_certified": false
+      },
+      "seconds": 6.5,
+      "unmasked_canonical_mse": 5.459981509901538e-24,
+      "physical": {
+        "status": "certified_admissible",
+        "n_points": 1600,
+        "retained_samples": 1600,
+        "all_samples": true,
+        "margins": {
+          "tir": 0.7143291651071129,
+          "fwd": 0.9354965546502948,
+          "graze": 0.9658139056990748
+        }
+      }
+    },
+    {
+      "stage": "order-(2, 0, 1)/all18",
+      "info": {
+        "accepted": true,
+        "nfev": 62,
+        "message": "`xtol` termination condition is satisfied.",
+        "prefix_points": 200,
+        "baseline_mse": 5.886766076736373,
+        "proposal_mse": 0.004101125419767391,
+        "accuracy_certified": false
+      },
+      "seconds": 7.843000000008033,
+      "unmasked_canonical_mse": 0.004101125419767391,
+      "physical": {
+        "status": "certified_admissible",
+        "n_points": 1600,
+        "retained_samples": 1600,
+        "all_samples": true,
+        "margins": {
+          "tir": 0.647521068353755,
+          "fwd": 0.9338597114972472,
+          "graze": 0.9559871020171327
+        }
+      }
+    },
+    {
+      "stage": "order-(2, 1, 0)/all18",
+      "info": {
+        "accepted": true,
+        "nfev": 79,
+        "message": "`xtol` termination condition is satisfied.",
+        "prefix_points": 200,
+        "baseline_mse": 4.607822471708509,
+        "proposal_mse": 0.004410256029860156,
+        "accuracy_certified": false
+      },
+      "seconds": 12.125,
+      "unmasked_canonical_mse": 0.004410256029860156,
+      "physical": {
+        "status": "certified_admissible",
+        "n_points": 1600,
+        "retained_samples": 1600,
+        "all_samples": true,
+        "margins": {
+          "tir": 0.6634787546149422,
+          "fwd": 0.9437720581485027,
+          "graze": 0.9527817098861521
+        }
+      }
+    }
+  ],
+  "seconds": 12.156000000002678,
+  "complete": true,
+  "source_hashes": {
+    "experiments/physical_weak_order_repair.py": "2d7553e8564967060c566637b257ff724a8d71c4cb368d4c4d45135dfd7a932b",
+    "risley_lattice/model.py": "4422748bd8b979c75503191f1fe44ec336b457a24bd48ecb50bcc6af78b34d8e",
+    "reverse_problem_v2/core.py": "7e25bc358413cabc991b970624fc9125f63b8266b0b922e104d69930dfa2c4a6",
+    "risley_lattice/separable.py": "a4e60662ad8659ad823b00d2b9c80117e89a3924108b8ee08b1637487c982119",
+    "risley_lattice/precision.py": "80233fd353bc9d4ccba1e9e76ba9cf758886eb05efa0c5e372ee9e21514ea1d1",
+    "risley_lattice/solve.py": "82b46cd95e52ddb3eb9b4ddcf148c7f34f2d73595192febfdc502fa00f0fe6b5",
+    "risley_lattice/fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed"
+  },
+  "all18_released": true,
+  "truth_read_by_worker": false,
+  "numerical_accuracy_certified": false
+}

@@ -1,0 +1,142 @@
+{
+ "case": 0,
+ "eta": 1e-05,
+ "tol_scaled": 0.01,
+ "max_boxes": 5000,
+ "runs": {
+  "full_prior": {
+   "processed": 5001,
+   "excluded": 2487,
+   "by": {
+    "pretest": 2273,
+    "lp": 214
+   },
+   "survivors": 0,
+   "pending": 28,
+   "max_depth": 41,
+   "truth_boxes_seen": 3,
+   "pending_median_scaled_width": [
+    0.25,
+    1.0,
+    1.0,
+    0.25,
+    0.25,
+    0.0938,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.125,
+    0.25,
+    1.0,
+    1.0
+   ],
+   "time_s": 24.6
+  },
+  "tir_free_subprior": {
+   "processed": 5002,
+   "excluded": 2492,
+   "by": {
+    "pretest": 520,
+    "lp": 1972
+   },
+   "survivors": 0,
+   "pending": 19,
+   "max_depth": 38,
+   "truth_boxes_seen": 3,
+   "pending_median_scaled_width": [
+    0.5,
+    0.5,
+    0.5,
+    0.3056,
+    0.3056,
+    0.3056,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.085,
+    0.085,
+    1.0,
+    1.0
+   ],
+   "time_s": 27.3
+  },
+  "oracle_speeds_fixed": {
+   "processed": 5000,
+   "excluded": 2493,
+   "by": {
+    "pretest": 251,
+    "lp": 2242
+   },
+   "survivors": 0,
+   "pending": 15,
+   "max_depth": 32,
+   "truth_boxes_seen": 5,
+   "pending_median_scaled_width": [
+    0.0,
+    0.0,
+    0.0,
+    0.25,
+    0.25,
+    0.25,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.5,
+    0.5,
+    1.0,
+    1.0,
+    0.25,
+    0.125,
+    1.0,
+    1.0
+   ],
+   "time_s": 29.1
+  },
+  "oracle_speeds_phases_fixed": {
+   "processed": 5002,
+   "excluded": 2493,
+   "by": {
+    "pretest": 96,
+    "lp": 2397
+   },
+   "survivors": 0,
+   "pending": 17,
+   "max_depth": 38,
+   "truth_boxes_seen": 8,
+   "pending_median_scaled_width": [
+    0.0,
+    0.0,
+    0.0,
+    0.25,
+    0.25,
+    0.25,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    0.5,
+    1.0,
+    1.0,
+    0.125,
+    0.125,
+    1.0,
+    1.0
+   ],
+   "time_s": 29.4
+  }
+ },
+ "_mode": "search",
+ "_time_s": 110.5
+}

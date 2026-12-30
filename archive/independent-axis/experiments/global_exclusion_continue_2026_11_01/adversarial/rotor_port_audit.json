@@ -1,0 +1,69 @@
+{
+  "input_state_sha256": "d2f8fa3d91995d730211bb7c2fc640120b7ab32105991eea916359782acd47df",
+  "source_record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "prisms": [
+    {
+      "prism": 0,
+      "branches": [
+        {
+          "sign": -1,
+          "rows": 803,
+          "zero_rotor_feasible_at_every_speed": true,
+          "radius_1_over_50_circle_retained_at_every_speed": true
+        },
+        {
+          "sign": 1,
+          "rows": 803,
+          "zero_rotor_feasible_at_every_speed": true,
+          "radius_1_over_50_circle_retained_at_every_speed": true
+        }
+      ]
+    },
+    {
+      "prism": 1,
+      "branches": [
+        {
+          "sign": -1,
+          "rows": 803,
+          "zero_rotor_feasible_at_every_speed": true,
+          "radius_1_over_50_circle_retained_at_every_speed": true
+        },
+        {
+          "sign": 1,
+          "rows": 803,
+          "zero_rotor_feasible_at_every_speed": true,
+          "radius_1_over_50_circle_retained_at_every_speed": true
+        }
+      ]
+    },
+    {
+      "prism": 2,
+      "branches": [
+        {
+          "sign": -1,
+          "rows": 803,
+          "zero_rotor_feasible_at_every_speed": true,
+          "radius_1_over_50_circle_retained_at_every_speed": true
+        },
+        {
+          "sign": 1,
+          "rows": 803,
+          "zero_rotor_feasible_at_every_speed": true,
+          "radius_1_over_50_circle_retained_at_every_speed": true
+        }
+      ]
+    }
+  ],
+  "no_speed_exclusion_possible_from_these_disk_halfplanes": true,
+  "collective_wedge_cut_also_insufficient_for_these_marginals": true,
+  "scope": "Exact weakness of the existing marginal rotor-disk outer problem, not feasibility of the joint optical system",
+  "note": "Radius 1/50 exceeds the data-derived collective wedge lower threshold 8333/500000. If its full circle remains in every rectangle, even that collective cut leaves every speed feasible in this marginal rotor problem. Joint optical correlations remain necessary.",
+  "source_hashes": {
+    "experiments\\global_exclusion_continue_2026_11_01\\adversarial\\rotor_port_audit.py": "a4094fba5d41896c8db7ffe3f72f6e815fd3971053bad318d7b8bded9aa93383",
+    "risley_lattice\\reduced_transfer_graph.py": "7f49f2405f753d6d844625aceced39d50f50af57ff120e13424a8d2e61822d22",
+    "risley_lattice\\reduced_rotor_ports.py": "aa431698344f329e117a3553343fe0b5398455796a8efe284f179f72b49ff9c4"
+  },
+  "new_optical_contractions": 0,
+  "truth_read": false,
+  "global_recovery_proved": false
+}

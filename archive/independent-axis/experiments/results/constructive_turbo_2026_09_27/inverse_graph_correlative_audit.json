@@ -1,0 +1,81 @@
+{
+  "status": "PASS",
+  "independent_method": "union-find forest plus induced-subtree BFS",
+  "source_sha256": {
+    "risley_lattice\\correlative_cover.py": "80f756db886d89d3581a3b0a6088d045ef5739364ec71122f0d9715a37a2b56d",
+    "risley_lattice\\reduced_transfer_graph.py": "7f49f2405f753d6d844625aceced39d50f50af57ff120e13424a8d2e61822d22",
+    "risley_lattice\\algebraic_graph.py": "900bbeff4c091fe035cb865296faa3db96ce4acbf8bd402cd18477255113550e",
+    "experiments\\inverse_graph_correlative_audit_2026_09_27.py": "0258ae549978b1c8a96d1a4168ac760dd5c71e1758de01291f55334e221ac9ab"
+  },
+  "results": [
+    {
+      "variables": 129,
+      "bags": 82,
+      "supports": 161,
+      "forest_components": 1,
+      "largest_bag": 30,
+      "incidence_count": 880,
+      "supports_covered": true,
+      "running_intersection_by_bfs": true,
+      "maximal_bags_checked": true,
+      "samples": 1,
+      "exact_bound_normalization_possible": true,
+      "local_ball_descriptors_valid": true,
+      "largest_order2_moment_size": 496,
+      "summed_order2_psd_entries": 1673299,
+      "cover_sha256": "e3e958b4d15842606012647154ba2422046c0f915db57d95e994267d70c38aa2"
+    },
+    {
+      "variables": 903,
+      "bags": 611,
+      "supports": 1394,
+      "forest_components": 1,
+      "largest_bag": 50,
+      "incidence_count": 7299,
+      "supports_covered": true,
+      "running_intersection_by_bfs": true,
+      "maximal_bags_checked": true,
+      "samples": 10,
+      "exact_bound_normalization_possible": true,
+      "local_ball_descriptors_valid": true,
+      "largest_order2_moment_size": 1326,
+      "summed_order2_psd_entries": 21773179,
+      "cover_sha256": "75803256fea06a51b61415dd08a0d9be732438541ff3c20ee7293e73b03e0a8c"
+    },
+    {
+      "variables": 17243,
+      "bags": 12014,
+      "supports": 27424,
+      "forest_components": 1,
+      "largest_bag": 39,
+      "incidence_count": 145173,
+      "supports_covered": true,
+      "running_intersection_by_bfs": true,
+      "maximal_bags_checked": true,
+      "samples": 200,
+      "exact_bound_normalization_possible": true,
+      "local_ball_descriptors_valid": true,
+      "largest_order2_moment_size": 820,
+      "summed_order2_psd_entries": 368544117,
+      "cover_sha256": "3a510399c6a150aa9d5735ebf1446135a5a708b8de2883c4fb4f8d915f7b7974"
+    }
+  ],
+  "controls": [
+    {
+      "name": "All 1024 labelled five-variable simple graphs, two core choices",
+      "builds": 2048,
+      "compressed_covers": 2048,
+      "passed": true
+    },
+    {
+      "name": "Every rooted tree on triangle edge bags rejected",
+      "count": 9,
+      "passed": true
+    }
+  ],
+  "optical_records_evaluated": 0,
+  "numerical_forward_calls": 0,
+  "sparse_SOS_hierarchy_implemented": false,
+  "local_balls_are_descriptors_only": true,
+  "finite_order_exactness_or_practical_global_inversion_claimed": false
+}

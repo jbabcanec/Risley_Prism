@@ -1,0 +1,39 @@
+{
+  "status": "pass",
+  "source_sha256": "b2ca7cd0b17d40b079a5e5cd612da2ed5dcc439530d57b81093d2af5604a080c",
+  "graph_sha256": "c10aa08a67079caeac5b603708d31af0b549dfa4ab30aaf172d67492ae60df06",
+  "exact_polynomial_identity_count": 7,
+  "numerical_original_model_parity": {
+    "physical_trials": 2497,
+    "max_absolute_discrepancy": 6.252776074688882e-13,
+    "used_as_proof": false
+  },
+  "full_record_exact_candidate_checks": [
+    {
+      "bits": 128,
+      "max_output_radius": "24773/340282366920938463463374607431768211456",
+      "max_record_residual_upper": "62895937507001201826548839803/340282366920938463463374607431768211456",
+      "positive_physical_margin": "261130710701529066680020942652634412791/340282366920938463463374607431768211456"
+    },
+    {
+      "bits": 192,
+      "max_output_radius": "61269/12554203470773361527671578846415332832204710888928069025792",
+      "max_record_residual_upper": "580112631233840364947847075649865743059982999259/3138550867693340381917894711603833208051177722232017256448",
+      "positive_physical_margin": "4817011390096994700582396554327137367918266318040210881551/6277101735386680763835789423207666416102355444464034512896"
+    }
+  ],
+  "tampering_rejected": [
+    "source",
+    "record",
+    "prior_claim",
+    "target",
+    "promotion",
+    "stage_bound",
+    "bytes",
+    "candidate_header",
+    "changed_native_prior"
+  ],
+  "exact_native_unknowns": 18,
+  "original_prior_headers_preserved": true,
+  "global_recovery_proved": false
+}

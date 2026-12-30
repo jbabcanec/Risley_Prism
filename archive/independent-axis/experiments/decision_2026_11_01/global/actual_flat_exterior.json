@@ -1,0 +1,313 @@
+{
+  "status": "unresolved",
+  "model": "independent_axis",
+  "grid": "ideal_k_over_20",
+  "input_sha256": "31ebfe77e66ca381f302d9e81ebfd1ec5e2dde38d51649ab1d891a0e23a9e65c",
+  "input_binding": {
+    "model": "independent_axis",
+    "grid": "ideal_k_over_20",
+    "prior_profile": "original_binary64",
+    "observations": [
+      [
+        0,
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      [
+        1,
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    ],
+    "eta": [
+      1,
+      10000000
+    ],
+    "candidate_native": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        125,
+        1
+      ],
+      [
+        17,
+        2
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "native_tolerances": [
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        18,
+        1
+      ],
+      [
+        18,
+        1
+      ],
+      [
+        18,
+        1
+      ],
+      [
+        18,
+        1
+      ],
+      [
+        18,
+        1
+      ],
+      [
+        18,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        1000
+      ],
+      [
+        13,
+        2
+      ],
+      [
+        25,
+        1
+      ],
+      [
+        25,
+        1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "exterior_sample_indices": [
+      0,
+      1
+    ]
+  },
+  "source_hashes": {
+    "risley_lattice/global_decision.py": "0a3898ac9ebcf085bf632469a57327637e9e9eb11aecf954293c75c2db9589b4",
+    "risley_lattice/decision_clock.py": "ed99e05620168b5d883cb061e098e4cfa246e9e5d9bd8abb66b2a2bc4f5ea43c",
+    "risley_lattice/exact_smt_graph.py": "8dc49da4319524bca7f94097e69b4fc53e7ac9b65d9fe456c18ba6128b1b4930",
+    "risley_lattice/exact_native_accuracy.py": "2ae1759e065f9a25e4ff87a70b0d5a9949540228029c9d703f694d438164d190",
+    "risley_lattice/exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+    "risley_lattice/exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+    "risley_lattice/fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+    "risley_lattice/ivx.py": "1660e66726502a2cca811da006f06ba767d95ed228a7d48cfc538a2a1acd8f8b"
+  },
+  "parameters": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.5,
+    1.5,
+    1.5,
+    125.0,
+    8.5,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "parameter_interpretation": "Exact rationals in input_binding define the delivered native vector",
+  "full_original_prior": true,
+  "local_truth_box_used": false,
+  "physical_unknowns_in_competitor": 18,
+  "global_accuracy_proved": false,
+  "original_domain_inconsistency_proved": false,
+  "accuracy_impossible_proved": false,
+  "backend_invocations": 1,
+  "backend_controls": {
+    "timeout_ms": 3000,
+    "memory_mb": 512,
+    "hard_wall_seconds": 6
+  },
+  "candidate_compatibility": {
+    "status": "proved_compatible",
+    "method": "ideal_clock_interval_point",
+    "grid": "ideal_k_over_20",
+    "all_supplied_samples": true,
+    "margins": {
+      "tir": 0.999999999999999,
+      "fwd": 0.9999999999999923,
+      "graze": 0.999999999999999
+    },
+    "residual_upper": 1.170250000000294e-12,
+    "residual_lower": 0.0,
+    "arithmetic_assumptions": "ivx A-fp and A-libm; exact rational time and data enclosures"
+  },
+  "full_prior_exterior": {
+    "logic": "QF_NRA",
+    "input_sha256": "7959c69105b7f531149b84602a76d65f78ff35cd3d8a6a8ae3aa859affaf172d",
+    "independent_unsat_proof": false,
+    "optical_forward_evaluations": 0,
+    "inverse_optimizer_calls": 0,
+    "archive_records_read": 0,
+    "z3_version": "Z3 5.1.0.0",
+    "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+    "status": "unknown",
+    "procedure": "qfnra-nlsat",
+    "validation": {
+      "validated_ast_nodes": 1036,
+      "quantifier_count": 0
+    },
+    "exact_arithmetic": true,
+    "zero_accuracy": 0,
+    "randomized_witnesses": false,
+    "timeout_ms": 3000,
+    "z3_memory_limit_mb": 512,
+    "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+    "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+    "seconds": 3.2660000000032596,
+    "reason": "timeout",
+    "process_seconds": 3.452999999979511,
+    "hard_wall_seconds": 6,
+    "query_sha256": "7959c69105b7f531149b84602a76d65f78ff35cd3d8a6a8ae3aa859affaf172d",
+    "sample_indices": [
+      0,
+      1
+    ],
+    "active_exterior_sides": [
+      {
+        "coordinate": 12,
+        "native_name": "d_W",
+        "side": "lower",
+        "strict": true,
+        "threshold": [
+          124999,
+          1000
+        ]
+      },
+      {
+        "coordinate": 12,
+        "native_name": "d_W",
+        "side": "upper",
+        "strict": true,
+        "threshold": [
+          125001,
+          1000
+        ]
+      }
+    ],
+    "full_record_query": true,
+    "subset_unsat_suffices": true,
+    "sat_subset_is_not_full_record_witness": true,
+    "independent_certificate": false
+  },
+  "stage": "global_exterior",
+  "reason": "Original-prior exterior has not been excluded",
+  "test_seconds": 3.5794027999509126
+}

@@ -1,0 +1,27 @@
+{
+  "record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "certificate_sha256": "b1929d874cb3603dcc6a94018c1a233ba2f39f218d5961acd95a45d86a057143",
+  "ports": 400,
+  "minimum_last_step_lower": "82750428477203023619596655/8726933260343104354910208",
+  "minimum_last_step_lower_approx": 9.482188760768596,
+  "maximum_radius_approx": 95.24035990656135,
+  "exact_algebra_controls": 2,
+  "gain_bernstein_cells": 3,
+  "tamper_controls": [
+    "record_eta",
+    "record_clock",
+    "record_prior_lower",
+    "record_positions",
+    "stored_cut",
+    "query_definition",
+    "query_bound",
+    "query_eta",
+    "query_observation"
+  ],
+  "no_travel_direction_assumption": true,
+  "physical_ranges_not_yet_contracted": true,
+  "candidate_used_only_for_existing_accuracy_target": true,
+  "truth_used": false,
+  "global_recovery_proved": false,
+  "runner_sha256": "51875cdef1c1d66eb2a8d5398941f573759c8e1068aff5a4f3267a5bede7ceea"
+}

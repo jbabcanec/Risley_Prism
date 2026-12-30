@@ -1,0 +1,685 @@
+\documentclass[11pt,aspectratio=169]{beamer}
+\usetheme{Boadilla}
+\usecolortheme{seahorse}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\graphicspath{{figures/}}
+
+\newcommand{\eps}{\bar\varepsilon}
+\setbeamerfont{title}{series=\bfseries}
+\setbeamerfont{frametitle}{series=\bfseries}
+
+\title{Blind Parameter Recovery for Risley Prism Systems}
+\author{Joseph Babcanec}
+\date{August 2026}
+
+\begin{document}
+
+\begin{frame}
+  \titlepage
+\end{frame}
+
+%======================================================================
+\begin{frame}{The machine}
+  \begin{columns}
+    \column{0.55\textwidth}
+    \begin{itemize}
+      \setlength\itemsep{1.5ex}
+      \item Spinning glass wedges in a laser beam.
+      \item Each wedge deflects the beam by a small angle.  Spinning
+        sweeps that deflection in a circle.
+      \item Several wedges at different speeds draw dense closed
+        curves on the target.
+    \end{itemize}
+    \column{0.42\textwidth}
+    \includegraphics[width=\textwidth]{schematic.pdf}
+  \end{columns}
+  \vspace{1.5ex}
+  The machine is 18 numbers ($P=3$ prisms; $4P+6$ in general):
+  {\small
+  \[
+  \theta = [\,
+  \underbrace{N_1,N_2,N_3}_{\text{speeds (3)}},\
+  \underbrace{\alpha_{x,1},\alpha_{x,2},\alpha_{x,3}}_{\text{wedge
+  tilts (3)}},\
+  \underbrace{\alpha_{y,1},\alpha_{y,2},\alpha_{y,3}}_{\text{wedge
+  orientations (3)}},\
+  \underbrace{n_{g,1},n_{g,2},n_{g,3}}_{\text{glass (3)}},\
+  \underbrace{d_W,\,\delta}_{\text{layout (2)}},\
+  \underbrace{b_{\alpha x},b_{\alpha y},b_{px},b_{py}}_{\text{beam
+  (4)}}\,]
+  \]}
+\end{frame}
+
+%======================================================================
+\begin{frame}{The forward problem}
+  Given $\theta$, compute the scan.  Ben Campbell (my professor)
+  and I built this when I was an undergraduate: an iteration cycle
+  through the stack.  Refract at a face, propagate on a straight
+  line to the next face, repeat for all $2P$ faces, intersect with
+  the workpiece:
+  \[
+  s_{k+1} = \mathrm{propagate}_k\bigl(\mathrm{refract}_k(s_k)\bigr),
+  \qquad k = 1, \dots, 2P,
+  \]
+  vectorized over time.  Exact, about a millisecond per scan.  The
+  forward problem was already solved in the literature; ours was an
+  independent rediscovery.  It mattered anyway: this model
+  generated the $10^{6}$ training patterns for the machine-learning
+  attempts on the inverse problem, and every later stage fits and
+  certifies against it.
+  \vspace{0.5ex}
+
+  Note for later: face $i$ sits at rotation angle
+  $\varphi_i(t) = 2\pi N_i t + \alpha_{y,i}\cdot\frac{\pi}{180}$.
+  The orientation enters only as a phase offset; the tilt only as a
+  magnitude.
+  \vspace{0.5ex}
+
+  \begin{alertblock}{Total internal reflection}
+    About 1 in 15 random draws hits TIR mid-scan; the trace jumps
+    and the map is not smooth there.  The method detects and masks
+    those samples.
+  \end{alertblock}
+\end{frame}
+
+%======================================================================
+\begin{frame}{The inverse problem}
+  Given only the observed scan, recover all 18 parameters.  No
+  nominal design, no calibration target, no control over the
+  hardware.
+  \vspace{1ex}
+
+  \centering
+  \includegraphics[width=0.93\textwidth]{hero.pdf}
+\end{frame}
+
+%======================================================================
+\begin{frame}{First attempt: peak picking and enumeration}
+  Plan: FFT the data, take the three largest peaks as the speeds.
+  This fails for three reasons.
+  \begin{itemize}
+    \setlength\itemsep{1.2ex}
+    \item The largest peaks are often harmonics or mixing products,
+      not fundamentals.  Patch: try all $\binom{8}{3}$ triples of
+      the top eight peaks.
+    \item A magnitude spectrum cannot distinguish rotation
+      directions.  Patch: try all $2^{3}$ sign patterns.
+    \item Spectral phases appeared corrupted by bin discretization,
+      so wedge angles could not be read.  Patch: grid over angles,
+      $9^{3}$ cells.
+  \end{itemize}
+  \vspace{1ex}
+  Hard cases took about 30 minutes and still failed about half the
+  time.
+\end{frame}
+
+%======================================================================
+\begin{frame}{Second attempt: neural networks}
+  \begin{itemize}
+    \setlength\itemsep{1.2ex}
+    \item AngleNet, trained on $10^{6}$ simulated patterns,
+      predicted the six wedge angles from spectral features.
+    \item RemainNet predicted glass, layout, and beam.
+    \item All candidate triples and signs (about 450) got a quick
+      polish; survivors went to a trust-region solve on the exact
+      model.
+  \end{itemize}
+  \vspace{1.5ex}
+  The initialization landed in the correct basin about 30\% of the
+  time.  When it landed, the solver reached $10^{-11}$ every time.
+  \vspace{1.5ex}
+  \begin{block}{Diagnosis}
+    Optimization was not the problem.  Initialization was.  From a
+    good start the problem is easy.  We could not produce good
+    starts.
+  \end{block}
+\end{frame}
+
+%======================================================================
+\begin{frame}{The structure of the pattern}
+  \begin{columns}
+    \column{0.55\textwidth}
+    Each prism contributes a deflection of roughly fixed size that
+    rotates at that prism's speed.  The spot is, to first
+    approximation, the tip of three rotating arms laid end to end.
+    Epicycles.
+    \vspace{2ex}
+
+    Complex numbers represent rotation directly.  That suggests the
+    right coordinates.
+    \column{0.42\textwidth}
+    \includegraphics[width=\textwidth]{epicycles.pdf}
+  \end{columns}
+\end{frame}
+
+%======================================================================
+\begin{frame}{Why complex numbers}
+  An arm of length $a$ rotating at speed $N$ traces
+  $(a\cos 2\pi N t,\ a\sin 2\pi N t)$.  Pair the coordinates as one
+  complex number and the arm is one term:
+  \[
+  z(t) \;=\; x(t) + i\,y(t)
+  \qquad\Longrightarrow\qquad
+  \text{one arm} \;=\; a\,e^{2\pi i N t}.
+  \]
+  \vspace{0.5ex}
+  Two consequences.
+  \begin{enumerate}
+    \setlength\itemsep{1.5ex}
+    \item Sums of rotations become sums of complex exponentials.
+      The scan is a Fourier series with a small number of
+      frequencies.
+    \item Rotation direction becomes the sign of the frequency.  A
+      real FFT of $x$ alone sees
+      $\cos 2\pi N t = \cos 2\pi(-N)t$ and cannot distinguish the
+      two.  That is why the first attempt needed the $2^{3}$ sign
+      enumeration.  The complex signal removes it.
+  \end{enumerate}
+\end{frame}
+
+%======================================================================
+\begin{frame}{The spectrum is a lattice}
+  Snell's law is nonlinear, so the arms mix.  Mixing rotations at
+  $N_1, N_2, N_3$ produces frequencies at integer combinations:
+  \[
+  z(t) \;=\; \sum_{k\in\mathbb{Z}^{3}} c_{k}\,
+  e^{2\pi i\,(k_1 N_1 + k_2 N_2 + k_3 N_3)\,t}.
+  \]
+  \centering
+  \includegraphics[width=0.58\textwidth]{lattice_spectrum.pdf}
+
+  \raggedright
+  Spectrum of a battery instance, generators marked.  The extra
+  peaks that confused the FFT approach are lattice points.
+\end{frame}
+
+%======================================================================
+\begin{frame}{Theorem 1, needed for selection: the lattice is exact}
+  Everything downstream requires that every observed line is an
+  integer combination of the speeds.  If that held only
+  approximately, generator selection would be guesswork.  So it had
+  to be proved for the exact model, not the paraxial approximation.
+  \vspace{1.5ex}
+  \begin{block}{Lattice theorem (proved)}
+    Away from the TIR set, the analytic signal of the exact model
+    is quasi-periodic on the integer lattice generated by the
+    signed speeds, with fast-decaying coefficients.
+  \end{block}
+  \vspace{1.5ex}
+  The TIR exception is part of the statement because random testing
+  falsified the smooth version.
+\end{frame}
+
+%======================================================================
+\begin{frame}{Theorem 2, needed to replace the grids: angle readout}
+  From the forward model,
+  $\varphi_i(t) = 2\pi N_i t + \alpha_{y,i}\cdot\frac{\pi}{180}$.
+  A phase offset of the rotation passes unchanged into the phase of
+  the spectral line at $N_i$.
+  \vspace{1ex}
+  \begin{itemize}
+    \setlength\itemsep{1.5ex}
+    \item The phase of prism $i$'s fundamental line equals
+      $\alpha_{y,i}$, up to one decidable flip.  Proved.
+    \item The amplitude of that line determines $\alpha_{x,i}$
+      through an odd cubic law.  Proved, invertible.
+  \end{itemize}
+  \vspace{1ex}
+  Nine of the eighteen parameters are read directly from the
+  spectrum.  The angle grid, the triple search, and the sign
+  enumeration are each removed by a proved statement, not by more
+  compute.
+\end{frame}
+
+%======================================================================
+\begin{frame}{Theorem 3, needed to avoid a trap: generator selection}
+  Candidate generators cannot be chosen by fit quality.  A finer
+  lattice (for example $N_1/2$) spans a superset of the regressors,
+  so it never fits worse.  We proved this after a subharmonic
+  fooled an early version.
+  \vspace{1.5ex}
+
+  Selection instead scores each candidate by how much of the
+  observed amplitude it explains at low lattice order.  This
+  coverage score decides, and it is computable.
+\end{frame}
+
+%======================================================================
+\begin{frame}{The algorithm}
+  \begin{enumerate}
+    \setlength\itemsep{1.0ex}
+    \item Mask the TIR samples.
+    \item Estimate spectral lines.
+    \item Choose the three generators.
+    \item Read orientations from phases, tilts from amplitudes;
+      initialize the other nine.
+    \item One Newton solve on the exact model.
+  \end{enumerate}
+  \vspace{1.5ex}
+  Each step is licensed by one of the statements just proved.  The
+  next slides take each step in turn and run it on one instance:
+  battery case 1, whose true parameters are
+  \[
+  N = (-2.2475,\ 0.9794,\ -0.2291)\ \text{Hz},
+  \]
+  \[
+  \alpha_x = (-4.66,\ -5.22,\ 10.46)^\circ,
+  \qquad
+  \alpha_y = (14.59,\ -11.62,\ 5.50)^\circ,
+  \]
+  with glass $(1.449, 1.783, 1.760)$, layout
+  $d_W = 145.38$, $\delta = 11.79$, and a beam off axis.  The
+  algorithm sees only the 200 sampled positions.
+\end{frame}
+
+%======================================================================
+\begin{frame}{Step 1: mask the TIR samples}
+  \textbf{What it does.}  Find the samples where the trace jumps and
+  drop them.  A running comparison of consecutive positions against
+  the typical scale flags them; no threshold tuning per instance.
+  \vspace{1ex}
+
+  \textbf{Why it is allowed, and required.}  The TIR proposition
+  says the model is smooth in the parameters and in time
+  \emph{except} on the TIR set, where the radicand in the refraction
+  formula is clamped.  Every later statement, the lattice theorem
+  included, carries that same exception.  Keeping those samples
+  would feed the line estimator data the theory does not cover.
+  \vspace{1ex}
+
+  \textbf{On a real instance.}  Case 1 has no TIR crossing, so
+  nothing is masked.  Case 10 does:
+  \begin{center}
+  \begin{tabular}{@{}lll@{}}
+    \toprule
+    & masked samples & spot excursion there \\
+    \midrule
+    case 1  & 0 of 200  & (no crossing) \\
+    case 10 & 12 of 200 & up to 896 units vs 110 typical \\
+    \bottomrule
+  \end{tabular}
+  \end{center}
+\end{frame}
+
+%======================================================================
+\begin{frame}{Step 2: estimate the spectral lines}
+  \textbf{What it does.}  Fit the retained samples with a sum of
+  complex exponentials.  A matrix pencil returns frequencies
+  directly, with no bin grid and so no bin discretization error.
+  The line set then grows by fitting, subtracting, and
+  re-estimating on the residual.
+  \vspace{1ex}
+
+  \textbf{Why a line model is the right model.}  The lattice
+  theorem: the signal is a sum of exponentials with fast-decaying
+  coefficients, so finitely many lines capture it to any fixed
+  accuracy.
+  \vspace{1ex}
+
+  \textbf{On case 1.}  Eight lines survive:
+  \begin{center}
+  \small
+  \begin{tabular}{@{}rrl@{}}
+    \toprule
+    frequency (Hz) & relative amplitude & identification \\
+    \midrule
+    $-0.2293$ & $1.000$ & $N_3$ \\
+    $+0.9793$ & $0.567$ & $N_2$ \\
+    $-2.2480$ & $0.314$ & $N_1$ \\
+    $-1.2167$ & $0.027$ & $N_3 - N_2$ \\
+    $+0.7403$ & $0.020$ & $N_2 + N_3$ \\
+    \bottomrule
+  \end{tabular}
+  \end{center}
+  Weak lines carry about $0.01$\,Hz of error here; step 3 refines
+  them jointly.
+\end{frame}
+
+%======================================================================
+\begin{frame}{Step 3: choose the three generators}
+  \textbf{What it does.}  Decide which three of the estimated lines
+  are the speeds.  Every candidate trio is scored by how much
+  amplitude it explains as low-order integer combinations, and the
+  best score wins.
+  \vspace{1ex}
+
+  \textbf{Why not simply take the best fit.}  The finer-lattice
+  lemma: if a candidate generates a lattice containing the true
+  one, its model spans a superset of the regressors, so its
+  least-squares residual can never be worse.  Halve a generator and
+  the fit improves while the answer becomes nonsense.  Fit quality
+  is therefore not a valid selection rule, and the proof of that is
+  two lines.
+  \vspace{1ex}
+
+  \textbf{On case 1.}  Compare the true trio against the same trio
+  with $N_1$ halved:
+  \begin{center}
+  \small
+  \begin{tabular}{@{}lrr@{}}
+    \toprule
+    candidate & fit residual & coverage score \\
+    \midrule
+    $(-0.229,\ +0.979,\ -2.248)$ true & $1.09\times10^{-2}$ & $42.25$ \\
+    $(-0.229,\ +0.979,\ -1.124)$ finer & $\mathbf{6.03\times10^{-3}}$ & $41.90$ \\
+    \bottomrule
+  \end{tabular}
+  \end{center}
+  The finer lattice does fit better, exactly as the lemma predicts.
+  Coverage prefers the true trio, and coverage is what the
+  algorithm uses.
+\end{frame}
+
+%======================================================================
+\begin{frame}{Step 4: read the wedge angles}
+  \textbf{What it does.}  For each prism, take its fundamental line
+  and read two numbers off it.
+  \vspace{1ex}
+
+  \textbf{Why the phase is the orientation.}  In the forward model
+  the orientation appears only inside
+  $\varphi_i(t) = 2\pi N_i t + \alpha_{y,i}\pi/180$.  A phase
+  offset of the rotation is a phase offset of the line at $N_i$.
+  The readout proposition makes this exact, up to a $180^\circ$
+  flip that occurs precisely when the tilt is negative.  The
+  amplitude law gives the tilt magnitude through an odd cubic.
+  \vspace{1ex}
+
+  \textbf{On case 1.}  The flip rule is visible in the data:
+  \begin{center}
+  \small
+  \begin{tabular}{@{}lrrrr@{}}
+    \toprule
+    & line phase & true $\alpha_y$ & true $\alpha_x$ & flip applies \\
+    \midrule
+    prism 1 & $-165.10^\circ$ & $+14.59^\circ$ & $-4.66^\circ$ & yes \\
+    prism 2 & $+168.14^\circ$ & $-11.62^\circ$ & $-5.22^\circ$ & yes \\
+    prism 3 & $+5.12^\circ$ & $+5.50^\circ$ & $+10.46^\circ$ & no \\
+    \bottomrule
+  \end{tabular}
+  \end{center}
+  Phase minus $180^\circ$ recovers each orientation to a fraction
+  of a degree.  Glass starts at $1.55$, layout and beam at nominal.
+\end{frame}
+
+%======================================================================
+\begin{frame}{Step 5: one Newton solve}
+  \textbf{What it does.}  This is not a search.  At the current
+  estimate, compute how each of the 400 residuals responds to each
+  of the 18 parameters (the Jacobian), then solve one linear system
+  for the correction that cancels the residual to first order.
+  Trust region only limits the step length so the linearization
+  stays valid.
+  \vspace{1ex}
+
+  \textbf{Why it finishes.}  Near a solution Newton roughly doubles
+  the number of correct digits per step, so a start good to two
+  digits reaches machine precision in a handful of steps.  The
+  identifiability analysis supplies the missing ingredient: the
+  Jacobian has full rank 18, so the correction is well defined,
+  though with condition number about $5\times10^{5}$.
+  \vspace{1ex}
+
+  \textbf{On case 1.}  From the step 4 initialization the solve
+  converges on the first route.  Final mean squared error
+  $1.3\times10^{-23}$ against a threshold of $10^{-12}$.  Parameter
+  errors: median $1.6\times10^{-12}$, worst $6.9\times10^{-11}$ on
+  $d_W$, the weakest direction.  Acceptance is the fixed error
+  threshold, not a judgment call.
+\end{frame}
+
+%======================================================================
+\begin{frame}{The instance, end to end}
+  \begin{center}
+  \small
+  \begin{tabular}{@{}lrrr@{}}
+    \toprule
+    & true & recovered & error \\
+    \midrule
+    $N_1$ (Hz) & $-2.247456$ & $-2.247456$ & $4\times10^{-16}$ \\
+    $N_2$ (Hz) & $+0.979392$ & $+0.979392$ & $1\times10^{-15}$ \\
+    $\alpha_{x,1}$ (deg) & $-4.661981$ & $-4.661981$ & $1\times10^{-11}$ \\
+    $\alpha_{y,1}$ (deg) & $+14.585179$ & $+14.585179$ & $8\times10^{-12}$ \\
+    $n_{g,1}$ & $+1.449151$ & $+1.449151$ & $1\times10^{-12}$ \\
+    $d_W$ & $+145.380622$ & $+145.380622$ & $7\times10^{-11}$ \\
+    \bottomrule
+  \end{tabular}
+  \end{center}
+  \vspace{1ex}
+  Total time about two seconds.  Nothing about the machine was
+  known in advance.
+  \vspace{1ex}
+
+  Development battery of 30 random machines: 26 recover to about
+  $10^{-11}$.  The four misses lack the information at
+  $T = 10$\,s, for example two speeds too close to separate in a
+  ten second recording.  The neural networks are no longer needed.
+\end{frame}
+
+%======================================================================
+\begin{frame}{Error bounds}
+  A recovered vector needs an error statement.  Sensor
+  specifications give hard error bounds (quantization, calibration
+  tolerances), not probability distributions.  So the error model
+  is a hard bound, $|y_i - F_i(\theta^{*})| \le \eps$, and the
+  guarantee is worst case.
+  \vspace{1.5ex}
+  \begin{block}{Find, then verify}
+    The finder above carries no guarantees and needs none.  A
+    separate audit checks whatever it produces.  The problem is
+    overdetermined (400 data values, 18 unknowns), so checking a
+    candidate is much stronger than finding one.  The audit does
+    not reference how the candidate was found.
+  \end{block}
+\end{frame}
+
+%======================================================================
+\begin{frame}{The audit}
+  The audit determines which parameter vectors could have produced
+  the observed data.  Interval arithmetic, with every rounding
+  outward, certifies per instance:
+  \begin{itemize}
+    \setlength\itemsep{1.5ex}
+    \item inside an explicit box around $\hat\theta$, no second
+      parameter vector reproduces the data within $\eps$;
+    \item any explanation inside the box lies within $b_i$ of
+      $\hat\theta$ in every parameter;
+    \item unconditionally, either those bounds hold or the truth is
+      outside the box.  In the second case the method constructs
+      such an alternative and certifies that the data cannot
+      distinguish the two.
+  \end{itemize}
+  \vspace{1ex}
+  The proof inside is one page: the mean value theorem, a Neumann
+  series, and interval enclosures.  A certified bound covers the
+  truth, or a stated assumption is false.  There is no probability
+  involved.
+\end{frame}
+
+%======================================================================
+\begin{frame}[c]{Scope of the guarantee}
+  \begin{alertblock}{Not guaranteed}
+    \large That the finder succeeds.  It is an algorithm.  It can
+    fail, and on data with insufficient information it should.
+  \end{alertblock}
+  \vspace{2.5ex}
+  \begin{block}{Guaranteed}
+    \large The error bound on an accepted answer holds for every
+    noise realization within the sensor bound $\eps$.  No
+    distributions, no confidence levels.
+  \end{block}
+\end{frame}
+
+%======================================================================
+\begin{frame}{Stress tests}
+  \begin{itemize}
+    \setlength\itemsep{1.8ex}
+    \item Ground truth over the battery: 25 of 26 recovered
+      machines certify.  The bounds covered the truth in all 25,
+      zero parameter misses.  A single miss would falsify a stated
+      assumption.
+    \item The audit's box-shaping search replaced by random noise:
+      900 trials, 10 certificates still closed, none false.
+    \item Deliberately corrupted answers: the bounds grew to cover
+      the actual error, or the audit refused.
+  \end{itemize}
+  \vspace{1.5ex}
+  Heuristics affect whether a certificate is found, never whether a
+  found certificate is true.
+\end{frame}
+
+%======================================================================
+\begin{frame}{Hardware limits}
+  Question: with sensor error $\eps$ and observation time $T$, is
+  recovery possible at all?
+  \vspace{1ex}
+  \begin{block}{Two-point bound}
+    If two admissible machines produce patterns within $2\eps$ of
+    each other, the data halfway between is consistent with both.
+    Every method errs by at least half their separation on one of
+    them.
+  \end{block}
+  \vspace{1ex}
+  The phase formula gives the sharpest direction: perturb $N_i$ by
+  $\delta$ and shift $\alpha_{y,i}$ by $-180\,T\delta$ degrees; the
+  rotation angle changes by $2\pi\delta(t - T/2)$.  This yields
+  closed forms:
+  \[
+  \mathrm{err}(N_i) \ge \frac{\eps}{\pi T W_i},
+  \qquad
+  g_{\min} = \frac{2\eps\,(W_i + W_j)}{\pi T\,W_i W_j},
+  \qquad
+  T_{\mathrm{hw}}(g) = \frac{2\eps\,(W_i + W_j)}{\pi g\,W_i W_j}.
+  \]
+  Speed pairs with gap below $g_{\min}$ cannot be resolved by any
+  method on that hardware.
+\end{frame}
+
+%======================================================================
+\begin{frame}{Hardware classification}
+  Each certified instance yields an error formula: vectors $A, B$
+  with
+  \[
+  b_i(\eps) = A_i + B_i\,\eps
+  \qquad\text{for all } \eps \le \eps^{*},
+  \]
+  where $\eps^{*}$ is a confirmed sensor-error level. A hardware
+  specification $(\eps,T)$ then sorts into: impossible (with a witness),
+  solved (all bounds meet $10^{-3}$ of each parameter range), or unresolved.
+  \vspace{0.5ex}
+  \begin{center}
+  \begin{tabular}{@{}lccc@{}}
+    \toprule
+    sensor error $\eps$ & solved & impossible & unresolved \\
+    \midrule
+    $10^{-11}$, $10^{-9}$, $10^{-7}$ & 26 & 0 & 0 \\
+    $10^{-5}$  & 16 & 0 & 10 \\
+    $10^{-4}$  & 2 & 0 & 24 \\
+    $10^{-3}$  & 0 & 3 & 23 \\
+    \bottomrule
+  \end{tabular}
+  \end{center}
+  \vspace{1ex}
+  The second-order audit raised the confirmed certificate noise reach by
+  about four orders of magnitude (median $10^{-8}$ to $10^{-4}$).
+  Certificate closure alone does not imply the requested accuracy.
+\end{frame}
+
+%======================================================================
+\begin{frame}{Not yet proved}
+  Whether the finder arrives is currently an empirical statement:
+  it arrives whenever the information margins are healthy.  Two
+  lemmas would make it a theorem.
+  \vspace{1ex}
+  \begin{itemize}
+    \setlength\itemsep{1.5ex}
+    \item Lemma A: a worst-case bound on the spectral read's error
+      under bounded noise, in closed form.  Classical analysis; the
+      needed kernel estimates already exist for the amplitude
+      stage.
+    \item Lemma B: Kantorovich's convergence condition, evaluated
+      with the same interval machinery the audit uses, gives a
+      certified convergence radius around the initialization.
+  \end{itemize}
+  \vspace{1ex}
+  If the initialization error (A) fits inside the certified radius
+  (B), that hardware provably recovers that machine.  Also open,
+  and harder: global uniqueness.  No theorem yet forbids a distant
+  machine matching the pattern.
+\end{frame}
+
+%======================================================================
+\begin{frame}{Machine-checked proofs}
+  The core lemmas of the audit are verified in Lean 4 (twelve
+  theorems, no \texttt{sorry}):
+  \vspace{1ex}
+  \begin{center}
+  \small
+  \begin{tabular}{@{}ll@{}}
+    \toprule
+    \texttt{enclosure\_bound} & the contraction step behind the
+      bounds \\
+    \texttt{perturbed\_injective} & the exclusion box \\
+    \texttt{fixedpoint\_invariant} & heuristic stopping cannot
+      produce a false bound \\
+    \texttt{monotone\_iterate\_bound} & the same for the quadratic
+      map of the second-order audit \\
+    \texttt{weighted\_contraction\_zero} & the exclusion box in the
+      norm the box defines \\
+    \texttt{minimax\_floor} & the two-point bound \\
+    \texttt{phase\_compensation} & the identity behind the speed
+      floors \\
+    \texttt{refraction\_tangent} & the ray-trace algebra of the
+      certified model \\
+    \bottomrule
+  \end{tabular}
+  \end{center}
+  \vspace{1.5ex}
+  Next step: run the interval evaluation itself inside Lean.  The
+  arithmetic assumption then disappears, and each instance's
+  certificate is a theorem.
+\end{frame}
+
+%======================================================================
+\begin{frame}{New results, prior work, open problems}
+  New: the lattice theorem for the exact model, the phase and
+  amplitude readout laws, the finer-lattice lemma, the
+  phase-compensated floors, the affine error formula and
+  $\eps^{*}$, the hardware classification.  Most have short proofs.
+  The work was finding the statements.
+  \vspace{1.5ex}
+
+  Prior work used: Snell's law, matrix-pencil line estimation,
+  CLEAN, variable projection, trust-region least squares, interval
+  arithmetic, Kantorovich's theorem, the two-point method, and the
+  generator view of quasi-periodic spectra from frequency-map
+  analysis.  All cited.
+  \vspace{1.5ex}
+
+  Open: global uniqueness, the two arrival lemmas, validation on
+  physical hardware.
+\end{frame}
+
+%======================================================================
+\begin{frame}{Summary}
+  \begin{itemize}
+    \setlength\itemsep{2ex}
+    \item The scan is a sparse complex Fourier series on the
+      lattice of the signed speeds.  Nine parameters are read from
+      the lines; the rest come from one well-initialized
+      least-squares solve.
+    \item Every accepted answer carries a worst-case error bound
+      under a hard sensor error bound, with a certified exclusion
+      box.  The deduction behind the bound is machine-checked.
+    \item Closed-form floors identify hardware that cannot work.
+      An affine formula gives the error for hardware that can.
+    \item Open: global uniqueness, the arrival lemmas, physical
+      hardware.
+  \end{itemize}
+\end{frame}
+
+\end{document}

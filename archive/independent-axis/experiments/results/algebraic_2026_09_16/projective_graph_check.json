@@ -1,0 +1,228 @@
+{
+  "passed": true,
+  "seconds": 0.10907490001409315,
+  "hard_wall_seconds": 60,
+  "graph_statistics": {
+    "samples": 4,
+    "dt": [
+      1,
+      20
+    ],
+    "quadratic_rotors": true,
+    "variables": 722,
+    "physical_variables": 18,
+    "auxiliary_variables": 704,
+    "equalities": 764,
+    "branch_inequalities": 177,
+    "prior_intervals": 18,
+    "observations": 8,
+    "maximum_degree": 2,
+    "degree_histogram": {
+      "2": 660,
+      "1": 281
+    },
+    "monomials": 2222,
+    "largest_constraint_variable_support": 6,
+    "polynomial_coefficients": "exact rational",
+    "prior_endpoint_representation": "exact rational/tan(pi*rational) descriptors",
+    "observation_constraints_included": false,
+    "projective_outer_graph": true,
+    "rationally_bounded_variables": 722,
+    "length_scale": [
+      256,
+      1
+    ],
+    "no_physical_position_or_path_auxiliaries": true,
+    "physical_equivalence_of_closed_graph": false,
+    "auxiliary_values_unique_at_degenerate_boundary": false
+  },
+  "angular_bound_proofs": [
+    {
+      "coordinate": "h",
+      "angle_upper_rational": "11/20",
+      "proved_tangent_upper": "440/679",
+      "chosen_outer_bound": "2/3"
+    },
+    {
+      "coordinate": "a",
+      "angle_upper_rational": "11/35",
+      "proved_tangent_upper": "770/2329",
+      "chosen_outer_bound": "1/3"
+    },
+    {
+      "coordinate": "p",
+      "angle_upper_rational": "11/70",
+      "proved_tangent_upper": "1540/9679",
+      "chosen_outer_bound": "1/6"
+    },
+    {
+      "coordinate": "beam",
+      "angle_upper_rational": "55/126",
+      "proved_tangent_upper": "13860/28727",
+      "chosen_outer_bound": "1/2"
+    }
+  ],
+  "normal_bounds_verified_by_exact_squares": true,
+  "original_binary64_glass_endpoints_preserved": true,
+  "cases": [
+    {
+      "case": "fixed_regular",
+      "theta_native": [
+        2.7,
+        -1.2,
+        0.45,
+        8.0,
+        -6.0,
+        10.0,
+        3.0,
+        -5.0,
+        7.0,
+        1.47,
+        1.58,
+        1.66,
+        120.0,
+        6.0,
+        1.0,
+        -2.0,
+        0.5,
+        -0.4
+      ],
+      "diagnostic": {
+        "max_absolute_equality_residual": 4.822531263215524e-16,
+        "max_scaled_equality_residual": 2.4112656316077614e-16,
+        "worst_scaled_equation": "ray_1_2_5:unit",
+        "failed_closed_guards": [],
+        "max_numeric_bound_violation": 0.0,
+        "floating_diagnostics_only": true,
+        "physical_existence_certified": false
+      },
+      "model_midpoint_sup_difference": 1.4210854715202004e-14,
+      "canonical_sup_difference": 3.922906444131513e-11,
+      "interval_model_radius_max": 4.987322787847549e-12,
+      "reference_physical_margins": {
+        "tir": 0.9044556108477301,
+        "fwd": 0.9900716758806576,
+        "graze": 0.9968727455342187
+      },
+      "derived_endpoint_scale_lower_min": 0.5205296361866261,
+      "data_allowance": "1/1000000",
+      "data_scope": "Floating projective outputs for diagnostic band checks; no exact compatibility proof"
+    },
+    {
+      "case": "zero_first_wedge",
+      "theta_native": [
+        2.7,
+        -1.2,
+        0.45,
+        0.0,
+        -6.0,
+        10.0,
+        3.0,
+        -5.0,
+        7.0,
+        1.47,
+        1.58,
+        1.66,
+        120.0,
+        6.0,
+        1.0,
+        -2.0,
+        0.5,
+        -0.4
+      ],
+      "diagnostic": {
+        "max_absolute_equality_residual": 6.119237061508187e-16,
+        "max_scaled_equality_residual": 3.059618530754093e-16,
+        "worst_scaled_equation": "ray_1_2_5:unit",
+        "failed_closed_guards": [],
+        "max_numeric_bound_violation": 0.0,
+        "floating_diagnostics_only": true,
+        "physical_existence_certified": false
+      },
+      "model_midpoint_sup_difference": 1.2434497875801753e-14,
+      "canonical_sup_difference": 3.071098930718108e-12,
+      "interval_model_radius_max": 3.4284774080958845e-12,
+      "reference_physical_margins": {
+        "tir": 0.940806704809388,
+        "fwd": 0.995359392953835,
+        "graze": 0.9987851929428375
+      },
+      "derived_endpoint_scale_lower_min": 0.5213132253059385,
+      "data_allowance": "1/1000000",
+      "data_scope": "Floating projective outputs for diagnostic band checks; no exact compatibility proof"
+    },
+    {
+      "case": "exact_collision",
+      "theta_native": [
+        2.7,
+        0.45,
+        0.45,
+        8.0,
+        -6.0,
+        10.0,
+        3.0,
+        -5.0,
+        7.0,
+        1.47,
+        1.58,
+        1.66,
+        120.0,
+        6.0,
+        1.0,
+        -2.0,
+        0.5,
+        -0.4
+      ],
+      "diagnostic": {
+        "max_absolute_equality_residual": 4.978656376053436e-16,
+        "max_scaled_equality_residual": 2.4893281880267177e-16,
+        "worst_scaled_equation": "ray_1_2_5:unit",
+        "failed_closed_guards": [],
+        "max_numeric_bound_violation": 0.0,
+        "floating_diagnostics_only": true,
+        "physical_existence_certified": false
+      },
+      "model_midpoint_sup_difference": 9.769962616701378e-15,
+      "canonical_sup_difference": 3.895817002330659e-11,
+      "interval_model_radius_max": 4.987322787847549e-12,
+      "reference_physical_margins": {
+        "tir": 0.9044556108477301,
+        "fwd": 0.9900716758806576,
+        "graze": 0.9975360894477211
+      },
+      "derived_endpoint_scale_lower_min": 0.5205296361866261,
+      "data_allowance": "1/1000000",
+      "data_scope": "Floating projective outputs for diagnostic band checks; no exact compatibility proof"
+    }
+  ],
+  "infinite_endpoint_controls": [
+    {
+      "p": -1,
+      "h": 0,
+      "s": 0,
+      "first_coordinate_band_values": [
+        -256.0,
+        256.0
+      ],
+      "rejected_by_finite_data": true
+    },
+    {
+      "p": 1,
+      "h": 0,
+      "s": 0,
+      "first_coordinate_band_values": [
+        256.0,
+        -256.0
+      ],
+      "rejected_by_finite_data": true
+    }
+  ],
+  "source_sha256": {
+    "risley_lattice/projective_graph.py": "c0f00b4cfa9cc12b8babda0e6ce285af838ecb3356f3fc28e69e4c0c0db8a87a",
+    "risley_lattice/algebraic_graph.py": "900bbeff4c091fe035cb865296faa3db96ce4acbf8bd402cd18477255113550e",
+    "experiments/projective_graph_check.py": "98af0c5b70819265fdd39d04f41f31759b7440d8e7152c7d0f91d08ebe842ec5",
+    "risley_lattice/fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+    "risley_lattice/ivx.py": "1660e66726502a2cca811da006f06ba767d95ed228a7d48cfc538a2a1acd8f8b"
+  },
+  "scope": "Bounded outer encoding and parity checks only; no physical existence, inverse, global accuracy or recovery certificate"
+}

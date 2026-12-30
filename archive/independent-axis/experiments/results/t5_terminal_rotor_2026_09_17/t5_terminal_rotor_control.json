@@ -1,0 +1,633 @@
+{
+  "passed": true,
+  "scope": "Exact symbolic coefficients, finite-field division and synthetic rotor/noise controls only. No optical forward evaluations, inverse decisions, observation arrays or archive inputs.",
+  "check_count": 80,
+  "checks": [
+    {
+      "name": "exact formal quartic coefficient specialization",
+      "kind": "polynomial",
+      "passed": true
+    },
+    {
+      "name": "rational quartic is primitive",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "finite field modulus is prime",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "leading coefficient preserves quartic degree modulo seven",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "monic modulo-seven coefficients",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "no linear root modulo seven at 0",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no linear root modulo seven at 1",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no linear root modulo seven at 2",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no linear root modulo seven at 3",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no linear root modulo seven at 4",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no linear root modulo seven at 5",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no linear root modulo seven at 6",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 0,0",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 0,1",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 0,2",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 0,3",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 0,4",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 0,5",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 0,6",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 1,0",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 1,1",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 1,2",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 1,3",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 1,4",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 1,5",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 1,6",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 2,0",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 2,1",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 2,2",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 2,3",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 2,4",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 2,5",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 2,6",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 3,0",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 3,1",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 3,2",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 3,3",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 3,4",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 3,5",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 3,6",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 4,0",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 4,1",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 4,2",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 4,3",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 4,4",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 4,5",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 4,6",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 5,0",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 5,1",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 5,2",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 5,3",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 5,4",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 5,5",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 5,6",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 6,0",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 6,1",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 6,2",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 6,3",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 6,4",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 6,5",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "no monic quadratic divisor modulo seven 6,6",
+      "kind": "finite-field",
+      "passed": true
+    },
+    {
+      "name": "all monic quadratic divisors tested",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "synthetic rotation lies on unit circle",
+      "kind": "synthetic-rotor",
+      "passed": true
+    },
+    {
+      "name": "synthetic first transition",
+      "kind": "synthetic-rotor",
+      "passed": true
+    },
+    {
+      "name": "synthetic first pair has equal amplitude",
+      "kind": "synthetic-rotor",
+      "passed": true
+    },
+    {
+      "name": "nonzero first pair reconstructs rotation exactly",
+      "kind": "synthetic-rotor",
+      "passed": true
+    },
+    {
+      "name": "synthetic rotation principal angle below pi/3",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "pi/3 lies within speed one-step phase cap",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "original speed one-step phase lies inside principal branch",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "constant magnitude does not establish third-sample recurrence",
+      "kind": "synthetic-rotor",
+      "passed": true
+    },
+    {
+      "name": "zero normal stays zero under arbitrary rotation",
+      "kind": "synthetic-rotor",
+      "passed": true
+    },
+    {
+      "name": "zero first normal cannot produce nonzero next normal",
+      "kind": "synthetic-rotor",
+      "passed": true
+    },
+    {
+      "name": "signed amplitude has two opposite prior sectors",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "synthetic amplitude inside original sine-amplitude disk",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "synthetic common normal satisfies both rotated rectangles",
+      "kind": "synthetic-rotor",
+      "passed": true
+    },
+    {
+      "name": "independent first-rectangle choice can violate shared rotation",
+      "kind": "synthetic-rotor",
+      "passed": true
+    },
+    {
+      "name": "zero-wedge branch excluded when a rectangle omits origin",
+      "kind": "synthetic-rotor",
+      "passed": true
+    },
+    {
+      "name": "synthetic noisy interval has compatible values",
+      "kind": "synthetic-noise",
+      "passed": true
+    },
+    {
+      "name": "synthetic noisy center itself has no allowed inverse",
+      "kind": "synthetic-noise",
+      "passed": true
+    },
+    {
+      "name": "correct clipped inverse interval",
+      "kind": "synthetic-noise",
+      "passed": true
+    }
+  ],
+  "irreducibility_certificate": {
+    "rational_coefficients_ascending": [
+      4,
+      -400,
+      -12501,
+      500,
+      -5
+    ],
+    "prime": 7,
+    "monic_coefficients_ascending": [
+      2,
+      3,
+      4,
+      5,
+      1
+    ],
+    "all_linear_values": {
+      "0": 2,
+      "1": 1,
+      "2": 3,
+      "3": 4,
+      "4": 3,
+      "5": 2,
+      "6": 6
+    },
+    "all_monic_quadratic_remainders": {
+      "0,0": [
+        2,
+        3
+      ],
+      "0,1": [
+        2,
+        3
+      ],
+      "0,2": [
+        2
+      ],
+      "0,3": [
+        2,
+        2
+      ],
+      "0,4": [
+        2,
+        3
+      ],
+      "0,5": [
+        2,
+        4
+      ],
+      "0,6": [
+        2,
+        6
+      ],
+      "1,0": [
+        6,
+        5
+      ],
+      "1,1": [
+        3
+      ],
+      "1,2": [
+        5,
+        6
+      ],
+      "1,3": [
+        5,
+        3
+      ],
+      "1,4": [
+        3,
+        6
+      ],
+      "1,5": [
+        6,
+        2
+      ],
+      "1,6": [
+        0,
+        6
+      ],
+      "2,0": [
+        5
+      ],
+      "2,1": [
+        6,
+        4
+      ],
+      "2,2": [
+        3,
+        5
+      ],
+      "2,3": [
+        3,
+        4
+      ],
+      "2,4": [
+        6,
+        2
+      ],
+      "2,5": [
+        5
+      ],
+      "2,6": [
+        0,
+        6
+      ],
+      "3,0": [
+        6,
+        2
+      ],
+      "3,1": [
+        4,
+        1
+      ],
+      "3,2": [
+        3,
+        4
+      ],
+      "3,3": [
+        3,
+        5
+      ],
+      "3,4": [
+        4,
+        5
+      ],
+      "3,5": [
+        6,
+        5
+      ],
+      "3,6": [
+        2,
+        6
+      ],
+      "4,0": [
+        2,
+        4
+      ],
+      "4,1": [
+        4,
+        5
+      ],
+      "4,2": [
+        5,
+        3
+      ],
+      "4,3": [
+        5,
+        6
+      ],
+      "4,4": [
+        4,
+        1
+      ],
+      "4,5": [
+        2,
+        3
+      ],
+      "4,6": [
+        6,
+        6
+      ],
+      "5,0": [
+        0,
+        6
+      ],
+      "5,1": [
+        6,
+        2
+      ],
+      "5,2": [
+        2,
+        2
+      ],
+      "5,3": [
+        2
+      ],
+      "5,4": [
+        6,
+        4
+      ],
+      "5,5": [
+        0,
+        1
+      ],
+      "5,6": [
+        5,
+        6
+      ],
+      "6,0": [
+        0,
+        1
+      ],
+      "6,1": [
+        3,
+        6
+      ],
+      "6,2": [
+        1,
+        1
+      ],
+      "6,3": [
+        1,
+        1
+      ],
+      "6,4": [
+        3
+      ],
+      "6,5": [
+        0,
+        6
+      ],
+      "6,6": [
+        6,
+        6
+      ]
+    }
+  },
+  "closure_verdict": "Conditional terminal rotor reconstruction is exact; complete upstream full18 finite-scan confinement remains unproved. T5 is not closed.",
+  "source_sha256": {
+    "experiments\\t5_terminal_rotor_control.py": "a9f45de0dd083513a9c3d162113b9b01f4ad5ab3ec271e6ed76202aa782e8e7f",
+    "paper\\T5_TERMINAL_ROTOR_REDUCTION_2026_09_17.md": "3f578bbd7417ec21956b2332522203511bf8e08d0907ebea37ed0f6077219626",
+    "experiments\\regular_optical_bounds_control.py": "683319cc40f3dc53714081416be4ec2162a2fdbcbd7f56fd708a240711fff5e5",
+    "paper\\REGULAR_OPTICAL_BOUNDS_2026_09_17.md": "748dac6fc106ef3f8c185410f3d65a682c483fb98c30532d5fef6cc35bda2ad2",
+    "paper\\PHYSICAL_DICTIONARY_CERTIFICATION.md": "9d578e58ccf5c0c2b40159a07ecfc3d479611d96168f1aa49a5f082695d6d9c2"
+  }
+}

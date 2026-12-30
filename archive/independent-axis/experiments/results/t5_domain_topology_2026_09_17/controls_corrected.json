@@ -1,0 +1,105 @@
+{
+  "passed": true,
+  "check_count": 21,
+  "checks": [
+    {
+      "name": "exact transmitted derivative identity",
+      "passed": true
+    },
+    {
+      "name": "transmission interval contains zero",
+      "passed": true
+    },
+    {
+      "name": "strict derivative margin",
+      "passed": true
+    },
+    {
+      "name": "x projected slope derivative",
+      "passed": true
+    },
+    {
+      "name": "y projected slope derivative",
+      "passed": true
+    },
+    {
+      "name": "both slope endpoints flatten",
+      "passed": true
+    },
+    {
+      "name": "zero primary component retained",
+      "passed": true
+    },
+    {
+      "name": "negative wedge reverses both slopes",
+      "passed": true
+    },
+    {
+      "name": "homotopy starts at original wedges",
+      "passed": true
+    },
+    {
+      "name": "homotopy first join continuous",
+      "passed": true
+    },
+    {
+      "name": "homotopy second join continuous",
+      "passed": true
+    },
+    {
+      "name": "homotopy ends at all flat",
+      "passed": true
+    },
+    {
+      "name": "all stages fix flat set",
+      "passed": true
+    },
+    {
+      "name": "homotopy fixes upstream coordinates at stage one",
+      "passed": true
+    },
+    {
+      "name": "homotopy fixes upstream coordinate at stage two",
+      "passed": true
+    },
+    {
+      "name": "synthetic determinant",
+      "passed": true
+    },
+    {
+      "name": "synthetic entire singular component shares a value",
+      "passed": true
+    },
+    {
+      "name": "synthetic isolated candidate shares that value",
+      "passed": true
+    },
+    {
+      "name": "synthetic isolated candidate is regular",
+      "passed": true
+    },
+    {
+      "name": "synthetic critical component has rank loss",
+      "passed": true
+    },
+    {
+      "name": "connected domain can have two regular candidates",
+      "passed": true
+    }
+  ],
+  "source_sha256": {
+    "paper/T5_DOMAIN_TOPOLOGY_2026_09_17.md": "12dc7a8677f6604d7a0edf08923207f66b261e7b9110a5d04bc74c9e4b3a437e",
+    "experiments/t5_domain_topology_controls.py": "78674dada7978ff84c1ba9661bbf8def7345a58532a391adb541862722402df1",
+    "paper/GLOBAL_OPTICAL_MARGINS.md": "f64e3f4e2d4616143d23229f9a0ab1ce0a93e542d26713903846a5fa3c8c90ba",
+    "paper/ATTACK_PRIOR_MARGINS_2026_09_17.md": "08c64c15fb0db902cf9ada18d81eda9aa7a72c727f294cbd09232e67b2c777c1",
+    "paper/RAY_TRANSFER_ELIMINATION.md": "a72b821658350b3999bbb6dd6fbcc8ddc19649bea9b8ed65d00136e67c8daaca",
+    "experiments/local_identifiability_audit.py": "f500d9eddcac6f4672f080e8092e852a75e0e7a72d427b4f38e46c594ba657ab",
+    "risley_lattice/fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed"
+  },
+  "optical_evaluations": 0,
+  "optical_inverse_decisions": 0,
+  "archive_inputs": 0,
+  "scope": "Symbolic one-prism identities, homotopy endpoints and synthetic polynomial barriers; not an optical rank or recovery test.",
+  "ideal_grid_rank_transfer_performed": false,
+  "T5_closed": false
+}

@@ -1,0 +1,88 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs}
+\setlength{\parskip}{6pt}
+\setlength{\parindent}{0pt}
+\title{Why per-axis refraction is not vector Snell's law}
+\author{Risley inverse project}
+\date{October 24, 2026}
+\begin{document}
+\maketitle
+
+\section*{1. Vector Snell's law}
+Let $\mathbf d$ be the unit incident direction, $\mathbf N$ the unit face normal, and $r=n_1/n_2$ the index ratio. Snell's law in vector form is
+\begin{equation}
+n_1\,(\mathbf N\times\mathbf d)=n_2\,(\mathbf N\times\mathbf d').
+\end{equation}
+Split any direction into its tangential and normal parts relative to the face, $\mathbf d=\mathbf d_t+(\mathbf d\cdot\mathbf N)\mathbf N$. Equation (1) says exactly one thing about the tangential part:
+\begin{equation}
+\mathbf d'_t = r\,\mathbf d_t .
+\end{equation}
+This is linear and decomposes component by component. The normal part is not given by Snell's law at all. It is forced by $|\mathbf d'|=1$:
+\begin{equation}
+\mathbf d'\cdot\mathbf N=\pm\sqrt{1-r^2\,|\mathbf d_t|^2},
+\qquad\text{so}\qquad
+\mathbf d'=r\,\mathbf d_t\pm\sqrt{1-r^2\,|\mathbf d_t|^2}\;\mathbf N .
+\end{equation}
+The square root contains $|\mathbf d_t|^2=d_{t,x}^2+d_{t,y}^2$. That is where the two axes couple.
+
+\section*{2. One flat face, normal along $z$}
+Take $\mathbf N=(0,0,1)$. Then $\mathbf d_t=(d_x,d_y,0)$ and (3) gives
+\begin{equation}
+\mathbf d'=\Bigl(r d_x,\; r d_y,\; \sqrt{1-r^2(d_x^2+d_y^2)}\Bigr).
+\end{equation}
+A ray tracer propagates slopes. Write the incoming slopes $a=d_x/d_z$, $b=d_y/d_z$, so that $d_x=a/\sqrt{1+a^2+b^2}$ and $d_y=b/\sqrt{1+a^2+b^2}$. The outgoing $x$-slope is
+\begin{equation}
+s_x^{\text{exact}}=\frac{d'_x}{d'_z}
+=\frac{r a/\sqrt{1+a^2+b^2}}{\sqrt{1-\dfrac{r^2(a^2+b^2)}{1+a^2+b^2}}}
+=\frac{r\,a}{\sqrt{1+(1-r^2)(a^2+b^2)}} .
+\end{equation}
+
+\section*{3. What the per-axis model computes}
+The code takes the projected angle in the $x$--$z$ plane, $\sin\theta_x=a/\sqrt{1+a^2}$, applies one-dimensional Snell, $\sin\theta'_x=r\sin\theta_x$, and propagates $\tan\theta'_x$. In the same variables,
+\begin{equation}
+s_x^{\text{per-axis}}=\tan\theta'_x
+=\frac{r\sin\theta_x}{\sqrt{1-r^2\sin^2\theta_x}}
+=\frac{r\,a}{\sqrt{1+(1-r^2)\,a^2}} .
+\end{equation}
+
+\section*{4. The difference}
+Equations (5) and (6) are identical except for the $b^2$ inside the root:
+\begin{equation}
+\frac{s_x^{\text{per-axis}}}{s_x^{\text{exact}}}
+=\sqrt{\frac{1+(1-r^2)(a^2+b^2)}{1+(1-r^2)\,a^2}}
+=1+\tfrac12(1-r^2)\,b^2+O(\text{angle}^4).
+\end{equation}
+After one face the $x$-slope is wrong by the relative amount $\tfrac12(1-r^2)b^2$, which depends only on the other axis. At $b=0$ the error is exactly zero, which is why any single-plane derivation makes the decomposition look sufficient.
+
+For $n_1=1$, $n_2=1.5$: $r=2/3$ and $1-r^2=5/9$. With $a=b=\tan 20^\circ$, (7) predicts $3.7\%$; the exact evaluation of (5) against (6) gives $3.37\%$.
+\begin{center}
+\begin{tabular}{cc}
+\toprule
+other-axis angle & error in $x$-slope, one face, $x$-angle $20^\circ$, $n=1.5$\\
+\midrule
+$0^\circ$ & $0.00\%$\\
+$5^\circ$ & $0.20\%$\\
+$10^\circ$ & $0.80\%$\\
+$20^\circ$ & $3.37\%$\\
+$25^\circ$ & $5.48\%$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section*{5. The tilted face adds a second error of the same kind}
+A wedge of angle $\alpha$ rotated to azimuth $\gamma$ has exit-face normal
+\begin{equation}
+\mathbf N\propto(\tan\alpha\cos\gamma,\;\tan\alpha\sin\gamma,\;-1).
+\end{equation}
+Its tangent plane lies in neither coordinate plane, so $\mathbf d_t=\mathbf d-(\mathbf d\cdot\mathbf N)\mathbf N$ mixes all three components before the root in (3) is taken. The per-axis model instead builds two separate one-dimensional faces with projected tilts
+\begin{equation}
+\sin\varphi_x=\sin\alpha\cos\gamma,\qquad \sin\varphi_y=\sin\alpha\sin\gamma,
+\end{equation}
+and refracts in each plane alone. Two tilted lines are not one tilted plane, and the normal component again drops the cross term.
+
+\section*{6. Consequence}
+Both errors are second order in angle, so they vanish in the paraxial limit where the Risley literature works, and they do not vanish at $18^\circ$ wedges and $25^\circ$ beam angles. A few percent of slope error at the last prism is a few percent of the deflection at a screen 50 to 200 units away. Measured on the 30-case battery with the same 18 parameters in both models: agreement to $5.5\times10^{-4}$ on a pattern of size $4$ at half-degree wedges; disagreement of $1.6\%$ to $36\%$ of the pattern size at the prior's actual angles; and 7 of 30 cases physically impossible in the vector model while the per-axis model traces them. The noise allowance in the certificates is $10^{-5}$.
+
+Decomposing the vector is right. Decomposing the square root is the mistake.
+\end{document}

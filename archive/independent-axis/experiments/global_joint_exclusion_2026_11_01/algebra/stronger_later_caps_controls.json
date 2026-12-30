@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "certificates": [
+    {
+      "certificate": "second_partial_upper_768_v3_certificate.json",
+      "sha256": "ad062c18ecdcd3c213d94c743f38ea919b1bb9e087f673905c3c56bf19e2bc27",
+      "adapter_sha256": "239c0f63f20af91d9e55aeabc864f13b9d834a811e3de05b9ade664a1bbca5c4",
+      "terminal_leaves": 2116,
+      "cap": "768",
+      "full_serialized_replay": true,
+      "rejected": [
+        "completion",
+        "pending",
+        "wrong_cap",
+        "wrong_prior",
+        "wrong_coordinate",
+        "global_promotion",
+        "source_binding",
+        "drop_terminal",
+        "forged_terminal_arithmetic"
+      ]
+    },
+    {
+      "certificate": "third_partial_upper_512_v2_checkpoint_01.json",
+      "sha256": "2176c003ecec31c59a96c98970e2396bbfa31e5222a69b1b33165877c9b226d3",
+      "adapter_sha256": "9e3d87e0961839450147bbd63014e539c5c5dea18faf260eb0d0aeb376361437",
+      "terminal_leaves": 4452,
+      "cap": "512",
+      "full_serialized_replay": true,
+      "rejected": [
+        "completion",
+        "pending",
+        "wrong_cap",
+        "wrong_prior",
+        "wrong_coordinate",
+        "global_promotion",
+        "source_binding",
+        "drop_terminal",
+        "forged_terminal_arithmetic"
+      ]
+    }
+  ],
+  "seconds": 79.1035868000472,
+  "source_sha256": "c99d3b3d1ff80ae1fa1d07a08efb8eb16df937a37b4455c561966e069c80154c",
+  "global_recovery_proved": false
+}

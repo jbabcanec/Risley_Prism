@@ -1,0 +1,98 @@
+{
+  "status": "pass",
+  "source_hashes_at_execution": {
+    "experiments\\global_joint_exclusion_2026_11_01\\spectral\\sampled_sign_cones.py": "d94c0c542887fd86514440d8a0c4712a73aae559438879d854deda3cf0bb9f39",
+    "experiments\\global_joint_exclusion_2026_11_01\\spectral\\fourier_cell.py": "39ffe7cf3a0f68304d8b8f7c2d6e7f75a49449d3cad3f7b83de945a42425ce60",
+    "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+    "risley_lattice\\fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+    "paper\\REGULAR_SIGNED_CONE_2026_09_17.md": "944605be8d71dcb636d24a3ed41f0b5184ec431f36f36918775e401082e6f123",
+    "paper\\RAY_TRANSFER_ELIMINATION.md": "a72b821658350b3999bbb6dd6fbcc8ddc19649bea9b8ed65d00136e67c8daaca"
+  },
+  "check_script_sha256": "ff4e822dcc07891a0ae10d29b7ed63e33e837629cf64140e2abdcfc2aa0c9fb3",
+  "record_file_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "exact_half_period_controls": 14,
+  "zero_and_phase_boundary_controls": 4,
+  "grid_oracle_agreement_checks": 96,
+  "expected_cell_binding_checks": 22,
+  "tampering_rejected": [
+    "speed_bin",
+    "count",
+    "source",
+    "mask_hash",
+    "phase_domain"
+  ],
+  "invalid_inputs_rejected": 4,
+  "changed_eta_rejected": true,
+  "analytic_flat_control_retained": true,
+  "grid_runs": [
+    {
+      "step": {
+        "numerator": 1,
+        "denominator": 10
+      },
+      "proof_file": "speed_sign_grid_0p1.json",
+      "excluded": 5963650,
+      "total": 10976000,
+      "fraction": {
+        "numerator": 17039,
+        "denominator": 31360
+      },
+      "construction_seconds": 0.5872276999871247,
+      "replay_seconds": 0.524041099997703
+    },
+    {
+      "step": {
+        "numerator": 1,
+        "denominator": 20
+      },
+      "proof_file": "speed_sign_grid_0p05.json",
+      "excluded": 64632321,
+      "total": 87808000,
+      "fraction": {
+        "numerator": 64632321,
+        "denominator": 87808000
+      },
+      "construction_seconds": 1.6003325000056066,
+      "replay_seconds": 1.6967754000215791
+    },
+    {
+      "step": {
+        "numerator": 1,
+        "denominator": 40
+      },
+      "proof_file": "speed_sign_grid_0p025.json",
+      "excluded": 610414898,
+      "total": 702464000,
+      "fraction": {
+        "numerator": 305207449,
+        "denominator": 351232000
+      },
+      "construction_seconds": 5.8232480000006035,
+      "replay_seconds": 5.7361130000208504
+    },
+    {
+      "step": {
+        "numerator": 1,
+        "denominator": 100
+      },
+      "proof_file": "speed_sign_grid_0p01.json",
+      "excluded": 10195942783,
+      "total": 10976000000,
+      "fraction": {
+        "numerator": 10195942783,
+        "denominator": 10976000000
+      },
+      "construction_seconds": 32.676360699988436,
+      "replayed": true,
+      "python": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+      "record_file_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+      "replay_seconds": 38.39975979999872
+    }
+  ],
+  "runtime_seconds": 56.970592300000135,
+  "all_complementary_regions_retained": true,
+  "all18_unknown_original_prior": true,
+  "candidate_or_generator_read": false,
+  "optical_calls": 0,
+  "global_recovery_proved": false
+}

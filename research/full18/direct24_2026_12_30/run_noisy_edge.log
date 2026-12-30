@@ -1,0 +1,34 @@
+edge setup, spots with errors up to 5.5 um. Solved in 0.26 s
+    speeds in beam order [ 2.87 -0.83  1.71]        misfit    4.704 um after  6 steps
+    speeds in beam order [-0.83  2.87  1.71]        misfit  790.451 um after  5 steps
+    speeds in beam order [ 2.8701  1.71   -0.83  ]  misfit  976.936 um after  6 steps
+    speeds in beam order [-0.8299  1.71    2.87  ]  misfit 1080.182 um after  7 steps
+    speeds in beam order [ 1.71    2.8701 -0.8299]  misfit 1231.559 um after  8 steps
+    speeds in beam order [ 1.71   -0.8299  2.8701]  misfit 1411.542 um after  6 steps
+  21 numbers, glass held at 1.5: RMS 4.704 um. Glass released: RMS 3.121 um, indices [1.461 1.54  1.491]
+  exact check of the 21-number answer against the 10 um tolerance: UNKNOWN, largest error nan um
+  smallest largest error found: 5.2501 um
+  how far each number can go with every spot within 5.5 um (both ends put through the exact checker)
+    number                       true       lowest      highest        width   exact check
+    speed 1                  2.870000     2.869999     2.870001      2.4e-06   YES YES
+    speed 2                 -0.830000    -0.830001    -0.829999      2.2e-06   YES YES
+    speed 3                  1.710000     1.709999     1.710001      2.4e-06   YES YES
+    wedge 1 (slope)          0.305731     0.296115     0.312497        0.016   YES YES
+    wedge 2 (slope)          0.305731     0.301291     0.309604       0.0083   YES YES
+    wedge 3 (slope)          0.305731     0.303816     0.308282       0.0045   YES YES
+    entrance slope 1x        0.234203     0.229523     0.237691       0.0082   YES YES
+    entrance slope 1y        0.196520     0.194173     0.199503       0.0053   YES YES
+    entrance slope 2x       -0.287293    -0.287436    -0.287023      0.00041   YES YES
+    entrance slope 2y       -0.104566    -0.106702    -0.102075       0.0046   YES YES
+    entrance slope 3x        0.196520     0.195751     0.197052       0.0013   YES YES
+    entrance slope 3y       -0.234203    -0.235424    -0.233295       0.0021   YES YES
+    glass 1                  1.460000     1.450001     1.475110        0.025   YES YES
+    glass 2                  1.540000     1.533072     1.548100        0.015   YES YES
+    glass 3                  1.490000     1.485623     1.493248       0.0076   YES YES
+    screen (mm)            185.000000   184.890020   185.185158          0.3   YES YES
+    gap (mm)                 3.000000     2.921591     3.046264         0.12   YES YES
+    incident slope x        -0.030000    -0.030025    -0.029975        5e-05   YES YES
+    incident slope y         0.020000     0.019982     0.020027      4.5e-05   YES YES
+    offset x (mm)            4.000000     3.995768     4.005443       0.0097   YES YES
+    offset y (mm)           -1.000000    -1.006426    -0.996013         0.01   YES YES
+  seconds for the ranges: 11

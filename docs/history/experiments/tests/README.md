@@ -1,0 +1,24 @@
+# Test records
+
+[History](../../README.md) · [Experiments and tests](../README.md)
+
+These preliminary analyses retain successive versions and the problems found during review.
+
+| Reading copy | Original |
+|---|---|
+| [Exact nonzero-wedge ambiguity from a stationary first prism](ambiguity-stationary-source-initial-proof.md) | [Source](https://github.com/jbabcanec/Risley_Prism/blob/a8340d0ff9351d5ed908748cf687562cf108a768/experiments/results/attack_ambiguity_2026_09_17/stationary_source_initial_proof.md) |
+| [Recovery rate under declared classes, from the saved September classification](class-ceiling.md) | [Source](https://github.com/jbabcanec/Risley_Prism/blob/a8340d0ff9351d5ed908748cf687562cf108a768/experiments/results/class_ceiling_2026_10_23/README.md) |
+| [A global residual bound with an explicit physical-subdivision error · global exclusion initial](global-exclusion-initial.md) | [Source](https://github.com/jbabcanec/Risley_Prism/blob/a8340d0ff9351d5ed908748cf687562cf108a768/experiments/results/attack_global_2026_09_17/global_exclusion_initial.md) |
+| [A global residual bound with an explicit physical-subdivision error · global exclusion v2](global-exclusion-v2.md) | [Source](https://github.com/jbabcanec/Risley_Prism/blob/a8340d0ff9351d5ed908748cf687562cf108a768/experiments/results/attack_global_2026_09_17/global_exclusion_v2.md) |
+| [Per-axis model versus coupled vector-Snell model, same parameters](model-coupling-gap.md) | [Source](https://github.com/jbabcanec/Risley_Prism/blob/a8340d0ff9351d5ed908748cf687562cf108a768/experiments/results/model_coupling_gap_2026_10_23/README.md) |
+| [Finite-lag observation separators for collective rotor activity](observation-separators-initial.md) | [Source](https://github.com/jbabcanec/Risley_Prism/blob/a8340d0ff9351d5ed908748cf687562cf108a768/experiments/results/attack_observation_2026_09_17/observation_separators_initial.md) |
+| [Remove the universal center search using exact coordinate projections · center geometry initial](outside-center-geometry-initial.md) | [Source](https://github.com/jbabcanec/Risley_Prism/blob/a8340d0ff9351d5ed908748cf687562cf108a768/experiments/results/outside_2026_09_17/center_geometry_initial.md) |
+| [Remove the universal center search using exact coordinate projections · center geometry v2](outside-center-geometry-v2.md) | [Source](https://github.com/jbabcanec/Risley_Prism/blob/a8340d0ff9351d5ed908748cf687562cf108a768/experiments/results/outside_2026_09_17/center_geometry_v2.md) |
+| [Remove the universal center search using exact coordinate projections · center geometry v3](outside-center-geometry-v3.md) | [Source](https://github.com/jbabcanec/Risley_Prism/blob/a8340d0ff9351d5ed908748cf687562cf108a768/experiments/results/outside_2026_09_17/center_geometry_v3.md) |
+| [Coupled finite-scan certificates with parameter-dependent cofactor weights](regular-coupled-proof-initial.md) | [Source](https://github.com/jbabcanec/Risley_Prism/blob/a8340d0ff9351d5ed908748cf687562cf108a768/experiments/results/regular_coupled_2026_09_17/proof_initial.md) |
+| [A monotone terminal-face inverse and observation-conditioned ray bounds](regular-optical-bounds-initial.md) | [Source](https://github.com/jbabcanec/Risley_Prism/blob/a8340d0ff9351d5ed908748cf687562cf108a768/experiments/results/regular_optical_bounds_2026_09_17/regular_optical_bounds_initial.md) |
+| [Certified regional deletion of observation constraints](t5-constraint-compression-initial-proof.md) | [Source](https://github.com/jbabcanec/Risley_Prism/blob/a8340d0ff9351d5ed908748cf687562cf108a768/experiments/results/t5_constraint_compression_2026_09_17/initial_proof.md) |
+| [Preserved checker interface finding](t5-constraint-compression-interface-review-finding.md) | [Source](https://github.com/jbabcanec/Risley_Prism/blob/a8340d0ff9351d5ed908748cf687562cf108a768/experiments/results/t5_constraint_compression_2026_09_17/interface_review_finding.md) |
+| [Flattening the optics — a connected domain and generic finite candidate sets](t5-domain-topology-initial-note.md) | [Source](https://github.com/jbabcanec/Risley_Prism/blob/a8340d0ff9351d5ed908748cf687562cf108a768/experiments/results/t5_domain_topology_2026_09_17/initial_note.md) |
+| [Exact native accuracy becomes a five-affine slack problem](t5-minimax-attack-initial-import-failure-note.md) | [Source](https://github.com/jbabcanec/Risley_Prism/blob/a8340d0ff9351d5ed908748cf687562cf108a768/experiments/results/t5_minimax_attack_2026_09_17/initial_import_failure_note.md) |
+| [Exact quadrature compression defeats finite-grid uniqueness in a regular moving family](t5-optical-closure-initial.md) | [Source](https://github.com/jbabcanec/Risley_Prism/blob/a8340d0ff9351d5ed908748cf687562cf108a768/experiments/results/t5_optical_closure_2026_09_17/optical_closure_initial.md) |

@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "certificate_sha256": "1342684ca86101248b93b7653716af8b988f4d07d216b64ddddf650867a772c1",
+  "source_sha256": "73c713d7dad6f171d89799566099ce802b7a9d5b94ebe4d43ea3d60927076e37",
+  "gate_sha256": "b78b3c95cea15ef6c6742b900ba3ac4869496e88d8564379e4be9f6533f0daf3",
+  "completed_first_lower_sha256": "069a3fc4f1e4cd30ecac9ce3bf500b2c48450278631f79a8dbddcd2ac2fd0894",
+  "completed_first_lower_controls_sha256": "c423dd309ae9232f85ce78f0432b462cfac7b74f959fa85ae4f8dfea0ef53e24",
+  "complete_native_domain_and_partition_rechecked": true,
+  "full_current_dependency_files": 248,
+  "warm_dependency_fault_injection_rejected": true,
+  "returned_cache_mutations_rejected": true,
+  "completed_leaf_arithmetic_not_repeated": true,
+  "negative_controls": [
+    "invented_first_lower",
+    "changed_upper",
+    "different_original_prior",
+    "false_global_claim",
+    "missing_lower_partition",
+    "missing_source",
+    "warm_changed_dependency:algebra/first_partial_lower_scaled.py",
+    "warm_changed_dependency:algebra/first_partial_lower_Q2.py",
+    "warm_changed_dependency:algebra/later_partial_lower_v1.py",
+    "warm_changed_dependency:algebra/upstream_two_prism_position.py",
+    "warm_changed_dependency:algebra/first_partial_lower1_scaled_03.json",
+    "warm_changed_dependency:ibex/first_face_upper_v7/cover60.jsonl"
+  ],
+  "seconds": 90.40303230000427,
+  "global_recovery_proved": false
+}

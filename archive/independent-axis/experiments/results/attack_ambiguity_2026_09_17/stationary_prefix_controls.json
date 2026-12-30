@@ -1,0 +1,219 @@
+{
+  "archive_records_read": 0,
+  "distant_pair_wedge_difference_degrees": "1",
+  "exact_polynomial_checks": 17,
+  "exact_rational_checks": 23,
+  "family_stratum": "N1=0, every wedge nonzero; downstream speeds1 and3; source compensated.",
+  "native_minimax_error_lower_bound_degrees": "1/2",
+  "observation_contract": "Exact reduced per-axis mathematical map; all-time equality, eta=0.",
+  "optical_evaluations": 0,
+  "optical_inverse_decisions": 0,
+  "passed": true,
+  "polynomial_results": [
+    {
+      "expected_zero": true,
+      "name": "general reverse direction norm",
+      "passed": true,
+      "remaining_terms": 0
+    },
+    {
+      "expected_zero": true,
+      "name": "general reverse tangential identity",
+      "passed": true,
+      "remaining_terms": 0
+    },
+    {
+      "expected_zero": true,
+      "name": "general reverse normal identity",
+      "passed": true,
+      "remaining_terms": 0
+    },
+    {
+      "expected_zero": true,
+      "name": "general contrast identity",
+      "passed": true,
+      "remaining_terms": 0
+    },
+    {
+      "expected_zero": false,
+      "name": "wrong reverse root sign detected",
+      "passed": true,
+      "remaining_terms": 1
+    },
+    {
+      "expected_zero": true,
+      "name": "vertical family direction norm",
+      "passed": true,
+      "remaining_terms": 0
+    },
+    {
+      "expected_zero": true,
+      "name": "vertical family tangential value",
+      "passed": true,
+      "remaining_terms": 0
+    },
+    {
+      "expected_zero": true,
+      "name": "vertical family positive normal",
+      "passed": true,
+      "remaining_terms": 0
+    },
+    {
+      "expected_zero": true,
+      "name": "vertical family root contrast",
+      "passed": true,
+      "remaining_terms": 0
+    },
+    {
+      "expected_zero": true,
+      "name": "vertical outgoing horizontal zero",
+      "passed": true,
+      "remaining_terms": 0
+    },
+    {
+      "expected_zero": true,
+      "name": "vertical outgoing vertical one",
+      "passed": true,
+      "remaining_terms": 0
+    },
+    {
+      "expected_zero": false,
+      "name": "vertical wrong sign detected",
+      "passed": true,
+      "remaining_terms": 1
+    },
+    {
+      "expected_zero": true,
+      "name": "source compensation at entry and exit",
+      "passed": true,
+      "remaining_terms": 0
+    },
+    {
+      "expected_zero": true,
+      "name": "general source numerator cancellation",
+      "passed": true,
+      "remaining_terms": 0
+    },
+    {
+      "expected_zero": true,
+      "name": "general target position numerator cancellation",
+      "passed": true,
+      "remaining_terms": 0
+    },
+    {
+      "expected_zero": true,
+      "name": "vertical source numerator cancellation",
+      "passed": true,
+      "remaining_terms": 0
+    },
+    {
+      "expected_zero": false,
+      "name": "wrong thickness compensation detected",
+      "passed": true,
+      "remaining_terms": 1
+    }
+  ],
+  "rational_results": [
+    {
+      "name": "physical family indices strictly inside stored prior",
+      "passed": true
+    },
+    {
+      "name": "outer index constants contain stored endpoints",
+      "passed": true
+    },
+    {
+      "name": "two-degree sine bounded by one twenty-fifth",
+      "passed": true
+    },
+    {
+      "name": "normal positive-root lower bound",
+      "passed": true
+    },
+    {
+      "name": "nonzero refractive contrast",
+      "passed": true
+    },
+    {
+      "name": "incoming horizontal bound identity",
+      "passed": true
+    },
+    {
+      "name": "source vertical lower bound",
+      "passed": true
+    },
+    {
+      "name": "positive glass component bound",
+      "passed": true
+    },
+    {
+      "name": "source slope bound",
+      "passed": true
+    },
+    {
+      "name": "glass slope bound",
+      "passed": true
+    },
+    {
+      "name": "beam angle below five degrees via pi greater than three",
+      "passed": true
+    },
+    {
+      "name": "source position prior",
+      "passed": true
+    },
+    {
+      "name": "all-time tangential upper bound",
+      "passed": true
+    },
+    {
+      "name": "all-time transmitted-root lower bound",
+      "passed": true
+    },
+    {
+      "name": "all-time vertical margin",
+      "passed": true
+    },
+    {
+      "name": "all-time propagation margin",
+      "passed": true
+    },
+    {
+      "name": "downstream final positive propagation",
+      "passed": true
+    },
+    {
+      "name": "chosen nonconstant time belongs to grid",
+      "passed": true
+    },
+    {
+      "name": "chosen downstream speeds are permitted",
+      "passed": true
+    },
+    {
+      "name": "distant wedge pair",
+      "passed": true
+    },
+    {
+      "name": "native error floor exceeds requested tolerance",
+      "passed": true
+    },
+    {
+      "name": "phase prior excludes opposite-amplitude representation",
+      "passed": true
+    },
+    {
+      "name": "speed prior excludes nontrivial exact-grid rotor aliases",
+      "passed": true
+    }
+  ],
+  "scope_limit": "No claim of all-nonzero-speed ambiguity or archived-case resolution.",
+  "source_hashes": {
+    "experiments/attack_exact_ambiguity_controls.py": "0c13b10421c96991997b3143827d3577a0d701df80693edaf35fc493103b98db",
+    "paper/ATTACK_EXACT_AMBIGUITY_2026_09_17.md": "4c7035a83a3d07ca003e702a08f1b80656289fd2db439a3085ae44363641ffe2",
+    "paper/OUTSIDE_OBSERVABILITY_2026_09_17.md": "ee3f63528ea69da4c0b768e37652568966ce18cb89638b4987b2831d33b16e52",
+    "paper/OUTSIDE_OPTICAL_STRUCTURE_2026_09_17.md": "820e2e360304caa15ef0460a734a2622a1be7d4d25d2a4db808e1e7fe763b576",
+    "risley_lattice/exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+    "risley_lattice/fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed"
+  }
+}

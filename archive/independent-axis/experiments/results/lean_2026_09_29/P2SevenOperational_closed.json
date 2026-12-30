@@ -1,0 +1,18 @@
+{
+  "status": "LEAN_KERNEL_CHECKED_RECOVERY",
+  "prefix": "P2SevenOperational",
+  "base": "P2Seven",
+  "instance_sha256": "9f039da2c6caefc960de5ba2e1b3f8d52900045c28c59312975d1f09493dcf7c",
+  "final_source_sha256": "ac0416a0a53619b1e77e5d5ac6525d28e09d8b555240ef56fb14cbd2f5833096",
+  "facade_source_sha256": "2a58dada58d9aa7b219c8389d4d6dcfbc6de044972cfb375f1b88422418e81aa",
+  "noise": "1/20000000",
+  "iterations": 14,
+  "target": "1/1000",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "every truth in the unchanged declared hardware box and every bounded noise vector",
+  "implementation_scope": "exact projected algorithm, reusing the fully checked optical and matrix bounds"
+}

@@ -1,0 +1,542 @@
+{
+  "scope": "Finite data-only rotor map on declared family, with explicit arithmetic obligations",
+  "exact_constants": {
+    "true_speed_radius": {
+      "exact": "1/200000",
+      "lower_float": 4.9999999999999996e-06,
+      "upper_float": 5e-06
+    },
+    "stride": 24,
+    "native_sample_indices": [
+      0,
+      24,
+      48,
+      72,
+      96,
+      120,
+      144
+    ],
+    "root_separation_lower": {
+      "exact": "22303596946884960833572266726119732103739510249510659863864570242061991084751/14474011154664524427946373126085988481658748083205070504932198000989141204992",
+      "lower_float": 1.5409409809455068,
+      "upper_float": 1.540940980945507
+    },
+    "first_difference_factor_lower": {
+      "exact": "2663979772456998333461013661543270548389599695868797942207159488180456247645/3618502788666131106986593281521497120414687020801267626233049500247285301248",
+      "lower_float": 0.736210506953625,
+      "upper_float": 0.7362105069536251
+    },
+    "three_node_gram_min_lower": {
+      "exact": "25416869310073147439870410216492316408079038492251321614017620810749830295253/14474011154664524427946373126085988481658748083205070504932198000989141204992",
+      "lower_float": 1.7560349400367898,
+      "upper_float": 1.75603494003679
+    },
+    "hankel_inverse_factor": {
+      "exact": "10/49",
+      "lower_float": 0.2040816326530612,
+      "upper_float": 0.20408163265306123
+    },
+    "prony_frequency_error_factor": {
+      "exact": "4",
+      "lower_float": 4.0,
+      "upper_float": 4.0
+    },
+    "prony_normalized_error_gate": {
+      "exact": "1/50000000",
+      "lower_float": 1.9999999999999997e-08,
+      "upper_float": 2e-08
+    },
+    "refinement_radius": {
+      "exact": "1/10000000",
+      "lower_float": 1e-07,
+      "upper_float": 1.0000000000000001e-07
+    },
+    "fourier_singular_min_lower": {
+      "exact": "49739/50000",
+      "lower_float": 0.99478,
+      "upper_float": 0.9947800000000001
+    },
+    "projector_first_derivative_upper": 254,
+    "projector_second_derivative_upper": 200000,
+    "residual_second_derivative_upper": 4000000,
+    "refinement_jacobian_singular_min_lower": 1,
+    "refined_frequency_error_factor": {
+      "exact": "3/2",
+      "lower_float": 1.5,
+      "upper_float": 1.5
+    },
+    "origin_phase_error_factor": 2000,
+    "midpoint_phase_error_factor": 2048,
+    "frequency_gram_source": {
+      "speed_radius_hz": {
+        "exact": "1/100000",
+        "lower_float": 9.999999999999999e-06,
+        "upper_float": 1e-05
+      },
+      "projected_derivative_change_upper": {
+        "exact": "174650067/994780000",
+        "lower_float": 0.17556652425661953,
+        "upper_float": 0.17556652425661956
+      },
+      "projected_singular_min_lower": {
+        "exact": "635100853/994780000",
+        "lower_float": 0.6384334757433804,
+        "upper_float": 0.6384334757433805
+      },
+      "projected_gram_min_lower": {
+        "exact": "403353093481327609/989587248400000000",
+        "lower_float": 0.40759730294977353,
+        "upper_float": 0.4075973029497736
+      },
+      "requires_witness_certificate": {
+        "exact": "83/125",
+        "lower_float": 0.6639999999999999,
+        "upper_float": 0.664
+      }
+    }
+  },
+  "physical_family_source": "experiments\\results\\constructive_tolerances_2026_09_22\\preseed_entry.json",
+  "cases": [
+    {
+      "epsilon_exponent": 20,
+      "envelope": {
+        "center": [
+          0.1,
+          0.125,
+          -0.08333333333333333,
+          1.4,
+          1.5,
+          1.6,
+          100.0,
+          6.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "radii": [
+          1.159838626937455e-06,
+          1.0928444722825574e-06,
+          2.1132627654510303e-06,
+          7.557466968472134e-06,
+          1.031294706864494e-05,
+          3.146711227054646e-05,
+          0.003125,
+          0.0017980165867882445,
+          0.00012577367203422436,
+          0.00012577367203422436,
+          1.0000000000000001e-07,
+          1.0000000000000001e-07
+        ],
+        "epsilon": 9.5367431640625e-07,
+        "main_amplitude_absolute_lower": [
+          4.634318984832281,
+          6.741443694391685,
+          4.999032038570026
+        ],
+        "main_amplitude_absolute_upper": [
+          4.635681015167715,
+          6.742931305608315,
+          5.000967961429974
+        ],
+        "conjugate_linear_leakage_upper": 7.68533103435219e-12,
+        "second_scale_coefficient_bounds": [
+          6.74787024927083e-06,
+          6.74787024927083e-06
+        ],
+        "fifth_scale_coefficient_bounds": [
+          0.019772689588815475,
+          0.019772689588815475
+        ],
+        "prony_normalized_trace_error_upper": 2.055587212869511e-11,
+        "refinement_normalized_trace_error_upper": 3.2711171181509893e-26,
+        "normalized_other_fourier_coefficient_l2_upper": 2.055587212869514e-11,
+        "normalized_nonconstant_fourier_coefficient_l2_upper": 9.589908321677688,
+        "normalized_centered_record_rms_upper": 9.614937982397292,
+        "per_axis_noise_upper": 1.0000000000000001e-40,
+        "physical_margins": {
+          "incoming_vertical_squared": 0.999999999999989,
+          "face_cosine_squared": 0.9999999999999848,
+          "glass_vertical_squared": 1.9599788390353572,
+          "exit_TIR_margin": 0.9999999999998934,
+          "internal_normal": 1.3999924424922061,
+          "exit_forward_vertical": 0.9999999999998994,
+          "outgoing_vertical_squared": 0.9999999999999387,
+          "entry_to_exit_denominator": 0.999999999999988
+        },
+        "optical_observation_evaluations": 0,
+        "arithmetic_assumptions": "ivx A-fp for physical coefficient envelopes"
+      },
+      "certificate": {
+        "certified": true,
+        "status": "CONDITIONAL_DATA_ONLY_ROTOR_ENTRY",
+        "checks": {
+          "main_amplitudes": true,
+          "other_harmonics": true,
+          "record_energy": true,
+          "coefficient_energy": true,
+          "prony_entry": true,
+          "positive_refinement_error": true,
+          "refinement_error": true
+        },
+        "true_speed_radius": {
+          "exact": "1/200000",
+          "lower_float": 4.9999999999999996e-06,
+          "upper_float": 5e-06
+        },
+        "true_speed_centers": [
+          {
+            "exact": "31/10",
+            "lower_float": 3.0999999999999996,
+            "upper_float": 3.1
+          },
+          {
+            "exact": "6/5",
+            "lower_float": 1.2,
+            "upper_float": 1.2000000000000002
+          },
+          {
+            "exact": "1/10",
+            "lower_float": 0.09999999999999999,
+            "upper_float": 0.1
+          }
+        ],
+        "true_phase_range_degrees": [
+          -17,
+          17
+        ],
+        "prony_frequency_error_l2_upper": {
+          "exact": "6361734287635519/77371252455336267181195264",
+          "lower_float": 8.222348851478043e-11,
+          "upper_float": 8.222348851478043e-11
+        },
+        "prony_arithmetic_frequency_error_l2_allowance": {
+          "exact": "1/100000000",
+          "lower_float": 9.999999999999999e-09,
+          "upper_float": 1e-08
+        },
+        "refinement_iterations": 28,
+        "refinement_each_update_error_l2_allowance": {
+          "exact": "5699089794252891/17422457186352049329324779900506532426547200",
+          "lower_float": 3.271117118150989e-28,
+          "upper_float": 3.2711171181509896e-28
+        },
+        "coefficient_refit_normalized_error_l2_allowance": {
+          "exact": "5699089794252891/174224571863520493293247799005065324265472",
+          "lower_float": 3.2711171181509893e-26,
+          "upper_float": 3.2711171181509893e-26
+        },
+        "phase_evaluation_error_rad_allowance": {
+          "exact": "5699089794252891/174224571863520493293247799005065324265472",
+          "lower_float": 3.2711171181509893e-26,
+          "upper_float": 3.2711171181509893e-26
+        },
+        "refined_frequency_error_l2_upper": {
+          "exact": "17097269382758673/348449143727040986586495598010130648530944",
+          "lower_float": 4.906675677226484e-26,
+          "upper_float": 4.9066756772264843e-26
+        },
+        "refined_origin_phase_error_rad_upper": {
+          "exact": "712386224281611375/10889035741470030830827987437816582766592",
+          "lower_float": 6.542234236301978e-23,
+          "upper_float": 6.542234236301979e-23
+        },
+        "refined_midpoint_phase_error_rad_upper": {
+          "exact": "5699089794252891/85070591730234615865843651857942052864",
+          "lower_float": 6.699247857973226e-23,
+          "upper_float": 6.699247857973226e-23
+        },
+        "arithmetic_obligations_verified_here": false,
+        "data_only": true,
+        "known_true_rotor_initialization": false,
+        "aliases_resolved_by_declared_windows": true,
+        "optical_observation_evaluations": 0
+      },
+      "finite_transfer": {
+        "frequency_error_l2_upper": {
+          "exact": "22301629037800488938612505817717250955199/507060240091291760598681282150400000000000000000000000000000000000",
+          "lower_float": 4.3982208176656236e-26,
+          "upper_float": 4.398220817665624e-26
+        },
+        "normalized_coefficient_error_l2_upper": {
+          "exact": "179946213318956947058082684532804364095302861/1614122834041648696346739730744239718400000000000000000000000000000",
+          "lower_float": 1.1148235408353923e-22,
+          "upper_float": 1.1148235408353926e-22
+        },
+        "midpoint_phase_error_rad_upper": {
+          "exact": "960276195283719580845744365121274917020651717/17213005902220141697841632488656572357017600000000000000000000000000",
+          "lower_float": 5.578782699190632e-23,
+          "upper_float": 5.578782699190633e-23
+        },
+        "origin_phase_error_rad_upper": {
+          "exact": "1875558788505084430239220936929279237316165569597222727768675925887664575526875917283104051932185915788450059387706284850873636235273174598115627166425816280125505277365178761906782410950191794472637726339/32810908119048887850546816701592757990890955040946913811000746252449011466505528143652315528444586056089600000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "lower_float": 5.716266010376589e-23,
+          "upper_float": 5.71626601037659e-23
+        },
+        "weighted_rotor_error_upper": {
+          "exact": "386937045172350755717872284785612376975051574555629/6723830430554742850719387690881473576960000000000000000000000000000000000",
+          "lower_float": 5.754711531897256e-23,
+          "upper_float": 5.754711531897257e-23
+        },
+        "initial_frequency_error_upper": {
+          "exact": "1/10000000",
+          "lower_float": 1e-07,
+          "upper_float": 1.0000000000000001e-07
+        },
+        "arbitrary_quartic_record_perturbations": true,
+        "fresh_prony_required": false,
+        "arithmetic_obligations_verified_here": false
+      }
+    },
+    {
+      "epsilon_exponent": 24,
+      "envelope": {
+        "center": [
+          0.1,
+          0.125,
+          -0.08333333333333333,
+          1.4,
+          1.5,
+          1.6,
+          100.0,
+          6.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "radii": [
+          1.159838626937455e-06,
+          1.0928444722825574e-06,
+          2.1132627654510303e-06,
+          7.557466968472134e-06,
+          1.031294706864494e-05,
+          3.146711227054646e-05,
+          0.003125,
+          0.0017980165867882445,
+          0.00012577367203422436,
+          0.00012577367203422436,
+          1.0000000000000001e-07,
+          1.0000000000000001e-07
+        ],
+        "epsilon": 5.960464477539063e-08,
+        "main_amplitude_absolute_lower": [
+          4.634318984832281,
+          6.741443694391685,
+          4.999032038570026
+        ],
+        "main_amplitude_absolute_upper": [
+          4.635681015167715,
+          6.742931305608315,
+          5.000967961429974
+        ],
+        "conjugate_linear_leakage_upper": 7.68533103435219e-12,
+        "second_scale_coefficient_bounds": [
+          5.5611746581609875e-06,
+          5.5611746581609875e-06
+        ],
+        "fifth_scale_coefficient_bounds": [
+          0.019772689588735994,
+          0.019772689588735994
+        ],
+        "prony_normalized_trace_error_upper": 8.348274714419386e-12,
+        "refinement_normalized_trace_error_upper": 5.02488301043982e-31,
+        "normalized_other_fourier_coefficient_l2_upper": 8.348274714419386e-12,
+        "normalized_nonconstant_fourier_coefficient_l2_upper": 9.589908321665481,
+        "normalized_centered_record_rms_upper": 9.614937982385053,
+        "per_axis_noise_upper": 1.0000000000000001e-40,
+        "physical_margins": {
+          "incoming_vertical_squared": 0.999999999999989,
+          "face_cosine_squared": 0.9999999999999989,
+          "glass_vertical_squared": 1.9599788390353572,
+          "exit_TIR_margin": 0.999999999999986,
+          "internal_normal": 1.3999924424922214,
+          "exit_forward_vertical": 0.9999999999999872,
+          "outgoing_vertical_squared": 0.9999999999999871,
+          "entry_to_exit_denominator": 0.9999999999999984
+        },
+        "optical_observation_evaluations": 0,
+        "arithmetic_assumptions": "ivx A-fp for physical coefficient envelopes"
+      },
+      "certificate": {
+        "certified": true,
+        "status": "CONDITIONAL_DATA_ONLY_ROTOR_ENTRY",
+        "checks": {
+          "main_amplitudes": true,
+          "other_harmonics": true,
+          "record_energy": true,
+          "coefficient_energy": true,
+          "prony_entry": true,
+          "positive_refinement_error": true,
+          "refinement_error": true
+        },
+        "true_speed_radius": {
+          "exact": "1/200000",
+          "lower_float": 4.9999999999999996e-06,
+          "upper_float": 5e-06
+        },
+        "true_speed_centers": [
+          {
+            "exact": "31/10",
+            "lower_float": 3.0999999999999996,
+            "upper_float": 3.1
+          },
+          {
+            "exact": "6/5",
+            "lower_float": 1.2,
+            "upper_float": 1.2000000000000002
+          },
+          {
+            "exact": "1/10",
+            "lower_float": 0.09999999999999999,
+            "upper_float": 0.1
+          }
+        ],
+        "true_phase_range_degrees": [
+          -17,
+          17
+        ],
+        "prony_frequency_error_l2_upper": {
+          "exact": "5167331763966741/154742504910672534362390528",
+          "lower_float": 3.3393098857677546e-11,
+          "upper_float": 3.3393098857677546e-11
+        },
+        "prony_arithmetic_frequency_error_l2_allowance": {
+          "exact": "1/100000000",
+          "lower_float": 9.999999999999999e-09,
+          "upper_float": 1e-08
+        },
+        "refinement_iterations": 35,
+        "refinement_each_update_error_l2_allowance": {
+          "exact": "5737402146214089/1141798154164767904846628775559596109106197299200",
+          "lower_float": 5.02488301043982e-33,
+          "upper_float": 5.0248830104398204e-33
+        },
+        "coefficient_refit_normalized_error_l2_allowance": {
+          "exact": "5737402146214089/11417981541647679048466287755595961091061972992",
+          "lower_float": 5.02488301043982e-31,
+          "upper_float": 5.02488301043982e-31
+        },
+        "phase_evaluation_error_rad_allowance": {
+          "exact": "5737402146214089/11417981541647679048466287755595961091061972992",
+          "lower_float": 5.02488301043982e-31,
+          "upper_float": 5.02488301043982e-31
+        },
+        "refined_frequency_error_l2_upper": {
+          "exact": "17212206438642267/22835963083295358096932575511191922182123945984",
+          "lower_float": 7.53732451565973e-31,
+          "upper_float": 7.537324515659731e-31
+        },
+        "refined_origin_phase_error_rad_upper": {
+          "exact": "717175268276761125/713623846352979940529142984724747568191373312",
+          "lower_float": 1.004976602087964e-27,
+          "upper_float": 1.0049766020879642e-27
+        },
+        "refined_midpoint_phase_error_rad_upper": {
+          "exact": "5737402146214089/5575186299632655785383929568162090376495104",
+          "lower_float": 1.0290960405380752e-27,
+          "upper_float": 1.0290960405380752e-27
+        },
+        "arithmetic_obligations_verified_here": false,
+        "data_only": true,
+        "known_true_rotor_initialization": false,
+        "aliases_resolved_by_declared_windows": true,
+        "optical_observation_evaluations": 0
+      },
+      "finite_transfer": {
+        "frequency_error_l2_upper": {
+          "exact": "6944709701253445846523149475718188450668483531/10384593717069655257060992658440192000000000000000000000000000000000000000000",
+          "lower_float": 6.687512184360272e-31,
+          "upper_float": 6.687512184360273e-31
+        },
+        "normalized_coefficient_error_l2_upper": {
+          "exact": "14008861985753720592954451103494595192396051470371/8264308910293241325295307421410507358208000000000000000000000000000000000000",
+          "lower_float": 1.69510386625379e-27,
+          "upper_float": 1.6951038662537904e-27
+        },
+        "midpoint_phase_error_rad_upper": {
+          "exact": "74758215181235842995596517390745875318969126722187/88130590219367125492949158341921650467930112000000000000000000000000000000000",
+          "lower_float": 8.482663623964628e-28,
+          "upper_float": 8.48266362396463e-28
+        },
+        "origin_phase_error_rad_upper": {
+          "exact": "17229605108567972664453578522053711295579262444748436026050155791651016755576944065720870125080238684504833384678685956631721470980638720667743574555059648291937834008986363830427404769973507646577984543531884697/19823038249204576083786364778434280667776679397538487448054210855879594767603979883268982949665081111647092736000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "lower_float": 8.691707543498953e-28,
+          "upper_float": 8.691707543498955e-28
+        },
+        "weighted_rotor_error_upper": {
+          "exact": "30123325298774751121286822613866250982749549132315155269/34426011804440283395683264977313144714035200000000000000000000000000000000000000000",
+          "lower_float": 8.750164111339039e-28,
+          "upper_float": 8.75016411133904e-28
+        },
+        "initial_frequency_error_upper": {
+          "exact": "1/10000000",
+          "lower_float": 1e-07,
+          "upper_float": 1.0000000000000001e-07
+        },
+        "arbitrary_quartic_record_perturbations": true,
+        "fresh_prony_required": false,
+        "arithmetic_obligations_verified_here": false
+      }
+    }
+  ],
+  "tail_subtracted_generic_transfer": {
+    "frequency_error_l2_upper": {
+      "exact": "468530101948563242331147193908691381/3552713678800500929355621337890625000000000000000000000000000000000000000000",
+      "lower_float": 1.318794995342131e-40,
+      "upper_float": 1.3187949953421313e-40
+    },
+    "normalized_coefficient_error_l2_upper": {
+      "exact": "945123636103679309599101543426513620971/2827334810717729851603507995605468750000000000000000000000000000000000000000",
+      "lower_float": 3.3428076240597625e-37,
+      "upper_float": 3.342807624059763e-37
+    },
+    "midpoint_phase_error_rad_upper": {
+      "exact": "15131023387185317114926874637603758951161/90452095264481613412499427795410156250000000000000000000000000000000000000000",
+      "lower_float": 1.672821767471749e-37,
+      "upper_float": 1.6728217674717493e-37
+    },
+    "origin_phase_error_rad_upper": {
+      "exact": "8136944875653174505617253463803922713733507002883209952678180365612052181002000785366289947508983314341479399226868878486284794582926493885766548863842096030786966211701921915895862892712618872993586029/47472156103036469815008932506441215164761386279863725624439904287462589659419062034722595683264502060031628770608306050800823265573182944092783711265873898468153901930577376333530992269515991210937500000000000000000000000000000000000000000",
+      "lower_float": 1.7140457783278795e-37,
+      "upper_float": 1.7140457783278797e-37
+    },
+    "weighted_rotor_error_upper": {
+      "exact": "6096943152108339555726561229676007896292538507/35332849712688130239257588982582092285156250000000000000000000000000000000000000000",
+      "lower_float": 1.7255735672854344e-37,
+      "upper_float": 1.7255735672854347e-37
+    },
+    "initial_frequency_error_upper": {
+      "exact": "1/10000000",
+      "lower_float": 1e-07,
+      "upper_float": 1.0000000000000001e-07
+    },
+    "arbitrary_quartic_record_perturbations": true,
+    "fresh_prony_required": false,
+    "arithmetic_obligations_verified_here": false
+  },
+  "numerical_polynomial_diagnostics": {
+    "pure_multitone": {
+      "seed_error_l2": 2.7755575615628914e-16,
+      "final_frequency_error_inf": 4.85722573273506e-16,
+      "final_phase_error_inf": 1.5154544286133387e-14,
+      "optical_record": false,
+      "arithmetic_certified": false
+    },
+    "quartic_polynomial": {
+      "seed_error_l2": 4.0973398533804114e-11,
+      "final_frequency_error_inf": 4.440892098500626e-16,
+      "final_phase_error_inf": 1.2490009027033011e-14,
+      "optical_record": false,
+      "arithmetic_certified": false
+    }
+  },
+  "negative_controls": [
+    "prony_normalized_trace_error_upper",
+    "normalized_other_fourier_coefficient_l2_upper",
+    "initial_frequency_outside_basin"
+  ],
+  "optical_observation_evaluations": 0,
+  "high_precision_rotor_arithmetic_verified_here": false,
+  "all_passed": true
+}

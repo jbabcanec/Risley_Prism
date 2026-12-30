@@ -1,0 +1,622 @@
+{
+  "cell_id": 480,
+  "snapshot_validation_sha256": "4ff3e076d883dca9844060f2e71a41a8acf240682501d129b3d651b88f7a2a92",
+  "source_hashes": {
+    "experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_relaxation_primitives.py": "b4f0e79d00511c58a4fae15ec70f89894e14d43e4bf9e2fc1a2e7ec851d76d95",
+    "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3",
+    "experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_comparison.py": "3a3c99e612dbfaea3af5eae224962470b5a6b86deb8b4a1729a38e92dd671cd7",
+    "experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_probe.py": "d3c6c043f2898fd9c22da13b5caf2e61cd69eff2c0b758233df485a89f9c75a1",
+    "experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_dual.py": "dd331fb15803d95fb15c83fa939b38758273d38b51da065a3bea2be0f2f33df0",
+    "experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_objective.py": "3b87bdc2506e3928d1d614cddb38b50945475cc35728da8af30845ca4a7a75bb",
+    "experiments\\global_joint_exclusion_2026_11_01\\ibex\\snapshot_validation.py": "3b0f57682f0d7f2802dc50fc84aee5a9a7c2e554a57418e503dc5166391ce60a"
+  },
+  "construction": {
+    "rows": 38401,
+    "raw_rows_by_operator": {
+      "*": 20330,
+      "/": 5304,
+      "-": 1128,
+      "tan": 18,
+      "+": 6012,
+      "sqrt": 1227,
+      "cos": 880,
+      "sin": 1450,
+      "abs": 2052
+    },
+    "seconds": 4.163540499983355,
+    "exact_rows_binding": "760256e498a2efc898917c2d8a9ded737612d63d955fbd2cb75c433a2b5d6969",
+    "variables": 12287
+  },
+  "result": {
+    "numerical_status": 0,
+    "numerical_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "numerical_phase_one_optimum": 0.0,
+    "numerical_seconds": 7.254669599991757,
+    "numerical_status_used_as_proof": false,
+    "exact_dual": {
+      "schema": "exact_bounded_linear_infeasibility.v1",
+      "infeasibility_proved": false,
+      "exact_margin": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "exact_box_minimum": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "exact_weighted_rhs": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "active_weights": [],
+      "weighted_coefficients": [],
+      "row_count": 38401,
+      "variables": 12287,
+      "rows_binding": "760256e498a2efc898917c2d8a9ded737612d63d955fbd2cb75c433a2b5d6969",
+      "bounds_binding": "12de46d0704e399c5ae23ccdf7de9b9a5faf028d09e7b85a56d35ec713fc5e79",
+      "requires_stationarity": false,
+      "numerical_optimality_assumed": false,
+      "global_recovery_proved": false
+    },
+    "status": "NO_EXACT_EXCLUSION",
+    "native_recovery_proved": false,
+    "global_recovery_proved": false
+  },
+  "objectives": [],
+  "native_scope": {
+    "cell_id": 480,
+    "original_exact_native_cell": [
+      [
+        {
+          "numerator": 263,
+          "denominator": 100
+        },
+        {
+          "numerator": 66,
+          "denominator": 25
+        }
+      ],
+      [
+        {
+          "numerator": 36,
+          "denominator": 25
+        },
+        {
+          "numerator": 29,
+          "denominator": 20
+        }
+      ],
+      [
+        {
+          "numerator": 29,
+          "denominator": 20
+        },
+        {
+          "numerator": 73,
+          "denominator": 50
+        }
+      ],
+      [
+        {
+          "numerator": 0,
+          "denominator": 1
+        },
+        {
+          "numerator": 18,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": 0,
+          "denominator": 1
+        },
+        {
+          "numerator": 18,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": 18,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": 18,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": 18,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": 5854679515581645,
+          "denominator": 4503599627370496
+        },
+        {
+          "numerator": 8106479329266893,
+          "denominator": 4503599627370496
+        }
+      ],
+      [
+        {
+          "numerator": 5854679515581645,
+          "denominator": 4503599627370496
+        },
+        {
+          "numerator": 8106479329266893,
+          "denominator": 4503599627370496
+        }
+      ],
+      [
+        {
+          "numerator": 5854679515581645,
+          "denominator": 4503599627370496
+        },
+        {
+          "numerator": 8106479329266893,
+          "denominator": 4503599627370496
+        }
+      ],
+      [
+        {
+          "numerator": 50,
+          "denominator": 1
+        },
+        {
+          "numerator": 200,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": 2,
+          "denominator": 1
+        },
+        {
+          "numerator": 15,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -25,
+          "denominator": 1
+        },
+        {
+          "numerator": 25,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -5,
+          "denominator": 4
+        },
+        {
+          "numerator": 25,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -5,
+          "denominator": 1
+        },
+        {
+          "numerator": 5,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -5,
+          "denominator": 1
+        },
+        {
+          "numerator": 5,
+          "denominator": 1
+        }
+      ]
+    ],
+    "original_outward_request": [
+      [
+        {
+          "numerator": 2961116754996101,
+          "denominator": 1125899906842624
+        },
+        {
+          "numerator": 5944751508129055,
+          "denominator": 2251799813685248
+        }
+      ],
+      [
+        {
+          "numerator": 3242591731706757,
+          "denominator": 2251799813685248
+        },
+        {
+          "numerator": 1632554864921805,
+          "denominator": 1125899906842624
+        }
+      ],
+      [
+        {
+          "numerator": 6530219459687219,
+          "denominator": 4503599627370496
+        },
+        {
+          "numerator": 6575255455960925,
+          "denominator": 4503599627370496
+        }
+      ],
+      [
+        {
+          "numerator": 0,
+          "denominator": 1
+        },
+        {
+          "numerator": 18,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": 0,
+          "denominator": 1
+        },
+        {
+          "numerator": 18,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": 18,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": 18,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": 18,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": 5854679515581645,
+          "denominator": 4503599627370496
+        },
+        {
+          "numerator": 8106479329266893,
+          "denominator": 4503599627370496
+        }
+      ],
+      [
+        {
+          "numerator": 5854679515581645,
+          "denominator": 4503599627370496
+        },
+        {
+          "numerator": 8106479329266893,
+          "denominator": 4503599627370496
+        }
+      ],
+      [
+        {
+          "numerator": 5854679515581645,
+          "denominator": 4503599627370496
+        },
+        {
+          "numerator": 8106479329266893,
+          "denominator": 4503599627370496
+        }
+      ],
+      [
+        {
+          "numerator": 50,
+          "denominator": 1
+        },
+        {
+          "numerator": 200,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": 2,
+          "denominator": 1
+        },
+        {
+          "numerator": 15,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -25,
+          "denominator": 1
+        },
+        {
+          "numerator": 25,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -5,
+          "denominator": 4
+        },
+        {
+          "numerator": 25,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -5,
+          "denominator": 1
+        },
+        {
+          "numerator": 5,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -5,
+          "denominator": 1
+        },
+        {
+          "numerator": 5,
+          "denominator": 1
+        }
+      ]
+    ],
+    "contracted_native_box": [
+      [
+        {
+          "numerator": 2961116754996101,
+          "denominator": 1125899906842624
+        },
+        {
+          "numerator": 5944751508129055,
+          "denominator": 2251799813685248
+        }
+      ],
+      [
+        {
+          "numerator": 3242591731706757,
+          "denominator": 2251799813685248
+        },
+        {
+          "numerator": 1632554864921805,
+          "denominator": 1125899906842624
+        }
+      ],
+      [
+        {
+          "numerator": 6530219459687219,
+          "denominator": 4503599627370496
+        },
+        {
+          "numerator": 6575255455960925,
+          "denominator": 4503599627370496
+        }
+      ],
+      [
+        {
+          "numerator": 0,
+          "denominator": 1
+        },
+        {
+          "numerator": 18,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": 0,
+          "denominator": 1
+        },
+        {
+          "numerator": 18,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": 18,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": 18,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": 18,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": 5854679515581645,
+          "denominator": 4503599627370496
+        },
+        {
+          "numerator": 8106479329266893,
+          "denominator": 4503599627370496
+        }
+      ],
+      [
+        {
+          "numerator": 5854679515581645,
+          "denominator": 4503599627370496
+        },
+        {
+          "numerator": 8106479329266893,
+          "denominator": 4503599627370496
+        }
+      ],
+      [
+        {
+          "numerator": 5854679515581645,
+          "denominator": 4503599627370496
+        },
+        {
+          "numerator": 8106479329266893,
+          "denominator": 4503599627370496
+        }
+      ],
+      [
+        {
+          "numerator": 50,
+          "denominator": 1
+        },
+        {
+          "numerator": 200,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": 2,
+          "denominator": 1
+        },
+        {
+          "numerator": 15,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -25,
+          "denominator": 1
+        },
+        {
+          "numerator": 25,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -5,
+          "denominator": 4
+        },
+        {
+          "numerator": 25,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -5,
+          "denominator": 1
+        },
+        {
+          "numerator": 5,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -5,
+          "denominator": 1
+        },
+        {
+          "numerator": 5,
+          "denominator": 1
+        }
+      ]
+    ],
+    "helper_bounds_binding": "12de46d0704e399c5ae23ccdf7de9b9a5faf028d09e7b85a56d35ec713fc5e79"
+  },
+  "node_bounds_binding": "12de46d0704e399c5ae23ccdf7de9b9a5faf028d09e7b85a56d35ec713fc5e79",
+  "candidate_or_truth_used": false,
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "no_unselected_cells_removed": true,
+  "global_recovery_proved": false
+}

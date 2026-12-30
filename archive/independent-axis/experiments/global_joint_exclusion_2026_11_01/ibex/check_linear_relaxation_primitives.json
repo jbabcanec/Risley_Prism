@@ -1,0 +1,3572 @@
+{
+  "status": "PASS",
+  "source_hashes": {
+    "experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_relaxation_primitives.py": "b4f0e79d00511c58a4fae15ec70f89894e14d43e4bf9e2fc1a2e7ec851d76d95",
+    "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3"
+  },
+  "algebraic_identities": [
+    "All four McCormick slacks factor into nonnegative interval factors",
+    "All four McCormick slacks factor into nonnegative interval factors",
+    "Square midpoint tangent slack is exactly(x-midpoint)^2",
+    "Division rewrites a=z*b, sqrt rewrites a=z^2 and enforces principal z>=0",
+    "Affine relations are encoded as exact opposite inequalities",
+    "Absolute-value secant certified on both affine branches"
+  ],
+  "rigorous_point_crosschecks": [
+    {
+      "argument": "0",
+      "sine": [
+        "0",
+        "0"
+      ],
+      "cosine": [
+        "1",
+        "1"
+      ],
+      "independent_rational_Taylor_intervals_contained": true,
+      "roundtrip_allowance": "0"
+    },
+    {
+      "argument": "1/3",
+      "sine": [
+        "3240379326446374373752869015/9903520314283042199192993792",
+        "25923034611570994990022952149/79228162514264337593543950336"
+      ],
+      "cosine": [
+        "74867202511606996712623233367/79228162514264337593543950336",
+        "74867202511606996712623233395/79228162514264337593543950336"
+      ],
+      "independent_rational_Taylor_intervals_contained": true,
+      "roundtrip_allowance": "1/39614081257132168796771975168"
+    },
+    {
+      "argument": "-2/5",
+      "sine": [
+        "-30852899710465181009252293515/79228162514264337593543950336",
+        "-30852899710465181009252293485/79228162514264337593543950336"
+      ],
+      "cosine": [
+        "18243492529602607442872485837/19807040628566084398385987584",
+        "72973970118410429771489943377/79228162514264337593543950336"
+      ],
+      "independent_rational_Taylor_intervals_contained": true,
+      "roundtrip_allowance": "1/39614081257132168796771975168"
+    },
+    {
+      "argument": "13/10",
+      "sine": [
+        "76340944506183013749028671007/79228162514264337593543950336",
+        "19085236126545753437257167761/19807040628566084398385987584"
+      ],
+      "cosine": [
+        "21193440666644156174468594877/79228162514264337593543950336",
+        "662295020832629880452143591/2475880078570760549798248448"
+      ],
+      "independent_rational_Taylor_intervals_contained": true,
+      "roundtrip_allowance": "3/79228162514264337593543950336"
+    },
+    {
+      "argument": "77/5",
+      "sine": [
+        "12007755214652639770429957189/39614081257132168796771975168",
+        "6003877607326319885214978633/19807040628566084398385987584"
+      ],
+      "cosine": [
+        "-75500708567579748984958932867/79228162514264337593543950336",
+        "-75500708567579748984958932727/79228162514264337593543950336"
+      ],
+      "independent_rational_Taylor_intervals_contained": true,
+      "roundtrip_allowance": "11/79228162514264337593543950336"
+    }
+  ],
+  "trigonometric_rules": [
+    {
+      "kind": "sin",
+      "interval": [
+        "-1/3",
+        "1/3"
+      ],
+      "shape": null,
+      "rows": 2
+    },
+    {
+      "kind": "sin",
+      "interval": [
+        "0",
+        "13/10"
+      ],
+      "shape": "concave",
+      "rows": 6
+    },
+    {
+      "kind": "sin",
+      "interval": [
+        "-13/10",
+        "0"
+      ],
+      "shape": "convex",
+      "rows": 6
+    },
+    {
+      "kind": "cos",
+      "interval": [
+        "-13/10",
+        "13/10"
+      ],
+      "shape": "concave",
+      "rows": 6
+    },
+    {
+      "kind": "tan",
+      "interval": [
+        "0",
+        "2/5"
+      ],
+      "shape": "convex",
+      "rows": 6
+    },
+    {
+      "kind": "tan",
+      "interval": [
+        "-2/5",
+        "0"
+      ],
+      "shape": "concave",
+      "rows": 6
+    }
+  ],
+  "binary_rounding_proofs": [
+    {
+      "coefficients": [
+        [
+          0,
+          "6004799503160661/18014398509481984"
+        ],
+        [
+          1,
+          "6004799503160661/9007199254740992"
+        ]
+      ],
+      "rhs": "5146971002709139/36028797018963968",
+      "rule": "control",
+      "binary64_coefficients_exact": true,
+      "coefficient_hex": [
+        [
+          0,
+          "0x1.5555555555555p-2"
+        ],
+        [
+          1,
+          "0x1.5555555555555p-1"
+        ]
+      ],
+      "rhs_hex": "0x1.2492492492493p-3",
+      "exact_rhs_after_coefficient_compensation": "1/7",
+      "rhs_rounding_allowance": "5/252201579132747776",
+      "coefficient_adjustments": [
+        {
+          "node": 0,
+          "exact_original": "1/3",
+          "binary_coefficient": "6004799503160661/18014398509481984",
+          "coefficient_error": "-1/54043195528445952",
+          "rhs_correction": "1/27021597764222976",
+          "interval": [
+            "-2",
+            "-1"
+          ]
+        },
+        {
+          "node": 1,
+          "exact_original": "2/3",
+          "binary_coefficient": "6004799503160661/9007199254740992",
+          "coefficient_error": "-1/27021597764222976",
+          "rhs_correction": "-1/27021597764222976",
+          "interval": [
+            "1",
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "coefficients": [],
+      "rhs": "1/202402253307310618352495346718917307049556649764142118356901358027430339567995346891960383701437124495187077864316811911389808737385793476867013399940738509921517424276566361364466907742093216341239767678472745068562007483424692698618103355649159556340810056512358769552333414615230502532186327508646006263307707741093494784",
+      "rule": "underflow",
+      "binary64_coefficients_exact": true,
+      "coefficient_hex": [],
+      "rhs_hex": "0x0.0000000000001p-1022",
+      "exact_rhs_after_coefficient_compensation": "3/13582985290493858492773514283592667786034938469317445497485196697278130927542418487205392083207560592298578262953847383475038725543234929971155548342800628721885763499406390331782864144164680730766837160526223176512798435772129956553355286032203080380775759732320198985094884004069116123084147875437183658467465148948790552744165376",
+      "rhs_rounding_allowance": "67108861/13582985290493858492773514283592667786034938469317445497485196697278130927542418487205392083207560592298578262953847383475038725543234929971155548342800628721885763499406390331782864144164680730766837160526223176512798435772129956553355286032203080380775759732320198985094884004069116123084147875437183658467465148948790552744165376",
+      "coefficient_adjustments": [
+        {
+          "node": 0,
+          "exact_original": "1/13582985290493858492773514283592667786034938469317445497485196697278130927542418487205392083207560592298578262953847383475038725543234929971155548342800628721885763499406390331782864144164680730766837160526223176512798435772129956553355286032203080380775759732320198985094884004069116123084147875437183658467465148948790552744165376",
+          "binary_coefficient": "0",
+          "coefficient_error": "-1/13582985290493858492773514283592667786034938469317445497485196697278130927542418487205392083207560592298578262953847383475038725543234929971155548342800628721885763499406390331782864144164680730766837160526223176512798435772129956553355286032203080380775759732320198985094884004069116123084147875437183658467465148948790552744165376",
+          "rhs_correction": "1/6791492645246929246386757141796333893017469234658722748742598348639065463771209243602696041603780296149289131476923691737519362771617464985577774171400314360942881749703195165891432072082340365383418580263111588256399217886064978276677643016101540190387879866160099492547442002034558061542073937718591829233732574474395276372082688",
+          "interval": [
+            "-2",
+            "3"
+          ]
+        }
+      ]
+    }
+  ],
+  "canonical_certificates": [
+    {
+      "schema": "exact_bounded_primitive_relaxation.v1",
+      "inputs": {
+        "kind": "*",
+        "out": 2,
+        "a": 0,
+        "b": 1,
+        "bits": 96,
+        "node_bounds": [
+          [
+            0,
+            [
+              "-2",
+              "3"
+            ]
+          ],
+          [
+            1,
+            [
+              "-4",
+              "5"
+            ]
+          ],
+          [
+            2,
+            [
+              "-20",
+              "20"
+            ]
+          ]
+        ]
+      },
+      "source_hashes": {
+        "experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_relaxation_primitives.py": "b4f0e79d00511c58a4fae15ec70f89894e14d43e4bf9e2fc1a2e7ec851d76d95",
+        "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3"
+      },
+      "exact_rows": [
+        {
+          "coefficients": [
+            [
+              0,
+              "-4"
+            ],
+            [
+              1,
+              "-2"
+            ],
+            [
+              2,
+              "-1"
+            ]
+          ],
+          "rhs": "8",
+          "rule": "multiply:lower_ll"
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "5"
+            ],
+            [
+              1,
+              "3"
+            ],
+            [
+              2,
+              "-1"
+            ]
+          ],
+          "rhs": "15",
+          "rule": "multiply:lower_uu"
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "4"
+            ],
+            [
+              1,
+              "-3"
+            ],
+            [
+              2,
+              "1"
+            ]
+          ],
+          "rhs": "12",
+          "rule": "multiply:upper_ul"
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "-5"
+            ],
+            [
+              1,
+              "2"
+            ],
+            [
+              2,
+              "1"
+            ]
+          ],
+          "rhs": "10",
+          "rule": "multiply:upper_lu"
+        }
+      ],
+      "binary_outer_rows": [
+        {
+          "coefficients": [
+            [
+              0,
+              "-4"
+            ],
+            [
+              1,
+              "-2"
+            ],
+            [
+              2,
+              "-1"
+            ]
+          ],
+          "rhs": "8",
+          "rule": "multiply:lower_ll",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              0,
+              "-0x1.0000000000000p+2"
+            ],
+            [
+              1,
+              "-0x1.0000000000000p+1"
+            ],
+            [
+              2,
+              "-0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "0x1.0000000000000p+3",
+          "exact_rhs_after_coefficient_compensation": "8",
+          "rhs_rounding_allowance": "0",
+          "coefficient_adjustments": [
+            {
+              "node": 0,
+              "exact_original": "-4",
+              "binary_coefficient": "-4",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-2",
+                "3"
+              ]
+            },
+            {
+              "node": 1,
+              "exact_original": "-2",
+              "binary_coefficient": "-2",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-4",
+                "5"
+              ]
+            },
+            {
+              "node": 2,
+              "exact_original": "-1",
+              "binary_coefficient": "-1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-20",
+                "20"
+              ]
+            }
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "5"
+            ],
+            [
+              1,
+              "3"
+            ],
+            [
+              2,
+              "-1"
+            ]
+          ],
+          "rhs": "15",
+          "rule": "multiply:lower_uu",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              0,
+              "0x1.4000000000000p+2"
+            ],
+            [
+              1,
+              "0x1.8000000000000p+1"
+            ],
+            [
+              2,
+              "-0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "0x1.e000000000000p+3",
+          "exact_rhs_after_coefficient_compensation": "15",
+          "rhs_rounding_allowance": "0",
+          "coefficient_adjustments": [
+            {
+              "node": 0,
+              "exact_original": "5",
+              "binary_coefficient": "5",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-2",
+                "3"
+              ]
+            },
+            {
+              "node": 1,
+              "exact_original": "3",
+              "binary_coefficient": "3",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-4",
+                "5"
+              ]
+            },
+            {
+              "node": 2,
+              "exact_original": "-1",
+              "binary_coefficient": "-1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-20",
+                "20"
+              ]
+            }
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "4"
+            ],
+            [
+              1,
+              "-3"
+            ],
+            [
+              2,
+              "1"
+            ]
+          ],
+          "rhs": "12",
+          "rule": "multiply:upper_ul",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              0,
+              "0x1.0000000000000p+2"
+            ],
+            [
+              1,
+              "-0x1.8000000000000p+1"
+            ],
+            [
+              2,
+              "0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "0x1.8000000000000p+3",
+          "exact_rhs_after_coefficient_compensation": "12",
+          "rhs_rounding_allowance": "0",
+          "coefficient_adjustments": [
+            {
+              "node": 0,
+              "exact_original": "4",
+              "binary_coefficient": "4",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-2",
+                "3"
+              ]
+            },
+            {
+              "node": 1,
+              "exact_original": "-3",
+              "binary_coefficient": "-3",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-4",
+                "5"
+              ]
+            },
+            {
+              "node": 2,
+              "exact_original": "1",
+              "binary_coefficient": "1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-20",
+                "20"
+              ]
+            }
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "-5"
+            ],
+            [
+              1,
+              "2"
+            ],
+            [
+              2,
+              "1"
+            ]
+          ],
+          "rhs": "10",
+          "rule": "multiply:upper_lu",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              0,
+              "-0x1.4000000000000p+2"
+            ],
+            [
+              1,
+              "0x1.0000000000000p+1"
+            ],
+            [
+              2,
+              "0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "0x1.4000000000000p+3",
+          "exact_rhs_after_coefficient_compensation": "10",
+          "rhs_rounding_allowance": "0",
+          "coefficient_adjustments": [
+            {
+              "node": 0,
+              "exact_original": "-5",
+              "binary_coefficient": "-5",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-2",
+                "3"
+              ]
+            },
+            {
+              "node": 1,
+              "exact_original": "2",
+              "binary_coefficient": "2",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-4",
+                "5"
+              ]
+            },
+            {
+              "node": 2,
+              "exact_original": "1",
+              "binary_coefficient": "1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-20",
+                "20"
+              ]
+            }
+          ]
+        }
+      ],
+      "trigonometric_justification": null,
+      "unsupported_tangent_box": false,
+      "inequality": "sum(coefficients[i]*node[i])<=rhs",
+      "only_outer_necessary_rows": true,
+      "infeasibility_proved": false,
+      "existence_proved": false
+    },
+    {
+      "schema": "exact_bounded_primitive_relaxation.v1",
+      "inputs": {
+        "kind": "*",
+        "out": 2,
+        "a": 0,
+        "b": 1,
+        "bits": 96,
+        "node_bounds": [
+          [
+            0,
+            [
+              "1/3",
+              "7/5"
+            ]
+          ],
+          [
+            1,
+            [
+              "-2/7",
+              "5/9"
+            ]
+          ],
+          [
+            2,
+            [
+              "-20",
+              "20"
+            ]
+          ]
+        ]
+      },
+      "source_hashes": {
+        "experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_relaxation_primitives.py": "b4f0e79d00511c58a4fae15ec70f89894e14d43e4bf9e2fc1a2e7ec851d76d95",
+        "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3"
+      },
+      "exact_rows": [
+        {
+          "coefficients": [
+            [
+              0,
+              "-2/7"
+            ],
+            [
+              1,
+              "1/3"
+            ],
+            [
+              2,
+              "-1"
+            ]
+          ],
+          "rhs": "-2/21",
+          "rule": "multiply:lower_ll"
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "5/9"
+            ],
+            [
+              1,
+              "7/5"
+            ],
+            [
+              2,
+              "-1"
+            ]
+          ],
+          "rhs": "7/9",
+          "rule": "multiply:lower_uu"
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "2/7"
+            ],
+            [
+              1,
+              "-7/5"
+            ],
+            [
+              2,
+              "1"
+            ]
+          ],
+          "rhs": "2/5",
+          "rule": "multiply:upper_ul"
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "-5/9"
+            ],
+            [
+              1,
+              "-1/3"
+            ],
+            [
+              2,
+              "1"
+            ]
+          ],
+          "rhs": "-5/27",
+          "rule": "multiply:upper_lu"
+        }
+      ],
+      "binary_outer_rows": [
+        {
+          "coefficients": [
+            [
+              0,
+              "-2573485501354569/9007199254740992"
+            ],
+            [
+              1,
+              "6004799503160661/18014398509481984"
+            ],
+            [
+              2,
+              "-1"
+            ]
+          ],
+          "rhs": "-3431314001806091/36028797018963968",
+          "rule": "multiply:lower_ll",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              0,
+              "-0x1.2492492492492p-2"
+            ],
+            [
+              1,
+              "0x1.5555555555555p-2"
+            ],
+            [
+              2,
+              "-0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "-0x1.8618618618616p-4",
+          "exact_rhs_after_coefficient_compensation": "-2144571251128807/22517998136852480",
+          "rhs_rounding_allowance": "1/180143985094819840",
+          "coefficient_adjustments": [
+            {
+              "node": 0,
+              "exact_original": "-2/7",
+              "binary_coefficient": "-2573485501354569/9007199254740992",
+              "coefficient_error": "1/63050394783186944",
+              "rhs_correction": "1/45035996273704960",
+              "interval": [
+                "1/3",
+                "7/5"
+              ]
+            },
+            {
+              "node": 1,
+              "exact_original": "1/3",
+              "binary_coefficient": "6004799503160661/18014398509481984",
+              "coefficient_error": "-1/54043195528445952",
+              "rhs_correction": "1/189151184349560832",
+              "interval": [
+                "-2/7",
+                "5/9"
+              ]
+            },
+            {
+              "node": 2,
+              "exact_original": "-1",
+              "binary_coefficient": "-1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-20",
+                "20"
+              ]
+            }
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "2501999792983609/4503599627370496"
+            ],
+            [
+              1,
+              "3152519739159347/2251799813685248"
+            ],
+            [
+              2,
+              "-1"
+            ]
+          ],
+          "rhs": "3502799710177053/4503599627370496",
+          "rule": "multiply:lower_uu",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              0,
+              "0x1.1c71c71c71c72p-1"
+            ],
+            [
+              1,
+              "0x1.6666666666666p+0"
+            ],
+            [
+              2,
+              "-0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "0x1.8e38e38e38e3ap-1",
+          "exact_rhs_after_coefficient_compensation": "24519597971239369/31525197391593472",
+          "rhs_rounding_allowance": "1/15762598695796736",
+          "coefficient_adjustments": [
+            {
+              "node": 0,
+              "exact_original": "5/9",
+              "binary_coefficient": "2501999792983609/4503599627370496",
+              "coefficient_error": "1/40532396646334464",
+              "rhs_correction": "7/202661983231672320",
+              "interval": [
+                "1/3",
+                "7/5"
+              ]
+            },
+            {
+              "node": 1,
+              "exact_original": "7/5",
+              "binary_coefficient": "3152519739159347/2251799813685248",
+              "coefficient_error": "-1/11258999068426240",
+              "rhs_correction": "1/39406496739491840",
+              "interval": [
+                "-2/7",
+                "5/9"
+              ]
+            },
+            {
+              "node": 2,
+              "exact_original": "-1",
+              "binary_coefficient": "-1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-20",
+                "20"
+              ]
+            }
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "2573485501354569/9007199254740992"
+            ],
+            [
+              1,
+              "-3152519739159347/2251799813685248"
+            ],
+            [
+              2,
+              "1"
+            ]
+          ],
+          "rhs": "7205759403792795/18014398509481984",
+          "rule": "multiply:upper_ul",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              0,
+              "0x1.2492492492492p-2"
+            ],
+            [
+              1,
+              "-0x1.6666666666666p+0"
+            ],
+            [
+              2,
+              "0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "0x1.999999999999bp-2",
+          "exact_rhs_after_coefficient_compensation": "1134907106097365117/2837267765243412480",
+          "rhs_rounding_allowance": "191/5674535530486824960",
+          "coefficient_adjustments": [
+            {
+              "node": 0,
+              "exact_original": "2/7",
+              "binary_coefficient": "2573485501354569/9007199254740992",
+              "coefficient_error": "-1/63050394783186944",
+              "rhs_correction": "-1/189151184349560832",
+              "interval": [
+                "1/3",
+                "7/5"
+              ]
+            },
+            {
+              "node": 1,
+              "exact_original": "-7/5",
+              "binary_coefficient": "-3152519739159347/2251799813685248",
+              "coefficient_error": "1/11258999068426240",
+              "rhs_correction": "1/20266198323167232",
+              "interval": [
+                "-2/7",
+                "5/9"
+              ]
+            },
+            {
+              "node": 2,
+              "exact_original": "1",
+              "binary_coefficient": "1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-20",
+                "20"
+              ]
+            }
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "-2501999792983609/4503599627370496"
+            ],
+            [
+              1,
+              "-6004799503160661/18014398509481984"
+            ],
+            [
+              2,
+              "1"
+            ]
+          ],
+          "rhs": "-3335999723978145/18014398509481984",
+          "rule": "multiply:upper_lu",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              0,
+              "-0x1.1c71c71c71c72p-1"
+            ],
+            [
+              1,
+              "-0x1.5555555555555p-2"
+            ],
+            [
+              2,
+              "0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "-0x1.7b425ed097b42p-3",
+          "exact_rhs_after_coefficient_compensation": "-90071992547409919/486388759756013568",
+          "rhs_rounding_allowance": "1/121597189939003392",
+          "coefficient_adjustments": [
+            {
+              "node": 0,
+              "exact_original": "-5/9",
+              "binary_coefficient": "-2501999792983609/4503599627370496",
+              "coefficient_error": "-1/40532396646334464",
+              "rhs_correction": "-1/121597189939003392",
+              "interval": [
+                "1/3",
+                "7/5"
+              ]
+            },
+            {
+              "node": 1,
+              "exact_original": "-1/3",
+              "binary_coefficient": "-6004799503160661/18014398509481984",
+              "coefficient_error": "1/54043195528445952",
+              "rhs_correction": "5/486388759756013568",
+              "interval": [
+                "-2/7",
+                "5/9"
+              ]
+            },
+            {
+              "node": 2,
+              "exact_original": "1",
+              "binary_coefficient": "1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-20",
+                "20"
+              ]
+            }
+          ]
+        }
+      ],
+      "trigonometric_justification": null,
+      "unsupported_tangent_box": false,
+      "inequality": "sum(coefficients[i]*node[i])<=rhs",
+      "only_outer_necessary_rows": true,
+      "infeasibility_proved": false,
+      "existence_proved": false
+    },
+    {
+      "schema": "exact_bounded_primitive_relaxation.v1",
+      "inputs": {
+        "kind": "sin",
+        "out": 1,
+        "a": 0,
+        "b": -1,
+        "bits": 96,
+        "node_bounds": [
+          [
+            0,
+            [
+              "-1/3",
+              "1/3"
+            ]
+          ],
+          [
+            1,
+            [
+              "-10",
+              "10"
+            ]
+          ]
+        ]
+      },
+      "source_hashes": {
+        "experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_relaxation_primitives.py": "b4f0e79d00511c58a4fae15ec70f89894e14d43e4bf9e2fc1a2e7ec851d76d95",
+        "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3"
+      },
+      "exact_rows": [
+        {
+          "coefficients": [
+            [
+              0,
+              "-1"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ],
+          "rhs": "1/18",
+          "rule": "sin:taylor_upper"
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          "rhs": "1/18",
+          "rule": "sin:taylor_lower"
+        }
+      ],
+      "binary_outer_rows": [
+        {
+          "coefficients": [
+            [
+              0,
+              "-1"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ],
+          "rhs": "8006399337547549/144115188075855872",
+          "rule": "sin:taylor_upper",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              0,
+              "-0x1.0000000000000p+0"
+            ],
+            [
+              1,
+              "0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "0x1.c71c71c71c71dp-5",
+          "exact_rhs_after_coefficient_compensation": "1/18",
+          "rhs_rounding_allowance": "5/1297036692682702848",
+          "coefficient_adjustments": [
+            {
+              "node": 0,
+              "exact_original": "-1",
+              "binary_coefficient": "-1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-1/3",
+                "1/3"
+              ]
+            },
+            {
+              "node": 1,
+              "exact_original": "1",
+              "binary_coefficient": "1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-10",
+                "10"
+              ]
+            }
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          "rhs": "8006399337547549/144115188075855872",
+          "rule": "sin:taylor_lower",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              0,
+              "0x1.0000000000000p+0"
+            ],
+            [
+              1,
+              "-0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "0x1.c71c71c71c71dp-5",
+          "exact_rhs_after_coefficient_compensation": "1/18",
+          "rhs_rounding_allowance": "5/1297036692682702848",
+          "coefficient_adjustments": [
+            {
+              "node": 0,
+              "exact_original": "1",
+              "binary_coefficient": "1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-1/3",
+                "1/3"
+              ]
+            },
+            {
+              "node": 1,
+              "exact_original": "-1",
+              "binary_coefficient": "-1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-10",
+                "10"
+              ]
+            }
+          ]
+        }
+      ],
+      "trigonometric_justification": {
+        "interval": [
+          "-1/3",
+          "1/3"
+        ],
+        "midpoint": "0",
+        "radius": "1/3",
+        "second_derivative_abs_upper": "1",
+        "curvature_shape": null,
+        "midpoint_evaluation": {
+          "argument": "0",
+          "value": [
+            "0",
+            "0"
+          ],
+          "derivative": [
+            "1",
+            "1"
+          ],
+          "turn_midpoint": "0",
+          "radian_roundtrip_allowance": "0"
+        },
+        "endpoints": []
+      },
+      "unsupported_tangent_box": false,
+      "inequality": "sum(coefficients[i]*node[i])<=rhs",
+      "only_outer_necessary_rows": true,
+      "infeasibility_proved": false,
+      "existence_proved": false
+    },
+    {
+      "schema": "exact_bounded_primitive_relaxation.v1",
+      "inputs": {
+        "kind": "sin",
+        "out": 1,
+        "a": 0,
+        "b": -1,
+        "bits": 96,
+        "node_bounds": [
+          [
+            0,
+            [
+              "0",
+              "13/10"
+            ]
+          ],
+          [
+            1,
+            [
+              "-10",
+              "10"
+            ]
+          ]
+        ]
+      },
+      "source_hashes": {
+        "experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_relaxation_primitives.py": "b4f0e79d00511c58a4fae15ec70f89894e14d43e4bf9e2fc1a2e7ec851d76d95",
+        "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3"
+      },
+      "exact_rows": [
+        {
+          "coefficients": [
+            [
+              0,
+              "-126144513132834934980621480003/158456325028528675187087900672"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ],
+          "rhs": "2368778946804544504199921790493/7922816251426433759354395033600",
+          "rule": "sin:taylor_upper"
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "126144513132834934980621480003/158456325028528675187087900672"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          "rhs": "244652729855780939781827529047/1980704062856608439838598758400",
+          "rule": "sin:taylor_lower"
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "-126144513132834934980621480003/158456325028528675187087900672"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ],
+          "rhs": "139016802738142074507261167929/1584563250285286751870879006720",
+          "rule": "sin:concave_tangent_0"
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "-1"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ],
+          "rhs": "0",
+          "rule": "sin:concave_tangent_1"
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "-42386881333288312348937189789/158456325028528675187087900672"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ],
+          "rhs": "487894716395456107222194977039/792281625142643375935439503360",
+          "rule": "sin:concave_tangent_2"
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "29361901733147312980395642695/39614081257132168796771975168"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          "rhs": "0",
+          "rule": "sin:concave_chord"
+        }
+      ],
+      "binary_outer_rows": [
+        {
+          "coefficients": [
+            [
+              0,
+              "-3585242698501217/4503599627370496"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ],
+          "rhs": "168311867327343/562949953421312",
+          "rule": "sin:taylor_upper",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              0,
+              "-0x1.97984baf498c2p-1"
+            ],
+            [
+              1,
+              "0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "0x1.3228522086de0p-2",
+          "exact_rhs_after_coefficient_compensation": "2368778946804544504199921790493/7922816251426433759354395033600",
+          "rhs_rounding_allowance": "168607491559907/7922816251426433759354395033600",
+          "coefficient_adjustments": [
+            {
+              "node": 0,
+              "exact_original": "-126144513132834934980621480003/158456325028528675187087900672",
+              "binary_coefficient": "-3585242698501217/4503599627370496",
+              "coefficient_error": "-5793362628541/158456325028528675187087900672",
+              "rhs_correction": "0",
+              "interval": [
+                "0",
+                "13/10"
+              ]
+            },
+            {
+              "node": 1,
+              "exact_original": "1",
+              "binary_coefficient": "1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-10",
+                "10"
+              ]
+            }
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "3585242698501217/4503599627370496"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          "rhs": "4450207231562327/36028797018963968",
+          "rule": "sin:taylor_lower",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              0,
+              "0x1.97984baf498c2p-1"
+            ],
+            [
+              1,
+              "-0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "0x1.f9ee13a6da4aep-4",
+          "exact_rhs_after_coefficient_compensation": "978610919423124135695880971353/7922816251426433759354395033600",
+          "rhs_rounding_allowance": "8977797979047/7922816251426433759354395033600",
+          "coefficient_adjustments": [
+            {
+              "node": 0,
+              "exact_original": "126144513132834934980621480003/158456325028528675187087900672",
+              "binary_coefficient": "3585242698501217/4503599627370496",
+              "coefficient_error": "5793362628541/158456325028528675187087900672",
+              "rhs_correction": "75313714171033/1584563250285286751870879006720",
+              "interval": [
+                "0",
+                "13/10"
+              ]
+            },
+            {
+              "node": 1,
+              "exact_original": "-1",
+              "binary_coefficient": "-1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-10",
+                "10"
+              ]
+            }
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "-3585242698501217/4503599627370496"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ],
+          "rhs": "3160876138693813/36028797018963968",
+          "rule": "sin:concave_tangent_0",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              0,
+              "-0x1.97984baf498c2p-1"
+            ],
+            [
+              1,
+              "0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "0x1.67599a6da096ap-4",
+          "exact_rhs_after_coefficient_compensation": "139016802738142074507261167929/1584563250285286751870879006720",
+          "rhs_rounding_allowance": "296344827591/1584563250285286751870879006720",
+          "coefficient_adjustments": [
+            {
+              "node": 0,
+              "exact_original": "-126144513132834934980621480003/158456325028528675187087900672",
+              "binary_coefficient": "-3585242698501217/4503599627370496",
+              "coefficient_error": "-5793362628541/158456325028528675187087900672",
+              "rhs_correction": "0",
+              "interval": [
+                "0",
+                "13/10"
+              ]
+            },
+            {
+              "node": 1,
+              "exact_original": "1",
+              "binary_coefficient": "1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-10",
+                "10"
+              ]
+            }
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "-1"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ],
+          "rhs": "0",
+          "rule": "sin:concave_tangent_1",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              0,
+              "-0x1.0000000000000p+0"
+            ],
+            [
+              1,
+              "0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "0x0.0p+0",
+          "exact_rhs_after_coefficient_compensation": "0",
+          "rhs_rounding_allowance": "0",
+          "coefficient_adjustments": [
+            {
+              "node": 0,
+              "exact_original": "-1",
+              "binary_coefficient": "-1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "0",
+                "13/10"
+              ]
+            },
+            {
+              "node": 1,
+              "exact_original": "1",
+              "binary_coefficient": "1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-10",
+                "10"
+              ]
+            }
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "-150588453114467/562949953421312"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ],
+          "rhs": "2773360372404205/4503599627370496",
+          "rule": "sin:concave_tangent_2",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              0,
+              "-0x1.11eb3682a4c60p-2"
+            ],
+            [
+              1,
+              "0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "0x1.3b4b68fa99fdap-1",
+          "exact_rhs_after_coefficient_compensation": "975789432790912221394586836759/1584563250285286751870879006720",
+          "rhs_rounding_allowance": "95462116548841/1584563250285286751870879006720",
+          "coefficient_adjustments": [
+            {
+              "node": 0,
+              "exact_original": "-42386881333288312348937189789/158456325028528675187087900672",
+              "binary_coefficient": "-150588453114467/562949953421312",
+              "coefficient_error": "534630529437/158456325028528675187087900672",
+              "rhs_correction": "6950196882681/1584563250285286751870879006720",
+              "interval": [
+                "0",
+                "13/10"
+              ]
+            },
+            {
+              "node": 1,
+              "exact_original": "1",
+              "binary_coefficient": "1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-10",
+                "10"
+              ]
+            }
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "3338061757534355/4503599627370496"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          "rhs": "0",
+          "rule": "sin:concave_chord",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              0,
+              "0x1.7b7e62297a126p-1"
+            ],
+            [
+              1,
+              "-0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "0x0.0p+0",
+          "exact_rhs_after_coefficient_compensation": "0",
+          "rhs_rounding_allowance": "0",
+          "coefficient_adjustments": [
+            {
+              "node": 0,
+              "exact_original": "29361901733147312980395642695/39614081257132168796771975168",
+              "binary_coefficient": "3338061757534355/4503599627370496",
+              "coefficient_error": "-194057686855/39614081257132168796771975168",
+              "rhs_correction": "0",
+              "interval": [
+                "0",
+                "13/10"
+              ]
+            },
+            {
+              "node": 1,
+              "exact_original": "-1",
+              "binary_coefficient": "-1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-10",
+                "10"
+              ]
+            }
+          ]
+        }
+      ],
+      "trigonometric_justification": {
+        "interval": [
+          "0",
+          "13/10"
+        ],
+        "midpoint": "13/20",
+        "radius": "13/20",
+        "second_derivative_abs_upper": "1",
+        "curvature_shape": "concave",
+        "midpoint_evaluation": {
+          "argument": "13/20",
+          "value": [
+            "47947806905078457594065039357/79228162514264337593543950336",
+            "11986951726269614398516259847/19807040628566084398385987584"
+          ],
+          "derivative": [
+            "63072256566417467490310739987/79228162514264337593543950336",
+            "3942016035401091718144421251/4951760157141521099596496896"
+          ],
+          "turn_midpoint": "8196209902551564356601616351/79228162514264337593543950336",
+          "radian_roundtrip_allowance": "1/39614081257132168796771975168"
+        },
+        "endpoints": [
+          {
+            "argument": "0",
+            "value": [
+              "0",
+              "0"
+            ],
+            "derivative": [
+              "1",
+              "1"
+            ],
+            "turn_midpoint": "0",
+            "radian_roundtrip_allowance": "0"
+          },
+          {
+            "argument": "13/10",
+            "value": [
+              "76340944506183013749028671007/79228162514264337593543950336",
+              "19085236126545753437257167761/19807040628566084398385987584"
+            ],
+            "derivative": [
+              "21193440666644156174468594877/79228162514264337593543950336",
+              "662295020832629880452143591/2475880078570760549798248448"
+            ],
+            "turn_midpoint": "8196209902551564356601616351/39614081257132168796771975168",
+            "radian_roundtrip_allowance": "3/79228162514264337593543950336"
+          }
+        ]
+      },
+      "unsupported_tangent_box": false,
+      "inequality": "sum(coefficients[i]*node[i])<=rhs",
+      "only_outer_necessary_rows": true,
+      "infeasibility_proved": false,
+      "existence_proved": false
+    },
+    {
+      "schema": "exact_bounded_primitive_relaxation.v1",
+      "inputs": {
+        "kind": "sin",
+        "out": 1,
+        "a": 0,
+        "b": -1,
+        "bits": 96,
+        "node_bounds": [
+          [
+            0,
+            [
+              "-13/10",
+              "0"
+            ]
+          ],
+          [
+            1,
+            [
+              "-10",
+              "10"
+            ]
+          ]
+        ]
+      },
+      "source_hashes": {
+        "experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_relaxation_primitives.py": "b4f0e79d00511c58a4fae15ec70f89894e14d43e4bf9e2fc1a2e7ec851d76d95",
+        "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3"
+      },
+      "exact_rows": [
+        {
+          "coefficients": [
+            [
+              0,
+              "-126144513132834934980621480003/158456325028528675187087900672"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ],
+          "rhs": "244652729855780939781827529047/1980704062856608439838598758400",
+          "rule": "sin:taylor_upper"
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "126144513132834934980621480003/158456325028528675187087900672"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          "rhs": "2368778946804544504199921790493/7922816251426433759354395033600",
+          "rule": "sin:taylor_lower"
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "126144513132834934980621480003/158456325028528675187087900672"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          "rhs": "139016802738142074507261167929/1584563250285286751870879006720",
+          "rule": "sin:convex_tangent_0"
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "42386881333288312348937189789/158456325028528675187087900672"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          "rhs": "487894716395456107222194977039/792281625142643375935439503360",
+          "rule": "sin:convex_tangent_1"
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          "rhs": "0",
+          "rule": "sin:convex_tangent_2"
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "-29361901733147312980395642695/39614081257132168796771975168"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ],
+          "rhs": "0",
+          "rule": "sin:convex_chord"
+        }
+      ],
+      "binary_outer_rows": [
+        {
+          "coefficients": [
+            [
+              0,
+              "-3585242698501217/4503599627370496"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ],
+          "rhs": "4450207231562327/36028797018963968",
+          "rule": "sin:taylor_upper",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              0,
+              "-0x1.97984baf498c2p-1"
+            ],
+            [
+              1,
+              "0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "0x1.f9ee13a6da4aep-4",
+          "exact_rhs_after_coefficient_compensation": "978610919423124135695880971353/7922816251426433759354395033600",
+          "rhs_rounding_allowance": "8977797979047/7922816251426433759354395033600",
+          "coefficient_adjustments": [
+            {
+              "node": 0,
+              "exact_original": "-126144513132834934980621480003/158456325028528675187087900672",
+              "binary_coefficient": "-3585242698501217/4503599627370496",
+              "coefficient_error": "-5793362628541/158456325028528675187087900672",
+              "rhs_correction": "75313714171033/1584563250285286751870879006720",
+              "interval": [
+                "-13/10",
+                "0"
+              ]
+            },
+            {
+              "node": 1,
+              "exact_original": "1",
+              "binary_coefficient": "1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-10",
+                "10"
+              ]
+            }
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "3585242698501217/4503599627370496"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          "rhs": "168311867327343/562949953421312",
+          "rule": "sin:taylor_lower",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              0,
+              "0x1.97984baf498c2p-1"
+            ],
+            [
+              1,
+              "-0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "0x1.3228522086de0p-2",
+          "exact_rhs_after_coefficient_compensation": "2368778946804544504199921790493/7922816251426433759354395033600",
+          "rhs_rounding_allowance": "168607491559907/7922816251426433759354395033600",
+          "coefficient_adjustments": [
+            {
+              "node": 0,
+              "exact_original": "126144513132834934980621480003/158456325028528675187087900672",
+              "binary_coefficient": "3585242698501217/4503599627370496",
+              "coefficient_error": "5793362628541/158456325028528675187087900672",
+              "rhs_correction": "0",
+              "interval": [
+                "-13/10",
+                "0"
+              ]
+            },
+            {
+              "node": 1,
+              "exact_original": "-1",
+              "binary_coefficient": "-1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-10",
+                "10"
+              ]
+            }
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "3585242698501217/4503599627370496"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          "rhs": "3160876138693813/36028797018963968",
+          "rule": "sin:convex_tangent_0",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              0,
+              "0x1.97984baf498c2p-1"
+            ],
+            [
+              1,
+              "-0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "0x1.67599a6da096ap-4",
+          "exact_rhs_after_coefficient_compensation": "139016802738142074507261167929/1584563250285286751870879006720",
+          "rhs_rounding_allowance": "296344827591/1584563250285286751870879006720",
+          "coefficient_adjustments": [
+            {
+              "node": 0,
+              "exact_original": "126144513132834934980621480003/158456325028528675187087900672",
+              "binary_coefficient": "3585242698501217/4503599627370496",
+              "coefficient_error": "5793362628541/158456325028528675187087900672",
+              "rhs_correction": "0",
+              "interval": [
+                "-13/10",
+                "0"
+              ]
+            },
+            {
+              "node": 1,
+              "exact_original": "-1",
+              "binary_coefficient": "-1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-10",
+                "10"
+              ]
+            }
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "150588453114467/562949953421312"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          "rhs": "2773360372404205/4503599627370496",
+          "rule": "sin:convex_tangent_1",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              0,
+              "0x1.11eb3682a4c60p-2"
+            ],
+            [
+              1,
+              "-0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "0x1.3b4b68fa99fdap-1",
+          "exact_rhs_after_coefficient_compensation": "975789432790912221394586836759/1584563250285286751870879006720",
+          "rhs_rounding_allowance": "95462116548841/1584563250285286751870879006720",
+          "coefficient_adjustments": [
+            {
+              "node": 0,
+              "exact_original": "42386881333288312348937189789/158456325028528675187087900672",
+              "binary_coefficient": "150588453114467/562949953421312",
+              "coefficient_error": "-534630529437/158456325028528675187087900672",
+              "rhs_correction": "6950196882681/1584563250285286751870879006720",
+              "interval": [
+                "-13/10",
+                "0"
+              ]
+            },
+            {
+              "node": 1,
+              "exact_original": "-1",
+              "binary_coefficient": "-1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-10",
+                "10"
+              ]
+            }
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          "rhs": "0",
+          "rule": "sin:convex_tangent_2",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              0,
+              "0x1.0000000000000p+0"
+            ],
+            [
+              1,
+              "-0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "0x0.0p+0",
+          "exact_rhs_after_coefficient_compensation": "0",
+          "rhs_rounding_allowance": "0",
+          "coefficient_adjustments": [
+            {
+              "node": 0,
+              "exact_original": "1",
+              "binary_coefficient": "1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-13/10",
+                "0"
+              ]
+            },
+            {
+              "node": 1,
+              "exact_original": "-1",
+              "binary_coefficient": "-1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-10",
+                "10"
+              ]
+            }
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "-3338061757534355/4503599627370496"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ],
+          "rhs": "0",
+          "rule": "sin:convex_chord",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              0,
+              "-0x1.7b7e62297a126p-1"
+            ],
+            [
+              1,
+              "0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "0x0.0p+0",
+          "exact_rhs_after_coefficient_compensation": "0",
+          "rhs_rounding_allowance": "0",
+          "coefficient_adjustments": [
+            {
+              "node": 0,
+              "exact_original": "-29361901733147312980395642695/39614081257132168796771975168",
+              "binary_coefficient": "-3338061757534355/4503599627370496",
+              "coefficient_error": "194057686855/39614081257132168796771975168",
+              "rhs_correction": "0",
+              "interval": [
+                "-13/10",
+                "0"
+              ]
+            },
+            {
+              "node": 1,
+              "exact_original": "1",
+              "binary_coefficient": "1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-10",
+                "10"
+              ]
+            }
+          ]
+        }
+      ],
+      "trigonometric_justification": {
+        "interval": [
+          "-13/10",
+          "0"
+        ],
+        "midpoint": "-13/20",
+        "radius": "13/20",
+        "second_derivative_abs_upper": "1",
+        "curvature_shape": "convex",
+        "midpoint_evaluation": {
+          "argument": "-13/20",
+          "value": [
+            "-11986951726269614398516259847/19807040628566084398385987584",
+            "-47947806905078457594065039357/79228162514264337593543950336"
+          ],
+          "derivative": [
+            "63072256566417467490310739987/79228162514264337593543950336",
+            "3942016035401091718144421251/4951760157141521099596496896"
+          ],
+          "turn_midpoint": "-8196209902551564356601616351/79228162514264337593543950336",
+          "radian_roundtrip_allowance": "1/39614081257132168796771975168"
+        },
+        "endpoints": [
+          {
+            "argument": "-13/10",
+            "value": [
+              "-19085236126545753437257167761/19807040628566084398385987584",
+              "-76340944506183013749028671007/79228162514264337593543950336"
+            ],
+            "derivative": [
+              "21193440666644156174468594877/79228162514264337593543950336",
+              "662295020832629880452143591/2475880078570760549798248448"
+            ],
+            "turn_midpoint": "-8196209902551564356601616351/39614081257132168796771975168",
+            "radian_roundtrip_allowance": "3/79228162514264337593543950336"
+          },
+          {
+            "argument": "0",
+            "value": [
+              "0",
+              "0"
+            ],
+            "derivative": [
+              "1",
+              "1"
+            ],
+            "turn_midpoint": "0",
+            "radian_roundtrip_allowance": "0"
+          }
+        ]
+      },
+      "unsupported_tangent_box": false,
+      "inequality": "sum(coefficients[i]*node[i])<=rhs",
+      "only_outer_necessary_rows": true,
+      "infeasibility_proved": false,
+      "existence_proved": false
+    },
+    {
+      "schema": "exact_bounded_primitive_relaxation.v1",
+      "inputs": {
+        "kind": "cos",
+        "out": 1,
+        "a": 0,
+        "b": -1,
+        "bits": 96,
+        "node_bounds": [
+          [
+            0,
+            [
+              "-13/10",
+              "13/10"
+            ]
+          ],
+          [
+            1,
+            [
+              "-10",
+              "10"
+            ]
+          ]
+        ]
+      },
+      "source_hashes": {
+        "experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_relaxation_primitives.py": "b4f0e79d00511c58a4fae15ec70f89894e14d43e4bf9e2fc1a2e7ec851d76d95",
+        "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3"
+      },
+      "exact_rows": [
+        {
+          "coefficients": [
+            [
+              1,
+              "1"
+            ]
+          ],
+          "rhs": "369/200",
+          "rule": "cos:taylor_upper"
+        },
+        {
+          "coefficients": [
+            [
+              1,
+              "-1"
+            ]
+          ],
+          "rhs": "-31/200",
+          "rule": "cos:taylor_lower"
+        },
+        {
+          "coefficients": [
+            [
+              1,
+              "1"
+            ]
+          ],
+          "rhs": "1",
+          "rule": "cos:concave_tangent_0"
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "-152681889012366027498057342051/158456325028528675187087900672"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ],
+          "rhs": "481746674098728296192823469173/316912650057057350374175801344",
+          "rule": "cos:concave_tangent_1"
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "152681889012366027498057342051/158456325028528675187087900672"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ],
+          "rhs": "481746674098728296192823469173/316912650057057350374175801344",
+          "rule": "cos:concave_tangent_2"
+        },
+        {
+          "coefficients": [
+            [
+              1,
+              "-1"
+            ]
+          ],
+          "rhs": "-21193440666644156174468594877/79228162514264337593543950336",
+          "rule": "cos:concave_chord"
+        }
+      ],
+      "binary_outer_rows": [
+        {
+          "coefficients": [
+            [
+              1,
+              "1"
+            ]
+          ],
+          "rhs": "4154570656249283/2251799813685248",
+          "rule": "cos:taylor_upper",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              1,
+              "0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "0x1.d851eb851eb86p+0",
+          "exact_rhs_after_coefficient_compensation": "369/200",
+          "rhs_rounding_allowance": "11/56294995342131200",
+          "coefficient_adjustments": [
+            {
+              "node": 1,
+              "exact_original": "1",
+              "binary_coefficient": "1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-10",
+                "10"
+              ]
+            }
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              1,
+              "-1"
+            ]
+          ],
+          "rhs": "-5584463537939415/36028797018963968",
+          "rule": "cos:taylor_lower",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              1,
+              "-0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "-0x1.3d70a3d70a3d7p-3",
+          "exact_rhs_after_coefficient_compensation": "-31/200",
+          "rhs_rounding_allowance": "1/900719925474099200",
+          "coefficient_adjustments": [
+            {
+              "node": 1,
+              "exact_original": "-1",
+              "binary_coefficient": "-1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-10",
+                "10"
+              ]
+            }
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              1,
+              "1"
+            ]
+          ],
+          "rhs": "1",
+          "rule": "cos:concave_tangent_0",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              1,
+              "0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "0x1.0000000000000p+0",
+          "exact_rhs_after_coefficient_compensation": "1",
+          "rhs_rounding_allowance": "0",
+          "coefficient_adjustments": [
+            {
+              "node": 1,
+              "exact_original": "1",
+              "binary_coefficient": "1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-10",
+                "10"
+              ]
+            }
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "-8678960569589323/9007199254740992"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ],
+          "rhs": "6846031995148797/4503599627370496",
+          "rule": "cos:concave_tangent_1",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              0,
+              "-0x1.ed577f9c51e4bp-1"
+            ],
+            [
+              1,
+              "0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "0x1.8526e093119fdp+0",
+          "exact_rhs_after_coefficient_compensation": "150545835655852593380151061109/99035203142830421991929937920",
+          "rhs_rounding_allowance": "21115812648331/99035203142830421991929937920",
+          "coefficient_adjustments": [
+            {
+              "node": 0,
+              "exact_original": "-152681889012366027498057342051/158456325028528675187087900672",
+              "binary_coefficient": "-8678960569589323/9007199254740992",
+              "coefficient_error": "1009099971683/158456325028528675187087900672",
+              "rhs_correction": "13118299631879/1584563250285286751870879006720",
+              "interval": [
+                "-13/10",
+                "13/10"
+              ]
+            },
+            {
+              "node": 1,
+              "exact_original": "1",
+              "binary_coefficient": "1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-10",
+                "10"
+              ]
+            }
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "8678960569589323/9007199254740992"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ],
+          "rhs": "6846031995148797/4503599627370496",
+          "rule": "cos:concave_tangent_2",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              0,
+              "0x1.ed577f9c51e4bp-1"
+            ],
+            [
+              1,
+              "0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "0x1.8526e093119fdp+0",
+          "exact_rhs_after_coefficient_compensation": "150545835655852593380151061109/99035203142830421991929937920",
+          "rhs_rounding_allowance": "21115812648331/99035203142830421991929937920",
+          "coefficient_adjustments": [
+            {
+              "node": 0,
+              "exact_original": "152681889012366027498057342051/158456325028528675187087900672",
+              "binary_coefficient": "8678960569589323/9007199254740992",
+              "coefficient_error": "-1009099971683/158456325028528675187087900672",
+              "rhs_correction": "13118299631879/1584563250285286751870879006720",
+              "interval": [
+                "-13/10",
+                "13/10"
+              ]
+            },
+            {
+              "node": 1,
+              "exact_original": "1",
+              "binary_coefficient": "1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-10",
+                "10"
+              ]
+            }
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              1,
+              "-1"
+            ]
+          ],
+          "rhs": "-150588453114467/562949953421312",
+          "rule": "cos:concave_chord",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              1,
+              "-0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "-0x1.11eb3682a4c60p-2",
+          "exact_rhs_after_coefficient_compensation": "-21193440666644156174468594877/79228162514264337593543950336",
+          "rhs_rounding_allowance": "267315264701/79228162514264337593543950336",
+          "coefficient_adjustments": [
+            {
+              "node": 1,
+              "exact_original": "-1",
+              "binary_coefficient": "-1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-10",
+                "10"
+              ]
+            }
+          ]
+        }
+      ],
+      "trigonometric_justification": {
+        "interval": [
+          "-13/10",
+          "13/10"
+        ],
+        "midpoint": "0",
+        "radius": "13/10",
+        "second_derivative_abs_upper": "1",
+        "curvature_shape": "concave",
+        "midpoint_evaluation": {
+          "argument": "0",
+          "value": [
+            "1",
+            "1"
+          ],
+          "derivative": [
+            "0",
+            "0"
+          ],
+          "turn_midpoint": "0",
+          "radian_roundtrip_allowance": "0"
+        },
+        "endpoints": [
+          {
+            "argument": "-13/10",
+            "value": [
+              "21193440666644156174468594877/79228162514264337593543950336",
+              "662295020832629880452143591/2475880078570760549798248448"
+            ],
+            "derivative": [
+              "76340944506183013749028671007/79228162514264337593543950336",
+              "19085236126545753437257167761/19807040628566084398385987584"
+            ],
+            "turn_midpoint": "-8196209902551564356601616351/39614081257132168796771975168",
+            "radian_roundtrip_allowance": "3/79228162514264337593543950336"
+          },
+          {
+            "argument": "13/10",
+            "value": [
+              "21193440666644156174468594877/79228162514264337593543950336",
+              "662295020832629880452143591/2475880078570760549798248448"
+            ],
+            "derivative": [
+              "-19085236126545753437257167761/19807040628566084398385987584",
+              "-76340944506183013749028671007/79228162514264337593543950336"
+            ],
+            "turn_midpoint": "8196209902551564356601616351/39614081257132168796771975168",
+            "radian_roundtrip_allowance": "3/79228162514264337593543950336"
+          }
+        ]
+      },
+      "unsupported_tangent_box": false,
+      "inequality": "sum(coefficients[i]*node[i])<=rhs",
+      "only_outer_necessary_rows": true,
+      "infeasibility_proved": false,
+      "existence_proved": false
+    },
+    {
+      "schema": "exact_bounded_primitive_relaxation.v1",
+      "inputs": {
+        "kind": "tan",
+        "out": 1,
+        "a": 0,
+        "b": -1,
+        "bits": 96,
+        "node_bounds": [
+          [
+            0,
+            [
+              "0",
+              "2/5"
+            ]
+          ],
+          [
+            1,
+            [
+              "-10",
+              "10"
+            ]
+          ]
+        ]
+      },
+      "source_hashes": {
+        "experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_relaxation_primitives.py": "b4f0e79d00511c58a4fae15ec70f89894e14d43e4bf9e2fc1a2e7ec851d76d95",
+        "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3"
+      },
+      "exact_rows": [
+        {
+          "coefficients": [
+            [
+              0,
+              "-111972865664723987428931614209785197865262476230794284157522553820138446131048761978381096203531898110718694610681/107553352307613092507248955430501716117457673159185140570647449285966396736963064993384046314728296666144635379488"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ],
+          "rhs": "8309211756818308647244293940903224589405892871329417163173290047884677577281367733004151/547716289648367052060196481605380984041487107556195140591675195155046935282526490725684540",
+          "rule": "tan:taylor_upper"
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "111972865664723987428931614209785197865262476230794284157522553820138446131048761978381096203531898110718694610681/107553352307613092507248955430501716117457673159185140570647449285966396736963064993384046314728296666144635379488"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          "rhs": "2206632789902699474438039186709829336452398750025395266389656512393324307487880844074929/84264044561287238778491766372612815678335900340682561844366147900253662182275723347031120",
+          "rule": "tan:taylor_lower"
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "111972865664723987428931614209785197865262476230794284157522553820138446131048761978381096203531898110718694610681/107553352307613092507248955430501716117457673159185140570647449285966396736963064993384046314728296666144635379488"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          "rhs": "38147962506080368314058588626093967740127011132031987500817642771650835589905325159/6925622138677343534025788310398028739897748034904459755434055058786361648908993453360",
+          "rule": "tan:convex_tangent_0"
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          "rhs": "0",
+          "rule": "tan:convex_tangent_1"
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "7428183141684566506258685651641335243652752634077978315963552054007227306182809558306366751574736971174415710481473/6301724087377854939992571982264862339308748599645160274295503205593028438620498795127712011690403887550206465775648"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          "rhs": "5257817370931615118792575042397767730158501594765917574939549436584787218971458628937/107944724624966100111907649595632401406354630599680912247607822286647013221061223162280",
+          "rule": "tan:convex_tangent_2"
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "-51421499517441968348753822525/48649313412273619847659962232"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ],
+          "rhs": "0",
+          "rule": "tan:convex_chord"
+        }
+      ],
+      "binary_outer_rows": [
+        {
+          "coefficients": [
+            [
+              0,
+              "-4688658654180901/4503599627370496"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ],
+          "rhs": "2186320979908721/144115188075855872",
+          "rule": "tan:taylor_upper",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              0,
+              "-0x1.0a84f698e3625p+0"
+            ],
+            [
+              1,
+              "0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "0x1.f11ca157d61c4p-7",
+          "exact_rhs_after_coefficient_compensation": "4633947394051479852991389695777676924359429487441862667761696779259018549/305454782881529535816247336782700727781137183724178786145945453697098055680",
+          "rhs_rounding_allowance": "22403461635733819733010743023589555788977625531998572287099/19549106104417890292239829554092846577992779758347442313340509036614275563520",
+          "coefficient_adjustments": [
+            {
+              "node": 0,
+              "exact_original": "-111972865664723987428931614209785197865262476230794284157522553820138446131048761978381096203531898110718694610681/107553352307613092507248955430501716117457673159185140570647449285966396736963064993384046314728296666144635379488",
+              "binary_coefficient": "-4688658654180901/4503599627370496",
+              "coefficient_error": "1575830993642213436064752608443578395343194141535613913942095530243959687878892620370258731712190796228766534659/15136788667969187484141384712328526941269419651332740899146746174801321189055446335701219255579684284231746825772908846266712064",
+              "rhs_correction": "1575830993642213436064752608443578395343194141535613913942095530243959687878892620370258731712190796228766534659/37841971669922968710353461780821317353173549128331852247866865437003302972638615839253048138949210710579367064432272115666780160",
+              "interval": [
+                "0",
+                "2/5"
+              ]
+            },
+            {
+              "node": 1,
+              "exact_original": "1",
+              "binary_coefficient": "1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-10",
+                "10"
+              ]
+            }
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "4688658654180901/4503599627370496"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          "rhs": "7547923938065479/288230376151711744",
+          "rule": "tan:taylor_lower",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              0,
+              "0x1.0a84f698e3625p+0"
+            ],
+            [
+              1,
+              "-0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "0x1.ad0cbfd1ebc47p-6",
+          "exact_rhs_after_coefficient_compensation": "2206632789902699474438039186709829336452398750025395266389656512393324307487880844074929/84264044561287238778491766372612815678335900340682561844366147900253662182275723347031120",
+          "rhs_rounding_allowance": "74245366186546118996050646021669759105798788275555275372675287833491380275367954090019/1517966078747776314625816525906985220713443482050271584721253368672398026167733338002915879946295527342080",
+          "coefficient_adjustments": [
+            {
+              "node": 0,
+              "exact_original": "111972865664723987428931614209785197865262476230794284157522553820138446131048761978381096203531898110718694610681/107553352307613092507248955430501716117457673159185140570647449285966396736963064993384046314728296666144635379488",
+              "binary_coefficient": "4688658654180901/4503599627370496",
+              "coefficient_error": "-1575830993642213436064752608443578395343194141535613913942095530243959687878892620370258731712190796228766534659/15136788667969187484141384712328526941269419651332740899146746174801321189055446335701219255579684284231746825772908846266712064",
+              "rhs_correction": "0",
+              "interval": [
+                "0",
+                "2/5"
+              ]
+            },
+            {
+              "node": 1,
+              "exact_original": "-1",
+              "binary_coefficient": "-1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-10",
+                "10"
+              ]
+            }
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "4688658654180901/4503599627370496"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          "rhs": "6350563956496099/1152921504606846976",
+          "rule": "tan:convex_tangent_0",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              0,
+              "0x1.0a84f698e3625p+0"
+            ],
+            [
+              1,
+              "-0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "0x1.68fcde4c016e3p-8",
+          "exact_rhs_after_coefficient_compensation": "38147962506080368314058588626093967740127011132031987500817642771650835589905325159/6925622138677343534025788310398028739897748034904459755434055058786361648908993453360",
+          "rhs_rounding_allowance": "156843431050070018572324940975972745797621020405455738418622255810704971500021410841/499043668528898270609292849809151054726208097986445823858388548918352272924380155503547589363457064960",
+          "coefficient_adjustments": [
+            {
+              "node": 0,
+              "exact_original": "111972865664723987428931614209785197865262476230794284157522553820138446131048761978381096203531898110718694610681/107553352307613092507248955430501716117457673159185140570647449285966396736963064993384046314728296666144635379488",
+              "binary_coefficient": "4688658654180901/4503599627370496",
+              "coefficient_error": "-1575830993642213436064752608443578395343194141535613913942095530243959687878892620370258731712190796228766534659/15136788667969187484141384712328526941269419651332740899146746174801321189055446335701219255579684284231746825772908846266712064",
+              "rhs_correction": "0",
+              "interval": [
+                "0",
+                "2/5"
+              ]
+            },
+            {
+              "node": 1,
+              "exact_original": "-1",
+              "binary_coefficient": "-1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-10",
+                "10"
+              ]
+            }
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          "rhs": "0",
+          "rule": "tan:convex_tangent_1",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              0,
+              "0x1.0000000000000p+0"
+            ],
+            [
+              1,
+              "-0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "0x0.0p+0",
+          "exact_rhs_after_coefficient_compensation": "0",
+          "rhs_rounding_allowance": "0",
+          "coefficient_adjustments": [
+            {
+              "node": 0,
+              "exact_original": "1",
+              "binary_coefficient": "1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "0",
+                "2/5"
+              ]
+            },
+            {
+              "node": 1,
+              "exact_original": "-1",
+              "binary_coefficient": "-1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-10",
+                "10"
+              ]
+            }
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "2654318275845875/2251799813685248"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          "rhs": "7019623626007747/144115188075855872",
+          "rule": "tan:convex_tangent_2",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              0,
+              "0x1.2dc2d43e7bde6p+0"
+            ],
+            [
+              1,
+              "-0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "0x1.8f04f7caf64c3p-5",
+          "exact_rhs_after_coefficient_compensation": "10799739084067308582369571810106651705808948891396555301729615576543486071835689853535214533612283650965261658580349911974683095/221722205091457706900685939890204473403581484909869142694113900198995733950242698692861355896968432632294591107515608540838363136",
+          "rhs_rounding_allowance": "75909119395601104929212577231498309894922446889458200190053908991919274224971121496160329074178388666446928437123/28380442251706586483287800305946172595658430068463250264846579225471453945631065432686253554811959376933707661761997893227310481408",
+          "coefficient_adjustments": [
+            {
+              "node": 0,
+              "exact_original": "7428183141684566506258685651641335243652752634077978315963552054007227306182809558306366751574736971174415710481473/6301724087377854939992571982264862339308748599645160274295503205593028438620498795127712011690403887550206465775648",
+              "binary_coefficient": "2654318275845875/2251799813685248",
+              "coefficient_error": "32958738053589760098529414162352718272399686529401866684520025620866407319930617959617073666976350824139519338803/443444410182915413801371879780408946807162969819738285388227800397991467900485397385722711793936865264589182215031217081676726272",
+              "rhs_correction": "32958738053589760098529414162352718272399686529401866684520025620866407319930617959617073666976350824139519338803/1108611025457288534503429699451022367017907424549345713470569500994978669751213493464306779484842163161472955537578042704191815680",
+              "interval": [
+                "0",
+                "2/5"
+              ]
+            },
+            {
+              "node": 1,
+              "exact_original": "-1",
+              "binary_coefficient": "-1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-10",
+                "10"
+              ]
+            }
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "-4760228455909895/4503599627370496"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ],
+          "rhs": "0",
+          "rule": "tan:convex_chord",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              0,
+              "-0x1.0e9670e2a0a07p+0"
+            ],
+            [
+              1,
+              "0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "0x0.0p+0",
+          "exact_rhs_after_coefficient_compensation": "0",
+          "rhs_rounding_allowance": "0",
+          "coefficient_adjustments": [
+            {
+              "node": 0,
+              "exact_original": "-51421499517441968348753822525/48649313412273619847659962232",
+              "binary_coefficient": "-4760228455909895/4503599627370496",
+              "coefficient_error": "-1242142090271065522311232905/27387128719418243448731866223743489103888384",
+              "rhs_correction": "0",
+              "interval": [
+                "0",
+                "2/5"
+              ]
+            },
+            {
+              "node": 1,
+              "exact_original": "1",
+              "binary_coefficient": "1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-10",
+                "10"
+              ]
+            }
+          ]
+        }
+      ],
+      "trigonometric_justification": {
+        "interval": [
+          "0",
+          "2/5"
+        ],
+        "midpoint": "1/5",
+        "radius": "1/5",
+        "second_derivative_abs_upper": "12580/12167",
+        "curvature_shape": "convex",
+        "midpoint_evaluation": {
+          "argument": "1/5",
+          "value": [
+            "7870103013415625289905033143/38824437052002395841474845327",
+            "1210785078987019275370005101/5972990315692676283303822356"
+          ],
+          "derivative": [
+            "1569275433846670190958947356245939047160078639742502195378/1507336912404896485097053412219152084597031648098573736929",
+            "37142613818856099194294611963289857163792620844771410937/35676613311358496688687654703188561449585073520005390736"
+          ],
+          "turn_midpoint": "2521910739246635186646651185/79228162514264337593543950336",
+          "radian_roundtrip_allowance": "1/79228162514264337593543950336"
+        },
+        "endpoints": [
+          {
+            "argument": "0",
+            "value": [
+              "0",
+              "0"
+            ],
+            "derivative": [
+              "1",
+              "1"
+            ],
+            "turn_midpoint": "0",
+            "radian_roundtrip_allowance": "0"
+          },
+          {
+            "argument": "2/5",
+            "value": [
+              "30852899710465181009252293485/72973970118410429771489943377",
+              "10284299903488393669750764505/24324656706136809923829981116"
+            ],
+            "derivative": [
+              "6277101735386680763835789424590497065166186702579239609354/5325200314842658313684657845258745304109290197846666164129",
+              "697455748376297862648421046912131197880699181820884500481/591688923871406479298295315669583893026831696788916605456"
+            ],
+            "turn_midpoint": "2521910739246635186646651185/39614081257132168796771975168",
+            "radian_roundtrip_allowance": "1/39614081257132168796771975168"
+          }
+        ]
+      },
+      "unsupported_tangent_box": false,
+      "inequality": "sum(coefficients[i]*node[i])<=rhs",
+      "only_outer_necessary_rows": true,
+      "infeasibility_proved": false,
+      "existence_proved": false
+    },
+    {
+      "schema": "exact_bounded_primitive_relaxation.v1",
+      "inputs": {
+        "kind": "tan",
+        "out": 1,
+        "a": 0,
+        "b": -1,
+        "bits": 96,
+        "node_bounds": [
+          [
+            0,
+            [
+              "-2/5",
+              "0"
+            ]
+          ],
+          [
+            1,
+            [
+              "-10",
+              "10"
+            ]
+          ]
+        ]
+      },
+      "source_hashes": {
+        "experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_relaxation_primitives.py": "b4f0e79d00511c58a4fae15ec70f89894e14d43e4bf9e2fc1a2e7ec851d76d95",
+        "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3"
+      },
+      "exact_rows": [
+        {
+          "coefficients": [
+            [
+              0,
+              "-111972865664723987428931614209785197865262476230794284157522553820138446131048761978381096203531898110718694610681/107553352307613092507248955430501716117457673159185140570647449285966396736963064993384046314728296666144635379488"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ],
+          "rhs": "2206632789902699474438039186709829336452398750025395266389656512393324307487880844074929/84264044561287238778491766372612815678335900340682561844366147900253662182275723347031120",
+          "rule": "tan:taylor_upper"
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "111972865664723987428931614209785197865262476230794284157522553820138446131048761978381096203531898110718694610681/107553352307613092507248955430501716117457673159185140570647449285966396736963064993384046314728296666144635379488"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          "rhs": "8309211756818308647244293940903224589405892871329417163173290047884677577281367733004151/547716289648367052060196481605380984041487107556195140591675195155046935282526490725684540",
+          "rule": "tan:taylor_lower"
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "-111972865664723987428931614209785197865262476230794284157522553820138446131048761978381096203531898110718694610681/107553352307613092507248955430501716117457673159185140570647449285966396736963064993384046314728296666144635379488"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ],
+          "rhs": "38147962506080368314058588626093967740127011132031987500817642771650835589905325159/6925622138677343534025788310398028739897748034904459755434055058786361648908993453360",
+          "rule": "tan:concave_tangent_0"
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "-7428183141684566506258685651641335243652752634077978315963552054007227306182809558306366751574736971174415710481473/6301724087377854939992571982264862339308748599645160274295503205593028438620498795127712011690403887550206465775648"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ],
+          "rhs": "5257817370931615118792575042397767730158501594765917574939549436584787218971458628937/107944724624966100111907649595632401406354630599680912247607822286647013221061223162280",
+          "rule": "tan:concave_tangent_1"
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "-1"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ],
+          "rhs": "0",
+          "rule": "tan:concave_tangent_2"
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "51421499517441968348753822525/48649313412273619847659962232"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          "rhs": "0",
+          "rule": "tan:concave_chord"
+        }
+      ],
+      "binary_outer_rows": [
+        {
+          "coefficients": [
+            [
+              0,
+              "-4688658654180901/4503599627370496"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ],
+          "rhs": "7547923938065479/288230376151711744",
+          "rule": "tan:taylor_upper",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              0,
+              "-0x1.0a84f698e3625p+0"
+            ],
+            [
+              1,
+              "0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "0x1.ad0cbfd1ebc47p-6",
+          "exact_rhs_after_coefficient_compensation": "2206632789902699474438039186709829336452398750025395266389656512393324307487880844074929/84264044561287238778491766372612815678335900340682561844366147900253662182275723347031120",
+          "rhs_rounding_allowance": "74245366186546118996050646021669759105798788275555275372675287833491380275367954090019/1517966078747776314625816525906985220713443482050271584721253368672398026167733338002915879946295527342080",
+          "coefficient_adjustments": [
+            {
+              "node": 0,
+              "exact_original": "-111972865664723987428931614209785197865262476230794284157522553820138446131048761978381096203531898110718694610681/107553352307613092507248955430501716117457673159185140570647449285966396736963064993384046314728296666144635379488",
+              "binary_coefficient": "-4688658654180901/4503599627370496",
+              "coefficient_error": "1575830993642213436064752608443578395343194141535613913942095530243959687878892620370258731712190796228766534659/15136788667969187484141384712328526941269419651332740899146746174801321189055446335701219255579684284231746825772908846266712064",
+              "rhs_correction": "0",
+              "interval": [
+                "-2/5",
+                "0"
+              ]
+            },
+            {
+              "node": 1,
+              "exact_original": "1",
+              "binary_coefficient": "1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-10",
+                "10"
+              ]
+            }
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "4688658654180901/4503599627370496"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          "rhs": "2186320979908721/144115188075855872",
+          "rule": "tan:taylor_lower",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              0,
+              "0x1.0a84f698e3625p+0"
+            ],
+            [
+              1,
+              "-0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "0x1.f11ca157d61c4p-7",
+          "exact_rhs_after_coefficient_compensation": "4633947394051479852991389695777676924359429487441862667761696779259018549/305454782881529535816247336782700727781137183724178786145945453697098055680",
+          "rhs_rounding_allowance": "22403461635733819733010743023589555788977625531998572287099/19549106104417890292239829554092846577992779758347442313340509036614275563520",
+          "coefficient_adjustments": [
+            {
+              "node": 0,
+              "exact_original": "111972865664723987428931614209785197865262476230794284157522553820138446131048761978381096203531898110718694610681/107553352307613092507248955430501716117457673159185140570647449285966396736963064993384046314728296666144635379488",
+              "binary_coefficient": "4688658654180901/4503599627370496",
+              "coefficient_error": "-1575830993642213436064752608443578395343194141535613913942095530243959687878892620370258731712190796228766534659/15136788667969187484141384712328526941269419651332740899146746174801321189055446335701219255579684284231746825772908846266712064",
+              "rhs_correction": "1575830993642213436064752608443578395343194141535613913942095530243959687878892620370258731712190796228766534659/37841971669922968710353461780821317353173549128331852247866865437003302972638615839253048138949210710579367064432272115666780160",
+              "interval": [
+                "-2/5",
+                "0"
+              ]
+            },
+            {
+              "node": 1,
+              "exact_original": "-1",
+              "binary_coefficient": "-1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-10",
+                "10"
+              ]
+            }
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "-4688658654180901/4503599627370496"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ],
+          "rhs": "6350563956496099/1152921504606846976",
+          "rule": "tan:concave_tangent_0",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              0,
+              "-0x1.0a84f698e3625p+0"
+            ],
+            [
+              1,
+              "0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "0x1.68fcde4c016e3p-8",
+          "exact_rhs_after_coefficient_compensation": "38147962506080368314058588626093967740127011132031987500817642771650835589905325159/6925622138677343534025788310398028739897748034904459755434055058786361648908993453360",
+          "rhs_rounding_allowance": "156843431050070018572324940975972745797621020405455738418622255810704971500021410841/499043668528898270609292849809151054726208097986445823858388548918352272924380155503547589363457064960",
+          "coefficient_adjustments": [
+            {
+              "node": 0,
+              "exact_original": "-111972865664723987428931614209785197865262476230794284157522553820138446131048761978381096203531898110718694610681/107553352307613092507248955430501716117457673159185140570647449285966396736963064993384046314728296666144635379488",
+              "binary_coefficient": "-4688658654180901/4503599627370496",
+              "coefficient_error": "1575830993642213436064752608443578395343194141535613913942095530243959687878892620370258731712190796228766534659/15136788667969187484141384712328526941269419651332740899146746174801321189055446335701219255579684284231746825772908846266712064",
+              "rhs_correction": "0",
+              "interval": [
+                "-2/5",
+                "0"
+              ]
+            },
+            {
+              "node": 1,
+              "exact_original": "1",
+              "binary_coefficient": "1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-10",
+                "10"
+              ]
+            }
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "-2654318275845875/2251799813685248"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ],
+          "rhs": "7019623626007747/144115188075855872",
+          "rule": "tan:concave_tangent_1",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              0,
+              "-0x1.2dc2d43e7bde6p+0"
+            ],
+            [
+              1,
+              "0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "0x1.8f04f7caf64c3p-5",
+          "exact_rhs_after_coefficient_compensation": "10799739084067308582369571810106651705808948891396555301729615576543486071835689853535214533612283650965261658580349911974683095/221722205091457706900685939890204473403581484909869142694113900198995733950242698692861355896968432632294591107515608540838363136",
+          "rhs_rounding_allowance": "75909119395601104929212577231498309894922446889458200190053908991919274224971121496160329074178388666446928437123/28380442251706586483287800305946172595658430068463250264846579225471453945631065432686253554811959376933707661761997893227310481408",
+          "coefficient_adjustments": [
+            {
+              "node": 0,
+              "exact_original": "-7428183141684566506258685651641335243652752634077978315963552054007227306182809558306366751574736971174415710481473/6301724087377854939992571982264862339308748599645160274295503205593028438620498795127712011690403887550206465775648",
+              "binary_coefficient": "-2654318275845875/2251799813685248",
+              "coefficient_error": "-32958738053589760098529414162352718272399686529401866684520025620866407319930617959617073666976350824139519338803/443444410182915413801371879780408946807162969819738285388227800397991467900485397385722711793936865264589182215031217081676726272",
+              "rhs_correction": "32958738053589760098529414162352718272399686529401866684520025620866407319930617959617073666976350824139519338803/1108611025457288534503429699451022367017907424549345713470569500994978669751213493464306779484842163161472955537578042704191815680",
+              "interval": [
+                "-2/5",
+                "0"
+              ]
+            },
+            {
+              "node": 1,
+              "exact_original": "1",
+              "binary_coefficient": "1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-10",
+                "10"
+              ]
+            }
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "-1"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ],
+          "rhs": "0",
+          "rule": "tan:concave_tangent_2",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              0,
+              "-0x1.0000000000000p+0"
+            ],
+            [
+              1,
+              "0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "0x0.0p+0",
+          "exact_rhs_after_coefficient_compensation": "0",
+          "rhs_rounding_allowance": "0",
+          "coefficient_adjustments": [
+            {
+              "node": 0,
+              "exact_original": "-1",
+              "binary_coefficient": "-1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-2/5",
+                "0"
+              ]
+            },
+            {
+              "node": 1,
+              "exact_original": "1",
+              "binary_coefficient": "1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-10",
+                "10"
+              ]
+            }
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              0,
+              "4760228455909895/4503599627370496"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          "rhs": "0",
+          "rule": "tan:concave_chord",
+          "binary64_coefficients_exact": true,
+          "coefficient_hex": [
+            [
+              0,
+              "0x1.0e9670e2a0a07p+0"
+            ],
+            [
+              1,
+              "-0x1.0000000000000p+0"
+            ]
+          ],
+          "rhs_hex": "0x0.0p+0",
+          "exact_rhs_after_coefficient_compensation": "0",
+          "rhs_rounding_allowance": "0",
+          "coefficient_adjustments": [
+            {
+              "node": 0,
+              "exact_original": "51421499517441968348753822525/48649313412273619847659962232",
+              "binary_coefficient": "4760228455909895/4503599627370496",
+              "coefficient_error": "1242142090271065522311232905/27387128719418243448731866223743489103888384",
+              "rhs_correction": "0",
+              "interval": [
+                "-2/5",
+                "0"
+              ]
+            },
+            {
+              "node": 1,
+              "exact_original": "-1",
+              "binary_coefficient": "-1",
+              "coefficient_error": "0",
+              "rhs_correction": "0",
+              "interval": [
+                "-10",
+                "10"
+              ]
+            }
+          ]
+        }
+      ],
+      "trigonometric_justification": {
+        "interval": [
+          "-2/5",
+          "0"
+        ],
+        "midpoint": "-1/5",
+        "radius": "1/5",
+        "second_derivative_abs_upper": "12580/12167",
+        "curvature_shape": "concave",
+        "midpoint_evaluation": {
+          "argument": "-1/5",
+          "value": [
+            "-1210785078987019275370005101/5972990315692676283303822356",
+            "-7870103013415625289905033143/38824437052002395841474845327"
+          ],
+          "derivative": [
+            "1569275433846670190958947356245939047160078639742502195378/1507336912404896485097053412219152084597031648098573736929",
+            "37142613818856099194294611963289857163792620844771410937/35676613311358496688687654703188561449585073520005390736"
+          ],
+          "turn_midpoint": "-2521910739246635186646651185/79228162514264337593543950336",
+          "radian_roundtrip_allowance": "1/79228162514264337593543950336"
+        },
+        "endpoints": [
+          {
+            "argument": "-2/5",
+            "value": [
+              "-10284299903488393669750764505/24324656706136809923829981116",
+              "-30852899710465181009252293485/72973970118410429771489943377"
+            ],
+            "derivative": [
+              "6277101735386680763835789424590497065166186702579239609354/5325200314842658313684657845258745304109290197846666164129",
+              "697455748376297862648421046912131197880699181820884500481/591688923871406479298295315669583893026831696788916605456"
+            ],
+            "turn_midpoint": "-2521910739246635186646651185/39614081257132168796771975168",
+            "radian_roundtrip_allowance": "1/39614081257132168796771975168"
+          },
+          {
+            "argument": "0",
+            "value": [
+              "0",
+              "0"
+            ],
+            "derivative": [
+              "1",
+              "1"
+            ],
+            "turn_midpoint": "0",
+            "radian_roundtrip_allowance": "0"
+          }
+        ]
+      },
+      "unsupported_tangent_box": false,
+      "inequality": "sum(coefficients[i]*node[i])<=rhs",
+      "only_outer_necessary_rows": true,
+      "infeasibility_proved": false,
+      "existence_proved": false
+    }
+  ],
+  "tampering_rejected": [
+    "source",
+    "bound",
+    "rhs",
+    "coefficient",
+    "binary_rhs",
+    "point_derivative",
+    "drop_row"
+  ],
+  "caller_bound_change_rejected": true,
+  "serialized_replay_passed": true,
+  "invalid_inputs_rejected": 8,
+  "seconds": 0.058184899971820414,
+  "guarantee_basis": "Exact identities, analytic Taylor/curvature bounds, directed arithmetic and exact row regeneration",
+  "random_coverage_used_as_guarantee": false,
+  "LP_infeasibility_proved": false
+}

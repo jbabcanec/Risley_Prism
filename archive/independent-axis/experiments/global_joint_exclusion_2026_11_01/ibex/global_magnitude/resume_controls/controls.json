@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "full_zero_row_byte_identity": true,
+  "independent_scalar_integer_parity": {
+    "cells": 128,
+    "rows": 24,
+    "removed_labels": 22,
+    "retained_native_cells": 121
+  },
+  "rejected_controls": [
+    "mask_zero",
+    "mask_256",
+    "duplicate",
+    "unsorted",
+    "key_outside",
+    "bad_cap_0",
+    "bad_cap_4097"
+  ],
+  "binary_sha256": "0f4d737a7fd4e6056264fc63608f6d337b88f5cd693cec6306497fc0f0bf618c",
+  "input_hashes": {
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/phase_full.remaining.bin": "f55f1645277102630f3e3d67a7ab353dcccaca513f7573196af8971c3addaf2a",
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/resume_controls/128_states.bin": "f9757534ff7dfaee215ac89a54f58c33ec2afdb1cf452147e5c1de9250a19469",
+    "experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_tables/sin4000_i64le.bin": "ebe35b1d9d5a5f537d0989698f6558c3a4ddd06f5860816881505e2f54d8e339",
+    "experiments/global_joint_exclusion_2026_11_01/algebra/directed_magnitude_tables/rows_i64le.bin": "9fe0c81bae2b15845de60de9861067344f32053b7ef297c93a6ef49ac9454107",
+    "experiments/global_joint_exclusion_2026_11_01/ibex/global_magnitude/phase_resume_zero_control.json": "9c2ff1d909366f55afe033678179a59f31a9ca037b03aca011c88fcf7dede807"
+  },
+  "source_sha256": "0e8007921447484af218c3254a768dda6511b6499f329a6b3adc63c274d3831e",
+  "optical_caps_in_parity_test_are_conditional": true,
+  "actual_exclusions_proved": false,
+  "global_recovery_proved": false
+}

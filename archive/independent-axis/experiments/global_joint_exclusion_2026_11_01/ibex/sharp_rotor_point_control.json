@@ -1,0 +1,63 @@
+{
+  "returncode": 0,
+  "stdout": "{\"mode\":\"point\",\"setup_seconds\":0.69221738899999996,\"seconds\":0.015228208,\"empty\":false,\"max_output_interval_radius\":3.2240876635114546e-12,\"output_band_nonoverlap\":0,\"variables\":18,\"nodes\":14820,\"chunks\":38}\n",
+  "stderr": "expression_graph_ready 0.0342917\nfunction_ready 0.692199 nodes=14820 chunks=38\ncontractor_ready 0.692214\npoint_evaluated 0.005047\n",
+  "result": {
+    "mode": "point",
+    "setup_seconds": 0.692217389,
+    "seconds": 0.015228208,
+    "empty": false,
+    "max_output_interval_radius": 3.2240876635114546e-12,
+    "output_band_nonoverlap": 0,
+    "variables": 18,
+    "nodes": 14820,
+    "chunks": 38
+  },
+  "status": "completed",
+  "wall_seconds": 1.2530221069999996,
+  "command": [
+    "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/binaries/db4ec0c094b41a8a4fd014f0c4b1a6e048a318bbab9c26851d34bb2848e34f89",
+    "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/graph_12_sharp_rotor.tsv",
+    "point",
+    "3",
+    "20.0",
+    "128",
+    "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/sharp_rotor_point_control.cover.jsonl",
+    "",
+    "firstpoint_then_hc4",
+    "10"
+  ],
+  "graph_sha256": "183d0e0d23d8260e0d13386a8271ff751fc3a7ce5427c68368b3a5bbdf79bb5c",
+  "binary_sha256": "db4ec0c094b41a8a4fd014f0c4b1a6e048a318bbab9c26851d34bb2848e34f89",
+  "source_sha256": "c1dfb5f79ac94111be51ab76ce9f41d592b16ffdb02f6492dd1b2fe1ada179f5",
+  "build_manifest": {
+    "command": [
+      "g++",
+      "-std=c++17",
+      "-O1",
+      "-frounding-math",
+      "-ffloat-store",
+      "-msse3",
+      "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/strong.cpp",
+      "-o",
+      "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/strong",
+      "-I/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_exclusion_continue_2026_11_01/runtime/unpacked/opt/libibex/2.7.4/include",
+      "-I/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_exclusion_continue_2026_11_01/runtime/unpacked/opt/libibex/2.7.4/include/ibex",
+      "-I/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_exclusion_continue_2026_11_01/runtime/unpacked/opt/libibex/2.7.4/include/ibex/3rd",
+      "-I/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_exclusion_continue_2026_11_01/runtime/unpacked/usr/include",
+      "-L/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_exclusion_continue_2026_11_01/runtime/unpacked/opt/libibex/2.7.4/lib",
+      "-Wl,-rpath-link,/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_exclusion_continue_2026_11_01/runtime/unpacked/usr/lib/x86_64-linux-gnu",
+      "-libex"
+    ],
+    "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+    "source_sha256": "c1dfb5f79ac94111be51ab76ce9f41d592b16ffdb02f6492dd1b2fe1ada179f5",
+    "source_name": "strong.cpp",
+    "binary_sha256": "db4ec0c094b41a8a4fd014f0c4b1a6e048a318bbab9c26851d34bb2848e34f89",
+    "ibex_library_sha256": "fa8aa654be5a6caa9d30fcb29257b213b7e624af0be4e01aa08fe480f8a748d5",
+    "dependency_manifest_sha256": "f5a6056812bbef21a9740a6dda45297bd291bbdd50cf1188850d4b9f96040d01",
+    "headers_sha256": "db464370388d2f0dff8205632dc146a2c9638caef26047c9e7d315c5bb501ea4",
+    "clp_header_manifest_sha256": "cbed82c89167e6c28d92c2803586bcb5d04fa52476fcf29dfcd313b8663c1508"
+  },
+  "global_recovery_proved": false,
+  "trust_scope": "Trusted IBEX interval/HC4 arithmetic; covering log is not an independent arithmetic proof"
+}

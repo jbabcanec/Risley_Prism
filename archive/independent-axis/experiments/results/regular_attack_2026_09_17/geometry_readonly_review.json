@@ -1,0 +1,144 @@
+{
+  "scope": "Independent mathematical review of final terminal-optical and cubic-noise proofs, plus source-bound read-only provenance check of the coupled note. No controls rerun.",
+  "passed": true,
+  "source_sha256": {
+    "paper/REGULAR_OPTICAL_BOUNDS_2026_09_17.md": "748dac6fc106ef3f8c185410f3d65a682c483fb98c30532d5fef6cc35bda2ad2",
+    "paper/REGULAR_CUBIC_NOISE_2026_09_17.md": "d86388a5ddf109e27da013c94947044a15077fd2ac69429b4c2854b9bca82023",
+    "paper/REGULAR_COUPLED_EXCLUSION_2026_09_17.md": "000e255b7f80f84d1ca3f6f8e9ec7eeb9701e84ae213bceb29e84509e25a97a2",
+    "experiments/regular_optical_bounds_control.py": "683319cc40f3dc53714081416be4ec2162a2fdbcbd7f56fd708a240711fff5e5",
+    "experiments/regular_cubic_noise_controls.py": "5ef79273912466ca857214a8bd6db9788e6ffff547a5655e63b706d1cfcbc26e",
+    "experiments/regular_coupled_exclusion_controls.py": "54b700106d740c9e0abad5545b2d35af8211441af585339ded3e1396350fb153",
+    "experiments/results/regular_optical_bounds_2026_09_17/regular_optical_bounds_control_reviewed.json": "6f706b4c598ed02e8f2c88d3ce01e6712b8e632f8a18feeafabdf7cea30ab827",
+    "experiments/results/regular_attack_2026_09_17/cubic_noise_controls.json": "20bb4a8b2afb4335d8d6ebaf69e9803d6fd128b5642462ab5a79d4cff3a52be1",
+    "experiments/results/regular_coupled_2026_09_17/controls.json": "82210849bd9f5096fe2a4ba3ec4799a90347d6351e0a19d8f20281b789b9422d",
+    "experiments/results/regular_coupled_2026_09_17/proof_initial.md": "da53c3a3d60a8c6ae42aa2fbb7eb66084d848425fe9fc47994b767182a390c93",
+    "experiments/results/regular_coupled_2026_09_17/review_v2.json": "0bc17649f57747b0acbb80f80f8eb59c131f53b1937755ee12c345b7a575fcbe"
+  },
+  "checks": [
+    {
+      "name": "terminal source experiments\\regular_optical_bounds_control.py",
+      "passed": true
+    },
+    {
+      "name": "terminal source paper\\REGULAR_OPTICAL_BOUNDS_2026_09_17.md",
+      "passed": true
+    },
+    {
+      "name": "terminal source paper\\RAY_TRANSFER_ELIMINATION.md",
+      "passed": true
+    },
+    {
+      "name": "terminal source paper\\ATTACK_RAY_COORDINATES_2026_09_17.md",
+      "passed": true
+    },
+    {
+      "name": "terminal source paper\\ATTACK_PRIOR_MARGINS_2026_09_17.md",
+      "passed": true
+    },
+    {
+      "name": "terminal source paper\\ATTACK_OPTICAL_SEPARATORS_2026_09_17.md",
+      "passed": true
+    },
+    {
+      "name": "cubic source experiments/regular_cubic_noise_controls.py",
+      "passed": true
+    },
+    {
+      "name": "cubic source paper/REGULAR_CUBIC_NOISE_2026_09_17.md",
+      "passed": true
+    },
+    {
+      "name": "cubic source paper/OUTSIDE_OBSERVABILITY_2026_09_17.md",
+      "passed": true
+    },
+    {
+      "name": "cubic source risley_lattice/model.py",
+      "passed": true
+    },
+    {
+      "name": "terminal45listedchecks",
+      "passed": true
+    },
+    {
+      "name": "terminal10identities2degreechecks",
+      "passed": true
+    },
+    {
+      "name": "cubic39listedchecks",
+      "passed": true
+    },
+    {
+      "name": "cubicexactboundcomposition",
+      "passed": true
+    },
+    {
+      "name": "cubicstrictquotednoisebound",
+      "passed": true
+    },
+    {
+      "name": "cubicnativefloor",
+      "passed": true
+    },
+    {
+      "name": "coupled113originalchecks",
+      "passed": true
+    },
+    {
+      "name": "coupledoriginalproofpreserved",
+      "passed": true
+    },
+    {
+      "name": "coupled reviewed binding paper/REGULAR_COUPLED_EXCLUSION_2026_09_17.md",
+      "passed": true
+    },
+    {
+      "name": "coupled reviewed binding experiments/regular_coupled_exclusion_controls.py",
+      "passed": true
+    },
+    {
+      "name": "coupled reviewed binding experiments/results/regular_coupled_2026_09_17/proof_initial.md",
+      "passed": true
+    },
+    {
+      "name": "coupled reviewed binding experiments/results/regular_coupled_2026_09_17/controls.json",
+      "passed": true
+    }
+  ],
+  "check_count": 22,
+  "findings": [],
+  "reviewed_obligations": {
+    "terminal": [
+      "Connected transmitted slope interval and positive vertical branch.",
+      "Exact derivative cancellation, small rotated tangent ratio19/27, twist144G/2125, and uniqueness/no downward recrossing in the bounded output band.",
+      "Conditional noisy slope interval diameter; additional rotor constraints may leave a subset.",
+      "Quartic degree, L positivity, sign guard and converse reconstruction of the original positive transmitted root; original priors remain imposed.",
+      "Signed-propagation cone constants and scalar reflection; no assumed positive remaining path.",
+      "No invalid subtraction of dimensions or silent fixation of upstream nuisance parameters."
+    ],
+    "cubic": [
+      "Exact compensated cubic directional derivative at fixed(n\u22121)sin(alpha).",
+      "Finite inward index change.003 preserves actual original binary64 prior endpoints and signed principal wedge branch.",
+      "Entire path satisfies the all-time small-angle physical theorem.",
+      "Zero first tilted-exit positions and correct initialization of downstream position/direction secants.",
+      "Exact downstream recurrence and uniform bound independent of horizon or frequency separation.",
+      "Ideal clean-endpoint and midpoint deterministic allowances, strict8.322e-6<1e-5, and arbitrary-estimator native floor.0015.",
+      "No noiseless, floating-optical, generic-source or archive-coverage claim."
+    ],
+    "coupled_provenance": [
+      "Final negative-determinant wording is bound through review_v2; original113-check proof/report preserved.",
+      "This report is not an additional independent mathematical review of the coupled proof, which was authored by the geometry agent. Independent full reviews by observability and optical_structure found no substantive issues."
+    ]
+  },
+  "original_control_counts": {
+    "terminal": 45,
+    "terminal_polynomial_subset": 10,
+    "terminal_degree_subset": 2,
+    "cubic": 39,
+    "coupled": 113
+  },
+  "optical_evaluations": 0,
+  "optical_inverse_decisions": 0,
+  "archived_records_read": 0,
+  "existing_control_reruns": 0,
+  "proof_edits": 0
+}

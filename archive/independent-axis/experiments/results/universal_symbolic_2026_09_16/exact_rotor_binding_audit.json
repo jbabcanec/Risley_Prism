@@ -1,0 +1,91 @@
+{
+  "passed": true,
+  "seconds": 2.0249495999887586,
+  "artifact_sha256": "d477e6009c11e30d536c418708fb006356d06d3a472e40141f901c3ff3697210",
+  "report_sha256": "b71a33ea042966f022d9f1d5532c93874f3b8087755e841eaae48cb2b6f2ef67",
+  "prior_sha256": "f979acf34849903c650925c0bac8a97b3ec537f86975649e09ef6c7df86f1d5f",
+  "audit_source_sha256": "ef53550f925d63d1af0ea087bb7d2e7b7ef5959aca5cbf139ef0cc40b092bec7",
+  "source_hashes": {
+    "risley_lattice/exact_rotor_binding.py": "5943a1af0c45d9aec7c392f3799cccc855ed26404813593a654946cfd52e6bb0",
+    "experiments/compile_full18_predicate.py": "eebd7103b77ceb5431bb765452bd16dceb8009304c77f91b791a75f14328825b"
+  },
+  "input_hashes": {
+    "experiments/results/universal_symbolic_2026_09_16/optical_axis.polynomial.json.gz": "834447c6d223aeff706dddb74db42c2a49be3b2a6f77436fff3c87e6bd54597c",
+    "experiments/results/universal_symbolic_2026_09_16/transformed_prior.json": "f979acf34849903c650925c0bac8a97b3ec537f86975649e09ef6c7df86f1d5f"
+  },
+  "verified_stats": {
+    "arithmetic_nodes": 426042,
+    "sign_nodes": 64156,
+    "polynomial_atoms": 42541,
+    "conjunction_entries": 43,
+    "physical_unknowns": 18,
+    "max_degree_upper": 60416,
+    "constructed_arithmetic_nodes": 426044,
+    "internal_ray_variables": 0,
+    "radical_nodes": 0,
+    "field_divisions": 0
+  },
+  "exact_rational_coefficients_checked": 869954,
+  "variables": [
+    "a1",
+    "a2",
+    "a3",
+    "b_x",
+    "b_y",
+    "d_W",
+    "eta",
+    "gap",
+    "h1",
+    "h2",
+    "h3",
+    "n1",
+    "n2",
+    "n3",
+    "p1",
+    "p2",
+    "p3",
+    "source_x",
+    "source_y",
+    "y_x_1",
+    "y_y_1"
+  ],
+  "denominator_checks": [
+    {
+      "prism": 1,
+      "node": 35,
+      "identity": "(1+p1^2)*(1+h1^2)",
+      "strictly_positive": true
+    },
+    {
+      "prism": 2,
+      "node": 52,
+      "identity": "(1+p2^2)*(1+h2^2)",
+      "strictly_positive": true
+    },
+    {
+      "prism": 3,
+      "node": 69,
+      "identity": "(1+p3^2)*(1+h3^2)",
+      "strictly_positive": true
+    }
+  ],
+  "physical_guards_independent_of_observation": true,
+  "embedded_original_prior_identical": true,
+  "actual_four_threshold_constraints": true,
+  "observation_and_beam_axes_mapped_correctly": true,
+  "root_free_arithmetic": true,
+  "topological_dependencies": true,
+  "method": "Read-only DAG/source audit and exact expansion of three saved small denominator nodes",
+  "source_review": "Triangular positive-denominator substitution preserves every polynomial sign; signed threshold constraints retain all18 physical unknowns",
+  "limitations": [
+    "No recompilation or end-to-end independent replay of every substituted expression",
+    "One symbolic sample is a compatibility relation, not a determined inverse",
+    "Coordinate-prior metadata is a required additional conjunction of exact algebraic comparisons",
+    "No inverse decision, observation-space classification or global uniqueness claim"
+  ],
+  "optical_forward_evaluations": 0,
+  "inverse_optimizer_calls": 0,
+  "archive_records_read": 0,
+  "compiler_invocations": 0,
+  "polynomial_point_evaluations": 0
+}

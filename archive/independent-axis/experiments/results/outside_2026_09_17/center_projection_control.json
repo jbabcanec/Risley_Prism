@@ -1,0 +1,1062 @@
+{
+  "passed": false,
+  "controls": [
+    {
+      "name": "interval_False_False_strict_True",
+      "dimension": 1,
+      "strict": true,
+      "expected": "sat",
+      "answers": [
+        {
+          "kind": "quantified",
+          "input_smt2": "(declare-const c0 Real)(assert (and (and (> c0 0) (< c0 2)) (forall ((x0 Real)) (=> (and (> x0 0) (< x0 2)) (and (< (- x0 c0) 1) (< (- c0 x0) 1))))))",
+          "result": {
+            "logic": "NRA",
+            "input_sha256": "9748083ade6e974c755316bd36b37f0e36ae04290c1eb6ea3b5a9732142ce7fc",
+            "independent_unsat_proof": false,
+            "optical_forward_evaluations": 0,
+            "inverse_optimizer_calls": 0,
+            "archive_records_read": 0,
+            "z3_version": "Z3 5.1.0.0",
+            "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+            "status": "sat",
+            "procedure": "NRA/nlqsat",
+            "validation": {
+              "validated_ast_nodes": 22,
+              "quantifier_count": 1
+            },
+            "exact_arithmetic": true,
+            "zero_accuracy": 0,
+            "randomized_witnesses": false,
+            "timeout_ms": 2000,
+            "z3_memory_limit_mb": 256,
+            "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+            "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+            "seconds": 0.17199999999138527,
+            "model": {
+              "c0": {
+                "kind": "rational",
+                "numerator": 1,
+                "denominator": 1,
+                "smt2": "1.0"
+              }
+            },
+            "model_exact_smt2": "(define-fun c0 () Real\n  1.0)",
+            "model_completion_used": true,
+            "process_seconds": 0.26500000001396984,
+            "hard_wall_seconds": 5
+          }
+        },
+        {
+          "kind": "projected",
+          "input_smt2": "(declare-const c0 Real)(assert (and (and (> c0 0) (< c0 2)) (>= c0 (- 2 1)) (<= c0 (+ 0 1))))",
+          "result": {
+            "logic": "QF_NRA",
+            "input_sha256": "d36658dfa03301692c22cb9d42e7805467a45ff376c992b2c9bb23d38c4513d5",
+            "independent_unsat_proof": false,
+            "optical_forward_evaluations": 0,
+            "inverse_optimizer_calls": 0,
+            "archive_records_read": 0,
+            "z3_version": "Z3 5.1.0.0",
+            "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+            "status": "invalid",
+            "reason": "ValueError: Integer expressions are unsupported",
+            "seconds": 0.0629999999946449,
+            "process_seconds": 0.15599999998812564,
+            "hard_wall_seconds": 5
+          }
+        }
+      ],
+      "passed": false
+    },
+    {
+      "name": "interval_True_True_strict_True",
+      "dimension": 1,
+      "strict": true,
+      "expected": "unsat",
+      "answers": [
+        {
+          "kind": "quantified",
+          "input_smt2": "(declare-const c0 Real)(assert (and (and (>= c0 0) (<= c0 2)) (forall ((x0 Real)) (=> (and (>= x0 0) (<= x0 2)) (and (< (- x0 c0) 1) (< (- c0 x0) 1))))))",
+          "result": {
+            "logic": "NRA",
+            "input_sha256": "1c85d46586fcfab7d237def16ff3c2919cd8a448c880e1e69dab708262d4fa5a",
+            "independent_unsat_proof": false,
+            "optical_forward_evaluations": 0,
+            "inverse_optimizer_calls": 0,
+            "archive_records_read": 0,
+            "z3_version": "Z3 5.1.0.0",
+            "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+            "status": "unsat",
+            "procedure": "NRA/nlqsat",
+            "validation": {
+              "validated_ast_nodes": 22,
+              "quantifier_count": 1
+            },
+            "exact_arithmetic": true,
+            "zero_accuracy": 0,
+            "randomized_witnesses": false,
+            "timeout_ms": 2000,
+            "z3_memory_limit_mb": 256,
+            "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+            "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+            "seconds": 0.07800000000861473,
+            "process_seconds": 0.15700000000651926,
+            "hard_wall_seconds": 5
+          }
+        },
+        {
+          "kind": "projected",
+          "input_smt2": "(declare-const c0 Real)(assert (and (and (>= c0 0) (<= c0 2)) (> c0 (- 2 1)) (< c0 (+ 0 1))))",
+          "result": {
+            "logic": "QF_NRA",
+            "input_sha256": "c1d985d0b587823309a5194bf0f71f8463d1458625261801814576e17474fe8f",
+            "independent_unsat_proof": false,
+            "optical_forward_evaluations": 0,
+            "inverse_optimizer_calls": 0,
+            "archive_records_read": 0,
+            "z3_version": "Z3 5.1.0.0",
+            "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+            "status": "invalid",
+            "reason": "ValueError: Integer expressions are unsupported",
+            "seconds": 0.062000000005355105,
+            "process_seconds": 0.15599999998812564,
+            "hard_wall_seconds": 5
+          }
+        }
+      ],
+      "passed": false
+    },
+    {
+      "name": "interval_True_False_strict_True",
+      "dimension": 1,
+      "strict": true,
+      "expected": "unsat",
+      "answers": [
+        {
+          "kind": "quantified",
+          "input_smt2": "(declare-const c0 Real)(assert (and (and (>= c0 0) (< c0 2)) (forall ((x0 Real)) (=> (and (>= x0 0) (< x0 2)) (and (< (- x0 c0) 1) (< (- c0 x0) 1))))))",
+          "result": {
+            "logic": "NRA",
+            "input_sha256": "c20ea8bff873265b7831cfca3c3c6f9ed64235e15d0094385e68549bd911abef",
+            "independent_unsat_proof": false,
+            "optical_forward_evaluations": 0,
+            "inverse_optimizer_calls": 0,
+            "archive_records_read": 0,
+            "z3_version": "Z3 5.1.0.0",
+            "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+            "status": "unsat",
+            "procedure": "NRA/nlqsat",
+            "validation": {
+              "validated_ast_nodes": 22,
+              "quantifier_count": 1
+            },
+            "exact_arithmetic": true,
+            "zero_accuracy": 0,
+            "randomized_witnesses": false,
+            "timeout_ms": 2000,
+            "z3_memory_limit_mb": 256,
+            "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+            "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+            "seconds": 0.07899999999790452,
+            "process_seconds": 0.15600000001722947,
+            "hard_wall_seconds": 5
+          }
+        },
+        {
+          "kind": "projected",
+          "input_smt2": "(declare-const c0 Real)(assert (and (and (>= c0 0) (< c0 2)) (>= c0 (- 2 1)) (< c0 (+ 0 1))))",
+          "result": {
+            "logic": "QF_NRA",
+            "input_sha256": "11425460c16868fbe11185aa16a14fe5926349de2bee387766d7974f8b63fb79",
+            "independent_unsat_proof": false,
+            "optical_forward_evaluations": 0,
+            "inverse_optimizer_calls": 0,
+            "archive_records_read": 0,
+            "z3_version": "Z3 5.1.0.0",
+            "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+            "status": "invalid",
+            "reason": "ValueError: Integer expressions are unsupported",
+            "seconds": 0.0779999999795109,
+            "process_seconds": 0.15599999998812564,
+            "hard_wall_seconds": 5
+          }
+        }
+      ],
+      "passed": false
+    },
+    {
+      "name": "interval_False_True_strict_True",
+      "dimension": 1,
+      "strict": true,
+      "expected": "unsat",
+      "answers": [
+        {
+          "kind": "quantified",
+          "input_smt2": "(declare-const c0 Real)(assert (and (and (> c0 0) (<= c0 2)) (forall ((x0 Real)) (=> (and (> x0 0) (<= x0 2)) (and (< (- x0 c0) 1) (< (- c0 x0) 1))))))",
+          "result": {
+            "logic": "NRA",
+            "input_sha256": "28f2ab45c72bb6052b6c3ec19ac6a33eb1b93d3a2913460494305a5bb52fb0a9",
+            "independent_unsat_proof": false,
+            "optical_forward_evaluations": 0,
+            "inverse_optimizer_calls": 0,
+            "archive_records_read": 0,
+            "z3_version": "Z3 5.1.0.0",
+            "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+            "status": "unsat",
+            "procedure": "NRA/nlqsat",
+            "validation": {
+              "validated_ast_nodes": 22,
+              "quantifier_count": 1
+            },
+            "exact_arithmetic": true,
+            "zero_accuracy": 0,
+            "randomized_witnesses": false,
+            "timeout_ms": 2000,
+            "z3_memory_limit_mb": 256,
+            "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+            "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+            "seconds": 0.07800000000861473,
+            "process_seconds": 0.15700000000651926,
+            "hard_wall_seconds": 5
+          }
+        },
+        {
+          "kind": "projected",
+          "input_smt2": "(declare-const c0 Real)(assert (and (and (> c0 0) (<= c0 2)) (> c0 (- 2 1)) (<= c0 (+ 0 1))))",
+          "result": {
+            "logic": "QF_NRA",
+            "input_sha256": "2a1aa9895d3e26a0e3a5246df45b1969d125c1da7f3821075fa6e259e4b47ad7",
+            "independent_unsat_proof": false,
+            "optical_forward_evaluations": 0,
+            "inverse_optimizer_calls": 0,
+            "archive_records_read": 0,
+            "z3_version": "Z3 5.1.0.0",
+            "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+            "status": "invalid",
+            "reason": "ValueError: Integer expressions are unsupported",
+            "seconds": 0.062000000005355105,
+            "process_seconds": 0.15599999998812564,
+            "hard_wall_seconds": 5
+          }
+        }
+      ],
+      "passed": false
+    },
+    {
+      "name": "interval_True_True_strict_False",
+      "dimension": 1,
+      "strict": false,
+      "expected": "sat",
+      "answers": [
+        {
+          "kind": "quantified",
+          "input_smt2": "(declare-const c0 Real)(assert (and (and (>= c0 0) (<= c0 2)) (forall ((x0 Real)) (=> (and (>= x0 0) (<= x0 2)) (and (<= (- x0 c0) 1) (<= (- c0 x0) 1))))))",
+          "result": {
+            "logic": "NRA",
+            "input_sha256": "c16b67ce8eb514b7905fb06c3a7b067e36501574bea8776e39ab793abc5c2e58",
+            "independent_unsat_proof": false,
+            "optical_forward_evaluations": 0,
+            "inverse_optimizer_calls": 0,
+            "archive_records_read": 0,
+            "z3_version": "Z3 5.1.0.0",
+            "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+            "status": "sat",
+            "procedure": "NRA/nlqsat",
+            "validation": {
+              "validated_ast_nodes": 22,
+              "quantifier_count": 1
+            },
+            "exact_arithmetic": true,
+            "zero_accuracy": 0,
+            "randomized_witnesses": false,
+            "timeout_ms": 2000,
+            "z3_memory_limit_mb": 256,
+            "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+            "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+            "seconds": 0.07899999999790452,
+            "model": {
+              "c0": {
+                "kind": "rational",
+                "numerator": 1,
+                "denominator": 1,
+                "smt2": "1.0"
+              }
+            },
+            "model_exact_smt2": "(define-fun c0 () Real\n  1.0)",
+            "model_completion_used": true,
+            "process_seconds": 0.15600000001722947,
+            "hard_wall_seconds": 5
+          }
+        },
+        {
+          "kind": "projected",
+          "input_smt2": "(declare-const c0 Real)(assert (and (and (>= c0 0) (<= c0 2)) (>= c0 (- 2 1)) (<= c0 (+ 0 1))))",
+          "result": {
+            "logic": "QF_NRA",
+            "input_sha256": "0dbdf4aed5e0ca184db4b296d7837784c730836fd6805cc4fce056c1ceb2607f",
+            "independent_unsat_proof": false,
+            "optical_forward_evaluations": 0,
+            "inverse_optimizer_calls": 0,
+            "archive_records_read": 0,
+            "z3_version": "Z3 5.1.0.0",
+            "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+            "status": "invalid",
+            "reason": "ValueError: Integer expressions are unsupported",
+            "seconds": 0.0779999999795109,
+            "process_seconds": 0.1409999999741558,
+            "hard_wall_seconds": 5
+          }
+        }
+      ],
+      "passed": false
+    },
+    {
+      "name": "interval_False_True_strict_False",
+      "dimension": 1,
+      "strict": false,
+      "expected": "sat",
+      "answers": [
+        {
+          "kind": "quantified",
+          "input_smt2": "(declare-const c0 Real)(assert (and (and (> c0 0) (<= c0 2)) (forall ((x0 Real)) (=> (and (> x0 0) (<= x0 2)) (and (<= (- x0 c0) 1) (<= (- c0 x0) 1))))))",
+          "result": {
+            "logic": "NRA",
+            "input_sha256": "eb79ce4c7e876b853ac865f94e7440cbef1d2ab0e3076685e03aec11d9af82d2",
+            "independent_unsat_proof": false,
+            "optical_forward_evaluations": 0,
+            "inverse_optimizer_calls": 0,
+            "archive_records_read": 0,
+            "z3_version": "Z3 5.1.0.0",
+            "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+            "status": "sat",
+            "procedure": "NRA/nlqsat",
+            "validation": {
+              "validated_ast_nodes": 22,
+              "quantifier_count": 1
+            },
+            "exact_arithmetic": true,
+            "zero_accuracy": 0,
+            "randomized_witnesses": false,
+            "timeout_ms": 2000,
+            "z3_memory_limit_mb": 256,
+            "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+            "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+            "seconds": 0.07800000000861473,
+            "model": {
+              "c0": {
+                "kind": "rational",
+                "numerator": 1,
+                "denominator": 1,
+                "smt2": "1.0"
+              }
+            },
+            "model_exact_smt2": "(define-fun c0 () Real\n  1.0)",
+            "model_completion_used": true,
+            "process_seconds": 0.14100000000325963,
+            "hard_wall_seconds": 5
+          }
+        },
+        {
+          "kind": "projected",
+          "input_smt2": "(declare-const c0 Real)(assert (and (and (> c0 0) (<= c0 2)) (>= c0 (- 2 1)) (<= c0 (+ 0 1))))",
+          "result": {
+            "logic": "QF_NRA",
+            "input_sha256": "38dc9164923856a6bec6d85d6656ae0fe4f4800381996526199fc370fca8884d",
+            "independent_unsat_proof": false,
+            "optical_forward_evaluations": 0,
+            "inverse_optimizer_calls": 0,
+            "archive_records_read": 0,
+            "z3_version": "Z3 5.1.0.0",
+            "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+            "status": "invalid",
+            "reason": "ValueError: Integer expressions are unsupported",
+            "seconds": 0.0629999999946449,
+            "process_seconds": 0.139999999984866,
+            "hard_wall_seconds": 5
+          }
+        }
+      ],
+      "passed": false
+    },
+    {
+      "name": "three_point_no_compatible_center_despite_small_diameter",
+      "dimension": 2,
+      "strict": true,
+      "expected": "unsat",
+      "answers": [
+        {
+          "kind": "quantified",
+          "input_smt2": "(declare-const c0 Real)(declare-const c1 Real)(assert (and (or (and (= c0 0) (= c1 0)) (and (= c0 2) (= c1 0)) (and (= c0 1) (= c1 2))) (forall ((x0 Real) (x1 Real)) (=> (or (and (= x0 0) (= x1 0)) (and (= x0 2) (= x1 0)) (and (= x0 1) (= x1 2))) (and (< (- x0 c0) (/ 11 10)) (< (- c0 x0) (/ 11 10)) (< (- x1 c1) (/ 11 10)) (< (- c1 x1) (/ 11 10)))))))",
+          "result": {
+            "logic": "NRA",
+            "input_sha256": "d7070203488cb5982f474f73cbd6765b7a08976a1acd250d29096b4995518b70",
+            "independent_unsat_proof": false,
+            "optical_forward_evaluations": 0,
+            "inverse_optimizer_calls": 0,
+            "archive_records_read": 0,
+            "z3_version": "Z3 5.1.0.0",
+            "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+            "status": "unsat",
+            "procedure": "NRA/nlqsat",
+            "validation": {
+              "validated_ast_nodes": 45,
+              "quantifier_count": 1
+            },
+            "exact_arithmetic": true,
+            "zero_accuracy": 0,
+            "randomized_witnesses": false,
+            "timeout_ms": 2000,
+            "z3_memory_limit_mb": 256,
+            "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+            "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+            "seconds": 0.0629999999946449,
+            "process_seconds": 0.15700000000651926,
+            "hard_wall_seconds": 5
+          }
+        },
+        {
+          "kind": "projected",
+          "input_smt2": "(declare-const c0 Real)(declare-const c1 Real)(assert (and (or (and (= c0 0) (= c1 0)) (and (= c0 2) (= c1 0)) (and (= c0 1) (= c1 2))) (> c0 (- 2 (/ 11 10))) (< c0 (+ 0 (/ 11 10))) (> c1 (- 2 (/ 11 10))) (< c1 (+ 0 (/ 11 10)))))",
+          "result": {
+            "logic": "QF_NRA",
+            "input_sha256": "e0c898d8b2f8d446979365e3992d0a1ba4ea99ff271db6b0ec2b8683eb30bd9c",
+            "independent_unsat_proof": false,
+            "optical_forward_evaluations": 0,
+            "inverse_optimizer_calls": 0,
+            "archive_records_read": 0,
+            "z3_version": "Z3 5.1.0.0",
+            "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+            "status": "unsat",
+            "procedure": "qfnra-nlsat",
+            "validation": {
+              "validated_ast_nodes": 29,
+              "quantifier_count": 0
+            },
+            "exact_arithmetic": true,
+            "zero_accuracy": 0,
+            "randomized_witnesses": false,
+            "timeout_ms": 2000,
+            "z3_memory_limit_mb": 256,
+            "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+            "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+            "seconds": 0.062000000005355105,
+            "process_seconds": 0.15599999998812564,
+            "hard_wall_seconds": 5
+          }
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "singular_singleton",
+      "dimension": 1,
+      "strict": true,
+      "expected": "sat",
+      "answers": [
+        {
+          "kind": "quantified",
+          "input_smt2": "(declare-const c0 Real)(assert (and (= (* c0 c0 c0) 0) (forall ((x0 Real)) (=> (= (* x0 x0 x0) 0) (and (< (- x0 c0) (/ 1 1000)) (< (- c0 x0) (/ 1 1000)))))))",
+          "result": {
+            "logic": "NRA",
+            "input_sha256": "1e3b5e77129e847bb57c478b1c1a31273fad033afe09fcb89d92d0d067771345",
+            "independent_unsat_proof": false,
+            "optical_forward_evaluations": 0,
+            "inverse_optimizer_calls": 0,
+            "archive_records_read": 0,
+            "z3_version": "Z3 5.1.0.0",
+            "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+            "status": "sat",
+            "procedure": "NRA/nlqsat",
+            "validation": {
+              "validated_ast_nodes": 21,
+              "quantifier_count": 1
+            },
+            "exact_arithmetic": true,
+            "zero_accuracy": 0,
+            "randomized_witnesses": false,
+            "timeout_ms": 2000,
+            "z3_memory_limit_mb": 256,
+            "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+            "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+            "seconds": 0.062000000005355105,
+            "model": {
+              "c0": {
+                "kind": "rational",
+                "numerator": 0,
+                "denominator": 1,
+                "smt2": "0.0"
+              }
+            },
+            "model_exact_smt2": "(define-fun c0 () Real\n  0.0)",
+            "model_completion_used": true,
+            "process_seconds": 0.1720000000204891,
+            "hard_wall_seconds": 5
+          }
+        },
+        {
+          "kind": "projected",
+          "input_smt2": "(declare-const c0 Real)(assert (and (= (* c0 c0 c0) 0) (> c0 (- 0 (/ 1 1000))) (< c0 (+ 0 (/ 1 1000)))))",
+          "result": {
+            "logic": "QF_NRA",
+            "input_sha256": "aa5485fa37a10dbb74ec21a474709ded114bb253f252f9f9f8530cb6c656e33f",
+            "independent_unsat_proof": false,
+            "optical_forward_evaluations": 0,
+            "inverse_optimizer_calls": 0,
+            "archive_records_read": 0,
+            "z3_version": "Z3 5.1.0.0",
+            "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+            "status": "sat",
+            "procedure": "qfnra-nlsat",
+            "validation": {
+              "validated_ast_nodes": 15,
+              "quantifier_count": 0
+            },
+            "exact_arithmetic": true,
+            "zero_accuracy": 0,
+            "randomized_witnesses": false,
+            "timeout_ms": 2000,
+            "z3_memory_limit_mb": 256,
+            "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+            "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+            "seconds": 0.0779999999795109,
+            "model": {
+              "c0": {
+                "kind": "rational",
+                "numerator": 0,
+                "denominator": 1,
+                "smt2": "0.0"
+              }
+            },
+            "model_exact_smt2": "(define-fun c0 () Real\n  0.0)",
+            "model_completion_used": true,
+            "process_seconds": 0.139999999984866,
+            "hard_wall_seconds": 5
+          }
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "open_algebraic_boundary",
+      "dimension": 1,
+      "strict": true,
+      "expected": "sat",
+      "answers": [
+        {
+          "kind": "quantified",
+          "input_smt2": "(declare-const root2 Real)(assert (> root2 0))(assert (= (* root2 root2) 2))(declare-const c0 Real)(assert (and (< (* c0 c0) 2) (forall ((x0 Real)) (=> (< (* x0 x0) 2) (and (< (- x0 c0) 2) (< (- c0 x0) 2))))))",
+          "result": {
+            "logic": "NRA",
+            "input_sha256": "cd04b926ae48e0ab5ab1a3929eb9b55edbb122cb2f1bbaa86ec67abfca7de8d6",
+            "independent_unsat_proof": false,
+            "optical_forward_evaluations": 0,
+            "inverse_optimizer_calls": 0,
+            "archive_records_read": 0,
+            "z3_version": "Z3 5.1.0.0",
+            "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+            "status": "sat",
+            "procedure": "NRA/nlqsat",
+            "validation": {
+              "validated_ast_nodes": 22,
+              "quantifier_count": 1
+            },
+            "exact_arithmetic": true,
+            "zero_accuracy": 0,
+            "randomized_witnesses": false,
+            "timeout_ms": 2000,
+            "z3_memory_limit_mb": 256,
+            "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+            "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+            "seconds": 0.07899999999790452,
+            "model": {
+              "c0": {
+                "kind": "rational",
+                "numerator": 0,
+                "denominator": 1,
+                "smt2": "0.0"
+              }
+            },
+            "model_exact_smt2": "(define-fun root2 () Real\n  (root-obj (+ (^ x 2) (- 2)) 2))\n(define-fun c0 () Real\n  0.0)",
+            "model_completion_used": true,
+            "process_seconds": 0.15600000001722947,
+            "hard_wall_seconds": 5
+          }
+        },
+        {
+          "kind": "projected",
+          "input_smt2": "(declare-const root2 Real)(assert (> root2 0))(assert (= (* root2 root2) 2))(declare-const c0 Real)(assert (and (< (* c0 c0) 2) (>= c0 (- root2 2)) (<= c0 (+ (- root2) 2))))",
+          "result": {
+            "logic": "QF_NRA",
+            "input_sha256": "9ce88554c84f8a0e969102eb06835cf5a29f5c17caf0962c4a150cd6d8d6165e",
+            "independent_unsat_proof": false,
+            "optical_forward_evaluations": 0,
+            "inverse_optimizer_calls": 0,
+            "archive_records_read": 0,
+            "z3_version": "Z3 5.1.0.0",
+            "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+            "status": "sat",
+            "procedure": "qfnra-nlsat",
+            "validation": {
+              "validated_ast_nodes": 17,
+              "quantifier_count": 0
+            },
+            "exact_arithmetic": true,
+            "zero_accuracy": 0,
+            "randomized_witnesses": false,
+            "timeout_ms": 2000,
+            "z3_memory_limit_mb": 256,
+            "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+            "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+            "seconds": 0.0629999999946449,
+            "model": {
+              "c0": {
+                "kind": "rational",
+                "numerator": 0,
+                "denominator": 1,
+                "smt2": "0.0"
+              }
+            },
+            "model_exact_smt2": "(define-fun root2 () Real\n  (root-obj (+ (^ x 2) (- 2)) 2))\n(define-fun c0 () Real\n  0.0)",
+            "model_completion_used": true,
+            "process_seconds": 0.15599999998812564,
+            "hard_wall_seconds": 5
+          }
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "circle_requires_compatible_center",
+      "dimension": 2,
+      "strict": false,
+      "expected": "unsat",
+      "answers": [
+        {
+          "kind": "quantified",
+          "input_smt2": "(declare-const c0 Real)(declare-const c1 Real)(assert (and (= (+ (* c0 c0) (* c1 c1)) 1) (forall ((x0 Real) (x1 Real)) (=> (= (+ (* x0 x0) (* x1 x1)) 1) (and (<= (- x0 c0) 1) (<= (- c0 x0) 1) (<= (- x1 c1) 1) (<= (- c1 x1) 1))))))",
+          "result": {
+            "logic": "NRA",
+            "input_sha256": "04467e7718d567c94dd84d3e2d18337018ab15366c82302ab0dac5ec2c038d58",
+            "independent_unsat_proof": false,
+            "optical_forward_evaluations": 0,
+            "inverse_optimizer_calls": 0,
+            "archive_records_read": 0,
+            "z3_version": "Z3 5.1.0.0",
+            "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+            "status": "unsat",
+            "procedure": "NRA/nlqsat",
+            "validation": {
+              "validated_ast_nodes": 26,
+              "quantifier_count": 1
+            },
+            "exact_arithmetic": true,
+            "zero_accuracy": 0,
+            "randomized_witnesses": false,
+            "timeout_ms": 2000,
+            "z3_memory_limit_mb": 256,
+            "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+            "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+            "seconds": 0.07800000000861473,
+            "process_seconds": 0.15700000000651926,
+            "hard_wall_seconds": 5
+          }
+        },
+        {
+          "kind": "projected",
+          "input_smt2": "(declare-const c0 Real)(declare-const c1 Real)(assert (and (= (+ (* c0 c0) (* c1 c1)) 1) (>= c0 (- 1 1)) (<= c0 (+ (- 1) 1)) (>= c1 (- 1 1)) (<= c1 (+ (- 1) 1))))",
+          "result": {
+            "logic": "QF_NRA",
+            "input_sha256": "17b024bdaf3668305fc66afaec0c1636a9b70900398d3d465fe08dca73cf2937",
+            "independent_unsat_proof": false,
+            "optical_forward_evaluations": 0,
+            "inverse_optimizer_calls": 0,
+            "archive_records_read": 0,
+            "z3_version": "Z3 5.1.0.0",
+            "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+            "status": "invalid",
+            "reason": "ValueError: Integer expressions are unsupported",
+            "seconds": 0.062000000005355105,
+            "process_seconds": 0.15599999998812564,
+            "hard_wall_seconds": 5
+          }
+        }
+      ],
+      "passed": false
+    },
+    {
+      "name": "full18_finite_fiber_center_False",
+      "dimension": 18,
+      "strict": true,
+      "expected": "unsat",
+      "answers": [
+        {
+          "kind": "quantified",
+          "input_smt2": "(declare-const c0 Real)(declare-const c1 Real)(declare-const c2 Real)(declare-const c3 Real)(declare-const c4 Real)(declare-const c5 Real)(declare-const c6 Real)(declare-const c7 Real)(declare-const c8 Real)(declare-const c9 Real)(declare-const c10 Real)(declare-const c11 Real)(declare-const c12 Real)(declare-const c13 Real)(declare-const c14 Real)(declare-const c15 Real)(declare-const c16 Real)(declare-const c17 Real)(assert (and (or (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 (/ 9 5000)) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 (/ 9 5000)) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 (/ 9 5000)) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 (/ 9 5000)) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 (/ 9 5000)) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 (/ 9 5000)) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 (/ 9 5000)) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 (/ 9 5000)) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 (/ 9 5000)) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 (/ 9 5000)) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 (/ 9 5000)) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 (/ 9 5000)) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 (/ 9 5000)) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 (/ 9 5000)) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 (/ 9 5000)) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 (/ 9 5000)) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 (/ 9 5000)) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 (/ 9 5000)))) (forall ((x0 Real) (x1 Real) (x2 Real) (x3 Real) (x4 Real) (x5 Real) (x6 Real) (x7 Real) (x8 Real) (x9 Real) (x10 Real) (x11 Real) (x12 Real) (x13 Real) (x14 Real) (x15 Real) (x16 Real) (x17 Real)) (=> (or (and (= x0 0) (= x1 0) (= x2 0) (= x3 0) (= x4 0) (= x5 0) (= x6 0) (= x7 0) (= x8 0) (= x9 0) (= x10 0) (= x11 0) (= x12 0) (= x13 0) (= x14 0) (= x15 0) (= x16 0) (= x17 0)) (and (= x0 (/ 9 5000)) (= x1 0) (= x2 0) (= x3 0) (= x4 0) (= x5 0) (= x6 0) (= x7 0) (= x8 0) (= x9 0) (= x10 0) (= x11 0) (= x12 0) (= x13 0) (= x14 0) (= x15 0) (= x16 0) (= x17 0)) (and (= x0 0) (= x1 (/ 9 5000)) (= x2 0) (= x3 0) (= x4 0) (= x5 0) (= x6 0) (= x7 0) (= x8 0) (= x9 0) (= x10 0) (= x11 0) (= x12 0) (= x13 0) (= x14 0) (= x15 0) (= x16 0) (= x17 0)) (and (= x0 0) (= x1 0) (= x2 (/ 9 5000)) (= x3 0) (= x4 0) (= x5 0) (= x6 0) (= x7 0) (= x8 0) (= x9 0) (= x10 0) (= x11 0) (= x12 0) (= x13 0) (= x14 0) (= x15 0) (= x16 0) (= x17 0)) (and (= x0 0) (= x1 0) (= x2 0) (= x3 (/ 9 5000)) (= x4 0) (= x5 0) (= x6 0) (= x7 0) (= x8 0) (= x9 0) (= x10 0) (= x11 0) (= x12 0) (= x13 0) (= x14 0) (= x15 0) (= x16 0) (= x17 0)) (and (= x0 0) (= x1 0) (= x2 0) (= x3 0) (= x4 (/ 9 5000)) (= x5 0) (= x6 0) (= x7 0) (= x8 0) (= x9 0) (= x10 0) (= x11 0) (= x12 0) (= x13 0) (= x14 0) (= x15 0) (= x16 0) (= x17 0)) (and (= x0 0) (= x1 0) (= x2 0) (= x3 0) (= x4 0) (= x5 (/ 9 5000)) (= x6 0) (= x7 0) (= x8 0) (= x9 0) (= x10 0) (= x11 0) (= x12 0) (= x13 0) (= x14 0) (= x15 0) (= x16 0) (= x17 0)) (and (= x0 0) (= x1 0) (= x2 0) (= x3 0) (= x4 0) (= x5 0) (= x6 (/ 9 5000)) (= x7 0) (= x8 0) (= x9 0) (= x10 0) (= x11 0) (= x12 0) (= x13 0) (= x14 0) (= x15 0) (= x16 0) (= x17 0)) (and (= x0 0) (= x1 0) (= x2 0) (= x3 0) (= x4 0) (= x5 0) (= x6 0) (= x7 (/ 9 5000)) (= x8 0) (= x9 0) (= x10 0) (= x11 0) (= x12 0) (= x13 0) (= x14 0) (= x15 0) (= x16 0) (= x17 0)) (and (= x0 0) (= x1 0) (= x2 0) (= x3 0) (= x4 0) (= x5 0) (= x6 0) (= x7 0) (= x8 (/ 9 5000)) (= x9 0) (= x10 0) (= x11 0) (= x12 0) (= x13 0) (= x14 0) (= x15 0) (= x16 0) (= x17 0)) (and (= x0 0) (= x1 0) (= x2 0) (= x3 0) (= x4 0) (= x5 0) (= x6 0) (= x7 0) (= x8 0) (= x9 (/ 9 5000)) (= x10 0) (= x11 0) (= x12 0) (= x13 0) (= x14 0) (= x15 0) (= x16 0) (= x17 0)) (and (= x0 0) (= x1 0) (= x2 0) (= x3 0) (= x4 0) (= x5 0) (= x6 0) (= x7 0) (= x8 0) (= x9 0) (= x10 (/ 9 5000)) (= x11 0) (= x12 0) (= x13 0) (= x14 0) (= x15 0) (= x16 0) (= x17 0)) (and (= x0 0) (= x1 0) (= x2 0) (= x3 0) (= x4 0) (= x5 0) (= x6 0) (= x7 0) (= x8 0) (= x9 0) (= x10 0) (= x11 (/ 9 5000)) (= x12 0) (= x13 0) (= x14 0) (= x15 0) (= x16 0) (= x17 0)) (and (= x0 0) (= x1 0) (= x2 0) (= x3 0) (= x4 0) (= x5 0) (= x6 0) (= x7 0) (= x8 0) (= x9 0) (= x10 0) (= x11 0) (= x12 (/ 9 5000)) (= x13 0) (= x14 0) (= x15 0) (= x16 0) (= x17 0)) (and (= x0 0) (= x1 0) (= x2 0) (= x3 0) (= x4 0) (= x5 0) (= x6 0) (= x7 0) (= x8 0) (= x9 0) (= x10 0) (= x11 0) (= x12 0) (= x13 (/ 9 5000)) (= x14 0) (= x15 0) (= x16 0) (= x17 0)) (and (= x0 0) (= x1 0) (= x2 0) (= x3 0) (= x4 0) (= x5 0) (= x6 0) (= x7 0) (= x8 0) (= x9 0) (= x10 0) (= x11 0) (= x12 0) (= x13 0) (= x14 (/ 9 5000)) (= x15 0) (= x16 0) (= x17 0)) (and (= x0 0) (= x1 0) (= x2 0) (= x3 0) (= x4 0) (= x5 0) (= x6 0) (= x7 0) (= x8 0) (= x9 0) (= x10 0) (= x11 0) (= x12 0) (= x13 0) (= x14 0) (= x15 (/ 9 5000)) (= x16 0) (= x17 0)) (and (= x0 0) (= x1 0) (= x2 0) (= x3 0) (= x4 0) (= x5 0) (= x6 0) (= x7 0) (= x8 0) (= x9 0) (= x10 0) (= x11 0) (= x12 0) (= x13 0) (= x14 0) (= x15 0) (= x16 (/ 9 5000)) (= x17 0)) (and (= x0 0) (= x1 0) (= x2 0) (= x3 0) (= x4 0) (= x5 0) (= x6 0) (= x7 0) (= x8 0) (= x9 0) (= x10 0) (= x11 0) (= x12 0) (= x13 0) (= x14 0) (= x15 0) (= x16 0) (= x17 (/ 9 5000)))) (and (< (- x0 c0) (/ 1 1000)) (< (- c0 x0) (/ 1 1000)) (< (- x1 c1) (/ 1 1000)) (< (- c1 x1) (/ 1 1000)) (< (- x2 c2) (/ 1 1000)) (< (- c2 x2) (/ 1 1000)) (< (- x3 c3) (/ 1 1000)) (< (- c3 x3) (/ 1 1000)) (< (- x4 c4) (/ 1 1000)) (< (- c4 x4) (/ 1 1000)) (< (- x5 c5) (/ 1 1000)) (< (- c5 x5) (/ 1 1000)) (< (- x6 c6) (/ 1 1000)) (< (- c6 x6) (/ 1 1000)) (< (- x7 c7) (/ 1 1000)) (< (- c7 x7) (/ 1 1000)) (< (- x8 c8) (/ 1 1000)) (< (- c8 x8) (/ 1 1000)) (< (- x9 c9) (/ 1 1000)) (< (- c9 x9) (/ 1 1000)) (< (- x10 c10) (/ 1 1000)) (< (- c10 x10) (/ 1 1000)) (< (- x11 c11) (/ 1 1000)) (< (- c11 x11) (/ 1 1000)) (< (- x12 c12) (/ 1 1000)) (< (- c12 x12) (/ 1 1000)) (< (- x13 c13) (/ 1 1000)) (< (- c13 x13) (/ 1 1000)) (< (- x14 c14) (/ 1 1000)) (< (- c14 x14) (/ 1 1000)) (< (- x15 c15) (/ 1 1000)) (< (- c15 x15) (/ 1 1000)) (< (- x16 c16) (/ 1 1000)) (< (- c16 x16) (/ 1 1000)) (< (- x17 c17) (/ 1 1000)) (< (- c17 x17) (/ 1 1000)))))))",
+          "result": {
+            "logic": "NRA",
+            "input_sha256": "034831a722dab73f20961f7991591a64040b88abe55c2064276ff00786e8c3af",
+            "independent_unsat_proof": false,
+            "optical_forward_evaluations": 0,
+            "inverse_optimizer_calls": 0,
+            "archive_records_read": 0,
+            "z3_version": "Z3 5.1.0.0",
+            "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+            "status": "unsat",
+            "procedure": "NRA/nlqsat",
+            "validation": {
+              "validated_ast_nodes": 236,
+              "quantifier_count": 1
+            },
+            "exact_arithmetic": true,
+            "zero_accuracy": 0,
+            "randomized_witnesses": false,
+            "timeout_ms": 2000,
+            "z3_memory_limit_mb": 256,
+            "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+            "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+            "seconds": 0.09399999998277053,
+            "process_seconds": 0.1870000000053551,
+            "hard_wall_seconds": 5
+          }
+        },
+        {
+          "kind": "projected",
+          "input_smt2": "(declare-const c0 Real)(declare-const c1 Real)(declare-const c2 Real)(declare-const c3 Real)(declare-const c4 Real)(declare-const c5 Real)(declare-const c6 Real)(declare-const c7 Real)(declare-const c8 Real)(declare-const c9 Real)(declare-const c10 Real)(declare-const c11 Real)(declare-const c12 Real)(declare-const c13 Real)(declare-const c14 Real)(declare-const c15 Real)(declare-const c16 Real)(declare-const c17 Real)(assert (and (or (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 (/ 9 5000)) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 (/ 9 5000)) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 (/ 9 5000)) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 (/ 9 5000)) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 (/ 9 5000)) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 (/ 9 5000)) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 (/ 9 5000)) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 (/ 9 5000)) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 (/ 9 5000)) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 (/ 9 5000)) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 (/ 9 5000)) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 (/ 9 5000)) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 (/ 9 5000)) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 (/ 9 5000)) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 (/ 9 5000)) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 (/ 9 5000)) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 (/ 9 5000)) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 (/ 9 5000)))) (> c0 (- (/ 9 5000) (/ 1 1000))) (< c0 (+ 0 (/ 1 1000))) (> c1 (- (/ 9 5000) (/ 1 1000))) (< c1 (+ 0 (/ 1 1000))) (> c2 (- (/ 9 5000) (/ 1 1000))) (< c2 (+ 0 (/ 1 1000))) (> c3 (- (/ 9 5000) (/ 1 1000))) (< c3 (+ 0 (/ 1 1000))) (> c4 (- (/ 9 5000) (/ 1 1000))) (< c4 (+ 0 (/ 1 1000))) (> c5 (- (/ 9 5000) (/ 1 1000))) (< c5 (+ 0 (/ 1 1000))) (> c6 (- (/ 9 5000) (/ 1 1000))) (< c6 (+ 0 (/ 1 1000))) (> c7 (- (/ 9 5000) (/ 1 1000))) (< c7 (+ 0 (/ 1 1000))) (> c8 (- (/ 9 5000) (/ 1 1000))) (< c8 (+ 0 (/ 1 1000))) (> c9 (- (/ 9 5000) (/ 1 1000))) (< c9 (+ 0 (/ 1 1000))) (> c10 (- (/ 9 5000) (/ 1 1000))) (< c10 (+ 0 (/ 1 1000))) (> c11 (- (/ 9 5000) (/ 1 1000))) (< c11 (+ 0 (/ 1 1000))) (> c12 (- (/ 9 5000) (/ 1 1000))) (< c12 (+ 0 (/ 1 1000))) (> c13 (- (/ 9 5000) (/ 1 1000))) (< c13 (+ 0 (/ 1 1000))) (> c14 (- (/ 9 5000) (/ 1 1000))) (< c14 (+ 0 (/ 1 1000))) (> c15 (- (/ 9 5000) (/ 1 1000))) (< c15 (+ 0 (/ 1 1000))) (> c16 (- (/ 9 5000) (/ 1 1000))) (< c16 (+ 0 (/ 1 1000))) (> c17 (- (/ 9 5000) (/ 1 1000))) (< c17 (+ 0 (/ 1 1000)))))",
+          "result": {
+            "logic": "QF_NRA",
+            "input_sha256": "02e552f177e923322ba297902730b83297d30b833de934dba161def2b5126cc3",
+            "independent_unsat_proof": false,
+            "optical_forward_evaluations": 0,
+            "inverse_optimizer_calls": 0,
+            "archive_records_read": 0,
+            "z3_version": "Z3 5.1.0.0",
+            "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+            "status": "unsat",
+            "procedure": "qfnra-nlsat",
+            "validation": {
+              "validated_ast_nodes": 125,
+              "quantifier_count": 0
+            },
+            "exact_arithmetic": true,
+            "zero_accuracy": 0,
+            "randomized_witnesses": false,
+            "timeout_ms": 2000,
+            "z3_memory_limit_mb": 256,
+            "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+            "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+            "seconds": 0.07800000000861473,
+            "process_seconds": 0.15700000000651926,
+            "hard_wall_seconds": 5
+          }
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "full18_finite_fiber_center_True",
+      "dimension": 18,
+      "strict": true,
+      "expected": "sat",
+      "answers": [
+        {
+          "kind": "quantified",
+          "input_smt2": "(declare-const c0 Real)(declare-const c1 Real)(declare-const c2 Real)(declare-const c3 Real)(declare-const c4 Real)(declare-const c5 Real)(declare-const c6 Real)(declare-const c7 Real)(declare-const c8 Real)(declare-const c9 Real)(declare-const c10 Real)(declare-const c11 Real)(declare-const c12 Real)(declare-const c13 Real)(declare-const c14 Real)(declare-const c15 Real)(declare-const c16 Real)(declare-const c17 Real)(assert (and (or (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 (/ 9 5000)) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 (/ 9 5000)) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 (/ 9 5000)) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 (/ 9 5000)) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 (/ 9 5000)) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 (/ 9 5000)) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 (/ 9 5000)) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 (/ 9 5000)) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 (/ 9 5000)) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 (/ 9 5000)) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 (/ 9 5000)) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 (/ 9 5000)) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 (/ 9 5000)) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 (/ 9 5000)) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 (/ 9 5000)) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 (/ 9 5000)) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 (/ 9 5000)) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 (/ 9 5000))) (and (= c0 (/ 9 10000)) (= c1 (/ 9 10000)) (= c2 (/ 9 10000)) (= c3 (/ 9 10000)) (= c4 (/ 9 10000)) (= c5 (/ 9 10000)) (= c6 (/ 9 10000)) (= c7 (/ 9 10000)) (= c8 (/ 9 10000)) (= c9 (/ 9 10000)) (= c10 (/ 9 10000)) (= c11 (/ 9 10000)) (= c12 (/ 9 10000)) (= c13 (/ 9 10000)) (= c14 (/ 9 10000)) (= c15 (/ 9 10000)) (= c16 (/ 9 10000)) (= c17 (/ 9 10000)))) (forall ((x0 Real) (x1 Real) (x2 Real) (x3 Real) (x4 Real) (x5 Real) (x6 Real) (x7 Real) (x8 Real) (x9 Real) (x10 Real) (x11 Real) (x12 Real) (x13 Real) (x14 Real) (x15 Real) (x16 Real) (x17 Real)) (=> (or (and (= x0 0) (= x1 0) (= x2 0) (= x3 0) (= x4 0) (= x5 0) (= x6 0) (= x7 0) (= x8 0) (= x9 0) (= x10 0) (= x11 0) (= x12 0) (= x13 0) (= x14 0) (= x15 0) (= x16 0) (= x17 0)) (and (= x0 (/ 9 5000)) (= x1 0) (= x2 0) (= x3 0) (= x4 0) (= x5 0) (= x6 0) (= x7 0) (= x8 0) (= x9 0) (= x10 0) (= x11 0) (= x12 0) (= x13 0) (= x14 0) (= x15 0) (= x16 0) (= x17 0)) (and (= x0 0) (= x1 (/ 9 5000)) (= x2 0) (= x3 0) (= x4 0) (= x5 0) (= x6 0) (= x7 0) (= x8 0) (= x9 0) (= x10 0) (= x11 0) (= x12 0) (= x13 0) (= x14 0) (= x15 0) (= x16 0) (= x17 0)) (and (= x0 0) (= x1 0) (= x2 (/ 9 5000)) (= x3 0) (= x4 0) (= x5 0) (= x6 0) (= x7 0) (= x8 0) (= x9 0) (= x10 0) (= x11 0) (= x12 0) (= x13 0) (= x14 0) (= x15 0) (= x16 0) (= x17 0)) (and (= x0 0) (= x1 0) (= x2 0) (= x3 (/ 9 5000)) (= x4 0) (= x5 0) (= x6 0) (= x7 0) (= x8 0) (= x9 0) (= x10 0) (= x11 0) (= x12 0) (= x13 0) (= x14 0) (= x15 0) (= x16 0) (= x17 0)) (and (= x0 0) (= x1 0) (= x2 0) (= x3 0) (= x4 (/ 9 5000)) (= x5 0) (= x6 0) (= x7 0) (= x8 0) (= x9 0) (= x10 0) (= x11 0) (= x12 0) (= x13 0) (= x14 0) (= x15 0) (= x16 0) (= x17 0)) (and (= x0 0) (= x1 0) (= x2 0) (= x3 0) (= x4 0) (= x5 (/ 9 5000)) (= x6 0) (= x7 0) (= x8 0) (= x9 0) (= x10 0) (= x11 0) (= x12 0) (= x13 0) (= x14 0) (= x15 0) (= x16 0) (= x17 0)) (and (= x0 0) (= x1 0) (= x2 0) (= x3 0) (= x4 0) (= x5 0) (= x6 (/ 9 5000)) (= x7 0) (= x8 0) (= x9 0) (= x10 0) (= x11 0) (= x12 0) (= x13 0) (= x14 0) (= x15 0) (= x16 0) (= x17 0)) (and (= x0 0) (= x1 0) (= x2 0) (= x3 0) (= x4 0) (= x5 0) (= x6 0) (= x7 (/ 9 5000)) (= x8 0) (= x9 0) (= x10 0) (= x11 0) (= x12 0) (= x13 0) (= x14 0) (= x15 0) (= x16 0) (= x17 0)) (and (= x0 0) (= x1 0) (= x2 0) (= x3 0) (= x4 0) (= x5 0) (= x6 0) (= x7 0) (= x8 (/ 9 5000)) (= x9 0) (= x10 0) (= x11 0) (= x12 0) (= x13 0) (= x14 0) (= x15 0) (= x16 0) (= x17 0)) (and (= x0 0) (= x1 0) (= x2 0) (= x3 0) (= x4 0) (= x5 0) (= x6 0) (= x7 0) (= x8 0) (= x9 (/ 9 5000)) (= x10 0) (= x11 0) (= x12 0) (= x13 0) (= x14 0) (= x15 0) (= x16 0) (= x17 0)) (and (= x0 0) (= x1 0) (= x2 0) (= x3 0) (= x4 0) (= x5 0) (= x6 0) (= x7 0) (= x8 0) (= x9 0) (= x10 (/ 9 5000)) (= x11 0) (= x12 0) (= x13 0) (= x14 0) (= x15 0) (= x16 0) (= x17 0)) (and (= x0 0) (= x1 0) (= x2 0) (= x3 0) (= x4 0) (= x5 0) (= x6 0) (= x7 0) (= x8 0) (= x9 0) (= x10 0) (= x11 (/ 9 5000)) (= x12 0) (= x13 0) (= x14 0) (= x15 0) (= x16 0) (= x17 0)) (and (= x0 0) (= x1 0) (= x2 0) (= x3 0) (= x4 0) (= x5 0) (= x6 0) (= x7 0) (= x8 0) (= x9 0) (= x10 0) (= x11 0) (= x12 (/ 9 5000)) (= x13 0) (= x14 0) (= x15 0) (= x16 0) (= x17 0)) (and (= x0 0) (= x1 0) (= x2 0) (= x3 0) (= x4 0) (= x5 0) (= x6 0) (= x7 0) (= x8 0) (= x9 0) (= x10 0) (= x11 0) (= x12 0) (= x13 (/ 9 5000)) (= x14 0) (= x15 0) (= x16 0) (= x17 0)) (and (= x0 0) (= x1 0) (= x2 0) (= x3 0) (= x4 0) (= x5 0) (= x6 0) (= x7 0) (= x8 0) (= x9 0) (= x10 0) (= x11 0) (= x12 0) (= x13 0) (= x14 (/ 9 5000)) (= x15 0) (= x16 0) (= x17 0)) (and (= x0 0) (= x1 0) (= x2 0) (= x3 0) (= x4 0) (= x5 0) (= x6 0) (= x7 0) (= x8 0) (= x9 0) (= x10 0) (= x11 0) (= x12 0) (= x13 0) (= x14 0) (= x15 (/ 9 5000)) (= x16 0) (= x17 0)) (and (= x0 0) (= x1 0) (= x2 0) (= x3 0) (= x4 0) (= x5 0) (= x6 0) (= x7 0) (= x8 0) (= x9 0) (= x10 0) (= x11 0) (= x12 0) (= x13 0) (= x14 0) (= x15 0) (= x16 (/ 9 5000)) (= x17 0)) (and (= x0 0) (= x1 0) (= x2 0) (= x3 0) (= x4 0) (= x5 0) (= x6 0) (= x7 0) (= x8 0) (= x9 0) (= x10 0) (= x11 0) (= x12 0) (= x13 0) (= x14 0) (= x15 0) (= x16 0) (= x17 (/ 9 5000))) (and (= x0 (/ 9 10000)) (= x1 (/ 9 10000)) (= x2 (/ 9 10000)) (= x3 (/ 9 10000)) (= x4 (/ 9 10000)) (= x5 (/ 9 10000)) (= x6 (/ 9 10000)) (= x7 (/ 9 10000)) (= x8 (/ 9 10000)) (= x9 (/ 9 10000)) (= x10 (/ 9 10000)) (= x11 (/ 9 10000)) (= x12 (/ 9 10000)) (= x13 (/ 9 10000)) (= x14 (/ 9 10000)) (= x15 (/ 9 10000)) (= x16 (/ 9 10000)) (= x17 (/ 9 10000)))) (and (< (- x0 c0) (/ 1 1000)) (< (- c0 x0) (/ 1 1000)) (< (- x1 c1) (/ 1 1000)) (< (- c1 x1) (/ 1 1000)) (< (- x2 c2) (/ 1 1000)) (< (- c2 x2) (/ 1 1000)) (< (- x3 c3) (/ 1 1000)) (< (- c3 x3) (/ 1 1000)) (< (- x4 c4) (/ 1 1000)) (< (- c4 x4) (/ 1 1000)) (< (- x5 c5) (/ 1 1000)) (< (- c5 x5) (/ 1 1000)) (< (- x6 c6) (/ 1 1000)) (< (- c6 x6) (/ 1 1000)) (< (- x7 c7) (/ 1 1000)) (< (- c7 x7) (/ 1 1000)) (< (- x8 c8) (/ 1 1000)) (< (- c8 x8) (/ 1 1000)) (< (- x9 c9) (/ 1 1000)) (< (- c9 x9) (/ 1 1000)) (< (- x10 c10) (/ 1 1000)) (< (- c10 x10) (/ 1 1000)) (< (- x11 c11) (/ 1 1000)) (< (- c11 x11) (/ 1 1000)) (< (- x12 c12) (/ 1 1000)) (< (- c12 x12) (/ 1 1000)) (< (- x13 c13) (/ 1 1000)) (< (- c13 x13) (/ 1 1000)) (< (- x14 c14) (/ 1 1000)) (< (- c14 x14) (/ 1 1000)) (< (- x15 c15) (/ 1 1000)) (< (- c15 x15) (/ 1 1000)) (< (- x16 c16) (/ 1 1000)) (< (- c16 x16) (/ 1 1000)) (< (- x17 c17) (/ 1 1000)) (< (- c17 x17) (/ 1 1000)))))))",
+          "result": {
+            "logic": "NRA",
+            "input_sha256": "41da4bac2a7de1eac4342999365bed7a61d278c08f199f9894f565c18615cb23",
+            "independent_unsat_proof": false,
+            "optical_forward_evaluations": 0,
+            "inverse_optimizer_calls": 0,
+            "archive_records_read": 0,
+            "z3_version": "Z3 5.1.0.0",
+            "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+            "status": "sat",
+            "procedure": "NRA/nlqsat",
+            "validation": {
+              "validated_ast_nodes": 277,
+              "quantifier_count": 1
+            },
+            "exact_arithmetic": true,
+            "zero_accuracy": 0,
+            "randomized_witnesses": false,
+            "timeout_ms": 2000,
+            "z3_memory_limit_mb": 256,
+            "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+            "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+            "seconds": 0.1090000000258442,
+            "model": {
+              "c0": {
+                "kind": "rational",
+                "numerator": 9,
+                "denominator": 10000,
+                "smt2": "(/ 9.0 10000.0)"
+              },
+              "c1": {
+                "kind": "rational",
+                "numerator": 9,
+                "denominator": 10000,
+                "smt2": "(/ 9.0 10000.0)"
+              },
+              "c2": {
+                "kind": "rational",
+                "numerator": 9,
+                "denominator": 10000,
+                "smt2": "(/ 9.0 10000.0)"
+              },
+              "c3": {
+                "kind": "rational",
+                "numerator": 9,
+                "denominator": 10000,
+                "smt2": "(/ 9.0 10000.0)"
+              },
+              "c4": {
+                "kind": "rational",
+                "numerator": 9,
+                "denominator": 10000,
+                "smt2": "(/ 9.0 10000.0)"
+              },
+              "c5": {
+                "kind": "rational",
+                "numerator": 9,
+                "denominator": 10000,
+                "smt2": "(/ 9.0 10000.0)"
+              },
+              "c6": {
+                "kind": "rational",
+                "numerator": 9,
+                "denominator": 10000,
+                "smt2": "(/ 9.0 10000.0)"
+              },
+              "c7": {
+                "kind": "rational",
+                "numerator": 9,
+                "denominator": 10000,
+                "smt2": "(/ 9.0 10000.0)"
+              },
+              "c8": {
+                "kind": "rational",
+                "numerator": 9,
+                "denominator": 10000,
+                "smt2": "(/ 9.0 10000.0)"
+              },
+              "c9": {
+                "kind": "rational",
+                "numerator": 9,
+                "denominator": 10000,
+                "smt2": "(/ 9.0 10000.0)"
+              },
+              "c10": {
+                "kind": "rational",
+                "numerator": 9,
+                "denominator": 10000,
+                "smt2": "(/ 9.0 10000.0)"
+              },
+              "c11": {
+                "kind": "rational",
+                "numerator": 9,
+                "denominator": 10000,
+                "smt2": "(/ 9.0 10000.0)"
+              },
+              "c12": {
+                "kind": "rational",
+                "numerator": 9,
+                "denominator": 10000,
+                "smt2": "(/ 9.0 10000.0)"
+              },
+              "c13": {
+                "kind": "rational",
+                "numerator": 9,
+                "denominator": 10000,
+                "smt2": "(/ 9.0 10000.0)"
+              },
+              "c14": {
+                "kind": "rational",
+                "numerator": 9,
+                "denominator": 10000,
+                "smt2": "(/ 9.0 10000.0)"
+              },
+              "c15": {
+                "kind": "rational",
+                "numerator": 9,
+                "denominator": 10000,
+                "smt2": "(/ 9.0 10000.0)"
+              },
+              "c16": {
+                "kind": "rational",
+                "numerator": 9,
+                "denominator": 10000,
+                "smt2": "(/ 9.0 10000.0)"
+              },
+              "c17": {
+                "kind": "rational",
+                "numerator": 9,
+                "denominator": 10000,
+                "smt2": "(/ 9.0 10000.0)"
+              }
+            },
+            "model_exact_smt2": "(define-fun c17 () Real\n  (/ 9.0 10000.0))\n(define-fun c8 () Real\n  (/ 9.0 10000.0))\n(define-fun c10 () Real\n  (/ 9.0 10000.0))\n(define-fun c13 () Real\n  (/ 9.0 10000.0))\n(define-fun c14 () Real\n  (/ 9.0 10000.0))\n(define-fun c9 () Real\n  (/ 9.0 10000.0))\n(define-fun c7 () Real\n  (/ 9.0 10000.0))\n(define-fun c4 () Real\n  (/ 9.0 10000.0))\n(define-fun c15 () Real\n  (/ 9.0 10000.0))\n(define-fun c16 () Real\n  (/ 9.0 10000.0))\n(define-fun c2 () Real\n  (/ 9.0 10000.0))\n(define-fun c0 () Real\n  (/ 9.0 10000.0))\n(define-fun c6 () Real\n  (/ 9.0 10000.0))\n(define-fun c1 () Real\n  (/ 9.0 10000.0))\n(define-fun c5 () Real\n  (/ 9.0 10000.0))\n(define-fun c12 () Real\n  (/ 9.0 10000.0))\n(define-fun c11 () Real\n  (/ 9.0 10000.0))\n(define-fun c3 () Real\n  (/ 9.0 10000.0))",
+            "model_completion_used": true,
+            "process_seconds": 0.2029999999795109,
+            "hard_wall_seconds": 5
+          }
+        },
+        {
+          "kind": "projected",
+          "input_smt2": "(declare-const c0 Real)(declare-const c1 Real)(declare-const c2 Real)(declare-const c3 Real)(declare-const c4 Real)(declare-const c5 Real)(declare-const c6 Real)(declare-const c7 Real)(declare-const c8 Real)(declare-const c9 Real)(declare-const c10 Real)(declare-const c11 Real)(declare-const c12 Real)(declare-const c13 Real)(declare-const c14 Real)(declare-const c15 Real)(declare-const c16 Real)(declare-const c17 Real)(assert (and (or (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 (/ 9 5000)) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 (/ 9 5000)) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 (/ 9 5000)) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 (/ 9 5000)) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 (/ 9 5000)) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 (/ 9 5000)) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 (/ 9 5000)) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 (/ 9 5000)) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 (/ 9 5000)) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 (/ 9 5000)) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 (/ 9 5000)) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 (/ 9 5000)) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 (/ 9 5000)) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 (/ 9 5000)) (= c14 0) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 (/ 9 5000)) (= c15 0) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 (/ 9 5000)) (= c16 0) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 (/ 9 5000)) (= c17 0)) (and (= c0 0) (= c1 0) (= c2 0) (= c3 0) (= c4 0) (= c5 0) (= c6 0) (= c7 0) (= c8 0) (= c9 0) (= c10 0) (= c11 0) (= c12 0) (= c13 0) (= c14 0) (= c15 0) (= c16 0) (= c17 (/ 9 5000))) (and (= c0 (/ 9 10000)) (= c1 (/ 9 10000)) (= c2 (/ 9 10000)) (= c3 (/ 9 10000)) (= c4 (/ 9 10000)) (= c5 (/ 9 10000)) (= c6 (/ 9 10000)) (= c7 (/ 9 10000)) (= c8 (/ 9 10000)) (= c9 (/ 9 10000)) (= c10 (/ 9 10000)) (= c11 (/ 9 10000)) (= c12 (/ 9 10000)) (= c13 (/ 9 10000)) (= c14 (/ 9 10000)) (= c15 (/ 9 10000)) (= c16 (/ 9 10000)) (= c17 (/ 9 10000)))) (> c0 (- (/ 9 5000) (/ 1 1000))) (< c0 (+ 0 (/ 1 1000))) (> c1 (- (/ 9 5000) (/ 1 1000))) (< c1 (+ 0 (/ 1 1000))) (> c2 (- (/ 9 5000) (/ 1 1000))) (< c2 (+ 0 (/ 1 1000))) (> c3 (- (/ 9 5000) (/ 1 1000))) (< c3 (+ 0 (/ 1 1000))) (> c4 (- (/ 9 5000) (/ 1 1000))) (< c4 (+ 0 (/ 1 1000))) (> c5 (- (/ 9 5000) (/ 1 1000))) (< c5 (+ 0 (/ 1 1000))) (> c6 (- (/ 9 5000) (/ 1 1000))) (< c6 (+ 0 (/ 1 1000))) (> c7 (- (/ 9 5000) (/ 1 1000))) (< c7 (+ 0 (/ 1 1000))) (> c8 (- (/ 9 5000) (/ 1 1000))) (< c8 (+ 0 (/ 1 1000))) (> c9 (- (/ 9 5000) (/ 1 1000))) (< c9 (+ 0 (/ 1 1000))) (> c10 (- (/ 9 5000) (/ 1 1000))) (< c10 (+ 0 (/ 1 1000))) (> c11 (- (/ 9 5000) (/ 1 1000))) (< c11 (+ 0 (/ 1 1000))) (> c12 (- (/ 9 5000) (/ 1 1000))) (< c12 (+ 0 (/ 1 1000))) (> c13 (- (/ 9 5000) (/ 1 1000))) (< c13 (+ 0 (/ 1 1000))) (> c14 (- (/ 9 5000) (/ 1 1000))) (< c14 (+ 0 (/ 1 1000))) (> c15 (- (/ 9 5000) (/ 1 1000))) (< c15 (+ 0 (/ 1 1000))) (> c16 (- (/ 9 5000) (/ 1 1000))) (< c16 (+ 0 (/ 1 1000))) (> c17 (- (/ 9 5000) (/ 1 1000))) (< c17 (+ 0 (/ 1 1000)))))",
+          "result": {
+            "logic": "QF_NRA",
+            "input_sha256": "cc060259df57ec759039274416368e20364070de9d091d8b9be3bcf43532db46",
+            "independent_unsat_proof": false,
+            "optical_forward_evaluations": 0,
+            "inverse_optimizer_calls": 0,
+            "archive_records_read": 0,
+            "z3_version": "Z3 5.1.0.0",
+            "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+            "status": "sat",
+            "procedure": "qfnra-nlsat",
+            "validation": {
+              "validated_ast_nodes": 147,
+              "quantifier_count": 0
+            },
+            "exact_arithmetic": true,
+            "zero_accuracy": 0,
+            "randomized_witnesses": false,
+            "timeout_ms": 2000,
+            "z3_memory_limit_mb": 256,
+            "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+            "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+            "seconds": 0.07800000000861473,
+            "model": {
+              "c0": {
+                "kind": "rational",
+                "numerator": 9,
+                "denominator": 10000,
+                "smt2": "(/ 9.0 10000.0)"
+              },
+              "c1": {
+                "kind": "rational",
+                "numerator": 9,
+                "denominator": 10000,
+                "smt2": "(/ 9.0 10000.0)"
+              },
+              "c2": {
+                "kind": "rational",
+                "numerator": 9,
+                "denominator": 10000,
+                "smt2": "(/ 9.0 10000.0)"
+              },
+              "c3": {
+                "kind": "rational",
+                "numerator": 9,
+                "denominator": 10000,
+                "smt2": "(/ 9.0 10000.0)"
+              },
+              "c4": {
+                "kind": "rational",
+                "numerator": 9,
+                "denominator": 10000,
+                "smt2": "(/ 9.0 10000.0)"
+              },
+              "c5": {
+                "kind": "rational",
+                "numerator": 9,
+                "denominator": 10000,
+                "smt2": "(/ 9.0 10000.0)"
+              },
+              "c6": {
+                "kind": "rational",
+                "numerator": 9,
+                "denominator": 10000,
+                "smt2": "(/ 9.0 10000.0)"
+              },
+              "c7": {
+                "kind": "rational",
+                "numerator": 9,
+                "denominator": 10000,
+                "smt2": "(/ 9.0 10000.0)"
+              },
+              "c8": {
+                "kind": "rational",
+                "numerator": 9,
+                "denominator": 10000,
+                "smt2": "(/ 9.0 10000.0)"
+              },
+              "c9": {
+                "kind": "rational",
+                "numerator": 9,
+                "denominator": 10000,
+                "smt2": "(/ 9.0 10000.0)"
+              },
+              "c10": {
+                "kind": "rational",
+                "numerator": 9,
+                "denominator": 10000,
+                "smt2": "(/ 9.0 10000.0)"
+              },
+              "c11": {
+                "kind": "rational",
+                "numerator": 9,
+                "denominator": 10000,
+                "smt2": "(/ 9.0 10000.0)"
+              },
+              "c12": {
+                "kind": "rational",
+                "numerator": 9,
+                "denominator": 10000,
+                "smt2": "(/ 9.0 10000.0)"
+              },
+              "c13": {
+                "kind": "rational",
+                "numerator": 9,
+                "denominator": 10000,
+                "smt2": "(/ 9.0 10000.0)"
+              },
+              "c14": {
+                "kind": "rational",
+                "numerator": 9,
+                "denominator": 10000,
+                "smt2": "(/ 9.0 10000.0)"
+              },
+              "c15": {
+                "kind": "rational",
+                "numerator": 9,
+                "denominator": 10000,
+                "smt2": "(/ 9.0 10000.0)"
+              },
+              "c16": {
+                "kind": "rational",
+                "numerator": 9,
+                "denominator": 10000,
+                "smt2": "(/ 9.0 10000.0)"
+              },
+              "c17": {
+                "kind": "rational",
+                "numerator": 9,
+                "denominator": 10000,
+                "smt2": "(/ 9.0 10000.0)"
+              }
+            },
+            "model_exact_smt2": "(define-fun c13 () Real\n  (/ 9.0 10000.0))\n(define-fun c8 () Real\n  (/ 9.0 10000.0))\n(define-fun c17 () Real\n  (/ 9.0 10000.0))\n(define-fun c10 () Real\n  (/ 9.0 10000.0))\n(define-fun c3 () Real\n  (/ 9.0 10000.0))\n(define-fun c14 () Real\n  (/ 9.0 10000.0))\n(define-fun c7 () Real\n  (/ 9.0 10000.0))\n(define-fun c15 () Real\n  (/ 9.0 10000.0))\n(define-fun c9 () Real\n  (/ 9.0 10000.0))\n(define-fun c16 () Real\n  (/ 9.0 10000.0))\n(define-fun c4 () Real\n  (/ 9.0 10000.0))\n(define-fun c1 () Real\n  (/ 9.0 10000.0))\n(define-fun c0 () Real\n  (/ 9.0 10000.0))\n(define-fun c6 () Real\n  (/ 9.0 10000.0))\n(define-fun c11 () Real\n  (/ 9.0 10000.0))\n(define-fun c2 () Real\n  (/ 9.0 10000.0))\n(define-fun c5 () Real\n  (/ 9.0 10000.0))\n(define-fun c12 () Real\n  (/ 9.0 10000.0))",
+            "model_completion_used": true,
+            "process_seconds": 0.1720000000204891,
+            "hard_wall_seconds": 5
+          }
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "control_count": 12,
+  "decision_count": 24,
+  "elapsed_seconds": 3.9530000000086147,
+  "optical_forward_evaluations": 0,
+  "archive_records_read": 0,
+  "optical_inverse_decisions": 0,
+  "independent_solver_proof": false,
+  "source_hashes": {
+    "experiments/center_projection_control.py": "c5398a459ac271125248df75ee319076aefd44344b1d944cb416c83926fe75cf",
+    "risley_lattice/exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+    "paper/OUTSIDE_CENTER_GEOMETRY_2026_09_17.md": "a777129794032b827f86c14c91156c84db395b2f194c6de5d2568f73b4128f0f"
+  }
+}

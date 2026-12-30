@@ -1,0 +1,187 @@
+[
+  {
+    "name": "physical_exact_record",
+    "passed": true,
+    "assessment": {
+      "model": "independent_axis",
+      "parameters": [
+        -0.7571691572666168,
+        0.46514415740966797,
+        -0.28698858618736267,
+        -11.4114448428154,
+        -16.183477833867073,
+        12.30824089050293,
+        13.864237546920776,
+        0.4277307987213135,
+        12.862835884094238,
+        1.499798420071602,
+        1.3965849906206131,
+        1.5628891468048096,
+        64.62727263569832,
+        3.1096300929784775,
+        17.074328660964966,
+        16.335681080818176,
+        -1.1671063303947449,
+        2.0658469200134277
+      ],
+      "grid": {
+        "n_samples": 200,
+        "time_limit": 10.0,
+        "dt": 0.05,
+        "all_samples": true
+      },
+      "numerical_fit": {
+        "full_mse": 0.0,
+        "full_max_residual": 0.0
+      },
+      "compatibility": {
+        "status": "proved_compatible",
+        "eta": 1e-07,
+        "residual_upper": 4.875249503978528e-10,
+        "residual_lower": 4.632007699743947e-10
+      },
+      "physical_branch": {
+        "status": "certified",
+        "margins": {
+          "tir": 0.3469564167579746,
+          "fwd": 0.7320839678350847,
+          "graze": 0.9151865158471411
+        },
+        "scope": "sampled TIR, forward-ray and nongrazing conditions of fmodel"
+      },
+      "local_certificate": {
+        "status": "not_requested"
+      },
+      "global_accuracy": "unresolved"
+    }
+  },
+  {
+    "name": "masked_fit_cannot_hide_corrupted_last_sample",
+    "passed": true,
+    "assessment": {
+      "model": "independent_axis",
+      "parameters": [
+        -0.7571691572666168,
+        0.46514415740966797,
+        -0.28698858618736267,
+        -11.4114448428154,
+        -16.183477833867073,
+        12.30824089050293,
+        13.864237546920776,
+        0.4277307987213135,
+        12.862835884094238,
+        1.499798420071602,
+        1.3965849906206131,
+        1.5628891468048096,
+        64.62727263569832,
+        3.1096300929784775,
+        17.074328660964966,
+        16.335681080818176,
+        -1.1671063303947449,
+        2.0658469200134277
+      ],
+      "grid": {
+        "n_samples": 200,
+        "time_limit": 10.0,
+        "dt": 0.05,
+        "all_samples": true
+      },
+      "numerical_fit": {
+        "full_mse": 0.0025,
+        "full_max_residual": 1.0,
+        "initial_masked_mse": 0.0,
+        "retained_samples": 199,
+        "total_samples": 200,
+        "raw_line_trials": []
+      },
+      "compatibility": {
+        "status": "proved_incompatible",
+        "eta": 1e-07,
+        "residual_upper": 1.000000000133059,
+        "residual_lower": 0.999999999866799
+      },
+      "physical_branch": {
+        "status": "certified",
+        "margins": {
+          "tir": 0.3469564167579746,
+          "fwd": 0.7320839678350847,
+          "graze": 0.9151865158471411
+        },
+        "scope": "sampled TIR, forward-ray and nongrazing conditions of fmodel"
+      },
+      "local_certificate": {
+        "status": "not_requested"
+      },
+      "global_accuracy": "unresolved",
+      "route": "mock-masked",
+      "refinement": []
+    }
+  },
+  {
+    "name": "clipped_exact_fit_is_physically_rejected",
+    "passed": true,
+    "assessment": {
+      "model": "independent_axis",
+      "parameters": [
+        1.9695611000061035,
+        -1.8156177401542664,
+        -0.9430045187473297,
+        16.753294229507446,
+        -16.448735162615776,
+        -16.903266929090023,
+        -1.2307487726211548,
+        -13.663113176822662,
+        -10.517222106456757,
+        1.5837826311588288,
+        1.4675675213336945,
+        1.778920966386795,
+        190.4468297958374,
+        2.960647687315941,
+        17.66568422317505,
+        -16.608817130327225,
+        3.114328980445862,
+        -2.036527693271637
+      ],
+      "grid": {
+        "n_samples": 200,
+        "time_limit": 10.0,
+        "dt": 0.05,
+        "all_samples": true
+      },
+      "numerical_fit": {
+        "full_mse": 0.0,
+        "full_max_residual": 0.0
+      },
+      "compatibility": {
+        "status": "proved_incompatible",
+        "eta": 1e-07
+      },
+      "physical_branch": {
+        "status": "proved_invalid",
+        "reason": "margin 'tir' violated (certified bound -8.908e-02)",
+        "sample_index": 72
+      },
+      "local_certificate": {
+        "status": "unresolved",
+        "reason": "physical branch not certified"
+      },
+      "global_accuracy": "unresolved"
+    }
+  },
+  {
+    "name": "fewer_than_three_lines_is_graceful",
+    "passed": true
+  },
+  {
+    "name": "disabled_raw_no_speeds_preserves_failure_path",
+    "passed": true
+  },
+  {
+    "name": "raw_rescue_allowed_when_lattice_has_no_speeds",
+    "passed": true
+  },
+  {
+    "name": "invalid_tolerance_rejected_before_search_outcome",
+    "passed": true
+  }
+]

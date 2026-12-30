@@ -1,0 +1,10451 @@
+Solving interval linear least squares problems by PPS-methods
+Report GitHub Issue
+×
+Title:
+Content selection saved. Describe the issue below:
+Description:
+Submit without GitHub
+Submit in GitHub
+arXiv is now an independent nonprofit!
+Learn more
+×
+Back to arXiv
+Why HTML?
+Report Issue
+Back to Abstract
+Download PDF
+Abstract
+1
+Introduction
+1.1
+Preliminaries and auxiliary results
+1.2
+Interval least squares problems
+2
+Theory
+3
+The simplest PPS-algorithm
+3.1
+A short overview of PPS-methods
+3.2
+PPS-methods for symmetric interval systems
+3.2.1
+A general idea
+3.2.2
+Subdivision of the interval matrix of the system
+3.2.3
+Subdivision of the right-hand side vector
+3.2.4
+An overall algorithm
+4
+Modification of PPS-methods for symmetric systems
+4.1
+Monotonicity test
+4.2
+Improving the subdivision process
+4.3
+Cleaning the working list
+4.4
+An overall algorithm
+5
+Numerical tests
+6
+Conclusion
+References
+License: CC Zero
+arXiv:2001.07146v1 [math.NA] 20 Jan 2020
+Solving interval linear
+least squares problems
+by PPS-methods
+Sergey P. Shary, Behnam Moradi
+Affiliation:
+Institute of Computational Technologies SB RASand Novosibirsk State University,Novosibirsk, RussiaE-mail:
+shary@ict.nsc.ru
+Affiliation:
+Faculty of Mathematical Sciences,University of Tabriz,Tabriz, IranE-mail:
+b.moradi@tabrizu.ac.ir
+Abstract
+In our work, we consider the linear least squares problem for
+m
+×
+n
+m\times n
+-systems
+of linear equations
+A
+​
+x
+=
+b
+Ax=b
+,
+m
+≥
+n
+m\geq n
+, such that the matrix
+A
+A
+and right-hand
+side vector
+b
+b
+can vary within an interval
+m
+×
+n
+m\times n
+-matrix
+𝑨
+A
+and an
+interval
+m
+m
+-vector
+𝒃
+b
+, respectively. We have to compute, as sharp as possible,
+an interval enclosure of the set of all least squares solutions to
+A
+​
+x
+=
+b
+Ax=b
+for
+A
+∈
+𝑨
+A\in\text{\boldmath$A$}
+and
+b
+∈
+𝒃
+b\in\text{\boldmath$b$}
+. Our article is devoted to the development of
+the so-called PPS-methods (based on
+p
+artitioning of the
+p
+arameter
+s
+et)
+to solve the above problem.
+We reduce the normal equation system, associated with the linear lest squares problem,
+to a special extended matrix form and produce a symmetric interval system of linear
+equations that is equivalent to the interval least squares problem under solution.
+To solve such symmetric system, we propose a new construction of PPS-methods, called
+ILSQ-PPS, which estimates the enclosure of the solution set with practical efficiency.
+To demonstrate the capabilities of the ILSQ-PPS method, we present a number of numerical
+tests and compare their results with those obtained by other methods.
+Key words.
+Interval systems of linear equations, least squares problems,
+outer estimation of solution set, PPS-method.
+MSC[2010].
+65F20, 65G40, 65H10, 93E24
+1
+Introduction
+The subject of our paper is the traditional linear least squares problem in which
+the input data are not precise and have interval uncertainty. We need to evaluate
+the variation in the solution of the linear least squares problem when its data
+changes in the prescribed intervals.
+Let us be given an
+m
+×
+n
+m\times n
+-system of linear algebraic equations of the form
+{
+a
+11
+​
+x
+1
++
+a
+12
+​
+x
+2
++
+…
++
+a
+1
+​
+n
+​
+x
+n
+=
+b
+1
+,
+a
+21
+​
+x
+1
++
+a
+22
+​
+x
+2
++
+…
++
+a
+2
+​
+n
+​
+x
+n
+=
+b
+2
+,
+⋮
+⋮
+⋱
+⋮
+⋮
+a
+m
+​
+1
+​
+x
+1
++
+a
+m
+​
+2
+​
+x
+2
++
+…
++
+a
+m
+​
+n
+​
+x
+n
+=
+b
+m
+,
+\left\{\ \begin{array}[]{ccccccccc}a_{11}x_{1}&+&a_{12}x_{2}&+&\ldots&+&a_{1n}x_{n}&=&b_{1},\\[2.0pt]
+a_{21}x_{1}&+&a_{22}x_{2}&+&\ldots&+&a_{2n}x_{n}&=&b_{2},\\[2.0pt]
+\vdots&&\vdots&&\ddots&&\vdots&&\vdots\\[2.0pt]
+a_{m1}x_{1}&+&a_{m2}x_{2}&+&\ldots&+&a_{mn}x_{n}&=&b_{m},\end{array}\right.
+(1)
+or, briefly,
+A
+​
+x
+=
+b
+Ax=b
+(2)
+with an
+m
+×
+n
+m\times n
+-matrix
+A
+=
+(
+a
+i
+​
+j
+)
+A=(a_{ij})
+,
+m
+≥
+n
+m\geq n
+, and a right-hand side
+m
+m
+-vector
+b
+=
+(
+b
+i
+)
+b=(b_{i})
+. This system of equations may or may not have the usual solution, but
+in our paper we will look for its least squares pseudo-solution that minimizes
+the Euclidean norm of its residual, that is,
+‖
+A
+​
+x
+−
+b
+‖
+2
+=
+(
+∑
+i
+=
+1
+m
+(
+(
+A
+​
+x
+)
+i
+−
+b
+i
+)
+2
+)
+1
+/
+2
+\|Ax-b\|_{2}=\left(\,\sum_{i=1}^{m}\;\bigl((Ax)_{i}-b_{i}\bigr)^{2}\right)^{1/2}
+(see e. g.
+[
+6
+]
+). In practice, the matrix
+A
+A
+and vector
+b
+b
+are often
+imprecise, and we only know interval bounds
+𝒂
+i
+​
+j
+\text{\boldmath$a$}_{ij}
+and
+𝒃
+i
+\text{\boldmath$b$}_{i}
+for
+the respective coefficients and right-hand side components, such that
+a
+i
+​
+j
+∈
+𝒂
+i
+​
+j
+a_{ij}\in\text{\boldmath$a$}_{ij}
+and
+b
+i
+∈
+𝒃
+i
+b_{i}\in\text{\boldmath$b$}_{i}
+. Therefore, instead of the above systems
+of linear equations, we get an interval linear system of the form
+{
+𝒂
+11
+​
+x
+1
++
+𝒂
+12
+​
+x
+2
++
+…
++
+𝒂
+1
+​
+n
+​
+x
+n
+=
+𝒃
+1
+,
+𝒂
+21
+​
+x
+1
++
+𝒂
+22
+​
+x
+2
++
+…
++
+𝒂
+2
+​
+n
+​
+x
+n
+=
+𝒃
+2
+,
+⋮
+⋮
+⋱
+⋮
+⋮
+𝒂
+m
+​
+1
+​
+x
+1
++
+𝒂
+m
+​
+2
+​
+x
+2
++
+…
++
+𝒂
+m
+​
+n
+​
+x
+n
+=
+𝒃
+m
+,
+\left\{\ \begin{array}[]{ccccccccc}\text{\boldmath$a$}_{11}x_{1}&+&\text{\boldmath$a$}_{12}x_{2}&+&\ldots&+&\text{\boldmath$a$}_{1n}x_{n}&=&\text{\boldmath$b$}_{1},\\[2.0pt]
+\text{\boldmath$a$}_{21}x_{1}&+&\text{\boldmath$a$}_{22}x_{2}&+&\ldots&+&\text{\boldmath$a$}_{2n}x_{n}&=&\text{\boldmath$b$}_{2},\\[2.0pt]
+\vdots&&\vdots&&\ddots&&\vdots&&\vdots\\[2.0pt]
+\text{\boldmath$a$}_{m1}x_{1}&+&\text{\boldmath$a$}_{m2}x_{2}&+&\ldots&+&\text{\boldmath$a$}_{mn}x_{n}&=&\text{\boldmath$b$}_{m},\end{array}\right.
+(3)
+or, briefly,
+𝑨
+​
+x
+=
+𝒃
+\text{\boldmath$A$}x=\text{\boldmath$b$}
+(4)
+with interval
+m
+×
+n
+m\times n
+-matrix
+𝑨
+=
+(
+𝒂
+i
+​
+j
+)
+\text{\boldmath$A$}=(\text{\boldmath$a$}_{ij})
+and interval
+m
+m
+-vector
+𝒃
+=
+(
+𝒃
+i
+)
+\text{\boldmath$b$}=(\text{\boldmath$b$}_{i})
+in the right-hand side. Boldface letters in the above
+formulas and throughout this article denote intervals.
+How do the least squares solutions for system (
+3
+)–(
+4
+) change
+when its coefficients and the right-hand sides vary within the intervals
+𝒂
+i
+​
+j
+\text{\boldmath$a$}_{ij}
+and
+𝒃
+i
+\text{\boldmath$b$}_{i}
+respectively? In other words, what will be the set of all such
+pseudo-solutions to system (
+1
+)–(
+2
+) for
+A
+∈
+𝑨
+A\in\text{\boldmath$A$}
+and
+b
+∈
+𝒃
+b\in\text{\boldmath$b$}
+?
+Formally, all such points that deliver the minimum to
+‖
+A
+​
+x
+−
+b
+‖
+2
+\|Ax-b\|_{2}
+constitute the set
+Ξ
+𝑙𝑠𝑞
+​
+(
+𝑨
+,
+𝒃
+)
+=
+{
+x
+~
+∈
+ℝ
+n
+∣
+(
+∃
+A
+∈
+𝑨
+)
+​
+(
+∃
+b
+∈
+𝒃
+)
+​
+(
+x
+~
+​
+minimizes
+​
+‖
+A
+​
+x
+−
+b
+‖
+2
+)
+}
+,
+\varXi_{\mathit{lsq}}(\text{\boldmath$A$},\text{\boldmath$b$})=\bigl\{\,\tilde{x}\in\mathbb{R}^{n}\mid(\exists A\in\text{\boldmath$A$})(\exists b\in\text{\boldmath$b$})(\tilde{x}\text{ minimizes }\|Ax-b\|_{2})\bigr\},
+(5)
+which will be called
+least squares solution set
+to the interval linear system
+(
+3
+)–(
+4
+). Usually, this set can have a complex configuration,
+it can be bounded by curved surfaces, etc. As a rule, in practice we do not need
+to describe it completely and precisely, since this is difficult and not very convenient.
+Instead, it makes sense to find some approximate descriptions of the solution set
+Ξ
+𝑙𝑠𝑞
+​
+(
+𝑨
+,
+𝒃
+)
+\varXi_{\mathit{lsq}}(\text{\boldmath$A$},\text{\boldmath$b$})
+, that is, some its estimates.
+In the rest of our article, we are going to consider outer interval estimation
+of the least squares solution set
+Ξ
+𝑙𝑠𝑞
+​
+(
+𝑨
+,
+𝒃
+)
+\varXi_{\mathit{lsq}}(\text{\boldmath$A$},\text{\boldmath$b$})
+, i. e.,
+we solve the problem
+given an interval linear equation system
+𝑨
+​
+x
+=
+𝒃
+\text{\boldmath$A$}x=\text{\boldmath$b$}
+, we have
+to  compute,  as  narrow  as  possible,  an  interval  box
+that  contains  the  least  squares  solution  set
+Ξ
+𝑙𝑠𝑞
+​
+(
+𝑨
+,
+𝒃
+)
+\,\varXi_{\mathit{lsq}}(\text{\boldmath$A$},\text{\boldmath$b$})
+.
+(6)
+One should bear in mind that the other ways of estimating the solution set
+Ξ
+𝑙𝑠𝑞
+​
+(
+𝑨
+,
+𝒃
+)
+\varXi_{\mathit{lsq}}(\text{\boldmath$A$},\text{\boldmath$b$})
+are possible. For example, an inner interval
+box contained in the least squares solution set may be of interest in some practical
+problems. These may be the subject of further study, and we do not consider them
+in our article.
+The problem (
+6
+) has, in fact, quite a long history. It was first
+formulated in explicit interval form by D.M. Gay in the paper
+[
+9
+]
+, but its
+appearance should be dated back to the articles
+[
+5
+,
+7
+,
+12
+]
+and others.
+1.1
+Preliminaries and auxiliary results
+In our work, intervals are bounded closed and connected subsets of the real axis
+ℝ
+\mathbb{R}
+, i. e. sets of the form
+𝒙
+=
+{
+x
+∈
+ℝ
+∣
+a
+≤
+x
+≤
+b
+}
+\text{\boldmath$x$}=\{\,x\in\mathbb{R}\mid a\leq x\leq b\,\}
+.
+The numbers
+a
+a
+and
+b
+b
+are called
+endpoints
+or bounds of the interval
+𝒙
+x
+,
+lower
+(left) and
+upper
+(right) respectively. Throughout the text,
+we adhere to the informal notation standard
+[
+15
+]
+and, as a consequence,
+denote intervals and other interval objects by boldface letters (
+𝑨
+A
+,
+𝑩
+B
+,
+𝑪
+C
+, …,
+𝒙
+x
+,
+𝒚
+y
+,
+𝒛
+z
+), while non-interval (point) objects
+are not specifically marked.
+𝕀
+​
+ℝ
+\mathbb{IR}
+stands for the set of all real intervals,
+and
+𝕀
+ℝ
+n
+=
+{
+(
+𝒙
+1
+,
+𝒙
+2
+,
+…
+,
+𝒙
+n
+)
+⊤
+∣
+𝒙
+i
+∈
+𝕀
+ℝ
+,
+1
+≤
+i
+≤
+n
+}
+\mathbb{IR}^{n}=\{\;(\text{\boldmath$x$}_{1},\text{\boldmath$x$}_{2},\ldots,\text{\boldmath$x$}_{n})^{\top}\mid\text{\boldmath$x$}_{i}\in\mathbb{IR},1\leq i\leq n\;\}
+is the set of
+n
+n
+-dimensional interval vectors, also called
+boxes
+. The interval
+matrix is a rectangular table of intervals, which is designated by
+𝑨
+=
+(
+𝒂
+i
+​
+j
+)
+\text{\boldmath$A$}=(\text{\boldmath$a$}_{ij})
+, meaning that the intersection of the
+i
+i
+-th row and
+j
+j
+-th column
+contains the element
+𝒂
+i
+​
+j
+\text{\boldmath$a$}_{ij}
+. The set of all interval
+m
+×
+n
+m\times n
+-matrices
+is denoted as
+𝕀
+​
+ℝ
+m
+×
+n
+\mathbb{IR}^{m\times n}
+.
+Also, we need the following notation:
+𝒙
+¯
+,
+𝒙
+¯
+— lower and upper bound of the interval
+𝒙
+, respectively
+,
+mid
+​
+𝒙
+=
+1
+2
+​
+(
+𝒙
+¯
++
+𝒙
+¯
+)
+— midpoint of the interval
+𝒙
+,
+rad
+=
+1
+2
+​
+(
+𝒙
+¯
+−
+𝒙
+¯
+)
+— radius of the interval
+𝒙
+,
+wid
+​
+𝒙
+=
+𝒙
+¯
+−
+𝒙
+¯
+— width of the interval
+𝒙
+,
+|
+𝒙
+|
+=
+max
+⁡
+{
+|
+𝒙
+¯
+|
+,
+|
+𝒙
+¯
+|
+}
+— absolute value (magnitude) of the interval
+𝒙
+.
+\begin{array}[]{ll}\underline{\text{\boldmath$x$}}\,,\,\overline{\text{\boldmath$x$}}&\text{--- lower and upper bound of the interval \text{\boldmath$x$}, respectively},\\[8.53581pt]
+\mathrm{mid}\;\text{\boldmath$x$}=\tfrac{1}{2}\,(\underline{\text{\boldmath$x$}}+\overline{\text{\boldmath$x$}})&\text{--- midpoint of the interval \text{\boldmath$x$}},\\[8.53581pt]
+\mathrm{rad}\;=\tfrac{1}{2}\,(\overline{\text{\boldmath$x$}}-\underline{\text{\boldmath$x$}})&\text{--- radius of the interval \text{\boldmath$x$}},\\[8.53581pt]
+\mathrm{wid}\;\text{\boldmath$x$}=\overline{\text{\boldmath$x$}}-\underline{\text{\boldmath$x$}}&\text{--- width of the interval \text{\boldmath$x$}},\\[8.53581pt]
+|\text{\boldmath$x$}|=\max\{|\underline{\text{\boldmath$x$}}|,|\overline{\text{\boldmath$x$}}|\}&\text{--- absolute value (magnitude) of the interval \text{\boldmath$x$}}.\end{array}
+The above operations are applied to interval vectors and matrices componentwise and
+elementwise. For matrices
+A
+=
+(
+a
+i
+​
+j
+)
+A=(a_{ij})
+and
+𝑨
+=
+(
+𝒂
+i
+​
+j
+)
+\text{\boldmath$A$}=(\text{\boldmath$a$}_{ij})
+of identical
+dimensions, the relation
+A
+∈
+𝑨
+A\in\text{\boldmath$A$}
+means that
+a
+i
+​
+j
+∈
+𝒂
+i
+​
+j
+a_{ij}\in\text{\boldmath$a$}_{ij}
+for all
+matrix elements, and the same is understood for vectors. Also, “
+int
+​
+𝒂
+\mathrm{int}\;\text{\boldmath$a$}
+”
+means interior of the interval
+𝒂
+a
+, i. e., the interval without its endpoints.
+The interval hull of a set
+S
+⊂
+ℝ
+n
+S\subset\mathbb{R}^{n}
+is defined as the least inclusive
+interval vector (box) that contains the set
+S
+S
+. The interval hull is usually denoted
+as
+□
+​
+S
+\scalebox{0.67}[0.87]{$\Box$\hskip 1.0pt}S
+.
+In this paper, we consider only interval linear systems of equations having full-rank
+matrices. Let us remind what this means.
+An interval square matrix
+𝑨
+A
+is called a
+nonsingular
+(regular) matrix
+if all point matrices
+A
+∈
+𝑨
+A\in\text{\boldmath$A$}
+are nonsingular (regular)
+[
+13
+,
+16
+]
+. An interval square matrix
+𝑨
+A
+is called a
+singular
+matrix
+if it is not nonsingular, which is equivalent to the fact that
+𝑨
+A
+contains
+at least one singular point matrix. A generalization of the concept of non-singularity
+to rectangular (not necessarily square) matrices is the notion of a full rank matrix.
+The rank of the matrix is the maximum of its linearly independent rows or columns
+[
+13
+,
+16
+]
+. A real
+m
+×
+n
+m\times n
+-matrix is called a
+full-rank
+matrix (or, has full rank) if its rank is equal to the minimum number among
+m
+m
+and
+n
+n
+(it cannot be greater). An interval matrix is called a
+full-rank
+matrix if
+it contains only full-rank point matrices. Otherwise, we say that this matrix has
+incomplete rank
+.
+In the interval linear least squares problem (
+6
+), we require that
+the interval system under study should have a full rank to ensure that its least
+squares solution set is bounded. Several necessary and sufficient criteria of
+the full-rank matrices are presented in
+[
+24
+,
+29
+]
+, and
+further we will need some of them.
+The first criterion is based on the concept of pseudo-inverse matrix (see
+[
+6
+,
+33
+]
+). We remind that a pseudoinverse matrix (or Moore-Penrose
+inverse matrix) for a real
+m
+×
+n
+m\times n
+-matrix
+A
+A
+is a real
+n
+×
+m
+n\times m
+-matrix
+A
++
+A^{+}
+such that
+A
+​
+A
++
+AA^{+}
+and
+A
++
+​
+A
+A^{+}A
+are symmetric matrices and
+A
+​
+A
++
+​
+A
+=
+A
+AA^{+}A=A
+,
+A
++
+​
+A
+​
+A
++
+=
+A
++
+A^{+}AA^{+}=A^{+}
+. If
+A
+A
+is a full-rank matrix and
+m
+≥
+n
+m\geq n
+, then
+A
++
+=
+(
+A
+⊤
+​
+A
+)
+−
+1
+​
+A
+⊤
+A^{+}=(A^{\top}A)^{-1}A^{\top}
+:
+Theorem 1
+[
+24
+,
+29
+]
+Let an interval
+m
+×
+n
+m\times n
+-matrix
+𝑨
+A
+be such that
+m
+≥
+n
+m\geq n
+, the midpoint
+matrix
+mid
+​
+𝑨
+\mathrm{mid}\;\!\text{\boldmath$A$}
+be full-rank, and
+ρ
+⁡
+(
+|
+mid
+​
+𝑨
+|
++
+⋅
+rad
+​
+𝑨
+)
+<
+1
+,
+\rho\bigl(|\mathrm{mid}\;\text{\boldmath$A$}|^{+}\cdot\mathrm{rad}\;\text{\boldmath$A$}\bigr)<1,
+(7)
+where
+ρ
+⁡
+(
+⋅
+)
+\rho(\cdot)
+means taking the spectral radius of the square matrix.
+Then
+𝑨
+A
+has full rank.
+Note that the smaller the left-hand side of inequality (
+7
+) compared
+to
+1
+1
+, the larger the “full-rankness” of the matrix.
+Theorem 2
+[
+29
+]
+Let
+σ
+max
+​
+(
+A
+)
+\sigma_{\max}(A)
+and
+σ
+min
+​
+(
+A
+)
+\sigma_{\min}(A)
+denote the greatest and smallest
+singular values of the matrix
+A
+A
+. If the inequality
+σ
+max
+​
+(
+rad
+​
+𝑨
+)
+<
+σ
+min
+​
+(
+mid
+​
+𝑨
+)
+\sigma_{\max}(\mathrm{rad}\;\text{\boldmath$A$})<\sigma_{\min}(\mathrm{mid}\;\text{\boldmath$A$})
+(8)
+is satisfied for the interval
+m
+×
+n
+m\times n
+matrix
+𝑨
+A
+, then it has full-rank.
+In inequality (
+8
+), the difference between the right-hand side and
+left-hand side or ratio of these values may serve as a measure of the ”full-rankness
+reserve” of the matrix, that is, how far the matrix is from the boundary of the set
+of full-rank matrices. The larger this difference or the ratio, the larger the reserve,
+the “better” the matrix is.
+1.2
+Interval least squares problems
+Let
+𝑨
+​
+x
+=
+𝒃
+\text{\boldmath$A$}x=\text{\boldmath$b$}
+be an interval
+m
+×
+n
+m\times n
+-system of linear equations.
+The interval linear least squares problem (
+6
+) is an interval extension
+of the traditional linear least squares problem that was first solved by C.F. Gauss
+at the beginning of the XIX century. This solution is well-known, being a part of
+the standard university linear algebra courses. Given a system of linear equations
+A
+​
+x
+=
+b
+Ax=b
+, the minimization of
+‖
+A
+​
+x
+−
+b
+‖
+2
+\|Ax-b\|_{2}
+reduces to the solution of the so-called
+normal equations system
+A
+⊤
+​
+A
+​
+x
+=
+A
+⊤
+​
+b
+A^{\top}\!Ax=A^{\top}b
+(see e. g.
+[
+6
+,
+31
+]
+).
+Following this way in the interval context, when the matrix
+A
+A
+and right-hand side
+b
+b
+vary within the respective interval matrix
+𝑨
+A
+and interval vector
+𝒃
+b
+,
+we will have to “solve the interval normal system”
+𝑨
+⊤
+​
+𝑨
+​
+x
+=
+𝑨
+⊤
+​
+𝒃
+,
+\text{\boldmath$A$}^{\top}\!\text{\boldmath$A$}x=\text{\boldmath$A$}^{\top}\text{\boldmath$b$},
+(9)
+i. e., to enclose the solution set
+Ξ
+𝑙𝑠𝑞
+​
+(
+𝑨
+,
+𝒃
+)
+=
+{
+x
+~
+∈
+ℝ
+n
+∣
+(
+∃
+A
+∈
+𝑨
+)
+​
+(
+∃
+b
+∈
+𝒃
+)
+​
+(
+A
+⊤
+​
+A
+​
+x
+~
+=
+A
+⊤
+​
+b
+)
+}
+.
+\varXi_{\mathit{lsq}}(\text{\boldmath$A$},\text{\boldmath$b$})=\bigl\{\,\tilde{x}\in\mathbb{R}^{n}\mid(\exists A\in\text{\boldmath$A$})(\exists b\in\text{\boldmath$b$})(A^{\top}\!A\tilde{x}=A^{\top}b)\bigr\}.
+(10)
+But the formally written system (
+9
+), which arises in connection with
+the interval linear least-squares problem, is not an ordinary interval system
+of equations with the matrix
+𝑨
+⊤
+​
+𝑨
+\text{\boldmath$A$}^{\top}\!\text{\boldmath$A$}
+and the right-hand side
+𝑨
+⊤
+​
+𝒃
+\text{\boldmath$A$}^{\top}\text{\boldmath$b$}
+, as it is usually understood in interval analysis (see e.g.
+[
+1
+,
+11
+,
+18
+,
+19
+,
+20
+,
+30
+]
+).
+The interval system (
+9
+) is a system of equations in which interval
+parameters are highly “dependent on each other” in the sense that we define
+below.
+We notice that the interval itself describes only the boundaries of possible values
+of a particular variable. Finer analysis often requires an indication of which
+variable can run through this interval, since the same interval can represent
+the values of completely different variables.
+Definition 1
+[
+27
+,
+30
+]
+Let us say that
+interval quantity
+(interval parameter) is specified if there
+is a variable that can take values within a certain interval.
+In formal mathematical language, an interval quantity is an ordered pair, which we will
+denote with special brackets
+⌊
+a
+,
+𝒂
+⌉
+\lfloor a,\text{\boldmath$a$}\rceil
+, where
+a
+a
+is a variable and
+𝒂
+a
+is an interval of its possible values, so that
+a
+∈
+𝒂
+a\in\text{\boldmath$a$}
+.
+Definition 2
+[
+27
+,
+30
+]
+1
+1
+1
+Later, a similar definition
+of dependent intervals was given in
+[
+8
+]
+.
+The interval quantities
+⌊
+z
+1
+,
+𝒛
+1
+⌉
+\lfloor z_{1},\text{\boldmath$z$}_{1}\rceil
+,
+⌊
+z
+2
+,
+𝒛
+2
+⌉
+\lfloor z_{2},\text{\boldmath$z$}_{2}\rceil
+,
+…,
+⌊
+z
+n
+,
+𝒛
+n
+⌉
+\lfloor z_{n},\text{\boldmath$z$}_{n}\rceil
+will be called
+independent
+(
+untied
+),
+if the
+n
+n
+-tuple of the corresponding variables
+(
+z
+1
+,
+z
+2
+,
+…
+,
+z
+n
+)
+(z_{1},z_{2},\ldots,z_{n})
+takes any values
+from the direct Cartesian product of the intervals of their changes
+𝒛
+1
+\text{\boldmath$z$}_{1}
+,
+𝒛
+2
+\text{\boldmath$z$}_{2}
+, …,
+𝒛
+n
+\text{\boldmath$z$}_{n}
+, i. e. from the interval box
+(
+𝒛
+1
+,
+𝒛
+2
+,
+…
+,
+𝒛
+n
+)
+(\text{\boldmath$z$}_{1},\text{\boldmath$z$}_{2},\ldots,\text{\boldmath$z$}_{n})
+. Otherwise, the interval quantities are called
+dependent
+or
+tied
+.
+For example, turning to the interval system (
+9
+), we can see that,
+in the interval matrix
+𝑪
+=
+𝑨
+⊤
+​
+𝑨
+\text{\boldmath$C$}=\text{\boldmath$A$}^{\top}\!\text{\boldmath$A$}
+obtained by interval matrix
+multiplication, the elements are dependent (tied). The reason is that the set of all
+products “by representatives”, i. e.
+𝒞
+=
+{
+A
+⊤
+​
+A
+∣
+A
+∈
+𝑨
+}
+\mathcal{C}=\{\,A^{\top}A\mid A\in\text{\boldmath$A$}\}
+,
+does not cover the interval box
+𝑪
+C
+, although the projections of the set
+𝒞
+\mathcal{C}
+onto the coordinate axes coincide with the elements of
+𝑪
+C
+. In addition,
+the interval right-hand side in system (
+9
+) is dependent on the matrix,
+which also gives extra specificity to the problem.
+The mutual ties and dependencies of variables is a very common phenomenon in the world
+around us, but the classical interval arithmetic and some other elementary tools of
+interval analysis are adapted to process only independent variables. The majority of
+interval methods for the solution of interval systems of equations (presented e. g.
+in
+[
+1
+,
+11
+,
+18
+,
+19
+,
+20
+,
+30
+]
+) are
+designed for systems with independent interval parameters. As for the interval system
+(
+9
+), its interval parameters are highly dependent, and, hence, enclosing
+its solution set (
+10
+) is a very complex problem. Currently, there are few
+developed numerical methods for its solution, and they are of low efficiency.
+We reformulate the “normal system” approach in the way that does not involve direct
+multiplication of matrices, thus avoiding the multiple occurrences of parameters
+in the expressions that form the equations system equivalent to minimization
+of
+‖
+A
+​
+x
+−
+b
+‖
+2
+\|Ax-b\|_{2}
+. This technique is also well known and is called reduction to
+an “extended system of equations”.
+The normal system
+A
+⊤
+​
+A
+​
+x
+=
+A
+⊤
+​
+b
+A^{\top}\!Ax=A^{\top}b\,
+is equivalent to the system of linear
+equations
+A
+⊤
+​
+(
+b
+−
+A
+​
+x
+)
+=
+0
+.
+A^{\top}(b-Ax)=0.
+Introducing the new variable
+y
+=
+b
+−
+A
+​
+x
+y=b-Ax
+, we can rewrite the normal system as
+{
+y
++
+A
+​
+x
+=
+b
+,
+A
+⊤
+​
+y
+=
+0
+.
+\left\{\begin{array}[]{rcl}y+Ax&=&b,\\[3.0pt]
+A^{\top}y&=&0.\end{array}\right.
+In the matrix-vector form, if we take the unknown vector in aggregated form
+as
+(
+y
+,
+x
+)
+⊤
+\left(y,x\right)^{\top}
+, the above is equivalent to the equation
+(
+I
+A
+A
+⊤
+0
+)
+​
+(
+y
+x
+)
+=
+(
+b
+0
+)
+,
+\left(\begin{array}[]{@{\,}cc@{\,}}I&A\\[4.0pt]
+A^{\top}&0\end{array}\right)\,\left(\begin{array}[]{c}y\\[4.0pt]
+x\end{array}\right)=\left(\begin{array}[]{c}b\\[4.0pt]
+0\end{array}\right),
+(11)
+where
+I
+I
+is the identity
+m
+×
+m
+m\times m
+-matrix,
+0
+0
+in the matrix is zero
+n
+×
+n
+n\times n
+-matrix, and
+0
+0
+in the right-hand side vector is the zero
+n
+n
+-vector.
+System (
+11
+) is a symmetric square linear system of the size
+m
++
+n
+m+n
+.
+To solve the interval linear least squares problem (
+6
+), we can
+intervalize system (
+11
+), which gives
+(
+I
+𝑨
+𝑨
+⊤
+0
+)
+​
+(
+y
+x
+)
+=
+(
+𝒃
+0
+)
+.
+\left(\begin{array}[]{@{\,}cc@{\,}}I&\text{\boldmath$A$}\\[4.0pt]
+\text{\boldmath$A$}^{\top}&0\end{array}\right)\,\left(\begin{array}[]{c}y\\[4.0pt]
+x\end{array}\right)=\left(\begin{array}[]{c}\text{\boldmath$b$}\\[4.0pt]
+0\end{array}\right).
+(12)
+We need computing an enclosure of its solution set with respect to the variable
+x
+x
+,
+that is, for the set
+{
+x
+∈
+ℝ
+n
+|
+(
+I
+A
+A
+⊤
+0
+)
+​
+(
+y
+x
+)
+=
+(
+b
+0
+)
+​
+for some
+A
+∈
+𝑨
+and
+b
+∈
+𝒃
+}
+.
+\left\{\,x\in\mathbb{R}^{n}\biggm|\ \begin{pmatrix}I&A\\[4.0pt]
+A^{\top}&0\end{pmatrix}\,\begin{pmatrix}y\\[4.0pt]
+x\end{pmatrix}=\begin{pmatrix}b\\[4.0pt]
+0\end{pmatrix}\ \text{ for some $A\in\text{\boldmath$A$}$ and $b\in\text{\boldmath$b$}$ }\right\}.
+(13)
+System (
+12
+) is an
+symmetric interval system of linear equations
+,
+that is, a system of linear algebraic equations in which the elements of the matrix
+and right-hand side vector can vary within prescribed intervals, but in such a way
+that the resulting matrix is always symmetric. Such systems are the simplest
+representatives of the so-called interval systems of equations with dependent
+parameters (or “tied interval systems of equations”), but in symmetric interval
+linear systems, the dependence between the parameters has a fairly simple form that
+can be handled by existing numerical methods. In particular, the so-called PPS-methods
+(based on
+P
+artitioning of the
+P
+arameter
+S
+et and developed in
+[
+25
+,
+27
+,
+28
+]
+) can be applied for enclosing the solution set
+(
+13
+) for system (
+12
+). This is the main idea of our work.
+Figure 1:
+The least squares solution set to the interval linear system (
+15
+).
+There is another way to reduce the normal system
+A
+⊤
+​
+A
+​
+x
+=
+A
+⊤
+​
+b
+A^{\top}\!Ax=A^{\top}b\,
+to
+an extended linear system. If we denote
+y
+=
+A
+​
+x
+y=Ax
+, then
+−
+y
++
+A
+​
+x
+=
+0
+-y+Ax=0
+, and the normal
+system can be rewritten as
+(
+−
+I
+A
+A
+⊤
+0
+)
+​
+(
+y
+x
+)
+=
+(
+0
+A
+⊤
+​
+b
+)
+.
+\left(\begin{array}[]{@{\,}cc@{\,}}-I&A\\[4.0pt]
+A^{\top}&0\end{array}\right)\,\left(\begin{array}[]{c}y\\[4.0pt]
+x\end{array}\right)=\left(\begin{array}[]{c}0\\[4.0pt]
+A^{\top}b\end{array}\right).
+(14)
+This method is not as good for our purposes as the previous one, since the matrix
+of system (
+14
+) is almost the same, but the product
+A
+⊤
+​
+b
+A^{\top}b
+appears
+in the right-hand side. The latter means that the right-hand side is dependent on
+the matrix of the system, and in the interval context this problem is more complex
+than (
+12
+).
+We consider, as an example, the interval linear system
+(
+[
+−
+13
+,
+−
+11
+]
+[
+−
+7
+,
+−
+5
+]
+[
+−
+3
+,
+−
+1
+]
+[
+1
+,
+3
+]
+[
+5
+,
+7
+]
+[
+11
+,
+13
+]
+)
+⁡
+(
+x
+1
+x
+2
+)
+=
+(
+[
+−
+1
+,
+0
+]
+[
+0
+,
+1
+]
+[
+−
+1
+,
+1
+]
+)
+.
+\begin{pmatrix}[-13,-11]&[-7,-5]\\[2.0pt]
+[-3,-1]&[1,3]\\[2.0pt]
+[5,7]&[11,13]\end{pmatrix}\,\left(\begin{array}[]{@{\,}c@{\,}}x_{1}\\[2.0pt]
+x_{2}\end{array}\right)=\begin{pmatrix}[-1,0]\\[2.0pt]
+[0,1]\\[2.0pt]
+[-1,1]\end{pmatrix}.
+(15)
+Its least squares solution set, constructed by Monte-Carlo simulation,
+is depicted in Fig.
+1
+.
+The solution sets of symmetric interval linear systems of equations are known
+to have a structure which is significantly different from that of the solution sets
+for usual interval linear systems with independent parameters. Thus, the solution
+sets of interval linear systems of equations are polyhedra, bounded by pieces of
+hyperplanes. The solution sets to symmetric interval linear systems of equations
+are bounded by pieces of hyperplanes and second-order (quadratic) algebraic surfaces
+[
+2
+,
+18
+]
+, being curvilinear in general. The least squares solution
+set (
+5
+) in full rank situation coincides with (
+10
+),
+and then, in its turn, with the solution set (
+13
+) to the symmetric
+interval linear system (
+12
+). As a consequence, if the interval matrix
+of the system has full rank, then the least squares solution sets have all the
+properties of the solution set for the symmetric case (which is seen from
+Fig.
+1
+).
+2
+Theory
+The problem we set in the first section will be solved with the help of the so-called
+PPS-methods proposed and developed in the works
+[
+25
+,
+27
+,
+28
+]
+.
+These methods are based on adaptive splitting (subdivision) of the interval parameters
+of the equations system into smaller subintervals and solving the resulting subsystems
+(also called
+descendant systems
+). Since the results produced by interval
+methods are more accurate for narrower interval data, the subdivision process leads
+to increasingly accurate estimates of the solution to the problem. Overall, PPS-methods
+can be considered as an extension of the well-known interval methods of global
+optimization, based on the adaptive “branch-and-bound” strategy, to the case
+of estimating solution sets of interval systems of equations, when the objective
+function is specified implicitly. We will see that in the next section.
+The key point in the organization of PPS-methods is a way of splitting (subdividing)
+the interval elements of the equation system into subintervals. If the interval
+parameters of the system of linear algebraic equations are independent of each other
+in the sense of Definition 2, then the following statement is true:
+Theorem 3
+(Beeck-Nickel theorem)
+Let
+𝑨
+​
+x
+=
+𝒃
+\text{\boldmath$A$}x=\text{\boldmath$b$}
+be an interval system of linear algebraic equations with
+a regular matrix
+𝑨
+∈
+𝕀
+​
+ℝ
+n
+×
+n
+\text{\boldmath$A$}\in\mathbb{IR}^{n\times n}
+, and let
+Ξ
+⁡
+(
+𝑨
+,
+𝒃
+)
+\varXi(\text{\boldmath$A$},\text{\boldmath$b$})
+denote its
+united solution set, that is,
+Ξ
+⁡
+(
+𝑨
+,
+𝒃
+)
+=
+{
+x
+∈
+ℝ
+n
+∣
+(
+∃
+A
+∈
+𝑨
+)
+​
+(
+∃
+b
+∈
+𝒃
+)
+​
+(
+A
+​
+x
+=
+b
+)
+}
+.
+\varXi(\text{\boldmath$A$},\text{\boldmath$b$})=\bigl\{\,x\in\mathbb{R}^{n}\mid(\exists A\in\text{\boldmath$A$})(\exists b\in\text{\boldmath$b$})(Ax=b)\bigr\}.
+For any index
+ν
+∈
+{
+1
+,
+2
+,
+…
+,
+n
+}
+\nu\in\{1,2,\ldots,n\}
+, the exact coordinate estimates of the points
+from the solution set, i. e., the extreme values
+min
+⁡
+{
+x
+ν
+∣
+x
+∈
+Ξ
+⁡
+(
+𝑨
+,
+𝒃
+)
+}
+\,\min\{\,x_{\nu}\mid x\in\varXi(\text{\boldmath$A$},\text{\boldmath$b$})\,\}
+and
+max
+⁡
+{
+x
+ν
+∣
+x
+∈
+Ξ
+⁡
+(
+𝑨
+,
+𝒃
+)
+}
+\,\max\{\,x_{\nu}\mid x\in\varXi(\text{\boldmath$A$},\text{\boldmath$b$})\,\}
+, are attained at the solutions
+to the “corner” systems of equations
+A
+​
+x
+=
+b
+\,Ax=b
+, such that the matrix
+A
+A
+and vector
+b
+b
+are made up of endpoints of the interval elements of
+𝑨
+A
+and
+𝒃
+b
+respectively.
+By virtue of the Beeck-Nickel theorem, PPS-methods can be organized so that the
+interval elements in the equations system are divided into their endpoints, that is,
+in the most advantageous way in which the interval parameters sequentially disappear
+(see the detailed derivation of this fact in
+[
+25
+,
+28
+]
+). This greatly
+simplifies the implementation of PPS-methods and makes them very efficient in solving
+interval linear systems of moderate dimensions. But if the interval parameters of
+the equation system are dependent on each other, then the “endpoint splitting”
+of the intervals is no longer adequate, and we must split the parameter intervals
+into parts with non-zero widths, while maintaining the dependence between the parameters.
+Then the efficiency of PPS-algorithms becomes not so high as for the case of independent
+interval data.
+For the problem considered in our work, when the symmetric interval system of linear
+equations is solved and the components of the right-hand side are independent of each
+other and of the matrix, we can apply a “mixed” subdivision strategy. Namely,
+the interval elements of the matrix will be split up into subintervals of nonzero
+width, whereas the components of the interval vector in the right side will be split up
+into their endpoints. Clearly, the “mixed” subdivision strategy is more effective
+than total subdivision of all interval elements of the system to their halves.
+The theoretical basis for the “mixed” subdivision is the following result:
+Theorem 4
+Let a symmetric interval system of linear equations
+𝑨
+​
+x
+=
+𝒃
+\text{\boldmath$A$}x=\text{\boldmath$b$}
+be given
+with regular symmetric interval matrix
+𝑨
+=
+𝑨
+⊤
+∈
+𝕀
+​
+ℝ
+n
+×
+n
+\text{\boldmath$A$}=\text{\boldmath$A$}^{\top}\in\mathbb{IR}^{n\times n}
+and right-hand side
+𝒃
+∈
+𝕀
+​
+ℝ
+n
+\text{\boldmath$b$}\in\mathbb{IR}^{n}
+such that its interval components are
+independent from each other and from the matrix
+𝑨
+A
+, and let
+Ξ
+s
+​
+y
+​
+m
+\varXi_{sym}
+denote its united solution set, that is,
+Ξ
+s
+​
+y
+​
+m
+=
+{
+x
+∈
+ℝ
+n
+∣
+(
+∃
+A
+∈
+𝑨
+)
+​
+(
+∃
+b
+∈
+𝒃
+)
+​
+(
+A
+=
+A
+⊤
+&
+A
+​
+x
+=
+b
+)
+}
+.
+\varXi_{sym}=\bigl\{\,x\in\mathbb{R}^{n}\mid(\exists A\in\text{\boldmath$A$})(\exists b\in\text{\boldmath$b$})(A=A^{\top}\;\&\;Ax=b)\bigr\}.
+Then, for any
+ν
+∈
+{
+1
+,
+2
+,
+…
+,
+n
+}
+\nu\in\{1,2,\ldots,n\}
+, the exact component-wise estimates of
+the points from the united solution set
+Ξ
+𝑠𝑦𝑚
+\varXi_{\mathit{sym}}
+, i. e.
+min
+⁡
+{
+x
+ν
+∣
+x
+∈
+Ξ
+𝑠𝑦𝑚
+}
+\min\,\{\,x_{\nu}\mid x\in\varXi_{\mathit{sym}}\}
+and
+max
+⁡
+{
+x
+ν
+∣
+x
+∈
+Ξ
+𝑠𝑦𝑚
+}
+\max\,\{\,x_{\nu}\mid x\in\varXi_{\mathit{sym}}\}
+,
+are attained at the point linear systems
+A
+~
+​
+x
+=
+b
+~
+\tilde{A}x=\tilde{b}
+for which the right-hand
+side vectors
+b
+~
+\tilde{b}
+are constructed of the endpoints of components of the interval
+vector
+𝒃
+b
+.
+Proof.
+Using Cramer’s rule (see e.g.
+[
+13
+,
+16
+,
+31
+]
+), we can
+give expressions for each component of the solution to a system of linear algebraic
+equations
+A
+​
+x
+=
+b
+Ax=b
+with
+A
+∈
+𝑨
+A\in\text{\boldmath$A$}
+and
+b
+∈
+𝒃
+b\in\text{\boldmath$b$}
+:
+x
+ν
+=
+det
+(
+A
+:
+1
+,
+…
+,
+A
+:
+,
+ν
+−
+1
+,
+b
+,
+A
+:
+,
+ν
++
+1
+,
+…
+,
+A
+:
+n
+)
+det
+A
+,
+ν
+=
+1
+,
+2
+,
+…
+,
+n
+,
+x_{\nu}=\frac{\det\big(A_{:1},\ldots,A_{:,\nu-1},b,A_{:,\nu+1},\ldots,A_{:n}\big)}{\det A},\quad\nu=1,2,\ldots,n,
+where the numerator is the determinant of a matrix obtained from
+A
+A
+by replacing its
+ν
+\nu
+-th column
+A
+:
+ν
+A_{:\nu}
+with the vector-column of the right-hand side
+b
+b
+. Now,
+we are able to answer the question: how
+x
+ν
+x_{\nu}
+depends on the elements
+b
+i
+b_{i}
+of the right-hand side
+b
+b
+?
+From the properties of the determinant, we can conclude that, for any
+i
+=
+1
+,
+2
+,
+…
+,
+n
+i=1,2,\ldots,n
+,
+x
+ν
+=
+x
+ν
+​
+(
+b
+i
+)
+=
+ξ
+​
+b
+i
++
+η
+det
+A
+,
+x_{\nu}=x_{\nu}(b_{i})=\frac{\xi b_{i}+\eta}{\det A},
+(16)
+where
+ξ
+,
+η
+\xi,\eta
+do not depend on
+b
+i
+b_{i}
+. These relations are valid for all values
+of the remaining components of the right-hand side
+b
+b
+and all elements of the matrix
+A
+A
+within the respective intervals. Now, the statement of the theorem follows from
+the monotonicity of the linear functions
+x
+ν
+​
+(
+b
+)
+x_{\nu}(b)
+,
+ν
+=
+1
+,
+2
+,
+…
+,
+n
+\nu=1,2,\ldots,n
+,
+of the arguments
+b
+i
+b_{i}
+determined by (
+16
+).
+■
+\blacksquare
+3
+The simplest PPS-algorithm
+3.1
+A short overview of PPS-methods
+If the system of linear algebraic equations
+A
+​
+x
+=
+b
+Ax=b
+has a regular
+n
+×
+n
+n\times n
+-matrix
+A
+=
+(
+a
+i
+​
+j
+)
+A=(a_{ij})
+, then its solution
+x
+∗
+x^{\ast}
+is known to be
+x
+∗
+=
+A
+−
+1
+​
+b
+,
+x^{\ast}=A^{-1}b,
+and its
+k
+k
+-th components is
+(
+A
+−
+1
+​
+b
+)
+k
+(A^{-1}b)_{k}
+. For an interval linear system
+𝑨
+​
+x
+=
+𝒃
+\text{\boldmath$A$}x=\text{\boldmath$b$}
+with a regular interval
+n
+×
+n
+n\times n
+-matrix
+𝑨
+A
+, the united solution set
+Ξ
+⁡
+(
+𝑨
+,
+𝒃
+)
+=
+{
+x
+∈
+ℝ
+n
+∣
+(
+∃
+A
+∈
+𝑨
+)
+​
+(
+∃
+b
+∈
+𝒃
+)
+​
+(
+A
+​
+x
+=
+b
+)
+}
+\varXi(\text{\boldmath$A$},\text{\boldmath$b$})=\{\;x\in\mathbb{R}^{n}\mid(\exists A\in\text{\boldmath$A$})(\exists b\in\text{\boldmath$b$})(Ax=b)\}
+can be equivalently represented as
+Ξ
+⁡
+(
+𝑨
+,
+𝒃
+)
+=
+⋃
+A
+∈
+𝑨
+,
+b
+∈
+𝒃
+A
+−
+1
+​
+b
+.
+\varXi(\text{\boldmath$A$},\text{\boldmath$b$})=\bigcup_{A\in\text{\boldmath$A$},\,b\in\text{\boldmath$b$}}A^{-1}b.
+Therefore, for any fixed index
+ν
+∈
+{
+1
+,
+2
+,
+…
+,
+n
+}
+\nu\in\{1,2,\ldots,n\}
+,
+min
+⁡
+{
+x
+ν
+∣
+x
+∈
+Ξ
+⁡
+(
+𝑨
+,
+𝒃
+)
+}
+=
+min
+A
+∈
+𝑨
+,
+b
+∈
+𝒃
+⁡
+(
+A
+−
+1
+​
+b
+)
+ν
+,
+\min\bigl\{\,x_{\nu}\mid x\in\varXi(\text{\boldmath$A$},\text{\boldmath$b$})\,\bigr\}=\min_{A\in\text{\boldmath$A$},\,b\in\text{\boldmath$b$}}\bigl(A^{-1}b\bigr)_{\nu},
+which means that our problem reduces to a global optimization problem
+find
+min
+⁡
+ϕ
+⁡
+(
+A
+,
+b
+)
+\min\,\phi(A,b)
+over the interval box
+𝑨
+×
+𝒃
+\text{\boldmath$A$}\times\text{\boldmath$b$}
+(17)
+for the objective function
+ϕ
+⁡
+(
+A
+,
+b
+)
+:=
+(
+A
+−
+1
+​
+b
+)
+ν
+\phi(A,b):=(A^{-1}b)_{\nu}
+. To solve it, we can
+apply the well-known and developed interval global optimization methods, based on
+adaptive subdivision of the domain of the objective function (see e. g.
+[
+11
+,
+22
+,
+30
+]
+). A prerequisite for the application
+of these methods is the constructive estimation of the ranges of values of the objective
+function
+ϕ
+\phi
+over interval boxes, or at least available estimates of this ranges
+from below (in the case of minimization problems).
+The latter can be done using existing interval methods that compute interval enclosures
+for the united solution sets to interval linear systems, see
+[
+1
+,
+11
+,
+18
+,
+19
+,
+20
+,
+30
+]
+. If, for any interval
+linear system
+𝑸
+​
+x
+=
+𝒓
+\text{\boldmath$Q$}x=\text{\boldmath$r$}
+, we know an enclosure
+𝑿
+X
+for its solution set,
+𝑿
+⊇
+Ξ
+⁡
+(
+𝑸
+,
+𝒓
+)
+\text{\boldmath$X$}\supseteq\varXi(\text{\boldmath$Q$},\text{\boldmath$r$})
+, produced by an interval method, then
+𝑿
+¯
+ν
+≤
+min
+A
+∈
+𝑸
+,
+b
+∈
+𝒓
+⁡
+ϕ
+⁡
+(
+A
+,
+b
+)
+,
+\underline{\text{\boldmath$X$}}_{\nu}\leq\min_{A\in\text{\boldmath$Q$},\,b\in\text{\boldmath$r$}}\phi(A,b),
+and the discrepancy between the left-hand and right-hand sides of the above inequality
+vanishes with decreasing widths of
+𝑸
+Q
+and
+𝒓
+r
+for most interval methods.
+Thus, the basic prerequisite for the application of interval global optimization methods
+to (
+17
+) is fulfilled, which results in PPS-methods
+[
+25
+,
+28
+]
+. The facts that the objective function
+ϕ
+\phi
+is specified implicitly in
+the optimization problem to be solved, and the estimates of its range of values are
+performed not in the usual way, through the solution of auxiliary interval linear
+systems, are secondary and should not be confusing.
+In PPS-methods, we organize the adaptive subdivision of the initial interval linear
+system into systems with narrower interval elements and then sequentially solve them,
+computing increasingly accurate estimates for
+min
+⁡
+{
+x
+ν
+∣
+x
+∈
+Ξ
+⁡
+(
+𝑨
+,
+𝒃
+)
+}
+\min\bigl\{\,x_{\nu}\mid x\in\varXi(\text{\boldmath$A$},\text{\boldmath$b$})\,\bigr\}
+from below (see details in
+[
+25
+,
+28
+]
+). An important
+feature of PPS-methods is their ability to adapt to the problem being solved.
+In particular, the PPS-method can be terminated early, if we have exhausted
+the computing resources or the time allotted for solving the problem. As a result,
+an answer will still be obtained, i. e. we will get the desired lower estimate
+for
+min
+⁡
+{
+x
+ν
+∣
+x
+∈
+Ξ
+⁡
+(
+𝑨
+,
+𝒃
+)
+}
+\min\bigl\{\,x_{\nu}\mid x\in\varXi(\text{\boldmath$A$},\text{\boldmath$b$})\,\bigr\}
+.
+3.2
+PPS-methods for symmetric interval systems
+3.2.1
+A general idea
+How can one adapt the computational scheme of PPS-methods for the case
+when the interval parameters of the equations system are dependent from each other
+in the sense of Definition 2? If these dependencies can be described, for example,
+as additional inequalities or equalities on parameter values, then we should include
+these new conditions in the statement of the optimization problem (
+17
+).
+Then the objective function will not change, but its domain of definition, on which
+we search for the minimum, can change very significantly. It will not be the box
+𝑨
+×
+𝒃
+\text{\boldmath$A$}\times\text{\boldmath$b$}
+any longer, it should be its subset or even a set of smaller
+dimension than
+𝑨
+×
+𝒃
+\text{\boldmath$A$}\times\text{\boldmath$b$}
+.
+If the specific form of dependencies between the interval parameters of the system is
+known, then, to solve the problem, we can use the interval technique of constrained
+optimization, which is presented, for example, in the book
+[
+11
+]
+. But
+in some simple cases, processing additional restrictions on interval parameters can
+be performed very simply. Such a case is the symmetric interval system of linear
+equations
+𝑨
+​
+x
+=
+𝒃
+\text{\boldmath$A$}x=\text{\boldmath$b$}
+, in which
+𝑨
+=
+(
+𝒂
+i
+​
+j
+)
+\text{\boldmath$A$}=(\text{\boldmath$a$}_{ij})
+,
+𝑨
+⊤
+=
+𝑨
+\text{\boldmath$A$}^{\top}=\text{\boldmath$A$}
+and point values
+a
+i
+​
+j
+a_{ij}
+,
+a
+j
+​
+i
+a_{ji}
+are taken from the respective intervals
+𝒂
+i
+​
+j
+\text{\boldmath$a$}_{ij}
+and
+𝒂
+j
+​
+i
+\text{\boldmath$a$}_{ji}
+so that
+a
+i
+​
+j
+=
+a
+j
+​
+i
+a_{ij}=a_{ji}
+. Then the interval
+parameters
+𝒂
+i
+​
+j
+\text{\boldmath$a$}_{ij}
+and
+𝒂
+j
+​
+i
+\text{\boldmath$a$}_{ji}
+become identical, and we can, in fact,
+reduce the dimension of the domain of the objective function in (
+17
+):
+the total number of interval parameters, associated with the matrix, becomes just
+n
+⁡
+(
+n
++
+1
+)
+/
+2
+n(n+1)/2
+instead of
+n
+2
+n^{2}
+.
+In terms of subdivision procedure, the main ideas of our modification of the original
+PPS-methods are simple and natural, and they have been formulated
+in
+[
+27
+,
+30
+]
+:
+•
+instead of splitting the elements of the interval linear system to their endpoints,
+we will subdivide the interval parameters of the system into subintervals of nonzero
+widths, their union being equal to the initial interval;
+•
+we subdivide the interval system so that the resulting systems (“descendant systems”)
+conform to the dependencies (constraints) imposed on interval parameters of the system.
+In particular, if a symmetric interval system of linear equations is considered, then,
+in a single partitioning act, we should simultaneously split two intervals symmetric
+with respect to the main diagonal of the matrix, so that the resulting interval
+subsystems again have symmetric interval matrices.
+Let us give a rigorous exposition of the informal ideas expressed above. We introduce
+the following notation:
+Encl
+is a fixed numerical method for outer interval estimation (enclosing)
+of the symmetric solution sets for interval linear systems (we will call it
+basic
+method
+);
+Encl
+​
+(
+𝑸
+,
+𝒓
+)
+\text{\sl Encl}\,(\text{\boldmath$Q$},\text{\boldmath$r$})
+is an interval vector produced by the method
+Encl
+when applied to the interval linear system
+𝑸
+​
+x
+=
+𝒓
+\text{\boldmath$Q$}x=\text{\boldmath$r$}
+, i. e.,
+Encl
+​
+(
+𝑸
+,
+𝒓
+)
+∈
+𝕀
+​
+ℝ
+n
+\text{\sl Encl}\,(\text{\boldmath$Q$},\text{\boldmath$r$})\in\mathbb{IR}^{n}
+being an interval box that encloses the symmetric
+solution set
+Ξ
+s
+​
+y
+​
+m
+​
+(
+𝑸
+,
+𝒓
+)
+\varXi_{sym}(\text{\boldmath$Q$},\text{\boldmath$r$})
+for the system
+𝑸
+​
+x
+=
+𝒓
+\text{\boldmath$Q$}x=\text{\boldmath$r$}
+,
+Encl
+​
+(
+𝑸
+,
+𝒓
+)
+⊇
+Ξ
+s
+​
+y
+​
+m
+​
+(
+𝑸
+,
+𝒓
+)
+;
+\text{\sl Encl}\,(\text{\boldmath$Q$},\text{\boldmath$r$})\supseteq\varXi_{sym}(\text{\boldmath$Q$},\text{\boldmath$r$});
+Υ
+⁡
+(
+𝑸
+,
+𝒓
+)
+\varUpsilon(\text{\boldmath$Q$},\text{\boldmath$r$})
+is the lower endpoint of the
+ν
+\nu
+-th
+component (for a given
+ν
+∈
+{
+1
+,
+2
+,
+…
+,
+n
+}
+\nu\in\{\,1,2,\ldots,n\,\}
+) of the enclosure for the
+solution set
+Ξ
+s
+​
+y
+​
+m
+​
+(
+𝑸
+,
+𝒓
+)
+\varXi_{sym}(\text{\boldmath$Q$},\text{\boldmath$r$})
+produced by the method
+Encl
+, i. e.
+Υ
+⁡
+(
+𝑸
+,
+𝒓
+)
+:=
+(
+Encl
+​
+(
+𝑸
+,
+𝒓
+)
+)
+ν
+¯
+.
+\varUpsilon(\text{\boldmath$Q$},\text{\boldmath$r$}):=\underline{\bigl(\,\text{\sl Encl}\,(\text{\boldmath$Q$},\text{\boldmath$r$})\,\bigr)_{\nu}}.
+(18)
+Since
+Ξ
+s
+​
+y
+​
+m
+​
+(
+𝑨
+,
+𝒃
+)
+⊆
+Ξ
+⁡
+(
+𝑨
+,
+𝒃
+)
+\varXi_{sym}(\text{\boldmath$A$},\text{\boldmath$b$})\subseteq\varXi(\text{\boldmath$A$},\text{\boldmath$b$})
+, then traditional and well-developed methods
+of outer interval estimation of the solution set can be taken as basic methods,
+for example, those described e.g. in
+[
+1
+,
+11
+,
+19
+,
+20
+,
+30
+]
+. This means that the algorithm for estimating the solution sets
+to interval systems with dependencies (ties) between interval parameters is constructed
+from simple methods for the solution of interval systems with independent data.
+Two natural requirements that we impose on the basic method
+Encl
+are as follows:
+the  estimate
+Υ
+⁡
+(
+𝑸
+,
+𝒓
+)
+\;\varUpsilon(\text{\boldmath$Q$},\text{\boldmath$r$})\;
+is  inclusion  monotonic 
+with  respect
+to the matrix
+𝑸
+Q
+and vector
+𝒓
+r
+, i. e., for any
+𝑸
+′
+\,\text{\boldmath$Q$}^{\prime}
+,
+𝑸
+′′
+∈
+𝕀
+​
+ℝ
+n
+×
+n
+\text{\boldmath$Q$}^{\prime\prime}\in\mathbb{IR}^{n\times n}
+and
+𝒓
+′
+\text{\boldmath$r$}^{\prime}
+,
+𝒓
+′′
+∈
+𝕀
+​
+ℝ
+n
+\text{\boldmath$r$}^{\prime\prime}\in\mathbb{IR}^{n}
+, the inclusions
+𝑸
+′
+⊆
+𝑸
+′′
+\,\text{\boldmath$Q$}^{\prime}\subseteq\text{\boldmath$Q$}^{\prime\prime}
+and
+𝒓
+′
+⊆
+𝒓
+′′
+\text{\boldmath$r$}^{\prime}\subseteq\text{\boldmath$r$}^{\prime\prime}\,
+imply
+Υ
+⁡
+(
+𝑸
+′
+,
+𝒓
+′
+)
+≥
+Υ
+⁡
+(
+𝑸
+′′
+,
+𝒓
+′′
+)
+\varUpsilon(\text{\boldmath$Q$}^{\prime},\text{\boldmath$r$}^{\prime})\geq\varUpsilon(\text{\boldmath$Q$}^{\prime\prime},\text{\boldmath$r$}^{\prime\prime})
+(
+C1
+)
+and
+the estimate
+Υ
+⁡
+(
+𝑸
+,
+𝒓
+)
+\varUpsilon(\text{\boldmath$Q$},\text{\boldmath$r$})
+is exact for point linear algebraic systems,
+i. e.
+Υ
+⁡
+(
+Q
+,
+r
+)
+=
+(
+Q
+−
+1
+​
+r
+)
+ν
+\varUpsilon(Q,r)\,=\,(\,Q^{-1}r\,)_{\nu}\,
+for  every
+Q
+∈
+ℝ
+n
+×
+n
+Q\in\mathbb{R}^{n\times n}
+and
+r
+∈
+ℝ
+n
+r\in\mathbb{R}^{n}
+.
+(
+C2
+)
+If the basic method
+Encl
+is a natural interval extension of a point (non-interval)
+method (such as the interval Gauss method for linear systems), or, more generally,
+the result of the basic method
+Encl
+is obtained using only interval arithmetic
+operations, then property (C1) is obviously satisfied due to the inclusion monotonicity
+of interval arithmetic. Otherwise, if noninterval operations are encountered in
+the algorithm of the basic method, then property (C1) may be violated. We assign
+to program developers to check whether a particular basic method satisfies
+property (C1).
+We have
+min
+⁡
+{
+x
+ν
+∣
+x
+∈
+Ξ
+s
+​
+y
+​
+m
+​
+(
+𝑨
+,
+𝒃
+)
+}
+=
+(
+A
+~
+−
+1
+​
+b
+~
+)
+ν
+\min\{\,x_{\nu}\mid x\in\varXi_{sym}(\text{\boldmath$A$},\text{\boldmath$b$})\,\}=\bigl(\,\tilde{A}^{-1}\tilde{b}\,\bigr)_{\nu}
+for a certain symmetric point matrix
+A
+~
+=
+(
+a
+~
+i
+​
+j
+)
+∈
+ℝ
+n
+×
+n
+\tilde{A}=(\,\tilde{a}_{ij})\in\mathbb{R}^{n\times n}
+and a point vector
+b
+~
+=
+(
+b
+~
+i
+)
+∈
+ℝ
+n
+\tilde{b}=(\,\tilde{b}_{i})\in\mathbb{R}^{n}
+made up of representatives of the elements of the matrix
+𝑨
+A
+and vector
+𝒃
+b
+. Then, according to the very definition of the estimate
+Υ
+\varUpsilon
+,
+Υ
+⁡
+(
+A
+~
+,
+b
+~
+)
+≤
+(
+A
+~
+−
+1
+​
+b
+~
+)
+ν
+.
+\varUpsilon(\tilde{A},\tilde{b})\leq\bigl(\,\tilde{A}^{-1}\tilde{b}\,\bigr)_{\nu}.
+3.2.2
+Subdivision of the interval matrix of the system
+Suppose that, for a certain pair of the indices
+k
+,
+l
+∈
+{
+1
+,
+2
+,
+…
+,
+n
+}
+k,l\in\{1,2,\ldots,n\}
+, the elements
+𝒂
+k
+​
+l
+\text{\boldmath$a$}_{kl}
+and
+𝒂
+l
+​
+k
+\text{\boldmath$a$}_{lk}
+in the matrix
+𝑨
+A
+, symmetric with respect to the
+main diagonal, have non-zero width. Let
+𝑨
+′
+\text{\boldmath$A$}^{\prime}
+be the matrix obtained from
+𝑨
+A
+by replacing the elements
+𝒂
+k
+​
+l
+\text{\boldmath$a$}_{kl}
+and
+𝒂
+l
+​
+k
+\text{\boldmath$a$}_{lk}
+with
+[
+𝒂
+¯
+k
+​
+l
+,
+mid
+​
+𝒂
+l
+​
+k
+]
+[\,\underline{\text{\boldmath$a$}}_{kl},\mathrm{mid}\;\text{\boldmath$a$}_{lk}]
+,
+𝑨
+′′
+\text{\boldmath$A$}^{\prime\prime}
+be the matrix obtained from
+𝑨
+A
+by replacing the elements
+𝒂
+k
+​
+l
+\text{\boldmath$a$}_{kl}
+and
+𝒂
+l
+​
+k
+\text{\boldmath$a$}_{lk}
+with
+[
+mid
+​
+𝒂
+k
+​
+l
+,
+𝒂
+¯
+k
+​
+l
+]
+[\,\mathrm{mid}\;\text{\boldmath$a$}_{kl},\overline{\text{\boldmath$a$}}_{kl}]
+,
+𝑨
+~
+′
+\tilde{\text{\boldmath$A$}}^{\prime}
+be the matrix obtained from
+A
+~
+\tilde{A}
+by replacing the elements
+a
+~
+k
+​
+l
+\tilde{a}_{kl}
+and
+a
+~
+l
+​
+k
+\tilde{a}_{lk}
+with
+[
+𝒂
+¯
+k
+​
+l
+,
+mid
+​
+𝒂
+k
+​
+l
+]
+[\,\underline{\text{\boldmath$a$}}_{kl},\mathrm{mid}\;\text{\boldmath$a$}_{kl}]
+,
+𝑨
+~
+′′
+\tilde{\text{\boldmath$A$}}^{\prime\prime}
+be the matrix obtained from
+A
+~
+\tilde{A}
+by replacing the elements
+a
+~
+k
+​
+l
+\tilde{a}_{kl}
+and
+a
+~
+l
+​
+k
+\tilde{a}_{lk}
+with
+[
+mid
+​
+𝒂
+k
+​
+l
+,
+𝒂
+¯
+k
+​
+l
+]
+[\,\mathrm{mid}\;\text{\boldmath$a$}_{kl},\overline{\text{\boldmath$a$}}_{kl}]
+.
+Interval system of linear algebraic equations
+𝑨
+′
+​
+x
+=
+𝒃
+\text{\boldmath$A$}^{\prime}x=\text{\boldmath$b$}
+and
+𝑨
+′′
+​
+x
+=
+𝒃
+\text{\boldmath$A$}^{\prime\prime}x=\text{\boldmath$b$}
+,
+obtained from the original system by dissecting, to their halves, pairs of interval elements
+symmetric with respect to the main diagonal, will be called
+descendant systems
+of
+𝑨
+​
+x
+=
+𝒃
+\text{\boldmath$A$}x=\text{\boldmath$b$}
+.
+Inasmuch as
+𝑨
+~
+′
+⊆
+𝑨
+′
+⊆
+𝑨
+,
+𝑨
+~
+′′
+⊆
+𝑨
+′′
+⊆
+𝑨
+,
+\tilde{\text{\boldmath$A$}}^{\prime}\subseteq\text{\boldmath$A$}^{\prime}\subseteq\text{\boldmath$A$},\hskip 93.89409pt\tilde{\text{\boldmath$A$}}^{\prime\prime}\subseteq\text{\boldmath$A$}^{\prime\prime}\subseteq\text{\boldmath$A$},
+and
+b
+~
+⊆
+𝒃
+\tilde{b}\subseteq\text{\boldmath$b$}
+, then condition (C1) has, as a consequence,
+the inequalities
+Υ
+⁡
+(
+𝑨
+,
+𝒃
+)
+≤
+Υ
+⁡
+(
+𝑨
+′
+,
+𝒃
+)
+≤
+Υ
+⁡
+(
+𝑨
+~
+′
+,
+b
+~
+)
+\varUpsilon(\text{\boldmath$A$},\text{\boldmath$b$})\leq\varUpsilon(\text{\boldmath$A$}^{\prime},\text{\boldmath$b$})\leq\varUpsilon(\tilde{\text{\boldmath$A$}}^{\prime},\tilde{b})
+and
+Υ
+⁡
+(
+𝑨
+,
+𝒃
+)
+≤
+Υ
+⁡
+(
+𝑨
+′′
+,
+𝒃
+)
+≤
+Υ
+⁡
+(
+𝑨
+~
+′′
+,
+b
+~
+)
+.
+\varUpsilon(\text{\boldmath$A$},\text{\boldmath$b$})\leq\varUpsilon(\text{\boldmath$A$}^{\prime\prime},\text{\boldmath$b$})\leq\varUpsilon(\tilde{\text{\boldmath$A$}}^{\prime\prime},\tilde{b}).
+Consequently, by taking the minimums from the corresponding parts
+of the inequalities, we get
+​
+Υ
+​
+(
+𝑨
+,
+𝒃
+)
+≤
+min
+⁡
+{
+Υ
+⁡
+(
+𝑨
+′
+,
+𝒃
+)
+,
+Υ
+⁡
+(
+𝑨
+′′
+,
+𝒃
+)
+}
+≤
+min
+⁡
+{
+Υ
+⁡
+(
+𝑨
+~
+′
+,
+b
+~
+)
+,
+Υ
+⁡
+(
+𝑨
+~
+′′
+,
+b
+~
+)
+}
+.
+\rule[-14.22636pt]{0.0pt}{34.1433pt}\varUpsilon(\text{\boldmath$A$},\text{\boldmath$b$})\leq\min\bigl\{\,\varUpsilon(\text{\boldmath$A$}^{\prime},\text{\boldmath$b$}),\,\varUpsilon(\text{\boldmath$A$}^{\prime\prime},\text{\boldmath$b$})\,\bigr\}\leq\min\bigl\{\,\varUpsilon(\tilde{\text{\boldmath$A$}}^{\prime},\tilde{b}),\,\varUpsilon(\tilde{\text{\boldmath$A$}}^{\prime\prime},\tilde{b})\,\bigr\}.
+(19)
+In addition, since the matrix
+A
+~
+\tilde{A}
+is necessarily contained either
+in
+𝑨
+~
+′
+\tilde{\text{\boldmath$A$}}^{\prime}
+or in
+𝑨
+~
+′′
+\tilde{\text{\boldmath$A$}}^{\prime\prime}
+, then at least one of the inequalities
+Υ
+⁡
+(
+𝑨
+~
+′
+,
+b
+~
+)
+≤
+Υ
+⁡
+(
+A
+~
+,
+b
+~
+)
+or
+Υ
+⁡
+(
+𝑨
+~
+′′
+,
+b
+~
+)
+≤
+Υ
+⁡
+(
+A
+~
+,
+b
+~
+)
+\varUpsilon(\tilde{\text{\boldmath$A$}}^{\prime},\tilde{b})\leq\varUpsilon(\tilde{A},\tilde{b})\hskip 45.5244pt\text{ or }\hskip 45.5244pt\varUpsilon(\tilde{\text{\boldmath$A$}}^{\prime\prime},\tilde{b})\leq\varUpsilon(\tilde{A},\tilde{b})
+is fulfilled. Taking the minimum of the left-hand sides of these inequalities, we get
+​
+min
+⁡
+{
+Υ
+⁡
+(
+𝑨
+~
+′
+,
+b
+~
+)
+,
+Υ
+⁡
+(
+𝑨
+~
+′′
+,
+b
+~
+)
+}
+≤
+Υ
+⁡
+(
+A
+~
+,
+b
+~
+)
+≤
+(
+A
+~
+−
+1
+​
+b
+~
+)
+ν
+=
+min
+⁡
+{
+x
+ν
+∣
+x
+∈
+Ξ
+s
+​
+y
+​
+m
+​
+(
+𝑨
+,
+𝒃
+)
+}
+.
+\rule[-14.22636pt]{0.0pt}{34.1433pt}\min\bigl\{\,\varUpsilon(\tilde{\text{\boldmath$A$}}^{\prime},\tilde{b}),\,\varUpsilon(\tilde{\text{\boldmath$A$}}^{\prime\prime},\tilde{b})\,\bigr\}\leq\varUpsilon(\tilde{A},\tilde{b})\leq\bigl(\,\tilde{A}^{-1}\tilde{b}\,\bigr)_{\nu}=\min\{\,x_{\nu}\mid x\in\varXi_{sym}(\text{\boldmath$A$},\text{\boldmath$b$})\,\}.
+(20)
+Comparison of inequalities (
+19
+) and (
+20
+) leads
+to the relation
+​
+Υ
+​
+(
+𝑨
+,
+𝒃
+)
+≤
+min
+⁡
+{
+Υ
+⁡
+(
+𝑨
+′
+,
+𝒃
+)
+,
+Υ
+⁡
+(
+𝑨
+′′
+,
+𝒃
+)
+}
+≤
+min
+⁡
+{
+x
+ν
+∣
+x
+∈
+Ξ
+s
+​
+y
+​
+m
+​
+(
+𝑨
+,
+𝒃
+)
+}
+,
+\rule[-14.22636pt]{0.0pt}{34.1433pt}\varUpsilon(\text{\boldmath$A$},\text{\boldmath$b$})\leq\min\bigl\{\,\varUpsilon(\text{\boldmath$A$}^{\prime},\text{\boldmath$b$}),\,\varUpsilon(\text{\boldmath$A$}^{\prime\prime},\text{\boldmath$b$})\,\bigr\}\leq\min\{\,x_{\nu}\mid x\in\varXi_{sym}(\text{\boldmath$A$},\text{\boldmath$b$})\,\},
+and, hence, to the following practical prescription:
+solving two interval
+“descendant systems”
+𝑨
+′
+​
+x
+=
+𝒃
+\text{\boldmath$A$}^{\prime}x=\text{\boldmath$b$}
+and
+𝑨
+′′
+​
+x
+=
+𝒃
+\text{\boldmath$A$}^{\prime\prime}x=\text{\boldmath$b$}
+, in which
+𝑨
+′
+\text{\boldmath$A$}^{\prime}
+and
+𝑨
+′′
+\text{\boldmath$A$}^{\prime\prime}
+are obtained by dividing an interval element in the matrix
+𝑨
+A
+to its halves, we generally come to a more accurate lower bound for the
+desired value
+min
+⁡
+{
+x
+ν
+∣
+x
+∈
+Ξ
+s
+​
+y
+​
+m
+​
+(
+𝑨
+,
+𝒃
+)
+}
+\,\min\{\,x_{\nu}\mid x\in\varXi_{sym}(\text{\boldmath$A$},\text{\boldmath$b$})\,\}
+, in the form of
+min
+⁡
+{
+Υ
+⁡
+(
+𝑨
+′
+,
+𝒃
+)
+,
+Υ
+⁡
+(
+𝑨
+′′
+,
+𝒃
+)
+}
+\,\min\bigl\{\,\varUpsilon(\text{\boldmath$A$}^{\prime},\text{\boldmath$b$}),\,\varUpsilon(\text{\boldmath$A$}^{\prime\prime},\text{\boldmath$b$})\,\bigr\}
+.
+The same effect is achieved by splitting the right-hand side vector
+𝒃
+b
+in some
+interval component
+𝒃
+i
+\text{\boldmath$b$}_{i}
+into subintervals
+[
+𝒃
+¯
+i
+,
+mid
+​
+𝒃
+i
+]
+[\,\underline{\text{\boldmath$b$}}_{i},\mathrm{mid}\;\text{\boldmath$b$}_{i}]
+and
+[
+mid
+​
+𝒃
+i
+,
+𝒃
+¯
+i
+]
+[\,\mathrm{mid}\;\text{\boldmath$b$}_{i},\overline{\text{\boldmath$b$}}_{i}]
+, which can be justified by calculations that
+are completely similar to (
+19
+)–(
+20
+). However, we can
+perform the subdivision of the right-hand side vector much more efficiently, based
+on the result of Theorem 4.
+3.2.3
+Subdivision of the right-hand side vector
+Suppose that, for a certain index
+k
+∈
+{
+1
+,
+2
+,
+…
+,
+n
+}
+k\in\{1,2,\ldots,n\}
+, the component
+𝒃
+k
+\text{\boldmath$b$}_{k}
+in the vector
+𝒃
+b
+has non-zero width. Let
+𝒃
+′
+\text{\boldmath$b$}^{\prime}
+be the vector obtained from
+𝒃
+b
+by replacing the component
+𝒃
+k
+\text{\boldmath$b$}_{k}
+with
+𝒃
+¯
+k
+\underline{\text{\boldmath$b$}}_{k}
+,
+𝒃
+′′
+\text{\boldmath$b$}^{\prime\prime}
+be the vector obtained from
+𝒃
+b
+by replacing the component
+𝒃
+k
+\text{\boldmath$b$}_{k}
+with
+𝒃
+¯
+k
+\overline{\text{\boldmath$b$}}_{k}
+,
+𝒃
+~
+′
+\tilde{\text{\boldmath$b$}}^{\prime}
+be the vector obtained from
+b
+~
+\tilde{b}
+by replacing the component
+b
+~
+k
+\tilde{b}_{k}
+with
+𝒃
+¯
+k
+\underline{\text{\boldmath$b$}}_{k}
+,
+𝒃
+~
+′′
+\tilde{\text{\boldmath$b$}}^{\prime\prime}
+be the vector obtained from
+b
+~
+\tilde{b}
+by replacing the component
+b
+~
+k
+\tilde{b}_{k}
+with
+𝒃
+¯
+k
+\overline{\text{\boldmath$b$}}_{k}
+.
+Inasmuch as
+𝒃
+~
+′
+⊆
+𝒃
+′
+⊆
+𝒃
+,
+𝒃
+~
+′′
+⊆
+𝒃
+′′
+⊆
+𝒃
+,
+\tilde{\text{\boldmath$b$}}^{\prime}\subseteq\text{\boldmath$b$}^{\prime}\subseteq\text{\boldmath$b$},\hskip 93.89409pt\tilde{\text{\boldmath$b$}}^{\prime\prime}\subseteq\text{\boldmath$b$}^{\prime\prime}\subseteq\text{\boldmath$b$},
+and
+A
+~
+⊆
+𝑨
+\tilde{A}\subseteq\text{\boldmath$A$}
+, then condition (C1) has, as a consequence,
+the inequalities
+Υ
+⁡
+(
+𝑨
+,
+𝒃
+)
+≤
+Υ
+⁡
+(
+𝑨
+,
+𝒃
+′
+)
+≤
+Υ
+⁡
+(
+A
+~
+,
+𝒃
+~
+′
+)
+\varUpsilon(\text{\boldmath$A$},\text{\boldmath$b$})\leq\varUpsilon(\text{\boldmath$A$},\text{\boldmath$b$}^{\prime})\leq\varUpsilon(\tilde{A},\tilde{\text{\boldmath$b$}}^{\prime})
+and
+Υ
+⁡
+(
+𝑨
+,
+𝒃
+)
+≤
+Υ
+⁡
+(
+𝑨
+,
+𝒃
+′′
+)
+≤
+Υ
+⁡
+(
+A
+~
+,
+𝒃
+~
+′′
+)
+.
+\varUpsilon(\text{\boldmath$A$},\text{\boldmath$b$})\leq\varUpsilon(\text{\boldmath$A$},\text{\boldmath$b$}^{\prime\prime})\leq\varUpsilon(\tilde{A},\tilde{\text{\boldmath$b$}}^{\prime\prime}).
+Consequently, by taking the minimums from the corresponding parts
+of the inequalities, we get
+​
+Υ
+​
+(
+𝑨
+,
+𝒃
+)
+≤
+min
+⁡
+{
+Υ
+⁡
+(
+𝑨
+,
+𝒃
+′
+)
+,
+Υ
+⁡
+(
+𝑨
+,
+𝒃
+′′
+)
+}
+≤
+min
+⁡
+{
+Υ
+⁡
+(
+A
+~
+,
+𝒃
+~
+′
+)
+,
+Υ
+⁡
+(
+A
+~
+,
+𝒃
+~
+′′
+)
+}
+.
+\rule[-14.22636pt]{0.0pt}{34.1433pt}\varUpsilon(\text{\boldmath$A$},\text{\boldmath$b$})\leq\min\bigl\{\,\varUpsilon(\text{\boldmath$A$},\text{\boldmath$b$}^{\prime}),\,\varUpsilon(\text{\boldmath$A$},\text{\boldmath$b$}^{\prime\prime})\,\bigr\}\leq\min\bigl\{\,\varUpsilon(\tilde{A},\tilde{\text{\boldmath$b$}}^{\prime}),\,\varUpsilon(\tilde{A},\tilde{\text{\boldmath$b$}}^{\prime\prime})\,\bigr\}.
+(21)
+In addition, since the vector
+b
+~
+\tilde{b}
+is necessarily contained either
+in
+𝒃
+~
+′
+\tilde{\text{\boldmath$b$}}^{\prime}
+or in
+𝒃
+~
+′′
+\tilde{\text{\boldmath$b$}}^{\prime\prime}
+, then at least one of the inequalities
+Υ
+⁡
+(
+A
+~
+,
+𝒃
+~
+′
+)
+≤
+Υ
+⁡
+(
+A
+~
+,
+b
+~
+)
+or
+Υ
+⁡
+(
+A
+~
+,
+𝒃
+~
+′′
+)
+≤
+Υ
+⁡
+(
+A
+~
+,
+b
+~
+)
+\varUpsilon(\tilde{A},\tilde{\text{\boldmath$b$}}^{\prime})\leq\varUpsilon(\tilde{A},\tilde{b})\hskip 45.5244pt\text{ or }\hskip 45.5244pt\varUpsilon(\tilde{A},\tilde{\text{\boldmath$b$}}^{\prime\prime})\leq\varUpsilon(\tilde{A},\tilde{b})
+is fulfilled. Taking the minimum of the left-hand sides of these inequalities, we get
+​
+min
+⁡
+{
+Υ
+⁡
+(
+A
+~
+,
+𝒃
+~
+′
+)
+,
+Υ
+⁡
+(
+A
+~
+,
+𝒃
+~
+′′
+)
+}
+≤
+Υ
+⁡
+(
+A
+~
+,
+b
+~
+)
+≤
+(
+A
+~
+−
+1
+​
+b
+~
+)
+ν
+=
+min
+⁡
+{
+x
+ν
+∣
+x
+∈
+Ξ
+s
+​
+y
+​
+m
+​
+(
+𝑨
+,
+𝒃
+)
+}
+.
+\rule[-14.22636pt]{0.0pt}{34.1433pt}\min\bigl\{\,\varUpsilon(\tilde{A},\tilde{\text{\boldmath$b$}}^{\prime}),\,\varUpsilon(\tilde{A},\tilde{\text{\boldmath$b$}}^{\prime\prime})\,\bigr\}\leq\varUpsilon(\tilde{A},\tilde{b})\leq\bigl(\,\tilde{A}^{-1}\tilde{b}\,\bigr)_{\nu}=\min\{\,x_{\nu}\mid x\in\varXi_{sym}(\text{\boldmath$A$},\text{\boldmath$b$})\,\}.
+(22)
+Comparison of inequalities (
+21
+) and (
+22
+) leads
+to the relation
+​
+Υ
+​
+(
+𝑨
+,
+𝒃
+)
+≤
+min
+⁡
+{
+Υ
+⁡
+(
+𝑨
+,
+𝒃
+′
+)
+,
+Υ
+⁡
+(
+𝑨
+,
+𝒃
+′′
+)
+}
+≤
+min
+⁡
+{
+x
+ν
+∣
+x
+∈
+Ξ
+s
+​
+y
+​
+m
+​
+(
+𝑨
+,
+𝒃
+)
+}
+,
+\rule[-14.22636pt]{0.0pt}{34.1433pt}\varUpsilon(\text{\boldmath$A$},\text{\boldmath$b$})\leq\min\bigl\{\,\varUpsilon(\text{\boldmath$A$},\text{\boldmath$b$}^{\prime}),\,\varUpsilon(\text{\boldmath$A$},\text{\boldmath$b$}^{\prime\prime})\,\bigr\}\leq\min\{\,x_{\nu}\mid x\in\varXi_{sym}(\text{\boldmath$A$},\text{\boldmath$b$})\,\},
+and, hence, to the following practical prescription:
+solving two interval
+“descendant systems”
+𝑨
+​
+x
+=
+𝒃
+′
+\text{\boldmath$A$}x=\text{\boldmath$b$}^{\prime}
+and
+𝑨
+​
+x
+=
+𝒃
+′′
+\text{\boldmath$A$}x=\text{\boldmath$b$}^{\prime\prime}
+, in which
+𝒃
+′
+\text{\boldmath$b$}^{\prime}
+and
+𝒃
+′′
+\text{\boldmath$b$}^{\prime\prime}
+are obtained by dividing an interval component in the
+right-hand side vector
+𝒃
+b
+to its endpoints, we generally come to a more
+accurate lower bound for the desired value
+min
+⁡
+{
+x
+ν
+∣
+x
+∈
+Ξ
+s
+​
+y
+​
+m
+​
+(
+𝑨
+,
+𝒃
+)
+}
+\,\min\{\,x_{\nu}\mid x\in\varXi_{sym}(\text{\boldmath$A$},\text{\boldmath$b$})\,\}
+,
+in the form of
+min
+⁡
+{
+Υ
+⁡
+(
+𝑨
+,
+𝒃
+′
+)
+,
+Υ
+⁡
+(
+𝑨
+,
+𝒃
+′′
+)
+}
+\,\min\bigl\{\,\varUpsilon(\text{\boldmath$A$},\text{\boldmath$b$}^{\prime}),\,\varUpsilon(\text{\boldmath$A$},\text{\boldmath$b$}^{\prime\prime})\,\bigr\}
+.
+From now on, for consistency, we agree to denote descendants systems, obtained
+from
+𝑨
+​
+x
+=
+𝒃
+\text{\boldmath$A$}x=\text{\boldmath$b$}
+by halving two symmetric interval elements in the matrix
+𝑨
+A
+or by splitting to endpoints one interval element in
+𝒃
+b
+, through
+𝑨
+′
+​
+x
+=
+𝒃
+′
+\text{\boldmath$A$}^{\prime}x=\text{\boldmath$b$}^{\prime}
+and
+𝑨
+′′
+​
+x
+=
+𝒃
+′′
+\text{\boldmath$A$}^{\prime\prime}x=\text{\boldmath$b$}^{\prime\prime}
+.
+3.2.4
+An overall algorithm
+Table 1:
+The simplest PPS-method for symmetric interval systems
+Input
+A symmetric interval linear system
+𝑨
+​
+x
+=
+𝒃
+\text{\boldmath$A$}x=\text{\boldmath$b$}
+.
+A number
+ν
+∈
+{
+1
+,
+2
+,
+…
+,
+n
+}
+\nu\in\{1,2,\ldots,n\}
+of the component to be estimated.
+A method
+Encl
+that computes the estimate
+Υ
+\varUpsilon
+according to the rule (
+18
+).
+A constant
+ϵ
+>
+0
+\,\epsilon>0
+.
+Output
+An estimate
+Z
+Z
+from below
+for
+min
+⁡
+{
+x
+ν
+∣
+x
+∈
+Ξ
+s
+​
+y
+​
+m
+​
+(
+𝑨
+,
+𝒃
+)
+}
+\,\min\{\,x_{\nu}\mid x\in\varXi_{sym}(\text{\boldmath$A$},\text{\boldmath$b$})\,\}
+.
+Algorithm
+assign
+𝑸
+←
+𝑨
+\,\text{\boldmath$Q$}\leftarrow\text{\boldmath$A$}\,
+and
+𝒓
+←
+𝒃
+\,\text{\boldmath$r$}\leftarrow\text{\boldmath$b$}\,
+;
+compute the estimate
+υ
+←
+Υ
+⁡
+(
+𝑸
+,
+𝒓
+)
+\upsilon\leftarrow\varUpsilon(\text{\boldmath$Q$},\text{\boldmath$r$})
+;
+initialize the working list
+ℒ
+←
+{
+(
+𝑸
+,
+𝒓
+,
+υ
+)
+}
+\mathcal{L}\leftarrow\bigl\{\,(\text{\boldmath$Q$},\text{\boldmath$r$},\upsilon)\,\bigr\}
+;
+DO WHILE
+(
+(
+maximum width of the elements from
+𝑸
+and
+𝒓
+)
+≤
+ϵ
+)
+\bigl((\text{ maximum width of the elements from }\text{\boldmath$Q$}\text{ and }\text{\boldmath$r$}\,)\,\leq\;\epsilon\bigr)
+in the matrix
+𝑸
+=
+(
+𝒒
+i
+​
+j
+)
+\text{\boldmath$Q$}=(\,\text{\boldmath$q$}_{ij})
+and vector
+𝒓
+=
+(
+𝒓
+i
+)
+\text{\boldmath$r$}=(\,\text{\boldmath$r$}_{i})
+,
+we choose the interval
+AAA
+element
+𝒔
+s
+having the maximum width;
+generate the interval descendant systems
+𝑸
+′
+​
+x
+=
+𝒓
+′
+\text{\boldmath$Q$}^{\prime}x=\text{\boldmath$r$}^{\prime}
+and
+𝑸
+′′
+​
+x
+=
+𝒓
+′′
+\text{\boldmath$Q$}^{\prime\prime}x=\text{\boldmath$r$}^{\prime\prime}
+:
+if
+𝒔
+=
+𝒒
+k
+​
+l
+\text{\boldmath$s$}=\text{\boldmath$q$}_{kl}
+for some
+k
+,
+l
+∈
+{
+1
+,
+2
+,
+…
+,
+n
+}
+k,l\in\{\,1,2,\ldots,n\,\}
+,
+then assign
+𝒒
+i
+​
+j
+′
+←
+𝒒
+i
+​
+j
+′′
+←
+𝒒
+i
+​
+j
+\text{\boldmath$q$}^{\prime}_{ij}\leftarrow\text{\boldmath$q$}^{\prime\prime}_{ij}\leftarrow\text{\boldmath$q$}_{ij}
+for
+(
+i
+,
+j
+)
+≠
+(
+k
+,
+l
+)
+(i,j)\neq(k,l)
+or
+(
+i
+,
+j
+)
+≠
+(
+l
+,
+k
+)
+(i,j)\neq(l,k)
+,
+𝒒
+l
+​
+k
+′
+←
+𝒒
+k
+​
+l
+′
+←
+[
+𝒒
+¯
+k
+​
+l
+,
+mid
+​
+𝒒
+k
+​
+l
+]
+\text{\boldmath$q$}^{\prime}_{lk}\leftarrow\text{\boldmath$q$}^{\prime}_{kl}\leftarrow[\;\underline{\text{\boldmath$q$}}_{kl},\mathrm{mid}\;{\text{\boldmath$q$}}_{kl}\,]
+,
+𝒒
+l
+​
+k
+′′
+←
+𝒒
+k
+​
+l
+′′
+←
+[
+mid
+​
+𝒒
+k
+​
+l
+,
+𝒒
+¯
+k
+​
+l
+]
+\text{\boldmath$q$}^{\prime\prime}_{lk}\leftarrow\text{\boldmath$q$}^{\prime\prime}_{kl}\leftarrow[\;\mathrm{mid}\;{\text{\boldmath$q$}}_{kl},\overline{\text{\boldmath$q$}}_{kl}\,]
+,
+𝒓
+′
+←
+𝒓
+′′
+←
+𝒓
+\text{\boldmath$r$}^{\prime}\leftarrow\text{\boldmath$r$}^{\prime\prime}\leftarrow\text{\boldmath$r$}
+;
+if
+𝒔
+=
+𝒓
+k
+\text{\boldmath$s$}=\text{\boldmath$r$}_{k}
+for some
+k
+∈
+{
+1
+,
+2
+,
+…
+,
+n
+}
+k\in\{\,1,2,\ldots,n\,\}
+,
+then assign
+𝑸
+′
+←
+𝑸
+′′
+←
+𝑸
+\text{\boldmath$Q$}^{\prime}\leftarrow\text{\boldmath$Q$}^{\prime\prime}\leftarrow\text{\boldmath$Q$}
+,
+𝒓
+k
+′
+←
+𝒓
+¯
+k
+\text{\boldmath$r$}^{\prime}_{k}\leftarrow\underline{\text{\boldmath$r$}}_{k}
+,
+𝒓
+k
+′′
+←
+𝒓
+¯
+k
+\text{\boldmath$r$}^{\prime\prime}_{k}\leftarrow\overline{\text{\boldmath$r$}}_{k}
+,
+𝒓
+i
+′
+←
+𝒓
+i
+′′
+←
+𝒓
+i
+\text{\boldmath$r$}^{\prime}_{i}\leftarrow\text{\boldmath$r$}^{\prime\prime}_{i}\leftarrow\text{\boldmath$r$}_{i}
+for
+i
+≠
+k
+i\neq k
+;
+compute the estimates
+υ
+′
+←
+Υ
+⁡
+(
+𝑸
+′
+,
+𝒓
+′
+)
+\upsilon^{\prime}\leftarrow\varUpsilon(\text{\boldmath$Q$}^{\prime},\text{\boldmath$r$}^{\prime})
+and
+υ
+′′
+←
+Υ
+⁡
+(
+𝑸
+′′
+,
+𝒓
+′′
+)
+\upsilon^{\prime\prime}\leftarrow\varUpsilon(\text{\boldmath$Q$}^{\prime\prime},\text{\boldmath$r$}^{\prime\prime})
+;
+delete the late leading record
+(
+𝑸
+,
+𝒓
+,
+υ
+)
+(\text{\boldmath$Q$},\text{\boldmath$r$},\upsilon)
+from the working list
+ℒ
+\mathcal{L}
+;
+put the records
+(
+𝑸
+′
+,
+𝒓
+′
+,
+υ
+′
+)
+(\text{\boldmath$Q$}^{\prime},\text{\boldmath$r$}^{\prime},\upsilon^{\prime})
+and
+(
+𝑸
+′′
+,
+𝒓
+′′
+,
+υ
+′
+)
+(\text{\boldmath$Q$}^{\prime\prime},\text{\boldmath$r$}^{\prime\prime},\upsilon^{\prime})
+into the working list
+ℒ
+\mathcal{L}
+,
+keeping its ordering with respect to the third field;
+denote the first record of the list by
+(
+𝑸
+,
+𝒓
+,
+υ
+)
+(\text{\boldmath$Q$},\text{\boldmath$r$},\upsilon)
+;
+END DO
+Z
+←
+υ
+Z\leftarrow\upsilon
+;
+The procedure improving the estimate for
+min
+⁡
+{
+x
+ν
+∣
+x
+∈
+Ξ
+s
+​
+y
+​
+m
+​
+(
+𝑨
+,
+𝒃
+)
+}
+\min\{\,x_{\nu}\mid x\in\varXi_{sym}(\text{\boldmath$A$},\text{\boldmath$b$})\,\}
+by splitting the elements of the interval system (
+12
+) can be repeated
+with respect to the descendant systems
+𝑨
+′
+​
+x
+=
+𝒃
+′
+\text{\boldmath$A$}^{\prime}x=\text{\boldmath$b$}^{\prime}
+and
+𝑨
+′′
+​
+x
+=
+𝒃
+′′
+\text{\boldmath$A$}^{\prime\prime}x=\text{\boldmath$b$}^{\prime\prime}
+. Then we can split again the descendants of
+𝑨
+′
+​
+x
+=
+𝒃
+′
+\text{\boldmath$A$}^{\prime}x=\text{\boldmath$b$}^{\prime}
+and
+𝑨
+′′
+​
+x
+=
+𝒃
+′′
+\text{\boldmath$A$}^{\prime\prime}x=\text{\boldmath$b$}^{\prime\prime}
+and further improve the estimate, and so on. We will formalize
+this process of successive improving the lower bound for
+min
+⁡
+{
+x
+ν
+∣
+x
+∈
+Ξ
+s
+​
+y
+​
+m
+​
+(
+𝑨
+,
+𝒃
+)
+}
+\min\{\,x_{\nu}\mid x\in\varXi_{sym}(\text{\boldmath$A$},\text{\boldmath$b$})\,\}
+in the way implemented in the well-known “branch-and-bound” method of
+combinatorial optimization
+[
+21
+]
+and how it was adapted for interval methods
+of global optimization (see, for example, books
+[
+11
+,
+22
+]
+):
+first,
+we organize all the interval systems
+𝑸
+​
+x
+=
+𝒓
+\text{\boldmath$Q$}x=\text{\boldmath$r$}
+that result from splitting
+the original interval system
+𝑨
+​
+x
+=
+𝒃
+\text{\boldmath$A$}x=\text{\boldmath$b$}
+, together with their estimates
+Υ
+⁡
+(
+𝑸
+,
+𝒓
+)
+\varUpsilon(\text{\boldmath$Q$},\text{\boldmath$r$})
+, in the form of records (structures) that will be
+stored in a special
+working list
+ℒ
+\mathcal{L}
+;
+second,
+we split such interval system
+𝑸
+​
+x
+=
+𝒓
+\text{\boldmath$Q$}x=\text{\boldmath$r$}
+from the list
+ℒ
+\mathcal{L}
+that
+provides the smallest current estimate of
+Υ
+⁡
+(
+𝑸
+,
+𝒓
+)
+\varUpsilon(\text{\boldmath$Q$},\text{\boldmath$r$})
+for
+the value
+min
+⁡
+{
+x
+ν
+∣
+x
+∈
+Ξ
+s
+​
+y
+​
+m
+​
+(
+𝑨
+,
+𝒃
+)
+}
+\min\{\,x_{\nu}\mid x\in\varXi_{sym}(\text{\boldmath$A$},\text{\boldmath$b$})\,\}
+;
+third,
+in the interval system chosen from the list
+ℒ
+\mathcal{L}
+for splitting, we subdivide
+the element with the maximum width.
+So, in the process of executing the algorithm, we will maintain a list
+ℒ
+\mathcal{L}
+,
+consisting of triples of the form
+(
+𝑸
+,
+𝒓
+,
+Υ
+⁡
+(
+𝑸
+,
+𝒓
+)
+)
+,
+\bigl(\;\text{\boldmath$Q$},\text{\boldmath$r$},\varUpsilon(\text{\boldmath$Q$},\text{\boldmath$r$})\;\bigr),
+(23)
+where
+𝑸
+Q
+is an interval
+n
+×
+n
+n\times n
+-matrix,
+𝑸
+⊆
+𝑨
+\text{\boldmath$Q$}\subseteq\text{\boldmath$A$}
+,
+𝒓
+r
+is an interval
+n
+n
+-vector,
+𝒓
+⊆
+𝒃
+\text{\boldmath$r$}\subseteq\text{\boldmath$b$}
+.
+In addition, the records that form
+ℒ
+\mathcal{L}
+will be ordered in ascending order
+of the values of the estimate
+Υ
+⁡
+(
+𝑸
+,
+𝒓
+)
+\varUpsilon(\text{\boldmath$Q$},\text{\boldmath$r$})
+, and the first record
+of the list, as well as the corresponding interval system
+𝑸
+​
+x
+=
+𝒓
+\text{\boldmath$Q$}x=\text{\boldmath$r$}
+and
+the estimate
+Υ
+⁡
+(
+𝑸
+,
+𝒓
+)
+\varUpsilon(\text{\boldmath$Q$},\text{\boldmath$r$})
+(record #1 in the list) will be called
+leading
+at the current step. The complete pseudocode of the resulting new
+algorithm, which we call PPS-method (meaning
+P
+artitioning
+P
+arameter
+S
+et
+), is presented in Table 1 (where “
+←
+\leftarrow
+” denotes the assignment
+operator). It differs from the PPS-methods presented in
+[
+25
+,
+28
+]
+by the process of generating interval descendant systems from the leading interval
+system and the termination criterion.
+How close the result of the algorithm and the desired
+min
+⁡
+{
+x
+ν
+∣
+x
+∈
+Ξ
+s
+​
+y
+​
+m
+​
+(
+𝑨
+,
+𝒃
+)
+}
+\min\{\,x_{\nu}\mid x\in\varXi_{sym}(\text{\boldmath$A$},\text{\boldmath$b$})\,\}
+will be to each other depends, on the one hand, on the numerical method
+by which we compute the estimate
+Υ
+⁡
+(
+𝑸
+,
+𝒓
+CLOSE
+\varUpsilon(\text{\boldmath$Q$},\text{\boldmath$r$}
+), i. e., on the basic
+method chosen for solving the descendant systems. On the other hand, this depends on
+the sensitivity of the solution to the point systems that form the last leading system
+(that can be evaluated during the execution of the algorithm). In particular, in order for
+the value calculated by the algorithm to tend to
+min
+⁡
+{
+x
+ν
+∣
+x
+∈
+Ξ
+s
+​
+y
+​
+m
+​
+(
+𝑨
+,
+𝒃
+)
+}
+\min\{\,x_{\nu}\mid x\in\varXi_{sym}(\text{\boldmath$A$},\text{\boldmath$b$})\,\}
+)
+for
+ϵ
+→
+0
+\epsilon\to 0
+, it is necessary and sufficient to fulfill condition (C2). If, in
+the original interval system, the total width of interval elements is “large” compared
+to
+ϵ
+\epsilon
+, then, as a rule, the simplest PPS-method will not work until the end, and
+therefore it is more expedient to consider it as an iterative refinement procedure.
+4
+Modification of PPS-methods for symmetric systems
+The simplest algorithm we considered in the previous section computes a solution
+to our problem, but in reality it may take too much time and memory to find
+estimates for the symmetric solution set in real-life problems. In order to make
+the algorithm more practical, we have to supplement it with additional improvements
+that increase its overall efficacy.
+4.1
+Monotonicity test
+Let us be given a system of linear algebraic equations
+Q
+​
+x
+=
+r
+Qx=r
+with a symmetric matrix
+Q
+=
+(
+q
+i
+​
+j
+)
+Q=(q_{ij})
+,
+Q
+⊤
+=
+Q
+Q^{\top}=Q
+, and a right-hand side vector
+r
+=
+(
+r
+i
+)
+r=(r_{i})
+. Suppose
+that the elements of the matrix
+Q
+Q
+and
+r
+r
+vary within some intervals and the matrix
+Q
+Q
+remains symmetric in this variation. We can say then that a symmetric interval
+linear system
+𝑸
+​
+x
+=
+𝒓
+\text{\boldmath$Q$}x=\text{\boldmath$r$}
+is defined. Recall a fact from calculus: the solution
+vector of a system of linear algebraic equations with a nonsingular matrix is a smooth
+(continuously differentiable) function of the elements of this and of the components
+of the right-hand side vector. The same is true for systems of linear equations
+with symmetric matrices. Consequently, we can investigate the monotonicity of the
+individual components of the solution, i.e. their increase or decrease relative
+to certain arguments, using standard tools of differential calculus.
+Assume that we know interval enclosures of the derivatives
+∂
+x
+ν
+​
+(
+Q
+,
+r
+)
+∂
+q
+i
+​
+j
+and
+∂
+x
+ν
+​
+(
+Q
+,
+r
+)
+∂
+r
+i
+\frac{\partial x_{\nu}(Q,r)}{\partial q_{ij}}\qquad\text{and}\qquad\frac{\partial x_{\nu}(Q,r)}{\partial r_{i}}
+of the
+ν
+\nu
+-th component of the solution
+x
+⁡
+(
+Q
+,
+r
+)
+x(Q,r)
+to the point symmetric system
+Q
+​
+x
+=
+r
+Qx=r
+with respect to the
+i
+​
+j
+ij
+-th entry of the matrix
+Q
+Q
+and
+i
+i
+-th element of the vector
+r
+r
+. We will denote these interval enclosures by
+∂
+x
+ν
+​
+(
+𝑸
+,
+𝒓
+)
+∂
+q
+i
+​
+j
+and
+∂
+x
+ν
+​
+(
+𝑸
+,
+𝒓
+)
+∂
+r
+i
+\frac{\partial x_{\nu}(\text{\boldmath$Q$},\text{\boldmath$r$})}{\partial q_{ij}}\qquad\text{ and }\qquad\frac{\partial x_{\nu}(\text{\boldmath$Q$},\text{\boldmath$r$})}{\partial r_{i}}
+respectively. Now, if we take a symmetric interval
+n
+×
+n
+n\times n
+-matrix
+𝑸
+~
+=
+(
+𝒒
+~
+i
+​
+j
+)
+\text{\boldmath$\tilde{Q}$}=(\text{\boldmath$\tilde{q}$}_{ij})
+and an interval
+n
+n
+-vector
+𝒓
+~
+=
+(
+𝒓
+~
+𝒊
+)
+\tilde{r}=(\text{\boldmath$\tilde{r}$}_{i})
+with their elements in the form
+𝒒
+~
+i
+​
+j
+=
+{
+[
+𝒒
+¯
+i
+​
+j
+,
+𝒒
+¯
+i
+​
+j
+]
+for
+∂
+x
+ν
+​
+(
+𝑸
+,
+𝒓
+)
+∂
+q
+i
+​
+j
+≥
+0
+,
+[
+𝒒
+¯
+i
+​
+j
+,
+𝒒
+¯
+i
+​
+j
+]
+for
+∂
+x
+ν
+​
+(
+𝑸
+,
+𝒓
+)
+∂
+q
+i
+​
+j
+≤
+0
+,
+𝒒
+𝒊
+​
+𝒋
+for
+int
+​
+∂
+x
+ν
+​
+(
+𝑸
+,
+𝒓
+)
+∂
+q
+i
+​
+j
+∋
+0
+\text{\boldmath$\tilde{q}$}_{ij}=\begin{cases}\ [\text{\boldmath$\underline{q}$}_{ij},\text{\boldmath$\underline{q}$}_{ij}]\qquad\text{for}\qquad\dfrac{\partial x_{\nu}(\text{\boldmath$Q$},\text{\boldmath$r$})}{\partial q_{ij}}\geq 0,\vskip 11.38092pt\\
+\ [\text{\boldmath$\overline{q}$}_{ij},\text{\boldmath$\overline{q}$}_{ij}]\qquad\text{for}\qquad\dfrac{\partial x_{\nu}(\text{\boldmath$Q$},\text{\boldmath$r$})}{\partial q_{ij}}\leq 0,\vskip 11.38092pt\\
+\ \text{\boldmath$q_{ij}$}\hskip 5.69046pt\qquad\qquad\text{for}\quad\mathrm{int}\;\dfrac{\partial x_{\nu}(\text{\boldmath$Q$},\text{\boldmath$r$})}{\partial q_{ij}}\ni 0\end{cases}
+(24)
+and
+𝒓
+~
+i
+=
+{
+[
+𝒓
+¯
+i
+,
+𝒓
+¯
+i
+]
+for
+∂
+x
+ν
+​
+(
+𝑸
+,
+𝒓
+)
+∂
+r
+i
+≥
+0
+,
+[
+𝒓
+¯
+i
+,
+𝒓
+¯
+i
+]
+for
+∂
+x
+ν
+​
+(
+𝑸
+,
+𝒓
+)
+∂
+r
+i
+≤
+0
+,
+𝒓
+𝒊
+for
+int
+​
+∂
+x
+ν
+​
+(
+𝑸
+,
+𝒓
+)
+∂
+r
+i
+∋
+0
+,
+\text{\boldmath$\tilde{r}$}_{i}=\begin{cases}\ [\text{\boldmath$\underline{r}$}_{i},\text{\boldmath$\underline{r}$}_{i}]\qquad\text{for}\qquad\dfrac{\partial x_{\nu}(\text{\boldmath$Q$},\text{\boldmath$r$})}{\partial r_{i}}\geq 0,\vskip 11.38092pt\\
+\ [\text{\boldmath$\overline{r}$}_{i},\text{\boldmath$\overline{r}$}_{i}]\qquad\text{for}\qquad\dfrac{\partial x_{\nu}(\text{\boldmath$Q$},\text{\boldmath$r$})}{\partial r_{i}}\leq 0,\vskip 11.38092pt\\
+\ \text{\boldmath$r_{i}$}\hskip 8.5359pt\qquad\quad\text{for}\quad\mathrm{int}\;\dfrac{\partial x_{\nu}(\text{\boldmath$Q$},\text{\boldmath$r$})}{\partial r_{i}}\ni 0,\end{cases}
+(25)
+then, obviously,
+min
+⁡
+{
+x
+ν
+∣
+x
+∈
+Ξ
+s
+​
+y
+​
+m
+​
+(
+𝑸
+~
+,
+𝒓
+~
+)
+}
+=
+min
+⁡
+{
+x
+ν
+∣
+x
+∈
+Ξ
+s
+​
+y
+​
+m
+​
+(
+𝑸
+,
+𝒓
+)
+}
+\min\{x_{\nu}\mid x\in\varXi_{sym}(\text{\boldmath$\tilde{Q}$},\text{\boldmath$\tilde{r}$})\}=\min\{x_{\nu}\mid x\in\varXi_{sym}(\text{\boldmath$Q$},\text{\boldmath$r$})\}
+(26)
+due to monotonicity reasons.
+Then, since the number of interval elements (with nonzero widths) in
+𝑸
+~
+\tilde{Q}
+and
+𝒓
+~
+\tilde{r}
+may be substantially less than that in
+𝑸
+Q
+and
+𝒓
+r
+,
+reducing the interval system
+𝑸
+​
+x
+=
+𝒓
+\text{\boldmath$Q$}x=\text{\boldmath$r$}
+to
+𝑸
+~
+​
+x
+=
+𝒓
+~
+\text{\boldmath$\tilde{Q}$}x=\text{\boldmath$\tilde{r}$}
+generally simplifies the computation of the desired
+min
+⁡
+{
+x
+ν
+∣
+x
+∈
+Ξ
+s
+​
+y
+​
+m
+​
+(
+𝑸
+,
+𝒓
+)
+}
+\min\{x_{\nu}\mid x\in\varXi_{sym}(\text{\boldmath$Q$},\text{\boldmath$r$})\}
+.
+Earlier in the interval analysis, a number of numerical schemes have already used
+derivatives of the solution of system of linear algebraic equations with respect
+to matrix elements and right-hand sides (see, e. g.
+[
+1
+]
+). Below,
+we derive formulas for these derivatives taking into account the symmetric form
+of the matrix of the equation system.
+Let
+l
+l
+and
+k
+k
+be some fixed indices such that
+1
+≤
+k
+≤
+l
+≤
+n
+1\leq k\leq l\leq n
+. We rewrite
+the system of linear equations
+Q
+​
+x
+=
+r
+Qx=r
+in the expanded form
+∑
+j
+=
+1
+n
+q
+i
+​
+j
+x
+j
+=
+r
+i
+,
+i
+=
+1
+,
+2
+,
+…
+,
+n
+,
+\sum_{j=1}^{n}q_{ij}x_{j}=r_{i}\,,\quad i=1,2,\ldots,n,
+(27)
+and differentiate it with respect to
+q
+k
+​
+l
+q_{kl}
+. Since
+∂
+∂
+q
+k
+​
+l
+​
+(
+q
+i
+​
+j
+​
+x
+j
+)
+=
+∂
+q
+i
+​
+j
+∂
+q
+k
+​
+l
+​
+x
+j
++
+q
+i
+​
+j
+​
+∂
+x
+j
+∂
+q
+k
+​
+l
+,
+\dfrac{\partial}{\partial q_{kl}}(q_{ij}x_{j})=\dfrac{\partial q_{ij}}{\partial q_{kl}}x_{j}+q_{ij}\dfrac{\partial x_{j}}{\partial q_{kl}},
+where
+∂
+q
+i
+​
+j
+∂
+q
+k
+​
+l
+=
+{
+0
+,
+if
+​
+(
+i
+,
+j
+)
+≠
+(
+k
+,
+l
+)
+,
+1
+,
+if
+​
+(
+i
+,
+j
+)
+=
+(
+k
+,
+l
+)
+,
+\dfrac{\partial q_{ij}}{\partial q_{kl}}=\begin{cases}0,\quad\text{ if }\ (i,j)\neq(k,l),\\[5.69054pt]
+1,\quad\text{ if }\ (i,j)=(k,l),\end{cases}
+we get from (
+27
+)
+{
+∑
+j
+=
+1
+n
+q
+i
+​
+j
+​
+∂
+x
+j
+∂
+q
+k
+​
+l
+=
+0
+,
+if
+​
+i
+≠
+k
+​
+and
+​
+i
+≠
+l
+,
+∑
+j
+=
+1
+n
+q
+i
+​
+j
+​
+∂
+x
+j
+∂
+q
+k
+​
+l
++
+x
+l
+=
+0
+,
+if
+​
+i
+=
+k
+,
+∑
+j
+=
+1
+n
+q
+i
+​
+j
+​
+∂
+x
+j
+∂
+q
+k
+​
+l
++
+x
+k
+=
+0
+,
+if
+​
+i
+=
+l
+.
+\left\{\ \begin{array}[]{ll}\displaystyle\sum_{j=1}^{n}q_{ij}\dfrac{\partial x_{j}}{\partial q_{kl}}=0,&\text{ if }\ i\neq k\,\text{ and }\,i\neq l,\\[17.07164pt]
+\displaystyle\sum_{j=1}^{n}q_{ij}\dfrac{\partial x_{j}}{\partial q_{kl}}+x_{l}=0,&\text{ if }\ i=k,\\[17.07164pt]
+\displaystyle\sum_{j=1}^{n}q_{ij}\dfrac{\partial x_{j}}{\partial q_{kl}}+x_{k}=0,&\text{ if }\ i=l.\end{array}\right.
+Therefore, if
+∂
+x
+∂
+q
+k
+​
+l
+=
+(
+∂
+x
+1
+∂
+q
+k
+​
+l
+,
+…
+,
+∂
+x
+n
+∂
+q
+k
+​
+l
+)
+⊤
+,
+\dfrac{\partial x}{\partial q_{kl}}=\left(\dfrac{\partial x_{1}}{\partial q_{kl}},\ldots,\dfrac{\partial x_{n}}{\partial q_{kl}}\right)^{\top},
+then
+Q
+⋅
+∂
+x
+∂
+q
+k
+​
+l
+=
+(
+0
+,
+…
+,
+0
+,
+−
+x
+l
+,
+0
+,
+…
+,
+0
+,
+−
+x
+k
+,
+0
+,
+…
+,
+0
+)
+⊤
+,
+Q\cdot\dfrac{\partial x}{\partial q_{kl}}=\left(0,\ldots,0,-x_{l},0,\ldots,0,-x_{k},0,\ldots,0\right)^{\top},
+where
+(
+−
+x
+l
+)
+(-x_{l})
+is in the
+k
+k
+-th position of the vector, and
+(
+−
+x
+k
+)
+(-x_{k})
+is
+in the
+l
+l
+-th position. Hence,
+∂
+x
+∂
+q
+k
+​
+l
+=
+Q
+−
+1
+⋅
+(
+0
+,
+…
+,
+0
+,
+−
+x
+l
+,
+0
+,
+…
+,
+0
+,
+−
+x
+k
+,
+0
+,
+…
+,
+0
+)
+⊤
+.
+\dfrac{\partial x}{\partial q_{kl}}=Q^{-1}\cdot\left(0,\ldots,0,-x_{l},0,\ldots,0,-x_{k},0,\ldots,0\right)^{\top}.
+If
+Y
+=
+(
+y
+i
+​
+j
+)
+Y=(y_{ij})
+is the inverse matrix for
+Q
+Q
+, then the derivatives of the solution
+to the symmetric system of linear equation
+Q
+​
+x
+=
+r
+Qx=r
+with respect to the elements of
+the matrix are given by the formulas
+∂
+x
+∂
+q
+k
+​
+l
+=
+−
+y
+ν
+​
+k
+​
+x
+l
+−
+y
+ν
+​
+l
+​
+x
+k
+.
+\dfrac{\partial x}{\partial q_{kl}}=-y_{\nu k}x_{l}-y_{\nu l}x_{k}.
+Differentiating of equalities (
+27
+) with respect to
+r
+k
+r_{k}
+results
+in simpler relations
+{
+∑
+j
+=
+1
+n
+q
+i
+​
+j
+∂
+x
+j
+∂
+r
+k
+=
+0
+,
+if
+i
+≠
+k
+,
+∑
+j
+=
+1
+n
+q
+i
+​
+j
+∂
+x
+j
+∂
+r
+k
++
+x
+l
+=
+1
+,
+if
+i
+=
+k
+.
+\begin{cases}\ \displaystyle\sum_{j=1}^{n}q_{ij}\dfrac{\partial x_{j}}{\partial r_{k}}=0\,,\qquad\qquad\text{ if }\ i\neq k,\\[17.07164pt]
+\ \displaystyle\sum_{j=1}^{n}q_{ij}\dfrac{\partial x_{j}}{\partial r_{k}}+x_{l}=1\,,\qquad\text{ if }\ i=k.\end{cases}
+Therefore, if
+∂
+x
+∂
+r
+k
+=
+(
+∂
+x
+1
+∂
+r
+k
+,
+…
+,
+∂
+x
+n
+∂
+r
+k
+)
+⊤
+,
+\dfrac{\partial x}{\partial r_{k}}=\left(\dfrac{\partial x_{1}}{\partial r_{k}},\ldots,\dfrac{\partial x_{n}}{\partial r_{k}}\right)^{\top},
+then
+Q
+⋅
+∂
+x
+∂
+r
+k
+=
+(
+0
+,
+…
+,
+0
+,
+1
+,
+0
+,
+…
+,
+0
+)
+⊤
+,
+Q\cdot\dfrac{\partial x}{\partial r_{k}}=(0,\ldots,0,1,0,\ldots,0)^{\top},
+where
+1
+1
+is in the
+k
+k
+-th position of the vector. Hence,
+∂
+x
+∂
+r
+k
+=
+Q
+−
+1
+⋅
+(
+0
+,
+…
+,
+0
+,
+1
+,
+0
+,
+…
+,
+0
+)
+⊤
+.
+\dfrac{\partial x}{\partial r_{k}}=Q^{-1}\cdot(0,\ldots,0,1,0,\ldots,0)^{\top}.
+If
+Y
+=
+(
+y
+i
+​
+j
+)
+Y=(y_{ij})
+is, as before, the inverse matrix for
+Q
+Q
+, then the derivatives
+of the solution of the symmetric system of linear equations
+Q
+​
+x
+=
+r
+Qx=r
+with respect
+to the components of the right-hand side vector are given by the formulas
+∂
+x
+ν
+∂
+r
+k
+=
+y
+ν
+​
+k
+.
+\dfrac{\partial x_{\nu}}{\partial r_{k}}=y_{\nu k}.
+Finally, let
+𝒀
+=
+(
+𝒚
+i
+​
+j
+)
+\text{\boldmath$Y$}=(\text{\boldmath$y$}_{ij})
+be the inverse interval matrix for
+𝑸
+Q
+,
+i. e., an interval enclosure for the set of inverse matrices from
+𝑸
+Q
+,
+𝒀
+⊇
+{
+Q
+−
+1
+∣
+Q
+∈
+𝑸
+}
+,
+\text{\boldmath$Y$}\supseteq\{Q^{-1}\mid Q\in\text{\boldmath$Q$}\},
+and
+𝒙
+k
+\text{\boldmath$x$}_{k}
+and
+𝒙
+l
+\text{\boldmath$x$}_{l}
+be components of an interval vector
+𝒙
+x
+such that
+𝒙
+⊇
+Ξ
+s
+​
+y
+​
+m
+​
+(
+𝑸
+,
+𝒓
+)
+\text{\boldmath$x$}\supseteq\varXi_{sym}(\text{\boldmath$Q$},\text{\boldmath$r$})
+. Then we can take
+the following interval enclosures of the derivatives:
+∂
+x
+ν
+​
+(
+𝑸
+,
+𝒓
+)
+∂
+q
+k
+​
+l
+=
+−
+𝒚
+ν
+​
+k
+​
+𝒙
+l
+−
+𝒚
+ν
+​
+l
+​
+𝒙
+k
+,
+∂
+𝒙
+ν
+​
+(
+𝑸
+,
+𝒓
+)
+∂
+r
+k
+=
+−
+𝒚
+ν
+​
+k
+.
+\dfrac{\partial x_{\nu}(\text{\boldmath$Q$},\text{\boldmath$r$})}{\partial q_{kl}}=-\text{\boldmath$y$}_{\nu k}\text{\boldmath$x$}_{l}-\text{\boldmath$y$}_{\nu l}\text{\boldmath$x$}_{k},\qquad\dfrac{\partial\text{\boldmath$x$}_{\nu}(\text{\boldmath$Q$},\text{\boldmath$r$})}{\partial r_{k}}=-\text{\boldmath$y$}_{\nu k}.
+(28)
+To use the above results effectively, we will need to have some (rough) outer estimate
+𝒙
+x
+for the solution set and outer estimates for the elements of the inverse
+interval matrix dirung the execution of the algorithm. This complicates the algorithm
+a bit, but does not pose a big problem.
+Now, instead of triples
+(
+𝑸
+,
+𝒓
+,
+υ
+)
+(\text{\boldmath$Q$},\text{\boldmath$r$},\upsilon)
+, the working list
+ℒ
+\mathcal{L}
+of the algorithm will consist of records of the form
+(
+𝑸
+,
+𝒓
+,
+υ
+,
+𝒙
+,
+𝒀
+)
+,
+\bigl(\,\text{\boldmath$Q$},\text{\boldmath$r$},\upsilon,\text{\boldmath$x$},\text{\boldmath$Y$}\,\bigr),
+where
+𝑸
+Q
+,
+𝒓
+r
+are the interval matrix and right-hand side vector
+of the interval linear “descendant systems” obtained
+from the subdivision of the original system
+𝑨
+​
+x
+=
+𝒃
+\text{\boldmath$A$}x=\text{\boldmath$b$}
+,
+υ
+\upsilon
+is an estimate for
+min
+⁡
+{
+x
+ν
+∣
+x
+∈
+Ξ
+⁡
+(
+𝑸
+,
+𝒓
+)
+}
+\min\{\,x_{\nu}\mid x\in\varXi(\text{\boldmath$Q$},\text{\boldmath$r$})\}
+from below,
+𝒙
+x
+is an enclosure of the solution set,
+𝒀
+Y
+is an enclosure of the inverse interval matrix for
+𝑸
+Q
+.
+4.2
+Improving the subdivision process
+The PPS-method we have constructed to solve our problem is an essentially iterative
+algorithm that provides the exact answer as the limit of a sequence. But it has
+a substantial distinction from the traditional iterative methods (considered e. g.
+in computational linear algebra) in that the complete convergence, when the error
+of the approximate solution becomes sufficiently small, requires so many steps that
+usually it is never carried out in practice when solving real problems. This is caused
+by the intractability of our problem, which requires a special organization of the
+algorithm to obtain the best possible results.
+Suppose that
+ℰ
+⁡
+(
+N
+)
+\mathcal{E}(N)
+is the error in estimating the solution set at the
+N
+N
+th
+iteration of an algorithm implementing the PPS-method. Fig.
+2
+shows
+a collection of graphs of
+ℰ
+⁡
+(
+N
+)
+\mathcal{E}(N)
+, where different graphs correspond to
+different subdivision strategies.
+2
+2
+2
+The graphs at Fig.
+2
+, of course,
+are idealized and depict the functions
+ℰ
+⁡
+(
+N
+)
+\mathcal{E}(N)
+as smooth, whereas in reality
+they have a discrete “stepwise” character.
+The error function
+ℰ
+∗
+\mathcal{E}^{*}
+has a higher decrease rate than the other error functions on the number of steps
+that are actually available to us (it is marked with a vertical dashed line
+in Fig.
+2
+).
+The last point is especially important since in practice we work within a relatively
+small starting area of a large set of steps necessary for the complete convergence
+of the algorithm. The actual error we have achieved with this or that version of
+the PPS-algorithm will depend on the behavior of the error function
+ℰ
+⁡
+(
+N
+)
+\mathcal{E}(N)
+.
+According to the algorithm properties, all the functions
+ℰ
+⁡
+(
+N
+)
+\mathcal{E}(N)
+are
+descending, but the more steep is the function decrease the better accuracy
+of the result we get with the PPS-algorithm in a finite number of its steps.
+N
+E
+(
+N
+)
+E
+∗
+Figure 2:
+Error functions
+ℰ
+⁡
+(
+N
+)
+\mathcal{E}(N)
+for various subdivision strategies in PPS-methods.
+To generate subsystems, the main PPS-method selects, in each iteration, an interval
+element with the largest width from the interval system. The choice of the widest
+element is motivated by the well-known convergence result for interval global
+optimization algorithms based on “branch-and-bound” strategy (see
+[
+22
+,
+26
+]
+), which are the nearest “relatives” of the PPS-methods. But sometimes
+the strategy of selecting the widest element is not optimal in the sense that
+it does not provide the fastest convergence to the solution for “not very large”
+values of
+N
+N
+, which we can practically reach.
+Therefore, we need a better subdivision strategy for the subsystems, which would provide
+at each step a faster improvement in the estimate for
+min
+⁡
+{
+x
+ν
+∣
+x
+∈
+Ξ
+⁡
+(
+𝑸
+,
+𝒓
+)
+}
+\min\{\,x_{\nu}\mid x\in\varXi(\text{\boldmath$Q$},\text{\boldmath$r$})\}
+. One of the useful ideas that can help in this is the use of
+information about the speed of change of the objective function depending on changes
+of parameters of the system, i. e. information about its derivatives with respect
+to these parameters. For PPS-methods, this technique has been successfully applied
+in
+[
+25
+,
+28
+]
+for interval linear systems with independent parameters.
+In the following, we extend this strategy to symmetric interval linear systems.
+Let us consider two linear equations systems
+Q
+ˇ
+​
+x
+=
+r
+and
+Q
+^
+​
+x
+=
+r
+\check{Q}x=r\hskip 45.5244pt\text{ and }\hskip 45.5244pt\hat{Q}x=r
+with the symmetric regular matrices
+Q
+ˇ
+=
+(
+q
+ˇ
+i
+​
+j
+)
+\check{Q}=(\check{q}_{ij})
+and
+Q
+^
+=
+(
+q
+^
+i
+​
+j
+)
+\hat{Q}=(\hat{q}_{ij})
+such that they differ only in the
+(
+k
+,
+l
+)
+(k,l)
+-th and
+(
+l
+,
+k
+)
+(l,k)
+-th entries,
+i. e.
+q
+ˇ
+k
+​
+l
+=
+q
+ˇ
+l
+​
+k
+≠
+q
+^
+k
+​
+l
+=
+q
+^
+l
+​
+k
+\check{q}_{kl}=\check{q}_{lk}\neq\hat{q}_{kl}=\hat{q}_{lk}
+and the rest
+of the entries in
+Q
+ˇ
+\check{Q}
+and
+Q
+^
+\hat{Q}
+coincide with each other. The Lagrange
+mean-value theorem implies that the dfference between the
+ν
+\nu
+-th components
+of the solutions to these systems can be represented as follows:
+(
+Q
+ˇ
+−
+1
+​
+r
+)
+ν
+−
+(
+Q
+^
+−
+1
+​
+r
+)
+ν
+=
+∂
+x
+ν
+​
+(
+Q
+~
+,
+r
+)
+∂
+q
+k
+​
+l
+⋅
+(
+q
+ˇ
+k
+​
+l
+−
+q
+^
+k
+​
+l
+)
+(\check{Q}^{-1}r)_{\nu}-(\hat{Q}^{-1}r)_{\nu}=\dfrac{\partial x_{\nu}(\tilde{Q},r)}{\partial q_{kl}}\cdot\bigl(\,\check{q}_{kl}-\hat{q}_{kl}\,\bigr)
+(29)
+for some matrix
+Q
+~
+∈
+□
+​
+{
+Q
+ˇ
+,
+Q
+^
+}
+\tilde{Q}\in\scalebox{0.67}[0.87]{$\Box$\hskip 1.0pt}\{\check{Q},\hat{Q}\}
+. Strictly speaking,
+Q
+~
+\tilde{Q}
+belongs to the straight line segment that connects the matrices
+Q
+ˇ
+\check{Q}
+and
+Q
+^
+\hat{Q}
+, but this is not so important.
+Similarly, if the vectors
+r
+ˇ
+=
+(
+r
+ˇ
+i
+)
+\check{r}=(\check{r}_{i})
+and
+r
+^
+=
+(
+r
+^
+i
+)
+\hat{r}=(\hat{r}_{i})
+differ only in the
+k
+k
+-th component and
+r
+ˇ
+k
+<
+r
+^
+k
+\check{r}_{k}<\hat{r}_{k}
+, then it follows
+from the Lagrange mean-value theorem that
+(
+Q
+−
+1
+​
+r
+ˇ
+)
+ν
+−
+(
+Q
+−
+1
+​
+r
+^
+)
+ν
+=
+∂
+x
+ν
+​
+(
+Q
+,
+r
+~
+)
+∂
+r
+k
+⋅
+(
+r
+ˇ
+k
+−
+r
+^
+k
+)
+(Q^{-1}\check{r})_{\nu}-(Q^{-1}\hat{r})_{\nu}=\dfrac{\partial x_{\nu}(Q,\tilde{r})}{\partial r_{k}}\cdot\bigl(\,\check{r}_{k}-\hat{r}_{k}\,\bigr)
+(30)
+for some vector
+r
+~
+∈
+□
+​
+{
+r
+ˇ
+,
+r
+^
+}
+\tilde{r}\in\scalebox{0.67}[0.87]{$\Box$\hskip 1.0pt}\{\check{r},\hat{r}\}
+.
+Now, let the symmetric interval matrices
+𝑸
+ˇ
+\check{\text{\boldmath$Q$}}
+and
+𝑸
+^
+\hat{\text{\boldmath$Q$}}
+be obtained from the interval matrix
+𝑸
+=
+(
+𝒒
+i
+​
+j
+)
+\text{\boldmath$Q$}=(\text{\boldmath$q$}_{ij})
+by subdividing its
+elements
+𝒒
+k
+​
+l
+\text{\boldmath$q$}_{kl}
+and
+𝒒
+l
+​
+k
+\text{\boldmath$q$}_{lk}
+into the subintervals
+𝒒
+ˇ
+k
+​
+l
+=
+𝒒
+ˇ
+l
+​
+k
+=
+[
+𝒒
+¯
+k
+​
+l
+,
+mid
+​
+𝒒
+k
+​
+l
+]
+\check{\text{\boldmath$q$}}_{kl}=\check{\text{\boldmath$q$}}_{lk}=[\,\underline{\text{\boldmath$q$}}_{kl},\mathrm{mid}\;{\text{\boldmath$q$}_{kl}}\,]
+,
+𝒒
+^
+k
+​
+l
+=
+𝒒
+^
+l
+​
+k
+=
+[
+mid
+​
+𝒒
+k
+​
+l
+,
+𝒒
+¯
+k
+​
+l
+]
+\hat{\text{\boldmath$q$}}_{kl}=\hat{\text{\boldmath$q$}}_{lk}=[\,\mathrm{mid}\;{\text{\boldmath$q$}}_{kl},\overline{\text{\boldmath$q$}}_{kl}]
+. According these
+subsystems, we have the solutions set
+min
+⁡
+{
+x
+ν
+∣
+x
+∈
+Ξ
+⁡
+(
+𝑸
+ˇ
+,
+𝒓
+)
+}
+\min\{x_{\nu}\mid x\in\varXi(\check{\text{\boldmath$Q$}},\text{\boldmath$r$})\}
+and
+min
+⁡
+{
+x
+ν
+∣
+x
+∈
+Ξ
+⁡
+(
+𝑸
+^
+,
+𝒓
+)
+}
+\min\{x_{\nu}\mid x\in\varXi(\hat{\text{\boldmath$Q$}},\text{\boldmath$r$})\}
+with
+the same right side vector
+𝒓
+r
+. Therefore, by the continuity of these quantities,
+it follows from (
+29
+) that
+min
+⁡
+{
+x
+ν
+∣
+x
+∈
+Ξ
+⁡
+(
+𝑸
+^
+,
+𝒓
+)
+}
+−
+min
+⁡
+{
+x
+ν
+∣
+x
+∈
+Ξ
+⁡
+(
+𝑸
+ˇ
+,
+𝒓
+)
+}
+=
+∂
+x
+ν
+​
+(
+Q
+´
+,
+r
+´
+)
+∂
+q
+k
+​
+l
+⋅
+wid
+​
+𝒒
+k
+​
+l
+\min\{x_{\nu}\mid x\in\varXi(\hat{\text{\boldmath$Q$}},\text{\boldmath$r$})\}-\min\{x_{\nu}\mid x\in\varXi(\check{\text{\boldmath$Q$}},\text{\boldmath$r$})\}=\dfrac{\partial x_{\nu}(\acute{Q},\acute{r})}{\partial q_{kl}}\cdot\mathrm{wid}\;\text{\boldmath$q$}_{kl}
+(31)
+for some matrix
+Q
+´
+∈
+𝑸
+\acute{Q}\in\text{\boldmath$Q$}
+and vector
+r
+´
+∈
+𝒓
+\acute{r}\in\text{\boldmath$r$}
+.
+Similarly, let
+𝒓
+ˇ
+\check{r}
+and
+𝒓
+^
+\hat{r}
+be the interval vectors
+obtained from the interval vector
+𝒓
+r
+by subdividing its
+k
+k
+-th component into
+the endpoints
+𝒓
+¯
+k
+\underline{\text{\boldmath$r$}}_{k}
+and
+𝒓
+¯
+k
+\overline{\text{\boldmath$r$}}_{k}
+, that is,
+𝒓
+ˇ
+k
+=
+𝒓
+¯
+k
+\check{\text{\boldmath$r$}}_{k}=\underline{\text{\boldmath$r$}}_{k}
+,
+𝒓
+^
+k
+=
+𝒓
+¯
+k
+\hat{\text{\boldmath$r$}}_{k}=\overline{\text{\boldmath$r$}}_{k}
+. We have again
+min
+⁡
+{
+x
+ν
+∣
+x
+∈
+Ξ
+⁡
+(
+𝑸
+,
+𝒓
+^
+)
+}
+−
+min
+⁡
+{
+x
+ν
+∣
+x
+∈
+Ξ
+⁡
+(
+𝑸
+,
+𝒓
+ˇ
+)
+}
+=
+∂
+x
+ν
+​
+(
+Q
+`
+,
+r
+`
+)
+∂
+r
+k
+⋅
+wid
+​
+𝒓
+k
+\min\{x_{\nu}\mid x\in\varXi(\text{\boldmath$Q$},\hat{\text{\boldmath$r$}})\}-\min\{x_{\nu}\mid x\in\varXi(\text{\boldmath$Q$},\check{\text{\boldmath$r$}})\}=\dfrac{\partial x_{\nu}(\grave{Q},\grave{r})}{\partial r_{k}}\cdot\mathrm{wid}\;\text{\boldmath$r$}_{k}
+(32)
+for some matrix
+Q
+`
+∈
+𝑸
+\grave{Q}\in\text{\boldmath$Q$}
+and vector
+r
+`
+∈
+𝒓
+\grave{r}\in\text{\boldmath$r$}
+. Hence,
+the value of the product of the width of an interval element from either
+𝑸
+Q
+or
+𝒓
+r
+by the absolute value of the interval extension of the corresponding derivative
+may serve, in a sense, as a local measure of how the subdivision of the element affects
+min
+⁡
+{
+x
+ν
+∣
+x
+∈
+Ξ
+⁡
+(
+𝑸
+,
+𝒓
+)
+}
+\min\{x_{\nu}\mid x\in\varXi(\text{\boldmath$Q$},\text{\boldmath$r$})\}
+and the size of the solution set.
+Therefore, in order to reduce the size of the solution set
+Ξ
+⁡
+(
+𝑸
+,
+𝒓
+)
+\varXi(\text{\boldmath$Q$},\text{\boldmath$r$})
+to the maximum extent, we need to subdivide such elements for which the quantities
+(
+31
+) or (
+32
+) have the maximum value.
+Overall, to increase the convergence rate of the PPS-method, we recommend to subdivide
+the leading symmetric interval systems along the elements on which the maximum of the values
+|
+∂
+x
+ν
+​
+(
+𝑸
+,
+𝒓
+)
+∂
+q
+i
+​
+j
+|
+⋅
+wid
+​
+𝒒
+i
+​
+j
+,
+|
+∂
+x
+ν
+​
+(
+𝑸
+,
+𝒓
+)
+∂
+r
+i
+|
+⋅
+wid
+​
+𝒓
+i
+\bigg|\dfrac{\partial x_{\nu}(\text{\boldmath$Q$},\text{\boldmath$r$})}{\partial q_{ij}}\bigg|\cdot\mathrm{wid}\;{\text{\boldmath$q$}_{ij}},\qquad\bigg|\dfrac{\partial x_{\nu}(\text{\boldmath$Q$},\text{\boldmath$r$})}{\partial r_{i}}\bigg|\cdot\mathrm{wid}\;{\text{\boldmath$r$}_{i}}
+(33)
+i
+,
+j
+=
+1
+,
+2
+,
+…
+,
+n
+i,j=1,2,\ldots,n
+, is attained, that is, along the element providing the maximal
+product of width by the derivative estimate. Note that in order for the system to remain
+symmetric, after determining the subdivided element, its symmetric element should also
+be subdivided, if this element is selected in the matrix of the system.
+4.3
+Cleaning the working list
+During the execution of PPS-methods, the size of the working lists that they generate
+may become large. Processing such lists is laborious and can take much time, which
+slows down the overall speed of the algorithm. At the same time, some subsystems of
+the original interval system that the working list stores never becomes leading records
+and thus will not effect the execution of the algorithm. We will call such subsystems,
+as well as the corresponding records,
+unpromising
+.
+To improve the overall efficiency of the algorithm, it makes sense to design and implement
+a special procedure that reduces the size of the working list
+ℒ
+\mathcal{L}
+by detecting
+the unpromising records and deleting them from
+ℒ
+\mathcal{L}
+. This can be done through
+using the upper estimate of the sought-for minimum, as described for interval global
+optimization methods in
+[
+10
+,
+11
+]
+and other works. In the context
+of PPS-methods, that was developed in
+[
+25
+,
+27
+,
+28
+]
+. If
+ω
+\omega
+is an upper bound of the minimum, then any subsystem
+𝑸
+​
+x
+=
+𝒓
+\text{\boldmath$Q$}x=\text{\boldmath$r$}
+, such that
+Υ
+⁡
+(
+𝑸
+,
+𝒓
+)
+>
+ω
+,
+\varUpsilon(\text{\boldmath$Q$},\text{\boldmath$r$})>\omega,
+(34)
+cannot become the leading subsystem, and deleting it from the working list
+ℒ
+\mathcal{L}
+in no way affects the results of the algorithm.
+Removing such unpromising records from the working list will be called its
+cleaning
+.
+It reduces the size of the working list and lessens the amount of memory used, which
+facilitates faster execution of the algorithm.
+In the interval global optimization algorithms, the upper estimate
+ω
+\omega
+is usually
+taken as the minimum of values of the objective function at various points from the domain
+of definition. In our situation, we have to compute, apart from the interval enclosures
+of the solution sets to subsystems, point solutions to some point systems within
+the interval subsystems. Solving the midpoint systems is, probably, the best choice
+from the general consideration, if we do not have any additional information about
+the location of the minimum. So, at each step of the algorithm, in addition to estimating
+min
+⁡
+{
+x
+ν
+∣
+x
+∈
+Ξ
+}
+\min\{\,x_{\nu}\mid x\in\varXi\,\}
+for each partitioned systems
+𝑸
+′
+​
+x
+=
+𝒓
+′
+\text{\boldmath$Q$}^{\prime}x=\text{\boldmath$r$}^{\prime}
+and
+𝑸
+′′
+​
+x
+=
+𝒓
+′′
+\text{\boldmath$Q$}^{\prime\prime}x=\text{\boldmath$r$}^{\prime\prime}
+, we will compute solutions to the point systems
+(
+mid
+​
+𝑸
+′
+)
+​
+x
+′
+=
+mid
+​
+𝒓
+′
+,
+(
+mid
+​
+𝑸
+′′
+)
+​
+x
+′′
+=
+mid
+​
+𝒓
+′′
+.
+(\mathrm{mid}\;\text{\boldmath$Q$}^{\prime})\,x^{\prime}=\mathrm{mid}\;\text{\boldmath$r$}^{\prime},\hskip 65.44133pt(\mathrm{mid}\;\text{\boldmath$Q$}^{\prime\prime})\,x^{\prime\prime}=\mathrm{mid}\;\text{\boldmath$r$}^{\prime\prime}.
+(35)
+Then we assign
+ω
+←
+min
+⁡
+{
+x
+ν
+′
+,
+x
+ν
+′′
+,
+ω
+}
+,
+\omega\leftarrow\min\{x^{\prime}_{\nu},x^{\prime\prime}_{\nu},\omega\},
+i. e. the new upper estimate is taken as the minimum of the previous value of
+ω
+\omega
+and two newly computed values
+x
+ν
+′
+x^{\prime}_{\nu}
+and
+x
+ν
+′′
+x^{\prime\prime}_{\nu}
+. Then the upper estimate
+ω
+\omega
+can be used in two ways.
+First, we can test all newly generated subsystems by the inequality (
+34
+)
+before inserting them into the working list
+ℒ
+\mathcal{L}
+. If a subsystem satisfies
+inequality (
+34
+), then we “forget” about it, that is, do not put it
+into the working list.
+Second, we can specially arrange looking through the working list
+ℒ
+\mathcal{L}
+and
+checking inequality (
+34
+), which was called “cleaning the working
+list”. This procedure is time consuming, and it makes sense to do it not at every
+step of the algorithm, but after several steps, when the unpromising records accumulate.
+Yet another option is to fix a positive integer number
+M
+M
+and make cleaning of the
+working list
+ℒ
+\mathcal{L}
+at every
+M
+M
+-th step of the algorithm in which the change
+of the upper estimate
+ω
+\omega
+occurred.
+4.4
+An overall algorithm
+The pseudo-code in Table
+2
+below summarizes the modifications of
+the PPS-methods, developed in the preceding subsections, for outer estimation
+of the solution set sets to symmetric interval linear systems.
+On input, it requires the same information as the simplest PPS-algorithm from Table 1:
+∙
+\bullet
+a symmetric interval linear system
+𝑨
+​
+x
+=
+𝒃
+\text{\boldmath$A$}x=\text{\boldmath$b$}
+,
+∙
+\bullet
+a number
+ν
+∈
+{
+1
+,
+2
+,
+…
+,
+n
+}
+\nu\in\{1,2,\ldots,n\}
+of the component to be estimated,
+∙
+\bullet
+a method
+Encl
+that computes the estimate
+Υ
+\varUpsilon
+according
+to the rule (
+18
+),
+∙
+\bullet
+a precision constant
+ϵ
+>
+0
+\,\epsilon>0
+.
+On output, we get an estimate
+Z
+Z
+from below for
+min
+⁡
+{
+x
+ν
+∣
+x
+∈
+Ξ
+s
+​
+y
+​
+m
+​
+(
+𝑨
+,
+𝒃
+)
+}
+\,\min\{\,x_{\nu}\mid x\in\varXi_{sym}(\text{\boldmath$A$},\text{\boldmath$b$})\,\}
+.
+Table 2:
+The modified PPS-method for symmetric interval systems
+assign
+𝑸
+←
+𝑨
+\,\text{\boldmath$Q$}\leftarrow\text{\boldmath$A$}\,
+and
+𝒓
+←
+𝒃
+\,\text{\boldmath$r$}\leftarrow\text{\boldmath$b$}\,
+;
+compute the estimate
+υ
+←
+Υ
+⁡
+(
+𝑸
+,
+𝒓
+)
+\upsilon\leftarrow\varUpsilon(\text{\boldmath$Q$},\text{\boldmath$r$})
+;
+initialize the working list
+ℒ
+←
+{
+(
+𝑸
+,
+𝒓
+,
+υ
+,
+𝒀
+,
+𝒙
+)
+}
+\mathcal{L}\leftarrow\bigl\{\,(\text{\boldmath$Q$},\text{\boldmath$r$},\upsilon,\text{\boldmath$Y$},\text{\boldmath$x$})\,\bigr\}
+;
+DO WHILE
+(
+(
+maximum width of the elements from
+𝑸
+and
+𝒓
+)
+≤
+ϵ
+)
+\bigl((\text{ maximum width of the elements from }\text{\boldmath$Q$}\text{ and }\text{\boldmath$r$}\,)\,\leq\;\epsilon\bigr)
+using formulas (
+28
+), we compute interval enclosures for
+∂
+x
+ν
+​
+(
+𝑸
+,
+𝒓
+)
+∂
+q
+i
+​
+j
+and
+∂
+x
+ν
+​
+(
+𝑸
+,
+𝒓
+)
+∂
+r
+i
+\displaystyle\frac{\partial x_{\nu}(\text{\boldmath$Q$},\text{\boldmath$r$})}{\partial q_{ij}}\hskip 18.49988pt\mbox{ and }\hskip 18.49988pt\frac{\partial x_{\nu}(\text{\boldmath$Q$},\text{\boldmath$r$})}{\partial r_{i}}
+that correspond to interval elements
+𝒒
+i
+​
+j
+\text{\boldmath$q$}_{ij}
+and
+𝒓
+i
+\text{\boldmath$r$}_{i}
+with nonzero width;
+“squeeze”, according to (
+24
+)–(
+25
+),
+elements from
+𝑸
+Q
+and
+𝒓
+r
+for which
+the monotonicity of
+x
+ν
+x_{\nu}
+with respect to
+q
+i
+​
+j
+q_{ij}
+and
+r
+i
+r_{i}
+was revealed;
+in the matrix
+𝑸
+=
+(
+𝒒
+i
+​
+j
+)
+\text{\boldmath$Q$}=(\,\text{\boldmath$q$}_{ij})
+and vector
+𝒓
+=
+(
+𝒓
+i
+)
+\text{\boldmath$r$}=(\,\text{\boldmath$r$}_{i})
+,
+we choose the interval
+AAA
+element
+𝒔
+s
+which corresponds to the maximum product
+|
+∂
+x
+ν
+​
+(
+𝑸
+,
+𝒓
+)
+∂
+q
+i
+​
+j
+|
+⋅
+wid
+​
+𝒒
+i
+​
+j
+,
+|
+∂
+x
+ν
+​
+(
+𝑸
+,
+𝒓
+)
+∂
+r
+i
+|
+⋅
+wid
+​
+𝒓
+i
+,
+i
+,
+j
+∈
+{
+1
+,
+2
+,
+…
+,
+n
+}
+;
+\displaystyle\left|\;\frac{\partial x_{\nu}(\text{\boldmath$Q$},\text{\boldmath$r$})}{\partial q_{ij}}\;\right|\cdot\mathrm{wid}\;\text{\boldmath$q$}_{ij},\ \left|\;\frac{\partial x_{\nu}(\text{\boldmath$Q$},\text{\boldmath$r$})}{\partial r_{i}}\;\right|\cdot\mathrm{wid}\;\text{\boldmath$r$}_{i},\hskip 9.24994pti,j\in\{\,1,2,\ldots,n\,\};
+generate the interval descendant systems
+𝑸
+′
+​
+x
+=
+𝒓
+′
+\text{\boldmath$Q$}^{\prime}x=\text{\boldmath$r$}^{\prime}
+and
+𝑸
+′′
+​
+x
+=
+𝒓
+′′
+\text{\boldmath$Q$}^{\prime\prime}x=\text{\boldmath$r$}^{\prime\prime}
+:
+if
+𝒔
+=
+𝒒
+k
+​
+l
+\text{\boldmath$s$}=\text{\boldmath$q$}_{kl}
+for some
+k
+,
+l
+∈
+{
+1
+,
+2
+,
+…
+,
+n
+}
+k,l\in\{\,1,2,\ldots,n\,\}
+,
+then assign
+𝒒
+i
+​
+j
+′
+←
+𝒒
+i
+​
+j
+′′
+←
+𝒒
+i
+​
+j
+\text{\boldmath$q$}^{\prime}_{ij}\leftarrow\text{\boldmath$q$}^{\prime\prime}_{ij}\leftarrow\text{\boldmath$q$}_{ij}
+for
+(
+i
+,
+j
+)
+≠
+(
+k
+,
+l
+)
+(i,j)\neq(k,l)
+or
+(
+i
+,
+j
+)
+≠
+(
+l
+,
+k
+)
+(i,j)\neq(l,k)
+,
+𝒒
+l
+​
+k
+′
+←
+𝒒
+k
+​
+l
+′
+←
+[
+𝒒
+¯
+k
+​
+l
+,
+mid
+​
+𝒒
+k
+​
+l
+]
+\text{\boldmath$q$}^{\prime}_{lk}\leftarrow\text{\boldmath$q$}^{\prime}_{kl}\leftarrow[\;\underline{\text{\boldmath$q$}}_{kl},\mathrm{mid}\;{\text{\boldmath$q$}}_{kl}\,]
+,
+𝒒
+l
+​
+k
+′′
+←
+𝒒
+k
+​
+l
+′′
+←
+[
+mid
+​
+𝒒
+k
+​
+l
+,
+𝒒
+¯
+k
+​
+l
+]
+\text{\boldmath$q$}^{\prime\prime}_{lk}\leftarrow\text{\boldmath$q$}^{\prime\prime}_{kl}\leftarrow[\;\mathrm{mid}\;{\text{\boldmath$q$}}_{kl},\overline{\text{\boldmath$q$}}_{kl}\,]
+,
+𝒓
+′
+←
+𝒓
+′′
+←
+𝒓
+\text{\boldmath$r$}^{\prime}\leftarrow\text{\boldmath$r$}^{\prime\prime}\leftarrow\text{\boldmath$r$}
+;
+if
+𝒔
+=
+𝒓
+k
+\text{\boldmath$s$}=\text{\boldmath$r$}_{k}
+for some
+k
+∈
+{
+1
+,
+2
+,
+…
+,
+n
+}
+k\in\{\,1,2,\ldots,n\,\}
+,
+then assign
+𝑸
+′
+←
+𝑸
+′′
+←
+𝑸
+\text{\boldmath$Q$}^{\prime}\leftarrow\text{\boldmath$Q$}^{\prime\prime}\leftarrow\text{\boldmath$Q$}
+,
+𝒓
+k
+′
+←
+𝒓
+¯
+k
+\text{\boldmath$r$}^{\prime}_{k}\leftarrow\underline{\text{\boldmath$r$}}_{k}
+,
+𝒓
+k
+′′
+←
+𝒓
+¯
+k
+\text{\boldmath$r$}^{\prime\prime}_{k}\leftarrow\overline{\text{\boldmath$r$}}_{k}
+,
+𝒓
+i
+′
+←
+𝒓
+i
+′′
+←
+𝒓
+i
+\text{\boldmath$r$}^{\prime}_{i}\leftarrow\text{\boldmath$r$}^{\prime\prime}_{i}\leftarrow\text{\boldmath$r$}_{i}
+for
+i
+≠
+k
+i\neq k
+;
+compute the estimates
+υ
+′
+←
+Υ
+⁡
+(
+𝑸
+′
+,
+𝒓
+′
+)
+\upsilon^{\prime}\leftarrow\varUpsilon(\text{\boldmath$Q$}^{\prime},\text{\boldmath$r$}^{\prime})
+and
+υ
+′′
+←
+Υ
+⁡
+(
+𝑸
+′′
+,
+𝒓
+′′
+)
+\upsilon^{\prime\prime}\leftarrow\varUpsilon(\text{\boldmath$Q$}^{\prime\prime},\text{\boldmath$r$}^{\prime\prime})
+;
+compute interval enclosures for the “inverse interval matrices”
+𝒀
+′
+⊇
+(
+𝑸
+′
+)
+−
+1
+\text{\boldmath$Y$}^{\prime}\supseteq(\,\text{\boldmath$Q$}^{\prime})^{-1}
+and
+𝒀
+′
+⊇
+(
+𝑸
+′
+)
+−
+1
+\text{\boldmath$Y$}^{\prime}\supseteq(\,\text{\boldmath$Q$}^{\prime})^{-1}
+;
+compute the estimates
+Υ
+⁡
+(
+mid
+​
+𝑸
+′
+,
+mid
+​
+𝒓
+′
+)
+\varUpsilon(\mathrm{mid}\;\text{\boldmath$Q$}^{\prime},\mathrm{mid}\;\text{\boldmath$r$}^{\prime})
+and
+Υ
+⁡
+(
+mid
+​
+𝑸
+′′
+,
+mid
+​
+𝒓
+′′
+)
+\varUpsilon(\mathrm{mid}\;\text{\boldmath$Q$}^{\prime\prime},\mathrm{mid}\;\text{\boldmath$r$}^{\prime\prime})
+,
+assign
+μ
+←
+min
+⁡
+{
+Υ
+⁡
+(
+mid
+​
+𝑸
+′
+,
+mid
+​
+𝒓
+′
+)
+,
+Υ
+⁡
+(
+mid
+​
+𝑸
+′′
+,
+mid
+​
+𝒓
+′′
+)
+}
+\mu\leftarrow\min\{\,\varUpsilon(\mathrm{mid}\;\text{\boldmath$Q$}^{\prime},\mathrm{mid}\;\text{\boldmath$r$}^{\prime}),\varUpsilon(\mathrm{mid}\;\text{\boldmath$Q$}^{\prime\prime},\mathrm{mid}\;\text{\boldmath$r$}^{\prime\prime})\,\}
+;
+delete the late leading record
+(
+𝑸
+,
+𝒓
+,
+υ
+,
+𝒀
+,
+𝒙
+)
+(\text{\boldmath$Q$},\text{\boldmath$r$},\upsilon,\text{\boldmath$Y$},\text{\boldmath$x$})
+from the list
+ℒ
+\mathcal{L}
+;
+if
+υ
+′
+≤
+ω
+\upsilon^{\prime}\leq\omega
+, then put the record
+(
+𝑸
+′
+,
+𝒓
+′
+,
+υ
+′
+,
+𝒀
+′
+,
+𝒙
+′
+)
+(\text{\boldmath$Q$}^{\prime},\text{\boldmath$r$}^{\prime},\upsilon^{\prime},\text{\boldmath$Y$}^{\prime},\text{\boldmath$x$}^{\prime})
+into the list
+ℒ
+\mathcal{L}
+keeping its ordering with respect to the third field;
+if
+υ
+′′
+≤
+ω
+\upsilon^{\prime\prime}\leq\omega
+, then put the record
+(
+𝑸
+′′
+,
+𝒓
+′′
+,
+υ
+′′
+,
+𝒀
+′′
+,
+𝒙
+′′
+)
+(\text{\boldmath$Q$}^{\prime\prime},\text{\boldmath$r$}^{\prime\prime},\upsilon^{\prime\prime},\text{\boldmath$Y$}^{\prime\prime},\text{\boldmath$x$}^{\prime\prime})
+into the list
+ℒ
+\mathcal{L}
+keeping its ordering with respect to the third field;
+if
+ω
+>
+μ
+\omega>\mu
+, then assign
+ω
+←
+μ
+\omega\leftarrow\mu
+and clean the working list
+ℒ
+\mathcal{L}
+: deleting
+from it all such records
+(
+𝑸
+,
+𝒓
+,
+υ
+,
+𝒀
+,
+𝒙
+)
+(\text{\boldmath$Q$},\text{\boldmath$r$},\upsilon,\text{\boldmath$Y$},\text{\boldmath$x$})
+,
+that
+υ
+>
+ω
+\upsilon>\omega
+;
+denote the first record of the working list
+ℒ
+\mathcal{L}
+by
+(
+𝑸
+,
+𝒓
+,
+υ
+,
+𝒀
+,
+𝒙
+)
+(\text{\boldmath$Q$},\text{\boldmath$r$},\upsilon,\text{\boldmath$Y$},\text{\boldmath$x$})
+;
+END DO
+Z
+←
+υ
+Z\leftarrow\upsilon
+;
+The worklist
+ℒ
+\mathcal{L}
+of the algorithm from Table
+2
+consists of
+five-membered records of the form
+(
+𝑸
+,
+𝒓
+,
+Υ
+⁡
+(
+𝑸
+,
+𝒓
+)
+,
+𝒀
+,
+𝒙
+)
+,
+\bigl(\,\text{\boldmath$Q$},\text{\boldmath$r$},\varUpsilon(\text{\boldmath$Q$},\text{\boldmath$r$}),\text{\boldmath$Y$},\text{\boldmath$x$}\,\bigr),
+and the meaning and purpose of the individual members of this five was explained
+in the previous subsections (see, in particular, §
+4.1
+). To get started
+with this algorithm, we need
+∙
+\bullet
+find preliminary rough enclosures for the united solution sets of the initial interval
+system and the “inverse interval matrix”, i. e., compute
+𝒙
+⊇
+Ξ
+⁡
+(
+𝑨
+,
+𝒃
+)
+\text{\boldmath$x$}\supseteq\varXi(\text{\boldmath$A$},\text{\boldmath$b$})
+and
+𝒀
+⊇
+𝑨
+−
+1
+\text{\boldmath$Y$}\supseteq\text{\boldmath$A$}^{-1}
+,
+∙
+\bullet
+put
+Υ
+⁡
+(
+𝑨
+,
+𝒃
+)
+←
+𝒙
+¯
+\varUpsilon(\text{\boldmath$A$},\text{\boldmath$b$})\leftarrow\underline{\text{\boldmath$x$}}\,
+and
+ω
+←
++
+∞
+\,\omega\leftarrow+\,\infty
+,
+∙
+\bullet
+initialize the working list
+ℒ
+\mathcal{L}
+with the record
+(
+𝑨
+,
+𝒃
+,
+𝒙
+¯
+,
+𝒀
+,
+𝒙
+)
+(\,\text{\boldmath$A$},\text{\boldmath$b$},\underline{\text{\boldmath$x$}},\text{\boldmath$Y$},\text{\boldmath$x$}\,)
+.
+To sum up, the algorithm described in Table 2 and applied to the auxiliary symmetric
+interval linear system (
+12
+) in order to solve the interval linear
+least-squares problem (
+6
+) for the system
+𝑨
+​
+x
+=
+𝒃
+\text{\boldmath$A$}x=\text{\boldmath$b$}
+will be called
+ILSQ-PPS method
+.
+5
+Numerical tests
+In this section, we present results demonstrating the work of the ILSQ-PPS algorithm
+in a number of test problems. The ILSQ-PPS method was implemented using the interval
+package under Octave
+[
+14
+]
+on a laptop computer with
+Intel
+®
+Core i5-3337U CPU at 1.8 GHz and 6 GB RAM.
+Example 1
+Let us consider an interval
+3
+×
+2
+3\times 2
+-system
+(
+[
+0
+,
+10
+]
+2
+−
+1
+3
+3
+−
+2
+)
+​
+(
+x
+1
+x
+2
+)
+=
+(
+10
+−
+20
+0
+)
+\begin{pmatrix}[0,10]&2\\
+-1&3\\
+3&-2\end{pmatrix}\,\begin{pmatrix}x_{1}\\[5.69054pt]
+x_{2}\end{pmatrix}=\begin{pmatrix}10\\
+-20\\
+0\end{pmatrix}
+(36)
+with only one interval element in the position
+(
+1
+,
+1
+)
+(1,1)
+.
+Its least squares solution set can be constructed analytically, if we reformulate
+the system in a parametric form as
+(
+t
+2
+−
+1
+3
+3
+−
+2
+)
+​
+(
+x
+1
+x
+2
+)
+=
+(
+10
+−
+20
+0
+)
+,
+\begin{pmatrix}t&2\\
+-1&3\\
+3&-2\end{pmatrix}\,\begin{pmatrix}x_{1}\\[5.69054pt]
+x_{2}\end{pmatrix}=\begin{pmatrix}10\\
+-20\\
+0\end{pmatrix},
+where
+t
+∈
+[
+0
+,
+10
+]
+t\in[0,10]
+. Its normal linear system is
+(
+t
+2
++
+10
+2
+​
+t
+−
+9
+2
+​
+t
+−
+9
+17
+)
+​
+(
+x
+1
+x
+2
+)
+=
+(
+10
+​
+t
++
+20
+−
+40
+)
+.
+\begin{pmatrix}t^{2}+10&2t-9\\[5.69054pt]
+2t-9&17\end{pmatrix}\,\begin{pmatrix}x_{1}\\[5.69054pt]
+x_{2}\end{pmatrix}=\begin{pmatrix}10t+20\\[5.69054pt]
+-40\end{pmatrix}.
+(37)
+Therefore, according to Cramer’s rule, we can express the components of the solution
+vector
+x
+⁡
+(
+t
+)
+x(t)
+to (
+37
+):
+x
+1
+​
+(
+t
+)
+\displaystyle x_{1}(t)
+=
+250
+​
+t
+−
+20
+13
+​
+t
+2
++
+36
+​
+t
++
+89
+,
+\displaystyle=\frac{250t-20}{13t^{2}+36t+89},
+x
+2
+​
+(
+t
+)
+\displaystyle x_{2}(t)
+=
+−
+60
+​
+t
+2
++
+50
+​
+t
+−
+220
+13
+​
+t
+2
++
+36
+​
+t
++
+89
+.
+\displaystyle=\frac{-60t^{2}+50t-220}{13t^{2}+36t+89}.
+(38)
+Figure 3:
+The least squares solution set to the interval linear system (
+36
+).
+The graph of this parametric line is depicted in Fig.
+3
+, and it
+coincides with the pictures of this solution set obtained in other ways. Now, if
+we implement ILSQ-PPS method for system (
+36
+), this yields the enclosure
+(
+[
+−
+0.2247
+,
+2.3314
+]
+[
+−
+3.2704
+,
+−
+1.6230
+]
+)
+,
+\begin{pmatrix}[-0.2247,2.3314]\\[5.69054pt]
+[-3.2704,-1.6230]\end{pmatrix},
+which is an optimal outer estimation for Fig.
+3
+.
+Example 2
+We consider a
+6
+×
+2
+6\times 2
+-system
+𝑨
+𝒙
+=
+𝒃
+\text{\boldmath$A$}\text{\boldmath$x$}=\text{\boldmath$b$}
+from
+[
+9
+]
+where
+𝑨
+=
+(
+[
+0.75
+,
+1.25
+]
+1
+[
+1.75
+,
+2.25
+]
+1
+[
+4.75
+,
+5.25
+]
+1
+[
+5.75
+,
+6.25
+]
+1
+[
+8.75
+,
+9.25
+]
+1
+[
+9.75
+,
+10.25
+]
+1
+)
+,
+𝒃
+=
+(
+[
+2.25
+,
+2.75
+]
+[
+1.25
+,
+1.75
+]
+[
+3.25
+,
+3.75
+]
+[
+4.25
+,
+4.75
+]
+[
+7.25
+,
+7.75
+]
+[
+6.25
+,
+6.75
+]
+)
+.
+\text{\boldmath$A$}=\begin{pmatrix}[0.75,1.25]&1\\[5.69054pt]
+[1.75,2.25]&1\\[5.69054pt]
+[4.75,5.25]&1\\[5.69054pt]
+[5.75,6.25]&1\\[5.69054pt]
+[8.75,9.25]&1\\[5.69054pt]
+[9.75,10.25]&1\end{pmatrix},\hskip 65.44133pt\text{\boldmath$b$}=\begin{pmatrix}[2.25,2.75]\\[5.69054pt]
+[1.25,1.75]\\[5.69054pt]
+[3.25,3.75]\\[5.69054pt]
+[4.25,4.75]\\[5.69054pt]
+[7.25,7.75]\\[5.69054pt]
+[6.25,6.75]\end{pmatrix}.
+(39)
+This system is obtained by “uniform intervalization” from the point linear
+least-squares problem with the following data:
+A
+=
+(
+1
+1
+2
+1
+5
+1
+6
+1
+9
+1
+10
+1
+)
+,
+b
+=
+(
+2.5
+1.5
+3.5
+4.5
+7.5
+6.5
+)
+.
+A=\begin{pmatrix}1&1\\[5.69054pt]
+2&1\\[5.69054pt]
+5&1\\[5.69054pt]
+6&1\\[5.69054pt]
+9&1\\[5.69054pt]
+10&1\end{pmatrix},\hskip 65.44133ptb=\begin{pmatrix}2.5\\[5.69054pt]
+1.5\\[5.69054pt]
+3.5\\[5.69054pt]
+4.5\\[5.69054pt]
+7.5\\[5.69054pt]
+6.5\end{pmatrix}.
+(40)
+In the article
+[
+9
+]
+, D. Gay presents a computational approach for estimation
+of the set of least squares solution (
+10
+). The essence of his approach
+is the use of the first order approximation of the solution to the problem (similar
+to the simplest sensitivity analysis) combined with the monotonicity examination.
+At the final stage, a set of endpoints within the interval matrix and right-hand side
+is taken to produce the extreme values of the solution, thus constructing the lower
+and upper bounds of the enclosure.
+The result of the above approach applied to system (
+39
+) in
+[
+9
+]
+is the following enclosure
+(
+[
+0.47
+,
+0.736
+]
+[
+0.205
+,
+1.829
+]
+)
+\begin{pmatrix}[0.47,0.736]\\[5.69054pt]
+[0.205,1.829]\end{pmatrix}
+while the result of our method is more narrow estimate for the solution set
+of (
+39
+):
+(
+[
+0.5056
+,
+0.7118
+]
+[
+0.3363
+,
+1.6503
+]
+)
+.
+\begin{pmatrix}[0.5056,0.7118]\\[5.69054pt]
+[0.3363,1.6503]\end{pmatrix}.
+Example 3
+Let us consider a
+3
+×
+2
+3\times 2
+-system
+𝑨
+​
+x
+=
+𝒃
+\text{\boldmath$A$}x=\text{\boldmath$b$}
+proposed by A.H. Bentbib
+in
+[
+4
+]
+, such that
+𝑨
+=
+(
+[
+0.1
+,
+0.3
+]
+[
+0.9
+,
+1.1
+]
+[
+8.9
+,
+9.1
+]
+[
+0.4
+,
+0.6
+]
+[
+0.9
+,
+1.1
+]
+[
+6.9
+,
+7.1
+]
+)
+,
+𝒃
+=
+(
+[
+0.8
+,
+1.2
+]
+[
+−
+0.2
+,
+0.2
+]
+[
+1.8
+,
+2.2
+]
+)
+,
+\text{\boldmath$A$}=\begin{pmatrix}[0.1,0.3]&[0.9,1.1]\\[5.69054pt]
+[8.9,9.1]&[0.4,0.6]\\[5.69054pt]
+[0.9,1.1]&[6.9,7.1]\end{pmatrix},\hskip 65.44133pt\text{\boldmath$b$}=\begin{pmatrix}[0.8,1.2]\\[5.69054pt]
+[-0.2,0.2]\\[5.69054pt]
+[1.8,2.2]\end{pmatrix},
+(41)
+and compare the result obtained in
+[
+4
+]
+with that produced by ILSQ-PPS method.
+For the solution of the interval linear least squares problem, the article
+[
+4
+]
+develops an interval extension of QR-factorization based on Householder transformations,
+and the technique gives, for system (
+41
+), the interval box
+(
+[
+−
+0.0558
+,
+0.0232
+]
+[
+0.2560
+,
+0.3486
+]
+)
+.
+\begin{pmatrix}[-0.0558,0.0232]\\[5.69054pt]
+[0.2560,0.3486]\end{pmatrix}.
+(42)
+It is the best one among several results produced by various possible approaches to
+the interval linear least squares problem compared in
+[
+4
+]
+. With our ILSQ-PPS
+method, we obtain the box
+(
+[
+−
+0.0465
+,
+0.0126
+]
+[
+0.2616
+,
+0.3454
+]
+)
+\begin{pmatrix}[-0.0465,0.0126]\\[5.69054pt]
+[0.2616,0.3454]\end{pmatrix}
+that has a smaller width as compared to the Bentbib’s result (
+42
+).
+Next, let us replace, in system (
+41
+), the right-hand side
+𝒃
+b
+with the vector
+𝒃
+′
+=
+(
+[
+0.8
+,
+1.2
+]
+[
+0.3
+,
+0.7
+]
+[
+6.8
+,
+7.2
+]
+)
+.
+\text{\boldmath$b$}^{\prime}=\begin{pmatrix}[0.8,1.2]\\[5.69054pt]
+[0.3,0.7]\\[5.69054pt]
+[6.8,7.2]\end{pmatrix}.
+We thus obtain an interval system from the article
+[
+23
+]
+, where J. Rohn
+considers a generalization, to overdetermined interval linear systems of equations,
+of the Hansen-Blick-Rohn method for enclosing the united solution sets. The united
+solution set for the interval system of equations is always included in the set
+of the least squares solutions (see
+[
+29
+]
+), and this is why we can compare
+the results obtained by our ILSQ-PPS method with those presented in
+[
+23
+]
+.
+The Rohn’s method gives
+(
+[
+−
+0.0372
+,
+0.0372
+]
+[
+0.9471
+,
+1.0548
+]
+)
+,
+\begin{pmatrix}[-0.0372,0.0372]\\[5.69054pt]
+[0.9471,1.0548]\end{pmatrix},
+(43)
+while the result of ILSQ-PPS method is
+(
+[
+−
+0.0375
+,
+0.0363
+]
+[
+0.9467
+,
+1.0543
+]
+)
+.
+\begin{pmatrix}[-0.0375,0.0363]\\[5.69054pt]
+[0.9467,1.0543]\end{pmatrix}.
+We can see that the upper endpoints of both components have been improved in the above
+box, although the least squares solution set is usually wider than the united solution
+set, which is enclosed by (
+43
+).
+Example 4
+Consider an interval
+3
+×
+2
+3\times 2
+-system of linear algebraic equations
+(
+[
+0
+,
+2
+]
+2
+−
+1
+[
+3
+,
+5
+]
+5
+−
+2
+)
+​
+(
+x
+1
+x
+2
+)
+=
+(
+−
+3
+5
+7
+)
+\left(\begin{array}[]{@{\,}cc@{\,}}[0,2]&2\\[5.69054pt]
+-1&[3,5]\\[5.69054pt]
+5&-2\end{array}\right)\,\begin{pmatrix}x_{1}\\[5.69054pt]
+x_{2}\end{pmatrix}=\begin{pmatrix}-3\\[5.69054pt]
+5\\[5.69054pt]
+7\end{pmatrix}
+(44)
+with only
+2
+2
+interval elements in its matrix.
+Figure 4:
+The least squares solution set to the interval linear system (
+44
+).
+The graph of the solution set to this system, depicted at Fig.
+4
+, has
+curvilinear boundaries, which is not specific for the solution sets to interval linear
+systems with independent interval parameters. Again, ILSQ-PPS method gives
+(
+[
+0.8461
+,
+1.6858
+]
+[
+0.1538
+,
+0.9889
+]
+)
+,
+\begin{pmatrix}[0.8461,1.6858]\\[5.69054pt]
+[0.1538,0.9889]\end{pmatrix},
+which is an optimal enclosure of the least squares solution set for this system.
+In the following two examples, to illustrate some of the features and performance
+of the ILSQ-PPS method, we provide a short statistic.
+Example 5
+Let us investigate the interval linear
+3
+×
+2
+3\times 2
+-system (
+15
+)
+presented in Section 1:
+(
+[
+−
+13
+,
+−
+11
+]
+[
+−
+7
+,
+−
+5
+]
+[
+−
+3
+,
+−
+1
+]
+[
+1
+,
+3
+]
+[
+5
+,
+7
+]
+[
+11
+,
+13
+]
+)
+⁡
+(
+x
+1
+x
+2
+)
+=
+(
+[
+−
+1
+,
+0
+]
+[
+0
+,
+1
+]
+[
+−
+1
+,
+1
+]
+)
+.
+\begin{pmatrix}[-13,-11]&[-7,-5]\\[3.0pt]
+[-3,-1]&[1,3]\\[3.0pt]
+[5,7]&[11,13]\end{pmatrix}\,\left(\begin{array}[]{@{\,}c@{\,}}x_{1}\\[3.0pt]
+x_{2}\end{array}\right)=\begin{pmatrix}[-1,0]\\[3.0pt]
+[0,1]\\[3.0pt]
+[-1,1]\end{pmatrix}.
+The matrix
+𝑨
+A
+of the system satisfies inequalities (
+7
+)
+and (
+8
+) from Theorem
+1.1
+and
+1.1
+, since
+ρ
+⁡
+(
+|
+mid
+​
+𝑨
+|
++
+⋅
+rad
+​
+𝑨
+)
+=
+0.3636
+<
+1
+,
+\displaystyle\rho(|\mathrm{mid}\;\text{\boldmath$A$}|^{+}\cdot\mathrm{rad}\;\text{\boldmath$A$})=0.3636<1,
+(45)
+σ
+min
+​
+(
+mid
+​
+𝑨
+)
+σ
+max
+​
+(
+rad
+​
+𝑨
+)
+=
+6.6332
+2.4495
+≃
+2.7080
+.
+\displaystyle\dfrac{\sigma_{\min}(\mathrm{mid}\;\text{\boldmath$A$})}{\sigma_{\max}(\mathrm{rad}\;\text{\boldmath$A$})}=\dfrac{6.6332}{2.4495}\simeq 2.7080\,.
+(46)
+Using ILSQ-PPS method, we obtain the box
+(
+[
+−
+0.1460
+,
+0.2222
+]
+[
+−
+0.2222
+,
+0.1998
+]
+)
+\begin{pmatrix}[-0.1460,0.2222]\\[5.69054pt]
+[-0.2222,0.1998]\end{pmatrix}
+which is the interval hull of the set of least squares solutions to the system
+considered. Table
+3
+shows some performance indicators of the ILSQ-PPS method,
+and the value of each indicator is displayed for both the lower and upper bounds
+of the components of the solution set.
+Table 3:
+The characteristics of the ILSQ-PPS method for Example
+5
+Parameters
+𝒙
+1
+\text{\boldmath$x$}_{1}
+𝒙
+2
+\text{\boldmath$x$}_{2}
+lower
+upper
+lower
+upper
+Time
+36.23
+8.24
+8.92
+60.96
+Iter
+132
+27
+29
+225
+Error
+5.5
+⋅
+10
+−
+6
+5.5\cdot 10^{-6}
+1.02
+⋅
+10
+−
+15
+1.02\cdot 10^{-15}
+9.99
+⋅
+10
+−
+16
+9.99\cdot 10^{-16}
+8.88
+⋅
+10
+−
+16
+8.88\cdot 10^{-16}
+In Table
+3
+, “Time” is the execution time, in seconds, of the ILSQ-PPS
+method, for the lower and upper bounds of each component of the solution set.
+“Iter” is the number of iterations for the same bounds and “Error” shows
+the difference between upper estimate and
+Υ
+⁡
+(
+𝑸
+,
+𝒓
+)
+\varUpsilon(\text{\boldmath$Q$},\text{\boldmath$r$})
+in the last iteration for each component of the solution set.
+Finally, we present an example of a “moderate size” system.
+Example 6
+We take the Toft interval linear system, considered in the articles
+[
+17
+,
+32
+]
+,
+and add it to an overdetermined rectangular system that has the interval
+m
+×
+n
+m\times n
+-matrix
+(
+m
+>
+n
+m>n
+) of the form
+𝑨
+=
+(
+[
+1
+−
+r
+,
+1
++
+r
+]
+0
+…
+0
+[
+1
+−
+r
+,
+1
++
+r
+]
+0
+[
+1
+−
+r
+,
+1
++
+r
+]
+⋱
+⋮
+[
+2
+−
+r
+,
+2
++
+r
+]
+⋮
+⋱
+⋱
+0
+⋮
+0
+…
+0
+[
+1
+−
+r
+,
+1
++
+r
+]
+[
+n
+−
+1
+−
+r
+,
+n
+−
+1
++
+r
+]
+[
+1
+−
+r
+,
+1
++
+r
+]
+[
+2
+−
+r
+,
+2
++
+r
+]
+…
+[
+n
+−
+1
+−
+r
+,
+n
+−
+1
++
+r
+]
+[
+n
+−
+r
+,
+n
++
+r
+]
+[
+θ
+−
+s
+,
+θ
++
+s
+]
+0
+0
+…
+0
+[
+0
+,
+s
+]
+[
+θ
+−
+s
+,
+θ
++
+s
+]
+0
+…
+0
+⋮
+⋱
+⋱
+⋱
+⋮
+[
+0
+,
+s
+]
+…
+[
+0
+,
+s
+]
+[
+θ
+−
+s
+,
+θ
++
+s
+]
+0
+)
+\text{\boldmath$A$}=\begin{pmatrix}\begin{array}[]{ccccccccccc}&[1-r,1+r]&&0&&\ldots&&0&&[1-r,1+r]&\\[5.69054pt]
+&0&&[1-r,1+r]&&\ddots&&\vdots&&[2-r,2+r]&\\[5.69054pt]
+&\vdots&&\ddots&&\ddots&&0&&\vdots&\\[5.69054pt]
+&0&&\ldots&&0&&[1-r,1+r]&&[n-1-r,n-1+r]&\\[5.69054pt]
+&[1-r,1+r]&&[2-r,2+r]&&\ldots&&[n-1-r,n-1+r]&&[n-r,n+r]&\\[11.38109pt]
+\cline{1-10}\cr\\
+&[\theta-s,\theta+s]&&0&&0&&\ldots&&0&\\[5.69054pt]
+&[0,s]&&[\theta-s,\theta+s]&&0&&\ldots&&0&\\[5.69054pt]
+&\vdots&&\ddots&&\ddots&&\ddots&&\vdots&\\[5.69054pt]
+&[0,s]&&\ldots&&[0,s]&&[\theta-s,\theta+s]&&0&\end{array}\end{pmatrix}
+(47)
+and the right-hand side
+m
+m
+-vector
+𝒃
+=
+(
+[
+1
+−
+R
+,
+1
++
+R
+]
+[
+1
+−
+R
+,
+1
++
+R
+]
+⋮
+[
+1
+−
+R
+,
+1
++
+R
+]
+)
+,
+\text{\boldmath$b$}=\left(\begin{array}[]{c}[1-R,1+R]\\[2.0pt]
+[1-R,1+R]\\[2.0pt]
+\vdots\\[2.0pt]
+[1-R,1+R]\end{array}\right),
+where
+r
+,
+s
+,
+θ
+r,s,\theta
+and
+R
+R
+are positive real numbers.
+Table 4:
+The characteristics of the ILSQ-PPS method for Example
+5
+Parameters
+𝒙
+1
+\text{\boldmath$x$}_{1}
+𝒙
+6
+\text{\boldmath$x$}_{6}
+𝒙
+12
+\text{\boldmath$x$}_{12}
+lower
+upper
+lower
+upper
+lower
+upper
+Estimate
+0.2200
+0.2200
+0.3547
+0.3547
+−
+0.1450
+-0.1450
+0.6649
+0.6649
+0.1000
+0.1000
+0.1661
+0.1661
+Time
+27.02
+31.87
+34.31
+275.39
+17.60
+19.91
+Iter
+10
+12
+13
+95
+7
+8
+Error
+6.0
+⋅
+10
+−
+6
+6.0\cdot 10^{-6}
+9.0
+⋅
+10
+−
+6
+9.0\cdot 10^{-6}
+1.4
+⋅
+10
+−
+14
+1.4\cdot 10^{-14}
+1.1
+⋅
+10
+−
+5
+1.1\cdot 10^{-5}
+6.7
+⋅
+10
+−
+6
+6.7\cdot 10^{-6}
+1.7
+⋅
+10
+−
+14
+1.7\cdot 10^{-14}
+Table
+4
+shows the results of the test runs for the
+15
+×
+12
+15\times 12
+-system
+(
+47
+) corresponding to
+r
+=
+0.1
+r=0.1
+,
+s
+=
+0.05
+s=0.05
+,
+θ
+=
+4
+\theta=4
+, and
+R
+=
+0.2
+R=0.2
+.
+For brevity, we present in Table
+4
+the performance of the ILSQ-PPS method
+for Example
+5
+with respect to only
+3
+3
+selected components out of
+12
+12
+.
+The components
+12
+12
+and
+6
+6
+turn out to be the most complex for the solution,
+and the ILSQ-PPS method computed them most slowly.
+In Example
+5
+, the inequalities (
+7
+) and (
+8
+)
+are satisfied for
+𝑨
+A
+as follows:
+ρ
+⁡
+(
+|
+mid
+​
+𝑨
+|
++
+⋅
+rad
+​
+𝑨
+)
+=
+0.1964
+<
+1
+,
+σ
+min
+​
+(
+mid
+​
+𝑨
+)
+σ
+max
+​
+(
+rad
+​
+𝑨
+)
+=
+1
+0.4326
+≃
+2.3114
+.
+\displaystyle\begin{aligned} \rho(|\mathrm{mid}\;\text{\boldmath$A$}|^{+}\cdot\mathrm{rad}\;\text{\boldmath$A$})=0.1964<1,\\[8.53581pt]
+\dfrac{\sigma_{\min}(\mathrm{mid}\;\text{\boldmath$A$})}{\sigma_{\max}(\mathrm{rad}\;\text{\boldmath$A$})}=\dfrac{1}{0.4326}\simeq 2.3114\,.\end{aligned}
+(48)
+In this case, inequalities (
+48
+) and Table
+4
+also show that criteria
+(
+7
+) and (
+8
+) influence the performance of the ILSQ-PPS method.
+The smaller the spectral radius
+ρ
+⁡
+(
+|
+mid
+​
+𝑨
+|
++
+⋅
+rad
+​
+𝑨
+)
+\rho\bigl(|\mathrm{mid}\;\text{\boldmath$A$}|^{+}\cdot\mathrm{rad}\;\text{\boldmath$A$}\bigr)
+and
+the larger the difference between
+σ
+min
+​
+(
+mid
+​
+𝑨
+)
+\sigma_{\min}(\mathrm{mid}\;\text{\boldmath$A$})
+and
+σ
+max
+​
+(
+rad
+​
+𝑨
+)
+\sigma_{\max}(\mathrm{rad}\;\text{\boldmath$A$})
+, the easier the problem for numerical solution by ILSQ-PPS method.
+6
+Conclusion
+The paper presents a computational method for outer estimation of the least squares
+solution sets of interval systems of linear algebraic equations with a full-rank matrix.
+It is a further development of parameter partitioning methods (PPS-methods), adapted
+to the specifics of the linear least-squares problem.
+The efficiency of the constructed method can be increased if the basic methods are not
+general-purpose methods designed for general interval linear systems with independent
+coefficients at unknowns, but specialized methods for symmetric interval linear systems,
+i. e. taking into account the symmetry of point matrices in the given interval matrix.
+Such is, for example, interval-affine Gauss method
+[
+3
+]
+. But this is the
+subject of further research.
+References
+[1]
+G. Alefeld, J. Herzberger
+,
+Introduction to Interval Computations
+.
+Academic Press, New York, 1983.
+[2]
+G. Alefeld, V. Kreinovich, G. Mayer
+, On symmetric solution sets,
+in
+Inclusion Methods for Nonlinear Problems
+, J. Herzberger, ed.,
+Springer-Verlag, Wien, 2003, pp. 1–22.
+[3]
+R.R. Akhmerov
+, Interval-affine Gaussian algorithm for constrained systems,
+Reliable Computing
+, vol. 11 (2005), Issue 5, pp. 323–341.
+[4]
+A.H. Bentbib
+, Solving the full rank interval least squares problem,
+Applied Numerical Mathematics
+, vol. 41 (2002), pp. 283–294.
+[5]
+D.I. Clark, M.R. Osborne
+, On linear restricted and interval least squares
+problems,
+IMA Journal of Numerical Analysis
+, vol. 8 (1988), pp. 23–26.
+[6]
+B.N. Datta
+,
+Numerical Linear Algebra and Applications
+, 2nd edition,
+SIAM, Philadelphia, 2010.
+[7]
+R.B. Davies, B. Hutton
+, The effect of errors in the independent variables
+in linear regression,
+Biometrika
+, vol. 62 (1975), pp. 383–391.
+[8]
+S. Ferson, V. Kreinovich
+, Modeling correlation and dependence among
+intervals. Departmental Technical Reports (CS). Paper 131 (2006).   URL:
+http://digitalcommons.utep.edu/cs_techrep/131
+[9]
+D. Gay
+, Interval least squares — a diagnostic tool, in
+Reliability
+in Computing
+. R.E. Moore, ed., Academic Press, New York, 1988, pp. 183–205.
+[10]
+R. Hammer, M. Hocks, U. Kulisch, D. Ratz
+,
+Numerical Toolbox
+for Verified Computing I
+, Springer Series in Computational Mathematics, Springer,
+Berlin-Heidelberg, 1993.
+[11]
+E. Hansen, G.W. Walster
+,
+Global Optimization Using Interval Analysis
+, Marcel Dekker, New York-Basel, 2004.
+[12]
+S.D. Hodges,P.G. Moore
+, Data uncertainties and least squares regression,
+Journal of the Royal Statistical Society. Series C (Applied Statistics)
+,
+vol. 21 (1972), No. 2, pp. 185–195.
+[13]
+R.A. Horn, C.R. Johnson
+,
+Matrix Analysis
+, Cambridge University Press,
+Cambridge, 2013.
+[14]
+GNU Octave Interval Package
+,
+see
+https://octave.sourceforge.io/interval/package_doc
+[15]
+R.B. Kearfott, M. Nakao, A. Neumaier, S. Rump, S.P. Shary, P. van Hentenryck
+,
+Standardized notation in interval analysis, Computational Technologies, vol. 15 (2010),
+No. 1, pp. 7–13.   URL:
+http://ict.nsc.ru/jct/content/t15n1/Shary_n.pdf
+[16]
+P. Lancaster, M. Tismenetsky
+,
+The Theory of Matrices. Second Edition
+with Applications
+, Academic Press, San Diego, 1985.
+[17]
+D.Y. Lyudvin, S.P. Shary
+, Testing implementations of PPS-methods for interval
+linear systems,
+Reliable Computing
+, vol. 19 (2013), Issue 2, pp. 176–196.
+URL:
+http://interval.louisiana.edu/reliable-computing-journal/volume-19/reliable-computing-19-pp-176-196.pdf
+[18]
+G. Mayer
+,
+Interval Analysis and Automatic Result Verification
+,
+Walter de Gruyter, Berlin-Boston, 2017.
+[19]
+R.E. Moore, R.B. Kearfott, M.J. Cloud
+,
+Introduction to Interval
+Analysis
+, SIAM, Philadelphia, 2009.
+[20]
+A. Neumaier
+Interval Methods for Systems of Equations
+, Cambridge
+University Press, Cambridge, 1990.
+[21]
+Ch. Papadimitriou, K. Steiglitz
+,
+Combinatorial Optimization.
+Algorithms and Complexity.
+2nd ed., Prentice Hall, Englewood Cliffs, 1998.
+[22]
+H. Ratschek, J. Rokne
+,
+New Computer Methods for Global Optimization
+,
+Ellis Horwood – Halsted Press, New York-Chichester, 1988.
+[23]
+J. Rohn
+, An explicit enclosure of the solution set of overdetermined interval
+linear equations,
+Reliable Computing
+, vol. 24 (2017), pp. 1–10.
+URL:
+https://interval.louisiana.edu/reliable-computing-journal/volume-24/reliable-computing-24-pp-001-010.pdf
+[24]
+J. Rohn
+,
+A Handbook of Results on Interval Linear Problems
+,
+Institute of Computer Science, Academy of Sciences of the Czech Republic, Prague,
+2005-2012. – Technical report No. V-1163.  URL:
+http://www.nsc.ru/interval/Library/InteBooks/!handbook.pdf
+[25]
+S.P. Shary
+, A new class of algorithms for optimal solution of interval linear
+systems,
+Interval Computations
+, No. 2(4) (1992), pp. 18–29.   URL:
+https://interval.louisiana.edu/reliable-computing-journal/1992/interval-computations-1992-2-pp-18-29.pdf
+[26]
+S.P. Shary
+, On optimal solution of interval linear equations,
+SIAM Journal on Numerical Analysis
+, vol. 32 (1995), No. 2, pp. 610–630.
+[27]
+S.P. Shary
+, Solving interval linear systems with ties,
+Siberian
+Journal of Computational Mathematics
+, vol. 7 (2004), No. 4, pp. 363–376.
+(in Russian)   URL:
+http://www.nsc.ru/interval/shary/Papers/SibJCM.pdf
+[28]
+S.P. Shary
+, Parameter partition methods for optimal numerical solution
+of interval linear systems, in
+Computational Science and High-Performance
+Computing III.
+The 3rd Russian-German advanced research workshop, Novosibirsk, Russia,
+23-27 July 2007 / E. Krause, Yu.I. Shokin, M. Resch, N.Yu. Shokina, eds.
+Springer, Berlin-Heidelberg, 2008, pp. 184–205.   Available at
+http://www.nsc.ru/interval/shary/Papers/PPSmethods.pdf
+[29]
+S.P. Shary
+, On full-rank interval matrices,
+Numerical Analysis
+and Applications
+, vol. 7 (2014), No. 3, pp. 241–254.   Available at
+http://www.nsc.ru/interval/shary/Papers/FullRank-NAA.pdf
+[30]
+S.P. Shary
+,
+Finite-Dimensional Interval Analysis
+,
+Institute of Computational Technologies, Novosibirsk, 2019.   (in Russian)  URL:
+http://www.nsc.ru/interval/Library/InteBooks/SharyBook.pdf
+[31]
+G. Strang
+,
+Introduction to Linear Algebra
+, Wellesley-Cambridge
+Press, Wellesley, 2016, and previous editions.
+[32]
+O. Toft
+, Sequential and parallel solution of linear interval equations,
+Eksamensproject: NI-E-92-04, Numerisk Institute, Danmarks Tekniske Højskole,
+Lyngby, 1992.
+[33]
+H. Yanai, K. Takeuchi, Y. Takane
+,
+Projection Matrices, Generalized Inverse Matrices, and Singular Value
+Decomposition
+, Springer-Verlag, New York, 2011.
+Experimental support, please
+view the build logs
+for errors. Generated by
+L
+A
+T
+E
+xml
+.
+Instructions for reporting errors
+We are continuing to improve HTML versions of papers, and your feedback helps enhance accessibility and mobile
+      support. To report errors in the HTML that will help us improve conversion and rendering, choose any of the
+      methods listed below:
+Click the "Report Issue"
+(
+)
+button, located in the page header.
+Tip:
+You can select the relevant text first, to include it in your report.
+Our team has already identified
+the following issues
+. We appreciate your time reviewing and reporting rendering errors we
+      may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability
+      should not be a barrier to accessing research. Thank you for your continued support in championing open access for
+      all.
+Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a
+list of packages that need conversion
+, and welcome
+developer contributions
+.
+We gratefully acknowledge support from
+        our
+major funders
+,
+member institutions
+,
+,
+        and all contributors.
+About
+·
+Help
+·
+Contact
+·
+Subscribe
+·
+Copyright
+·
+Privacy
+·
+Accessibility
+·
+Operational Status
+(opens in new tab)
+Major funding support from

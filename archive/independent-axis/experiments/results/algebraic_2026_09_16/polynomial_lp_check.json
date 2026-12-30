@@ -1,0 +1,764 @@
+{
+  "passed": true,
+  "seconds": 0.015999999988707714,
+  "controls": [
+    "bilinear_lower_bound",
+    "exact_feasible_rank_one_witness",
+    "upper_bound_sign",
+    "inconsistent_square_region",
+    "serialized_exact_replay"
+  ],
+  "sources": {
+    "risley_lattice/polynomial_lp.py": "6a1f75318f308a1eee5227d69f64f50264c752c285d54f16bfa0dee12cac0cfb",
+    "risley_lattice/poly_dual.py": "78702e7026a3a4e91b4f84c7273378eb86b5a8b63068fc93a1c5393a65e92a35",
+    "experiments/polynomial_lp_check.py": "59b8b9835b7313573da9d410a13ededf67ae76e039c0be4c87994d54ec31654c"
+  },
+  "lower": {
+    "proposal": {
+      "success": true,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "numerical_objective": 0.6200000000000001
+    },
+    "certificate": {
+      "verified": true,
+      "sense": "lower",
+      "exact_bound": {
+        "numerator": "31",
+        "denominator": "50"
+      },
+      "bound": 0.62,
+      "display_overflow": false,
+      "dual_constant": {
+        "numerator": "31",
+        "denominator": "50"
+      },
+      "box_correction": {
+        "numerator": "0",
+        "denominator": "1"
+      },
+      "residual": [],
+      "box_support_point": [],
+      "feasible_existence_proved": false,
+      "arithmetic": "Exact rational inputs and residual correction; directed binary64 display",
+      "scope": "Objective bound for every feasible point of the supplied LP only",
+      "witness": {
+        "schema": "risley.poly_dual.v1",
+        "sense": "lower",
+        "objective": [
+          [
+            0,
+            {
+              "numerator": "1",
+              "denominator": "1"
+            }
+          ]
+        ],
+        "eq_rows": [],
+        "eq_rhs": [],
+        "ub_rows": [
+          [
+            [
+              0,
+              {
+                "numerator": "-1",
+                "denominator": "4"
+              }
+            ],
+            [
+              1,
+              {
+                "numerator": "-1",
+                "denominator": "4"
+              }
+            ],
+            [
+              2,
+              {
+                "numerator": "-1",
+                "denominator": "4"
+              }
+            ]
+          ],
+          [
+            [
+              0,
+              {
+                "numerator": "-1",
+                "denominator": "1"
+              }
+            ],
+            [
+              1,
+              {
+                "numerator": "-1",
+                "denominator": "1"
+              }
+            ],
+            [
+              2,
+              {
+                "numerator": "-1",
+                "denominator": "1"
+              }
+            ]
+          ],
+          [
+            [
+              0,
+              {
+                "numerator": "1",
+                "denominator": "1"
+              }
+            ],
+            [
+              1,
+              {
+                "numerator": "1",
+                "denominator": "1"
+              }
+            ],
+            [
+              2,
+              {
+                "numerator": "-1",
+                "denominator": "1"
+              }
+            ]
+          ],
+          [
+            [
+              0,
+              {
+                "numerator": "1",
+                "denominator": "1"
+              }
+            ],
+            [
+              1,
+              {
+                "numerator": "-1",
+                "denominator": "1"
+              }
+            ],
+            [
+              2,
+              {
+                "numerator": "1",
+                "denominator": "1"
+              }
+            ]
+          ],
+          [
+            [
+              0,
+              {
+                "numerator": "-1",
+                "denominator": "1"
+              }
+            ],
+            [
+              1,
+              {
+                "numerator": "1",
+                "denominator": "1"
+              }
+            ],
+            [
+              2,
+              {
+                "numerator": "1",
+                "denominator": "1"
+              }
+            ]
+          ]
+        ],
+        "ub_rhs": [
+          {
+            "numerator": "-14",
+            "denominator": "25"
+          },
+          {
+            "numerator": "1",
+            "denominator": "1"
+          },
+          {
+            "numerator": "1",
+            "denominator": "1"
+          },
+          {
+            "numerator": "1",
+            "denominator": "1"
+          },
+          {
+            "numerator": "1",
+            "denominator": "1"
+          }
+        ],
+        "bounds": [
+          [
+            {
+              "numerator": "-1",
+              "denominator": "1"
+            },
+            {
+              "numerator": "1",
+              "denominator": "1"
+            }
+          ],
+          [
+            {
+              "numerator": "-1",
+              "denominator": "1"
+            },
+            {
+              "numerator": "1",
+              "denominator": "1"
+            }
+          ],
+          [
+            {
+              "numerator": "-1",
+              "denominator": "1"
+            },
+            {
+              "numerator": "1",
+              "denominator": "1"
+            }
+          ]
+        ],
+        "eq_mult": [],
+        "ub_mult": [
+          {
+            "numerator": "2",
+            "denominator": "1"
+          },
+          {
+            "numerator": "0",
+            "denominator": "1"
+          },
+          {
+            "numerator": "0",
+            "denominator": "1"
+          },
+          {
+            "numerator": "0",
+            "denominator": "1"
+          },
+          {
+            "numerator": "1",
+            "denominator": "2"
+          }
+        ]
+      }
+    },
+    "solution": [
+      0.6200000000000001,
+      0.6200000000000001,
+      1.0
+    ],
+    "multipliers": {
+      "equalities": [],
+      "inequalities": [
+        2.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ]
+    }
+  },
+  "upper": {
+    "proposal": {
+      "success": true,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "numerical_objective": 1.0
+    },
+    "certificate": {
+      "verified": true,
+      "sense": "upper",
+      "exact_bound": {
+        "numerator": "1",
+        "denominator": "1"
+      },
+      "bound": 1.0,
+      "display_overflow": false,
+      "dual_constant": {
+        "numerator": "0",
+        "denominator": "1"
+      },
+      "box_correction": {
+        "numerator": "1",
+        "denominator": "1"
+      },
+      "residual": [
+        [
+          0,
+          {
+            "numerator": "1",
+            "denominator": "1"
+          }
+        ]
+      ],
+      "box_support_point": [
+        [
+          0,
+          {
+            "numerator": "1",
+            "denominator": "1"
+          }
+        ]
+      ],
+      "feasible_existence_proved": false,
+      "arithmetic": "Exact rational inputs and residual correction; directed binary64 display",
+      "scope": "Objective bound for every feasible point of the supplied LP only",
+      "witness": {
+        "schema": "risley.poly_dual.v1",
+        "sense": "upper",
+        "objective": [
+          [
+            0,
+            {
+              "numerator": "1",
+              "denominator": "1"
+            }
+          ]
+        ],
+        "eq_rows": [],
+        "eq_rhs": [],
+        "ub_rows": [
+          [
+            [
+              0,
+              {
+                "numerator": "-1",
+                "denominator": "4"
+              }
+            ],
+            [
+              1,
+              {
+                "numerator": "-1",
+                "denominator": "4"
+              }
+            ],
+            [
+              2,
+              {
+                "numerator": "-1",
+                "denominator": "4"
+              }
+            ]
+          ],
+          [
+            [
+              0,
+              {
+                "numerator": "-1",
+                "denominator": "1"
+              }
+            ],
+            [
+              1,
+              {
+                "numerator": "-1",
+                "denominator": "1"
+              }
+            ],
+            [
+              2,
+              {
+                "numerator": "-1",
+                "denominator": "1"
+              }
+            ]
+          ],
+          [
+            [
+              0,
+              {
+                "numerator": "1",
+                "denominator": "1"
+              }
+            ],
+            [
+              1,
+              {
+                "numerator": "1",
+                "denominator": "1"
+              }
+            ],
+            [
+              2,
+              {
+                "numerator": "-1",
+                "denominator": "1"
+              }
+            ]
+          ],
+          [
+            [
+              0,
+              {
+                "numerator": "1",
+                "denominator": "1"
+              }
+            ],
+            [
+              1,
+              {
+                "numerator": "-1",
+                "denominator": "1"
+              }
+            ],
+            [
+              2,
+              {
+                "numerator": "1",
+                "denominator": "1"
+              }
+            ]
+          ],
+          [
+            [
+              0,
+              {
+                "numerator": "-1",
+                "denominator": "1"
+              }
+            ],
+            [
+              1,
+              {
+                "numerator": "1",
+                "denominator": "1"
+              }
+            ],
+            [
+              2,
+              {
+                "numerator": "1",
+                "denominator": "1"
+              }
+            ]
+          ]
+        ],
+        "ub_rhs": [
+          {
+            "numerator": "-14",
+            "denominator": "25"
+          },
+          {
+            "numerator": "1",
+            "denominator": "1"
+          },
+          {
+            "numerator": "1",
+            "denominator": "1"
+          },
+          {
+            "numerator": "1",
+            "denominator": "1"
+          },
+          {
+            "numerator": "1",
+            "denominator": "1"
+          }
+        ],
+        "bounds": [
+          [
+            {
+              "numerator": "-1",
+              "denominator": "1"
+            },
+            {
+              "numerator": "1",
+              "denominator": "1"
+            }
+          ],
+          [
+            {
+              "numerator": "-1",
+              "denominator": "1"
+            },
+            {
+              "numerator": "1",
+              "denominator": "1"
+            }
+          ],
+          [
+            {
+              "numerator": "-1",
+              "denominator": "1"
+            },
+            {
+              "numerator": "1",
+              "denominator": "1"
+            }
+          ]
+        ],
+        "eq_mult": [],
+        "ub_mult": [
+          {
+            "numerator": "0",
+            "denominator": "1"
+          },
+          {
+            "numerator": "0",
+            "denominator": "1"
+          },
+          {
+            "numerator": "0",
+            "denominator": "1"
+          },
+          {
+            "numerator": "0",
+            "denominator": "1"
+          },
+          {
+            "numerator": "0",
+            "denominator": "1"
+          }
+        ]
+      }
+    },
+    "solution": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "multipliers": {
+      "equalities": [],
+      "inequalities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "excluded": {
+    "proposal": {
+      "success": true,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "numerical_minimum_slack": 0.15
+    },
+    "certificate": {
+      "verified": true,
+      "sense": "upper",
+      "exact_bound": {
+        "numerator": "-3",
+        "denominator": "20"
+      },
+      "bound": -0.15,
+      "display_overflow": false,
+      "dual_constant": {
+        "numerator": "-3",
+        "denominator": "20"
+      },
+      "box_correction": {
+        "numerator": "0",
+        "denominator": "1"
+      },
+      "residual": [
+        [
+          1,
+          {
+            "numerator": "-1",
+            "denominator": "8"
+          }
+        ]
+      ],
+      "box_support_point": [
+        [
+          1,
+          {
+            "numerator": "0",
+            "denominator": "1"
+          }
+        ]
+      ],
+      "feasible_existence_proved": false,
+      "arithmetic": "Exact rational inputs and residual correction; directed binary64 display",
+      "scope": "Objective bound for every feasible point of the supplied LP only",
+      "witness": {
+        "schema": "risley.poly_dual.v1",
+        "sense": "upper",
+        "objective": [],
+        "eq_rows": [],
+        "eq_rhs": [],
+        "ub_rows": [
+          [
+            [
+              0,
+              {
+                "numerator": "-1",
+                "denominator": "2"
+              }
+            ]
+          ],
+          [
+            [
+              0,
+              {
+                "numerator": "1",
+                "denominator": "2"
+              }
+            ],
+            [
+              1,
+              {
+                "numerator": "1",
+                "denominator": "4"
+              }
+            ]
+          ],
+          [
+            [
+              0,
+              {
+                "numerator": "-1",
+                "denominator": "1"
+              }
+            ],
+            [
+              1,
+              {
+                "numerator": "-1",
+                "denominator": "2"
+              }
+            ]
+          ],
+          [
+            [
+              1,
+              {
+                "numerator": "-1",
+                "denominator": "1"
+              }
+            ]
+          ],
+          [
+            [
+              0,
+              {
+                "numerator": "1",
+                "denominator": "1"
+              }
+            ],
+            [
+              1,
+              {
+                "numerator": "-1",
+                "denominator": "2"
+              }
+            ]
+          ],
+          [
+            [
+              1,
+              {
+                "numerator": "1",
+                "denominator": "1"
+              }
+            ]
+          ]
+        ],
+        "ub_rhs": [
+          {
+            "numerator": "-3",
+            "denominator": "10"
+          },
+          {
+            "numerator": "0",
+            "denominator": "1"
+          },
+          {
+            "numerator": "1",
+            "denominator": "2"
+          },
+          {
+            "numerator": "0",
+            "denominator": "1"
+          },
+          {
+            "numerator": "1",
+            "denominator": "2"
+          },
+          {
+            "numerator": "1",
+            "denominator": "1"
+          }
+        ],
+        "bounds": [
+          [
+            {
+              "numerator": "-1",
+              "denominator": "1"
+            },
+            {
+              "numerator": "1",
+              "denominator": "1"
+            }
+          ],
+          [
+            {
+              "numerator": "0",
+              "denominator": "1"
+            },
+            {
+              "numerator": "1",
+              "denominator": "1"
+            }
+          ]
+        ],
+        "eq_mult": [],
+        "ub_mult": [
+          {
+            "numerator": "1",
+            "denominator": "2"
+          },
+          {
+            "numerator": "1",
+            "denominator": "2"
+          },
+          {
+            "numerator": "0",
+            "denominator": "1"
+          },
+          {
+            "numerator": "0",
+            "denominator": "1"
+          },
+          {
+            "numerator": "0",
+            "denominator": "1"
+          },
+          {
+            "numerator": "0",
+            "denominator": "1"
+          }
+        ]
+      }
+    },
+    "solution": [
+      0.3,
+      0.0
+    ],
+    "multipliers": {
+      "equalities": [],
+      "inequalities": [
+        0.5,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "scope": "Small rational polynomial controls; no optical model or inverse run"
+}

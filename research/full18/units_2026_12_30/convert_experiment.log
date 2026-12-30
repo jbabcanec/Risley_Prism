@@ -1,0 +1,23 @@
+Section 5: 193 of 200 solved. Differences between fits and generating setups
+   coordinate bound (1e-3)            median 2.079   P90 2.289   max 2.433
+   rate (turns per exposure)          median 6.91e-08   P90 3.24e-07   max 4.82e-06
+   face tilt (deg)                    median 0.382   P90 0.940   max 3.430
+   wedge vector (deg)                 median 0.610   P90 1.596   max 3.345
+   index                              median 0.0295   P90 0.0709   max 0.0988
+   screen distance                    median 0.0393   P90 0.2059   max 0.6453
+   gap                                median 0.0208   P90 0.0952   max 0.2787
+   incident tilt (deg)                median 0.00143   P90 0.00687   max 0.06
+   offset                             median 0.00139   P90 0.00647   max 0.0246
+   flags: face 118, index 47, both 46, either 119, of those with bound below 5.5/3000: 17
+   record 65: screen 63.06700 and 62.42169, gap 3.94178 and 4.22044, half difference 0.322653, predictions differ by at most 0.0006235
+   exact bounds of the pair: generating 0.00182933, fit 0.0020089 | summary keys: ['seed', 'count', 'solved', 'table', 'flagged', 'pair', 'rows']
+   error ceiling 5.5/3000 = 0.001833, tolerance 1/300 = 0.003333
+   exact          bound 1.453e-13  rate 0  slope 4.8e-14  index 2.3e-13  length 2.3e-13  screen 2.274e-13
+   crooked_exact  bound 1.357e-13  rate 0  slope 9.3e-14  index 2.9e-13  length 8.9e-13  screen 8.858e-13
+   noisy          bound 0.002243  rate 8.3e-08  slope 0.0056  index 0.025  length 0.084  screen 0.08368
+      found: rates [ 0.06499999 -0.09499999  0.03499992] screen 41.5830 gap 2.6624 offset [ 0.6694 -1.0015]
+   crooked_noisy  bound 0.002069  rate 4e-08  slope 0.0047  index 0.015  length 0.026  screen 0.02309
+      found: rates [ 0.065      -0.09499998  0.03499996] screen 41.6898 gap 2.6411 offset [ 0.6692 -1.0005]
+Section 5.5: solved 199 | record 191 keys [('speed', 1.7606002730152994), ('wedge_deg', 0.4400301562182669), ('start_deg', 161.33511298960605), ('glass', 0.03942794176801412), ('screen_mm', 32.48388079676377), ('gap_mm', 8.516040557516508), ('tilt_deg', 0.06082645483313498), ('offset_mm', 0.7035746321959566)]
+   screen difference of record 191 in thicknesses: 32.48/3 = 10.827
+Section 7.5: rates per exposure [ 0.13345632 -0.15       -0.06884392] largest rate error 1.62e-08 largest coordinate error 0.00178

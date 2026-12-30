@@ -1,0 +1,48 @@
+{
+  "record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "certificate_binding": "ddb903a7ea3aba60a2fe7ff82a93e7e90deef7caca0b041ed6746e599f7497bc",
+  "necessary_native_ports": 295,
+  "reference_one_seventh_ports": 80,
+  "ports_by_axis_sign": {
+    "(0, -1)": 34,
+    "(0, 1)": 62,
+    "(1, -1)": 0,
+    "(1, 1)": 199
+  },
+  "zero_time_ports": [
+    {
+      "sample": 0,
+      "axis": 1,
+      "sign": 1,
+      "time": "0",
+      "observed": "7619117874758449/140737488355328",
+      "threshold": "599/4096",
+      "record_reflected_lower": "16361931045205966628305379/302231454903657293676544",
+      "proved_output_upper": "4286490303622004138927326391461/79228162514264337593543950336",
+      "exact_contradiction_gap": "2691748292468776883158881115/79228162514264337593543950336",
+      "strict_necessary_relation": "Z>threshold",
+      "closed_outer_relation": "Z>=threshold"
+    }
+  ],
+  "minimum_record_contradiction_gap": "6461095226702473672090895/9903520314283042199192993792",
+  "minimum_candidate_cut_slack": "5977369849425635193512393645/39614081257132168796771975168",
+  "candidate_cut_interval_retention_all_passed": true,
+  "candidate_used_only_for_retention_control": true,
+  "candidate_sha256": "7f6615f77cc420dafb73eddd0b5d809df3a16969210e4d4f55600e46ea202497",
+  "candidate_existence_recertified_here": false,
+  "truth_read": false,
+  "optical_forward_calls": 0,
+  "exact_record_and_source_replay": true,
+  "serialized_replay": true,
+  "tamper_controls": [
+    "observation",
+    "clock",
+    "eta",
+    "threshold",
+    "source"
+  ],
+  "earlier_native_linear_modules_unchanged": true,
+  "global_recovery_proved": false,
+  "elapsed_seconds": 1.5940000000409782,
+  "runner_sha256": "df2e0b5ba3df8e91e7b5aa22d88001c61b1e51f70fecf2f2de775136b0d4f9c6"
+}

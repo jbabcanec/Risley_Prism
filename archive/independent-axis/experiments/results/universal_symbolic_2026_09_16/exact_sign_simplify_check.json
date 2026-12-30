@@ -1,0 +1,106 @@
+{
+  "passed": true,
+  "seconds": 0.030999999988125637,
+  "source_hashes": {
+    "risley_lattice/exact_optical_predicate.py": "c0f9ced2d0af7706d983365f4de673ae2ef20d08ef864c0d873494dc36bc100c",
+    "risley_lattice/exact_sign_simplify.py": "ffe79450fb188a25473db727e9a6c97a8b5881859de871815507a5049e67c080",
+    "experiments/exact_radical_sign_check.py": "b1b70067d3e408029c989e4a66c097641e749acad1b0ac11c5e833b28d854664",
+    "experiments/exact_sign_simplify_check.py": "ca599bcfeab001f7c33adc292217d49450772df905f33f7c682960ea4a862fbb"
+  },
+  "totals": {
+    "valid_assignments": 169,
+    "invalid_assignments": 5,
+    "exact_sign_comparisons": 1098,
+    "guarded_comparisons": 5635
+  },
+  "families": [
+    {
+      "name": "polynomial_products_and_squares",
+      "stats": {
+        "arithmetic_nodes": 12,
+        "sign_nodes": 13,
+        "polynomial_atoms": 7,
+        "guards": 6,
+        "max_polynomial_degree_upper": 3,
+        "all_polynomial_leaves_root_free": true,
+        "structural_simplifications": {
+          "inferred_constant_signs": 2,
+          "root_free_products": 2,
+          "sum_common_factors": 1
+        }
+      },
+      "assignments": 49,
+      "valid_assignments": 49,
+      "invalid_assignments": 0,
+      "exact_sign_comparisons": 294,
+      "comparisons_gt_ge_eq_lt_le": 1470,
+      "signs_seen": {
+        "-1": 85,
+        "0": 76,
+        "1": 133
+      },
+      "serialized_sha256": "34e5e7588f1a1d2a65679dac53a5f88d2b0a84ff7c4aac7d9701b745edacf675"
+    },
+    {
+      "name": "radical_shared_factors_and_norm_zero",
+      "stats": {
+        "arithmetic_nodes": 9,
+        "sign_nodes": 18,
+        "polynomial_atoms": 7,
+        "guards": 8,
+        "max_polynomial_degree_upper": 3,
+        "all_polynomial_leaves_root_free": true,
+        "structural_simplifications": {
+          "sum_common_factors": 4,
+          "root_free_products": 1,
+          "quadratic_common_factors": 1,
+          "inferred_constant_signs": 2
+        }
+      },
+      "assignments": 111,
+      "valid_assignments": 108,
+      "invalid_assignments": 3,
+      "exact_sign_comparisons": 756,
+      "comparisons_gt_ge_eq_lt_le": 3885,
+      "signs_seen": {
+        "-1": 93,
+        "0": 330,
+        "1": 333
+      },
+      "serialized_sha256": "153963c2ba4fd2c141a7a8223ab0b7697424a0249b365cdc0168cc2c60bbb223"
+    },
+    {
+      "name": "dependent_positive_root_tower",
+      "stats": {
+        "arithmetic_nodes": 8,
+        "sign_nodes": 17,
+        "polynomial_atoms": 6,
+        "guards": 6,
+        "max_polynomial_degree_upper": 2,
+        "all_polynomial_leaves_root_free": true,
+        "structural_simplifications": {
+          "inferred_constant_signs": 3,
+          "root_free_products": 1,
+          "sum_common_factors": 1
+        }
+      },
+      "assignments": 14,
+      "valid_assignments": 12,
+      "invalid_assignments": 2,
+      "exact_sign_comparisons": 48,
+      "comparisons_gt_ge_eq_lt_le": 280,
+      "signs_seen": {
+        "-1": 12,
+        "0": 18,
+        "1": 18
+      },
+      "serialized_sha256": "da975a8d436ee8cbba44d0413f117ce63181121d0d4eee92d96aa2c6eb032094"
+    }
+  ],
+  "all_source_hashes_unchanged": true,
+  "optical_relation_calls": 0,
+  "optical_forward_evaluations": 0,
+  "inverse_optimizer_calls": 0,
+  "archive_records_read": 0,
+  "proof_scope": "Exact synthetic controls and structural proof; not a proof-assistant certificate."
+}

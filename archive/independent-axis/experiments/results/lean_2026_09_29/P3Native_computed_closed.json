@@ -1,0 +1,20 @@
+{
+  "status": "LEAN_KERNEL_CHECKED_RATIONAL_RUN",
+  "prefix": "P3Native",
+  "instance_sha256": "aab9e42aa31c717f18cd3cd84feaae42b88201741e71e3570b661b27be7cf695",
+  "run_sha256": "9ffa60837a50bea60a9742a54344c65431a2e71556924414ccbad5e457467e57",
+  "final_source_sha256": "2439160d45e211b4176b4ade118c63c17b67f7ba63ad0af7b0b76cbc24c2424b",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "theorems": [
+    "computed_recovery",
+    "actual_accuracy"
+  ],
+  "iterations": 4,
+  "target": "1/1000",
+  "compatible_truth_scope": "every hardware in the declared box fitting these observations within the declared noise",
+  "control_truth_and_noise_also_proved": true
+}

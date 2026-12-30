@@ -1,0 +1,5594 @@
+{
+  "schema": "actual_record_spectral_cell_checks.v1",
+  "status": "pass",
+  "runtime_seconds": 7.217905100027565,
+  "python": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "record_path": "experiments\\global_recovery_2026_11_01\\discovery\\record.json",
+  "record_file_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "sources_at_execution": {
+    "experiments\\global_joint_exclusion_2026_11_01\\spectral\\fourier_cell.py": "39ffe7cf3a0f68304d8b8f7c2d6e7f75a49449d3cad3f7b83de945a42425ce60",
+    "risley_lattice\\global_hardware_tail.py": "4bf17c822c5ba61a045bdd037973fd356a2dd9b26d094e8662e0e5b165cbfa3d",
+    "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3",
+    "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8"
+  },
+  "check_script_sha256": "19a2013e0c149702f5ee4085d5c806b6022ee49525d9fdf6fdd93473765130e4",
+  "all_200_samples_used": true,
+  "candidate_or_generator_read": false,
+  "exclusions": [
+    {
+      "schema": "conditional_optical_fourier_cell.v1",
+      "status": "excluded",
+      "strict_gap": {
+        "numerator": 3068091945693134986947346150944367330821330280703845810793,
+        "denominator": 784637716923335095479473677900958302012794430558004314112
+      },
+      "speed_cell": [
+        [
+          {
+            "numerator": -7,
+            "denominator": 2
+          },
+          {
+            "numerator": -1,
+            "denominator": 2
+          }
+        ],
+        [
+          {
+            "numerator": -7,
+            "denominator": 2
+          },
+          {
+            "numerator": -1,
+            "denominator": 2
+          }
+        ],
+        [
+          {
+            "numerator": -7,
+            "denominator": 2
+          },
+          {
+            "numerator": -1,
+            "denominator": 2
+          }
+        ]
+      ],
+      "optical_envelope": {
+        "wedge_sine_cap": {
+          "numerator": 1,
+          "denominator": 20
+        },
+        "beam_sine_interval": [
+          {
+            "numerator": -118973287,
+            "denominator": 1073741824
+          },
+          {
+            "numerator": 171246601,
+            "denominator": 1073741824
+          }
+        ],
+        "degree": 4,
+        "bits": 96,
+        "coefficient_sup_caps": [
+          {
+            "numerator": 876247719231212469236153153617,
+            "denominator": 19807040628566084398385987584
+          },
+          {
+            "numerator": 333843718293745031972099436353,
+            "denominator": 9903520314283042199192993792
+          },
+          {
+            "numerator": 155353338294345583989375129321,
+            "denominator": 79228162514264337593543950336
+          },
+          {
+            "numerator": 7378797357732484754830961491,
+            "denominator": 9903520314283042199192993792
+          },
+          {
+            "numerator": 3900871282994754885584473727,
+            "denominator": 39614081257132168796771975168
+          }
+        ],
+        "remainder_upper": {
+          "numerator": 9780355968316781357934010225,
+          "denominator": 79228162514264337593543950336
+        },
+        "whole_homotopy_margins": {
+          "incoming_vertical_squared": {
+            "numerator": 1123596106252793775,
+            "denominator": 1152921504606846976
+          },
+          "1/face_cosine_squared": {
+            "numerator": 19757523026994669187390022615,
+            "denominator": 19807040628566084398385987584
+          },
+          "1/glass_vertical_squared": {
+            "numerator": 131880368619141438895663444129,
+            "denominator": 79228162514264337593543950336
+          },
+          "1/exit_TIR_margin": {
+            "numerator": 4642448036294989584784338947,
+            "denominator": 4951760157141521099596496896
+          },
+          "1/internal_normal": {
+            "numerator": 101458944137941799996697338219,
+            "denominator": 79228162514264337593543950336
+          },
+          "1/forward_exit_vertical": {
+            "numerator": 37813869681868417592200482199,
+            "denominator": 39614081257132168796771975168
+          },
+          "1/outgoing_vertical_squared": {
+            "numerator": 75757821926868601156056547551,
+            "denominator": 79228162514264337593543950336
+          },
+          "1/propagation_denominator": {
+            "numerator": 39368929536287261523319014641,
+            "denominator": 39614081257132168796771975168
+          },
+          "2/face_cosine_squared": {
+            "numerator": 19757523026994669187390022615,
+            "denominator": 19807040628566084398385987584
+          },
+          "2/glass_vertical_squared": {
+            "numerator": 1018947297357117141371889635,
+            "denominator": 618970019642690137449562112
+          },
+          "2/exit_TIR_margin": {
+            "numerator": 1126513536114505804208270909,
+            "denominator": 1237940039285380274899124224
+          },
+          "2/internal_normal": {
+            "numerator": 100696877623992887606503074539,
+            "denominator": 79228162514264337593543950336
+          },
+          "2/forward_exit_vertical": {
+            "numerator": 37147716409475221007018937565,
+            "denominator": 39614081257132168796771975168
+          },
+          "2/outgoing_vertical_squared": {
+            "numerator": 18471912357658122558454405581,
+            "denominator": 19807040628566084398385987584
+          },
+          "2/propagation_denominator": {
+            "numerator": 78581171364460532139803788821,
+            "denominator": 79228162514264337593543950336
+          },
+          "3/face_cosine_squared": {
+            "numerator": 19757523026994669187390022615,
+            "denominator": 19807040628566084398385987584
+          },
+          "3/glass_vertical_squared": {
+            "numerator": 128555081565474883173362948053,
+            "denominator": 79228162514264337593543950336
+          },
+          "3/exit_TIR_margin": {
+            "numerator": 69483301644888324139641108947,
+            "denominator": 79228162514264337593543950336
+          },
+          "3/internal_normal": {
+            "numerator": 99766943216325695205382574463,
+            "denominator": 79228162514264337593543950336
+          },
+          "3/forward_exit_vertical": {
+            "numerator": 36356905226939038971930071737,
+            "denominator": 39614081257132168796771975168
+          },
+          "3/outgoing_vertical_squared": {
+            "numerator": 35791520868979283508373585237,
+            "denominator": 39614081257132168796771975168
+          },
+          "3/propagation_denominator": {
+            "numerator": 4901233563444859813241454411,
+            "denominator": 4951760157141521099596496896
+          }
+        },
+        "shape_outer_box": [
+          [
+            {
+              "numerator": -3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            },
+            {
+              "numerator": 3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            }
+          ],
+          [
+            {
+              "numerator": -3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            },
+            {
+              "numerator": 3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            }
+          ],
+          [
+            {
+              "numerator": -3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            },
+            {
+              "numerator": 3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            }
+          ],
+          [
+            {
+              "numerator": 25749152817135909717901783859,
+              "denominator": 19807040628566084398385987584
+            },
+            {
+              "numerator": 8106479329266893,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            {
+              "numerator": 25749152817135909717901783859,
+              "denominator": 19807040628566084398385987584
+            },
+            {
+              "numerator": 8106479329266893,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            {
+              "numerator": 25749152817135909717901783859,
+              "denominator": 19807040628566084398385987584
+            },
+            {
+              "numerator": 8106479329266893,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            {
+              "numerator": 50,
+              "denominator": 1
+            },
+            {
+              "numerator": 200,
+              "denominator": 1
+            }
+          ],
+          [
+            {
+              "numerator": 2,
+              "denominator": 1
+            },
+            {
+              "numerator": 15,
+              "denominator": 1
+            }
+          ],
+          [
+            {
+              "numerator": -5,
+              "denominator": 1
+            },
+            {
+              "numerator": 5,
+              "denominator": 1
+            }
+          ],
+          [
+            {
+              "numerator": -5,
+              "denominator": 1
+            },
+            {
+              "numerator": 5,
+              "denominator": 1
+            }
+          ],
+          [
+            {
+              "numerator": -118973287,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 171246601,
+              "denominator": 1073741824
+            }
+          ],
+          [
+            {
+              "numerator": -118973287,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 171246601,
+              "denominator": 1073741824
+            }
+          ]
+        ],
+        "prior_profile": "original_binary64",
+        "all_other_native_parameters_free": true,
+        "all_phases_and_wedge_signs_retained": true,
+        "applies_only_to_declared_optical_cell": true
+      },
+      "axis": 0,
+      "bin_index": 2,
+      "initial_beam_sine_interval": [
+        {
+          "numerator": -43,
+          "denominator": 100
+        },
+        {
+          "numerator": 43,
+          "denominator": 100
+        }
+      ],
+      "window": "hann",
+      "mean_iterations": 8,
+      "mean_contraction_history": [
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -43,
+              "denominator": 100
+            },
+            {
+              "numerator": 43,
+              "denominator": 100
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 7321905819504313711796370133010264902781277939893234466551,
+            "denominator": 392318858461667547739736838950479151006397215279002157056
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -70224567133243188496297222685174053361606861837913397988252461492057178059,
+              "denominator": 206721106579070971269072109126932039228657683340197230176994508899262398464
+            },
+            {
+              "numerator": 26762812128689703100875618260679329566423082152315013493092192861538495129,
+              "denominator": 68907035526356990423024036375644013076219227780065743392331502966420799488
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -364757407,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 1668122885,
+              "denominator": 4294967296
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 41724018579698791469762669252478737862639793496331426832797,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -141730801934338677409977971981503090909398255656450116332905769195091515283,
+              "denominator": 551256284210855923384192291005152104609753822240525947138652023731366395904
+            },
+            {
+              "numerator": 505703359825623398680570972719420755429493843921603488926910244325741004473,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -276064499,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 328337813,
+              "denominator": 1073741824
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 24836419486495698941644188702840671476435252565138878368909,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -530927132289169127563692171513577538687962012325396418074824603640792055,
+              "denominator": 3045614829894231620907139729310232622153336034478043906843381346582134784
+            },
+            {
+              "numerator": 368804386855626202717721905906784086208862449644943394942822696517416544489,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -187180159,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 239453473,
+              "denominator": 1073741824
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 16175115989323679078344536521273286993477158087532699142523,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -218080755068686806013798081091731212306173163089936575003850693409688247167,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            },
+            {
+              "numerator": 298591709091294172464435137866642695007472240042189714932043630150154705791,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -283186405,
+              "denominator": 2147483648
+            },
+            {
+              "numerator": 387733033,
+              "denominator": 2147483648
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 3285418295149941409456175603257398653199273361912644243871,
+            "denominator": 784637716923335095479473677900958302012794430558004314112
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -48372553410813274047172505862215977860725984083447869542041073885332426835,
+              "denominator": 413442213158141942538144218253864078457315366680394460353989017798524796928
+            },
+            {
+              "numerator": 22833430638821705219943923351981282845350251107170384841363102690149680497,
+              "denominator": 137814071052713980846048072751288026152438455560131486784663005932841598976
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -502509247,
+              "denominator": 4294967296
+            },
+            {
+              "numerator": 711602503,
+              "denominator": 4294967296
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 12221201270172340377685233368905730406974180075206545491833,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -186028427128202366253087263175684014031204137156031563917810557696384640997,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            },
+            {
+              "numerator": 88846460383603244234574773316865165577501071369428234615334498145617033207,
+              "denominator": 551256284210855923384192291005152104609753822240525947138652023731366395904
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -483130403,
+              "denominator": 4294967296
+            },
+            {
+              "numerator": 692223659,
+              "denominator": 4294967296
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 5977003116710306799722184842740746009330525431026441256189,
+            "denominator": 1569275433846670190958947355801916604025588861116008628224
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -91931208042945892667639078063936793383857667377061652039569913968556978841,
+              "denominator": 826884426316283885076288436507728156914630733360788920707978035597049593856
+            },
+            {
+              "numerator": 44062228351416525297652535483797511578169068617729407334555460779596736051,
+              "denominator": 275628142105427961692096145502576052304876911120262973569326011865683197952
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -238752551,
+              "denominator": 2147483648
+            },
+            {
+              "numerator": 343299179,
+              "denominator": 2147483648
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 11877440341382242840068382244451341560699647529631281162619,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -183241736264755852198934884111116930198392475213839184404639996856361728895,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            },
+            {
+              "numerator": 263752690287363218649571940886028412899691552166092324332832933596828187519,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            }
+          ]
+        }
+      ],
+      "weighted_observed_mean": {
+        "real": [
+          {
+            "numerator": 62677709018447585201006555629,
+            "denominator": 39614081257132168796771975168
+          },
+          {
+            "numerator": 62677709018447585201006556259,
+            "denominator": 39614081257132168796771975168
+          }
+        ],
+        "imag": [
+          {
+            "numerator": -1,
+            "denominator": 4951760157141521099596496896
+          },
+          {
+            "numerator": 1,
+            "denominator": 4951760157141521099596496896
+          }
+        ],
+        "modulus_lower": {
+          "numerator": 125355418036895170402013111257,
+          "denominator": 79228162514264337593543950336
+        }
+      },
+      "flat_lever_lower": {
+        "numerator": 526921156402348044,
+        "denominator": 8106479329266893
+      },
+      "sample_count": 200,
+      "pointwise_allowance": {
+        "numerator": 3022314549036573,
+        "denominator": 302231454903657293676544
+      },
+      "observed_projection": {
+        "real": [
+          {
+            "numerator": 132808638884845260394586683269,
+            "denominator": 19807040628566084398385987584
+          },
+          {
+            "numerator": 33202159721211315098646670991,
+            "denominator": 4951760157141521099596496896
+          }
+        ],
+        "imag": [
+          {
+            "numerator": 142902409521665140578644058175,
+            "denominator": 19807040628566084398385987584
+          },
+          {
+            "numerator": 571609638086660562314576235643,
+            "denominator": 79228162514264337593543950336
+          }
+        ],
+        "modulus_lower": {
+          "numerator": 780351030852581618989590055255,
+          "denominator": 79228162514264337593543950336
+        }
+      },
+      "projected_polynomial_upper": {
+        "numerator": 4563270378767598280713191768201651321316783636523581357463,
+        "denominator": 784637716923335095479473677900958302012794430558004314112
+      },
+      "compatible_projection_upper": {
+        "numerator": 4660130340627120087974101566607050066234876618330306166167,
+        "denominator": 784637716923335095479473677900958302012794430558004314112
+      },
+      "degree_contributions": [
+        {
+          "degree": 1,
+          "support_count": 6,
+          "dirichlet_squared_sum": {
+            "numerator": 2884277,
+            "denominator": 361417728
+          },
+          "multiplier_upper": {
+            "numerator": 7077719409988954188756094679,
+            "denominator": 79228162514264337593543950336
+          },
+          "contribution_upper": {
+            "numerator": 2362852164870523719682762549746065489767528056649402465687,
+            "denominator": 784637716923335095479473677900958302012794430558004314112
+          }
+        },
+        {
+          "degree": 2,
+          "support_count": 19,
+          "dirichlet_squared_sum": {
+            "numerator": 412289960989,
+            "denominator": 68714545536
+          },
+          "multiplier_upper": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "contribution_upper": {
+            "numerator": 155353338294345583989375129321,
+            "denominator": 79228162514264337593543950336
+          }
+        },
+        {
+          "degree": 3,
+          "support_count": 44,
+          "dirichlet_squared_sum": {
+            "numerator": 17165357847406619,
+            "denominator": 953208175675392
+          },
+          "multiplier_upper": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "contribution_upper": {
+            "numerator": 7378797357732484754830961491,
+            "denominator": 9903520314283042199192993792
+          }
+        },
+        {
+          "degree": 4,
+          "support_count": 85,
+          "dirichlet_squared_sum": {
+            "numerator": 159279212259802581605,
+            "denominator": 3792358585428206976
+          },
+          "multiplier_upper": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "contribution_upper": {
+            "numerator": 3900871282994754885584473727,
+            "denominator": 39614081257132168796771975168
+          }
+        }
+      ],
+      "record_binding": "80c0470d2038a2c93aa934e38505cd61d43dffcd229ee628e08bc2e42bc93b63",
+      "source_hashes": {
+        "experiments\\global_joint_exclusion_2026_11_01\\spectral\\fourier_cell.py": "39ffe7cf3a0f68304d8b8f7c2d6e7f75a49449d3cad3f7b83de945a42425ce60",
+        "risley_lattice\\global_hardware_tail.py": "4bf17c822c5ba61a045bdd037973fd356a2dd9b26d094e8662e0e5b165cbfa3d",
+        "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3",
+        "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8"
+      },
+      "original_prior_binding": "168c73fe9f40d4fb7bfea6c1e4627403e3c1ce532c6a1d71ab3aa31ad1ee8763",
+      "full_original_prior_excluded": false,
+      "global_recovery_proved": false,
+      "exact_clock": "k/20",
+      "sampling_noise": "per-coordinate deterministic sup",
+      "complement_status": "retained unresolved; optical cell restrictions are necessary scope"
+    },
+    {
+      "schema": "conditional_optical_fourier_cell.v1",
+      "status": "excluded",
+      "strict_gap": {
+        "numerator": 3068091945693134986947346150944367330821330280703845810793,
+        "denominator": 784637716923335095479473677900958302012794430558004314112
+      },
+      "speed_cell": [
+        [
+          {
+            "numerator": -7,
+            "denominator": 2
+          },
+          {
+            "numerator": -1,
+            "denominator": 2
+          }
+        ],
+        [
+          {
+            "numerator": -7,
+            "denominator": 2
+          },
+          {
+            "numerator": -1,
+            "denominator": 2
+          }
+        ],
+        [
+          {
+            "numerator": 1,
+            "denominator": 2
+          },
+          {
+            "numerator": 7,
+            "denominator": 2
+          }
+        ]
+      ],
+      "optical_envelope": {
+        "wedge_sine_cap": {
+          "numerator": 1,
+          "denominator": 20
+        },
+        "beam_sine_interval": [
+          {
+            "numerator": -118973287,
+            "denominator": 1073741824
+          },
+          {
+            "numerator": 171246601,
+            "denominator": 1073741824
+          }
+        ],
+        "degree": 4,
+        "bits": 96,
+        "coefficient_sup_caps": [
+          {
+            "numerator": 876247719231212469236153153617,
+            "denominator": 19807040628566084398385987584
+          },
+          {
+            "numerator": 333843718293745031972099436353,
+            "denominator": 9903520314283042199192993792
+          },
+          {
+            "numerator": 155353338294345583989375129321,
+            "denominator": 79228162514264337593543950336
+          },
+          {
+            "numerator": 7378797357732484754830961491,
+            "denominator": 9903520314283042199192993792
+          },
+          {
+            "numerator": 3900871282994754885584473727,
+            "denominator": 39614081257132168796771975168
+          }
+        ],
+        "remainder_upper": {
+          "numerator": 9780355968316781357934010225,
+          "denominator": 79228162514264337593543950336
+        },
+        "whole_homotopy_margins": {
+          "incoming_vertical_squared": {
+            "numerator": 1123596106252793775,
+            "denominator": 1152921504606846976
+          },
+          "1/face_cosine_squared": {
+            "numerator": 19757523026994669187390022615,
+            "denominator": 19807040628566084398385987584
+          },
+          "1/glass_vertical_squared": {
+            "numerator": 131880368619141438895663444129,
+            "denominator": 79228162514264337593543950336
+          },
+          "1/exit_TIR_margin": {
+            "numerator": 4642448036294989584784338947,
+            "denominator": 4951760157141521099596496896
+          },
+          "1/internal_normal": {
+            "numerator": 101458944137941799996697338219,
+            "denominator": 79228162514264337593543950336
+          },
+          "1/forward_exit_vertical": {
+            "numerator": 37813869681868417592200482199,
+            "denominator": 39614081257132168796771975168
+          },
+          "1/outgoing_vertical_squared": {
+            "numerator": 75757821926868601156056547551,
+            "denominator": 79228162514264337593543950336
+          },
+          "1/propagation_denominator": {
+            "numerator": 39368929536287261523319014641,
+            "denominator": 39614081257132168796771975168
+          },
+          "2/face_cosine_squared": {
+            "numerator": 19757523026994669187390022615,
+            "denominator": 19807040628566084398385987584
+          },
+          "2/glass_vertical_squared": {
+            "numerator": 1018947297357117141371889635,
+            "denominator": 618970019642690137449562112
+          },
+          "2/exit_TIR_margin": {
+            "numerator": 1126513536114505804208270909,
+            "denominator": 1237940039285380274899124224
+          },
+          "2/internal_normal": {
+            "numerator": 100696877623992887606503074539,
+            "denominator": 79228162514264337593543950336
+          },
+          "2/forward_exit_vertical": {
+            "numerator": 37147716409475221007018937565,
+            "denominator": 39614081257132168796771975168
+          },
+          "2/outgoing_vertical_squared": {
+            "numerator": 18471912357658122558454405581,
+            "denominator": 19807040628566084398385987584
+          },
+          "2/propagation_denominator": {
+            "numerator": 78581171364460532139803788821,
+            "denominator": 79228162514264337593543950336
+          },
+          "3/face_cosine_squared": {
+            "numerator": 19757523026994669187390022615,
+            "denominator": 19807040628566084398385987584
+          },
+          "3/glass_vertical_squared": {
+            "numerator": 128555081565474883173362948053,
+            "denominator": 79228162514264337593543950336
+          },
+          "3/exit_TIR_margin": {
+            "numerator": 69483301644888324139641108947,
+            "denominator": 79228162514264337593543950336
+          },
+          "3/internal_normal": {
+            "numerator": 99766943216325695205382574463,
+            "denominator": 79228162514264337593543950336
+          },
+          "3/forward_exit_vertical": {
+            "numerator": 36356905226939038971930071737,
+            "denominator": 39614081257132168796771975168
+          },
+          "3/outgoing_vertical_squared": {
+            "numerator": 35791520868979283508373585237,
+            "denominator": 39614081257132168796771975168
+          },
+          "3/propagation_denominator": {
+            "numerator": 4901233563444859813241454411,
+            "denominator": 4951760157141521099596496896
+          }
+        },
+        "shape_outer_box": [
+          [
+            {
+              "numerator": -3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            },
+            {
+              "numerator": 3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            }
+          ],
+          [
+            {
+              "numerator": -3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            },
+            {
+              "numerator": 3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            }
+          ],
+          [
+            {
+              "numerator": -3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            },
+            {
+              "numerator": 3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            }
+          ],
+          [
+            {
+              "numerator": 25749152817135909717901783859,
+              "denominator": 19807040628566084398385987584
+            },
+            {
+              "numerator": 8106479329266893,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            {
+              "numerator": 25749152817135909717901783859,
+              "denominator": 19807040628566084398385987584
+            },
+            {
+              "numerator": 8106479329266893,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            {
+              "numerator": 25749152817135909717901783859,
+              "denominator": 19807040628566084398385987584
+            },
+            {
+              "numerator": 8106479329266893,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            {
+              "numerator": 50,
+              "denominator": 1
+            },
+            {
+              "numerator": 200,
+              "denominator": 1
+            }
+          ],
+          [
+            {
+              "numerator": 2,
+              "denominator": 1
+            },
+            {
+              "numerator": 15,
+              "denominator": 1
+            }
+          ],
+          [
+            {
+              "numerator": -5,
+              "denominator": 1
+            },
+            {
+              "numerator": 5,
+              "denominator": 1
+            }
+          ],
+          [
+            {
+              "numerator": -5,
+              "denominator": 1
+            },
+            {
+              "numerator": 5,
+              "denominator": 1
+            }
+          ],
+          [
+            {
+              "numerator": -118973287,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 171246601,
+              "denominator": 1073741824
+            }
+          ],
+          [
+            {
+              "numerator": -118973287,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 171246601,
+              "denominator": 1073741824
+            }
+          ]
+        ],
+        "prior_profile": "original_binary64",
+        "all_other_native_parameters_free": true,
+        "all_phases_and_wedge_signs_retained": true,
+        "applies_only_to_declared_optical_cell": true
+      },
+      "axis": 0,
+      "bin_index": 2,
+      "initial_beam_sine_interval": [
+        {
+          "numerator": -43,
+          "denominator": 100
+        },
+        {
+          "numerator": 43,
+          "denominator": 100
+        }
+      ],
+      "window": "hann",
+      "mean_iterations": 8,
+      "mean_contraction_history": [
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -43,
+              "denominator": 100
+            },
+            {
+              "numerator": 43,
+              "denominator": 100
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 7321905819504313711796370133010264902781277939893234466551,
+            "denominator": 392318858461667547739736838950479151006397215279002157056
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -70224567133243188496297222685174053361606861837913397988252461492057178059,
+              "denominator": 206721106579070971269072109126932039228657683340197230176994508899262398464
+            },
+            {
+              "numerator": 26762812128689703100875618260679329566423082152315013493092192861538495129,
+              "denominator": 68907035526356990423024036375644013076219227780065743392331502966420799488
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -364757407,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 1668122885,
+              "denominator": 4294967296
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 41724018579698791469762669252478737862639793496331426832797,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -141730801934338677409977971981503090909398255656450116332905769195091515283,
+              "denominator": 551256284210855923384192291005152104609753822240525947138652023731366395904
+            },
+            {
+              "numerator": 505703359825623398680570972719420755429493843921603488926910244325741004473,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -276064499,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 328337813,
+              "denominator": 1073741824
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 24836419486495698941644188702840671476435252565138878368909,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -530927132289169127563692171513577538687962012325396418074824603640792055,
+              "denominator": 3045614829894231620907139729310232622153336034478043906843381346582134784
+            },
+            {
+              "numerator": 368804386855626202717721905906784086208862449644943394942822696517416544489,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -187180159,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 239453473,
+              "denominator": 1073741824
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 16175115989323679078344536521273286993477158087532699142523,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -218080755068686806013798081091731212306173163089936575003850693409688247167,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            },
+            {
+              "numerator": 298591709091294172464435137866642695007472240042189714932043630150154705791,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -283186405,
+              "denominator": 2147483648
+            },
+            {
+              "numerator": 387733033,
+              "denominator": 2147483648
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 3285418295149941409456175603257398653199273361912644243871,
+            "denominator": 784637716923335095479473677900958302012794430558004314112
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -48372553410813274047172505862215977860725984083447869542041073885332426835,
+              "denominator": 413442213158141942538144218253864078457315366680394460353989017798524796928
+            },
+            {
+              "numerator": 22833430638821705219943923351981282845350251107170384841363102690149680497,
+              "denominator": 137814071052713980846048072751288026152438455560131486784663005932841598976
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -502509247,
+              "denominator": 4294967296
+            },
+            {
+              "numerator": 711602503,
+              "denominator": 4294967296
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 12221201270172340377685233368905730406974180075206545491833,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -186028427128202366253087263175684014031204137156031563917810557696384640997,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            },
+            {
+              "numerator": 88846460383603244234574773316865165577501071369428234615334498145617033207,
+              "denominator": 551256284210855923384192291005152104609753822240525947138652023731366395904
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -483130403,
+              "denominator": 4294967296
+            },
+            {
+              "numerator": 692223659,
+              "denominator": 4294967296
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 5977003116710306799722184842740746009330525431026441256189,
+            "denominator": 1569275433846670190958947355801916604025588861116008628224
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -91931208042945892667639078063936793383857667377061652039569913968556978841,
+              "denominator": 826884426316283885076288436507728156914630733360788920707978035597049593856
+            },
+            {
+              "numerator": 44062228351416525297652535483797511578169068617729407334555460779596736051,
+              "denominator": 275628142105427961692096145502576052304876911120262973569326011865683197952
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -238752551,
+              "denominator": 2147483648
+            },
+            {
+              "numerator": 343299179,
+              "denominator": 2147483648
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 11877440341382242840068382244451341560699647529631281162619,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -183241736264755852198934884111116930198392475213839184404639996856361728895,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            },
+            {
+              "numerator": 263752690287363218649571940886028412899691552166092324332832933596828187519,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            }
+          ]
+        }
+      ],
+      "weighted_observed_mean": {
+        "real": [
+          {
+            "numerator": 62677709018447585201006555629,
+            "denominator": 39614081257132168796771975168
+          },
+          {
+            "numerator": 62677709018447585201006556259,
+            "denominator": 39614081257132168796771975168
+          }
+        ],
+        "imag": [
+          {
+            "numerator": -1,
+            "denominator": 4951760157141521099596496896
+          },
+          {
+            "numerator": 1,
+            "denominator": 4951760157141521099596496896
+          }
+        ],
+        "modulus_lower": {
+          "numerator": 125355418036895170402013111257,
+          "denominator": 79228162514264337593543950336
+        }
+      },
+      "flat_lever_lower": {
+        "numerator": 526921156402348044,
+        "denominator": 8106479329266893
+      },
+      "sample_count": 200,
+      "pointwise_allowance": {
+        "numerator": 3022314549036573,
+        "denominator": 302231454903657293676544
+      },
+      "observed_projection": {
+        "real": [
+          {
+            "numerator": 132808638884845260394586683269,
+            "denominator": 19807040628566084398385987584
+          },
+          {
+            "numerator": 33202159721211315098646670991,
+            "denominator": 4951760157141521099596496896
+          }
+        ],
+        "imag": [
+          {
+            "numerator": 142902409521665140578644058175,
+            "denominator": 19807040628566084398385987584
+          },
+          {
+            "numerator": 571609638086660562314576235643,
+            "denominator": 79228162514264337593543950336
+          }
+        ],
+        "modulus_lower": {
+          "numerator": 780351030852581618989590055255,
+          "denominator": 79228162514264337593543950336
+        }
+      },
+      "projected_polynomial_upper": {
+        "numerator": 4563270378767598280713191768201651321316783636523581357463,
+        "denominator": 784637716923335095479473677900958302012794430558004314112
+      },
+      "compatible_projection_upper": {
+        "numerator": 4660130340627120087974101566607050066234876618330306166167,
+        "denominator": 784637716923335095479473677900958302012794430558004314112
+      },
+      "degree_contributions": [
+        {
+          "degree": 1,
+          "support_count": 6,
+          "dirichlet_squared_sum": {
+            "numerator": 2884277,
+            "denominator": 361417728
+          },
+          "multiplier_upper": {
+            "numerator": 7077719409988954188756094679,
+            "denominator": 79228162514264337593543950336
+          },
+          "contribution_upper": {
+            "numerator": 2362852164870523719682762549746065489767528056649402465687,
+            "denominator": 784637716923335095479473677900958302012794430558004314112
+          }
+        },
+        {
+          "degree": 2,
+          "support_count": 19,
+          "dirichlet_squared_sum": {
+            "numerator": 412289960989,
+            "denominator": 68714545536
+          },
+          "multiplier_upper": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "contribution_upper": {
+            "numerator": 155353338294345583989375129321,
+            "denominator": 79228162514264337593543950336
+          }
+        },
+        {
+          "degree": 3,
+          "support_count": 44,
+          "dirichlet_squared_sum": {
+            "numerator": 17165357847406619,
+            "denominator": 953208175675392
+          },
+          "multiplier_upper": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "contribution_upper": {
+            "numerator": 7378797357732484754830961491,
+            "denominator": 9903520314283042199192993792
+          }
+        },
+        {
+          "degree": 4,
+          "support_count": 85,
+          "dirichlet_squared_sum": {
+            "numerator": 159279212259802581605,
+            "denominator": 3792358585428206976
+          },
+          "multiplier_upper": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "contribution_upper": {
+            "numerator": 3900871282994754885584473727,
+            "denominator": 39614081257132168796771975168
+          }
+        }
+      ],
+      "record_binding": "80c0470d2038a2c93aa934e38505cd61d43dffcd229ee628e08bc2e42bc93b63",
+      "source_hashes": {
+        "experiments\\global_joint_exclusion_2026_11_01\\spectral\\fourier_cell.py": "39ffe7cf3a0f68304d8b8f7c2d6e7f75a49449d3cad3f7b83de945a42425ce60",
+        "risley_lattice\\global_hardware_tail.py": "4bf17c822c5ba61a045bdd037973fd356a2dd9b26d094e8662e0e5b165cbfa3d",
+        "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3",
+        "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8"
+      },
+      "original_prior_binding": "168c73fe9f40d4fb7bfea6c1e4627403e3c1ce532c6a1d71ab3aa31ad1ee8763",
+      "full_original_prior_excluded": false,
+      "global_recovery_proved": false,
+      "exact_clock": "k/20",
+      "sampling_noise": "per-coordinate deterministic sup",
+      "complement_status": "retained unresolved; optical cell restrictions are necessary scope"
+    },
+    {
+      "schema": "conditional_optical_fourier_cell.v1",
+      "status": "excluded",
+      "strict_gap": {
+        "numerator": 3068091945693134986947346150944367330821330280703845810793,
+        "denominator": 784637716923335095479473677900958302012794430558004314112
+      },
+      "speed_cell": [
+        [
+          {
+            "numerator": -7,
+            "denominator": 2
+          },
+          {
+            "numerator": -1,
+            "denominator": 2
+          }
+        ],
+        [
+          {
+            "numerator": 1,
+            "denominator": 2
+          },
+          {
+            "numerator": 7,
+            "denominator": 2
+          }
+        ],
+        [
+          {
+            "numerator": -7,
+            "denominator": 2
+          },
+          {
+            "numerator": -1,
+            "denominator": 2
+          }
+        ]
+      ],
+      "optical_envelope": {
+        "wedge_sine_cap": {
+          "numerator": 1,
+          "denominator": 20
+        },
+        "beam_sine_interval": [
+          {
+            "numerator": -118973287,
+            "denominator": 1073741824
+          },
+          {
+            "numerator": 171246601,
+            "denominator": 1073741824
+          }
+        ],
+        "degree": 4,
+        "bits": 96,
+        "coefficient_sup_caps": [
+          {
+            "numerator": 876247719231212469236153153617,
+            "denominator": 19807040628566084398385987584
+          },
+          {
+            "numerator": 333843718293745031972099436353,
+            "denominator": 9903520314283042199192993792
+          },
+          {
+            "numerator": 155353338294345583989375129321,
+            "denominator": 79228162514264337593543950336
+          },
+          {
+            "numerator": 7378797357732484754830961491,
+            "denominator": 9903520314283042199192993792
+          },
+          {
+            "numerator": 3900871282994754885584473727,
+            "denominator": 39614081257132168796771975168
+          }
+        ],
+        "remainder_upper": {
+          "numerator": 9780355968316781357934010225,
+          "denominator": 79228162514264337593543950336
+        },
+        "whole_homotopy_margins": {
+          "incoming_vertical_squared": {
+            "numerator": 1123596106252793775,
+            "denominator": 1152921504606846976
+          },
+          "1/face_cosine_squared": {
+            "numerator": 19757523026994669187390022615,
+            "denominator": 19807040628566084398385987584
+          },
+          "1/glass_vertical_squared": {
+            "numerator": 131880368619141438895663444129,
+            "denominator": 79228162514264337593543950336
+          },
+          "1/exit_TIR_margin": {
+            "numerator": 4642448036294989584784338947,
+            "denominator": 4951760157141521099596496896
+          },
+          "1/internal_normal": {
+            "numerator": 101458944137941799996697338219,
+            "denominator": 79228162514264337593543950336
+          },
+          "1/forward_exit_vertical": {
+            "numerator": 37813869681868417592200482199,
+            "denominator": 39614081257132168796771975168
+          },
+          "1/outgoing_vertical_squared": {
+            "numerator": 75757821926868601156056547551,
+            "denominator": 79228162514264337593543950336
+          },
+          "1/propagation_denominator": {
+            "numerator": 39368929536287261523319014641,
+            "denominator": 39614081257132168796771975168
+          },
+          "2/face_cosine_squared": {
+            "numerator": 19757523026994669187390022615,
+            "denominator": 19807040628566084398385987584
+          },
+          "2/glass_vertical_squared": {
+            "numerator": 1018947297357117141371889635,
+            "denominator": 618970019642690137449562112
+          },
+          "2/exit_TIR_margin": {
+            "numerator": 1126513536114505804208270909,
+            "denominator": 1237940039285380274899124224
+          },
+          "2/internal_normal": {
+            "numerator": 100696877623992887606503074539,
+            "denominator": 79228162514264337593543950336
+          },
+          "2/forward_exit_vertical": {
+            "numerator": 37147716409475221007018937565,
+            "denominator": 39614081257132168796771975168
+          },
+          "2/outgoing_vertical_squared": {
+            "numerator": 18471912357658122558454405581,
+            "denominator": 19807040628566084398385987584
+          },
+          "2/propagation_denominator": {
+            "numerator": 78581171364460532139803788821,
+            "denominator": 79228162514264337593543950336
+          },
+          "3/face_cosine_squared": {
+            "numerator": 19757523026994669187390022615,
+            "denominator": 19807040628566084398385987584
+          },
+          "3/glass_vertical_squared": {
+            "numerator": 128555081565474883173362948053,
+            "denominator": 79228162514264337593543950336
+          },
+          "3/exit_TIR_margin": {
+            "numerator": 69483301644888324139641108947,
+            "denominator": 79228162514264337593543950336
+          },
+          "3/internal_normal": {
+            "numerator": 99766943216325695205382574463,
+            "denominator": 79228162514264337593543950336
+          },
+          "3/forward_exit_vertical": {
+            "numerator": 36356905226939038971930071737,
+            "denominator": 39614081257132168796771975168
+          },
+          "3/outgoing_vertical_squared": {
+            "numerator": 35791520868979283508373585237,
+            "denominator": 39614081257132168796771975168
+          },
+          "3/propagation_denominator": {
+            "numerator": 4901233563444859813241454411,
+            "denominator": 4951760157141521099596496896
+          }
+        },
+        "shape_outer_box": [
+          [
+            {
+              "numerator": -3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            },
+            {
+              "numerator": 3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            }
+          ],
+          [
+            {
+              "numerator": -3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            },
+            {
+              "numerator": 3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            }
+          ],
+          [
+            {
+              "numerator": -3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            },
+            {
+              "numerator": 3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            }
+          ],
+          [
+            {
+              "numerator": 25749152817135909717901783859,
+              "denominator": 19807040628566084398385987584
+            },
+            {
+              "numerator": 8106479329266893,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            {
+              "numerator": 25749152817135909717901783859,
+              "denominator": 19807040628566084398385987584
+            },
+            {
+              "numerator": 8106479329266893,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            {
+              "numerator": 25749152817135909717901783859,
+              "denominator": 19807040628566084398385987584
+            },
+            {
+              "numerator": 8106479329266893,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            {
+              "numerator": 50,
+              "denominator": 1
+            },
+            {
+              "numerator": 200,
+              "denominator": 1
+            }
+          ],
+          [
+            {
+              "numerator": 2,
+              "denominator": 1
+            },
+            {
+              "numerator": 15,
+              "denominator": 1
+            }
+          ],
+          [
+            {
+              "numerator": -5,
+              "denominator": 1
+            },
+            {
+              "numerator": 5,
+              "denominator": 1
+            }
+          ],
+          [
+            {
+              "numerator": -5,
+              "denominator": 1
+            },
+            {
+              "numerator": 5,
+              "denominator": 1
+            }
+          ],
+          [
+            {
+              "numerator": -118973287,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 171246601,
+              "denominator": 1073741824
+            }
+          ],
+          [
+            {
+              "numerator": -118973287,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 171246601,
+              "denominator": 1073741824
+            }
+          ]
+        ],
+        "prior_profile": "original_binary64",
+        "all_other_native_parameters_free": true,
+        "all_phases_and_wedge_signs_retained": true,
+        "applies_only_to_declared_optical_cell": true
+      },
+      "axis": 0,
+      "bin_index": 2,
+      "initial_beam_sine_interval": [
+        {
+          "numerator": -43,
+          "denominator": 100
+        },
+        {
+          "numerator": 43,
+          "denominator": 100
+        }
+      ],
+      "window": "hann",
+      "mean_iterations": 8,
+      "mean_contraction_history": [
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -43,
+              "denominator": 100
+            },
+            {
+              "numerator": 43,
+              "denominator": 100
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 7321905819504313711796370133010264902781277939893234466551,
+            "denominator": 392318858461667547739736838950479151006397215279002157056
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -70224567133243188496297222685174053361606861837913397988252461492057178059,
+              "denominator": 206721106579070971269072109126932039228657683340197230176994508899262398464
+            },
+            {
+              "numerator": 26762812128689703100875618260679329566423082152315013493092192861538495129,
+              "denominator": 68907035526356990423024036375644013076219227780065743392331502966420799488
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -364757407,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 1668122885,
+              "denominator": 4294967296
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 41724018579698791469762669252478737862639793496331426832797,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -141730801934338677409977971981503090909398255656450116332905769195091515283,
+              "denominator": 551256284210855923384192291005152104609753822240525947138652023731366395904
+            },
+            {
+              "numerator": 505703359825623398680570972719420755429493843921603488926910244325741004473,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -276064499,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 328337813,
+              "denominator": 1073741824
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 24836419486495698941644188702840671476435252565138878368909,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -530927132289169127563692171513577538687962012325396418074824603640792055,
+              "denominator": 3045614829894231620907139729310232622153336034478043906843381346582134784
+            },
+            {
+              "numerator": 368804386855626202717721905906784086208862449644943394942822696517416544489,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -187180159,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 239453473,
+              "denominator": 1073741824
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 16175115989323679078344536521273286993477158087532699142523,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -218080755068686806013798081091731212306173163089936575003850693409688247167,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            },
+            {
+              "numerator": 298591709091294172464435137866642695007472240042189714932043630150154705791,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -283186405,
+              "denominator": 2147483648
+            },
+            {
+              "numerator": 387733033,
+              "denominator": 2147483648
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 3285418295149941409456175603257398653199273361912644243871,
+            "denominator": 784637716923335095479473677900958302012794430558004314112
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -48372553410813274047172505862215977860725984083447869542041073885332426835,
+              "denominator": 413442213158141942538144218253864078457315366680394460353989017798524796928
+            },
+            {
+              "numerator": 22833430638821705219943923351981282845350251107170384841363102690149680497,
+              "denominator": 137814071052713980846048072751288026152438455560131486784663005932841598976
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -502509247,
+              "denominator": 4294967296
+            },
+            {
+              "numerator": 711602503,
+              "denominator": 4294967296
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 12221201270172340377685233368905730406974180075206545491833,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -186028427128202366253087263175684014031204137156031563917810557696384640997,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            },
+            {
+              "numerator": 88846460383603244234574773316865165577501071369428234615334498145617033207,
+              "denominator": 551256284210855923384192291005152104609753822240525947138652023731366395904
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -483130403,
+              "denominator": 4294967296
+            },
+            {
+              "numerator": 692223659,
+              "denominator": 4294967296
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 5977003116710306799722184842740746009330525431026441256189,
+            "denominator": 1569275433846670190958947355801916604025588861116008628224
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -91931208042945892667639078063936793383857667377061652039569913968556978841,
+              "denominator": 826884426316283885076288436507728156914630733360788920707978035597049593856
+            },
+            {
+              "numerator": 44062228351416525297652535483797511578169068617729407334555460779596736051,
+              "denominator": 275628142105427961692096145502576052304876911120262973569326011865683197952
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -238752551,
+              "denominator": 2147483648
+            },
+            {
+              "numerator": 343299179,
+              "denominator": 2147483648
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 11877440341382242840068382244451341560699647529631281162619,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -183241736264755852198934884111116930198392475213839184404639996856361728895,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            },
+            {
+              "numerator": 263752690287363218649571940886028412899691552166092324332832933596828187519,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            }
+          ]
+        }
+      ],
+      "weighted_observed_mean": {
+        "real": [
+          {
+            "numerator": 62677709018447585201006555629,
+            "denominator": 39614081257132168796771975168
+          },
+          {
+            "numerator": 62677709018447585201006556259,
+            "denominator": 39614081257132168796771975168
+          }
+        ],
+        "imag": [
+          {
+            "numerator": -1,
+            "denominator": 4951760157141521099596496896
+          },
+          {
+            "numerator": 1,
+            "denominator": 4951760157141521099596496896
+          }
+        ],
+        "modulus_lower": {
+          "numerator": 125355418036895170402013111257,
+          "denominator": 79228162514264337593543950336
+        }
+      },
+      "flat_lever_lower": {
+        "numerator": 526921156402348044,
+        "denominator": 8106479329266893
+      },
+      "sample_count": 200,
+      "pointwise_allowance": {
+        "numerator": 3022314549036573,
+        "denominator": 302231454903657293676544
+      },
+      "observed_projection": {
+        "real": [
+          {
+            "numerator": 132808638884845260394586683269,
+            "denominator": 19807040628566084398385987584
+          },
+          {
+            "numerator": 33202159721211315098646670991,
+            "denominator": 4951760157141521099596496896
+          }
+        ],
+        "imag": [
+          {
+            "numerator": 142902409521665140578644058175,
+            "denominator": 19807040628566084398385987584
+          },
+          {
+            "numerator": 571609638086660562314576235643,
+            "denominator": 79228162514264337593543950336
+          }
+        ],
+        "modulus_lower": {
+          "numerator": 780351030852581618989590055255,
+          "denominator": 79228162514264337593543950336
+        }
+      },
+      "projected_polynomial_upper": {
+        "numerator": 4563270378767598280713191768201651321316783636523581357463,
+        "denominator": 784637716923335095479473677900958302012794430558004314112
+      },
+      "compatible_projection_upper": {
+        "numerator": 4660130340627120087974101566607050066234876618330306166167,
+        "denominator": 784637716923335095479473677900958302012794430558004314112
+      },
+      "degree_contributions": [
+        {
+          "degree": 1,
+          "support_count": 6,
+          "dirichlet_squared_sum": {
+            "numerator": 2884277,
+            "denominator": 361417728
+          },
+          "multiplier_upper": {
+            "numerator": 7077719409988954188756094679,
+            "denominator": 79228162514264337593543950336
+          },
+          "contribution_upper": {
+            "numerator": 2362852164870523719682762549746065489767528056649402465687,
+            "denominator": 784637716923335095479473677900958302012794430558004314112
+          }
+        },
+        {
+          "degree": 2,
+          "support_count": 19,
+          "dirichlet_squared_sum": {
+            "numerator": 412289960989,
+            "denominator": 68714545536
+          },
+          "multiplier_upper": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "contribution_upper": {
+            "numerator": 155353338294345583989375129321,
+            "denominator": 79228162514264337593543950336
+          }
+        },
+        {
+          "degree": 3,
+          "support_count": 44,
+          "dirichlet_squared_sum": {
+            "numerator": 17165357847406619,
+            "denominator": 953208175675392
+          },
+          "multiplier_upper": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "contribution_upper": {
+            "numerator": 7378797357732484754830961491,
+            "denominator": 9903520314283042199192993792
+          }
+        },
+        {
+          "degree": 4,
+          "support_count": 85,
+          "dirichlet_squared_sum": {
+            "numerator": 159279212259802581605,
+            "denominator": 3792358585428206976
+          },
+          "multiplier_upper": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "contribution_upper": {
+            "numerator": 3900871282994754885584473727,
+            "denominator": 39614081257132168796771975168
+          }
+        }
+      ],
+      "record_binding": "80c0470d2038a2c93aa934e38505cd61d43dffcd229ee628e08bc2e42bc93b63",
+      "source_hashes": {
+        "experiments\\global_joint_exclusion_2026_11_01\\spectral\\fourier_cell.py": "39ffe7cf3a0f68304d8b8f7c2d6e7f75a49449d3cad3f7b83de945a42425ce60",
+        "risley_lattice\\global_hardware_tail.py": "4bf17c822c5ba61a045bdd037973fd356a2dd9b26d094e8662e0e5b165cbfa3d",
+        "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3",
+        "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8"
+      },
+      "original_prior_binding": "168c73fe9f40d4fb7bfea6c1e4627403e3c1ce532c6a1d71ab3aa31ad1ee8763",
+      "full_original_prior_excluded": false,
+      "global_recovery_proved": false,
+      "exact_clock": "k/20",
+      "sampling_noise": "per-coordinate deterministic sup",
+      "complement_status": "retained unresolved; optical cell restrictions are necessary scope"
+    },
+    {
+      "schema": "conditional_optical_fourier_cell.v1",
+      "status": "excluded",
+      "strict_gap": {
+        "numerator": 3068091945693134986947346150944367330821330280703845810793,
+        "denominator": 784637716923335095479473677900958302012794430558004314112
+      },
+      "speed_cell": [
+        [
+          {
+            "numerator": -7,
+            "denominator": 2
+          },
+          {
+            "numerator": -1,
+            "denominator": 2
+          }
+        ],
+        [
+          {
+            "numerator": 1,
+            "denominator": 2
+          },
+          {
+            "numerator": 7,
+            "denominator": 2
+          }
+        ],
+        [
+          {
+            "numerator": 1,
+            "denominator": 2
+          },
+          {
+            "numerator": 7,
+            "denominator": 2
+          }
+        ]
+      ],
+      "optical_envelope": {
+        "wedge_sine_cap": {
+          "numerator": 1,
+          "denominator": 20
+        },
+        "beam_sine_interval": [
+          {
+            "numerator": -118973287,
+            "denominator": 1073741824
+          },
+          {
+            "numerator": 171246601,
+            "denominator": 1073741824
+          }
+        ],
+        "degree": 4,
+        "bits": 96,
+        "coefficient_sup_caps": [
+          {
+            "numerator": 876247719231212469236153153617,
+            "denominator": 19807040628566084398385987584
+          },
+          {
+            "numerator": 333843718293745031972099436353,
+            "denominator": 9903520314283042199192993792
+          },
+          {
+            "numerator": 155353338294345583989375129321,
+            "denominator": 79228162514264337593543950336
+          },
+          {
+            "numerator": 7378797357732484754830961491,
+            "denominator": 9903520314283042199192993792
+          },
+          {
+            "numerator": 3900871282994754885584473727,
+            "denominator": 39614081257132168796771975168
+          }
+        ],
+        "remainder_upper": {
+          "numerator": 9780355968316781357934010225,
+          "denominator": 79228162514264337593543950336
+        },
+        "whole_homotopy_margins": {
+          "incoming_vertical_squared": {
+            "numerator": 1123596106252793775,
+            "denominator": 1152921504606846976
+          },
+          "1/face_cosine_squared": {
+            "numerator": 19757523026994669187390022615,
+            "denominator": 19807040628566084398385987584
+          },
+          "1/glass_vertical_squared": {
+            "numerator": 131880368619141438895663444129,
+            "denominator": 79228162514264337593543950336
+          },
+          "1/exit_TIR_margin": {
+            "numerator": 4642448036294989584784338947,
+            "denominator": 4951760157141521099596496896
+          },
+          "1/internal_normal": {
+            "numerator": 101458944137941799996697338219,
+            "denominator": 79228162514264337593543950336
+          },
+          "1/forward_exit_vertical": {
+            "numerator": 37813869681868417592200482199,
+            "denominator": 39614081257132168796771975168
+          },
+          "1/outgoing_vertical_squared": {
+            "numerator": 75757821926868601156056547551,
+            "denominator": 79228162514264337593543950336
+          },
+          "1/propagation_denominator": {
+            "numerator": 39368929536287261523319014641,
+            "denominator": 39614081257132168796771975168
+          },
+          "2/face_cosine_squared": {
+            "numerator": 19757523026994669187390022615,
+            "denominator": 19807040628566084398385987584
+          },
+          "2/glass_vertical_squared": {
+            "numerator": 1018947297357117141371889635,
+            "denominator": 618970019642690137449562112
+          },
+          "2/exit_TIR_margin": {
+            "numerator": 1126513536114505804208270909,
+            "denominator": 1237940039285380274899124224
+          },
+          "2/internal_normal": {
+            "numerator": 100696877623992887606503074539,
+            "denominator": 79228162514264337593543950336
+          },
+          "2/forward_exit_vertical": {
+            "numerator": 37147716409475221007018937565,
+            "denominator": 39614081257132168796771975168
+          },
+          "2/outgoing_vertical_squared": {
+            "numerator": 18471912357658122558454405581,
+            "denominator": 19807040628566084398385987584
+          },
+          "2/propagation_denominator": {
+            "numerator": 78581171364460532139803788821,
+            "denominator": 79228162514264337593543950336
+          },
+          "3/face_cosine_squared": {
+            "numerator": 19757523026994669187390022615,
+            "denominator": 19807040628566084398385987584
+          },
+          "3/glass_vertical_squared": {
+            "numerator": 128555081565474883173362948053,
+            "denominator": 79228162514264337593543950336
+          },
+          "3/exit_TIR_margin": {
+            "numerator": 69483301644888324139641108947,
+            "denominator": 79228162514264337593543950336
+          },
+          "3/internal_normal": {
+            "numerator": 99766943216325695205382574463,
+            "denominator": 79228162514264337593543950336
+          },
+          "3/forward_exit_vertical": {
+            "numerator": 36356905226939038971930071737,
+            "denominator": 39614081257132168796771975168
+          },
+          "3/outgoing_vertical_squared": {
+            "numerator": 35791520868979283508373585237,
+            "denominator": 39614081257132168796771975168
+          },
+          "3/propagation_denominator": {
+            "numerator": 4901233563444859813241454411,
+            "denominator": 4951760157141521099596496896
+          }
+        },
+        "shape_outer_box": [
+          [
+            {
+              "numerator": -3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            },
+            {
+              "numerator": 3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            }
+          ],
+          [
+            {
+              "numerator": -3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            },
+            {
+              "numerator": 3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            }
+          ],
+          [
+            {
+              "numerator": -3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            },
+            {
+              "numerator": 3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            }
+          ],
+          [
+            {
+              "numerator": 25749152817135909717901783859,
+              "denominator": 19807040628566084398385987584
+            },
+            {
+              "numerator": 8106479329266893,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            {
+              "numerator": 25749152817135909717901783859,
+              "denominator": 19807040628566084398385987584
+            },
+            {
+              "numerator": 8106479329266893,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            {
+              "numerator": 25749152817135909717901783859,
+              "denominator": 19807040628566084398385987584
+            },
+            {
+              "numerator": 8106479329266893,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            {
+              "numerator": 50,
+              "denominator": 1
+            },
+            {
+              "numerator": 200,
+              "denominator": 1
+            }
+          ],
+          [
+            {
+              "numerator": 2,
+              "denominator": 1
+            },
+            {
+              "numerator": 15,
+              "denominator": 1
+            }
+          ],
+          [
+            {
+              "numerator": -5,
+              "denominator": 1
+            },
+            {
+              "numerator": 5,
+              "denominator": 1
+            }
+          ],
+          [
+            {
+              "numerator": -5,
+              "denominator": 1
+            },
+            {
+              "numerator": 5,
+              "denominator": 1
+            }
+          ],
+          [
+            {
+              "numerator": -118973287,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 171246601,
+              "denominator": 1073741824
+            }
+          ],
+          [
+            {
+              "numerator": -118973287,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 171246601,
+              "denominator": 1073741824
+            }
+          ]
+        ],
+        "prior_profile": "original_binary64",
+        "all_other_native_parameters_free": true,
+        "all_phases_and_wedge_signs_retained": true,
+        "applies_only_to_declared_optical_cell": true
+      },
+      "axis": 0,
+      "bin_index": 2,
+      "initial_beam_sine_interval": [
+        {
+          "numerator": -43,
+          "denominator": 100
+        },
+        {
+          "numerator": 43,
+          "denominator": 100
+        }
+      ],
+      "window": "hann",
+      "mean_iterations": 8,
+      "mean_contraction_history": [
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -43,
+              "denominator": 100
+            },
+            {
+              "numerator": 43,
+              "denominator": 100
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 7321905819504313711796370133010264902781277939893234466551,
+            "denominator": 392318858461667547739736838950479151006397215279002157056
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -70224567133243188496297222685174053361606861837913397988252461492057178059,
+              "denominator": 206721106579070971269072109126932039228657683340197230176994508899262398464
+            },
+            {
+              "numerator": 26762812128689703100875618260679329566423082152315013493092192861538495129,
+              "denominator": 68907035526356990423024036375644013076219227780065743392331502966420799488
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -364757407,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 1668122885,
+              "denominator": 4294967296
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 41724018579698791469762669252478737862639793496331426832797,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -141730801934338677409977971981503090909398255656450116332905769195091515283,
+              "denominator": 551256284210855923384192291005152104609753822240525947138652023731366395904
+            },
+            {
+              "numerator": 505703359825623398680570972719420755429493843921603488926910244325741004473,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -276064499,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 328337813,
+              "denominator": 1073741824
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 24836419486495698941644188702840671476435252565138878368909,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -530927132289169127563692171513577538687962012325396418074824603640792055,
+              "denominator": 3045614829894231620907139729310232622153336034478043906843381346582134784
+            },
+            {
+              "numerator": 368804386855626202717721905906784086208862449644943394942822696517416544489,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -187180159,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 239453473,
+              "denominator": 1073741824
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 16175115989323679078344536521273286993477158087532699142523,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -218080755068686806013798081091731212306173163089936575003850693409688247167,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            },
+            {
+              "numerator": 298591709091294172464435137866642695007472240042189714932043630150154705791,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -283186405,
+              "denominator": 2147483648
+            },
+            {
+              "numerator": 387733033,
+              "denominator": 2147483648
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 3285418295149941409456175603257398653199273361912644243871,
+            "denominator": 784637716923335095479473677900958302012794430558004314112
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -48372553410813274047172505862215977860725984083447869542041073885332426835,
+              "denominator": 413442213158141942538144218253864078457315366680394460353989017798524796928
+            },
+            {
+              "numerator": 22833430638821705219943923351981282845350251107170384841363102690149680497,
+              "denominator": 137814071052713980846048072751288026152438455560131486784663005932841598976
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -502509247,
+              "denominator": 4294967296
+            },
+            {
+              "numerator": 711602503,
+              "denominator": 4294967296
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 12221201270172340377685233368905730406974180075206545491833,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -186028427128202366253087263175684014031204137156031563917810557696384640997,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            },
+            {
+              "numerator": 88846460383603244234574773316865165577501071369428234615334498145617033207,
+              "denominator": 551256284210855923384192291005152104609753822240525947138652023731366395904
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -483130403,
+              "denominator": 4294967296
+            },
+            {
+              "numerator": 692223659,
+              "denominator": 4294967296
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 5977003116710306799722184842740746009330525431026441256189,
+            "denominator": 1569275433846670190958947355801916604025588861116008628224
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -91931208042945892667639078063936793383857667377061652039569913968556978841,
+              "denominator": 826884426316283885076288436507728156914630733360788920707978035597049593856
+            },
+            {
+              "numerator": 44062228351416525297652535483797511578169068617729407334555460779596736051,
+              "denominator": 275628142105427961692096145502576052304876911120262973569326011865683197952
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -238752551,
+              "denominator": 2147483648
+            },
+            {
+              "numerator": 343299179,
+              "denominator": 2147483648
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 11877440341382242840068382244451341560699647529631281162619,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -183241736264755852198934884111116930198392475213839184404639996856361728895,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            },
+            {
+              "numerator": 263752690287363218649571940886028412899691552166092324332832933596828187519,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            }
+          ]
+        }
+      ],
+      "weighted_observed_mean": {
+        "real": [
+          {
+            "numerator": 62677709018447585201006555629,
+            "denominator": 39614081257132168796771975168
+          },
+          {
+            "numerator": 62677709018447585201006556259,
+            "denominator": 39614081257132168796771975168
+          }
+        ],
+        "imag": [
+          {
+            "numerator": -1,
+            "denominator": 4951760157141521099596496896
+          },
+          {
+            "numerator": 1,
+            "denominator": 4951760157141521099596496896
+          }
+        ],
+        "modulus_lower": {
+          "numerator": 125355418036895170402013111257,
+          "denominator": 79228162514264337593543950336
+        }
+      },
+      "flat_lever_lower": {
+        "numerator": 526921156402348044,
+        "denominator": 8106479329266893
+      },
+      "sample_count": 200,
+      "pointwise_allowance": {
+        "numerator": 3022314549036573,
+        "denominator": 302231454903657293676544
+      },
+      "observed_projection": {
+        "real": [
+          {
+            "numerator": 132808638884845260394586683269,
+            "denominator": 19807040628566084398385987584
+          },
+          {
+            "numerator": 33202159721211315098646670991,
+            "denominator": 4951760157141521099596496896
+          }
+        ],
+        "imag": [
+          {
+            "numerator": 142902409521665140578644058175,
+            "denominator": 19807040628566084398385987584
+          },
+          {
+            "numerator": 571609638086660562314576235643,
+            "denominator": 79228162514264337593543950336
+          }
+        ],
+        "modulus_lower": {
+          "numerator": 780351030852581618989590055255,
+          "denominator": 79228162514264337593543950336
+        }
+      },
+      "projected_polynomial_upper": {
+        "numerator": 4563270378767598280713191768201651321316783636523581357463,
+        "denominator": 784637716923335095479473677900958302012794430558004314112
+      },
+      "compatible_projection_upper": {
+        "numerator": 4660130340627120087974101566607050066234876618330306166167,
+        "denominator": 784637716923335095479473677900958302012794430558004314112
+      },
+      "degree_contributions": [
+        {
+          "degree": 1,
+          "support_count": 6,
+          "dirichlet_squared_sum": {
+            "numerator": 2884277,
+            "denominator": 361417728
+          },
+          "multiplier_upper": {
+            "numerator": 7077719409988954188756094679,
+            "denominator": 79228162514264337593543950336
+          },
+          "contribution_upper": {
+            "numerator": 2362852164870523719682762549746065489767528056649402465687,
+            "denominator": 784637716923335095479473677900958302012794430558004314112
+          }
+        },
+        {
+          "degree": 2,
+          "support_count": 19,
+          "dirichlet_squared_sum": {
+            "numerator": 412289960989,
+            "denominator": 68714545536
+          },
+          "multiplier_upper": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "contribution_upper": {
+            "numerator": 155353338294345583989375129321,
+            "denominator": 79228162514264337593543950336
+          }
+        },
+        {
+          "degree": 3,
+          "support_count": 44,
+          "dirichlet_squared_sum": {
+            "numerator": 17165357847406619,
+            "denominator": 953208175675392
+          },
+          "multiplier_upper": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "contribution_upper": {
+            "numerator": 7378797357732484754830961491,
+            "denominator": 9903520314283042199192993792
+          }
+        },
+        {
+          "degree": 4,
+          "support_count": 85,
+          "dirichlet_squared_sum": {
+            "numerator": 159279212259802581605,
+            "denominator": 3792358585428206976
+          },
+          "multiplier_upper": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "contribution_upper": {
+            "numerator": 3900871282994754885584473727,
+            "denominator": 39614081257132168796771975168
+          }
+        }
+      ],
+      "record_binding": "80c0470d2038a2c93aa934e38505cd61d43dffcd229ee628e08bc2e42bc93b63",
+      "source_hashes": {
+        "experiments\\global_joint_exclusion_2026_11_01\\spectral\\fourier_cell.py": "39ffe7cf3a0f68304d8b8f7c2d6e7f75a49449d3cad3f7b83de945a42425ce60",
+        "risley_lattice\\global_hardware_tail.py": "4bf17c822c5ba61a045bdd037973fd356a2dd9b26d094e8662e0e5b165cbfa3d",
+        "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3",
+        "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8"
+      },
+      "original_prior_binding": "168c73fe9f40d4fb7bfea6c1e4627403e3c1ce532c6a1d71ab3aa31ad1ee8763",
+      "full_original_prior_excluded": false,
+      "global_recovery_proved": false,
+      "exact_clock": "k/20",
+      "sampling_noise": "per-coordinate deterministic sup",
+      "complement_status": "retained unresolved; optical cell restrictions are necessary scope"
+    },
+    {
+      "schema": "conditional_optical_fourier_cell.v1",
+      "status": "excluded",
+      "strict_gap": {
+        "numerator": 3068091945693134986947346150944367330821330280703845810793,
+        "denominator": 784637716923335095479473677900958302012794430558004314112
+      },
+      "speed_cell": [
+        [
+          {
+            "numerator": 1,
+            "denominator": 2
+          },
+          {
+            "numerator": 7,
+            "denominator": 2
+          }
+        ],
+        [
+          {
+            "numerator": -7,
+            "denominator": 2
+          },
+          {
+            "numerator": -1,
+            "denominator": 2
+          }
+        ],
+        [
+          {
+            "numerator": -7,
+            "denominator": 2
+          },
+          {
+            "numerator": -1,
+            "denominator": 2
+          }
+        ]
+      ],
+      "optical_envelope": {
+        "wedge_sine_cap": {
+          "numerator": 1,
+          "denominator": 20
+        },
+        "beam_sine_interval": [
+          {
+            "numerator": -118973287,
+            "denominator": 1073741824
+          },
+          {
+            "numerator": 171246601,
+            "denominator": 1073741824
+          }
+        ],
+        "degree": 4,
+        "bits": 96,
+        "coefficient_sup_caps": [
+          {
+            "numerator": 876247719231212469236153153617,
+            "denominator": 19807040628566084398385987584
+          },
+          {
+            "numerator": 333843718293745031972099436353,
+            "denominator": 9903520314283042199192993792
+          },
+          {
+            "numerator": 155353338294345583989375129321,
+            "denominator": 79228162514264337593543950336
+          },
+          {
+            "numerator": 7378797357732484754830961491,
+            "denominator": 9903520314283042199192993792
+          },
+          {
+            "numerator": 3900871282994754885584473727,
+            "denominator": 39614081257132168796771975168
+          }
+        ],
+        "remainder_upper": {
+          "numerator": 9780355968316781357934010225,
+          "denominator": 79228162514264337593543950336
+        },
+        "whole_homotopy_margins": {
+          "incoming_vertical_squared": {
+            "numerator": 1123596106252793775,
+            "denominator": 1152921504606846976
+          },
+          "1/face_cosine_squared": {
+            "numerator": 19757523026994669187390022615,
+            "denominator": 19807040628566084398385987584
+          },
+          "1/glass_vertical_squared": {
+            "numerator": 131880368619141438895663444129,
+            "denominator": 79228162514264337593543950336
+          },
+          "1/exit_TIR_margin": {
+            "numerator": 4642448036294989584784338947,
+            "denominator": 4951760157141521099596496896
+          },
+          "1/internal_normal": {
+            "numerator": 101458944137941799996697338219,
+            "denominator": 79228162514264337593543950336
+          },
+          "1/forward_exit_vertical": {
+            "numerator": 37813869681868417592200482199,
+            "denominator": 39614081257132168796771975168
+          },
+          "1/outgoing_vertical_squared": {
+            "numerator": 75757821926868601156056547551,
+            "denominator": 79228162514264337593543950336
+          },
+          "1/propagation_denominator": {
+            "numerator": 39368929536287261523319014641,
+            "denominator": 39614081257132168796771975168
+          },
+          "2/face_cosine_squared": {
+            "numerator": 19757523026994669187390022615,
+            "denominator": 19807040628566084398385987584
+          },
+          "2/glass_vertical_squared": {
+            "numerator": 1018947297357117141371889635,
+            "denominator": 618970019642690137449562112
+          },
+          "2/exit_TIR_margin": {
+            "numerator": 1126513536114505804208270909,
+            "denominator": 1237940039285380274899124224
+          },
+          "2/internal_normal": {
+            "numerator": 100696877623992887606503074539,
+            "denominator": 79228162514264337593543950336
+          },
+          "2/forward_exit_vertical": {
+            "numerator": 37147716409475221007018937565,
+            "denominator": 39614081257132168796771975168
+          },
+          "2/outgoing_vertical_squared": {
+            "numerator": 18471912357658122558454405581,
+            "denominator": 19807040628566084398385987584
+          },
+          "2/propagation_denominator": {
+            "numerator": 78581171364460532139803788821,
+            "denominator": 79228162514264337593543950336
+          },
+          "3/face_cosine_squared": {
+            "numerator": 19757523026994669187390022615,
+            "denominator": 19807040628566084398385987584
+          },
+          "3/glass_vertical_squared": {
+            "numerator": 128555081565474883173362948053,
+            "denominator": 79228162514264337593543950336
+          },
+          "3/exit_TIR_margin": {
+            "numerator": 69483301644888324139641108947,
+            "denominator": 79228162514264337593543950336
+          },
+          "3/internal_normal": {
+            "numerator": 99766943216325695205382574463,
+            "denominator": 79228162514264337593543950336
+          },
+          "3/forward_exit_vertical": {
+            "numerator": 36356905226939038971930071737,
+            "denominator": 39614081257132168796771975168
+          },
+          "3/outgoing_vertical_squared": {
+            "numerator": 35791520868979283508373585237,
+            "denominator": 39614081257132168796771975168
+          },
+          "3/propagation_denominator": {
+            "numerator": 4901233563444859813241454411,
+            "denominator": 4951760157141521099596496896
+          }
+        },
+        "shape_outer_box": [
+          [
+            {
+              "numerator": -3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            },
+            {
+              "numerator": 3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            }
+          ],
+          [
+            {
+              "numerator": -3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            },
+            {
+              "numerator": 3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            }
+          ],
+          [
+            {
+              "numerator": -3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            },
+            {
+              "numerator": 3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            }
+          ],
+          [
+            {
+              "numerator": 25749152817135909717901783859,
+              "denominator": 19807040628566084398385987584
+            },
+            {
+              "numerator": 8106479329266893,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            {
+              "numerator": 25749152817135909717901783859,
+              "denominator": 19807040628566084398385987584
+            },
+            {
+              "numerator": 8106479329266893,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            {
+              "numerator": 25749152817135909717901783859,
+              "denominator": 19807040628566084398385987584
+            },
+            {
+              "numerator": 8106479329266893,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            {
+              "numerator": 50,
+              "denominator": 1
+            },
+            {
+              "numerator": 200,
+              "denominator": 1
+            }
+          ],
+          [
+            {
+              "numerator": 2,
+              "denominator": 1
+            },
+            {
+              "numerator": 15,
+              "denominator": 1
+            }
+          ],
+          [
+            {
+              "numerator": -5,
+              "denominator": 1
+            },
+            {
+              "numerator": 5,
+              "denominator": 1
+            }
+          ],
+          [
+            {
+              "numerator": -5,
+              "denominator": 1
+            },
+            {
+              "numerator": 5,
+              "denominator": 1
+            }
+          ],
+          [
+            {
+              "numerator": -118973287,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 171246601,
+              "denominator": 1073741824
+            }
+          ],
+          [
+            {
+              "numerator": -118973287,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 171246601,
+              "denominator": 1073741824
+            }
+          ]
+        ],
+        "prior_profile": "original_binary64",
+        "all_other_native_parameters_free": true,
+        "all_phases_and_wedge_signs_retained": true,
+        "applies_only_to_declared_optical_cell": true
+      },
+      "axis": 0,
+      "bin_index": 2,
+      "initial_beam_sine_interval": [
+        {
+          "numerator": -43,
+          "denominator": 100
+        },
+        {
+          "numerator": 43,
+          "denominator": 100
+        }
+      ],
+      "window": "hann",
+      "mean_iterations": 8,
+      "mean_contraction_history": [
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -43,
+              "denominator": 100
+            },
+            {
+              "numerator": 43,
+              "denominator": 100
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 7321905819504313711796370133010264902781277939893234466551,
+            "denominator": 392318858461667547739736838950479151006397215279002157056
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -70224567133243188496297222685174053361606861837913397988252461492057178059,
+              "denominator": 206721106579070971269072109126932039228657683340197230176994508899262398464
+            },
+            {
+              "numerator": 26762812128689703100875618260679329566423082152315013493092192861538495129,
+              "denominator": 68907035526356990423024036375644013076219227780065743392331502966420799488
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -364757407,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 1668122885,
+              "denominator": 4294967296
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 41724018579698791469762669252478737862639793496331426832797,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -141730801934338677409977971981503090909398255656450116332905769195091515283,
+              "denominator": 551256284210855923384192291005152104609753822240525947138652023731366395904
+            },
+            {
+              "numerator": 505703359825623398680570972719420755429493843921603488926910244325741004473,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -276064499,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 328337813,
+              "denominator": 1073741824
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 24836419486495698941644188702840671476435252565138878368909,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -530927132289169127563692171513577538687962012325396418074824603640792055,
+              "denominator": 3045614829894231620907139729310232622153336034478043906843381346582134784
+            },
+            {
+              "numerator": 368804386855626202717721905906784086208862449644943394942822696517416544489,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -187180159,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 239453473,
+              "denominator": 1073741824
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 16175115989323679078344536521273286993477158087532699142523,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -218080755068686806013798081091731212306173163089936575003850693409688247167,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            },
+            {
+              "numerator": 298591709091294172464435137866642695007472240042189714932043630150154705791,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -283186405,
+              "denominator": 2147483648
+            },
+            {
+              "numerator": 387733033,
+              "denominator": 2147483648
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 3285418295149941409456175603257398653199273361912644243871,
+            "denominator": 784637716923335095479473677900958302012794430558004314112
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -48372553410813274047172505862215977860725984083447869542041073885332426835,
+              "denominator": 413442213158141942538144218253864078457315366680394460353989017798524796928
+            },
+            {
+              "numerator": 22833430638821705219943923351981282845350251107170384841363102690149680497,
+              "denominator": 137814071052713980846048072751288026152438455560131486784663005932841598976
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -502509247,
+              "denominator": 4294967296
+            },
+            {
+              "numerator": 711602503,
+              "denominator": 4294967296
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 12221201270172340377685233368905730406974180075206545491833,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -186028427128202366253087263175684014031204137156031563917810557696384640997,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            },
+            {
+              "numerator": 88846460383603244234574773316865165577501071369428234615334498145617033207,
+              "denominator": 551256284210855923384192291005152104609753822240525947138652023731366395904
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -483130403,
+              "denominator": 4294967296
+            },
+            {
+              "numerator": 692223659,
+              "denominator": 4294967296
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 5977003116710306799722184842740746009330525431026441256189,
+            "denominator": 1569275433846670190958947355801916604025588861116008628224
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -91931208042945892667639078063936793383857667377061652039569913968556978841,
+              "denominator": 826884426316283885076288436507728156914630733360788920707978035597049593856
+            },
+            {
+              "numerator": 44062228351416525297652535483797511578169068617729407334555460779596736051,
+              "denominator": 275628142105427961692096145502576052304876911120262973569326011865683197952
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -238752551,
+              "denominator": 2147483648
+            },
+            {
+              "numerator": 343299179,
+              "denominator": 2147483648
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 11877440341382242840068382244451341560699647529631281162619,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -183241736264755852198934884111116930198392475213839184404639996856361728895,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            },
+            {
+              "numerator": 263752690287363218649571940886028412899691552166092324332832933596828187519,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            }
+          ]
+        }
+      ],
+      "weighted_observed_mean": {
+        "real": [
+          {
+            "numerator": 62677709018447585201006555629,
+            "denominator": 39614081257132168796771975168
+          },
+          {
+            "numerator": 62677709018447585201006556259,
+            "denominator": 39614081257132168796771975168
+          }
+        ],
+        "imag": [
+          {
+            "numerator": -1,
+            "denominator": 4951760157141521099596496896
+          },
+          {
+            "numerator": 1,
+            "denominator": 4951760157141521099596496896
+          }
+        ],
+        "modulus_lower": {
+          "numerator": 125355418036895170402013111257,
+          "denominator": 79228162514264337593543950336
+        }
+      },
+      "flat_lever_lower": {
+        "numerator": 526921156402348044,
+        "denominator": 8106479329266893
+      },
+      "sample_count": 200,
+      "pointwise_allowance": {
+        "numerator": 3022314549036573,
+        "denominator": 302231454903657293676544
+      },
+      "observed_projection": {
+        "real": [
+          {
+            "numerator": 132808638884845260394586683269,
+            "denominator": 19807040628566084398385987584
+          },
+          {
+            "numerator": 33202159721211315098646670991,
+            "denominator": 4951760157141521099596496896
+          }
+        ],
+        "imag": [
+          {
+            "numerator": 142902409521665140578644058175,
+            "denominator": 19807040628566084398385987584
+          },
+          {
+            "numerator": 571609638086660562314576235643,
+            "denominator": 79228162514264337593543950336
+          }
+        ],
+        "modulus_lower": {
+          "numerator": 780351030852581618989590055255,
+          "denominator": 79228162514264337593543950336
+        }
+      },
+      "projected_polynomial_upper": {
+        "numerator": 4563270378767598280713191768201651321316783636523581357463,
+        "denominator": 784637716923335095479473677900958302012794430558004314112
+      },
+      "compatible_projection_upper": {
+        "numerator": 4660130340627120087974101566607050066234876618330306166167,
+        "denominator": 784637716923335095479473677900958302012794430558004314112
+      },
+      "degree_contributions": [
+        {
+          "degree": 1,
+          "support_count": 6,
+          "dirichlet_squared_sum": {
+            "numerator": 2884277,
+            "denominator": 361417728
+          },
+          "multiplier_upper": {
+            "numerator": 7077719409988954188756094679,
+            "denominator": 79228162514264337593543950336
+          },
+          "contribution_upper": {
+            "numerator": 2362852164870523719682762549746065489767528056649402465687,
+            "denominator": 784637716923335095479473677900958302012794430558004314112
+          }
+        },
+        {
+          "degree": 2,
+          "support_count": 19,
+          "dirichlet_squared_sum": {
+            "numerator": 412289960989,
+            "denominator": 68714545536
+          },
+          "multiplier_upper": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "contribution_upper": {
+            "numerator": 155353338294345583989375129321,
+            "denominator": 79228162514264337593543950336
+          }
+        },
+        {
+          "degree": 3,
+          "support_count": 44,
+          "dirichlet_squared_sum": {
+            "numerator": 17165357847406619,
+            "denominator": 953208175675392
+          },
+          "multiplier_upper": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "contribution_upper": {
+            "numerator": 7378797357732484754830961491,
+            "denominator": 9903520314283042199192993792
+          }
+        },
+        {
+          "degree": 4,
+          "support_count": 85,
+          "dirichlet_squared_sum": {
+            "numerator": 159279212259802581605,
+            "denominator": 3792358585428206976
+          },
+          "multiplier_upper": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "contribution_upper": {
+            "numerator": 3900871282994754885584473727,
+            "denominator": 39614081257132168796771975168
+          }
+        }
+      ],
+      "record_binding": "80c0470d2038a2c93aa934e38505cd61d43dffcd229ee628e08bc2e42bc93b63",
+      "source_hashes": {
+        "experiments\\global_joint_exclusion_2026_11_01\\spectral\\fourier_cell.py": "39ffe7cf3a0f68304d8b8f7c2d6e7f75a49449d3cad3f7b83de945a42425ce60",
+        "risley_lattice\\global_hardware_tail.py": "4bf17c822c5ba61a045bdd037973fd356a2dd9b26d094e8662e0e5b165cbfa3d",
+        "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3",
+        "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8"
+      },
+      "original_prior_binding": "168c73fe9f40d4fb7bfea6c1e4627403e3c1ce532c6a1d71ab3aa31ad1ee8763",
+      "full_original_prior_excluded": false,
+      "global_recovery_proved": false,
+      "exact_clock": "k/20",
+      "sampling_noise": "per-coordinate deterministic sup",
+      "complement_status": "retained unresolved; optical cell restrictions are necessary scope"
+    },
+    {
+      "schema": "conditional_optical_fourier_cell.v1",
+      "status": "excluded",
+      "strict_gap": {
+        "numerator": 3068091945693134986947346150944367330821330280703845810793,
+        "denominator": 784637716923335095479473677900958302012794430558004314112
+      },
+      "speed_cell": [
+        [
+          {
+            "numerator": 1,
+            "denominator": 2
+          },
+          {
+            "numerator": 7,
+            "denominator": 2
+          }
+        ],
+        [
+          {
+            "numerator": -7,
+            "denominator": 2
+          },
+          {
+            "numerator": -1,
+            "denominator": 2
+          }
+        ],
+        [
+          {
+            "numerator": 1,
+            "denominator": 2
+          },
+          {
+            "numerator": 7,
+            "denominator": 2
+          }
+        ]
+      ],
+      "optical_envelope": {
+        "wedge_sine_cap": {
+          "numerator": 1,
+          "denominator": 20
+        },
+        "beam_sine_interval": [
+          {
+            "numerator": -118973287,
+            "denominator": 1073741824
+          },
+          {
+            "numerator": 171246601,
+            "denominator": 1073741824
+          }
+        ],
+        "degree": 4,
+        "bits": 96,
+        "coefficient_sup_caps": [
+          {
+            "numerator": 876247719231212469236153153617,
+            "denominator": 19807040628566084398385987584
+          },
+          {
+            "numerator": 333843718293745031972099436353,
+            "denominator": 9903520314283042199192993792
+          },
+          {
+            "numerator": 155353338294345583989375129321,
+            "denominator": 79228162514264337593543950336
+          },
+          {
+            "numerator": 7378797357732484754830961491,
+            "denominator": 9903520314283042199192993792
+          },
+          {
+            "numerator": 3900871282994754885584473727,
+            "denominator": 39614081257132168796771975168
+          }
+        ],
+        "remainder_upper": {
+          "numerator": 9780355968316781357934010225,
+          "denominator": 79228162514264337593543950336
+        },
+        "whole_homotopy_margins": {
+          "incoming_vertical_squared": {
+            "numerator": 1123596106252793775,
+            "denominator": 1152921504606846976
+          },
+          "1/face_cosine_squared": {
+            "numerator": 19757523026994669187390022615,
+            "denominator": 19807040628566084398385987584
+          },
+          "1/glass_vertical_squared": {
+            "numerator": 131880368619141438895663444129,
+            "denominator": 79228162514264337593543950336
+          },
+          "1/exit_TIR_margin": {
+            "numerator": 4642448036294989584784338947,
+            "denominator": 4951760157141521099596496896
+          },
+          "1/internal_normal": {
+            "numerator": 101458944137941799996697338219,
+            "denominator": 79228162514264337593543950336
+          },
+          "1/forward_exit_vertical": {
+            "numerator": 37813869681868417592200482199,
+            "denominator": 39614081257132168796771975168
+          },
+          "1/outgoing_vertical_squared": {
+            "numerator": 75757821926868601156056547551,
+            "denominator": 79228162514264337593543950336
+          },
+          "1/propagation_denominator": {
+            "numerator": 39368929536287261523319014641,
+            "denominator": 39614081257132168796771975168
+          },
+          "2/face_cosine_squared": {
+            "numerator": 19757523026994669187390022615,
+            "denominator": 19807040628566084398385987584
+          },
+          "2/glass_vertical_squared": {
+            "numerator": 1018947297357117141371889635,
+            "denominator": 618970019642690137449562112
+          },
+          "2/exit_TIR_margin": {
+            "numerator": 1126513536114505804208270909,
+            "denominator": 1237940039285380274899124224
+          },
+          "2/internal_normal": {
+            "numerator": 100696877623992887606503074539,
+            "denominator": 79228162514264337593543950336
+          },
+          "2/forward_exit_vertical": {
+            "numerator": 37147716409475221007018937565,
+            "denominator": 39614081257132168796771975168
+          },
+          "2/outgoing_vertical_squared": {
+            "numerator": 18471912357658122558454405581,
+            "denominator": 19807040628566084398385987584
+          },
+          "2/propagation_denominator": {
+            "numerator": 78581171364460532139803788821,
+            "denominator": 79228162514264337593543950336
+          },
+          "3/face_cosine_squared": {
+            "numerator": 19757523026994669187390022615,
+            "denominator": 19807040628566084398385987584
+          },
+          "3/glass_vertical_squared": {
+            "numerator": 128555081565474883173362948053,
+            "denominator": 79228162514264337593543950336
+          },
+          "3/exit_TIR_margin": {
+            "numerator": 69483301644888324139641108947,
+            "denominator": 79228162514264337593543950336
+          },
+          "3/internal_normal": {
+            "numerator": 99766943216325695205382574463,
+            "denominator": 79228162514264337593543950336
+          },
+          "3/forward_exit_vertical": {
+            "numerator": 36356905226939038971930071737,
+            "denominator": 39614081257132168796771975168
+          },
+          "3/outgoing_vertical_squared": {
+            "numerator": 35791520868979283508373585237,
+            "denominator": 39614081257132168796771975168
+          },
+          "3/propagation_denominator": {
+            "numerator": 4901233563444859813241454411,
+            "denominator": 4951760157141521099596496896
+          }
+        },
+        "shape_outer_box": [
+          [
+            {
+              "numerator": -3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            },
+            {
+              "numerator": 3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            }
+          ],
+          [
+            {
+              "numerator": -3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            },
+            {
+              "numerator": 3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            }
+          ],
+          [
+            {
+              "numerator": -3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            },
+            {
+              "numerator": 3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            }
+          ],
+          [
+            {
+              "numerator": 25749152817135909717901783859,
+              "denominator": 19807040628566084398385987584
+            },
+            {
+              "numerator": 8106479329266893,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            {
+              "numerator": 25749152817135909717901783859,
+              "denominator": 19807040628566084398385987584
+            },
+            {
+              "numerator": 8106479329266893,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            {
+              "numerator": 25749152817135909717901783859,
+              "denominator": 19807040628566084398385987584
+            },
+            {
+              "numerator": 8106479329266893,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            {
+              "numerator": 50,
+              "denominator": 1
+            },
+            {
+              "numerator": 200,
+              "denominator": 1
+            }
+          ],
+          [
+            {
+              "numerator": 2,
+              "denominator": 1
+            },
+            {
+              "numerator": 15,
+              "denominator": 1
+            }
+          ],
+          [
+            {
+              "numerator": -5,
+              "denominator": 1
+            },
+            {
+              "numerator": 5,
+              "denominator": 1
+            }
+          ],
+          [
+            {
+              "numerator": -5,
+              "denominator": 1
+            },
+            {
+              "numerator": 5,
+              "denominator": 1
+            }
+          ],
+          [
+            {
+              "numerator": -118973287,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 171246601,
+              "denominator": 1073741824
+            }
+          ],
+          [
+            {
+              "numerator": -118973287,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 171246601,
+              "denominator": 1073741824
+            }
+          ]
+        ],
+        "prior_profile": "original_binary64",
+        "all_other_native_parameters_free": true,
+        "all_phases_and_wedge_signs_retained": true,
+        "applies_only_to_declared_optical_cell": true
+      },
+      "axis": 0,
+      "bin_index": 2,
+      "initial_beam_sine_interval": [
+        {
+          "numerator": -43,
+          "denominator": 100
+        },
+        {
+          "numerator": 43,
+          "denominator": 100
+        }
+      ],
+      "window": "hann",
+      "mean_iterations": 8,
+      "mean_contraction_history": [
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -43,
+              "denominator": 100
+            },
+            {
+              "numerator": 43,
+              "denominator": 100
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 7321905819504313711796370133010264902781277939893234466551,
+            "denominator": 392318858461667547739736838950479151006397215279002157056
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -70224567133243188496297222685174053361606861837913397988252461492057178059,
+              "denominator": 206721106579070971269072109126932039228657683340197230176994508899262398464
+            },
+            {
+              "numerator": 26762812128689703100875618260679329566423082152315013493092192861538495129,
+              "denominator": 68907035526356990423024036375644013076219227780065743392331502966420799488
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -364757407,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 1668122885,
+              "denominator": 4294967296
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 41724018579698791469762669252478737862639793496331426832797,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -141730801934338677409977971981503090909398255656450116332905769195091515283,
+              "denominator": 551256284210855923384192291005152104609753822240525947138652023731366395904
+            },
+            {
+              "numerator": 505703359825623398680570972719420755429493843921603488926910244325741004473,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -276064499,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 328337813,
+              "denominator": 1073741824
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 24836419486495698941644188702840671476435252565138878368909,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -530927132289169127563692171513577538687962012325396418074824603640792055,
+              "denominator": 3045614829894231620907139729310232622153336034478043906843381346582134784
+            },
+            {
+              "numerator": 368804386855626202717721905906784086208862449644943394942822696517416544489,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -187180159,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 239453473,
+              "denominator": 1073741824
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 16175115989323679078344536521273286993477158087532699142523,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -218080755068686806013798081091731212306173163089936575003850693409688247167,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            },
+            {
+              "numerator": 298591709091294172464435137866642695007472240042189714932043630150154705791,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -283186405,
+              "denominator": 2147483648
+            },
+            {
+              "numerator": 387733033,
+              "denominator": 2147483648
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 3285418295149941409456175603257398653199273361912644243871,
+            "denominator": 784637716923335095479473677900958302012794430558004314112
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -48372553410813274047172505862215977860725984083447869542041073885332426835,
+              "denominator": 413442213158141942538144218253864078457315366680394460353989017798524796928
+            },
+            {
+              "numerator": 22833430638821705219943923351981282845350251107170384841363102690149680497,
+              "denominator": 137814071052713980846048072751288026152438455560131486784663005932841598976
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -502509247,
+              "denominator": 4294967296
+            },
+            {
+              "numerator": 711602503,
+              "denominator": 4294967296
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 12221201270172340377685233368905730406974180075206545491833,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -186028427128202366253087263175684014031204137156031563917810557696384640997,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            },
+            {
+              "numerator": 88846460383603244234574773316865165577501071369428234615334498145617033207,
+              "denominator": 551256284210855923384192291005152104609753822240525947138652023731366395904
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -483130403,
+              "denominator": 4294967296
+            },
+            {
+              "numerator": 692223659,
+              "denominator": 4294967296
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 5977003116710306799722184842740746009330525431026441256189,
+            "denominator": 1569275433846670190958947355801916604025588861116008628224
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -91931208042945892667639078063936793383857667377061652039569913968556978841,
+              "denominator": 826884426316283885076288436507728156914630733360788920707978035597049593856
+            },
+            {
+              "numerator": 44062228351416525297652535483797511578169068617729407334555460779596736051,
+              "denominator": 275628142105427961692096145502576052304876911120262973569326011865683197952
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -238752551,
+              "denominator": 2147483648
+            },
+            {
+              "numerator": 343299179,
+              "denominator": 2147483648
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 11877440341382242840068382244451341560699647529631281162619,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -183241736264755852198934884111116930198392475213839184404639996856361728895,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            },
+            {
+              "numerator": 263752690287363218649571940886028412899691552166092324332832933596828187519,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            }
+          ]
+        }
+      ],
+      "weighted_observed_mean": {
+        "real": [
+          {
+            "numerator": 62677709018447585201006555629,
+            "denominator": 39614081257132168796771975168
+          },
+          {
+            "numerator": 62677709018447585201006556259,
+            "denominator": 39614081257132168796771975168
+          }
+        ],
+        "imag": [
+          {
+            "numerator": -1,
+            "denominator": 4951760157141521099596496896
+          },
+          {
+            "numerator": 1,
+            "denominator": 4951760157141521099596496896
+          }
+        ],
+        "modulus_lower": {
+          "numerator": 125355418036895170402013111257,
+          "denominator": 79228162514264337593543950336
+        }
+      },
+      "flat_lever_lower": {
+        "numerator": 526921156402348044,
+        "denominator": 8106479329266893
+      },
+      "sample_count": 200,
+      "pointwise_allowance": {
+        "numerator": 3022314549036573,
+        "denominator": 302231454903657293676544
+      },
+      "observed_projection": {
+        "real": [
+          {
+            "numerator": 132808638884845260394586683269,
+            "denominator": 19807040628566084398385987584
+          },
+          {
+            "numerator": 33202159721211315098646670991,
+            "denominator": 4951760157141521099596496896
+          }
+        ],
+        "imag": [
+          {
+            "numerator": 142902409521665140578644058175,
+            "denominator": 19807040628566084398385987584
+          },
+          {
+            "numerator": 571609638086660562314576235643,
+            "denominator": 79228162514264337593543950336
+          }
+        ],
+        "modulus_lower": {
+          "numerator": 780351030852581618989590055255,
+          "denominator": 79228162514264337593543950336
+        }
+      },
+      "projected_polynomial_upper": {
+        "numerator": 4563270378767598280713191768201651321316783636523581357463,
+        "denominator": 784637716923335095479473677900958302012794430558004314112
+      },
+      "compatible_projection_upper": {
+        "numerator": 4660130340627120087974101566607050066234876618330306166167,
+        "denominator": 784637716923335095479473677900958302012794430558004314112
+      },
+      "degree_contributions": [
+        {
+          "degree": 1,
+          "support_count": 6,
+          "dirichlet_squared_sum": {
+            "numerator": 2884277,
+            "denominator": 361417728
+          },
+          "multiplier_upper": {
+            "numerator": 7077719409988954188756094679,
+            "denominator": 79228162514264337593543950336
+          },
+          "contribution_upper": {
+            "numerator": 2362852164870523719682762549746065489767528056649402465687,
+            "denominator": 784637716923335095479473677900958302012794430558004314112
+          }
+        },
+        {
+          "degree": 2,
+          "support_count": 19,
+          "dirichlet_squared_sum": {
+            "numerator": 412289960989,
+            "denominator": 68714545536
+          },
+          "multiplier_upper": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "contribution_upper": {
+            "numerator": 155353338294345583989375129321,
+            "denominator": 79228162514264337593543950336
+          }
+        },
+        {
+          "degree": 3,
+          "support_count": 44,
+          "dirichlet_squared_sum": {
+            "numerator": 17165357847406619,
+            "denominator": 953208175675392
+          },
+          "multiplier_upper": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "contribution_upper": {
+            "numerator": 7378797357732484754830961491,
+            "denominator": 9903520314283042199192993792
+          }
+        },
+        {
+          "degree": 4,
+          "support_count": 85,
+          "dirichlet_squared_sum": {
+            "numerator": 159279212259802581605,
+            "denominator": 3792358585428206976
+          },
+          "multiplier_upper": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "contribution_upper": {
+            "numerator": 3900871282994754885584473727,
+            "denominator": 39614081257132168796771975168
+          }
+        }
+      ],
+      "record_binding": "80c0470d2038a2c93aa934e38505cd61d43dffcd229ee628e08bc2e42bc93b63",
+      "source_hashes": {
+        "experiments\\global_joint_exclusion_2026_11_01\\spectral\\fourier_cell.py": "39ffe7cf3a0f68304d8b8f7c2d6e7f75a49449d3cad3f7b83de945a42425ce60",
+        "risley_lattice\\global_hardware_tail.py": "4bf17c822c5ba61a045bdd037973fd356a2dd9b26d094e8662e0e5b165cbfa3d",
+        "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3",
+        "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8"
+      },
+      "original_prior_binding": "168c73fe9f40d4fb7bfea6c1e4627403e3c1ce532c6a1d71ab3aa31ad1ee8763",
+      "full_original_prior_excluded": false,
+      "global_recovery_proved": false,
+      "exact_clock": "k/20",
+      "sampling_noise": "per-coordinate deterministic sup",
+      "complement_status": "retained unresolved; optical cell restrictions are necessary scope"
+    },
+    {
+      "schema": "conditional_optical_fourier_cell.v1",
+      "status": "excluded",
+      "strict_gap": {
+        "numerator": 3068091945693134986947346150944367330821330280703845810793,
+        "denominator": 784637716923335095479473677900958302012794430558004314112
+      },
+      "speed_cell": [
+        [
+          {
+            "numerator": 1,
+            "denominator": 2
+          },
+          {
+            "numerator": 7,
+            "denominator": 2
+          }
+        ],
+        [
+          {
+            "numerator": 1,
+            "denominator": 2
+          },
+          {
+            "numerator": 7,
+            "denominator": 2
+          }
+        ],
+        [
+          {
+            "numerator": -7,
+            "denominator": 2
+          },
+          {
+            "numerator": -1,
+            "denominator": 2
+          }
+        ]
+      ],
+      "optical_envelope": {
+        "wedge_sine_cap": {
+          "numerator": 1,
+          "denominator": 20
+        },
+        "beam_sine_interval": [
+          {
+            "numerator": -118973287,
+            "denominator": 1073741824
+          },
+          {
+            "numerator": 171246601,
+            "denominator": 1073741824
+          }
+        ],
+        "degree": 4,
+        "bits": 96,
+        "coefficient_sup_caps": [
+          {
+            "numerator": 876247719231212469236153153617,
+            "denominator": 19807040628566084398385987584
+          },
+          {
+            "numerator": 333843718293745031972099436353,
+            "denominator": 9903520314283042199192993792
+          },
+          {
+            "numerator": 155353338294345583989375129321,
+            "denominator": 79228162514264337593543950336
+          },
+          {
+            "numerator": 7378797357732484754830961491,
+            "denominator": 9903520314283042199192993792
+          },
+          {
+            "numerator": 3900871282994754885584473727,
+            "denominator": 39614081257132168796771975168
+          }
+        ],
+        "remainder_upper": {
+          "numerator": 9780355968316781357934010225,
+          "denominator": 79228162514264337593543950336
+        },
+        "whole_homotopy_margins": {
+          "incoming_vertical_squared": {
+            "numerator": 1123596106252793775,
+            "denominator": 1152921504606846976
+          },
+          "1/face_cosine_squared": {
+            "numerator": 19757523026994669187390022615,
+            "denominator": 19807040628566084398385987584
+          },
+          "1/glass_vertical_squared": {
+            "numerator": 131880368619141438895663444129,
+            "denominator": 79228162514264337593543950336
+          },
+          "1/exit_TIR_margin": {
+            "numerator": 4642448036294989584784338947,
+            "denominator": 4951760157141521099596496896
+          },
+          "1/internal_normal": {
+            "numerator": 101458944137941799996697338219,
+            "denominator": 79228162514264337593543950336
+          },
+          "1/forward_exit_vertical": {
+            "numerator": 37813869681868417592200482199,
+            "denominator": 39614081257132168796771975168
+          },
+          "1/outgoing_vertical_squared": {
+            "numerator": 75757821926868601156056547551,
+            "denominator": 79228162514264337593543950336
+          },
+          "1/propagation_denominator": {
+            "numerator": 39368929536287261523319014641,
+            "denominator": 39614081257132168796771975168
+          },
+          "2/face_cosine_squared": {
+            "numerator": 19757523026994669187390022615,
+            "denominator": 19807040628566084398385987584
+          },
+          "2/glass_vertical_squared": {
+            "numerator": 1018947297357117141371889635,
+            "denominator": 618970019642690137449562112
+          },
+          "2/exit_TIR_margin": {
+            "numerator": 1126513536114505804208270909,
+            "denominator": 1237940039285380274899124224
+          },
+          "2/internal_normal": {
+            "numerator": 100696877623992887606503074539,
+            "denominator": 79228162514264337593543950336
+          },
+          "2/forward_exit_vertical": {
+            "numerator": 37147716409475221007018937565,
+            "denominator": 39614081257132168796771975168
+          },
+          "2/outgoing_vertical_squared": {
+            "numerator": 18471912357658122558454405581,
+            "denominator": 19807040628566084398385987584
+          },
+          "2/propagation_denominator": {
+            "numerator": 78581171364460532139803788821,
+            "denominator": 79228162514264337593543950336
+          },
+          "3/face_cosine_squared": {
+            "numerator": 19757523026994669187390022615,
+            "denominator": 19807040628566084398385987584
+          },
+          "3/glass_vertical_squared": {
+            "numerator": 128555081565474883173362948053,
+            "denominator": 79228162514264337593543950336
+          },
+          "3/exit_TIR_margin": {
+            "numerator": 69483301644888324139641108947,
+            "denominator": 79228162514264337593543950336
+          },
+          "3/internal_normal": {
+            "numerator": 99766943216325695205382574463,
+            "denominator": 79228162514264337593543950336
+          },
+          "3/forward_exit_vertical": {
+            "numerator": 36356905226939038971930071737,
+            "denominator": 39614081257132168796771975168
+          },
+          "3/outgoing_vertical_squared": {
+            "numerator": 35791520868979283508373585237,
+            "denominator": 39614081257132168796771975168
+          },
+          "3/propagation_denominator": {
+            "numerator": 4901233563444859813241454411,
+            "denominator": 4951760157141521099596496896
+          }
+        },
+        "shape_outer_box": [
+          [
+            {
+              "numerator": -3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            },
+            {
+              "numerator": 3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            }
+          ],
+          [
+            {
+              "numerator": -3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            },
+            {
+              "numerator": 3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            }
+          ],
+          [
+            {
+              "numerator": -3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            },
+            {
+              "numerator": 3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            }
+          ],
+          [
+            {
+              "numerator": 25749152817135909717901783859,
+              "denominator": 19807040628566084398385987584
+            },
+            {
+              "numerator": 8106479329266893,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            {
+              "numerator": 25749152817135909717901783859,
+              "denominator": 19807040628566084398385987584
+            },
+            {
+              "numerator": 8106479329266893,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            {
+              "numerator": 25749152817135909717901783859,
+              "denominator": 19807040628566084398385987584
+            },
+            {
+              "numerator": 8106479329266893,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            {
+              "numerator": 50,
+              "denominator": 1
+            },
+            {
+              "numerator": 200,
+              "denominator": 1
+            }
+          ],
+          [
+            {
+              "numerator": 2,
+              "denominator": 1
+            },
+            {
+              "numerator": 15,
+              "denominator": 1
+            }
+          ],
+          [
+            {
+              "numerator": -5,
+              "denominator": 1
+            },
+            {
+              "numerator": 5,
+              "denominator": 1
+            }
+          ],
+          [
+            {
+              "numerator": -5,
+              "denominator": 1
+            },
+            {
+              "numerator": 5,
+              "denominator": 1
+            }
+          ],
+          [
+            {
+              "numerator": -118973287,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 171246601,
+              "denominator": 1073741824
+            }
+          ],
+          [
+            {
+              "numerator": -118973287,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 171246601,
+              "denominator": 1073741824
+            }
+          ]
+        ],
+        "prior_profile": "original_binary64",
+        "all_other_native_parameters_free": true,
+        "all_phases_and_wedge_signs_retained": true,
+        "applies_only_to_declared_optical_cell": true
+      },
+      "axis": 0,
+      "bin_index": 2,
+      "initial_beam_sine_interval": [
+        {
+          "numerator": -43,
+          "denominator": 100
+        },
+        {
+          "numerator": 43,
+          "denominator": 100
+        }
+      ],
+      "window": "hann",
+      "mean_iterations": 8,
+      "mean_contraction_history": [
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -43,
+              "denominator": 100
+            },
+            {
+              "numerator": 43,
+              "denominator": 100
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 7321905819504313711796370133010264902781277939893234466551,
+            "denominator": 392318858461667547739736838950479151006397215279002157056
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -70224567133243188496297222685174053361606861837913397988252461492057178059,
+              "denominator": 206721106579070971269072109126932039228657683340197230176994508899262398464
+            },
+            {
+              "numerator": 26762812128689703100875618260679329566423082152315013493092192861538495129,
+              "denominator": 68907035526356990423024036375644013076219227780065743392331502966420799488
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -364757407,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 1668122885,
+              "denominator": 4294967296
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 41724018579698791469762669252478737862639793496331426832797,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -141730801934338677409977971981503090909398255656450116332905769195091515283,
+              "denominator": 551256284210855923384192291005152104609753822240525947138652023731366395904
+            },
+            {
+              "numerator": 505703359825623398680570972719420755429493843921603488926910244325741004473,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -276064499,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 328337813,
+              "denominator": 1073741824
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 24836419486495698941644188702840671476435252565138878368909,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -530927132289169127563692171513577538687962012325396418074824603640792055,
+              "denominator": 3045614829894231620907139729310232622153336034478043906843381346582134784
+            },
+            {
+              "numerator": 368804386855626202717721905906784086208862449644943394942822696517416544489,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -187180159,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 239453473,
+              "denominator": 1073741824
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 16175115989323679078344536521273286993477158087532699142523,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -218080755068686806013798081091731212306173163089936575003850693409688247167,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            },
+            {
+              "numerator": 298591709091294172464435137866642695007472240042189714932043630150154705791,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -283186405,
+              "denominator": 2147483648
+            },
+            {
+              "numerator": 387733033,
+              "denominator": 2147483648
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 3285418295149941409456175603257398653199273361912644243871,
+            "denominator": 784637716923335095479473677900958302012794430558004314112
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -48372553410813274047172505862215977860725984083447869542041073885332426835,
+              "denominator": 413442213158141942538144218253864078457315366680394460353989017798524796928
+            },
+            {
+              "numerator": 22833430638821705219943923351981282845350251107170384841363102690149680497,
+              "denominator": 137814071052713980846048072751288026152438455560131486784663005932841598976
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -502509247,
+              "denominator": 4294967296
+            },
+            {
+              "numerator": 711602503,
+              "denominator": 4294967296
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 12221201270172340377685233368905730406974180075206545491833,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -186028427128202366253087263175684014031204137156031563917810557696384640997,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            },
+            {
+              "numerator": 88846460383603244234574773316865165577501071369428234615334498145617033207,
+              "denominator": 551256284210855923384192291005152104609753822240525947138652023731366395904
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -483130403,
+              "denominator": 4294967296
+            },
+            {
+              "numerator": 692223659,
+              "denominator": 4294967296
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 5977003116710306799722184842740746009330525431026441256189,
+            "denominator": 1569275433846670190958947355801916604025588861116008628224
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -91931208042945892667639078063936793383857667377061652039569913968556978841,
+              "denominator": 826884426316283885076288436507728156914630733360788920707978035597049593856
+            },
+            {
+              "numerator": 44062228351416525297652535483797511578169068617729407334555460779596736051,
+              "denominator": 275628142105427961692096145502576052304876911120262973569326011865683197952
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -238752551,
+              "denominator": 2147483648
+            },
+            {
+              "numerator": 343299179,
+              "denominator": 2147483648
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 11877440341382242840068382244451341560699647529631281162619,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -183241736264755852198934884111116930198392475213839184404639996856361728895,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            },
+            {
+              "numerator": 263752690287363218649571940886028412899691552166092324332832933596828187519,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            }
+          ]
+        }
+      ],
+      "weighted_observed_mean": {
+        "real": [
+          {
+            "numerator": 62677709018447585201006555629,
+            "denominator": 39614081257132168796771975168
+          },
+          {
+            "numerator": 62677709018447585201006556259,
+            "denominator": 39614081257132168796771975168
+          }
+        ],
+        "imag": [
+          {
+            "numerator": -1,
+            "denominator": 4951760157141521099596496896
+          },
+          {
+            "numerator": 1,
+            "denominator": 4951760157141521099596496896
+          }
+        ],
+        "modulus_lower": {
+          "numerator": 125355418036895170402013111257,
+          "denominator": 79228162514264337593543950336
+        }
+      },
+      "flat_lever_lower": {
+        "numerator": 526921156402348044,
+        "denominator": 8106479329266893
+      },
+      "sample_count": 200,
+      "pointwise_allowance": {
+        "numerator": 3022314549036573,
+        "denominator": 302231454903657293676544
+      },
+      "observed_projection": {
+        "real": [
+          {
+            "numerator": 132808638884845260394586683269,
+            "denominator": 19807040628566084398385987584
+          },
+          {
+            "numerator": 33202159721211315098646670991,
+            "denominator": 4951760157141521099596496896
+          }
+        ],
+        "imag": [
+          {
+            "numerator": 142902409521665140578644058175,
+            "denominator": 19807040628566084398385987584
+          },
+          {
+            "numerator": 571609638086660562314576235643,
+            "denominator": 79228162514264337593543950336
+          }
+        ],
+        "modulus_lower": {
+          "numerator": 780351030852581618989590055255,
+          "denominator": 79228162514264337593543950336
+        }
+      },
+      "projected_polynomial_upper": {
+        "numerator": 4563270378767598280713191768201651321316783636523581357463,
+        "denominator": 784637716923335095479473677900958302012794430558004314112
+      },
+      "compatible_projection_upper": {
+        "numerator": 4660130340627120087974101566607050066234876618330306166167,
+        "denominator": 784637716923335095479473677900958302012794430558004314112
+      },
+      "degree_contributions": [
+        {
+          "degree": 1,
+          "support_count": 6,
+          "dirichlet_squared_sum": {
+            "numerator": 2884277,
+            "denominator": 361417728
+          },
+          "multiplier_upper": {
+            "numerator": 7077719409988954188756094679,
+            "denominator": 79228162514264337593543950336
+          },
+          "contribution_upper": {
+            "numerator": 2362852164870523719682762549746065489767528056649402465687,
+            "denominator": 784637716923335095479473677900958302012794430558004314112
+          }
+        },
+        {
+          "degree": 2,
+          "support_count": 19,
+          "dirichlet_squared_sum": {
+            "numerator": 412289960989,
+            "denominator": 68714545536
+          },
+          "multiplier_upper": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "contribution_upper": {
+            "numerator": 155353338294345583989375129321,
+            "denominator": 79228162514264337593543950336
+          }
+        },
+        {
+          "degree": 3,
+          "support_count": 44,
+          "dirichlet_squared_sum": {
+            "numerator": 17165357847406619,
+            "denominator": 953208175675392
+          },
+          "multiplier_upper": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "contribution_upper": {
+            "numerator": 7378797357732484754830961491,
+            "denominator": 9903520314283042199192993792
+          }
+        },
+        {
+          "degree": 4,
+          "support_count": 85,
+          "dirichlet_squared_sum": {
+            "numerator": 159279212259802581605,
+            "denominator": 3792358585428206976
+          },
+          "multiplier_upper": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "contribution_upper": {
+            "numerator": 3900871282994754885584473727,
+            "denominator": 39614081257132168796771975168
+          }
+        }
+      ],
+      "record_binding": "80c0470d2038a2c93aa934e38505cd61d43dffcd229ee628e08bc2e42bc93b63",
+      "source_hashes": {
+        "experiments\\global_joint_exclusion_2026_11_01\\spectral\\fourier_cell.py": "39ffe7cf3a0f68304d8b8f7c2d6e7f75a49449d3cad3f7b83de945a42425ce60",
+        "risley_lattice\\global_hardware_tail.py": "4bf17c822c5ba61a045bdd037973fd356a2dd9b26d094e8662e0e5b165cbfa3d",
+        "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3",
+        "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8"
+      },
+      "original_prior_binding": "168c73fe9f40d4fb7bfea6c1e4627403e3c1ce532c6a1d71ab3aa31ad1ee8763",
+      "full_original_prior_excluded": false,
+      "global_recovery_proved": false,
+      "exact_clock": "k/20",
+      "sampling_noise": "per-coordinate deterministic sup",
+      "complement_status": "retained unresolved; optical cell restrictions are necessary scope"
+    },
+    {
+      "schema": "conditional_optical_fourier_cell.v1",
+      "status": "excluded",
+      "strict_gap": {
+        "numerator": 3068091945693134986947346150944367330821330280703845810793,
+        "denominator": 784637716923335095479473677900958302012794430558004314112
+      },
+      "speed_cell": [
+        [
+          {
+            "numerator": 1,
+            "denominator": 2
+          },
+          {
+            "numerator": 7,
+            "denominator": 2
+          }
+        ],
+        [
+          {
+            "numerator": 1,
+            "denominator": 2
+          },
+          {
+            "numerator": 7,
+            "denominator": 2
+          }
+        ],
+        [
+          {
+            "numerator": 1,
+            "denominator": 2
+          },
+          {
+            "numerator": 7,
+            "denominator": 2
+          }
+        ]
+      ],
+      "optical_envelope": {
+        "wedge_sine_cap": {
+          "numerator": 1,
+          "denominator": 20
+        },
+        "beam_sine_interval": [
+          {
+            "numerator": -118973287,
+            "denominator": 1073741824
+          },
+          {
+            "numerator": 171246601,
+            "denominator": 1073741824
+          }
+        ],
+        "degree": 4,
+        "bits": 96,
+        "coefficient_sup_caps": [
+          {
+            "numerator": 876247719231212469236153153617,
+            "denominator": 19807040628566084398385987584
+          },
+          {
+            "numerator": 333843718293745031972099436353,
+            "denominator": 9903520314283042199192993792
+          },
+          {
+            "numerator": 155353338294345583989375129321,
+            "denominator": 79228162514264337593543950336
+          },
+          {
+            "numerator": 7378797357732484754830961491,
+            "denominator": 9903520314283042199192993792
+          },
+          {
+            "numerator": 3900871282994754885584473727,
+            "denominator": 39614081257132168796771975168
+          }
+        ],
+        "remainder_upper": {
+          "numerator": 9780355968316781357934010225,
+          "denominator": 79228162514264337593543950336
+        },
+        "whole_homotopy_margins": {
+          "incoming_vertical_squared": {
+            "numerator": 1123596106252793775,
+            "denominator": 1152921504606846976
+          },
+          "1/face_cosine_squared": {
+            "numerator": 19757523026994669187390022615,
+            "denominator": 19807040628566084398385987584
+          },
+          "1/glass_vertical_squared": {
+            "numerator": 131880368619141438895663444129,
+            "denominator": 79228162514264337593543950336
+          },
+          "1/exit_TIR_margin": {
+            "numerator": 4642448036294989584784338947,
+            "denominator": 4951760157141521099596496896
+          },
+          "1/internal_normal": {
+            "numerator": 101458944137941799996697338219,
+            "denominator": 79228162514264337593543950336
+          },
+          "1/forward_exit_vertical": {
+            "numerator": 37813869681868417592200482199,
+            "denominator": 39614081257132168796771975168
+          },
+          "1/outgoing_vertical_squared": {
+            "numerator": 75757821926868601156056547551,
+            "denominator": 79228162514264337593543950336
+          },
+          "1/propagation_denominator": {
+            "numerator": 39368929536287261523319014641,
+            "denominator": 39614081257132168796771975168
+          },
+          "2/face_cosine_squared": {
+            "numerator": 19757523026994669187390022615,
+            "denominator": 19807040628566084398385987584
+          },
+          "2/glass_vertical_squared": {
+            "numerator": 1018947297357117141371889635,
+            "denominator": 618970019642690137449562112
+          },
+          "2/exit_TIR_margin": {
+            "numerator": 1126513536114505804208270909,
+            "denominator": 1237940039285380274899124224
+          },
+          "2/internal_normal": {
+            "numerator": 100696877623992887606503074539,
+            "denominator": 79228162514264337593543950336
+          },
+          "2/forward_exit_vertical": {
+            "numerator": 37147716409475221007018937565,
+            "denominator": 39614081257132168796771975168
+          },
+          "2/outgoing_vertical_squared": {
+            "numerator": 18471912357658122558454405581,
+            "denominator": 19807040628566084398385987584
+          },
+          "2/propagation_denominator": {
+            "numerator": 78581171364460532139803788821,
+            "denominator": 79228162514264337593543950336
+          },
+          "3/face_cosine_squared": {
+            "numerator": 19757523026994669187390022615,
+            "denominator": 19807040628566084398385987584
+          },
+          "3/glass_vertical_squared": {
+            "numerator": 128555081565474883173362948053,
+            "denominator": 79228162514264337593543950336
+          },
+          "3/exit_TIR_margin": {
+            "numerator": 69483301644888324139641108947,
+            "denominator": 79228162514264337593543950336
+          },
+          "3/internal_normal": {
+            "numerator": 99766943216325695205382574463,
+            "denominator": 79228162514264337593543950336
+          },
+          "3/forward_exit_vertical": {
+            "numerator": 36356905226939038971930071737,
+            "denominator": 39614081257132168796771975168
+          },
+          "3/outgoing_vertical_squared": {
+            "numerator": 35791520868979283508373585237,
+            "denominator": 39614081257132168796771975168
+          },
+          "3/propagation_denominator": {
+            "numerator": 4901233563444859813241454411,
+            "denominator": 4951760157141521099596496896
+          }
+        },
+        "shape_outer_box": [
+          [
+            {
+              "numerator": -3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            },
+            {
+              "numerator": 3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            }
+          ],
+          [
+            {
+              "numerator": -3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            },
+            {
+              "numerator": 3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            }
+          ],
+          [
+            {
+              "numerator": -3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            },
+            {
+              "numerator": 3961408125713216879677197517,
+              "denominator": 79228162514264337593543950336
+            }
+          ],
+          [
+            {
+              "numerator": 25749152817135909717901783859,
+              "denominator": 19807040628566084398385987584
+            },
+            {
+              "numerator": 8106479329266893,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            {
+              "numerator": 25749152817135909717901783859,
+              "denominator": 19807040628566084398385987584
+            },
+            {
+              "numerator": 8106479329266893,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            {
+              "numerator": 25749152817135909717901783859,
+              "denominator": 19807040628566084398385987584
+            },
+            {
+              "numerator": 8106479329266893,
+              "denominator": 4503599627370496
+            }
+          ],
+          [
+            {
+              "numerator": 50,
+              "denominator": 1
+            },
+            {
+              "numerator": 200,
+              "denominator": 1
+            }
+          ],
+          [
+            {
+              "numerator": 2,
+              "denominator": 1
+            },
+            {
+              "numerator": 15,
+              "denominator": 1
+            }
+          ],
+          [
+            {
+              "numerator": -5,
+              "denominator": 1
+            },
+            {
+              "numerator": 5,
+              "denominator": 1
+            }
+          ],
+          [
+            {
+              "numerator": -5,
+              "denominator": 1
+            },
+            {
+              "numerator": 5,
+              "denominator": 1
+            }
+          ],
+          [
+            {
+              "numerator": -118973287,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 171246601,
+              "denominator": 1073741824
+            }
+          ],
+          [
+            {
+              "numerator": -118973287,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 171246601,
+              "denominator": 1073741824
+            }
+          ]
+        ],
+        "prior_profile": "original_binary64",
+        "all_other_native_parameters_free": true,
+        "all_phases_and_wedge_signs_retained": true,
+        "applies_only_to_declared_optical_cell": true
+      },
+      "axis": 0,
+      "bin_index": 2,
+      "initial_beam_sine_interval": [
+        {
+          "numerator": -43,
+          "denominator": 100
+        },
+        {
+          "numerator": 43,
+          "denominator": 100
+        }
+      ],
+      "window": "hann",
+      "mean_iterations": 8,
+      "mean_contraction_history": [
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -43,
+              "denominator": 100
+            },
+            {
+              "numerator": 43,
+              "denominator": 100
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 7321905819504313711796370133010264902781277939893234466551,
+            "denominator": 392318858461667547739736838950479151006397215279002157056
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -70224567133243188496297222685174053361606861837913397988252461492057178059,
+              "denominator": 206721106579070971269072109126932039228657683340197230176994508899262398464
+            },
+            {
+              "numerator": 26762812128689703100875618260679329566423082152315013493092192861538495129,
+              "denominator": 68907035526356990423024036375644013076219227780065743392331502966420799488
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -364757407,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 1668122885,
+              "denominator": 4294967296
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 41724018579698791469762669252478737862639793496331426832797,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -141730801934338677409977971981503090909398255656450116332905769195091515283,
+              "denominator": 551256284210855923384192291005152104609753822240525947138652023731366395904
+            },
+            {
+              "numerator": 505703359825623398680570972719420755429493843921603488926910244325741004473,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -276064499,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 328337813,
+              "denominator": 1073741824
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 24836419486495698941644188702840671476435252565138878368909,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -530927132289169127563692171513577538687962012325396418074824603640792055,
+              "denominator": 3045614829894231620907139729310232622153336034478043906843381346582134784
+            },
+            {
+              "numerator": 368804386855626202717721905906784086208862449644943394942822696517416544489,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -187180159,
+              "denominator": 1073741824
+            },
+            {
+              "numerator": 239453473,
+              "denominator": 1073741824
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 16175115989323679078344536521273286993477158087532699142523,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -218080755068686806013798081091731212306173163089936575003850693409688247167,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            },
+            {
+              "numerator": 298591709091294172464435137866642695007472240042189714932043630150154705791,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -283186405,
+              "denominator": 2147483648
+            },
+            {
+              "numerator": 387733033,
+              "denominator": 2147483648
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 3285418295149941409456175603257398653199273361912644243871,
+            "denominator": 784637716923335095479473677900958302012794430558004314112
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -48372553410813274047172505862215977860725984083447869542041073885332426835,
+              "denominator": 413442213158141942538144218253864078457315366680394460353989017798524796928
+            },
+            {
+              "numerator": 22833430638821705219943923351981282845350251107170384841363102690149680497,
+              "denominator": 137814071052713980846048072751288026152438455560131486784663005932841598976
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -502509247,
+              "denominator": 4294967296
+            },
+            {
+              "numerator": 711602503,
+              "denominator": 4294967296
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 12221201270172340377685233368905730406974180075206545491833,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -186028427128202366253087263175684014031204137156031563917810557696384640997,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            },
+            {
+              "numerator": 88846460383603244234574773316865165577501071369428234615334498145617033207,
+              "denominator": 551256284210855923384192291005152104609753822240525947138652023731366395904
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -483130403,
+              "denominator": 4294967296
+            },
+            {
+              "numerator": 692223659,
+              "denominator": 4294967296
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 5977003116710306799722184842740746009330525431026441256189,
+            "denominator": 1569275433846670190958947355801916604025588861116008628224
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -91931208042945892667639078063936793383857667377061652039569913968556978841,
+              "denominator": 826884426316283885076288436507728156914630733360788920707978035597049593856
+            },
+            {
+              "numerator": 44062228351416525297652535483797511578169068617729407334555460779596736051,
+              "denominator": 275628142105427961692096145502576052304876911120262973569326011865683197952
+            }
+          ]
+        },
+        {
+          "input_beam_sine_interval": [
+            {
+              "numerator": -238752551,
+              "denominator": 2147483648
+            },
+            {
+              "numerator": 343299179,
+              "denominator": 2147483648
+            }
+          ],
+          "mean_remainder_upper": {
+            "numerator": 11877440341382242840068382244451341560699647529631281162619,
+            "denominator": 3138550867693340381917894711603833208051177722232017256448
+          },
+          "output_beam_sine_interval": [
+            {
+              "numerator": -183241736264755852198934884111116930198392475213839184404639996856361728895,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            },
+            {
+              "numerator": 263752690287363218649571940886028412899691552166092324332832933596828187519,
+              "denominator": 1653768852632567770152576873015456313829261466721577841415956071194099187712
+            }
+          ]
+        }
+      ],
+      "weighted_observed_mean": {
+        "real": [
+          {
+            "numerator": 62677709018447585201006555629,
+            "denominator": 39614081257132168796771975168
+          },
+          {
+            "numerator": 62677709018447585201006556259,
+            "denominator": 39614081257132168796771975168
+          }
+        ],
+        "imag": [
+          {
+            "numerator": -1,
+            "denominator": 4951760157141521099596496896
+          },
+          {
+            "numerator": 1,
+            "denominator": 4951760157141521099596496896
+          }
+        ],
+        "modulus_lower": {
+          "numerator": 125355418036895170402013111257,
+          "denominator": 79228162514264337593543950336
+        }
+      },
+      "flat_lever_lower": {
+        "numerator": 526921156402348044,
+        "denominator": 8106479329266893
+      },
+      "sample_count": 200,
+      "pointwise_allowance": {
+        "numerator": 3022314549036573,
+        "denominator": 302231454903657293676544
+      },
+      "observed_projection": {
+        "real": [
+          {
+            "numerator": 132808638884845260394586683269,
+            "denominator": 19807040628566084398385987584
+          },
+          {
+            "numerator": 33202159721211315098646670991,
+            "denominator": 4951760157141521099596496896
+          }
+        ],
+        "imag": [
+          {
+            "numerator": 142902409521665140578644058175,
+            "denominator": 19807040628566084398385987584
+          },
+          {
+            "numerator": 571609638086660562314576235643,
+            "denominator": 79228162514264337593543950336
+          }
+        ],
+        "modulus_lower": {
+          "numerator": 780351030852581618989590055255,
+          "denominator": 79228162514264337593543950336
+        }
+      },
+      "projected_polynomial_upper": {
+        "numerator": 4563270378767598280713191768201651321316783636523581357463,
+        "denominator": 784637716923335095479473677900958302012794430558004314112
+      },
+      "compatible_projection_upper": {
+        "numerator": 4660130340627120087974101566607050066234876618330306166167,
+        "denominator": 784637716923335095479473677900958302012794430558004314112
+      },
+      "degree_contributions": [
+        {
+          "degree": 1,
+          "support_count": 6,
+          "dirichlet_squared_sum": {
+            "numerator": 2884277,
+            "denominator": 361417728
+          },
+          "multiplier_upper": {
+            "numerator": 7077719409988954188756094679,
+            "denominator": 79228162514264337593543950336
+          },
+          "contribution_upper": {
+            "numerator": 2362852164870523719682762549746065489767528056649402465687,
+            "denominator": 784637716923335095479473677900958302012794430558004314112
+          }
+        },
+        {
+          "degree": 2,
+          "support_count": 19,
+          "dirichlet_squared_sum": {
+            "numerator": 412289960989,
+            "denominator": 68714545536
+          },
+          "multiplier_upper": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "contribution_upper": {
+            "numerator": 155353338294345583989375129321,
+            "denominator": 79228162514264337593543950336
+          }
+        },
+        {
+          "degree": 3,
+          "support_count": 44,
+          "dirichlet_squared_sum": {
+            "numerator": 17165357847406619,
+            "denominator": 953208175675392
+          },
+          "multiplier_upper": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "contribution_upper": {
+            "numerator": 7378797357732484754830961491,
+            "denominator": 9903520314283042199192993792
+          }
+        },
+        {
+          "degree": 4,
+          "support_count": 85,
+          "dirichlet_squared_sum": {
+            "numerator": 159279212259802581605,
+            "denominator": 3792358585428206976
+          },
+          "multiplier_upper": {
+            "numerator": 1,
+            "denominator": 1
+          },
+          "contribution_upper": {
+            "numerator": 3900871282994754885584473727,
+            "denominator": 39614081257132168796771975168
+          }
+        }
+      ],
+      "record_binding": "80c0470d2038a2c93aa934e38505cd61d43dffcd229ee628e08bc2e42bc93b63",
+      "source_hashes": {
+        "experiments\\global_joint_exclusion_2026_11_01\\spectral\\fourier_cell.py": "39ffe7cf3a0f68304d8b8f7c2d6e7f75a49449d3cad3f7b83de945a42425ce60",
+        "risley_lattice\\global_hardware_tail.py": "4bf17c822c5ba61a045bdd037973fd356a2dd9b26d094e8662e0e5b165cbfa3d",
+        "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3",
+        "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8"
+      },
+      "original_prior_binding": "168c73fe9f40d4fb7bfea6c1e4627403e3c1ce532c6a1d71ab3aa31ad1ee8763",
+      "full_original_prior_excluded": false,
+      "global_recovery_proved": false,
+      "exact_clock": "k/20",
+      "sampling_noise": "per-coordinate deterministic sup",
+      "complement_status": "retained unresolved; optical cell restrictions are necessary scope"
+    }
+  ],
+  "window_controls": [
+    {
+      "frequency_interval": [
+        {
+          "numerator": 11,
+          "denominator": 4
+        },
+        {
+          "numerator": 13,
+          "denominator": 4
+        }
+      ],
+      "checked_frequency": {
+        "numerator": 3,
+        "denominator": 1
+      },
+      "bin_index": 2,
+      "direct_finite_sum_modulus_upper": {
+        "numerator": 1,
+        "denominator": 281474976710656
+      },
+      "whole_interval_bound": {
+        "numerator": 484,
+        "denominator": 6489903
+      }
+    },
+    {
+      "frequency_interval": [
+        {
+          "numerator": -13,
+          "denominator": 4
+        },
+        {
+          "numerator": -11,
+          "denominator": 4
+        }
+      ],
+      "checked_frequency": {
+        "numerator": -3,
+        "denominator": 1
+      },
+      "bin_index": 2,
+      "direct_finite_sum_modulus_upper": {
+        "numerator": 1,
+        "denominator": 281474976710656
+      },
+      "whole_interval_bound": {
+        "numerator": 484,
+        "denominator": 10052007
+      }
+    },
+    {
+      "frequency_interval": [
+        {
+          "numerator": 1,
+          "denominator": 1
+        },
+        {
+          "numerator": 3,
+          "denominator": 2
+        }
+      ],
+      "checked_frequency": {
+        "numerator": 6,
+        "denominator": 5
+      },
+      "bin_index": 2,
+      "direct_finite_sum_modulus_upper": {
+        "numerator": 1,
+        "denominator": 281474976710656
+      },
+      "whole_interval_bound": {
+        "numerator": 121,
+        "denominator": 49392
+      }
+    },
+    {
+      "frequency_interval": [
+        {
+          "numerator": 18,
+          "denominator": 1
+        },
+        {
+          "numerator": 19,
+          "denominator": 1
+        }
+      ],
+      "checked_frequency": {
+        "numerator": 37,
+        "denominator": 2
+      },
+      "bin_index": 2,
+      "direct_finite_sum_modulus_upper": {
+        "numerator": 1,
+        "denominator": 281474976710656
+      },
+      "whole_interval_bound": {
+        "numerator": 11,
+        "denominator": 15288
+      }
+    },
+    {
+      "frequency_interval": [
+        {
+          "numerator": 5,
+          "denominator": 1
+        },
+        {
+          "numerator": 6,
+          "denominator": 1
+        }
+      ],
+      "checked_frequency": {
+        "numerator": 11,
+        "denominator": 2
+      },
+      "bin_index": 0,
+      "direct_finite_sum_modulus_upper": {
+        "numerator": 1,
+        "denominator": 281474976710656
+      },
+      "whole_interval_bound": {
+        "numerator": 121,
+        "denominator": 12245100
+      }
+    },
+    {
+      "frequency_interval": [
+        {
+          "numerator": -6,
+          "denominator": 1
+        },
+        {
+          "numerator": -5,
+          "denominator": 1
+        }
+      ],
+      "checked_frequency": {
+        "numerator": -11,
+        "denominator": 2
+      },
+      "bin_index": 0,
+      "direct_finite_sum_modulus_upper": {
+        "numerator": 1,
+        "denominator": 281474976710656
+      },
+      "whole_interval_bound": {
+        "numerator": 121,
+        "denominator": 12245100
+      }
+    }
+  ],
+  "tampering_rejected": [
+    "wrong_status",
+    "changed_speed_cell",
+    "zero_remainder",
+    "initial_beam_narrowed",
+    "wrong_window",
+    "forged_source_hash"
+  ],
+  "changed_record_rejected": true,
+  "changed_eta_rejected": true,
+  "invalid_inputs_rejected": 8,
+  "analytic_flat_physical_control_status": "unresolved",
+  "full_native_beam_range_without_mean_status": "unresolved",
+  "rectangular_with_mean_status": "unresolved",
+  "rectangular_with_mean_gap": {
+    "numerator": -18570367573562650843005613360089595476580745467847503045391,
+    "denominator": 784637716923335095479473677900958302012794430558004314112
+  },
+  "full_native_wedge_outer_cell_status": "unresolved",
+  "full_wedge_reason": "Unresolved physical margin: 1/exit_TIR_margin",
+  "speed_prior_fraction_of_excluded_sign_union": {
+    "numerator": 216,
+    "denominator": 343
+  },
+  "condition": "max_i |sin(ax_i)| <=1/20; all other native coordinates initially unrestricted",
+  "retained_complement": "all larger-wedge systems and any speed magnitude below1/2 remain unresolved",
+  "global_recovery_proved": false,
+  "full_original_prior_excluded": false,
+  "runtime_seconds_scope": "Through primary controls, before serialization and second JSON-decoded replay",
+  "check_script_current_sha256_after_runtime_scope_note": "3ec41a232224c495f80600aaf15d625737f837885f9ff642aee28eb385d31ca6",
+  "contained_native_wedge_degree_interval": [
+    {
+      "numerator": -14,
+      "denominator": 5
+    },
+    {
+      "numerator": 14,
+      "denominator": 5
+    }
+  ],
+  "native_wedge_inclusion_proof": "sin(abs(ax)*pi/180)<=abs(ax)*(22/7)/180<=11/225<1/20",
+  "contained_full_native_prior_volume_fraction": {
+    "numerator": 8,
+    "denominator": 3375
+  },
+  "check_script_current_sha256_after_metadata_notes": "656f34ed56ad5e324cb28702556f4441af08a6b17cd0328ec0556fe35834278b"
+}

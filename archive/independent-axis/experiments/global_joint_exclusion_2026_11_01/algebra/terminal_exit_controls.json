@@ -1,0 +1,54 @@
+{
+  "status": "pass",
+  "source_hashes": {
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\native_gain_cap.py": "0065cec7a28ee9952832241b1e5a0793966648a430b450debed9797bef9c2172",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\native_direction_caps.py": "ce778ac3248cced6e1bc142b23a5cae72ebc93e98cf3b43b8a3b9ffd34cf2866",
+    "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+    "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3",
+    "risley_lattice\\fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+    "paper\\RAY_TRANSFER_ELIMINATION.md": "a72b821658350b3999bbb6dd6fbcc8ddc19649bea9b8ed65d00136e67c8daaca",
+    "paper\\OPTICAL_SHARED_CUT_2026_09_27.md": "6e7f14d81d24e0a45a7afc66ba5807d2e54ab6f1da0c6cb6669d5aef7eb606f1",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\native_stage_gain_caps.py": "da9026868121011f3b50b64f4078a0a1239c479410e6b69bc50d43549c1ee6e3",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\terminal_exit_margin.py": "c6370b3553505b9b134e1eb3fa3623ad7774da8ca536cdb382714b4a4fc3f6c6"
+  },
+  "certificate_sha256": "b24af9448e90d190299215fcaa7c9fb5b24942a8486e01c626dea9870f60bf4b",
+  "check_source_sha256": "977d300b6ce876d8a108572b45bb01961d1db3f0071630d818115cf2259c76de",
+  "record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "exact_and_serialized_replays": true,
+  "finer192_bit_replay": true,
+  "terminal_derivative_controls": 8,
+  "tampering_rejected": [
+    "root_bound",
+    "port",
+    "data",
+    "eta",
+    "prior",
+    "source"
+  ],
+  "strict_root_margins": [
+    "2/5",
+    "7/50"
+  ],
+  "qualified_ports": 400,
+  "reflected_output_lowers": [
+    48.843731465381005,
+    99.03811674863132
+  ],
+  "exact_compatible_output_radii": [
+    42.06204280559939,
+    95.24035990656135
+  ],
+  "contradiction_gaps": [
+    6.781688659781616,
+    3.7977568420699614
+  ],
+  "candidate_read_only_for_retention": true,
+  "candidate_sha256": "7f6615f77cc420dafb73eddd0b5d809df3a16969210e4d4f55600e46ea202497",
+  "candidate_terminal_root_lowers": [
+    "306305125161559724349585959407309634543/340282366920938463463374607431768211456",
+    "261130710701529066680020942652634412737/340282366920938463463374607431768211456"
+  ],
+  "truth_read": false,
+  "global_recovery_proved": false,
+  "seconds": 8.395216699980665
+}

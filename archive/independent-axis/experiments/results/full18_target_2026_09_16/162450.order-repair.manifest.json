@@ -1,0 +1,70 @@
+{
+  "case": 162450,
+  "seed0": 424242,
+  "adaptive_followup": true,
+  "original_frozen_failure": "162450.result.json",
+  "previous_solver_file": "162450.solver.json",
+  "previous_solver_sha256": "f569a7d77a79ca98e17c359ae05197d37d9c83c402b685fc5565fdbfb09ba51a",
+  "input_npz": "162450.order-repair.inputs.npz",
+  "input_npz_sha256": "aebee1522df914a8898a12309d383b3a3887ea68427f44e49e6e7b1c3bc96919",
+  "arrays": {
+    "x0": {
+      "sha256": "803d8ca365599d2f9fa79871c61c26b253d541020a8588ea35e69d60138d1fa5",
+      "shape": [
+        18
+      ],
+      "dtype": "float64"
+    },
+    "observations": {
+      "sha256": "f671d6ddc880eac70d37e8a4dbcba00e19d40824df9d4bdae4264e7a1c4e8441",
+      "shape": [
+        1600,
+        2
+      ],
+      "dtype": "float64"
+    }
+  },
+  "truth_file": "162450.truth.json",
+  "truth_sha256": "69bebb4d6ac81f1b82a9fad525288be193f90e608821996a9e4c6c96a7cb305e",
+  "source_hashes": {
+    "experiments/physical_weak_order_repair.py": "2d7553e8564967060c566637b257ff724a8d71c4cb368d4c4d45135dfd7a932b"
+  },
+  "permutations": [
+    [
+      0,
+      2,
+      1
+    ],
+    [
+      1,
+      0,
+      2
+    ],
+    [
+      1,
+      2,
+      0
+    ],
+    [
+      2,
+      0,
+      1
+    ],
+    [
+      2,
+      1,
+      0
+    ]
+  ],
+  "n_points": 1600,
+  "time_limit": 80.0,
+  "native_tolerance": 0.001,
+  "max_nfev_per_permutation": 600,
+  "prefix_points": 200,
+  "worker_hard_wall_seconds": 60,
+  "worker_computation_budget_seconds": 50,
+  "selection": "Five nonidentity prism-block permutations of the saved observation-selected estimate, lexical order; all18 completion; minimum physically valid full canonical MSE",
+  "development_diagnosis_used_truth": true,
+  "truth_enters_worker": false,
+  "observation_provenance": "Exact input-array reuse from frozen pilot; current-model regenerated synthetic observations, original cloud arrays unavailable"
+}

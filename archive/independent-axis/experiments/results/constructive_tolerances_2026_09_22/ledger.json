@@ -1,0 +1,225 @@
+{
+  "scope": "Finite deterministic constructive tolerances: larger-wedge local12 and restricted-family complete18",
+  "note": "paper/CONSTRUCTIVE_TOLERANCES_2026_09_22.md",
+  "aggregation_only": true,
+  "component_controls_rerun_by_this_script": false,
+  "optical_observation_records_used": 0,
+  "report_paths": {
+    "rotors": "experiments/results/constructive_rotors_2026_09_22/tolerances.json",
+    "preseed": "experiments/results/normal_cubic_tolerances_2026_09_22/control.json",
+    "coefficients": "experiments/results/quadratic_physical_2026_09_22/physical_jet_tolerance.json",
+    "tail": "experiments/results/constructive_tolerances_2026_09_22/tail.json",
+    "bridge": "experiments/results/constructive_tolerances_2026_09_22/bridge.json"
+  },
+  "sha256_at_aggregation": {
+    "experiments/constructive_arithmetic_control.py": "d6a4c613fbaeae9876879bafa539ec7a59d79373f4641e3756f291dee0d9c865",
+    "experiments/constructive_end_to_end_tolerances_control.py": "8de4883740ce4ef847025368f53bafc8b97af4af91602224b44beb1ad426d5c5",
+    "experiments/constructive_preseed_entry_control.py": "e366d59315f717cb7dd11ee676fd136ad1f732b1337055494e73a204224cfc60",
+    "experiments/constructive_rotor_entry_control.py": "837c823fd24f4c23400e54e4f963bd3828f4edb5ee5d7b14399147cb22a71a96",
+    "experiments/constructive_rotor_tolerances_control.py": "43fcf78705533ca5fdca5cd8f02491c715807ae6df5fb6d5d900e399db106f07",
+    "experiments/constructive_tail_tolerance_control.py": "a202e1a9d0bc10aa9d8af003bc9d36430adcbc140f3b37f5364836921852bb0b",
+    "experiments/constructive_tolerance_bridge_control.py": "1a488bf2b163c18864d992ef92ca91daf267e886627e90d0a30db5bd861b2c1e",
+    "experiments/constructive_tolerance_ledger.py": "63710704aea6a289c84dd04aea643ba20b662d7f2382520c686e43d8aab06518",
+    "experiments/cubic_jet_sensitivity_control.py": "08f3619cc2cdd556d85ebed33d8c4ce3cdf5b5dd7438aaca21159822b30f9f58",
+    "experiments/normal_cubic_tolerances_control.py": "b3ef5ac972ca6e735dea7d87668fe8bac8689ecc69af442ec2bb16fb56836190",
+    "experiments/physical_jet_tolerance_control.py": "3eeae4fb09625168e7c770f5bc5a9128387fa93cc26355f1f89cf3ce4f26f591",
+    "experiments/results/constructive_rotors_2026_09_22/tolerances.json": "5265dfbe5ea7d178a0c9da7c8478e20887099a46ccf9ffa24f6ff7b917717ecd",
+    "experiments/results/constructive_tolerances_2026_09_22/bridge.json": "147e008a521addaeb13cf3f0f7233c651250cde101469a6c7ddde3f7e05475ad",
+    "experiments/results/constructive_tolerances_2026_09_22/end_to_end.json": "a0d9f17570757a345da7d59afd7afcc2f0552068e2a5cabdd6314c33c47e2155",
+    "experiments/results/constructive_tolerances_2026_09_22/tail.json": "6f29f49af855fbd4ec6059d050a4b08bceaad7733df2be7b8762f1d132efb855",
+    "experiments/results/normal_cubic_tolerances_2026_09_22/control.json": "cca62fe7f236ad4acdb24fa391266403ba7df72a4a19be57c0a2c259a97fa3b9",
+    "experiments/results/quadratic_physical_2026_09_22/cubic_sensitivity.json": "91247f949146520cf4952fe6ffee51b817546907111abe09f115eec0f8a5468d",
+    "experiments/results/quadratic_physical_2026_09_22/physical_jet_tolerance.json": "371f6d8d500c0ece63b0c41769def3c7e914cf7f746ccfaabbb816a8187fa2a7",
+    "risley_lattice/certify_physical_jet.py": "b69d610679af8103a682226c9f2a2782679c401a878aba31ddd45f795dcff690",
+    "risley_lattice/constructive_error_budget.py": "fc48e5aad6acd5f1de1019040be49c296454205d19740ff846c85b7a99438268",
+    "risley_lattice/constructive_joint_tolerances.py": "ddf462acdecf7191f0f8595d58fc12c6df0a0d5cc4fd6b1e9a4d09ee2df52055",
+    "risley_lattice/constructive_rotor_entry.py": "4f10b526a773549d9f5a2e92cd39e41469c8c5556bf57ec65003295466270317",
+    "risley_lattice/constructive_rotor_tolerances.py": "8fdaa4344da3a31946ffffc2cefab79734f1c828d1f5adb97e704424a51893d8",
+    "risley_lattice/constructive_tail_bounds.py": "10ca605a9e7963f38c6053e4595e49df4a605db66bb0815e4ea2060fc7765cff",
+    "risley_lattice/constructive_tolerance_bridge.py": "cc42bfcac0a9b00559a099967deae5234595b40333b7663e9f60bd01ee88a055",
+    "risley_lattice/ivx.py": "1660e66726502a2cca811da006f06ba767d95ed228a7d48cfc538a2a1acd8f8b",
+    "risley_lattice/normal_cubic_init.py": "400ef1a3deafa826e2ba73794f1bde79780b3f2d43d539b9603c463139cd02dc",
+    "risley_lattice/physical_jet.py": "40e888f7fe84a6e9e9636de5ddcee52542d3dfcced8a8cd8c5ea3b3cc74d2890",
+    "risley_lattice/rotor_validated_arithmetic.py": "b450092f7885483d7d8d3c8fce9a5dee9a9d39e21d39ad6bb8382b58e1f395ae",
+    "risley_lattice/validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3",
+    "risley_lattice/validated_output.py": "f327697d469c69e0403c2ef9966645150732c3c2d1ff40734f97a8fc5ac8b8cb"
+  },
+  "rotor_conditioning": {
+    "speed_radius_hz": {
+      "exact": "1/2000",
+      "lower_float": 0.0004999999999999999,
+      "upper_float": 0.0005
+    },
+    "perturbation_norm_upper": {
+      "exact": "261/1000",
+      "lower_float": 0.26099999999999995,
+      "upper_float": 0.261
+    },
+    "singular_min_lower": {
+      "exact": "739/1000",
+      "lower_float": 0.739,
+      "upper_float": 0.7390000000000001
+    },
+    "singular_max_upper": {
+      "exact": "1261/1000",
+      "lower_float": 1.261,
+      "upper_float": 1.2610000000000001
+    },
+    "condition_upper": {
+      "exact": "1261/739",
+      "lower_float": 1.706359945872801,
+      "upper_float": 1.7063599458728012
+    },
+    "applies_to": "V/sqrt(200) and normalized Chebyshev E/sqrt(200)"
+  },
+  "normal_preseed": {
+    "coefficient_eta_exact": "1/10000000000",
+    "native_error_upper": {
+      "ax1_degrees": 6.080414528824876e-07,
+      "ax2_degrees": 0.0009273883487988659,
+      "ax3_degrees": 2.341473008556792e-06,
+      "n1": 1.3424586228333117e-07,
+      "n2": 6.124290076477553e-05,
+      "n3": 8.503542875680168e-07,
+      "d": 9.517300386361133e-05,
+      "g": 7.510367349370234e-05
+    },
+    "full_record_noise_interpretation": false
+  },
+  "fine_coefficient_box": {
+    "distance_radius_binary": 0.000499,
+    "q_upper": 0.0008842572613651065
+  },
+  "physical_example": {
+    "fixed_speeds_exact": [
+      "31/10",
+      "6/5",
+      "1/10"
+    ],
+    "fixed_phases": "arbitrary fixed phases",
+    "clock": "t_k=k/20,k=0,...,199",
+    "epsilon": 0.0625,
+    "center_binary": [
+      0.1,
+      0.125,
+      -0.08333333333333333,
+      1.4,
+      1.5,
+      1.6,
+      100.0,
+      6.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "outer_radii_binary": [
+      3.711483606199856e-05,
+      3.4971023113041836e-05,
+      6.762440849443297e-05,
+      0.0002418389429911083,
+      0.0003300143061966381,
+      0.0010069475926574867,
+      0.1,
+      0.05753653077722382,
+      0.0040247575050951796,
+      0.0040247575050951796,
+      3.2385743726086226e-05,
+      3.2385743726086226e-05
+    ],
+    "true_parameter_box_fraction": 0.5,
+    "start": "common outer-box center",
+    "q_upper": 0.5025869577013071,
+    "nominal_record_noise_eta_max": 2.5605418428624476e-10,
+    "inner_true_family_noise_eta_max": 1.2802709214312225e-10,
+    "accuracy": {
+      "status": "CONDITIONAL_INNER_FAMILY_ACCURACY",
+      "certified": true,
+      "noise_bound": 1.0000000000000002e-12,
+      "native_shape_error_bounds": [
+        5.223598552862939e-07,
+        4.921929142448652e-07,
+        9.51750551294254e-07,
+        9.504676585394462e-07,
+        1.2970116434339985e-06,
+        3.957473138229363e-06,
+        0.00039301679323598107,
+        0.00022612822819987835,
+        1.5817972882049554e-05,
+        1.5817972882049554e-05,
+        7.292687690829472e-06,
+        7.292687690829472e-06
+      ],
+      "max_native_shape_error_bound": 0.00039301679323598107,
+      "true_parameter_box_fraction": 0.5,
+      "start": "common outer-box center",
+      "covered_unknowns": 12,
+      "rotor_coordinates_covered": 0,
+      "exact_projected_iteration_only": true,
+      "whole_record_noisy_compatibility_certified": false,
+      "requested_noise_exact": "1/1000000000000"
+    },
+    "parameter_order_internal": [
+      "A1",
+      "A2",
+      "A3",
+      "n1",
+      "n2",
+      "n3",
+      "d_W",
+      "gap",
+      "p_x",
+      "p_y",
+      "sigma_x",
+      "sigma_y"
+    ],
+    "native_parameter_order": [
+      "ax1_deg",
+      "ax2_deg",
+      "ax3_deg",
+      "n1",
+      "n2",
+      "n3",
+      "d",
+      "gap",
+      "px",
+      "py",
+      "beam_ax_deg",
+      "beam_ay_deg"
+    ]
+  },
+  "controls": {
+    "exact_tail_checks": 14,
+    "component_scope_checks_passed": true,
+    "independent_peer_audits": "tail, projection, local composition, inner-family theorem"
+  },
+  "blind_full18_tolerance_closed": false,
+  "blind_full18_flag_scope": "Original full prior and practical operating range; restricted-family result is separate below",
+  "restricted_family_full18_tolerance_closed": true,
+  "complete_family_result": {
+    "path": "experiments/results/constructive_tolerances_2026_09_22/end_to_end.json",
+    "note": "paper/CONSTRUCTIVE_FULL18_TOLERANCES_2026_09_22.md",
+    "epsilon_exact": "1/16777216",
+    "total_input_discrepancy_exact": "1/10000000000000000000000000000000000000000",
+    "q_upper": 0.17768366024958065,
+    "max_native_error": 2.573970124802825e-09,
+    "record_residual_bound": 2.0733923772263718e-10,
+    "original_full_prior_covered": false,
+    "optical_record_evaluations": 0
+  },
+  "whole_record_noisy_compatibility_certified": false,
+  "floating_inverse_execution_certified": false,
+  "global_uniqueness_deferred": true,
+  "remaining_links_for_larger_wedge_case": [
+    "data-only rotor basin entry",
+    "rotor-estimation perturbations in complete map",
+    "algebraic preseed entry into physical correction box",
+    "finite-precision model/projection/correction error budget",
+    "actual optical observation compatibility"
+  ],
+  "remaining_practical_work": [
+    "Enlarge the certified family and tolerable noise",
+    "Establish useful runtime on actual observations",
+    "Original full-prior localization; global uniqueness remains deferred"
+  ]
+}

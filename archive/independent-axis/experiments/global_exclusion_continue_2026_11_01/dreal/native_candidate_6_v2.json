@@ -1,0 +1,256 @@
+{
+  "query_sha256": "13af20d317759b7a7f74e6a4ae9d7744fcbbf043016db6e722efb82b90f0e0f9",
+  "input_binding": {
+    "model": "independent_axis",
+    "clock": "ideal_k_over_20",
+    "observations": [
+      [
+        0,
+        [
+          [
+            2736435304230079,
+            562949953421312
+          ],
+          [
+            7619117874758449,
+            140737488355328
+          ]
+        ]
+      ],
+      [
+        1,
+        [
+          [
+            1468757500020949,
+            281474976710656
+          ],
+          [
+            7530448128500631,
+            140737488355328
+          ]
+        ]
+      ],
+      [
+        2,
+        [
+          [
+            5268684867154957,
+            562949953421312
+          ],
+          [
+            3634407230804475,
+            70368744177664
+          ]
+        ]
+      ],
+      [
+        50,
+        [
+          [
+            -28816471812831,
+            17592186044416
+          ],
+          [
+            3478917986306477,
+            70368744177664
+          ]
+        ]
+      ],
+      [
+        100,
+        [
+          [
+            3455154755408905,
+            562949953421312
+          ],
+          [
+            1821854099605965,
+            35184372088832
+          ]
+        ]
+      ],
+      [
+        199,
+        [
+          [
+            6113064841886397,
+            1125899906842624
+          ],
+          [
+            3421783263203891,
+            70368744177664
+          ]
+        ]
+      ]
+    ],
+    "full_record_sha256": "f73a2ac14ee3ab211e06db0ddf72d26c848ece2416f61aa5f52450f6f13d6148",
+    "eta": [
+      3022314549036573,
+      302231454903657293676544
+    ],
+    "candidate_native": [
+      [
+        -5060821705031679,
+        2251799813685248
+      ],
+      [
+        4410789410635771,
+        4503599627370496
+      ],
+      [
+        -8254959355166709,
+        36028797018963968
+      ],
+      [
+        -2624461845038401,
+        562949953421312
+      ],
+      [
+        -2940273810210803,
+        562949953421312
+      ],
+      [
+        5887699948925139,
+        562949953421312
+      ],
+      [
+        8210725755417737,
+        562949953421312
+      ],
+      [
+        -6538824272313491,
+        562949953421312
+      ],
+      [
+        1548183775740025,
+        281474976710656
+      ],
+      [
+        3263198818362221,
+        2251799813685248
+      ],
+      [
+        4016042429278253,
+        2251799813685248
+      ],
+      [
+        7925997958390153,
+        4503599627370496
+      ],
+      [
+        5115125904174769,
+        35184372088832
+      ],
+      [
+        6634656401241109,
+        562949953421312
+      ],
+      [
+        6824622502736401,
+        9007199254740992
+      ],
+      [
+        143330246656009,
+        8796093022208
+      ],
+      [
+        -4649465843634181,
+        9007199254740992
+      ],
+      [
+        -3629621161524735,
+        2251799813685248
+      ]
+    ],
+    "native_tolerance": [
+      1,
+      1000
+    ],
+    "selected_side": [
+      0,
+      "lower"
+    ],
+    "pi_enclosure": [
+      [
+        7595904947272677161575987,
+        2417851639229258349412352
+      ],
+      [
+        15191809894545354323151975,
+        4835703278458516698824704
+      ]
+    ],
+    "pi_taylor_terms": 32,
+    "degree_aux_bounds": [
+      [
+        10549867982323162724411,
+        604462909807314587353088
+      ],
+      [
+        84398943858585301795289,
+        4835703278458516698824704
+      ]
+    ],
+    "degree_relation": "180*degree_aux=pi_aux"
+  },
+  "source_hashes": {
+    "experiments\\global_exclusion_continue_2026_11_01\\dreal\\native_smt.py": "c5be0f49f0ff8b29a2ab438cd9b2b2616e4a7668521171bb56b9a6417562a435",
+    "risley_lattice\\exact_native_accuracy.py": "2ae1759e065f9a25e4ff87a70b0d5a9949540228029c9d703f694d438164d190",
+    "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+    "risley_lattice\\fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed"
+  },
+  "physical_unknowns": 18,
+  "physical_parameters_fixed": 18,
+  "full_original_prior": true,
+  "free_nonphysical_variables": [
+    "pi_aux",
+    "degree_aux"
+  ],
+  "degree_aux_exactly_determined_by_pi": true,
+  "optical_auxiliaries_are_exact_definitions": true,
+  "dag_encoding": "unary_dummy_function_substitution",
+  "numeric_constant_encoding": "exact finite decimals enclosed by pinned dReal StringToInterval",
+  "outputs": {
+    "0": [
+      "e162",
+      "e267"
+    ],
+    "1": [
+      "e384",
+      "e483"
+    ],
+    "2": [
+      "e600",
+      "e699"
+    ],
+    "50": [
+      "e816",
+      "e915"
+    ],
+    "100": [
+      "e1032",
+      "e1131"
+    ],
+    "199": [
+      "e1248",
+      "e1347"
+    ]
+  },
+  "native_exterior_sides": [
+    {
+      "coordinate": 0,
+      "direction": "lower",
+      "threshold": [
+        -632884188105670531,
+        281474976710656000
+      ]
+    }
+  ],
+  "empty_selected_exterior": false,
+  "global_recovery_proved": false,
+  "sqrt_domains_explicit": true,
+  "nonzero_intersection_signs_retained": true,
+  "interpretation": "Expected delta-SAT control only; independent interval point validation supplies actual compatibility",
+  "kind": "fixed_blind_candidate_compatibility_control",
+  "candidate_exterior_assertion_removed": true
+}

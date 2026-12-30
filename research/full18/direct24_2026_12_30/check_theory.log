@@ -1,0 +1,30 @@
+1. identities (both must be 0):  direction change 0    displacement 0
+
+2. order rule. For each pair, line at 2N(first) - N(second), divided by A(first)^2 conj A(second), in 1e-5/mm^2
+   reference prisms 1 and 2   earlier prism doubled:  2.427 at    0.4 deg    later prism doubled:  5.788 at   -3.9 deg
+   reference prisms 1 and 3   earlier prism doubled:  2.313 at    0.6 deg    later prism doubled:  7.862 at  -11.0 deg
+   reference prisms 2 and 3   earlier prism doubled:  2.773 at    0.1 deg    later prism doubled:  8.791 at  -11.0 deg
+   tilted    prisms 1 and 2   earlier prism doubled:  2.421 at    0.3 deg    later prism doubled:  9.280 at   35.4 deg
+   tilted    prisms 1 and 3   earlier prism doubled:  2.173 at    2.5 deg    later prism doubled:  2.821 at -111.6 deg
+   tilted    prisms 2 and 3   earlier prism doubled:  2.695 at    3.3 deg    later prism doubled:  3.429 at -115.7 deg
+
+3. look-alikes of the reference setup when the first glass is changed (refitted values from sens24.log)
+   shift    formula: entrance, exit, wedge (deg)      refitted: entrance, exit, wedge (deg)
+   +0.10       3.27   11.76    8.94                      3.11   11.60    8.95
+   +0.20       4.08   11.35    7.63                      3.76   11.04    7.65
+   -0.10       1.64   13.52   13.56                      1.65   13.69   13.54
+   -0.20       3.34   15.57   18.20                      2.99   15.92   18.14
+
+4. exact scan, glass fixed at each corner of the window 1.45 to 1.55, the other 21 numbers refitted
+   reference RMS 0.867 to 1.151 um, largest single error 3.718 um, light passes in all: True
+   tilted    RMS 0.935 to 1.312 um, largest single error 4.256 um, light passes in all: True
+
+   the same with one glass changed and the other two at their true values: RMS (um) at 1.45 and at 1.55
+   reference glass 1: 0.047 0.131    glass 2: 0.752 0.233    glass 3: 0.877 0.837
+   tilted    glass 1: 0.108 0.302    glass 2: 0.838 0.261    glass 3: 0.939 0.892
+   reference the line at -N1, the only one that shows glass 1 to third order: 4.03 um
+   tilted    the line at -N1, the only one that shows glass 1 to third order: 3.88 um
+
+5. straight-line reach along the weakest direction, reference setup, 200 spots
+   old unknowns (slopes)    response 0.0181 um per unit, bending 8.54 um per unit^2, straight line good for about 0.00425 units; share of glass 1 in the direction 0.987
+   new unknowns             response 0.0184 um per unit, bending 0.0213 um per unit^2, straight line good for about 1.73 units; share of glass 1 in the direction 0.999

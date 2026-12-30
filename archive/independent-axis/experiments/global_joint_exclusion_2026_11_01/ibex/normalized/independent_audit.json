@@ -1,0 +1,65 @@
+{
+  "schema": "risley.normalized_native_graph.independent_source_math_audit.v1",
+  "status": "PASS",
+  "auditor": "paper_finish",
+  "source_sha256": "b2ca7cd0b17d40b079a5e5cd612da2ed5dcc439530d57b81093d2af5604a080c",
+  "record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "reviewed_file_hashes": {
+    "experiments\\global_joint_exclusion_2026_11_01\\ibex\\normalized_native_graph.py": "b2ca7cd0b17d40b079a5e5cd612da2ed5dcc439530d57b81093d2af5604a080c",
+    "risley_lattice\\fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+    "risley_lattice\\exact_native_accuracy.py": "2ae1759e065f9a25e4ff87a70b0d5a9949540228029c9d703f694d438164d190",
+    "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3",
+    "experiments\\global_exclusion_continue_2026_11_01\\dreal\\native_smt.py": "a15bda3919d094d7fd2946f4f10fae371a686f7fb5053514304112165ec26cda",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\qualified_order_ports.py": "89cfef487a08100eb3719317207461d52e2415c5999e3ea8c0167c7439c48e33",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\native_stage_gain_caps.py": "da9026868121011f3b50b64f4078a0a1239c479410e6b69bc50d43549c1ee6e3",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\terminal_exit_margin.py": "c6370b3553505b9b134e1eb3fa3623ad7774da8ca536cdb382714b4a4fc3f6c6",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\native_direction_caps.py": "ce778ac3248cced6e1bc142b23a5cae72ebc93e98cf3b43b8a3b9ffd34cf2866",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\comparison_direction_caps.py": "64a542a648ac4b57196e662934c933dc5eaee170ff73da8ec8e4cae958d90021",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\qualified_order_ports_certificate.json": "490d7bfdf5a8add34b99fd8343ecf0154a88c630637f3fa1287ccb0fef955024",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\terminal_exit_certificate.json": "b24af9448e90d190299215fcaa7c9fb5b24942a8486e01c626dea9870f60bf4b"
+  },
+  "checked_scope": {
+    "model": "independent_axis",
+    "clock": "ideal_k_over_20",
+    "all_18_original_native_unknowns_retained": true,
+    "physical_prism_order_retained": true,
+    "candidate_used_only_for_target_header": true,
+    "outer_necessary_graph_only": true,
+    "strict_guards_may_be_weakened_but_not_used_to_claim_existence": true,
+    "pi_and_degree_independent_outer_constants_retain_the_true_joint_assignment": true,
+    "actual_record_margin_theorems_apply_only_to_their_selected_ports": true,
+    "native_target_endpoints_round_inward_conservatively": true,
+    "no_global_recovery_or_physical_existence_conclusion": true
+  },
+  "mathematical_checks": [
+    "s=sin(ax)*cos(theta) or sin(ax)*sin(theta) follows tan(ax)/sqrt(1+tan(ax)^2)=sin(ax), with cos(ax)>0 on the original prior.",
+    "Beam horizontal is sin(beta); initial position is source+6*tan(beta), and the declared beam and position caps contain the original prior.",
+    "All seven exported polynomial identities reduce exactly to zero under c^2+s^2=1, B^2+x^2=n^2 and E^2+q^2=1.",
+    "D=c*B-s*x is positive on the enlarged native scalar cube before assuming exit transmission; physical q then implies D>=sqrt(n^2-1).",
+    "For the first prism, q_x=D/B>0 and q_phi=D>0; reflection puts the absolute maximum at positive beam and face endpoints, where q increases with n. The independent 128-bit endpoint check implies E1>3/10.",
+    "w=(n^2-1)/(D+E)=D-E lies between n-1 and sqrt(n^2-1); the stored lower index endpoint and upper3/2 therefore retain every original physical point.",
+    "u=x+s*w and v=B-c*w match normalized Snell; outgoing unit and normal-rotation constraints are exact necessary identities.",
+    "Pout=(B*E/(v*D))*(Pin+3*x/B)+distance*u/v is algebraically identical to the original tilted-face intersection and propagation, with no added travel-sign assumption.",
+    "Replayed stage gain and direction proofs support all native caps; qualified per-port proofs justify additional E2/E3 and outgoing direction restrictions only at qualified samples.",
+    "Position interval caps use positive gain upper bounds and absolute glass/air slope caps, so all source signs and distances remain covered."
+  ],
+  "fresh_exact_checks": {
+    "dyadic_bits": 128,
+    "polynomial_identity_count": 7,
+    "positive_D_enlarged_cube_lower": "957/2000",
+    "first_q_upper": "313237866360500663621553648717238255/332306998946228968225951765070086144",
+    "first_E_squared_minus_9_over_100_lower": "59286647179793387157268095644255486914114187204067149198178956576818119/2760698538716225514973902344910810180980443588868154622065009689519718400",
+    "first_normal_exit_root_strictly_greater_than": "3/10"
+  },
+  "resolved_findings": [
+    {
+      "finding": "pi_bounds implementation source was missing from the foundation source table.",
+      "resolution": "Final normalized_native_graph.py explicitly binds risley_lattice/exact_native_accuracy.py; that module imports only standard-library dependencies.",
+      "resolved": true
+    }
+  ],
+  "unresolved_math_or_source_findings": [],
+  "validation_limit": "This is an independent source and mathematical audit plus the stated fresh exact checks. It does not replace canonical graph regeneration, per-node snapshot replay, an exact LP dual, or complete native-cover verification.",
+  "runtime_seconds_for_fresh_exact_checks": 0.04929870000341907,
+  "global_recovery_proved": false
+}

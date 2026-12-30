@@ -1,0 +1,49 @@
+{
+  "schema": "full_prior_recoverability_work_manifest.v1",
+  "requested_practical_advance_decision_finished": false,
+  "nontrivial_full_record_status": "UNRESOLVED",
+  "optical_model": "independent_axis",
+  "all18_unknown": true,
+  "original_broad_priors": true,
+  "every_observation_retained": true,
+  "no_candidate_or_truth_input": true,
+  "solver_result": "unknown",
+  "logical_query_sha256": "92f404c74b1b671b641aa6512a6c77ceac4d3594c1ff2c896ca528d71065b2f4",
+  "source_hashes": {
+    "risley_lattice/recoverability.py": "43b0b280d7f500a6cf9f17e43dc7c295ee069f9b00c1fc342b50b68e8981a468",
+    "risley_lattice/recoverability_query.py": "5b1d17b484a3a50d9fe47ef8ab70bd4183fce14d7b411817019d30246f2e548b",
+    "risley_lattice/recoverability_graph.py": "15c8aef8977a6fb5dc93cad0e55162e9c5d07025754aaccc26583f802be77617",
+    "risley_lattice/recoverability_recurrence.py": "70dff2d23adff84f95e02c82406ab938a65396a44af72aee1a1c09a9bcae6d30",
+    "risley_lattice/recoverability_prior_cuts.py": "196ffd14b8776e4ae84362422bfee780896b24eff380e14f2249c2dd39d88e11",
+    "risley_lattice/recoverability_circuit.py": "a922d9fb824cbd3589892351485ff0fa69bd866aa2cd7164abdfe410c9c4bd6b",
+    "risley_lattice/recoverability_backend.py": "c02acec85a5e4957cd0612e4d71d486c08df269f2d8037aadddee8619fb27fd7",
+    "risley_lattice/smt_polynomial_syntax.py": "f0d6e858cb95ec984b41f1d16c832f45debe148297e2fa2b244f7022b24b47fe"
+  },
+  "receipt_file_hashes": {
+    "decision_controls_v4.json": "27cdc392b8666718aba128a36e3797c850e4ab42e3161cb1e945e3c9332c4cb3",
+    "backend_checks_v4.json": "57637a145c327fc141f4ba9e8cb945fb16488a0a53afc60955dc211421c41e6d",
+    "syntax_checks_v3.json": "ee61da10912bef7b9b2bb742bab96573c4562adf0ee6d3aab10c3b00a98a588c",
+    "circuit_checks_v2.json": "703627d0e7149eab8175dd9f9bfd1c5f756f88db6d2212366bdefc74ee424775",
+    "prior_cuts_controls.json": "2727018269bc675891bd7764a546a2e500b9d902dfb33bf486bcede39b51a60e",
+    "cut_integration_controls_v2.json": "1c4cc04280230e74b2700b4db58fd2b40d59a21215f755cc0f338aaaf70e4848",
+    "query_controls_v4.json": "a2b8e0997ef3af6495583430d7d97ab0606cdc383ada35de79f62eea7e4d14c3",
+    "recurrence_controls.json": "928d9530bc66e70e3a9bc65bd9c0170e247d4cc9de6c70f627fac057e8e0b36b",
+    "recurrence_syntax_controls.json": "1ba5fe68b3fd719df64b6c0c9864e4a44512865aa08e2b53b016d2d00c9e576b",
+    "exchange_controls.json": "4922ad4f9d672ffbdedc85c887bb2fe2bc2d267f2626f4d5414aecc24e5b04bc",
+    "strengthened_full_record_outer/query.smt2": "950baf6ea4aa14099b1b0461531e3efeb5b36c2604c123460086eda2fbd90f99",
+    "strengthened_full_record_outer/query.json": "2a39eeb52bf627467a25b66aaf6af1d8e295bd5c2210d16729ac65c80b4c97a8",
+    "strengthened_full_record_outer/result.json": "5fb748c1f41eb3bb6cb306f36a3ef7d205f50fadb3296ac81c021819680d944a"
+  },
+  "unchanged_core_and_frozen_sources": {
+    "risley_lattice/solve.py": "40136ea33bf4b6c205b1dec3d694f38ac3795b410ea7e32bd55a591460fb2557",
+    "risley_lattice/recover.py": "e9669b085072599e0dfcbfd0152493f83a557e166439cb5de57682667843e46f",
+    "risley_lattice/certify_det2.py": "9386d7a5ba0309ec286ea3b5f485cdd67fa95821a998942e1b8d2eda0022d094",
+    "risley_lattice/spectral.py": "2dd26815eda35a6dcb4d0c2b2f8ef5622c7d45ca679162d7a2b75eb4f58aa42a",
+    "risley_lattice/exact_smt_graph.py": "8dc49da4319524bca7f94097e69b4fc53e7ac9b65d9fe456c18ba6128b1b4930",
+    "risley_lattice/exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+    "risley_lattice/exact_native_accuracy.py": "2ae1759e065f9a25e4ff87a70b0d5a9949540228029c9d703f694d438164d190"
+  },
+  "paper_files_edited": false,
+  "positive_verdict_contract": "Existence of an unrestricted native estimate; compatible physical output and returned reconstruction remain separate.",
+  "solver_trust": "Exact Z3 backend; no independently replayed UNSAT object."
+}

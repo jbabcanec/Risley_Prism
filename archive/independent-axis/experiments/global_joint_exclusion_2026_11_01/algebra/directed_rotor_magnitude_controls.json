@@ -1,0 +1,127 @@
+{
+  "schema": "directed_rotor_magnitude_controls.v1",
+  "source_hashes": {
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\directed_rotor_magnitude.py": "2ffe0ae90a49b699327b6887537a9efe4afafeab993a2c4875cfd9d10cb6f461",
+    "experiments\\global_joint_exclusion_2026_11_01\\spectral\\fourier_cell.py": "39ffe7cf3a0f68304d8b8f7c2d6e7f75a49449d3cad3f7b83de945a42425ce60",
+    "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3",
+    "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8"
+  },
+  "exact_boundary_groups": 8,
+  "independent160bit_point_checks": 216,
+  "tamper_groups": 5,
+  "direct_return_mutation_isolated": true,
+  "missing_optical_gate_refused": true,
+  "candidate_file_sha256": "7f6615f77cc420dafb73eddd0b5d809df3a16969210e4d4f55600e46ea202497",
+  "blind_candidate_cell_retained": {
+    "schema": "conditional_directed_rotor_magnitude.v1",
+    "status": "RETAINED",
+    "conditional_on_optical_partial_caps": true,
+    "actual_exclusion_proved": false,
+    "speed_intervals": [
+      [
+        {
+          "numerator": -9,
+          "denominator": 4
+        },
+        {
+          "numerator": -56,
+          "denominator": 25
+        }
+      ],
+      [
+        {
+          "numerator": 97,
+          "denominator": 100
+        },
+        {
+          "numerator": 49,
+          "denominator": 50
+        }
+      ],
+      [
+        {
+          "numerator": -23,
+          "denominator": 100
+        },
+        {
+          "numerator": -11,
+          "denominator": 50
+        }
+      ]
+    ],
+    "wedge_signs": [
+      -1,
+      -1,
+      1
+    ],
+    "partial_caps": [
+      {
+        "numerator": 4096,
+        "denominator": 1
+      },
+      {
+        "numerator": 1024,
+        "denominator": 1
+      },
+      {
+        "numerator": 1024,
+        "denominator": 1
+      }
+    ],
+    "native_phase_intervals": [
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": 18,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": 18,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": 18,
+          "denominator": 1
+        }
+      ]
+    ],
+    "wedge_sine_upper": {
+      "numerator": 382544510156372549619366273,
+      "denominator": 1237940039285380274899124224
+    },
+    "all_other_native_priors_full": true,
+    "physical_order_preserved": true,
+    "unknown_native_parameters": 18,
+    "record_binding": "54c5b3a0691485d7099ddcc86a6331579fd7e2d864255d315a339d26ab9f9023",
+    "bits": 96,
+    "source_hashes": {
+      "experiments\\global_joint_exclusion_2026_11_01\\algebra\\directed_rotor_magnitude.py": "2ffe0ae90a49b699327b6887537a9efe4afafeab993a2c4875cfd9d10cb6f461",
+      "experiments\\global_joint_exclusion_2026_11_01\\spectral\\fourier_cell.py": "39ffe7cf3a0f68304d8b8f7c2d6e7f75a49449d3cad3f7b83de945a42425ce60",
+      "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3",
+      "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8"
+    },
+    "evaluated_pair_count": 39800,
+    "witness": null,
+    "candidate_or_generator_read": false,
+    "global_recovery_proved": false
+  },
+  "candidate_used_only_for_retention_control": true,
+  "seconds": 13.086066199990455,
+  "actual_exclusions_proved": false,
+  "global_recovery_proved": false
+}

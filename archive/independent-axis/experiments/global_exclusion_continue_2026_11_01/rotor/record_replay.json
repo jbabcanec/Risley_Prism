@@ -1,0 +1,54 @@
+{
+  "status": "record_bound_exact_replay_passed",
+  "record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "model": "independent_axis",
+  "clock": "ideal_k_over_20",
+  "exact_eta": "3022314549036573/302231454903657293676544",
+  "original_sample_count": 200,
+  "all_lag_cuts_replayed": 199,
+  "correlated_cut_replayed": true,
+  "correlated_observation_indices": [
+    65,
+    66
+  ],
+  "correlated_axis": 0,
+  "immutable_proof_sha256": {
+    "nonperiodicity.json": "0c11a28f86ef1d40fb55fa32981abd5d91330983d2101139df128f072c249abe",
+    "correlated_pair.json": "613c0c919df5687f4faded5bb71ac41691c82dd211453e42c3bde9a2655e3b5e"
+  },
+  "transitive_source_hashes": {
+    "experiments/global_exclusion_continue_2026_11_01/rotor/speed_nonperiodicity.py": "5f9c40262ca075e8dfcdcf3bf935ee3a2df39528930de48c2d17bee3cd53d316",
+    "experiments/global_exclusion_continue_2026_11_01/rotor/correlated_speed_difference.py": "5b7dd0f2571ea9c779c3ef59f0b1b7eeae055903d8c81aeec201a582ef812c70",
+    "experiments/global_exclusion_continue_2026_11_01/rotor/run_nonperiodicity.py": "1e37734f1df13c2e0b4371850888caeb7f6c063de9b58a39afe2f29b8b5a21d0",
+    "risley_lattice/optical_margin_sharpening_2026_09_27.py": "d9d10709644ec87b8a4df9035f4b05f4d51de6ef7c32a08d2c5b121afde4f6c4",
+    "risley_lattice/output_transmission_refinement_2026_09_27.py": "b3c5aaa217414fd8691f7b33a0e8061aa19968cbe1c173af1417e5ff29fc8886",
+    "risley_lattice/output_transmission_margins_2026_09_27.py": "58bd0cbdd3db9d3155b2ec5681378a4ed36ccde3ec12b75301e28c50fd41337c",
+    "paper/RAY_TRANSFER_ELIMINATION.md": "a72b821658350b3999bbb6dd6fbcc8ddc19649bea9b8ed65d00136e67c8daaca",
+    "paper/OPTICAL_MARGIN_SHARPENING_2026_09_27.md": "493e4de40a1dbbf0bbc363183020ecc547ced9f7a669f54f85ab7645aff6e1ff",
+    "paper/OUTPUT_TRANSMISSION_REFINEMENT_2026_09_27.md": "6dd00e98d4c65f5b8b3a32f7c24a362af3e8be68a43ed355ae983042851019a0",
+    "paper/OUTPUT_TRANSMISSION_MARGINS_2026_09_27.md": "30884c4f809b1ca6ea787353f455471e2b85c5259253317c51f8f951716c5a4b",
+    "experiments\\global_exclusion_continue_2026_11_01\\rotor\\audit_record_binding.py": "f38ca9485982a8664aaf2aa30a58215bd82b4f989c564b08bfe6f598fd53cb46"
+  },
+  "tamper_controls": [
+    "all_lags:wrong_record_hash_rejected",
+    "all_lags:changed_eta_rejected",
+    "all_lags:changed_source_hash_rejected",
+    "correlated:wrong_record_hash_rejected",
+    "correlated:changed_eta_rejected",
+    "correlated:changed_source_hash_rejected",
+    "all_lags:changed_sample_index_rejected",
+    "all_lags:enlarged_excluded_region_rejected",
+    "correlated:changed_sample_index_rejected",
+    "correlated:enlarged_excluded_region_rejected",
+    "changed_observation_record_rejected"
+  ],
+  "exact_scalar_obligations_recomputed": true,
+  "proof_reports_modified": false,
+  "optical_states_evaluated": 0,
+  "candidate_or_truth_parameters_read": false,
+  "intermediate_physical_path_assumed": false,
+  "all_other15_original_prior_parameters_free": true,
+  "mathematical_audit": "Endpoint root sums, positive forward denominators and prior-wide transfer caps checked against source derivations; correlated gain identity checked algebraically.",
+  "global_recovery_proved": false,
+  "seconds": 0.4220000000204891
+}

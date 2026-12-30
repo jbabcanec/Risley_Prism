@@ -1,0 +1,489 @@
+{
+  "status": "PASS",
+  "source_hashes": {
+    "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_objective.py": "3b87bdc2506e3928d1d614cddb38b50945475cc35728da8af30845ca4a7a75bb",
+    "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_dual.py": "dd331fb15803d95fb15c83fa939b38758273d38b51da065a3bea2be0f2f33df0"
+  },
+  "mathematical_rule": "min c*x >= min_box (c+A.T*lambda)*x-lambda*b for any lambda>=0",
+  "exact_controls": {
+    "exact_stationary_lower": {
+      "schema": "exact_bounded_linear_objective.v2",
+      "objective": [
+        [
+          0,
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "objective_binding": "5a901ba57d9997d0d7606eaebdeb39cd663eeb6bf3fa39a44fe7ca2bd6ca8d2d",
+      "exact_lower_bound": [
+        2,
+        1
+      ],
+      "exact_box_minimum": [
+        0,
+        1
+      ],
+      "exact_weighted_rhs": [
+        -2,
+        1
+      ],
+      "active_weights": [
+        [
+          0,
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "weights_binding": "aa15918d441f148c893b352e813f871359c5cc95c9cae91f51ec749dc9183aa7",
+      "combined_coefficients": [],
+      "rows_binding": "57b693ae786f0ba3f931b22954d927ef954858d5eb255045663958efa3fa74a4",
+      "bounds_binding": "dae944afb3ee0fcb516e6789ff79daad27c131a6132e8233fde3a66bf473d7aa",
+      "row_count": 2,
+      "variables": 1,
+      "source_hashes": {
+        "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_objective.py": "3b87bdc2506e3928d1d614cddb38b50945475cc35728da8af30845ca4a7a75bb",
+        "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_dual.py": "dd331fb15803d95fb15c83fa939b38758273d38b51da065a3bea2be0f2f33df0"
+      },
+      "lower_bound_proved": true,
+      "numerical_optimality_assumed": false,
+      "requires_stationarity": false,
+      "native_contraction_claimed": false,
+      "global_recovery_proved": false
+    },
+    "nonstationary_positive_residual": {
+      "schema": "exact_bounded_linear_objective.v2",
+      "objective": [
+        [
+          0,
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "objective_binding": "5a901ba57d9997d0d7606eaebdeb39cd663eeb6bf3fa39a44fe7ca2bd6ca8d2d",
+      "exact_lower_bound": [
+        1,
+        1
+      ],
+      "exact_box_minimum": [
+        0,
+        1
+      ],
+      "exact_weighted_rhs": [
+        -1,
+        1
+      ],
+      "active_weights": [
+        [
+          0,
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      "weights_binding": "eda94defbc2a2d4f1b09987a24001e2fca4cbcc3542df6ef1103b11c3aa991d0",
+      "combined_coefficients": [
+        [
+          0,
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      "rows_binding": "57b693ae786f0ba3f931b22954d927ef954858d5eb255045663958efa3fa74a4",
+      "bounds_binding": "dae944afb3ee0fcb516e6789ff79daad27c131a6132e8233fde3a66bf473d7aa",
+      "row_count": 2,
+      "variables": 1,
+      "source_hashes": {
+        "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_objective.py": "3b87bdc2506e3928d1d614cddb38b50945475cc35728da8af30845ca4a7a75bb",
+        "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_dual.py": "dd331fb15803d95fb15c83fa939b38758273d38b51da065a3bea2be0f2f33df0"
+      },
+      "lower_bound_proved": true,
+      "numerical_optimality_assumed": false,
+      "requires_stationarity": false,
+      "native_contraction_claimed": false,
+      "global_recovery_proved": false
+    },
+    "nonstationary_negative_residual": {
+      "schema": "exact_bounded_linear_objective.v2",
+      "objective": [
+        [
+          0,
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "objective_binding": "5a901ba57d9997d0d7606eaebdeb39cd663eeb6bf3fa39a44fe7ca2bd6ca8d2d",
+      "exact_lower_bound": [
+        1,
+        2
+      ],
+      "exact_box_minimum": [
+        -5,
+        2
+      ],
+      "exact_weighted_rhs": [
+        -3,
+        1
+      ],
+      "active_weights": [
+        [
+          0,
+          [
+            3,
+            2
+          ]
+        ]
+      ],
+      "weights_binding": "f31f9ee26ab99852af86822627eb8fc99e8a1d8157fb798520f5db055e6ba298",
+      "combined_coefficients": [
+        [
+          0,
+          [
+            -1,
+            2
+          ]
+        ]
+      ],
+      "rows_binding": "57b693ae786f0ba3f931b22954d927ef954858d5eb255045663958efa3fa74a4",
+      "bounds_binding": "dae944afb3ee0fcb516e6789ff79daad27c131a6132e8233fde3a66bf473d7aa",
+      "row_count": 2,
+      "variables": 1,
+      "source_hashes": {
+        "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_objective.py": "3b87bdc2506e3928d1d614cddb38b50945475cc35728da8af30845ca4a7a75bb",
+        "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_dual.py": "dd331fb15803d95fb15c83fa939b38758273d38b51da065a3bea2be0f2f33df0"
+      },
+      "lower_bound_proved": true,
+      "numerical_optimality_assumed": false,
+      "requires_stationarity": false,
+      "native_contraction_claimed": false,
+      "global_recovery_proved": false
+    },
+    "zero_multiplier": {
+      "schema": "exact_bounded_linear_objective.v2",
+      "objective": [
+        [
+          0,
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "objective_binding": "5a901ba57d9997d0d7606eaebdeb39cd663eeb6bf3fa39a44fe7ca2bd6ca8d2d",
+      "exact_lower_bound": [
+        0,
+        1
+      ],
+      "exact_box_minimum": [
+        0,
+        1
+      ],
+      "exact_weighted_rhs": [
+        0,
+        1
+      ],
+      "active_weights": [],
+      "weights_binding": "68664fc48547ed679c77b17a0cfb1177b202c210927f6402230eedd6fa9bc74a",
+      "combined_coefficients": [
+        [
+          0,
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "rows_binding": "57b693ae786f0ba3f931b22954d927ef954858d5eb255045663958efa3fa74a4",
+      "bounds_binding": "dae944afb3ee0fcb516e6789ff79daad27c131a6132e8233fde3a66bf473d7aa",
+      "row_count": 2,
+      "variables": 1,
+      "source_hashes": {
+        "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_objective.py": "3b87bdc2506e3928d1d614cddb38b50945475cc35728da8af30845ca4a7a75bb",
+        "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_dual.py": "dd331fb15803d95fb15c83fa939b38758273d38b51da065a3bea2be0f2f33df0"
+      },
+      "lower_bound_proved": true,
+      "numerical_optimality_assumed": false,
+      "requires_stationarity": false,
+      "native_contraction_claimed": false,
+      "global_recovery_proved": false
+    }
+  },
+  "coupled_control": {
+    "schema": "exact_bounded_linear_objective.v2",
+    "objective": [
+      [
+        0,
+        [
+          2,
+          1
+        ]
+      ],
+      [
+        1,
+        [
+          1,
+          1
+        ]
+      ]
+    ],
+    "objective_binding": "87ef3070f07851f3536e207df3216f82ce895f451aa0bac782ed24310dc70f59",
+    "exact_lower_bound": [
+      2,
+      1
+    ],
+    "exact_box_minimum": [
+      0,
+      1
+    ],
+    "exact_weighted_rhs": [
+      -2,
+      1
+    ],
+    "active_weights": [
+      [
+        0,
+        [
+          1,
+          1
+        ]
+      ]
+    ],
+    "weights_binding": "aa15918d441f148c893b352e813f871359c5cc95c9cae91f51ec749dc9183aa7",
+    "combined_coefficients": [
+      [
+        0,
+        [
+          1,
+          1
+        ]
+      ]
+    ],
+    "rows_binding": "195757e15465001a532bb9ab122c2d8b188eaf58abcc9ff5b87d06606051d44c",
+    "bounds_binding": "b1083045c28b93c98d4803301650e523518ebac06ec9ae716c37b89d6e364a21",
+    "row_count": 2,
+    "variables": 2,
+    "source_hashes": {
+      "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_objective.py": "3b87bdc2506e3928d1d614cddb38b50945475cc35728da8af30845ca4a7a75bb",
+      "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_dual.py": "dd331fb15803d95fb15c83fa939b38758273d38b51da065a3bea2be0f2f33df0"
+    },
+    "lower_bound_proved": true,
+    "numerical_optimality_assumed": false,
+    "requires_stationarity": false,
+    "native_contraction_claimed": false,
+    "global_recovery_proved": false
+  },
+  "coordinate_lower": {
+    "schema": "exact_linear_coordinate_bound.v1",
+    "coordinate": 0,
+    "side": "lower",
+    "exact_coordinate_bound": [
+      2,
+      1
+    ],
+    "linear_certificate": {
+      "schema": "exact_bounded_linear_objective.v2",
+      "objective": [
+        [
+          0,
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "objective_binding": "5a901ba57d9997d0d7606eaebdeb39cd663eeb6bf3fa39a44fe7ca2bd6ca8d2d",
+      "exact_lower_bound": [
+        2,
+        1
+      ],
+      "exact_box_minimum": [
+        0,
+        1
+      ],
+      "exact_weighted_rhs": [
+        -2,
+        1
+      ],
+      "active_weights": [
+        [
+          0,
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "weights_binding": "aa15918d441f148c893b352e813f871359c5cc95c9cae91f51ec749dc9183aa7",
+      "combined_coefficients": [],
+      "rows_binding": "57b693ae786f0ba3f931b22954d927ef954858d5eb255045663958efa3fa74a4",
+      "bounds_binding": "dae944afb3ee0fcb516e6789ff79daad27c131a6132e8233fde3a66bf473d7aa",
+      "row_count": 2,
+      "variables": 1,
+      "source_hashes": {
+        "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_objective.py": "3b87bdc2506e3928d1d614cddb38b50945475cc35728da8af30845ca4a7a75bb",
+        "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_dual.py": "dd331fb15803d95fb15c83fa939b38758273d38b51da065a3bea2be0f2f33df0"
+      },
+      "lower_bound_proved": true,
+      "numerical_optimality_assumed": false,
+      "requires_stationarity": false,
+      "native_contraction_claimed": false,
+      "global_recovery_proved": false
+    },
+    "native_contraction_claimed": false,
+    "global_recovery_proved": false
+  },
+  "coordinate_upper": {
+    "schema": "exact_linear_coordinate_bound.v1",
+    "coordinate": 0,
+    "side": "upper",
+    "exact_coordinate_bound": [
+      3,
+      1
+    ],
+    "linear_certificate": {
+      "schema": "exact_bounded_linear_objective.v2",
+      "objective": [
+        [
+          0,
+          [
+            -1,
+            1
+          ]
+        ]
+      ],
+      "objective_binding": "06fb6fa5c87d594198f2b875bb18a802590ca34daf6a483ae97faf999d80cefa",
+      "exact_lower_bound": [
+        -3,
+        1
+      ],
+      "exact_box_minimum": [
+        0,
+        1
+      ],
+      "exact_weighted_rhs": [
+        3,
+        1
+      ],
+      "active_weights": [
+        [
+          1,
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "weights_binding": "31bfc739957696fb54b3f23b8bc643a6374dceeee456c42679601538ae29c9bd",
+      "combined_coefficients": [],
+      "rows_binding": "57b693ae786f0ba3f931b22954d927ef954858d5eb255045663958efa3fa74a4",
+      "bounds_binding": "dae944afb3ee0fcb516e6789ff79daad27c131a6132e8233fde3a66bf473d7aa",
+      "row_count": 2,
+      "variables": 1,
+      "source_hashes": {
+        "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_objective.py": "3b87bdc2506e3928d1d614cddb38b50945475cc35728da8af30845ca4a7a75bb",
+        "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_dual.py": "dd331fb15803d95fb15c83fa939b38758273d38b51da065a3bea2be0f2f33df0"
+      },
+      "lower_bound_proved": true,
+      "numerical_optimality_assumed": false,
+      "requires_stationarity": false,
+      "native_contraction_claimed": false,
+      "global_recovery_proved": false
+    },
+    "native_contraction_claimed": false,
+    "global_recovery_proved": false
+  },
+  "algebraic_control_groups": 9,
+  "serialized_replay": true,
+  "rounding_controls": [
+    {
+      "value": [
+        1,
+        3
+      ],
+      "lower_hex": "0x1.5555555555555p-2",
+      "upper_hex": "0x1.5555555555556p-2"
+    },
+    {
+      "value": [
+        -1,
+        3
+      ],
+      "lower_hex": "-0x1.5555555555556p-2",
+      "upper_hex": "-0x1.5555555555555p-2"
+    },
+    {
+      "value": [
+        1,
+        10
+      ],
+      "lower_hex": "0x1.9999999999999p-4",
+      "upper_hex": "0x1.999999999999ap-4"
+    },
+    {
+      "value": [
+        -1,
+        10
+      ],
+      "lower_hex": "-0x1.999999999999ap-4",
+      "upper_hex": "-0x1.9999999999999p-4"
+    },
+    {
+      "value": [
+        1,
+        404804506614621236704990693437834614099113299528284236713802716054860679135990693783920767402874248990374155728633623822779617474771586953734026799881477019843034848553132722728933815484186432682479535356945490137124014966849385397236206711298319112681620113024717539104666829230461005064372655017292012526615415482186989568
+      ],
+      "lower_hex": "0x0.0p+0",
+      "upper_hex": "0x0.0000000000001p-1022"
+    },
+    {
+      "value": [
+        -1,
+        404804506614621236704990693437834614099113299528284236713802716054860679135990693783920767402874248990374155728633623822779617474771586953734026799881477019843034848553132722728933815484186432682479535356945490137124014966849385397236206711298319112681620113024717539104666829230461005064372655017292012526615415482186989568
+      ],
+      "lower_hex": "-0x0.0000000000001p-1022",
+      "upper_hex": "-0x0.0p+0"
+    }
+  ],
+  "tampering_rejected": [
+    "tiny_bound",
+    "weighted_rhs",
+    "box_minimum",
+    "objective",
+    "weight",
+    "duplicate_weight",
+    "negative_weight",
+    "source",
+    "stationarity",
+    "promotion",
+    "coefficient",
+    "weights_binding"
+  ],
+  "changed_caller_box_objective_and_inactive_row_rejected": true,
+  "invalid_inputs_rejected": [
+    "negative_multiplier",
+    "missing_multiplier",
+    "bad_inactive_row",
+    "reversed_box",
+    "empty_box",
+    "nonfinite_weight",
+    "nonfinite_bound",
+    "boolean_index",
+    "boolean_coefficient",
+    "invalid_side"
+  ],
+  "numerical_optimality_assumed": false,
+  "native_contraction_claimed": false,
+  "global_recovery_proved": false,
+  "seconds": 0.053944299987051636
+}

@@ -1,0 +1,90 @@
+0. Freedom 1 / r_i of each unknown per unit of RMS misfit (columns: 23 exposures, 200 exposures)
+   N1           0.0305     0.0008881
+   N2          0.02557      0.000817
+   N3          0.07658      0.001088
+   in1x           1142         346.2
+   in1y          331.4         101.5
+   in2x          144.5         48.37
+   in2y            142         47.59
+   in3x          46.32         24.38
+   in3y          41.27         20.76
+   out1x          1138         303.1
+   out1y         266.4         81.74
+   out2x         108.9         35.84
+   out2y         102.2         33.62
+   out3x         30.97         17.37
+   out3y         33.23         17.79
+   n1             5859          1631
+   n2            962.8           316
+   n3            400.3         175.2
+   d          1.26e+04          2162
+   g              8548          1542
+   sx            2.621        0.8041
+   sy             2.64        0.8685
+   bx              171         49.02
+   by            173.4         52.83
+   first index alone against the misalignment of the beam (offset and tilt times f), 200 exposures: f, r
+      1.0000  0.000613
+      0.5000  0.0003125
+      0.2500  0.0002464
+      0.1250  0.000196
+      0.0625  0.0001551
+
+1. Singular values of L at the reference setup
+   m = 23: 315 259 134 38.2 36.5 26.1 22.2 17.7 12 7.77 3.05 0.173 0.172 0.145 0.143 0.0327 0.02 0.0107 0.00802 0.00478 0.00228 0.00122 0.000425 6.16e-05
+      direction 24 (6.16e-05): d -0.77, g +0.53, n1 +0.34, out1x -0.07, in1x +0.07
+      direction 23 (0.000425): n1 +0.81, d +0.47, n2 +0.23, in1x +0.17, out1x -0.15
+      direction 22 (0.00122): n2 +0.90, n3 +0.22, n1 -0.17, in2y -0.13, d -0.13
+   m = 200: 2.45e+03 2.34e+03 1.88e+03 37.8 37.7 26.9 25.2 22.7 12.4 12.1 10.8 0.204 0.202 0.178 0.177 0.0431 0.0285 0.014 0.0105 0.00711 0.00456 0.00296 0.000894 0.00034
+      direction 24 (0.00034): d -0.70, g +0.52, n1 +0.47, in1x +0.10, out1x -0.09
+      direction 23 (0.000894): n1 +0.77, d +0.59, in1x +0.17, out1x -0.13, n3 -0.07
+      direction 22 (0.00296): n2 -0.91, g -0.28, in2x -0.14, in2y +0.14, d -0.13
+
+2. Smallest singular value c against the number of exposures m
+   m =   12   c = 2.663e-06   (largest 153)
+   m =   13   c = 6.103e-06   (largest 167)
+   m =   14   c = 6.492e-06   (largest 178)
+   m =   16   c = 2.018e-05   (largest 206)
+   m =   23   c = 6.159e-05   (largest 315)
+   m =   46   c = 0.0002295   (largest 574)
+   m =   92   c = 0.0002846   (largest 1.13e+03)
+   m =  200   c = 0.0003402   (largest 2.45e+03)
+   m =  800   c = 0.0003408   (largest 9.84e+03)
+
+3. All twelve face slopes multiplied by f, m = 200. Columns: f, s1, s11, s12, s13, s24
+    1.000  2453  10.79  0.2041  0.2022  0.0003402
+    0.500  1190  10.5  0.04682  0.04675  7.707e-05
+    0.250  591.1  10.42  0.01155  0.01153  1.364e-05
+    0.125  295.6  10.38  0.002951  0.002926  2.909e-06
+
+4. Screen distance d in thicknesses, other lengths fixed, m = 200. Columns: d, s1, c
+        6.7  630.1  0.0005684
+       20.0  1281  0.0004357
+       41.7  2453  0.0003402
+      133.3  7453  0.0002695
+      416.7  2.291e+04  0.0002185
+     1333.3  7.29e+04  0.0003504
+
+5. Offset and incident slope multiplied by f (beam toward the axis), m = 200. Columns: f, s23, c
+    1.0000  0.0008941  0.0003402
+    0.5000  0.0007842  0.000177
+    0.2500  0.0006129  0.0001359
+    0.1250  0.0003914  0.0001083
+    0.0625  0.000252  9.264e-05
+
+6. Inequality (18): size of K and of the straight-line range
+   m = 23: c = 6.159e-05, K >= 2.848e+04 (along N1), needs eps < c^2/(4K) = 3.33e-14; along the weakest direction the second derivative is 3.391, so the straight line fails near 3.63e-05
+   m = 200: c = 0.0003402, K >= 2.267e+06 (along N1), needs eps < c^2/(4K) = 1.28e-14; along the weakest direction the second derivative is 6.457, so the straight line fails near 0.000105
+
+7. First glass index shifted, the other 23 numbers refitted to the exact 200-position record
+   shift     RMS         max        entrance tilt 1 (deg)   exit tilt 1 (deg)   wedge 1 (deg)   light passes
+   +0.02   1.212e-05  3.241e-05        2.479               12.220         10.356      True
+   +0.05   2.964e-05  7.840e-05        2.728               11.963          9.780      True
+   +0.10   5.734e-05  1.476e-04        3.112               11.598          8.949      True
+   +0.15   8.338e-05  2.182e-04        3.456               11.296          8.248      True
+   +0.20   1.079e-04  2.838e-04        3.762               11.044          7.648      True
+   -0.02   1.246e-05  3.214e-05        2.138               12.618         11.239      True
+   -0.05   3.180e-05  8.048e-05        1.897               12.970         12.005      True
+   -0.10   6.608e-05  1.708e-04        1.654               13.686         13.539      True
+   -0.15   1.034e-04  2.631e-04        1.940               14.627         15.514      True
+   -0.20   1.446e-04  3.682e-04        2.987               15.919         18.144      True

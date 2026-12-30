@@ -1,0 +1,230 @@
+{
+  "case": 320811,
+  "seed0": 424242,
+  "x18": [
+    2.0536368325539254,
+    1.928904306299656,
+    -0.4351214657209157,
+    -0.00014671035854870956,
+    3.1276720180160447,
+    -8.710949889117256,
+    -9.022153261267,
+    -10.706846534638649,
+    14.27310430354312,
+    1.4423311207833702,
+    1.7290303943287557,
+    1.4540647387498766,
+    93.20196754176818,
+    12.642804548756693,
+    4.945011238810472,
+    -17.09669301895525,
+    4.463639727262887,
+    -1.528785942341249
+  ],
+  "mse": 2.3994710343113236e-25,
+  "physical": {
+    "status": "certified_admissible",
+    "n_points": 1600,
+    "retained_samples": 1600,
+    "all_samples": true,
+    "margins": {
+      "tir": 0.7018943673590285,
+      "fwd": 0.9108099310486403,
+      "graze": 0.9636587784461804
+    }
+  },
+  "stages": [
+    {
+      "stage": "archive-estimate",
+      "seconds": 0.031000000002677552,
+      "info": null,
+      "unmasked_canonical_mse": 1.1705085742592094e-08,
+      "physical": {
+        "status": "certified_admissible",
+        "n_points": 1600,
+        "retained_samples": 1600,
+        "all_samples": true,
+        "margins": {
+          "tir": 0.7018949548786866,
+          "fwd": 0.9108099050323377,
+          "graze": 0.9636590533469442
+        }
+      }
+    },
+    {
+      "stage": "physical-dictionary",
+      "seconds": 0.4370000000053551,
+      "info": {
+        "status": "proposals",
+        "weak_prism": 0,
+        "saved_weak_angle_deg": 4.2894050956702537e-07,
+        "saved_weak_speed": 3.449404227901398,
+        "glass_proposal": 1.325130359397384,
+        "background": [
+          3.449404227901398,
+          1.9289043185395989,
+          -0.43512146595869056,
+          0.0,
+          3.127677338987796,
+          -8.710909471535441,
+          15.15955296587961,
+          -10.707023335128808,
+          14.273108262337452,
+          1.325130359397384,
+          1.729031652944704,
+          1.4540681366401693,
+          93.20170908661234,
+          12.642703800221904,
+          4.945010843547062,
+          -17.096702980686487,
+          4.447730328236695,
+          -1.4709252044392631
+        ],
+        "background_physical_margins": {
+          "tir": 0.7018949565861192,
+          "fwd": 0.9108099058028151,
+          "graze": 0.9636590535346914
+        },
+        "nuisance_parameters": [
+          1,
+          2,
+          4,
+          5,
+          7,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "nuisance_rank": 14,
+        "nuisance_singular_values": [
+          575328.6092645628,
+          384505.8972311494,
+          5418.846079837462,
+          4655.353392865705,
+          2200.597846527986,
+          1292.7631574170773,
+          88.98468371248033,
+          59.47096656637449,
+          52.61289103802228,
+          5.598816270532897,
+          3.448262856130068,
+          2.6324750767131833,
+          0.8521134540451447,
+          0.47431887279427143
+        ],
+        "grid_points": 1121,
+        "refined_basins": 5,
+        "frequency_scores_evaluated": 1177,
+        "projected_background_norm2": 3.745644832669558e-05,
+        "response_norms": [
+          1620.940799337351,
+          1892.435285293496
+        ],
+        "proposals": [
+          {
+            "frequency": 2.0536368290593967,
+            "phasor": [
+              -3.436066596055699e-06,
+              5.455812323613731e-07
+            ],
+            "projected_linear_score": 4.560039341570607e-11,
+            "relative_linear_improvement": 0.999998782575619,
+            "refinement_nfev": 9,
+            "refinement_success": true
+          },
+          {
+            "frequency": -2.0536542958019357,
+            "phasor": [
+              5.204258257689846e-07,
+              8.246007451434599e-08
+            ],
+            "projected_linear_score": 3.659475261509031e-05,
+            "relative_linear_improvement": 0.0230052701230387,
+            "refinement_nfev": 9,
+            "refinement_success": true
+          },
+          {
+            "frequency": 2.0869488440730426,
+            "phasor": [
+              2.910741115452791e-07,
+              9.457571190455518e-08
+            ],
+            "projected_linear_score": 3.716590340089739e-05,
+            "relative_linear_improvement": 0.007756873349658056,
+            "refinement_nfev": 9,
+            "refinement_success": true
+          },
+          {
+            "frequency": 2.012112919946173,
+            "phasor": [
+              -2.2354492929052527e-07,
+              -7.2634150519484e-08
+            ],
+            "projected_linear_score": 3.728547324567361e-05,
+            "relative_linear_improvement": 0.00456463676242663,
+            "refinement_nfev": 10,
+            "refinement_success": true
+          },
+          {
+            "frequency": 2.0995097644363927,
+            "phasor": [
+              2.1245254108555634e-07,
+              6.903001511342801e-08
+            ],
+            "projected_linear_score": 3.730164799637553e-05,
+            "relative_linear_improvement": 0.004132808561289037,
+            "refinement_nfev": 9,
+            "refinement_success": true
+          }
+        ],
+        "all18_must_be_released": true,
+        "accuracy_certified": false,
+        "scope": "First-order observation-only initializer; local background and frequency-grid completeness are not proved."
+      }
+    },
+    {
+      "stage": "dictionary-candidate-0/all18",
+      "seconds": 1.014999999999418,
+      "info": {
+        "accepted": true,
+        "nfev": 58,
+        "message": "`xtol` termination condition is satisfied.",
+        "prefix_points": 200,
+        "baseline_mse": 3.579864358682215e-11,
+        "proposal_mse": 2.3994710343113236e-25,
+        "accuracy_certified": false
+      },
+      "unmasked_canonical_mse": 2.3994710343113236e-25,
+      "physical": {
+        "status": "certified_admissible",
+        "n_points": 1600,
+        "retained_samples": 1600,
+        "all_samples": true,
+        "margins": {
+          "tir": 0.7018943673590285,
+          "fwd": 0.9108099310486403,
+          "graze": 0.9636587784461804
+        }
+      }
+    }
+  ],
+  "seconds": 1.0460000000020955,
+  "complete": true,
+  "reason": "bounded candidate protocol completed",
+  "source_hashes": {
+    "risley_lattice/physical_weak_dictionary.py": "81abff74a0a66d7df929642e42c5e3115a5b630cfbcb154dd24df5c621ce67bc",
+    "risley_lattice/separable.py": "a4e60662ad8659ad823b00d2b9c80117e89a3924108b8ee08b1637487c982119",
+    "risley_lattice/precision.py": "80233fd353bc9d4ccba1e9e76ba9cf758886eb05efa0c5e372ee9e21514ea1d1",
+    "risley_lattice/solve.py": "82b46cd95e52ddb3eb9b4ddcf148c7f34f2d73595192febfdc502fa00f0fe6b5",
+    "risley_lattice/fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+    "experiments/full18_targeted_recovery.py": "7e713a7a418c820fc5fe9e646844392641faba5cf8235a53d9bd21836658f854"
+  },
+  "all18_released": true,
+  "truth_read_by_worker": false
+}

@@ -1,0 +1,86 @@
+{
+  "passed": true,
+  "model": "canonical independent-axis",
+  "scope": "certificate API regression; no inverse-search or global-accuracy result",
+  "evidence_origin": "Saved from the observed successful stdout of the completed check, without rerunning it.",
+  "baseline_sha256": "32a69323995f27dd25a26e1e778eae917454818b3d6feb7fb866b8207397ce88",
+  "source_hashes_recorded_after_run": {
+    "risley_lattice/certify_det2.py": "9386d7a5ba0309ec286ea3b5f485cdd67fa95821a998942e1b8d2eda0022d094",
+    "experiments/solver_finish_2026_11_01/certificate_grid_checks.py": "da173a94a7ddb05618fe215773e336c77f5be85a35a83d465f835104b41b7446"
+  },
+  "source_hash_timing_note": "These current source hashes were collected after the successful run and after adding automatic JSON persistence and execution-start source hashing to the script. Its numerical checks were unchanged. Execution-time current-source hashes were not recorded for this run.",
+  "center_source": "experiments\\meeting_oct6\\out\\regress_windows_2026_10_23\\r0.jsonl",
+  "checks": [
+    {
+      "check": "standard_200_against_byte_identical_baseline",
+      "exact_original_fields_except_native_bound_export": true,
+      "native_bound_export": "exactly one nextafter toward +infinity"
+    },
+    {
+      "check": "standard_eta_search_baseline",
+      "exact_original_fields_except_native_bound_export": true,
+      "native_bound_export": "exactly one nextafter toward +infinity"
+    },
+    {
+      "check": "173_default_20hz",
+      "beta": 0.09340112587318432,
+      "max_native_bound": 3.4918697419027302e-06,
+      "margins": {
+        "tir": 0.5866357655715697,
+        "fwd": 0.8611854893621526,
+        "graze": 0.9642670654588729
+      },
+      "eta_search": 2e-08
+    },
+    {
+      "check": "320_explicit_nondefault_duration",
+      "beta": 0.09633529859754678,
+      "max_native_bound": 3.543719685011373e-06,
+      "margins": {
+        "tir": 0.5872652568847136,
+        "fwd": 0.8595230202356953,
+        "graze": 0.964326161410936
+      },
+      "eta_search": 2e-08
+    },
+    {
+      "check": "masked_scope_and_discarded_sample_independence",
+      "retained": 170,
+      "total": 173
+    }
+  ],
+  "invalid_input_checks": [
+    {"check": "empty_pattern", "rejected": "Pattern must be a nonempty finite (n, 2) array"},
+    {"check": "flat_pattern", "rejected": "Pattern must be a nonempty finite (n, 2) array"},
+    {"check": "wrong_coordinate_count", "rejected": "Pattern must be a nonempty finite (n, 2) array"},
+    {"check": "nonfinite_pattern", "rejected": "Pattern must be a nonempty finite (n, 2) array"},
+    {"check": "complex_pattern", "rejected": "Center and pattern must be real"},
+    {"check": "wrong_center_shape", "rejected": "Center must be a finite 18-vector"},
+    {"check": "nonfinite_center", "rejected": "Center must be a finite 18-vector"},
+    {"check": "wrong_mask_shape", "rejected": "Sample mask must have shape (n,) and boolean or 0/1 values"},
+    {"check": "empty_mask_scope", "rejected": "Sample mask must retain at least one observation"},
+    {"check": "nonfinite_mask", "rejected": "Sample mask must have shape (n,) and boolean or 0/1 values"},
+    {"check": "nonboolean_mask", "rejected": "Sample mask must have shape (n,) and boolean or 0/1 values"},
+    {"check": "invalid_duration_0", "rejected": "time_limit must be a finite positive real scalar"},
+    {"check": "invalid_duration_-1", "rejected": "time_limit must be a finite positive real scalar"},
+    {"check": "invalid_duration_nan", "rejected": "time_limit must be a finite positive real scalar"},
+    {"check": "invalid_duration_inf", "rejected": "time_limit must be a finite positive real scalar"},
+    {"check": "invalid_duration_[10.0]", "rejected": "time_limit must be a finite real scalar"},
+    {"check": "invalid_duration_True", "rejected": "time_limit must be a finite real scalar"},
+    {"check": "invalid_eta_-1", "rejected": "eta must be a finite nonnegative real scalar"},
+    {"check": "invalid_eta_nan", "rejected": "eta must be a finite nonnegative real scalar"},
+    {"check": "invalid_eta_inf", "rejected": "eta must be a finite nonnegative real scalar"},
+    {"check": "invalid_eta_[1e-08]", "rejected": "eta must be a finite real scalar"},
+    {"check": "invalid_eta_True", "rejected": "eta must be a finite real scalar"},
+    {"check": "zero_search_low", "rejected": "lo must be a finite positive real scalar"},
+    {"check": "negative_search_low", "rejected": "lo must be a finite positive real scalar"},
+    {"check": "unordered_search_bounds", "rejected": "Search requires lo <= hi and a finite hi/lo ratio"},
+    {"check": "nonfinite_search_high", "rejected": "hi must be a finite positive real scalar"},
+    {"check": "negative_steps", "rejected": "steps must be a nonnegative integer"},
+    {"check": "fractional_steps", "rejected": "steps must be a nonnegative integer"},
+    {"check": "boolean_steps", "rejected": "steps must be a nonnegative integer"},
+    {"check": "search_invalid_grid", "rejected": "time_limit must be a finite positive real scalar"},
+    {"check": "search_invalid_mask", "rejected": "Sample mask must retain at least one observation"}
+  ],
+  "seconds": 130.437
+}

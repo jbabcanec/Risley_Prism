@@ -1,0 +1,2434 @@
+{
+  "status": "PASS",
+  "controls": [
+    {
+      "name": "opposing rows exclude every speed in entire stated cell",
+      "passed": true
+    },
+    {
+      "name": "common rotation cancels before interval enclosure",
+      "passed": true
+    },
+    {
+      "name": "degeneracy ([(199, -1, 0, -1)], 1)",
+      "passed": true
+    },
+    {
+      "name": "degeneracy ([(0, 0, 0, -1)], 0)",
+      "passed": true
+    },
+    {
+      "name": "degeneracy ([(0, 0, 0, 0)], 0)",
+      "passed": true
+    },
+    {
+      "name": "degeneracy ([(0, -1, 0, -1), (0, 0, -1, -1)], 2)",
+      "passed": true
+    },
+    {
+      "name": "degeneracy ([(0, -1, 0, -1), (0, 0, -1, -1)], Fraction(3, 2))",
+      "passed": true
+    },
+    {
+      "name": "degeneracy ([], 1)",
+      "passed": true
+    },
+    {
+      "name": "whole-speed cut tightens shared parameter beyond 1.98",
+      "passed": true
+    },
+    {
+      "name": "whole-speed cut retains boundary feasible p=2",
+      "passed": true
+    },
+    {
+      "name": "support cut depends on directions not current RHS bounds",
+      "passed": true
+    },
+    {
+      "name": "802-row whole-cell (1, (Fraction(-201, 1000), Fraction(-199, 1000)))",
+      "passed": true
+    },
+    {
+      "name": "802-row whole-cell (-1, (Fraction(-3, 5), Fraction(3, 5)))",
+      "passed": true
+    },
+    {
+      "name": "802-row whole-cell (1, (Fraction(199, 1000), Fraction(201, 1000)))",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (2, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (2, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (2, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (2, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (2, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (2, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (2, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (2, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (2, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 2",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (3, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (3, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (3, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (3, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (3, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (3, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (3, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (3, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (3, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 3",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (6, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (6, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (6, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (6, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (6, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (6, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (6, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (6, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (6, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 6",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (10, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (10, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (10, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (10, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (10, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (10, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (10, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (10, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (10, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 10",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (11, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (11, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (11, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (11, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (11, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (11, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (11, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (11, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (11, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 11",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (12, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (12, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (12, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (12, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (12, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (12, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (12, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (12, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (12, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 12",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (13, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (13, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (13, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (13, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (13, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (13, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (13, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (13, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (13, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 13",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (14, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (14, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (14, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (14, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (14, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (14, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (14, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (14, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (14, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 14",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (16, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (16, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (16, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (16, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (16, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (16, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (16, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (16, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (16, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 16",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (18, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (18, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (18, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (18, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (18, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (18, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (18, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (18, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (18, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 18",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (19, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (19, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (19, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (19, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (19, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (19, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (19, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (19, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (19, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 19",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (20, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (20, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (20, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (20, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (20, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (20, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (20, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (20, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (20, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 20",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (21, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (21, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (21, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (21, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (21, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (21, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (21, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (21, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (21, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 21",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (24, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (24, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (24, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (24, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (24, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (24, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (24, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (24, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (24, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 24",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (25, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (25, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (25, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (25, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (25, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (25, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (25, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (25, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (25, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 25",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (27, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (27, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (27, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (27, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (27, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (27, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (27, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (27, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (27, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 27",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (28, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (28, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (28, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (28, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (28, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (28, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (28, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (28, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (28, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 28",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (30, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (30, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (30, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (30, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (30, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (30, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (30, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (30, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (30, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 30",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (31, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (31, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (31, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (31, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (31, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (31, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (31, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (31, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (31, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 31",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (32, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (32, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (32, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (32, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (32, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (32, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (32, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (32, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (32, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 32",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (33, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (33, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (33, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (33, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (33, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (33, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (33, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (33, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (33, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 33",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (34, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (34, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (34, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (34, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (34, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (34, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (34, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (34, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (34, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 34",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (36, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (36, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (36, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (36, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (36, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (36, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (36, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (36, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (36, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 36",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (37, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (37, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (37, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (37, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (37, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (37, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (37, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (37, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (37, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 37",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (40, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (40, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (40, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (40, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (40, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (40, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (40, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (40, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (40, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 40",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (42, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (42, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (42, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (42, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (42, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (42, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (42, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (42, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (42, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 42",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (44, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (44, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (44, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (44, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (44, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (44, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (44, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (44, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (44, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 44",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (45, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (45, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (45, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (45, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (45, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (45, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (45, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (45, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (45, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 45",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (49, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (49, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (49, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (49, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (49, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (49, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (49, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (49, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (49, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 49",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (50, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (50, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (50, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (50, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (50, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (50, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (50, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (50, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (50, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 50",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (53, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (53, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (53, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (53, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (53, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (53, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (53, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (53, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (53, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 53",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (55, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (55, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (55, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (55, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (55, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (55, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (55, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (55, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (55, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 55",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (56, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (56, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (56, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (56, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (56, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (56, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (56, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (56, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (56, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 56",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (59, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (59, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (59, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (59, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (59, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (59, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (59, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (59, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (59, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 59",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (60, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (60, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (60, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (60, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (60, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (60, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (60, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (60, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (60, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 60",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (64, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (64, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (64, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (64, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (64, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (64, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (64, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (64, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (64, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 64",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (66, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (66, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (66, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (66, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (66, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (66, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (66, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (66, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (66, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 66",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (67, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (67, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (67, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (67, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (67, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (67, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (67, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (67, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (67, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 67",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (68, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (68, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (68, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (68, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (68, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (68, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (68, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (68, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (68, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 68",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (69, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (69, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (69, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (69, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (69, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (69, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (69, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (69, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (69, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 69",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (71, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (71, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (71, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (71, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (71, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (71, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (71, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (71, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (71, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 71",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (73, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (73, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (73, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (73, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (73, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (73, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (73, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (73, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (73, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 73",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (74, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (74, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (74, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (74, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (74, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (74, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (74, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (74, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (74, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 74",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (75, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (75, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (75, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (75, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (75, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (75, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (75, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (75, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (75, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 75",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (77, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (77, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (77, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (77, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (77, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (77, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (77, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (77, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (77, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 77",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (78, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (78, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (78, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (78, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (78, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (78, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (78, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (78, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (78, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 78",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (79, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (79, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (79, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (79, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (79, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (79, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (79, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (79, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (79, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 79",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (80, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (80, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (80, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (80, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (80, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (80, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (80, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (80, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (80, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 80",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (81, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (81, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (81, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (81, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (81, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (81, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (81, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (81, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (81, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 81",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (84, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (84, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (84, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (84, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (84, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (84, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (84, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (84, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (84, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 84",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (85, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (85, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (85, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (85, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (85, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (85, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (85, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (85, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (85, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 85",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (86, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (86, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (86, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (86, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (86, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (86, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (86, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (86, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (86, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 86",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (87, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (87, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (87, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (87, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (87, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (87, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (87, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (87, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (87, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 87",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (89, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (89, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (89, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (89, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (89, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (89, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (89, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (89, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (89, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 89",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (94, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (94, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (94, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (94, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (94, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (94, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (94, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (94, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (94, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 94",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (95, 0)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (95, 1)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (95, 2)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (95, 3)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (95, 4)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (95, 5)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (95, 6)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (95, 7)",
+      "passed": true
+    },
+    {
+      "name": "coefficient exclusion agrees with exact point oracle (95, 8)",
+      "passed": true
+    },
+    {
+      "name": "widening RHS to a compatible origin rejects old certificate 95",
+      "passed": true
+    },
+    {
+      "name": "random coefficient cases exercise both outcomes",
+      "passed": true
+    },
+    {
+      "name": "malformed certificate rejected 0",
+      "passed": true
+    },
+    {
+      "name": "malformed certificate rejected 1",
+      "passed": true
+    },
+    {
+      "name": "malformed certificate rejected 2",
+      "passed": true
+    },
+    {
+      "name": "malformed certificate rejected 3",
+      "passed": true
+    },
+    {
+      "name": "malformed certificate rejected 4",
+      "passed": true
+    },
+    {
+      "name": "malformed certificate rejected 5",
+      "passed": true
+    },
+    {
+      "name": "malformed certificate rejected 6",
+      "passed": true
+    },
+    {
+      "name": "malformed certificate rejected 7",
+      "passed": true
+    },
+    {
+      "name": "reported bounds ignored and original rows reconstructed",
+      "passed": true
+    },
+    {
+      "name": "negative input endpoint handled at fixed speed",
+      "passed": true
+    }
+  ],
+  "random_coefficient_cases": 100,
+  "excluded_coefficient_cells": 56,
+  "unresolved_coefficient_cells": 44,
+  "supplementary_point_checks": 504,
+  "synthetic_normal_samples": 200,
+  "synthetic_results": [
+    {
+      "sign": 1,
+      "interval": [
+        "-201/1000",
+        "-199/1000"
+      ],
+      "status": "excluded",
+      "certificate": {
+        "kind": "rotor_cell_exclusion",
+        "multipliers": [
+          [
+            3,
+            "12/13"
+          ],
+          [
+            5,
+            "5/13"
+          ],
+          [
+            6,
+            "1"
+          ]
+        ]
+      },
+      "midpoint_relaxation_feasible": false,
+      "whole_cell": true,
+      "optical_record_evaluations": 0,
+      "full18_recovery_supplied": false
+    },
+    {
+      "sign": -1,
+      "interval": [
+        "-3/5",
+        "3/5"
+      ],
+      "status": "excluded",
+      "certificate": {
+        "kind": "rotor_cell_exclusion",
+        "multipliers": [
+          [
+            0,
+            "1"
+          ],
+          [
+            1,
+            "1"
+          ],
+          [
+            3,
+            "2/3"
+          ]
+        ]
+      },
+      "midpoint_relaxation_feasible": false,
+      "whole_cell": true,
+      "optical_record_evaluations": 0,
+      "full18_recovery_supplied": false
+    },
+    {
+      "sign": 1,
+      "interval": [
+        "199/1000",
+        "201/1000"
+      ],
+      "status": "unresolved",
+      "certificate": null,
+      "midpoint_relaxation_feasible": true,
+      "whole_cell": false,
+      "optical_record_evaluations": 0,
+      "full18_recovery_supplied": false
+    }
+  ],
+  "shared_affine_parameter_lower": "2400754846329238165110981/1208925819614629174706176",
+  "source_sha256": {
+    "risley_lattice\\rotor_cell_exclusion.py": "90c14473fa84fdfdbe54072c5465fa4cb21439c984f27bfa3d48ba827bd2fac9",
+    "risley_lattice\\rotor_disk_feasibility.py": "c44c6258a23f910111d3ef51c9ad35b60a73c44a5d70f6897d8496267a53f8e4",
+    "experiments\\rotor_cell_control_2026_09_27.py": "377f0b04a40b2787f994057c2ec3a78f63435d9ef2bf61ae89700c48dd4547f9"
+  },
+  "evidence_sha256": "91da93f2eb0c21864029b46bc599e8fe8d0168012e4a6c774ac302d1efbb0dbd",
+  "optical_records_evaluated": 0,
+  "optical_outer_rectangle_generation_implemented": false,
+  "all18_reconstruction_proved": false,
+  "continuous_speed_exact_projection_claimed": false
+}

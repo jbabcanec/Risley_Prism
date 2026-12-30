@@ -1,0 +1,6 @@
+(set-logic QF_NRA)
+(declare-fun x () Real)
+(assert (and (>= x 0) (<= x 1)))
+(assert (= (sin x) 0.5))
+(check-sat)
+(exit)

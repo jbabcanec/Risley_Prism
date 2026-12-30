@@ -1,0 +1,12 @@
+{
+  "status": "failed_before_execution",
+  "error": "SyntaxError: '(' was never closed",
+  "line": 115,
+  "source_sha256": {
+    "experiments/results/regular_decision_2026_09_17/initial_syntax_failure_source.py": "14c9fae2ce3ae0afa2faabf94817a379a926c4c632d612a56352844a81fb1b7e"
+  },
+  "optical_forward_evaluations": 0,
+  "optical_inverse_decisions": 0,
+  "archive_reads": 0,
+  "explanation": "A missing final parenthesis in a scalar prior-bound check prevented Python from parsing the script. The source is preserved before correction. No control or optical calculation executed in this attempt."
+}

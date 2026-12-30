@@ -1,0 +1,119 @@
+{
+  "record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "record_path": "experiments\\global_recovery_2026_11_01\\discovery\\record.json",
+  "inputs_read": [
+    "experiments\\global_recovery_2026_11_01\\discovery\\record.json"
+  ],
+  "truth_file_read": false,
+  "generation_helpers_disabled": true,
+  "physical_order_postprocessing": false,
+  "runtime": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "numpy": "2.3.5",
+    "scipy": "1.18.1"
+  },
+  "source_hashes_before_discovery": {
+    "risley_lattice/solve.py": "40136ea33bf4b6c205b1dec3d694f38ac3795b410ea7e32bd55a591460fb2557",
+    "risley_lattice/spectral.py": "2dd26815eda35a6dcb4d0c2b2f8ef5622c7d45ca679162d7a2b75eb4f58aa42a",
+    "risley_lattice/angles.py": "79b0d450e7bcc1efb1ac5d305ffb60289b0e34fca65bd9382ffd93dfb8966f34",
+    "risley_lattice/separable.py": "a4e60662ad8659ad823b00d2b9c80117e89a3924108b8ee08b1637487c982119",
+    "risley_lattice/precision.py": "80233fd353bc9d4ccba1e9e76ba9cf758886eb05efa0c5e372ee9e21514ea1d1",
+    "risley_lattice/recover.py": "e9669b085072599e0dfcbfd0152493f83a557e166439cb5de57682667843e46f",
+    "risley_lattice/decision_clock.py": "ed99e05620168b5d883cb061e098e4cfa246e9e5d9bd8abb66b2a2bc4f5ea43c"
+  },
+  "seconds": 0.902617999992799,
+  "result": {
+    "model": "independent_axis",
+    "parameters": [
+      -2.247456312179565,
+      0.9793919920921315,
+      -0.2291211485862729,
+      -4.661980748178964,
+      -5.222975492477394,
+      10.458656072609676,
+      14.585178852076085,
+      -11.615285217760436,
+      5.500253677368594,
+      1.4491513848301367,
+      1.7834811091425053,
+      1.7599250853073463,
+      145.38062214838786,
+      11.785517275415296,
+      0.7576853036912913,
+      16.294762492180894,
+      -0.5161944031810896,
+      -1.611875593676586
+    ],
+    "grid": {
+      "n_samples": 200,
+      "time_limit": 10.0,
+      "dt": 0.05,
+      "all_samples": true
+    },
+    "numerical_fit": {
+      "full_mse": 1.194570667996801e-23,
+      "full_max_residual": 3.6424196991902136e-11,
+      "initial_masked_mse": 1.194570667996801e-23,
+      "retained_samples": 200,
+      "total_samples": 200,
+      "raw_line_trials": []
+    },
+    "compatibility": {
+      "status": "proved_compatible",
+      "eta": 1e-08,
+      "residual_upper": 1.975528577629929e-10,
+      "residual_lower": 1.7212831679827203e-10
+    },
+    "physical_branch": {
+      "status": "certified",
+      "margins": {
+        "tir": 0.5888938399901195,
+        "fwd": 0.8633503798682183,
+        "graze": 0.9644326408190054
+      },
+      "scope": "sampled TIR, forward-ray and nongrazing conditions of fmodel"
+    },
+    "local_certificate": {
+      "status": "not_requested"
+    },
+    "global_accuracy": "unresolved",
+    "route": "hybrid/separable:primary",
+    "refinement": []
+  },
+  "ideal_clock_point_check": {
+    "grid": "ideal_k_over_20",
+    "all_samples": true,
+    "n_samples": 200,
+    "eta": 1e-08,
+    "parameters": [
+      -2.247456312179565,
+      0.9793919920921315,
+      -0.2291211485862729,
+      -4.661980748178964,
+      -5.222975492477394,
+      10.458656072609676,
+      14.585178852076085,
+      -11.615285217760436,
+      5.500253677368594,
+      1.4491513848301367,
+      1.7834811091425053,
+      1.7599250853073463,
+      145.38062214838786,
+      11.785517275415296,
+      0.7576853036912913,
+      16.294762492180894,
+      -0.5161944031810896,
+      -1.611875593676586
+    ],
+    "status": "proved_compatible",
+    "arithmetic_assumptions": "ivx A-fp and A-libm",
+    "physical_branch": "certified",
+    "margins": {
+      "tir": 0.5888938399901195,
+      "fwd": 0.8633503798682175,
+      "graze": 0.9644326408190054
+    },
+    "residual_upper": 1.977102479137948e-10,
+    "residual_lower": 1.7197092664747012e-10
+  }
+}

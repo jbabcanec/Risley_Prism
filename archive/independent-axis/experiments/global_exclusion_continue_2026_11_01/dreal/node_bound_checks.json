@@ -1,0 +1,46 @@
+{
+  "checks": [
+    {
+      "samples": [
+        0
+      ],
+      "bounded_nodes": 268,
+      "finite_bounds_for_every_node": true,
+      "point_within_all_bounds": true,
+      "precision_decimal_digits": 100,
+      "control_path": "experiments\\global_exclusion_continue_2026_11_01\\dreal\\native_candidate_1_v4.smt2",
+      "control_sha256": "f852a89e3503c5e24c756f940ebd429f775c8288288b2b1c71f28f5a7d8ca1a5"
+    },
+    {
+      "samples": [
+        0,
+        1,
+        2,
+        50,
+        100,
+        199
+      ],
+      "bounded_nodes": 1348,
+      "finite_bounds_for_every_node": true,
+      "point_within_all_bounds": true,
+      "precision_decimal_digits": 100,
+      "control_path": "experiments\\global_exclusion_continue_2026_11_01\\dreal\\native_candidate_6_v4.smt2",
+      "control_sha256": "f808c8305c105432b02e0c98085f7bd96c0c4a30bded32c9e8070746e0cbea6a"
+    }
+  ],
+  "source_hashes": {
+    "experiments\\global_exclusion_continue_2026_11_01\\dreal\\native_smt.py": "00f0c7716254a8fc43ac36f7e7b7893170eefb14d7a0d8988c2f3667c4b87372",
+    "risley_lattice\\exact_native_accuracy.py": "2ae1759e065f9a25e4ff87a70b0d5a9949540228029c9d703f694d438164d190",
+    "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+    "risley_lattice\\fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+    "risley_lattice\\optical_margin_sharpening_2026_09_27.py": "d9d10709644ec87b8a4df9035f4b05f4d51de6ef7c32a08d2c5b121afde4f6c4",
+    "risley_lattice\\output_transmission_refinement_2026_09_27.py": "b3c5aaa217414fd8691f7b33a0e8061aa19968cbe1c173af1417e5ff29fc8886",
+    "risley_lattice\\output_transmission_margins_2026_09_27.py": "58bd0cbdd3db9d3155b2ec5681378a4ed36ccde3ec12b75301e28c50fd41337c"
+  },
+  "diagnostic_script_sha256": "2f8aaacb5e81c9a548e23470d378e9ecb1b519fdc050ac33c350e419d0ef5c09",
+  "record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "original_prior": true,
+  "truth_read": false,
+  "global_recovery_proved": false,
+  "scope": "100-digit numerical diagnostic; all node bounds derive from exact interval operations and cited original-prior theorem constants"
+}

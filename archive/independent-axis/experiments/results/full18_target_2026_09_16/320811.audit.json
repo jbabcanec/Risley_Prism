@@ -1,0 +1,339 @@
+{
+  "audit_passed": true,
+  "case": 320811,
+  "seed0": 424242,
+  "recovered_count": 1,
+  "numerical_recovery_criteria_satisfied": true,
+  "all_18_below_native_tolerance": true,
+  "full_1600_physical_metadata_valid": true,
+  "exact_native_error_vector": [
+    "675/1125899906842624",
+    "0",
+    "0",
+    "897674119/36893488147419103232",
+    "3421/2251799813685248",
+    "163/70368744177664",
+    "11350587/562949953421312",
+    "25/562949953421312",
+    "59/562949953421312",
+    "331953355/4503599627370496",
+    "367/1125899906842624",
+    "189/1125899906842624",
+    "215/17592186044416",
+    "3593/281474976710656",
+    "3517/1125899906842624",
+    "531/281474976710656",
+    "1295251/140737488355328",
+    "74971039/2251799813685248"
+  ],
+  "rounded_native_error_vector": [
+    5.995204332975845e-13,
+    0.0,
+    0.0,
+    2.433150575009528e-11,
+    1.5192291868970642e-12,
+    2.3163693185779266e-12,
+    2.016269284865757e-08,
+    4.440892098500626e-14,
+    1.0480505352461478e-13,
+    7.370845156451367e-08,
+    3.2596148002994596e-13,
+    1.6786572132332367e-13,
+    1.2221335055073723e-11,
+    1.27649002479302e-11,
+    3.1237235020853404e-12,
+    1.886490963443066e-12,
+    9.203311890360055e-09,
+    3.329382947114823e-08
+  ],
+  "exact_max_native_error": "331953355/4503599627370496",
+  "max_native_error": 7.370845156451367e-08,
+  "native_tolerance": 0.001,
+  "exact_binary64_tolerance": "1152921504606847/1152921504606846976",
+  "checks": [
+    {
+      "check": "manifest:case_and_seed",
+      "passed": true
+    },
+    {
+      "check": "solver:case_and_seed",
+      "passed": true
+    },
+    {
+      "check": "result:case_and_seed",
+      "passed": true
+    },
+    {
+      "check": "input_npz:file_sha256",
+      "passed": true
+    },
+    {
+      "check": "separate_truth:file_sha256",
+      "passed": true
+    },
+    {
+      "check": "result:input_npz_hash",
+      "passed": true
+    },
+    {
+      "check": "result:solver_json_hash",
+      "passed": true
+    },
+    {
+      "check": "result:manifest_hash",
+      "passed": true
+    },
+    {
+      "check": "result:truth_hash",
+      "passed": true
+    },
+    {
+      "check": "result:inputs_npz_path",
+      "passed": true
+    },
+    {
+      "check": "separate_truth:case_and_seed",
+      "passed": true
+    },
+    {
+      "check": "separate_truth:matches_independent_archive_record",
+      "passed": true
+    },
+    {
+      "check": "result:truth_duplicate",
+      "passed": true
+    },
+    {
+      "check": "input_npz:exact_keys_without_truth",
+      "passed": true
+    },
+    {
+      "check": "x0:contiguous_bytes_sha256",
+      "passed": true
+    },
+    {
+      "check": "x0:manifest_shape",
+      "passed": true
+    },
+    {
+      "check": "x0:float64_dtype",
+      "passed": true
+    },
+    {
+      "check": "x0:finite",
+      "passed": true
+    },
+    {
+      "check": "observations:contiguous_bytes_sha256",
+      "passed": true
+    },
+    {
+      "check": "observations:manifest_shape",
+      "passed": true
+    },
+    {
+      "check": "observations:float64_dtype",
+      "passed": true
+    },
+    {
+      "check": "observations:finite",
+      "passed": true
+    },
+    {
+      "check": "initial:18_coordinates",
+      "passed": true
+    },
+    {
+      "check": "observations:1600_by_2",
+      "passed": true
+    },
+    {
+      "check": "initial:matches_archived_estimate_bytes",
+      "passed": true
+    },
+    {
+      "check": "manifest:original_archived_mse",
+      "passed": true
+    },
+    {
+      "check": "archive_classification:file_sha256",
+      "passed": true
+    },
+    {
+      "check": "separate_truth:matches_hashed_classification_row",
+      "passed": true
+    },
+    {
+      "check": "solver:source_hashes_present",
+      "passed": true
+    },
+    {
+      "check": "solver:source_hashes_present",
+      "passed": true
+    },
+    {
+      "check": "solver_source:risley_lattice/physical_weak_dictionary.py",
+      "passed": true
+    },
+    {
+      "check": "solver_source:risley_lattice/separable.py",
+      "passed": true
+    },
+    {
+      "check": "solver_source:risley_lattice/precision.py",
+      "passed": true
+    },
+    {
+      "check": "solver_source:risley_lattice/solve.py",
+      "passed": true
+    },
+    {
+      "check": "solver_source:risley_lattice/fmodel.py",
+      "passed": true
+    },
+    {
+      "check": "solver_source:experiments/full18_targeted_recovery.py",
+      "passed": true
+    },
+    {
+      "check": "manifest:source_hashes_present",
+      "passed": true
+    },
+    {
+      "check": "manifest_source:risley_lattice/model.py",
+      "passed": true
+    },
+    {
+      "check": "manifest_source:reverse_problem_v2/core.py",
+      "passed": true
+    },
+    {
+      "check": "manifest_source:experiments/full18_targeted_recovery.py",
+      "passed": true
+    },
+    {
+      "check": "worker:declared_truth_isolation",
+      "passed": true
+    },
+    {
+      "check": "solver:declared_all18_release",
+      "passed": true
+    },
+    {
+      "check": "result:matches_solver_estimate",
+      "passed": true
+    },
+    {
+      "check": "result:matches_saved_physical_check",
+      "passed": true
+    },
+    {
+      "check": "result:original_native_tolerance",
+      "passed": true
+    },
+    {
+      "check": "solution:finite_native_18_vector",
+      "passed": true
+    },
+    {
+      "check": "solution:original_native_prior",
+      "passed": true
+    },
+    {
+      "check": "result:all_18_error_values",
+      "passed": true
+    },
+    {
+      "check": "result:max_native_error",
+      "passed": true
+    },
+    {
+      "check": "result:recovery_boolean",
+      "passed": true
+    },
+    {
+      "check": "negative_control:partial_physics_not_counted",
+      "passed": true
+    },
+    {
+      "check": "negative_control:zero_margin_not_counted",
+      "passed": true
+    }
+  ],
+  "problems": [],
+  "source_checks": [
+    {
+      "origin": "solver",
+      "path": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\risley_lattice\\physical_weak_dictionary.py",
+      "sha256": "81abff74a0a66d7df929642e42c5e3115a5b630cfbcb154dd24df5c621ce67bc",
+      "expected": "81abff74a0a66d7df929642e42c5e3115a5b630cfbcb154dd24df5c621ce67bc"
+    },
+    {
+      "origin": "solver",
+      "path": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\risley_lattice\\separable.py",
+      "sha256": "a4e60662ad8659ad823b00d2b9c80117e89a3924108b8ee08b1637487c982119",
+      "expected": "a4e60662ad8659ad823b00d2b9c80117e89a3924108b8ee08b1637487c982119"
+    },
+    {
+      "origin": "solver",
+      "path": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\risley_lattice\\precision.py",
+      "sha256": "80233fd353bc9d4ccba1e9e76ba9cf758886eb05efa0c5e372ee9e21514ea1d1",
+      "expected": "80233fd353bc9d4ccba1e9e76ba9cf758886eb05efa0c5e372ee9e21514ea1d1"
+    },
+    {
+      "origin": "solver",
+      "path": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\risley_lattice\\solve.py",
+      "sha256": "82b46cd95e52ddb3eb9b4ddcf148c7f34f2d73595192febfdc502fa00f0fe6b5",
+      "expected": "82b46cd95e52ddb3eb9b4ddcf148c7f34f2d73595192febfdc502fa00f0fe6b5"
+    },
+    {
+      "origin": "solver",
+      "path": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\risley_lattice\\fmodel.py",
+      "sha256": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+      "expected": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed"
+    },
+    {
+      "origin": "solver",
+      "path": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\full18_targeted_recovery.py",
+      "sha256": "7e713a7a418c820fc5fe9e646844392641faba5cf8235a53d9bd21836658f854",
+      "expected": "7e713a7a418c820fc5fe9e646844392641faba5cf8235a53d9bd21836658f854"
+    },
+    {
+      "origin": "manifest",
+      "path": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\risley_lattice\\model.py",
+      "sha256": "4422748bd8b979c75503191f1fe44ec336b457a24bd48ecb50bcc6af78b34d8e",
+      "expected": "4422748bd8b979c75503191f1fe44ec336b457a24bd48ecb50bcc6af78b34d8e"
+    },
+    {
+      "origin": "manifest",
+      "path": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\reverse_problem_v2\\core.py",
+      "sha256": "7e25bc358413cabc991b970624fc9125f63b8266b0b922e104d69930dfa2c4a6",
+      "expected": "7e25bc358413cabc991b970624fc9125f63b8266b0b922e104d69930dfa2c4a6"
+    },
+    {
+      "origin": "manifest",
+      "path": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\experiments\\full18_targeted_recovery.py",
+      "sha256": "7e713a7a418c820fc5fe9e646844392641faba5cf8235a53d9bd21836658f854",
+      "expected": "7e713a7a418c820fc5fe9e646844392641faba5cf8235a53d9bd21836658f854"
+    }
+  ],
+  "artifact_sha256": {
+    "320811.manifest.json": "23f6f877b4fdbc8ca4f518a3cf33819b3375c0d97185110edbe0be9c0e5e7b1a",
+    "320811.solver.json": "09a2b79d68da0454901255a2898fc83f88ef101019b516ae8fd08fc884f1ffa9",
+    "320811.result.json": "578f225d8c48734169f19af17ede028b7cd732773f41395dc5cf4800ca4732b3",
+    "archive_target_audit.json": "0661a0ac89e91e8290061e10d780b9a1682ca78b419ab47f328d61fdab97e806",
+    "320811.inputs.npz": "7efaf9b477e02d6954210f0b72d5c5ec95d3ef20563e018958ec761b3920f9b2",
+    "320811.truth.json": "e0fc599de9cceb02cd1e5580494888f9680056d1e921d97464be573e68ecb7fa"
+  },
+  "input_array_sha256": {
+    "x0": "f93d3628654e2c85c19490e019eacc4ee1e06bb8f5abca37fd5b295b93e4f896",
+    "observations": "7e96d9bf0b2fa26204ab615c32bfef1043cefef6f44390e37c1ae52387c25102"
+  },
+  "audit_script_sha256": "273d10bdc415f8e17562de79eec0800b93b7be2b1bf19f3e4a78d7155eb4973a",
+  "seconds": 0.09399999999732245,
+  "forward_model_evaluations": 0,
+  "optimizer_runs": 0,
+  "physical_certificate_arithmetic_replayed": false,
+  "deterministic_accuracy_certified": false,
+  "scope": "Saved artifact/provenance audit and independent full-18 error recount; physical coverage metadata checked without recomputing optical enclosures"
+}

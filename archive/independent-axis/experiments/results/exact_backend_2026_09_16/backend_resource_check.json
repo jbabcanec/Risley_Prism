@@ -1,0 +1,157 @@
+{
+  "passed": true,
+  "resource_classification_controls": 7,
+  "synthetic_regressions": [
+    {
+      "expected": "sat",
+      "input_smt2": "(declare-const x Real)(assert (= (* x x) 2))(assert (> x 0))",
+      "result": {
+        "logic": "QF_NRA",
+        "input_sha256": "576a849bada8658e4cfeadd7aaa40cf151fcfa50a95d02abd80a3ae8fd862723",
+        "independent_unsat_proof": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "archive_records_read": 0,
+        "z3_version": "Z3 5.1.0.0",
+        "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+        "status": "sat",
+        "procedure": "qfnra-nlsat",
+        "validation": {
+          "validated_ast_nodes": 8,
+          "quantifier_count": 0
+        },
+        "exact_arithmetic": true,
+        "zero_accuracy": 0,
+        "randomized_witnesses": false,
+        "timeout_ms": 1000,
+        "z3_memory_limit_mb": 256,
+        "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+        "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+        "seconds": 0.0629999999946449,
+        "model": {
+          "x": {
+            "kind": "real_algebraic",
+            "polynomial_coefficients_low_to_high": [
+              [
+                -2,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "z3_root_index": 2,
+            "smt2": "(root-obj (+ (^ x 2) (- 2)) 2)"
+          }
+        },
+        "model_exact_smt2": "(define-fun x () Real\n  (root-obj (+ (^ x 2) (- 2)) 2))",
+        "model_completion_used": true,
+        "process_seconds": 0.15599999998812564,
+        "hard_wall_seconds": 3
+      }
+    },
+    {
+      "expected": "sat",
+      "input_smt2": "(declare-const z Real)(assert (= (* z z z) 0))(assert (forall ((q Real)) (=> (= (* q q q) 0) (= q z))))",
+      "result": {
+        "logic": "NRA",
+        "input_sha256": "1b4cbcfa90bca32e91f504bd768bc372bfd2f2cdb135ddaf971afa76c791013c",
+        "independent_unsat_proof": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "archive_records_read": 0,
+        "z3_version": "Z3 5.1.0.0",
+        "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+        "status": "sat",
+        "procedure": "NRA/nlqsat",
+        "validation": {
+          "validated_ast_nodes": 11,
+          "quantifier_count": 1
+        },
+        "exact_arithmetic": true,
+        "zero_accuracy": 0,
+        "randomized_witnesses": false,
+        "timeout_ms": 1000,
+        "z3_memory_limit_mb": 256,
+        "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+        "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+        "seconds": 0.07899999999790452,
+        "model": {
+          "z": {
+            "kind": "rational",
+            "numerator": 0,
+            "denominator": 1,
+            "smt2": "0.0"
+          }
+        },
+        "model_exact_smt2": "(define-fun z () Real\n  0.0)",
+        "model_completion_used": true,
+        "process_seconds": 0.1720000000204891,
+        "hard_wall_seconds": 3
+      }
+    },
+    {
+      "expected": "unsat",
+      "input_smt2": "(declare-const x Real)(assert (< (* x x) 0))",
+      "result": {
+        "logic": "QF_NRA",
+        "input_sha256": "bb3a2e4fadbec5f01b0a00bf3e9c3517b47bc89b66ad25a115d8708637448b3d",
+        "independent_unsat_proof": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "archive_records_read": 0,
+        "z3_version": "Z3 5.1.0.0",
+        "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+        "status": "unsat",
+        "procedure": "qfnra-nlsat",
+        "validation": {
+          "validated_ast_nodes": 5,
+          "quantifier_count": 0
+        },
+        "exact_arithmetic": true,
+        "zero_accuracy": 0,
+        "randomized_witnesses": false,
+        "timeout_ms": 1000,
+        "z3_memory_limit_mb": 256,
+        "memory_limit_scope": "Z3 solver allocations; Python parsing/process overhead is not an OS memory quota.",
+        "proof_status": "Trusted Z3 exact decision; no independently checked UNSAT proof.",
+        "seconds": 0.062000000005355105,
+        "process_seconds": 0.1409999999741558,
+        "hard_wall_seconds": 3
+      }
+    },
+    {
+      "expected": "invalid",
+      "input_smt2": "(declare-const x Real)(assert (= (/ 1 x) 1))",
+      "result": {
+        "logic": "QF_NRA",
+        "input_sha256": "b41669bfc4c30d2af3afb24dfe4057efede65cba6731df1ed3c3c77584f5def2",
+        "independent_unsat_proof": false,
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "archive_records_read": 0,
+        "z3_version": "Z3 5.1.0.0",
+        "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+        "status": "invalid",
+        "reason": "ValueError: Expected an exact rational numeral",
+        "seconds": 0.062000000005355105,
+        "process_seconds": 0.15600000001722947,
+        "hard_wall_seconds": 3
+      }
+    }
+  ],
+  "source_hashes": {
+    "risley_lattice/exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+    "experiments/exact_real_backend_resource_check.py": "3b2d92bc02a0c8f068773820c1158d8f4f8cccca85d877e62bb4cbc066ad839c"
+  },
+  "original21control_report_sha256": "f459b94714a1e5e707a2d9ff829392ddd779927b7176436db1bf39638cce4390",
+  "seconds": 0.6410000000032596,
+  "optical_forward_evaluations": 0,
+  "inverse_optimizer_calls": 0,
+  "archive_records_read": 0
+}

@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root/observability",
+  "review_date": "2026-09-17",
+  "passed": true,
+  "findings": [],
+  "scope": "Completed independent mathematical reviews of the final optical, coupled-affine and cubic-noise proofs, with a current read-only provenance audit. No controls rerun.",
+  "source_sha256": {
+    "experiments/regular_coupled_exclusion_controls.py": "54b700106d740c9e0abad5545b2d35af8211441af585339ded3e1396350fb153",
+    "experiments/regular_cubic_noise_controls.py": "5ef79273912466ca857214a8bd6db9788e6ffff547a5655e63b706d1cfcbc26e",
+    "experiments/regular_decision_theory_controls.py": "7188ee695dd1f493cad872141d07a901ad5ba69c7620b7cd3bdd56895d412313",
+    "experiments/regular_optical_bounds_control.py": "683319cc40f3dc53714081416be4ec2162a2fdbcbd7f56fd708a240711fff5e5",
+    "experiments/results/regular_attack_2026_09_17/cubic_noise_controls.json": "20bb4a8b2afb4335d8d6ebaf69e9803d6fd128b5642462ab5a79d4cff3a52be1",
+    "experiments/results/regular_attack_2026_09_17/observability_review_writer_failure.json": "8e49c9788327c1222a64ee9b94e3289209bf9b29ad56550dfcc79d11530135ab",
+    "experiments/results/regular_coupled_2026_09_17/controls.json": "82210849bd9f5096fe2a4ba3ec4799a90347d6351e0a19d8f20281b789b9422d",
+    "experiments/results/regular_coupled_2026_09_17/proof_initial.md": "da53c3a3d60a8c6ae42aa2fbb7eb66084d848425fe9fc47994b767182a390c93",
+    "experiments/results/regular_coupled_2026_09_17/review_v2.json": "0bc17649f57747b0acbb80f80f8eb59c131f53b1937755ee12c345b7a575fcbe",
+    "experiments/results/regular_decision_2026_09_17/controls.json": "89bf811de71fcfd94aadfe38004ea41c83e794ddf5563fd786482943964ee699",
+    "experiments/results/regular_decision_2026_09_17/initial_syntax_failure.json": "16e9c32bd6c124d2ea461bf57ed64dbe2881d793024cb51bceb92e4812f56772",
+    "experiments/results/regular_decision_2026_09_17/initial_syntax_failure_source.py": "14c9fae2ce3ae0afa2faabf94817a379a926c4c632d612a56352844a81fb1b7e",
+    "experiments/results/regular_optical_bounds_2026_09_17/regular_optical_bounds_control_initial.py": "630b26e5bd9c38ecb9115e829665481291691fa3f4bd3a07c476971e54196c78",
+    "experiments/results/regular_optical_bounds_2026_09_17/regular_optical_bounds_control_reviewed.json": "6f706b4c598ed02e8f2c88d3ce01e6712b8e632f8a18feeafabdf7cea30ab827",
+    "experiments/results/regular_optical_bounds_2026_09_17/regular_optical_bounds_initial.md": "17694ff6d0de84b4bbc85b0d20febd469d9114543b7bc84abb822eb61ab5c180",
+    "experiments/results/regular_optical_bounds_2026_09_17/review_history.json": "1dd288359084fb1537a171b1402987e665ee42fc52033e3cc91b3ec642bd6e44",
+    "paper/ATTACK_GLOBAL_EXCLUSION_2026_09_17.md": "293676390375e61dc62eb548b00858c84e954817dfb9d3bbcbb67fc02ae7c548",
+    "paper/ATTACK_OBSERVATION_CONTRACTION_2026_09_17.md": "f9e42e0a4f1811a2795013e1bd4ad6049daac0b53a9422fbde44851442d5932f",
+    "paper/ATTACK_OPTICAL_SEPARATORS_2026_09_17.md": "ee65f237f867e38d7b4baffb73233ae5e189e4fddd57f98fe2320d31359fd467",
+    "paper/ATTACK_PRIOR_MARGINS_2026_09_17.md": "08c64c15fb0db902cf9ada18d81eda9aa7a72c727f294cbd09232e67b2c777c1",
+    "paper/ATTACK_RAY_COORDINATES_2026_09_17.md": "47268f7ac99490ae742cc22473862abcae7ead45922261f4481b99ad5d019d3a",
+    "paper/OUTSIDE_GLOBAL_GEOMETRY_2026_09_17.md": "8db2c7d138e6a80b678e39408e8bc3e38a8993fd7ed72bca95810615385693c7",
+    "paper/OUTSIDE_OBSERVABILITY_2026_09_17.md": "ee3f63528ea69da4c0b768e37652568966ce18cb89638b4987b2831d33b16e52",
+    "paper/RAY_TRANSFER_ELIMINATION.md": "a72b821658350b3999bbb6dd6fbcc8ddc19649bea9b8ed65d00136e67c8daaca",
+    "paper/REGULAR_COUPLED_EXCLUSION_2026_09_17.md": "000e255b7f80f84d1ca3f6f8e9ec7eeb9701e84ae213bceb29e84509e25a97a2",
+    "paper/REGULAR_CUBIC_NOISE_2026_09_17.md": "d86388a5ddf109e27da013c94947044a15077fd2ac69429b4c2854b9bca82023",
+    "paper/REGULAR_DECISION_THEORY_2026_09_17.md": "9e36a8d0df57f6b3dd9df6458cb7d892110c0f8987abebc86708542a00f33d37",
+    "paper/REGULAR_OPTICAL_BOUNDS_2026_09_17.md": "748dac6fc106ef3f8c185410f3d65a682c483fb98c30532d5fef6cc35bda2ad2",
+    "risley_lattice/model.py": "4422748bd8b979c75503191f1fe44ec336b457a24bd48ecb50bcc6af78b34d8e"
+  },
+  "source_binding_checks": [
+    {
+      "report": "experiments/results/regular_optical_bounds_2026_09_17/regular_optical_bounds_control_reviewed.json",
+      "recorded_source": "experiments/regular_optical_bounds_control.py",
+      "checked_source": "experiments/regular_optical_bounds_control.py",
+      "passed": true
+    },
+    {
+      "report": "experiments/results/regular_optical_bounds_2026_09_17/regular_optical_bounds_control_reviewed.json",
+      "recorded_source": "paper/REGULAR_OPTICAL_BOUNDS_2026_09_17.md",
+      "checked_source": "paper/REGULAR_OPTICAL_BOUNDS_2026_09_17.md",
+      "passed": true
+    },
+    {
+      "report": "experiments/results/regular_optical_bounds_2026_09_17/regular_optical_bounds_control_reviewed.json",
+      "recorded_source": "paper/RAY_TRANSFER_ELIMINATION.md",
+      "checked_source": "paper/RAY_TRANSFER_ELIMINATION.md",
+      "passed": true
+    },
+    {
+      "report": "experiments/results/regular_optical_bounds_2026_09_17/regular_optical_bounds_control_reviewed.json",
+      "recorded_source": "paper/ATTACK_RAY_COORDINATES_2026_09_17.md",
+      "checked_source": "paper/ATTACK_RAY_COORDINATES_2026_09_17.md",
+      "passed": true
+    },
+    {
+      "report": "experiments/results/regular_optical_bounds_2026_09_17/regular_optical_bounds_control_reviewed.json",
+      "recorded_source": "paper/ATTACK_PRIOR_MARGINS_2026_09_17.md",
+      "checked_source": "paper/ATTACK_PRIOR_MARGINS_2026_09_17.md",
+      "passed": true
+    },
+    {
+      "report": "experiments/results/regular_optical_bounds_2026_09_17/regular_optical_bounds_control_reviewed.json",
+      "recorded_source": "paper/ATTACK_OPTICAL_SEPARATORS_2026_09_17.md",
+      "checked_source": "paper/ATTACK_OPTICAL_SEPARATORS_2026_09_17.md",
+      "passed": true
+    },
+    {
+      "report": "experiments/results/regular_attack_2026_09_17/cubic_noise_controls.json",
+      "recorded_source": "experiments/regular_cubic_noise_controls.py",
+      "checked_source": "experiments/regular_cubic_noise_controls.py",
+      "passed": true
+    },
+    {
+      "report": "experiments/results/regular_attack_2026_09_17/cubic_noise_controls.json",
+      "recorded_source": "paper/REGULAR_CUBIC_NOISE_2026_09_17.md",
+      "checked_source": "paper/REGULAR_CUBIC_NOISE_2026_09_17.md",
+      "passed": true
+    },
+    {
+      "report": "experiments/results/regular_attack_2026_09_17/cubic_noise_controls.json",
+      "recorded_source": "paper/OUTSIDE_OBSERVABILITY_2026_09_17.md",
+      "checked_source": "paper/OUTSIDE_OBSERVABILITY_2026_09_17.md",
+      "passed": true
+    },
+    {
+      "report": "experiments/results/regular_attack_2026_09_17/cubic_noise_controls.json",
+      "recorded_source": "risley_lattice/model.py",
+      "checked_source": "risley_lattice/model.py",
+      "passed": true
+    },
+    {
+      "report": "experiments/results/regular_coupled_2026_09_17/review_v2.json",
+      "recorded_source": "paper/REGULAR_COUPLED_EXCLUSION_2026_09_17.md",
+      "checked_source": "paper/REGULAR_COUPLED_EXCLUSION_2026_09_17.md",
+      "passed": true
+    },
+    {
+      "report": "experiments/results/regular_coupled_2026_09_17/review_v2.json",
+      "recorded_source": "experiments/regular_coupled_exclusion_controls.py",
+      "checked_source": "experiments/regular_coupled_exclusion_controls.py",
+      "passed": true
+    },
+    {
+      "report": "experiments/results/regular_coupled_2026_09_17/review_v2.json",
+      "recorded_source": "experiments/results/regular_coupled_2026_09_17/proof_initial.md",
+      "checked_source": "experiments/results/regular_coupled_2026_09_17/proof_initial.md",
+      "passed": true
+    },
+    {
+      "report": "experiments/results/regular_coupled_2026_09_17/review_v2.json",
+      "recorded_source": "experiments/results/regular_coupled_2026_09_17/controls.json",
+      "checked_source": "experiments/results/regular_coupled_2026_09_17/controls.json",
+      "passed": true
+    },
+    {
+      "report": "experiments/results/regular_decision_2026_09_17/initial_syntax_failure.json",
+      "recorded_source": "experiments/results/regular_decision_2026_09_17/initial_syntax_failure_source.py",
+      "checked_source": "experiments/results/regular_decision_2026_09_17/initial_syntax_failure_source.py",
+      "passed": true
+    },
+    {
+      "report": "experiments/results/regular_coupled_2026_09_17/controls.json",
+      "recorded_source": "experiments/regular_coupled_exclusion_controls.py",
+      "checked_source": "experiments/regular_coupled_exclusion_controls.py",
+      "passed": true
+    },
+    {
+      "report": "experiments/results/regular_coupled_2026_09_17/controls.json",
+      "recorded_source": "paper/REGULAR_COUPLED_EXCLUSION_2026_09_17.md",
+      "checked_source": "experiments/results/regular_coupled_2026_09_17/proof_initial.md",
+      "passed": true
+    },
+    {
+      "report": "experiments/results/regular_coupled_2026_09_17/controls.json",
+      "recorded_source": "paper/RAY_TRANSFER_ELIMINATION.md",
+      "checked_source": "paper/RAY_TRANSFER_ELIMINATION.md",
+      "passed": true
+    },
+    {
+      "report": "experiments/results/regular_coupled_2026_09_17/controls.json",
+      "recorded_source": "paper/OUTSIDE_GLOBAL_GEOMETRY_2026_09_17.md",
+      "checked_source": "paper/OUTSIDE_GLOBAL_GEOMETRY_2026_09_17.md",
+      "passed": true
+    },
+    {
+      "report": "experiments/results/regular_coupled_2026_09_17/controls.json",
+      "recorded_source": "paper/ATTACK_GLOBAL_EXCLUSION_2026_09_17.md",
+      "checked_source": "paper/ATTACK_GLOBAL_EXCLUSION_2026_09_17.md",
+      "passed": true
+    },
+    {
+      "report": "experiments/results/regular_coupled_2026_09_17/controls.json",
+      "recorded_source": "paper/ATTACK_OBSERVATION_CONTRACTION_2026_09_17.md",
+      "checked_source": "paper/ATTACK_OBSERVATION_CONTRACTION_2026_09_17.md",
+      "passed": true
+    },
+    {
+      "report": "experiments/results/regular_optical_bounds_2026_09_17/review_history.json",
+      "checked_source": "experiments/results/regular_optical_bounds_2026_09_17/regular_optical_bounds_initial.md",
+      "passed": true
+    },
+    {
+      "report": "experiments/results/regular_optical_bounds_2026_09_17/review_history.json",
+      "checked_source": "experiments/results/regular_optical_bounds_2026_09_17/regular_optical_bounds_control_initial.py",
+      "passed": true
+    }
+  ],
+  "all_source_bindings_passed": true,
+  "reviewed_obligations": {
+    "optical": [
+      "Connected strict transmitted slope interval and positive vertical branch.",
+      "Exact derivative cancellation, rotated tangent ratio 19/27, derivative lower bound 144G/2125, and unique moderate-band output-level crossing.",
+      "Conditional one-axis inverse slope interval and its diameter; shared rotor and other sample constraints may retain a subset.",
+      "Quartic degree, positive L, sign guard, and converse reconstruction of the original transmitted root.",
+      "Signed propagation and reflection arguments yielding terminal horizontal-direction bound 10/11.",
+      "Upstream and material parameters remain unknown; no extra dimension reduction is inferred from the conditional subproblem."
+    ],
+    "coupled": [
+      "Rockafellar interval-box/subspace alternative and full rank after appending four identity prior rows.",
+      "Every smaller support-minimal circuit extends to a five-row rank-four subset, including single-row zero-observation circuits; lower-rank cases are retained.",
+      "Closed-band equality, exact common observational residual formula, and positivity of the observational cofactor denominator for nonzero circuits.",
+      "Native Cramer noise bounds with simultaneous sign reversal of determinant and numerators.",
+      "Two-axis determinant factorization, J=2T geometry rank loss, and preservation of the remaining nonlinear unknowns.",
+      "Synthetic five-row moving-dual example, sharp residual 1/6, and failure of every fixed output separator by the convex-hull midpoint argument. No optical realizability claimed."
+    ],
+    "cubic": [
+      "Exact compensated cubic index derivative at fixed (n-1) sin(alpha), including both signs of the normal component.",
+      "Inward index change 0.003 respects the original prior, and the entire compensated wedge path obeys the all-time small-angle physical theorem.",
+      "Zero first tilted-exit position and correct direction/position initialization of downstream finite-difference recursions.",
+      "Exact transfer constant 47948497487161/106212556800 and total all-time output distance below 8.322e-6.",
+      "Index separation 0.003 gives arbitrary-estimator native error floor 0.0015 under the stated deterministic compatibility contract.",
+      "Centered vertical source is an explicit witness subfamily; no noiseless ambiguity, generic-source, stored-floating-output, or archive-coverage claim."
+    ]
+  },
+  "resolved_review_clarifications": [
+    "Coupled negative-determinant wording explicitly replaces (Delta,D_j) by (-Delta,-D_j); initial proof and original control report remain preserved.",
+    "Optical interval statement applies to the one-axis optical subproblem; shared rotor constraints may retain a subset. Initial proof, script, and report remain preserved."
+  ],
+  "original_saved_control_counts": {
+    "optical": 45,
+    "coupled": 113,
+    "cubic": 39
+  },
+  "optical_polynomial_identity_subset": 10,
+  "optical_polynomial_degree_subset": 2,
+  "saved_control_failures": 0,
+  "preserved_exception_count": 3,
+  "preserved_exception_count_scope": "Known execution or metadata exceptions in this regular-pass review provenance, not a repository-wide census.",
+  "preserved_exceptions": [
+    {
+      "kind": "SyntaxError before control execution",
+      "record": "experiments/results/regular_decision_2026_09_17/initial_syntax_failure.json"
+    },
+    {
+      "kind": "KeyError in optical read-only path-key metadata lookup",
+      "record": "experiments/results/regular_optical_bounds_2026_09_17/review_history.json"
+    },
+    {
+      "kind": "KeyError in this review writer before creating review output",
+      "record": "experiments/results/regular_attack_2026_09_17/observability_review_writer_failure.json"
+    }
+  ],
+  "preserved_rejected_mathematical_scratch_count": 1,
+  "preserved_rejected_mathematical_scratch": "The proposed 2^-k strict-loop schedule failed its strict boundary condition. The decision proof and controls retain the rejection and use the valid 4^-k schedule. This is separate from execution exceptions.",
+  "own_decision_artifact_scope": "Hashed only for exception and rejected-scratch provenance; no independent review of this author's own proof is claimed.",
+  "optical_forward_evaluations": 0,
+  "optical_inverse_decisions": 0,
+  "archive_reads": 0,
+  "existing_control_reruns": 0,
+  "proof_edits": 0,
+  "machine_checked_proof_claim": false
+}

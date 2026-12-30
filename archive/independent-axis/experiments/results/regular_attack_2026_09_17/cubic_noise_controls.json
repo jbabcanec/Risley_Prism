@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "checks_passed": 39,
+  "checks": [
+    {
+      "name": "exact compensated derivative equals cubic formula",
+      "kind": "polynomial_modulo_root_equations",
+      "passed": true
+    },
+    {
+      "name": "first outgoing direction is exactly unit",
+      "kind": "polynomial_modulo_root_equations",
+      "passed": true
+    },
+    {
+      "name": "tangential Snell identity",
+      "kind": "polynomial_modulo_root_equations",
+      "passed": true
+    },
+    {
+      "name": "positive transmitted root identity",
+      "kind": "polynomial_modulo_root_equations",
+      "passed": true
+    },
+    {
+      "name": "normal cosine derivative preserves root",
+      "kind": "polynomial_modulo_root_equations",
+      "passed": true
+    },
+    {
+      "name": "transmitted root derivative preserves root",
+      "kind": "polynomial_modulo_root_equations",
+      "passed": true
+    },
+    {
+      "name": "paraxial compensation invariant is constant",
+      "kind": "polynomial_modulo_root_equations",
+      "passed": true
+    },
+    {
+      "name": "both original eighteen-coordinate prior arrays read literally",
+      "kind": "source_literal",
+      "passed": true
+    },
+    {
+      "name": "all three glass priors equal",
+      "kind": "source_literal",
+      "passed": true
+    },
+    {
+      "name": "rational outer index envelope contains binary64 endpoints",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "positive branch of direction rule preserves complete index interval",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "negative branch of direction rule preserves complete index interval",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "decreasing path amplitude factor bounded",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "increasing path amplitude ratio at least100over101",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "initial nine tenths degree sine amplitude cap",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "entire index path sine amplitude below cap",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "one degree sine lower bound exceeds path amplitude",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "positive wedge stays above forty nine hundredths degrees",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "changed and downstream wedges inside original signed prior",
+      "kind": "source_literal",
+      "passed": true
+    },
+    {
+      "name": "centered vertical source lies in original prior",
+      "kind": "source_literal",
+      "passed": true
+    },
+    {
+      "name": "distinct nonzero witness speeds allowed",
+      "kind": "source_literal",
+      "passed": true
+    },
+    {
+      "name": "normal root strictly above lower bound",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "transmitted root strictly above lower bound",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "exact cubic coefficient below three halves",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "slope derivative cap valid on horizontal half interval",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "old root direction and denominator margins remain strict",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "stage2 exit-position coefficient",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "stage2 next-position coefficient",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "stage2 direction coefficient",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "stage3 exit-position coefficient",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "stage3 next-position coefficient",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "stage3 direction coefficient",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "final transfer coefficient below452",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "exact output difference bound",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "quoted outward decimal upper bound",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "clean endpoint ideal deterministic budget sufficient",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "midpoint deterministic budget is half difference",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "native arbitrary-estimator floor exceeds strict target",
+      "kind": "rational",
+      "passed": true
+    },
+    {
+      "name": "native floor also exceeds binary64 target",
+      "kind": "rational",
+      "passed": true
+    }
+  ],
+  "source_sha256": {
+    "experiments/regular_cubic_noise_controls.py": "5ef79273912466ca857214a8bd6db9788e6ffff547a5655e63b706d1cfcbc26e",
+    "paper/REGULAR_CUBIC_NOISE_2026_09_17.md": "d86388a5ddf109e27da013c94947044a15077fd2ac69429b4c2854b9bca82023",
+    "paper/OUTSIDE_OBSERVABILITY_2026_09_17.md": "ee3f63528ea69da4c0b768e37652568966ce18cb89638b4987b2831d33b16e52",
+    "risley_lattice/model.py": "4422748bd8b979c75503191f1fe44ec336b457a24bd48ecb50bcc6af78b34d8e"
+  },
+  "optical_forward_evaluations": 0,
+  "optical_inverse_decisions": 0,
+  "archive_reads": 0,
+  "controls_scope": "Exact symbolic identities and rational theorem constants, no physical trajectory",
+  "proof_status": "Analytic derivation and independent review; not full Lean formalization",
+  "original_index_endpoints": [
+    "5854679515581645/4503599627370496",
+    "8106479329266893/4503599627370496"
+  ],
+  "compensated_index_change": "3/1000",
+  "path_sine_amplitude_cap": "2/125",
+  "exact_cubic_factor_upper": "1722114401/1212873750",
+  "stages": [
+    {
+      "stage": 2,
+      "E": 20,
+      "G": 15,
+      "input_U": "1",
+      "input_V": "1875/64",
+      "W": "159025/4704",
+      "output_U": "21/20",
+      "output_V": "57068213/903168"
+    },
+    {
+      "stage": 3,
+      "E": 32,
+      "G": 200,
+      "input_U": "21/20",
+      "input_V": "57068213/903168",
+      "W": "1529440685/22127616",
+      "output_U": "441/400",
+      "output_V": "47948497487161/106212556800"
+    }
+  ],
+  "final_transfer_coefficient": "47948497487161/106212556800",
+  "first_momentum_difference_upper": "9/488281250",
+  "exact_all_time_position_difference_upper": "47948497487161/5762400000000000000",
+  "native_minimax_error_lower": "3/2000"
+}

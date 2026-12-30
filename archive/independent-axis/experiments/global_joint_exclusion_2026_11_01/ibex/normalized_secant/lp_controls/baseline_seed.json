@@ -1,0 +1,72 @@
+{
+  "name": "baseline",
+  "role": "seed",
+  "cell_id": 3,
+  "graph_sha256": "8ccde58d166787971c5454a8a16b777ce279b8dd0833e898f3dce9b682626879",
+  "graph_metadata_sha256": "63dd478e3eac9e6e747ff122ea13ea9cbca37ecc973745e3dda0ea955dcfbbf5",
+  "snapshot_sha256": "90f2562f9fdfd77c8403c7040aee4a56b0ddda254a7348663bf260f1dc791062",
+  "selection_sha256": "337994b12c61b28da6cec9621cc93e87dcfda319f3a9c11e814259372df0f7b6",
+  "request_sha256": "6ec9fbfb1d5849cf8815f4d2e71272573056a57d5be192116d6f0b9572aaab4b",
+  "construction": {
+    "rows": 14357,
+    "raw_rows_by_operator": {
+      "*": 8085,
+      "sin": 276,
+      "cos": 230,
+      "+": 1698,
+      "-": 1820,
+      "sqrt": 1176,
+      "/": 1072
+    },
+    "seconds": 2.1402606999618,
+    "exact_rows_binding": "edff2416a8a6d7e9e6e2d67dadeac06708a0688c459fd57ac06698069bbec171",
+    "variables": 4341
+  },
+  "result": {
+    "numerical_status": 0,
+    "numerical_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "numerical_phase_one_optimum": 0.0,
+    "numerical_seconds": 2.2654659999534488,
+    "numerical_status_used_as_proof": false,
+    "exact_dual": {
+      "schema": "exact_bounded_linear_infeasibility.v1",
+      "infeasibility_proved": false,
+      "exact_margin": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "exact_box_minimum": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "exact_weighted_rhs": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "active_weights": [],
+      "weighted_coefficients": [],
+      "row_count": 14357,
+      "variables": 4341,
+      "rows_binding": "edff2416a8a6d7e9e6e2d67dadeac06708a0688c459fd57ac06698069bbec171",
+      "bounds_binding": "a2907b334c063f817f5724a63407d755b6bcb2dec20214f80fc3918dfc2e7b41",
+      "requires_stationarity": false,
+      "numerical_optimality_assumed": false,
+      "global_recovery_proved": false
+    },
+    "status": "NO_EXACT_EXCLUSION",
+    "native_recovery_proved": false,
+    "global_recovery_proved": false
+  },
+  "node_bounds_binding": "a2907b334c063f817f5724a63407d755b6bcb2dec20214f80fc3918dfc2e7b41",
+  "source_hashes": {
+    "experiments\\global_joint_exclusion_2026_11_01\\ibex\\probe_secant_lp.py": "99de5e2a655f173a46c7935a93fffea8256bc3a316fdd9a3407a130068c5e8f9",
+    "experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_probe.py": "d3c6c043f2898fd9c22da13b5caf2e61cd69eff2c0b758233df485a89f9c75a1",
+    "experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_dual.py": "dd331fb15803d95fb15c83fa939b38758273d38b51da065a3bea2be0f2f33df0",
+    "experiments\\global_joint_exclusion_2026_11_01\\ibex\\linear_relaxation_primitives.py": "b4f0e79d00511c58a4fae15ec70f89894e14d43e4bf9e2fc1a2e7ec851d76d95",
+    "experiments\\global_joint_exclusion_2026_11_01\\ibex\\normalized_secant_native_graph.py": "f6b32e681c5db4e0547b9e55492bf902ded391b4404d9f202b2791225ee8ab9e"
+  },
+  "graph_node_box_exact_dual_checked": true,
+  "native_promotion_requires_fresh_interval_and_composed_scope_replay": true,
+  "no_other_cells_removed": true,
+  "global_recovery_proved": false
+}

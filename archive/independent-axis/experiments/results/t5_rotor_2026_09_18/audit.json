@@ -1,0 +1,94 @@
+{
+ "date": "2026-09-18",
+ "target": "T5",
+ "verdict": "still open",
+ "criterion_changed": false,
+ "archive_input": false,
+ "recovery_campaign": false,
+ "assumptions_stated_not_proved": [
+  "position increasing in every tilt sine (313,000 sampled admissible points)",
+  "tilt gain monotone in d_W, own index, gap (40,000 sampled points; used only in the proposed design)"
+ ],
+ "files": {
+  "risley_lattice/monotone.py": {
+   "sha256": "f7cadf43a98d60dd72698e9ac93fa72a75c2f3c775f1071e345946c3c01d36e9",
+   "bytes": 10907
+  },
+  "risley_lattice/ordering.py": {
+   "sha256": "20d84bbd91a3896b23c8bdf3ffd0622c364375ad85dac315834413ab339895f9",
+   "bytes": 3258
+  },
+  "risley_lattice/chainjac.py": {
+   "sha256": "bf8a32d8edcf370e8fe5237ea517d1cfb4af1759a981bb608f45b7433465f5f8",
+   "bytes": 10008
+  },
+  "experiments/t5_rotor_ordering.py": {
+   "sha256": "05a80bb985568330a3e1878a1970fb1d094b14927ee0c91bc26dd8de55efdfad",
+   "bytes": 14685
+  },
+  "paper/T5_ROTOR_ORDERING_VERDICT_2026_09_18.md": {
+   "sha256": "271cece7b52a5fa487be72b9053565749fc5329b0322dd5ef87b254c4372a997",
+   "bytes": 10817
+  },
+  "experiments/results/t5_rotor_2026_09_18/blind.json": {
+   "sha256": "05136234648469f2598aa24c8b74292190e5f7c125f2bb500e38b6fbf25b1cdc",
+   "bytes": 3217
+  },
+  "experiments/results/t5_rotor_2026_09_18/gainmono.json": {
+   "sha256": "78dc56528641f6a1ce744aa8439249523f5a7a9e03073bc3d33c872558adfcb3",
+   "bytes": 6006
+  },
+  "experiments/results/t5_rotor_2026_09_18/jac.json": {
+   "sha256": "b72e3d0d7dc972f8e43de7e1d9bd85ba8a381da9e95f6668fb7a8b10f82e9d8d",
+   "bytes": 754
+  },
+  "experiments/results/t5_rotor_2026_09_18/power.json": {
+   "sha256": "7bf35349639d21e694f0500843a52f66a0672cc304603c656002f30d11841ab0",
+   "bytes": 1123
+  },
+  "experiments/results/t5_rotor_2026_09_18/rotor_bb.json": {
+   "sha256": "d017b9b4385154bef2c57803e7d81067affd0da0ae8184e7262391c18fa3d115",
+   "bytes": 1121
+  },
+  "experiments/results/t5_rotor_2026_09_18/sound.json": {
+   "sha256": "aadc106eedbb6096c97b77bfc2f8525e1687c0ffc886cabe4858c718157f1198",
+   "bytes": 13443
+  },
+  "experiments/results/t5_rotor_2026_09_18/tiltmono.json": {
+   "sha256": "f5c71eac916b5d58fb7f5a9919610e2fb6576f3b3206e8c862ceb54bb2f4be8a",
+   "bytes": 441
+  },
+  "experiments/results/t5_rotor_2026_09_18/scratch_logs/gain_mono.log": {
+   "sha256": "c8b76c1872efb76ec1a622121bb052e539e7269e83cecd0b65dd53f69c031a26",
+   "bytes": 3936
+  },
+  "experiments/results/t5_rotor_2026_09_18/scratch_logs/rotor0_coarse.log": {
+   "sha256": "18ee7f74cba3f682574aa11e7f5d0b6dfd2b30a863a1c5a387578805bd2d0b61",
+   "bytes": 568
+  },
+  "experiments/results/t5_rotor_2026_09_18/scratch_logs/rotor0_truth.log": {
+   "sha256": "e5654ef6ceca17b0893f5c2d4c162eed1f65a4dea7c01efd4846a7579e9df8bb",
+   "bytes": 378
+  },
+  "experiments/results/t5_rotor_2026_09_18/scratch_logs/rotor1_coarse.log": {
+   "sha256": "09ba7af0b6f1668bb6505b1fda11ad296857ccba9b636e6ae0c7d2acd999b667",
+   "bytes": 717
+  },
+  "experiments/results/t5_rotor_2026_09_18/scratch_logs/rotor5_truth.log": {
+   "sha256": "8e5b21a12f44b8d0a896ccf797b9e7fd4f38f7a5bc99bf38b1dd22bff4dae67e",
+   "bytes": 580
+  },
+  "experiments/results/t5_rotor_2026_09_18/scratch_logs/rotor7_truth.log": {
+   "sha256": "66922f4286fd6de103b390eb8930a9640e8934af3e5e33b70cfbec7f38b5df6d",
+   "bytes": 720
+  },
+  "experiments/results/t5_rotor_2026_09_18/scratch_logs/tilt_mono2.log": {
+   "sha256": "8a69aab946207fb5434f4289968c3a9ce9c90ad5db166d563e0d603f010524f7",
+   "bytes": 173
+  },
+  "experiments/results/t5_rotor_2026_09_18/run.log": {
+   "sha256": "3e189ec78a38d2c61ea17e7a36fe0b91541a2c54bb31b7f81d4def7713c9ebfa",
+   "bytes": 7189
+  }
+ }
+}

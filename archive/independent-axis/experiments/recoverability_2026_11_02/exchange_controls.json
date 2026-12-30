@@ -1,0 +1,212 @@
+{
+  "status": "PASS",
+  "universal_exact_lemmas": [
+    {
+      "kind": "identity",
+      "status": "unsat",
+      "backend": {
+        "status": "unsat",
+        "logic": "QF_NRA",
+        "independent_unsat_proof": false,
+        "source_hashes": {
+          "risley_lattice\\recoverability_backend.py": "c843b52e87b52c4fe944bca9cd211a8c55490b84cee9a720bf77421fdc0f0e32",
+          "risley_lattice\\exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+          "risley_lattice\\smt_polynomial_syntax.py": "f0d6e858cb95ec984b41f1d16c832f45debe148297e2fa2b244f7022b24b47fe"
+        },
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "archive_records_read": 0,
+        "input_sha256": "e68cc36edf33afb63a0d4b0ec5f4662845a0974af530f31dae63fa0e4a73324d",
+        "submitted_sha256": "e68cc36edf33afb63a0d4b0ec5f4662845a0974af530f31dae63fa0e4a73324d",
+        "lifting": {
+          "schema": "exact_acyclic_definition_lifting.v1",
+          "original_sha256": "e68cc36edf33afb63a0d4b0ec5f4662845a0974af530f31dae63fa0e4a73324d",
+          "lifted_sha256": "e68cc36edf33afb63a0d4b0ec5f4662845a0974af530f31dae63fa0e4a73324d",
+          "lifted_real_definitions": 0,
+          "lifted": [],
+          "original_assertion_count": 1,
+          "resulting_assertion_count": 1,
+          "original_assertions_sha256": "d4386731dd2861bdc1d817775eab2e37a579db2f07f3cc84a66df70862af8af1",
+          "original_assertions_preserved": true,
+          "original_prior_and_guards_preserved": true,
+          "unique_extension_for_every_original_assignment": true,
+          "acyclic_prior_symbol_dependencies_checked": true,
+          "approximation_introduced": false
+        },
+        "mode": "bounded",
+        "solver_timeout_ms": 3000,
+        "solver_timeout_disabled": false,
+        "z3_memory_limit_mb": 512,
+        "memory_limit_scope": "Z3 allocations only; process overhead is not an OS quota",
+        "guaranteed_completion_or_wall_time": false,
+        "z3_version": "Z3 5.1.0.0",
+        "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+        "z3_library_sha256": {
+          ".codex-deps\\z3_exact\\z3\\lib\\libz3.dll": "f4ea9e799e13b64dc748415c5f7ec34fa0d885cb32e243ec991c973329bca1fb"
+        },
+        "python_version": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+        "python_executable": "C:\\Users\\josep\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "validation": {
+          "validation_method": "typed_exact_polynomial_syntax",
+          "validated_syntax_nodes": 50,
+          "quantifier_count": 0,
+          "assertions": 1,
+          "definitions": 0,
+          "constant_rational_divisions": 0,
+          "nonnegative_integer_powers": 0,
+          "all_unknowns_real_or_boolean": true,
+          "no_variable_division": true,
+          "constant_fold_bit_budget": 65536,
+          "declared_real_constants": 5,
+          "declared_boolean_constants": 2
+        },
+        "procedure": "simplify/tseitin-cnf/nlsat-no-inline",
+        "zero_accuracy": 0,
+        "inline_vars": false,
+        "solve_eqs_preprocessing": false,
+        "exact_arithmetic": true,
+        "randomized_witnesses": false,
+        "proof_status": "Trusted exact Z3 decision; UNSAT has no independently replayed proof object",
+        "seconds": 0.125,
+        "process_seconds": 0.35899999999674037,
+        "hard_wall_seconds": 5,
+        "process_exit_code": 0,
+        "external_timeout": false,
+        "phase_events": [
+          {
+            "event": "phase",
+            "phase": "lifting",
+            "seconds": 0.0
+          },
+          {
+            "event": "phase",
+            "phase": "loading",
+            "seconds": 0.0
+          },
+          {
+            "event": "phase",
+            "phase": "parsing",
+            "seconds": 0.125
+          },
+          {
+            "event": "phase",
+            "phase": "validation",
+            "seconds": 0.125
+          },
+          {
+            "event": "phase",
+            "phase": "solving",
+            "seconds": 0.125
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tangent",
+      "status": "unsat",
+      "backend": {
+        "status": "unsat",
+        "logic": "QF_NRA",
+        "independent_unsat_proof": false,
+        "source_hashes": {
+          "risley_lattice\\recoverability_backend.py": "c843b52e87b52c4fe944bca9cd211a8c55490b84cee9a720bf77421fdc0f0e32",
+          "risley_lattice\\exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+          "risley_lattice\\smt_polynomial_syntax.py": "f0d6e858cb95ec984b41f1d16c832f45debe148297e2fa2b244f7022b24b47fe"
+        },
+        "optical_forward_evaluations": 0,
+        "inverse_optimizer_calls": 0,
+        "archive_records_read": 0,
+        "input_sha256": "1eb4152bde0b22f60a8bba6d86b8c34f7122c2ce4f1bfcb0b096186ea8eb8777",
+        "submitted_sha256": "1eb4152bde0b22f60a8bba6d86b8c34f7122c2ce4f1bfcb0b096186ea8eb8777",
+        "lifting": {
+          "schema": "exact_acyclic_definition_lifting.v1",
+          "original_sha256": "1eb4152bde0b22f60a8bba6d86b8c34f7122c2ce4f1bfcb0b096186ea8eb8777",
+          "lifted_sha256": "1eb4152bde0b22f60a8bba6d86b8c34f7122c2ce4f1bfcb0b096186ea8eb8777",
+          "lifted_real_definitions": 0,
+          "lifted": [],
+          "original_assertion_count": 1,
+          "resulting_assertion_count": 1,
+          "original_assertions_sha256": "7d0c01ed3787bdbfd7d2219e7ed9621dc9aad14eea4d9ca211d4cb6d982b8c67",
+          "original_assertions_preserved": true,
+          "original_prior_and_guards_preserved": true,
+          "unique_extension_for_every_original_assignment": true,
+          "acyclic_prior_symbol_dependencies_checked": true,
+          "approximation_introduced": false
+        },
+        "mode": "bounded",
+        "solver_timeout_ms": 3000,
+        "solver_timeout_disabled": false,
+        "z3_memory_limit_mb": 512,
+        "memory_limit_scope": "Z3 allocations only; process overhead is not an OS quota",
+        "guaranteed_completion_or_wall_time": false,
+        "z3_version": "Z3 5.1.0.0",
+        "z3_module": "C:\\Users\\josep\\Dropbox\\Babcanec Works\\Mathematics\\Wedge\\.codex-deps\\z3_exact\\z3\\__init__.py",
+        "z3_library_sha256": {
+          ".codex-deps\\z3_exact\\z3\\lib\\libz3.dll": "f4ea9e799e13b64dc748415c5f7ec34fa0d885cb32e243ec991c973329bca1fb"
+        },
+        "python_version": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+        "python_executable": "C:\\Users\\josep\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "validation": {
+          "validation_method": "typed_exact_polynomial_syntax",
+          "validated_syntax_nodes": 80,
+          "quantifier_count": 0,
+          "assertions": 1,
+          "definitions": 0,
+          "constant_rational_divisions": 0,
+          "nonnegative_integer_powers": 0,
+          "all_unknowns_real_or_boolean": true,
+          "no_variable_division": true,
+          "constant_fold_bit_budget": 65536,
+          "declared_real_constants": 5,
+          "declared_boolean_constants": 2
+        },
+        "procedure": "simplify/tseitin-cnf/nlsat-no-inline",
+        "zero_accuracy": 0,
+        "inline_vars": false,
+        "solve_eqs_preprocessing": false,
+        "exact_arithmetic": true,
+        "randomized_witnesses": false,
+        "proof_status": "Trusted exact Z3 decision; UNSAT has no independently replayed proof object",
+        "seconds": 0.11000000004423782,
+        "process_seconds": 0.35899999999674037,
+        "hard_wall_seconds": 5,
+        "process_exit_code": 0,
+        "external_timeout": false,
+        "phase_events": [
+          {
+            "event": "phase",
+            "phase": "lifting",
+            "seconds": 0.0
+          },
+          {
+            "event": "phase",
+            "phase": "loading",
+            "seconds": 0.0
+          },
+          {
+            "event": "phase",
+            "phase": "parsing",
+            "seconds": 0.11000000004423782
+          },
+          {
+            "event": "phase",
+            "phase": "validation",
+            "seconds": 0.11000000004423782
+          },
+          {
+            "event": "phase",
+            "phase": "solving",
+            "seconds": 0.11000000004423782
+          }
+        ]
+      }
+    }
+  ],
+  "separators_checked": 3,
+  "no_optical_queries_solved": true,
+  "physical_prism_permutations_never_used": true,
+  "source_hashes": {
+    "experiments\\recoverability_2026_11_02\\check_exchange.py": "696f92d796d13cb39d852e27e8da1a8c6557f51ebf63f8a513cfc8bd9fb668b1",
+    "risley_lattice\\recoverability_query.py": "e4a48dc9d7d0c969dfc7df76fa9de839f50d57bffe238263feb8a647622ef270"
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "precision_decimal_digits": 80,
+  "parameters": {
+    "A": "1/5",
+    "sigma": "3/13",
+    "kappa": "20/13",
+    "d": "100",
+    "Q": "2"
+  },
+  "basis": "T_i(2u^2-1) T_j((X-center)/half_range), i,j=0..4; each column normalized to Euclidean norm one",
+  "scope": "One fixed rational synthetic optical curve; no archive, optimizer, battery, or physical-family impossibility claim.",
+  "cases": [
+    {
+      "label": "33_positive_uniform_u",
+      "n_points": 33,
+      "distinct_squared_tilts": 33,
+      "output_center": "32.7293551184062135665818",
+      "output_half_range": "7.01227266714336857659012",
+      "min_output": "25.7170824512628449899917",
+      "max_output": "39.7416277855495821431719",
+      "sigma_1": "2.30055576788596758357328",
+      "sigma_24": "7.3211696250759752822904e-34",
+      "sigma_25_numeric_zero": "4.57901016385074600189041e-81",
+      "singular_values": [
+        "2.30055576788596758357328",
+        "2.22676650749424963152871",
+        "1.95714972665586554003506",
+        "1.75635621005989246623806",
+        "1.64132203129716368439969",
+        "1.5512053434263705263962",
+        "1.20540949220601526264439",
+        "0.93982526714221803364759",
+        "0.625913209434229027342215",
+        "0.0740025289947585228707912",
+        "0.0053418750406404224763894",
+        "0.000174794324318951341867748",
+        "0.00000205177479080439041268905",
+        "0.000000142625966631686784002584",
+        "7.84934628949731312275337e-11",
+        "1.55875773705825275874072e-12",
+        "7.45289163820958670883095e-16",
+        "8.70265976941766116973031e-18",
+        "1.34392645075067051659489e-19",
+        "5.46286094721151906701193e-23",
+        "1.83812516769843059711866e-24",
+        "9.07606176958319481190976e-29",
+        "2.60298438118992788478901e-31",
+        "7.3211696250759752822904e-34",
+        "4.57901016385074600189041e-81"
+      ],
+      "condition_on_nonzero_subspace": "3.14233365117816624137211e+33",
+      "unit_coefficient_residual_to_change_amplification": "1.36590196814299671582726e+33",
+      "unit_nullvector_residual": "6.10488993622425083531233e-81",
+      "coarse_matrix_lipschitz_per_normalized_output_error": "78.8976920446723248603474",
+      "coarse_gap_noise_scale_normalized_output": "9.27932038991798027865476e-36",
+      "linearized_coefficient_linf_per_output_linf": "5.55236508875437685578837e+32",
+      "example_allowance_absolute_1e_minus5_of_max_output": "0.000397416277855495821431719",
+      "example_allowance_normalized_output": "0.0000566743902754417086287008",
+      "linearized_coefficient_linf_at_example_allowance": "3.14676905991803095108777e+28",
+      "guards_min": {
+        "tir_margin": "0.466200946820014329397174",
+        "direction_denom": "0.954572634665486487851304",
+        "entry_denom": "0.969381378215210273772534",
+        "remaining_distance": "99.5788568878685137152418"
+      },
+      "physical_five_parameter_jacobian": {
+        "coordinates": [
+          "A",
+          "n",
+          "sigma",
+          "d",
+          "Q"
+        ],
+        "row_normalization": "1/sqrt(n_points), hence output RMS per unit parameter change",
+        "native_parameter_raw_output_singular_values": [
+          "123.790725164474628797725",
+          "22.5823125477990884969757",
+          "0.237787974263886559779408",
+          "0.000790695010429293505202561",
+          "0.00000261994807910796942170713"
+        ],
+        "native_condition": "47249304.7292076312517066",
+        "declared_parameter_scales": [
+          "0.31",
+          "0.5",
+          "1.0",
+          "150.0",
+          "50.0"
+        ],
+        "declared_scales_note": "Requested diagnostic coordinate scales; not a new physical prior or a certified uncertainty box.",
+        "range_scaled_output_half_range_normalized_singular_values": [
+          "19.3005762373082658156022",
+          "1.33995145371060470841992",
+          "0.0591301763872749111902443",
+          "0.00328943745259708494327779",
+          "0.000018769682687183631363293"
+        ],
+        "range_scaled_condition": "1028284.63107088862567011",
+        "scope": "High-precision local differential sensitivity only, not a finite-noise guarantee, Fisher inference, or global uniqueness test."
+      },
+      "seconds": 0.6262248000130057,
+      "interpretation": "Numerical conditioning diagnostic only. The last singular value is numerical zero, not a proof. The linearized coefficient change is not a finite-error certificate when large."
+    },
+    {
+      "label": "66_signed_pairs_uniform_magnitude",
+      "n_points": 66,
+      "distinct_squared_tilts": 33,
+      "output_center": "26.8777377602030182654499",
+      "output_half_range": "12.863890025346563877722",
+      "min_output": "14.013847734856454387728",
+      "max_output": "39.7416277855495821431719",
+      "sigma_1": "2.43180704164413712942521",
+      "sigma_24": "7.58587737208202287170855e-27",
+      "sigma_25_numeric_zero": "4.71421908319870073096387e-81",
+      "singular_values": [
+        "2.43180704164413712942521",
+        "1.85575343310929256115861",
+        "1.67837301812316747478958",
+        "1.56015017489242478619334",
+        "1.52807314443931188577327",
+        "1.31834101588394914194662",
+        "1.23599956747181464479489",
+        "1.1896691380535880785203",
+        "1.12862807126955286789319",
+        "0.878723591024064289822531",
+        "0.821354255734011465625786",
+        "0.584771643690096987022905",
+        "0.559386985146622158001424",
+        "0.000182422980443693444542629",
+        "0.000000512331593337687687832223",
+        "6.42191569052047009147263e-9",
+        "1.10660824502881566306413e-11",
+        "4.39479214245164382579344e-13",
+        "3.22302436603962437735248e-15",
+        "4.68585265981095991894597e-17",
+        "1.46569138291125150776226e-19",
+        "2.39270875970189935176265e-22",
+        "5.93046993530085933165624e-25",
+        "7.58587737208202287170855e-27",
+        "4.71421908319870073096387e-81"
+      ],
+      "condition_on_nonzero_subspace": "3.20570307476075429527986e+26",
+      "unit_coefficient_residual_to_change_amplification": "1.31823907894986128509567e+26",
+      "unit_nullvector_residual": "7.18471803508383402178435e-81",
+      "coarse_matrix_lipschitz_per_normalized_output_error": "79.277930181624439518586",
+      "coarse_gap_noise_scale_normalized_output": "9.56871269810261451659486e-29",
+      "linearized_coefficient_linf_per_output_linf": "8.62692875426296890219144e+25",
+      "example_allowance_absolute_1e_minus5_of_max_output": "0.000397416277855495821431719",
+      "example_allowance_normalized_output": "0.0000308939424289573788505254",
+      "linearized_coefficient_linf_at_example_allowance": "2665198402729171599709.78",
+      "guards_min": {
+        "tir_margin": "0.466200946820014329397174",
+        "direction_denom": "0.954572634665486487851304",
+        "entry_denom": "0.969381378215210273772534",
+        "remaining_distance": "99.5788568878685137152418"
+      },
+      "physical_five_parameter_jacobian": {
+        "coordinates": [
+          "A",
+          "n",
+          "sigma",
+          "d",
+          "Q"
+        ],
+        "row_normalization": "1/sqrt(n_points), hence output RMS per unit parameter change",
+        "native_parameter_raw_output_singular_values": [
+          "111.362897128346896834023",
+          "41.6584574457248694397744",
+          "0.389968247505127634502481",
+          "0.0109775410082333485478782",
+          "0.0000293267988613609253252351"
+        ],
+        "native_condition": "3797308.31362816677299913",
+        "declared_parameter_scales": [
+          "0.31",
+          "0.5",
+          "1.0",
+          "150.0",
+          "50.0"
+        ],
+        "declared_scales_note": "Requested diagnostic coordinate scales; not a new physical prior or a certified uncertainty box.",
+        "range_scaled_output_half_range_normalized_singular_values": [
+          "9.87804459796282186136512",
+          "1.31720184633894899714882",
+          "0.0942761448482940831002786",
+          "0.0131119336363806268174234",
+          "0.000119503927466504225249254"
+        ],
+        "range_scaled_condition": "82658.7444227014258232423",
+        "scope": "High-precision local differential sensitivity only, not a finite-noise guarantee, Fisher inference, or global uniqueness test."
+      },
+      "seconds": 1.2372930001001805,
+      "interpretation": "Numerical conditioning diagnostic only. The last singular value is numerical zero, not a proof. The linearized coefficient change is not a finite-error certificate when large."
+    }
+  ],
+  "precision_crosscheck": {
+    "decimal_digits": 110,
+    "cases": [
+      {
+        "label": "33_positive_uniform_u",
+        "sigma24_at_110_digits": "7.3211696250759752822904e-34",
+        "linearized_gain_at_110_digits": "5.55236508875437685578837e+32",
+        "sigma25_at_110_digits": "3.1667131624580995777129e-111",
+        "sigma24_matches_24_reported_digits": true,
+        "linearized_gain_matches_24_reported_digits": true,
+        "physical_singular_values_match_24_reported_digits": true
+      },
+      {
+        "label": "66_signed_pairs_uniform_magnitude",
+        "sigma24_at_110_digits": "7.58587737208202287170855e-27",
+        "linearized_gain_at_110_digits": "8.62692875426296890219144e+25",
+        "sigma25_at_110_digits": "4.35904827720848830319603e-111",
+        "sigma24_matches_24_reported_digits": true,
+        "linearized_gain_matches_24_reported_digits": true,
+        "physical_singular_values_match_24_reported_digits": true
+      }
+    ]
+  }
+}

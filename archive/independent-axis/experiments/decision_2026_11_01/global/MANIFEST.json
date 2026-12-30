@@ -1,0 +1,63 @@
+{
+  "scope": "Independent-axis original-prior, exact ideal k/20 clock. No narrow-tolerance positive result obtained.",
+  "query_encoding": "UTF-8, LF; bytes match exact backend input SHA256",
+  "query_result_bindings": [
+    {
+      "result": "actual_flat_exterior",
+      "query": "flat_exterior",
+      "sha256": "7959c69105b7f531149b84602a76d65f78ff35cd3d8a6a8ae3aa859affaf172d",
+      "matches": true
+    },
+    {
+      "result": "actual_nonflat_exterior",
+      "query": "nonflat_exterior",
+      "sha256": "29a17a8809d2ba54956af1666af80e293d27d0a8fa78f2e253ec88db5db454e4",
+      "matches": true
+    },
+    {
+      "result": "exact_compatibility_fallback",
+      "query": "exact_compatibility_fallback",
+      "sha256": "87f76e4d018be1543977184b550c48c0dfddaea5ee4afe716731ef9ef721f29a",
+      "matches": true
+    }
+  ],
+  "files": {
+    "actual_flat_exterior.json": "12fc7e39078dc133a359193f5f919d1c0f2d8374630e3358728fa395e25217f2",
+    "actual_nonflat_exterior.json": "49a0d0016080644151b8c306d52efa75fa8be51dbd88f42bcf6940c129cbfa53",
+    "beam_beyond_outside.smt2": "6c72f719d825a6947462464bb59be81c633292590c7016da54cea614319f8feb",
+    "beam_boundary_inside.smt2": "cb49caada2d5819c2730ec584fa3a56ba8b9f82b6e77023676d2a05dc9c64c41",
+    "check_global.py": "f5b42cc3c3cdb7de33ceae813027385da548c353b2d7f9c23857e9c4e0b3b44f",
+    "check_predicates.py": "9b5f6899720db25910236d2f3ba2da20f6d8196f24f76a56fc14cfc5e9640c3b",
+    "control_assertions.json": "caf6fbfe95122382922f0061d2575d513301d9fefaee90095dc9e3ba45ecf346",
+    "distance_beyond_outside.smt2": "cd02c0840aa41189543ac1b887c0a823d360a7134a0ab5d674572aa3e3edd73e",
+    "distance_boundary_inside.smt2": "6be412e674604abc75498739baabe60feabe76de7ffb18b0a9a034e8c4fe416e",
+    "exact_compatibility_fallback.json": "4539edd9873f4f2a9ea32266702e76f230297824253ed7af50a306863cf6f889",
+    "exact_compatibility_fallback.smt2": "87f76e4d018be1543977184b550c48c0dfddaea5ee4afe716731ef9ef721f29a",
+    "flat_exterior.smt2": "7959c69105b7f531149b84602a76d65f78ff35cd3d8a6a8ae3aa859affaf172d",
+    "full_record_candidate_rejection.json": "592924bbc4c3c49e63480b4f408a22c3486f0d07a6baa098b70b0a0960a41736",
+    "nonflat_exterior.smt2": "29a17a8809d2ba54956af1666af80e293d27d0a8fa78f2e253ec88db5db454e4",
+    "phase_beyond_outside.smt2": "207daaa74484a17bcec71c4398aa488552aac94718339787de57cd666030ccb3",
+    "phase_beyond_outside_extended.json": "3e7c196022296b7a342d1659231689ab830ce9f88e0b37ec6a19705422ffb8b9",
+    "phase_boundary_inside.smt2": "dc5f2bcc1371b95f206e48ee5e8eeca94ddfd324de880e5282fd48d02729ca18",
+    "positive_prior_containment.json": "0915798117101c41c9d7be8d3d9777056c06e8f08b43e092d6020599cbdf1841",
+    "predicate_checks.json": "613d63523ac713b4f67ba159fd53b5dc7bf2846df88076acb921f0956fd6e250",
+    "quarter_turn_tangent.smt2": "b28d1f36d7e7d9747b1a340db11683a7f14bf54dad420b6e307706a5081bbbb6",
+    "sixth_turn_tangent.smt2": "5a0974d92e9b64565143040fa4ddc91751f99b6d8a49c105eaac081c1cd3c254",
+    "speed_beyond_outside.smt2": "384da2485983c3eefdbcdc143c292c5091be99953b52bad13930c3a7cb1a1c3d",
+    "speed_boundary_inside.smt2": "8f4c8b692b6006f466890c692871cea14bea9106c50349c898dcbdf052b071b5",
+    "unknown_never_promotes.json": "9ae51b8265c68ecdeb75d431b69cdc7f9e0ae9079d14fd815afcdfb21309d670",
+    "wedge_beyond_outside.smt2": "4822f772c54b03367ed51c95bec44ae6fb4d331e07bfbfc909d5544c4c267535",
+    "wedge_boundary_inside.smt2": "147ef9409179f963903e1e002145b5bd35035c0857d18d58681b2b30c1cc883d"
+  },
+  "source_hashes": {
+    "risley_lattice/global_decision.py": "0a3898ac9ebcf085bf632469a57327637e9e9eb11aecf954293c75c2db9589b4",
+    "risley_lattice/decision_clock.py": "ed99e05620168b5d883cb061e098e4cfa246e9e5d9bd8abb66b2a2bc4f5ea43c",
+    "risley_lattice/exact_smt_graph.py": "8dc49da4319524bca7f94097e69b4fc53e7ac9b65d9fe456c18ba6128b1b4930",
+    "risley_lattice/exact_native_accuracy.py": "2ae1759e065f9a25e4ff87a70b0d5a9949540228029c9d703f694d438164d190",
+    "risley_lattice/exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+    "risley_lattice/exact_real_backend.py": "5eb0a3ae4e282792593c6b734a4fe57137cb6b91153d30286131545022bffc07",
+    "risley_lattice/fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+    "risley_lattice/ivx.py": "1660e66726502a2cca811da006f06ba767d95ed228a7d48cfc538a2a1acd8f8b"
+  },
+  "all_query_hashes_match": true
+}

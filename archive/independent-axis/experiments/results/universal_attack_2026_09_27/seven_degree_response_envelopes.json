@@ -1,0 +1,149 @@
+{
+  "status": "PASS",
+  "checks": 69,
+  "check_names": [
+    "native binary64 glass prior contained in rational proof interval",
+    "exact retained source gain floor",
+    "face cosine lower comparison",
+    "stage 1 Delta upper bound",
+    "stage 1 eta denominator positive",
+    "stage 2 Delta upper bound",
+    "stage 2 eta denominator positive",
+    "stage 3 Delta upper bound",
+    "stage 3 eta denominator positive",
+    "wedge derivative uses correlated v over R",
+    "plate derivative keeps index/root identity before bounds",
+    "unsquared backward angular adjoint identity",
+    "full position wedge response identity",
+    "raw bound 1 affine with positive geometry coefficients",
+    "raw bound 1 complete geometry rectangle maximum",
+    "raw response 1 strict rounded upper bound",
+    "source-relative response 1 strict rounded upper bound",
+    "raw bound 2 affine with positive geometry coefficients",
+    "raw bound 2 complete geometry rectangle maximum",
+    "raw response 2 strict rounded upper bound",
+    "source-relative response 2 strict rounded upper bound",
+    "raw bound 3 affine with positive geometry coefficients",
+    "raw bound 3 complete geometry rectangle maximum",
+    "raw response 3 strict rounded upper bound",
+    "source-relative response 3 strict rounded upper bound",
+    "exact common factor response 1",
+    "exact common factor response 2",
+    "exact common factor response 3",
+    "first negative-term coefficient",
+    "second negative-term coefficient",
+    "chi1 deficit nonnegative at all piece endpoints",
+    "chi1 convex deficit endpoint maximum",
+    "chi1 exact lower envelope",
+    "chi1 upper numerator affine increasing",
+    "chi1 rounded upper envelope",
+    "chi2 deficit nonnegative at all piece endpoints",
+    "chi2 convex deficit endpoint maximum",
+    "chi2 exact lower envelope",
+    "chi2 upper numerator affine increasing",
+    "chi2 rounded upper envelope",
+    "chi3 deficit nonnegative at all piece endpoints",
+    "chi3 convex deficit endpoint maximum",
+    "chi3 exact lower envelope",
+    "chi3 upper numerator affine increasing",
+    "chi3 rounded upper envelope",
+    "naive positive-numerator substitution would be false",
+    "generic signed numerator lower rule h=1/10 x=-3",
+    "generic signed numerator lower rule h=1/10 x=0",
+    "generic signed numerator lower rule h=1/10 x=2",
+    "generic signed numerator lower rule h=1 x=-3",
+    "generic signed numerator lower rule h=1 x=0",
+    "generic signed numerator lower rule h=1 x=2",
+    "common weight 1 lower exact fraction",
+    "common weight 1 upper exact fraction",
+    "common weight 1 positive ordered interval",
+    "common weight 2 lower exact fraction",
+    "common weight 2 upper exact fraction",
+    "common weight 2 positive ordered interval",
+    "common weight 3 lower exact fraction",
+    "common weight 3 upper exact fraction",
+    "common weight 3 positive ordered interval",
+    "shared positive factor interval",
+    "formal mixed-sign increment belongs to effective-sine difference range",
+    "common-factor mixed-sign cone certifies positive margin",
+    "independent response windows do not certify same formal increment",
+    "common-factor lower secant margin is positive",
+    "generic common positive averaging retains coordinate 1",
+    "generic common positive averaging retains coordinate 2",
+    "generic common positive averaging retains coordinate 3"
+  ],
+  "scope": "Free algebra and whole-domain scalar bounds only; the increment fixture is nonoptical.",
+  "optical_states": 0,
+  "optical_records": 0,
+  "optical_expression_evaluations": 0,
+  "optical_derivative_boxes": 0,
+  "optical_forward_calls": 0,
+  "raw_response_upper": [
+    49,
+    44,
+    56
+  ],
+  "source_relative_upper": [
+    125,
+    112,
+    143
+  ],
+  "exact_raw_upper": [
+    "5697665868158611890609932941/116938329310854405056102400",
+    "223793974010663823421/5143240516829184000",
+    "80819505331/1453326336"
+  ],
+  "common_factor": "Phi=1/(G3*v3^3)",
+  "common_factor_bounds": [
+    "512/1331",
+    "446192623331875/11132555231232"
+  ],
+  "common_weight_lower": [
+    "32/175",
+    "294912/3129875",
+    "2717908992/43470833875"
+  ],
+  "common_weight_upper": [
+    "3168/721",
+    "3740/707",
+    "16940/3609"
+  ],
+  "chi_lower": [
+    "2/3",
+    "2/5",
+    "1/3"
+  ],
+  "chi_upper": [
+    "33/8",
+    "10/3",
+    "5/3"
+  ],
+  "exact_chi_lower_envelope": [
+    "1226294196781/1814180659200",
+    "3635578021/8257536000",
+    "1249903/3584000"
+  ],
+  "exact_chi_upper_envelope": [
+    "240796951935599/59263234867200",
+    "443214218873/134873088000",
+    "5918097/3584000"
+  ],
+  "formal_increment": [
+    "1/100",
+    "-1/4000",
+    "0"
+  ],
+  "formal_cone_margin": "1789/3535000",
+  "independent_window_margin": "-6077/218750",
+  "joint_covariance_proved": false,
+  "general_seven_degree_inverse_proved": false,
+  "sources": {
+    "paper/SEVEN_DEGREE_RESPONSE_ENVELOPES_2026_09_27.md": "4b8aa87c1313d760b7a8da26c26cb2739bbbaf01628b776baf0c7cb6e8b1b122",
+    "experiments/seven_degree_response_envelopes_2026_09_27.py": "0cd55115e0a2defe3d7c391f975b75e32988a80b14607a1e3ce8fa93bf0812bd",
+    "paper/SEVEN_DEGREE_RESPONSE_RATIOS_2026_09_27.md": "35f7692324afc5e08c452fbf4048838e012ceaaf1781e11e2495b3fc22533c74",
+    "paper/SEVEN_DEGREE_RESPONSE_RATIOS_INDEPENDENT_AUDIT_2026_09_27.md": "75389efe11631c575e4b565b175880d2a73b761d0ccba36a9ead4ce4dfe126ad",
+    "paper/SEVEN_DEGREE_GAIN_REFINEMENT_2026_09_27.md": "08a8fc8284e01debf6affc13dc575ed1dfef515059960a10ea15694bc1d8ddea",
+    "paper/SEVEN_DEGREE_RESEARCH_2026_09_27.md": "db0da101694964ff7e5c12c11ff597c83e65ed2efbb4aff6180193b7de154f3b",
+    "paper/T5_ROTOR_ORDERING_VERDICT_2026_09_18.md": "271cece7b52a5fa487be72b9053565749fc5329b0322dd5ef87b254c4372a997"
+  }
+}

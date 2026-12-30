@@ -1,0 +1,55 @@
+{
+  "case": 162450,
+  "seed0": 424242,
+  "input_npz": "162450.inputs.npz",
+  "input_npz_sha256": "f6613df7b5a2751c0b7b5b08324a046bc7b8af145f73fcb6e481baf9e1a78d98",
+  "arrays": {
+    "x0": {
+      "sha256": "a219920ff09533b7687e13f5d008db40b15d2f882a2a740b532fb91c0cb1d83c",
+      "shape": [
+        18
+      ],
+      "dtype": "float64"
+    },
+    "observations": {
+      "sha256": "f671d6ddc880eac70d37e8a4dbcba00e19d40824df9d4bdae4264e7a1c4e8441",
+      "shape": [
+        1600,
+        2
+      ],
+      "dtype": "float64"
+    }
+  },
+  "truth_file": "162450.truth.json",
+  "truth_sha256": "69bebb4d6ac81f1b82a9fad525288be193f90e608821996a9e4c6c96a7cb305e",
+  "original_archived_mse": 8.628419199696039e-05,
+  "original_archived_error": 17.108119615854925,
+  "source_member": "results/atlas4/sweep_adaptive_atlas4_0162450.jsonl",
+  "source_line": 1,
+  "archive_source": "C:\\Users\\josep\\.codex\\visualizations\\2026\\09\\15\\01a0a318-de6d-7990-bd5a-b7352ee3b92f\\lisa-raw-audit\\unresolved_cases.jsonl",
+  "n_points": 1600,
+  "time_limit": 80.0,
+  "native_tolerance": 0.001,
+  "worker_hard_wall_seconds": 90,
+  "worker_computation_budget_seconds": 75,
+  "selection": "Among extracted original archived failures with preexisting certified_admissible classification, finite final x18 and min absolute estimated wedge strictly below0.01 degrees, exclude all case IDs in prior top-level result/probe JSONLs except population local-identifiability records, plus replay/follow-up records and320811. Sort ascending SHA256 of ASCII physical-weak-pilot-v1:<seed>:<case>, then case ID. Take first3.",
+  "protocol": "Physical weak-prism dictionary, <=1121 signed-frequency grid, <=5 scalar refinements/candidates; all18 release via existing exact-model completion",
+  "observation_provenance": "Regenerated synthetic observation with current case_at/vec2pat; original cloud observation array/revision unavailable",
+  "truth_enters_worker": false,
+  "source_hashes": {
+    "risley_lattice/model.py": "4422748bd8b979c75503191f1fe44ec336b457a24bd48ecb50bcc6af78b34d8e",
+    "reverse_problem_v2/core.py": "7e25bc358413cabc991b970624fc9125f63b8266b0b922e104d69930dfa2c4a6",
+    "experiments/full18_targeted_recovery.py": "7e713a7a418c820fc5fe9e646844392641faba5cf8235a53d9bd21836658f854",
+    "experiments/physical_weak_pilot.py": "bf6a277b83ba6ad6dc729be8613c6f591148b7aa828caff155824d2e87e791b4"
+  },
+  "selection_manifest": "physical_weak_pilot_manifest.json",
+  "selection_manifest_sha256": "72237a1c923e41b8fceeb4253edea9864cf505a075b7d784ee0cd2ad23411241",
+  "selection_uses_preexisting_truth_side_physical_classification": true,
+  "selection_uses_true_parameter_values_or_stored_errors": false,
+  "pilot_case_ids": [
+    162450,
+    316177,
+    428374
+  ],
+  "frozen_algorithm_sha256": "81abff74a0a66d7df929642e42c5e3115a5b630cfbcb154dd24df5c621ce67bc"
+}

@@ -1,0 +1,640 @@
+{
+  "ok": true,
+  "elapsed_seconds": 2.0966394999995828,
+  "hard_budget_seconds": 180,
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.3.5",
+  "blas_threads": 1,
+  "graph_statistics": [
+    {
+      "samples": 1,
+      "dt": [
+        1,
+        20
+      ],
+      "quadratic_rotors": false,
+      "variables": 164,
+      "physical_variables": 18,
+      "auxiliary_variables": 146,
+      "equalities": 173,
+      "branch_inequalities": 49,
+      "prior_intervals": 18,
+      "observations": 2,
+      "maximum_degree": 3,
+      "degree_histogram": {
+        "2": 135,
+        "3": 6,
+        "1": 81
+      },
+      "monomials": 538,
+      "largest_constraint_variable_support": 7,
+      "polynomial_coefficients": "exact rational",
+      "prior_endpoint_representation": "exact rational/tan(pi*rational) descriptors",
+      "observation_constraints_included": false,
+      "exact_structure_sha256": "26a61020539711a306ca9733f3949e54f430019378d456bbbd0fda2fc99e0b72"
+    },
+    {
+      "samples": 4,
+      "dt": [
+        1,
+        20
+      ],
+      "quadratic_rotors": false,
+      "variables": 560,
+      "physical_variables": 18,
+      "auxiliary_variables": 542,
+      "equalities": 650,
+      "branch_inequalities": 175,
+      "prior_intervals": 18,
+      "observations": 8,
+      "maximum_degree": 3,
+      "degree_histogram": {
+        "2": 504,
+        "3": 24,
+        "1": 297
+      },
+      "monomials": 2053,
+      "largest_constraint_variable_support": 7,
+      "polynomial_coefficients": "exact rational",
+      "prior_endpoint_representation": "exact rational/tan(pi*rational) descriptors",
+      "observation_constraints_included": false,
+      "exact_structure_sha256": "f2e4d5843bb512490990d7b6905818c9acd74a9b6fc70d56e5847969bd4879dc"
+    },
+    {
+      "samples": 40,
+      "dt": [
+        1,
+        20
+      ],
+      "quadratic_rotors": false,
+      "variables": 5312,
+      "physical_variables": 18,
+      "auxiliary_variables": 5294,
+      "equalities": 6374,
+      "branch_inequalities": 1687,
+      "prior_intervals": 18,
+      "observations": 80,
+      "maximum_degree": 3,
+      "degree_histogram": {
+        "2": 4932,
+        "3": 240,
+        "1": 2889
+      },
+      "monomials": 20233,
+      "largest_constraint_variable_support": 7,
+      "polynomial_coefficients": "exact rational",
+      "prior_endpoint_representation": "exact rational/tan(pi*rational) descriptors",
+      "observation_constraints_included": false,
+      "exact_structure_sha256": "5af92c577c9329dc09cb147d821dca94ebcc0e88da2549e0d4312ebb9a04ef2c"
+    },
+    {
+      "samples": 1,
+      "dt": [
+        1,
+        20
+      ],
+      "quadratic_rotors": true,
+      "variables": 176,
+      "physical_variables": 18,
+      "auxiliary_variables": 158,
+      "equalities": 185,
+      "branch_inequalities": 49,
+      "prior_intervals": 18,
+      "observations": 2,
+      "maximum_degree": 2,
+      "degree_histogram": {
+        "2": 153,
+        "1": 81
+      },
+      "monomials": 571,
+      "largest_constraint_variable_support": 7,
+      "polynomial_coefficients": "exact rational",
+      "prior_endpoint_representation": "exact rational/tan(pi*rational) descriptors",
+      "observation_constraints_included": false,
+      "exact_structure_sha256": "69b4cc87cbf7ccdb8ce2fd86f562a0b359d6c293e5340f1bc22c1d5ac8059c1a"
+    },
+    {
+      "samples": 4,
+      "dt": [
+        1,
+        20
+      ],
+      "quadratic_rotors": true,
+      "variables": 572,
+      "physical_variables": 18,
+      "auxiliary_variables": 554,
+      "equalities": 662,
+      "branch_inequalities": 175,
+      "prior_intervals": 18,
+      "observations": 8,
+      "maximum_degree": 2,
+      "degree_histogram": {
+        "2": 540,
+        "1": 297
+      },
+      "monomials": 2050,
+      "largest_constraint_variable_support": 7,
+      "polynomial_coefficients": "exact rational",
+      "prior_endpoint_representation": "exact rational/tan(pi*rational) descriptors",
+      "observation_constraints_included": false,
+      "exact_structure_sha256": "b4d51d76c7934c0dedf50cd489b35172ba4bbe43d77c881a25d3f472261c6c6c"
+    },
+    {
+      "samples": 40,
+      "dt": [
+        1,
+        20
+      ],
+      "quadratic_rotors": true,
+      "variables": 5324,
+      "physical_variables": 18,
+      "auxiliary_variables": 5306,
+      "equalities": 6386,
+      "branch_inequalities": 1687,
+      "prior_intervals": 18,
+      "observations": 80,
+      "maximum_degree": 2,
+      "degree_histogram": {
+        "2": 5184,
+        "1": 2889
+      },
+      "monomials": 19798,
+      "largest_constraint_variable_support": 7,
+      "polynomial_coefficients": "exact rational",
+      "prior_endpoint_representation": "exact rational/tan(pi*rational) descriptors",
+      "observation_constraints_included": false,
+      "exact_structure_sha256": "9bab4442971e585fc441f357879573ef9bd973916285e5a1622d6ce0f2fb9edd"
+    }
+  ],
+  "comparisons": [
+    {
+      "case": "fixed_regular",
+      "theta_native": [
+        2.7,
+        -1.2,
+        0.45,
+        8.0,
+        -6.0,
+        10.0,
+        3.0,
+        -5.0,
+        7.0,
+        1.47,
+        1.58,
+        1.66,
+        120.0,
+        6.0,
+        1.0,
+        -2.0,
+        0.5,
+        -0.4
+      ],
+      "samples": 40,
+      "graph_modes": {
+        "False": {
+          "diagnostic": {
+            "max_absolute_equality_residual": 7.105427357601002e-15,
+            "max_scaled_equality_residual": 2.844946500601963e-16,
+            "worst_scaled_equation": "ray_0_39_5:unit",
+            "positive_branch_min": 0.9217717637802567,
+            "nongrazing_absolute_min": 0.9670090369153754,
+            "failed_branches": [],
+            "numeric_prior_violation": 0.0,
+            "floating_diagnostics_only": true,
+            "accuracy_certified": false
+          },
+          "sup_difference_from_interval_model_midpoint": 7.815970093361102e-14,
+          "sup_difference_from_canonical": 6.054712287095754e-11
+        },
+        "True": {
+          "diagnostic": {
+            "max_absolute_equality_residual": 7.105427357601002e-15,
+            "max_scaled_equality_residual": 2.801578413702543e-16,
+            "worst_scaled_equation": "ray_0_16_5:unit",
+            "positive_branch_min": 0.9217717637802568,
+            "nongrazing_absolute_min": 0.9670090369153755,
+            "failed_branches": [],
+            "numeric_prior_violation": 0.0,
+            "floating_diagnostics_only": true,
+            "accuracy_certified": false
+          },
+          "sup_difference_from_interval_model_midpoint": 7.815970093361102e-14,
+          "sup_difference_from_canonical": 6.054712287095754e-11
+        }
+      },
+      "sup_difference_between_graph_encodings": 2.1316282072803006e-14,
+      "interval_model_value_radius_max": 1.6196593622892163e-11,
+      "canonical_vs_interval_midpoint_sup": 6.053824108676054e-11,
+      "interval_model_physical_margins": {
+        "tir": 0.8496631845024969,
+        "fwd": 0.9670090369153169,
+        "graze": 0.9864915478590829
+      },
+      "scope": "Numerical encoding/parity check; no parameter recovery or exact-root certificate"
+    },
+    {
+      "case": "zero_first_wedge",
+      "theta_native": [
+        2.7,
+        -1.2,
+        0.45,
+        0.0,
+        -6.0,
+        10.0,
+        3.0,
+        -5.0,
+        7.0,
+        1.47,
+        1.58,
+        1.66,
+        120.0,
+        6.0,
+        1.0,
+        -2.0,
+        0.5,
+        -0.4
+      ],
+      "samples": 40,
+      "graph_modes": {
+        "False": {
+          "diagnostic": {
+            "max_absolute_equality_residual": 7.105427357601002e-15,
+            "max_scaled_equality_residual": 3.050944913374209e-16,
+            "worst_scaled_equation": "ray_1_2_5:unit",
+            "positive_branch_min": 0.9327317814733463,
+            "nongrazing_absolute_min": 0.9790668651507235,
+            "failed_branches": [],
+            "numeric_prior_violation": 0.0,
+            "floating_diagnostics_only": true,
+            "accuracy_certified": false
+          },
+          "sup_difference_from_interval_model_midpoint": 3.885780586188048e-14,
+          "sup_difference_from_canonical": 3.369482470816365e-11
+        },
+        "True": {
+          "diagnostic": {
+            "max_absolute_equality_residual": 7.105427357601002e-15,
+            "max_scaled_equality_residual": 3.059618530754093e-16,
+            "worst_scaled_equation": "ray_1_2_5:unit",
+            "positive_branch_min": 0.9327317814733465,
+            "nongrazing_absolute_min": 0.9790668651507235,
+            "failed_branches": [],
+            "numeric_prior_violation": 0.0,
+            "floating_diagnostics_only": true,
+            "accuracy_certified": false
+          },
+          "sup_difference_from_interval_model_midpoint": 4.3298697960381105e-14,
+          "sup_difference_from_canonical": 3.369304835132425e-11
+        }
+      },
+      "sup_difference_between_graph_encodings": 2.1316282072803006e-14,
+      "interval_model_value_radius_max": 7.378282374390172e-12,
+      "canonical_vs_interval_midpoint_sup": 3.369482470816365e-11,
+      "interval_model_physical_margins": {
+        "tir": 0.8699885761704148,
+        "fwd": 0.9790668651506933,
+        "graze": 0.9908862699092715
+      },
+      "scope": "Numerical encoding/parity check; no parameter recovery or exact-root certificate"
+    },
+    {
+      "case": "exact_same_signed_collision",
+      "theta_native": [
+        2.7,
+        0.45,
+        0.45,
+        8.0,
+        -6.0,
+        10.0,
+        3.0,
+        -5.0,
+        7.0,
+        1.47,
+        1.58,
+        1.66,
+        120.0,
+        6.0,
+        1.0,
+        -2.0,
+        0.5,
+        -0.4
+      ],
+      "samples": 40,
+      "graph_modes": {
+        "False": {
+          "diagnostic": {
+            "max_absolute_equality_residual": 7.105427357601002e-15,
+            "max_scaled_equality_residual": 3.220226565465349e-16,
+            "worst_scaled_equation": "ray_0_16_5:unit",
+            "positive_branch_min": 0.9505472571637998,
+            "nongrazing_absolute_min": 0.986727625306032,
+            "failed_branches": [],
+            "numeric_prior_violation": 0.0,
+            "floating_diagnostics_only": true,
+            "accuracy_certified": false
+          },
+          "sup_difference_from_interval_model_midpoint": 5.861977570020827e-14,
+          "sup_difference_from_canonical": 5.607780906302651e-11
+        },
+        "True": {
+          "diagnostic": {
+            "max_absolute_equality_residual": 7.105427357601002e-15,
+            "max_scaled_equality_residual": 3.2204208536476255e-16,
+            "worst_scaled_equation": "ray_0_16_5:unit",
+            "positive_branch_min": 0.9505472571638,
+            "nongrazing_absolute_min": 0.986727625306032,
+            "failed_branches": [],
+            "numeric_prior_violation": 0.0,
+            "floating_diagnostics_only": true,
+            "accuracy_certified": false
+          },
+          "sup_difference_from_interval_model_midpoint": 5.861977570020827e-14,
+          "sup_difference_from_canonical": 5.607780906302651e-11
+        }
+      },
+      "sup_difference_between_graph_encodings": 2.842170943040401e-14,
+      "interval_model_value_radius_max": 1.3251788071807488e-11,
+      "canonical_vs_interval_midpoint_sup": 5.6057380959373404e-11,
+      "interval_model_physical_margins": {
+        "tir": 0.9035400881015736,
+        "fwd": 0.9867276253060108,
+        "graze": 0.9933521202480969
+      },
+      "scope": "Numerical encoding/parity check; no parameter recovery or exact-root certificate"
+    },
+    {
+      "case": "exact_opposite_signed_collision",
+      "theta_native": [
+        2.7,
+        -0.45,
+        0.45,
+        8.0,
+        -6.0,
+        10.0,
+        3.0,
+        -5.0,
+        7.0,
+        1.47,
+        1.58,
+        1.66,
+        120.0,
+        6.0,
+        1.0,
+        -2.0,
+        0.5,
+        -0.4
+      ],
+      "samples": 40,
+      "graph_modes": {
+        "False": {
+          "diagnostic": {
+            "max_absolute_equality_residual": 7.105427357601002e-15,
+            "max_scaled_equality_residual": 2.6584637269344564e-16,
+            "worst_scaled_equation": "ray_0_16_5:unit",
+            "positive_branch_min": 0.9044418928071758,
+            "nongrazing_absolute_min": 0.9617845589556232,
+            "failed_branches": [],
+            "numeric_prior_violation": 0.0,
+            "floating_diagnostics_only": true,
+            "accuracy_certified": false
+          },
+          "sup_difference_from_interval_model_midpoint": 8.171241461241152e-14,
+          "sup_difference_from_canonical": 5.8044236084242584e-11
+        },
+        "True": {
+          "diagnostic": {
+            "max_absolute_equality_residual": 7.105427357601002e-15,
+            "max_scaled_equality_residual": 2.6714741530042824e-16,
+            "worst_scaled_equation": "ray_1_37_5:unit",
+            "positive_branch_min": 0.9044418928071759,
+            "nongrazing_absolute_min": 0.9617845589556233,
+            "failed_branches": [],
+            "numeric_prior_violation": 0.0,
+            "floating_diagnostics_only": true,
+            "accuracy_certified": false
+          },
+          "sup_difference_from_interval_model_midpoint": 8.171241461241152e-14,
+          "sup_difference_from_canonical": 5.8044236084242584e-11
+        }
+      },
+      "sup_difference_between_graph_encodings": 1.4210854715202004e-14,
+      "interval_model_value_radius_max": 1.7932356409440903e-11,
+      "canonical_vs_interval_midpoint_sup": 5.803357794320618e-11,
+      "interval_model_physical_margins": {
+        "tir": 0.8180151374645473,
+        "fwd": 0.9617845589555549,
+        "graze": 0.9840385905360034
+      },
+      "scope": "Numerical encoding/parity check; no parameter recovery or exact-root certificate"
+    },
+    {
+      "case": "723421_saved_ambiguity_endpoint_a",
+      "theta_native": [
+        -2.9824678287434994,
+        -0.9681377337307459,
+        -0.7378729111522108,
+        3.4095935838592955e-06,
+        -8.355716934763432,
+        10.45829847108679,
+        -14.940851138610988,
+        -7.6231564660428806,
+        4.620086665322755,
+        1.505116822583683,
+        1.452979325445902,
+        1.6272137952913266,
+        193.0116968428647,
+        8.751831822917918,
+        -0.7003203695686943,
+        -20.124971150366797,
+        -2.5163492618664303,
+        1.5601681207854812
+      ],
+      "samples": 40,
+      "graph_modes": {
+        "False": {
+          "diagnostic": {
+            "max_absolute_equality_residual": 2.1316282072803006e-14,
+            "max_scaled_equality_residual": 3.2431197484472646e-16,
+            "worst_scaled_equation": "ray_0_36_3:unit",
+            "positive_branch_min": 0.7234371822157933,
+            "nongrazing_absolute_min": 0.835125285067396,
+            "failed_branches": [],
+            "numeric_prior_violation": 0.0,
+            "floating_diagnostics_only": true,
+            "accuracy_certified": false
+          },
+          "sup_difference_from_interval_model_midpoint": 1.9895196601282805e-13,
+          "sup_difference_from_canonical": 2.2718111836184107e-09
+        },
+        "True": {
+          "diagnostic": {
+            "max_absolute_equality_residual": 2.1316282072803006e-14,
+            "max_scaled_equality_residual": 3.122502256758254e-16,
+            "worst_scaled_equation": "ray_1_34_1:unit",
+            "positive_branch_min": 0.7234371822157935,
+            "nongrazing_absolute_min": 0.8351252850673963,
+            "failed_branches": [],
+            "numeric_prior_violation": 0.0,
+            "floating_diagnostics_only": true,
+            "accuracy_certified": false
+          },
+          "sup_difference_from_interval_model_midpoint": 8.526512829121202e-14,
+          "sup_difference_from_canonical": 2.271825394473126e-09
+        }
+      },
+      "sup_difference_between_graph_encodings": 1.1368683772161603e-13,
+      "interval_model_value_radius_max": 7.302342267858058e-11,
+      "canonical_vs_interval_midpoint_sup": 2.2718147363320895e-09,
+      "interval_model_physical_margins": {
+        "tir": 0.5233613566121252,
+        "fwd": 0.8351252850672208,
+        "graze": 0.9519817867510972
+      },
+      "scope": "Numerical encoding/parity check; no parameter recovery or exact-root certificate"
+    }
+  ],
+  "zero_wedge_speed_phase_invariance_sup": 0.0,
+  "negative_root_control": {
+    "root_equation_absolute_residual": 1.5981140022436335e-16,
+    "rejected_by_positive_branch": true,
+    "failed_branches": [
+      "ray_0_0_0_chi:positive"
+    ]
+  },
+  "rational_observation_constraints": {
+    "count": 160,
+    "exact_fraction_inputs_preserved": true,
+    "degree": 1
+  },
+  "timing_contract": {
+    "graph": "Exact rational t_k=k/20",
+    "reference": "fmodel np.arange(0,2,.05)",
+    "decimal_float_argument_maps_to": [
+      1,
+      20
+    ],
+    "explicit_binary_fraction_argument_maps_to": [
+      3602879701896397,
+      72057594037927936
+    ],
+    "exact_step_difference": [
+      1,
+      360287970189639680
+    ],
+    "maximum_exact_timestamp_difference": [
+      1,
+      5629499534213120
+    ],
+    "maximum_exact_timestamp_difference_as_float": 1.7763568394002506e-16,
+    "timing_error_allowance_certified": false
+  },
+  "glass_prior_contract": {
+    "graph": "Exact rational 13/10 <= n_i <= 9/5",
+    "model": "Stored binary64 LO/HI endpoints differ from the exact decimal endpoints",
+    "exact_endpoint_controls": [
+      {
+        "native_coordinate": 9,
+        "graph_lower": [
+          13,
+          10
+        ],
+        "graph_upper": [
+          9,
+          5
+        ],
+        "binary64_model_lower": [
+          5854679515581645,
+          4503599627370496
+        ],
+        "binary64_model_upper": [
+          8106479329266893,
+          4503599627370496
+        ],
+        "model_minus_graph_lower": [
+          1,
+          22517998136852480
+        ],
+        "model_minus_graph_upper": [
+          1,
+          22517998136852480
+        ],
+        "binary64_upper_outside_exact_graph_prior": true
+      },
+      {
+        "native_coordinate": 10,
+        "graph_lower": [
+          13,
+          10
+        ],
+        "graph_upper": [
+          9,
+          5
+        ],
+        "binary64_model_lower": [
+          5854679515581645,
+          4503599627370496
+        ],
+        "binary64_model_upper": [
+          8106479329266893,
+          4503599627370496
+        ],
+        "model_minus_graph_lower": [
+          1,
+          22517998136852480
+        ],
+        "model_minus_graph_upper": [
+          1,
+          22517998136852480
+        ],
+        "binary64_upper_outside_exact_graph_prior": true
+      },
+      {
+        "native_coordinate": 11,
+        "graph_lower": [
+          13,
+          10
+        ],
+        "graph_upper": [
+          9,
+          5
+        ],
+        "binary64_model_lower": [
+          5854679515581645,
+          4503599627370496
+        ],
+        "binary64_model_upper": [
+          8106479329266893,
+          4503599627370496
+        ],
+        "model_minus_graph_lower": [
+          1,
+          22517998136852480
+        ],
+        "model_minus_graph_upper": [
+          1,
+          22517998136852480
+        ],
+        "binary64_upper_outside_exact_graph_prior": true
+      }
+    ],
+    "floating_witness_diagnostics_do_not_certify_exact_endpoint_membership": true
+  },
+  "source_sha256": {
+    "risley_lattice/algebraic_graph.py": "900bbeff4c091fe035cb865296faa3db96ce4acbf8bd402cd18477255113550e",
+    "experiments/algebraic_graph_check.py": "6cda85cebf2adf0b818de30614187ea6df795219ffe068d76c0fdd533168c1b6",
+    "risley_lattice/fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+    "risley_lattice/ivx.py": "1660e66726502a2cca811da006f06ba767d95ed228a7d48cfc538a2a1acd8f8b",
+    "risley_lattice/model.py": "4422748bd8b979c75503191f1fe44ec336b457a24bd48ecb50bcc6af78b34d8e",
+    "reverse_problem_v2/core.py": "7e25bc358413cabc991b970624fc9125f63b8266b0b922e104d69930dfa2c4a6"
+  },
+  "saved_witness_input_sha256": "730899701ead3e96e43535789d34d5e8a09b08c67b7c32e2150b24f9e2cb6b14",
+  "scope": {
+    "polynomial_supports_and_coefficients": "Exact rational structural encoding",
+    "algebraic_prior_endpoints": "Exact symbolic descriptors; root isolation not implemented",
+    "witness_and_residuals": "Floating-point diagnostic calculations, not certified exact roots",
+    "physical_parity_reference": "Existing interval model, sharing its arithmetic assumptions",
+    "recovery_runs": 0,
+    "population_runs": 0,
+    "new_inverse_solver": false
+  }
+}

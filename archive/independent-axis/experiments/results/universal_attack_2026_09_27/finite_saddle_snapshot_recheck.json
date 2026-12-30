@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "Independent signed-position target envelope",
+      "passed": true,
+      "target_coordinate_absolute_upper": "2699/9"
+    },
+    {
+      "name": "Final outgoing sine cap follows before position propagation",
+      "passed": true
+    },
+    {
+      "name": "Exponential-series chain-rule majorants fit every advertised path derivative",
+      "passed": true,
+      "exact_bounds": [
+        "7",
+        "1040",
+        "68969",
+        "35474337/8",
+        "4744654573/16"
+      ]
+    },
+    {
+      "name": "Independent square-series objective fourth derivative",
+      "passed": true,
+      "exact_bound": "62161200000000"
+    },
+    {
+      "name": "Per-axis RMS noise gives the advertised mixed-curvature envelope",
+      "passed": true,
+      "sum_squared_times": "26467/4",
+      "factor_per_K_eta": "79376/441"
+    },
+    {
+      "name": "RMS coordinate errors are small enough for the residual envelope",
+      "passed": true
+    },
+    {
+      "name": "Deterministic phase-pair gap survives either noise convention",
+      "passed": true
+    },
+    {
+      "name": "Rational direction has extra curvature reserve",
+      "passed": true
+    },
+    {
+      "name": "Finite-precision trial comparison can retain the stated decrease",
+      "passed": true,
+      "existence_decrease_with_reserve": "17/9600000000000000",
+      "trial_difference_interval_width": "1/4800000000000000",
+      "selected_trial_certified_decrease_lower": "1/640000000000000"
+    },
+    {
+      "name": "Weaker quarter-curvature bound alone needs its comparison loss stated",
+      "passed": true
+    }
+  ],
+  "source_sha256": {
+    "experiments\\finite_saddle_escape_independent_audit_2026_09_27.py": "17ca80af587f9c5b67701c3df3bacf704249d51370359d92ae8637e5e78ea0e1",
+    "experiments\\finite_saddle_escape_control_2026_09_27.py": "567d58aa467e7ed858309ba2bea8e5ad1a551616eaf10022ef0f3b633259bb45",
+    "paper\\FINITE_FEASIBLE_SADDLE_ESCAPE_2026_09_27.md": "b9c9626dc9a9e002a377a25afa83d0fcf85efe8e7a9f03e66bed338ec11f2622",
+    "paper\\FINITE_SADDLE_ESCAPE_INDEPENDENT_AUDIT_2026_09_27.md": "80c2db298ec02d638901132eb37822313b7e6d252ccece252e0c698cb97e4f10",
+    "experiments\\finite_saddle_snapshot_recheck_2026_09_27.py": "5f25d79f55c6781a32cf738ba3d1e1f35c04d60725e9c1e8da62d42465c38ad9"
+  },
+  "optical_records_evaluated": 0,
+  "optical_forward_calls": 0,
+  "full18_recovery_proved": false,
+  "historical_report_preserved": "experiments\\results\\constructive_turbo_2026_09_27\\finite_saddle_escape_independent_audit.json",
+  "historical_report_sha256": "14eea89f50106b0099bbf0000e3d4672e5abf89b3fcb94d610c9e60a66fd7882",
+  "scope": "Unchanged independent scalar audit rerun with current note hash; no optical evaluation"
+}

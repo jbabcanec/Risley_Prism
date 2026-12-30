@@ -1,0 +1,311 @@
+{
+  "passed": true,
+  "scope": "independent-axis wrapper integration on three selected development controls",
+  "blind_recovery_rate_evidence": false,
+  "truth_usage": "observation generation and scoring after wrapper execution only",
+  "mock_policy": "only solve18 candidate discovery is mocked; refinement and assessment are real",
+  "eta": 1e-08,
+  "native_scoring_tolerance": 0.001,
+  "certificate_requested": false,
+  "source_sha256_at_start": {
+    "risley_lattice/recover.py": "e9669b085072599e0dfcbfd0152493f83a557e166439cb5de57682667843e46f",
+    "risley_lattice/precision.py": "80233fd353bc9d4ccba1e9e76ba9cf758886eb05efa0c5e372ee9e21514ea1d1",
+    "risley_lattice/solve.py": "40136ea33bf4b6c205b1dec3d694f38ac3795b410ea7e32bd55a591460fb2557",
+    "risley_lattice/model.py": "4422748bd8b979c75503191f1fe44ec336b457a24bd48ecb50bcc6af78b34d8e",
+    "risley_lattice/fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+    "risley_lattice/separable.py": "a4e60662ad8659ad823b00d2b9c80117e89a3924108b8ee08b1637487c982119",
+    "experiments/solver_finish_2026_11_01/recovery_checks.py": "ab8882dad9e11907ecf7eb4e8e5abd6529a416be58575a7f80d39aab7823de36",
+    "experiments/solver_finish_2026_11_01/agent_completion/polish_probe.py": "4613f2eef45a76410d3e68cf7b44a0baf4d60926f83498b8884b7614a35a1321",
+    "experiments/solver_finish_2026_11_01/precision_integration_checks.py": "74a34cf9e669c4d4fd0bd01be121de9b86419aade45abac84fb10e9f26101423"
+  },
+  "sources_unchanged_during_run": true,
+  "seconds": 12.545935499976622,
+  "controls": [
+    {
+      "case": "g1_214731",
+      "source": {
+        "path": "experiments\\solver_finish_2026_11_01\\agent_completion\\g1_214731.jsonl",
+        "sha256": "ca698787bbecf8d60216d45ffb6d246fc19839c5cc7dd4e55908b93d28ed2bf2",
+        "method": "initial"
+      },
+      "seconds": 1.3509171000041533,
+      "mocked_component": "solve18 only; saved initial estimate and full-record boolean mask",
+      "mask_provenance": "explicit full-record test scope; historical spectral remasking was not reconstructed",
+      "initial_full_mse": 1.6286631112453605e-11,
+      "initial_max_native_error_scored_after": 0.02548907743721207,
+      "final_max_native_error_scored_after": 8.632235637406893e-08,
+      "expected_extension_from_record_only": false,
+      "total_prefix_nfev": 130,
+      "opt_out_verified": true,
+      "unpolished_compatibility": {
+        "status": "proved_incompatible",
+        "eta": 1e-08,
+        "residual_upper": 1.05518776997858e-05,
+        "residual_lower": 1.0548333357715128e-05
+      },
+      "result": {
+        "model": "independent_axis",
+        "parameters": [
+          2.805725158620308,
+          2.712939872926863,
+          -1.5378096266592545,
+          -0.26930339462893393,
+          14.820538838895398,
+          16.251001491011888,
+          13.435085186761263,
+          4.71095634757512,
+          -7.656641406271219,
+          1.7815268519648668,
+          1.6774508172396794,
+          1.528586701438046,
+          146.55278584974212,
+          11.516550767512236,
+          0.21532008589382545,
+          3.130008446724939,
+          2.15236233543103,
+          -1.532807124359031
+        ],
+        "grid": {
+          "n_samples": 1600,
+          "time_limit": 80.0,
+          "dt": 0.05,
+          "all_samples": true
+        },
+        "numerical_fit": {
+          "full_mse": 1.4287512519803756e-21,
+          "full_max_residual": 6.614300218643621e-10,
+          "initial_masked_mse": 1.6286631112453605e-11,
+          "retained_samples": 1600,
+          "total_samples": 1600,
+          "raw_line_trials": []
+        },
+        "compatibility": {
+          "status": "proved_compatible",
+          "eta": 1e-08,
+          "residual_upper": 1.9791181141112106e-09,
+          "residual_lower": 4.344054530640685e-10
+        },
+        "physical_branch": {
+          "status": "certified",
+          "margins": {
+            "tir": 0.5739202550777479,
+            "fwd": 0.9099338443720948,
+            "graze": 0.9536733774136682
+          },
+          "scope": "sampled TIR, forward-ray and nongrazing conditions of fmodel"
+        },
+        "local_certificate": {
+          "status": "not_requested"
+        },
+        "global_accuracy": "unresolved",
+        "route": "saved-initial+precision",
+        "refinement": [
+          {
+            "stage": "precision",
+            "accepted": true,
+            "nfev": 130,
+            "message": "`xtol` termination condition is satisfied.",
+            "prefix_points": 200,
+            "baseline_mse": 1.6286631112453605e-11,
+            "proposal_mse": 1.4287512519803756e-21,
+            "accuracy_certified": false
+          }
+        ]
+      }
+    },
+    {
+      "case": "ben90",
+      "source": {
+        "path": "experiments\\solver_finish_2026_11_01\\agent_completion\\ben90.jsonl",
+        "sha256": "c291c6536c63a19dd7ec5e20d37ca7f54650c8d992d9521e2a92b6811a9c0510",
+        "method": "initial"
+      },
+      "seconds": 2.480879399983678,
+      "mocked_component": "solve18 only; saved initial estimate and full-record boolean mask",
+      "mask_provenance": "explicit full-record test scope; historical spectral remasking was not reconstructed",
+      "initial_full_mse": 1.4545015661926262e-13,
+      "initial_max_native_error_scored_after": 0.03321369968664811,
+      "final_max_native_error_scored_after": 7.416122160819327e-09,
+      "expected_extension_from_record_only": false,
+      "total_prefix_nfev": 173,
+      "opt_out_verified": true,
+      "unpolished_compatibility": {
+        "status": "proved_incompatible",
+        "eta": 1e-08,
+        "residual_upper": 1.0603046917734137e-06,
+        "residual_lower": 1.0603004095233327e-06
+      },
+      "result": {
+        "model": "independent_axis",
+        "parameters": [
+          3.441532120528915,
+          -2.1114125470429173,
+          -2.063127919401762,
+          -0.343874185856783,
+          -5.999999999939255,
+          0.5027416830398327,
+          0.7297420251947316,
+          -12.619983576883563,
+          -5.731908269520512,
+          1.774798752154525,
+          1.5779736803674425,
+          1.6722430941512032,
+          62.02505433976056,
+          5.825055430282704,
+          1.5297801111255904,
+          2.7180905923616034,
+          3.831372217592598,
+          2.8094876962179702
+        ],
+        "grid": {
+          "n_samples": 200,
+          "time_limit": 10.0,
+          "dt": 0.05,
+          "all_samples": true
+        },
+        "numerical_fit": {
+          "full_mse": 2.312163408905653e-24,
+          "full_max_residual": 1.149436101854917e-11,
+          "initial_masked_mse": 1.4545015661926262e-13,
+          "retained_samples": 200,
+          "total_samples": 200,
+          "raw_line_trials": []
+        },
+        "compatibility": {
+          "status": "proved_compatible",
+          "eta": 1e-08,
+          "residual_upper": 7.374040551301238e-10,
+          "residual_lower": 7.299404130233182e-10
+        },
+        "physical_branch": {
+          "status": "certified",
+          "margins": {
+            "tir": 0.9533319262907373,
+            "fwd": 0.9930813006107441,
+            "graze": 0.9965466262581751
+          },
+          "scope": "sampled TIR, forward-ray and nongrazing conditions of fmodel"
+        },
+        "local_certificate": {
+          "status": "not_requested"
+        },
+        "global_accuracy": "unresolved",
+        "route": "saved-initial+precision",
+        "refinement": [
+          {
+            "stage": "precision",
+            "accepted": true,
+            "nfev": 173,
+            "message": "`xtol` termination condition is satisfied.",
+            "prefix_points": 200,
+            "baseline_mse": 1.4545015661926262e-13,
+            "proposal_mse": 2.312163408905653e-24,
+            "accuracy_certified": false
+          }
+        ]
+      }
+    },
+    {
+      "case": "false_accept371451",
+      "source": {
+        "path": "experiments\\solver_finish_2026_11_01\\agent_completion\\false_accept371451.jsonl",
+        "sha256": "750497764cffbd7401f7c5491ac5d948b07b36146e3468adbcdc98ea28363d5a",
+        "method": "initial"
+      },
+      "seconds": 8.55175899999449,
+      "mocked_component": "solve18 only; saved initial estimate and full-record boolean mask",
+      "mask_provenance": "explicit full-record test scope; historical spectral remasking was not reconstructed",
+      "initial_full_mse": 1.688406073972104e-14,
+      "initial_max_native_error_scored_after": 0.07992236013763954,
+      "final_max_native_error_scored_after": 9.231504249918032e-08,
+      "expected_extension_from_record_only": true,
+      "total_prefix_nfev": 599,
+      "opt_out_verified": true,
+      "unpolished_compatibility": {
+        "status": "proved_incompatible",
+        "eta": 1e-08,
+        "residual_upper": 3.795010809374743e-07,
+        "residual_lower": 3.794708123957081e-07
+      },
+      "result": {
+        "model": "independent_axis",
+        "parameters": [
+          3.4364700762736886,
+          -2.505297594397518,
+          1.443551345566612,
+          -0.021165416512240447,
+          2.6900510387214016,
+          -10.070150708481524,
+          -2.193403885510589,
+          14.034334697934966,
+          -12.92732990146123,
+          1.7195496389055487,
+          1.7702272987376466,
+          1.3301929435040267,
+          109.16389095225739,
+          3.495810193876508,
+          -5.252840848600633,
+          -4.988189769379112,
+          4.757962560170722,
+          4.992201935899636
+        ],
+        "grid": {
+          "n_samples": 200,
+          "time_limit": 10.0,
+          "dt": 0.05,
+          "all_samples": true
+        },
+        "numerical_fit": {
+          "full_mse": 5.905213611968279e-25,
+          "full_max_residual": 8.15081335758805e-12,
+          "initial_masked_mse": 1.688406073972104e-14,
+          "retained_samples": 200,
+          "total_samples": 200,
+          "raw_line_trials": []
+        },
+        "compatibility": {
+          "status": "proved_compatible",
+          "eta": 1e-08,
+          "residual_upper": 4.39717415149466e-11,
+          "residual_lower": 3.639153007794043e-11
+        },
+        "physical_branch": {
+          "status": "certified",
+          "margins": {
+            "tir": 0.8733057588645339,
+            "fwd": 0.9822028528535985,
+            "graze": 0.9829922698297098
+          },
+          "scope": "sampled TIR, forward-ray and nongrazing conditions of fmodel"
+        },
+        "local_certificate": {
+          "status": "not_requested"
+        },
+        "global_accuracy": "unresolved",
+        "route": "saved-initial+precision+extended",
+        "refinement": [
+          {
+            "stage": "precision",
+            "accepted": true,
+            "nfev": 250,
+            "message": "The maximum number of function evaluations is exceeded.",
+            "prefix_points": 200,
+            "baseline_mse": 1.688406073972104e-14,
+            "proposal_mse": 3.3250550095040745e-15,
+            "accuracy_certified": false
+          },
+          {
+            "stage": "precision-extension",
+            "accepted": true,
+            "nfev": 349,
+            "message": "`xtol` termination condition is satisfied.",
+            "prefix_points": 200,
+            "baseline_mse": 3.3250550095040745e-15,
+            "proposal_mse": 5.905213611968279e-25,
+            "accuracy_certified": false
+          }
+        ]
+      }
+    }
+  ]
+}

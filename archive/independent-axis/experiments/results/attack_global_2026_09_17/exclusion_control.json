@@ -1,0 +1,4683 @@
+{
+  "passed": true,
+  "zero_aware_projection_checks": 100,
+  "threshold_first_cancellation_checks": 2,
+  "exact_dyadic_grid_checks": 4,
+  "zero_aware_projection_cases": [
+    {
+      "case": 0,
+      "coefficients": [
+        {
+          "numerator": "0",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-2",
+          "denominator": "1"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "2",
+        "denominator": "1"
+      },
+      "projected_residual": {
+        "numerator": "2",
+        "denominator": "1"
+      }
+    },
+    {
+      "case": 1,
+      "coefficients": [
+        {
+          "numerator": "1",
+          "denominator": "1000000000000000"
+        },
+        {
+          "numerator": "2",
+          "denominator": "9"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-22",
+          "denominator": "7"
+        },
+        {
+          "numerator": "25",
+          "denominator": "8"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "352000000000001575",
+        "denominator": "112000000000000504"
+      },
+      "projected_residual": {
+        "numerator": "352000000000001575",
+        "denominator": "112000000000000504"
+      }
+    },
+    {
+      "case": 2,
+      "coefficients": [
+        {
+          "numerator": "1",
+          "denominator": "1"
+        },
+        {
+          "numerator": "2",
+          "denominator": "5"
+        },
+        {
+          "numerator": "3",
+          "denominator": "4"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-9",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-5",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-6",
+          "denominator": "1"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "4",
+        "denominator": "1"
+      },
+      "projected_residual": {
+        "numerator": "4",
+        "denominator": "1"
+      }
+    },
+    {
+      "case": 3,
+      "coefficients": [
+        {
+          "numerator": "2",
+          "denominator": "3"
+        },
+        {
+          "numerator": "5",
+          "denominator": "3"
+        },
+        {
+          "numerator": "8",
+          "denominator": "1"
+        },
+        {
+          "numerator": "1",
+          "denominator": "2"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-4",
+          "denominator": "5"
+        },
+        {
+          "numerator": "29",
+          "denominator": "6"
+        },
+        {
+          "numerator": "-30",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-29",
+          "denominator": "7"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "266",
+        "denominator": "29"
+      },
+      "projected_residual": {
+        "numerator": "266",
+        "denominator": "29"
+      }
+    },
+    {
+      "case": 4,
+      "coefficients": [
+        {
+          "numerator": "1",
+          "denominator": "2"
+        },
+        {
+          "numerator": "5",
+          "denominator": "4"
+        },
+        {
+          "numerator": "1",
+          "denominator": "1"
+        },
+        {
+          "numerator": "7",
+          "denominator": "5"
+        },
+        {
+          "numerator": "5",
+          "denominator": "3"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-1",
+          "denominator": "3"
+        },
+        {
+          "numerator": "29",
+          "denominator": "4"
+        },
+        {
+          "numerator": "7",
+          "denominator": "9"
+        },
+        {
+          "numerator": "1",
+          "denominator": "7"
+        },
+        {
+          "numerator": "-4",
+          "denominator": "5"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "157",
+        "denominator": "35"
+      },
+      "projected_residual": {
+        "numerator": "157",
+        "denominator": "35"
+      }
+    },
+    {
+      "case": 5,
+      "coefficients": [
+        {
+          "numerator": "8",
+          "denominator": "7"
+        },
+        {
+          "numerator": "7",
+          "denominator": "5"
+        },
+        {
+          "numerator": "6",
+          "denominator": "7"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "8",
+          "denominator": "7"
+        },
+        {
+          "numerator": "6",
+          "denominator": "7"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "24",
+          "denominator": "5"
+        },
+        {
+          "numerator": "-24",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-10",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-6",
+          "denominator": "1"
+        },
+        {
+          "numerator": "29",
+          "denominator": "8"
+        },
+        {
+          "numerator": "-19",
+          "denominator": "2"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "17",
+        "denominator": "1"
+      },
+      "projected_residual": {
+        "numerator": "17",
+        "denominator": "1"
+      }
+    },
+    {
+      "case": 6,
+      "coefficients": [
+        {
+          "numerator": "8",
+          "denominator": "7"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-23",
+          "denominator": "5"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "0",
+        "denominator": "1"
+      },
+      "projected_residual": {
+        "numerator": "0",
+        "denominator": "1"
+      }
+    },
+    {
+      "case": 7,
+      "coefficients": [
+        {
+          "numerator": "7",
+          "denominator": "3"
+        },
+        {
+          "numerator": "2",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-11",
+          "denominator": "5"
+        },
+        {
+          "numerator": "-1",
+          "denominator": "2"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "97",
+        "denominator": "130"
+      },
+      "projected_residual": {
+        "numerator": "97",
+        "denominator": "130"
+      }
+    },
+    {
+      "case": 8,
+      "coefficients": [
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "3",
+          "denominator": "2"
+        },
+        {
+          "numerator": "1",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-5",
+          "denominator": "6"
+        },
+        {
+          "numerator": "-6",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-2",
+          "denominator": "5"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "54",
+        "denominator": "25"
+      },
+      "projected_residual": {
+        "numerator": "54",
+        "denominator": "25"
+      }
+    },
+    {
+      "case": 9,
+      "coefficients": [
+        {
+          "numerator": "2",
+          "denominator": "7"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "8",
+          "denominator": "9"
+        },
+        {
+          "numerator": "5",
+          "denominator": "7"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-24",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-24",
+          "denominator": "5"
+        },
+        {
+          "numerator": "5",
+          "denominator": "3"
+        },
+        {
+          "numerator": "-14",
+          "denominator": "1"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "158",
+        "denominator": "7"
+      },
+      "projected_residual": {
+        "numerator": "158",
+        "denominator": "7"
+      }
+    },
+    {
+      "case": 10,
+      "coefficients": [
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-2",
+          "denominator": "9"
+        },
+        {
+          "numerator": "9",
+          "denominator": "4"
+        },
+        {
+          "numerator": "10",
+          "denominator": "7"
+        },
+        {
+          "numerator": "3",
+          "denominator": "2"
+        },
+        {
+          "numerator": "23",
+          "denominator": "8"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "23",
+        "denominator": "8"
+      },
+      "projected_residual": {
+        "numerator": "23",
+        "denominator": "8"
+      }
+    },
+    {
+      "case": 11,
+      "coefficients": [
+        {
+          "numerator": "1",
+          "denominator": "1000000000000000"
+        },
+        {
+          "numerator": "7",
+          "denominator": "4"
+        },
+        {
+          "numerator": "5",
+          "denominator": "9"
+        },
+        {
+          "numerator": "1",
+          "denominator": "2"
+        },
+        {
+          "numerator": "7",
+          "denominator": "8"
+        },
+        {
+          "numerator": "1",
+          "denominator": "8"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "10",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-26",
+          "denominator": "3"
+        },
+        {
+          "numerator": "-3",
+          "denominator": "1"
+        },
+        {
+          "numerator": "5",
+          "denominator": "2"
+        },
+        {
+          "numerator": "14",
+          "denominator": "3"
+        },
+        {
+          "numerator": "6",
+          "denominator": "5"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "52500000000000026",
+        "denominator": "5250000000000003"
+      },
+      "projected_residual": {
+        "numerator": "52500000000000026",
+        "denominator": "5250000000000003"
+      }
+    },
+    {
+      "case": 12,
+      "coefficients": [
+        {
+          "numerator": "5",
+          "denominator": "4"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "7",
+          "denominator": "3"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "0",
+        "denominator": "1"
+      },
+      "projected_residual": {
+        "numerator": "0",
+        "denominator": "1"
+      }
+    },
+    {
+      "case": 13,
+      "coefficients": [
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "1",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-17",
+          "denominator": "9"
+        },
+        {
+          "numerator": "-12",
+          "denominator": "1"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "7",
+        "denominator": "1"
+      },
+      "projected_residual": {
+        "numerator": "7",
+        "denominator": "1"
+      }
+    },
+    {
+      "case": 14,
+      "coefficients": [
+        {
+          "numerator": "2",
+          "denominator": "3"
+        },
+        {
+          "numerator": "3",
+          "denominator": "1"
+        },
+        {
+          "numerator": "1",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "14",
+          "denominator": "1"
+        },
+        {
+          "numerator": "11",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-13",
+          "denominator": "2"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "11",
+        "denominator": "1"
+      },
+      "projected_residual": {
+        "numerator": "11",
+        "denominator": "1"
+      }
+    },
+    {
+      "case": 15,
+      "coefficients": [
+        {
+          "numerator": "5",
+          "denominator": "4"
+        },
+        {
+          "numerator": "6",
+          "denominator": "1"
+        },
+        {
+          "numerator": "3",
+          "denominator": "7"
+        },
+        {
+          "numerator": "7",
+          "denominator": "9"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "25",
+          "denominator": "3"
+        },
+        {
+          "numerator": "-13",
+          "denominator": "4"
+        },
+        {
+          "numerator": "5",
+          "denominator": "3"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "323",
+        "denominator": "90"
+      },
+      "projected_residual": {
+        "numerator": "323",
+        "denominator": "90"
+      }
+    },
+    {
+      "case": 16,
+      "coefficients": [
+        {
+          "numerator": "1",
+          "denominator": "1"
+        },
+        {
+          "numerator": "5",
+          "denominator": "7"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "2",
+          "denominator": "3"
+        },
+        {
+          "numerator": "7",
+          "denominator": "3"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-7",
+          "denominator": "4"
+        },
+        {
+          "numerator": "-4",
+          "denominator": "1"
+        },
+        {
+          "numerator": "30",
+          "denominator": "7"
+        },
+        {
+          "numerator": "-24",
+          "denominator": "1"
+        },
+        {
+          "numerator": "2",
+          "denominator": "1"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "62",
+        "denominator": "3"
+      },
+      "projected_residual": {
+        "numerator": "62",
+        "denominator": "3"
+      }
+    },
+    {
+      "case": 17,
+      "coefficients": [
+        {
+          "numerator": "2",
+          "denominator": "9"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "1",
+          "denominator": "2"
+        },
+        {
+          "numerator": "4",
+          "denominator": "3"
+        },
+        {
+          "numerator": "8",
+          "denominator": "3"
+        },
+        {
+          "numerator": "1",
+          "denominator": "2"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "4",
+          "denominator": "1"
+        },
+        {
+          "numerator": "24",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-22",
+          "denominator": "3"
+        },
+        {
+          "numerator": "-5",
+          "denominator": "1"
+        },
+        {
+          "numerator": "7",
+          "denominator": "2"
+        },
+        {
+          "numerator": "2",
+          "denominator": "3"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "24",
+        "denominator": "1"
+      },
+      "projected_residual": {
+        "numerator": "24",
+        "denominator": "1"
+      }
+    },
+    {
+      "case": 18,
+      "coefficients": [
+        {
+          "numerator": "0",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-5",
+          "denominator": "2"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "5",
+        "denominator": "2"
+      },
+      "projected_residual": {
+        "numerator": "5",
+        "denominator": "2"
+      }
+    },
+    {
+      "case": 19,
+      "coefficients": [
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "7",
+          "denominator": "5"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-30",
+          "denominator": "7"
+        },
+        {
+          "numerator": "-10",
+          "denominator": "1"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "30",
+        "denominator": "7"
+      },
+      "projected_residual": {
+        "numerator": "30",
+        "denominator": "7"
+      }
+    },
+    {
+      "case": 20,
+      "coefficients": [
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "4",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-11",
+          "denominator": "5"
+        },
+        {
+          "numerator": "-21",
+          "denominator": "8"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "4",
+        "denominator": "1"
+      },
+      "projected_residual": {
+        "numerator": "4",
+        "denominator": "1"
+      }
+    },
+    {
+      "case": 21,
+      "coefficients": [
+        {
+          "numerator": "1",
+          "denominator": "1000000000000000"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "3",
+          "denominator": "4"
+        },
+        {
+          "numerator": "2",
+          "denominator": "5"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-15",
+          "denominator": "7"
+        },
+        {
+          "numerator": "1",
+          "denominator": "4"
+        },
+        {
+          "numerator": "-3",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-4",
+          "denominator": "3"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "2999999999999993",
+        "denominator": "1400000000000000"
+      },
+      "projected_residual": {
+        "numerator": "2999999999999993",
+        "denominator": "1400000000000000"
+      }
+    },
+    {
+      "case": 22,
+      "coefficients": [
+        {
+          "numerator": "6",
+          "denominator": "5"
+        },
+        {
+          "numerator": "1",
+          "denominator": "5"
+        },
+        {
+          "numerator": "7",
+          "denominator": "2"
+        },
+        {
+          "numerator": "7",
+          "denominator": "8"
+        },
+        {
+          "numerator": "7",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "3",
+          "denominator": "1"
+        },
+        {
+          "numerator": "1",
+          "denominator": "5"
+        },
+        {
+          "numerator": "22",
+          "denominator": "9"
+        },
+        {
+          "numerator": "5",
+          "denominator": "4"
+        },
+        {
+          "numerator": "2",
+          "denominator": "1"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "93",
+        "denominator": "41"
+      },
+      "projected_residual": {
+        "numerator": "93",
+        "denominator": "41"
+      }
+    },
+    {
+      "case": 23,
+      "coefficients": [
+        {
+          "numerator": "8",
+          "denominator": "7"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "7",
+          "denominator": "6"
+        },
+        {
+          "numerator": "7",
+          "denominator": "8"
+        },
+        {
+          "numerator": "1",
+          "denominator": "1"
+        },
+        {
+          "numerator": "6",
+          "denominator": "5"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-9",
+          "denominator": "8"
+        },
+        {
+          "numerator": "13",
+          "denominator": "3"
+        },
+        {
+          "numerator": "27",
+          "denominator": "5"
+        },
+        {
+          "numerator": "-11",
+          "denominator": "9"
+        },
+        {
+          "numerator": "1",
+          "denominator": "1"
+        },
+        {
+          "numerator": "3",
+          "denominator": "1"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "13",
+        "denominator": "3"
+      },
+      "projected_residual": {
+        "numerator": "13",
+        "denominator": "3"
+      }
+    },
+    {
+      "case": 24,
+      "coefficients": [
+        {
+          "numerator": "8",
+          "denominator": "9"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-16",
+          "denominator": "1"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "104",
+        "denominator": "9"
+      },
+      "projected_residual": {
+        "numerator": "104",
+        "denominator": "9"
+      }
+    },
+    {
+      "case": 25,
+      "coefficients": [
+        {
+          "numerator": "5",
+          "denominator": "2"
+        },
+        {
+          "numerator": "7",
+          "denominator": "2"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "7",
+          "denominator": "8"
+        },
+        {
+          "numerator": "-7",
+          "denominator": "4"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "119",
+        "denominator": "96"
+      },
+      "projected_residual": {
+        "numerator": "119",
+        "denominator": "96"
+      }
+    },
+    {
+      "case": 26,
+      "coefficients": [
+        {
+          "numerator": "2",
+          "denominator": "5"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "2",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-1",
+          "denominator": "9"
+        },
+        {
+          "numerator": "-23",
+          "denominator": "2"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "23",
+        "denominator": "2"
+      },
+      "projected_residual": {
+        "numerator": "23",
+        "denominator": "2"
+      }
+    },
+    {
+      "case": 27,
+      "coefficients": [
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "3",
+          "denominator": "1"
+        },
+        {
+          "numerator": "3",
+          "denominator": "5"
+        },
+        {
+          "numerator": "5",
+          "denominator": "9"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-8",
+          "denominator": "1"
+        },
+        {
+          "numerator": "9",
+          "denominator": "2"
+        },
+        {
+          "numerator": "-6",
+          "denominator": "5"
+        },
+        {
+          "numerator": "-23",
+          "denominator": "5"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "8",
+        "denominator": "1"
+      },
+      "projected_residual": {
+        "numerator": "8",
+        "denominator": "1"
+      }
+    },
+    {
+      "case": 28,
+      "coefficients": [
+        {
+          "numerator": "2",
+          "denominator": "7"
+        },
+        {
+          "numerator": "7",
+          "denominator": "2"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "7",
+          "denominator": "4"
+        },
+        {
+          "numerator": "7",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-2",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-11",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-21",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-4",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-8",
+          "denominator": "7"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "21",
+        "denominator": "1"
+      },
+      "projected_residual": {
+        "numerator": "21",
+        "denominator": "1"
+      }
+    },
+    {
+      "case": 29,
+      "coefficients": [
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "1",
+          "denominator": "1"
+        },
+        {
+          "numerator": "4",
+          "denominator": "5"
+        },
+        {
+          "numerator": "7",
+          "denominator": "2"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "7",
+          "denominator": "3"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "3",
+          "denominator": "2"
+        },
+        {
+          "numerator": "-1",
+          "denominator": "5"
+        },
+        {
+          "numerator": "-18",
+          "denominator": "1"
+        },
+        {
+          "numerator": "11",
+          "denominator": "6"
+        },
+        {
+          "numerator": "-25",
+          "denominator": "3"
+        },
+        {
+          "numerator": "14",
+          "denominator": "3"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "1934",
+        "denominator": "129"
+      },
+      "projected_residual": {
+        "numerator": "1934",
+        "denominator": "129"
+      }
+    },
+    {
+      "case": 30,
+      "coefficients": [
+        {
+          "numerator": "0",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "16",
+          "denominator": "7"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "16",
+        "denominator": "7"
+      },
+      "projected_residual": {
+        "numerator": "16",
+        "denominator": "7"
+      }
+    },
+    {
+      "case": 31,
+      "coefficients": [
+        {
+          "numerator": "1",
+          "denominator": "1000000000000000"
+        },
+        {
+          "numerator": "1",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "14",
+          "denominator": "5"
+        },
+        {
+          "numerator": "13",
+          "denominator": "7"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "19599999999999987",
+        "denominator": "7000000000000007"
+      },
+      "projected_residual": {
+        "numerator": "19599999999999987",
+        "denominator": "7000000000000007"
+      }
+    },
+    {
+      "case": 32,
+      "coefficients": [
+        {
+          "numerator": "7",
+          "denominator": "3"
+        },
+        {
+          "numerator": "7",
+          "denominator": "6"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-6",
+          "denominator": "1"
+        },
+        {
+          "numerator": "4",
+          "denominator": "3"
+        },
+        {
+          "numerator": "8",
+          "denominator": "7"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "26",
+        "denominator": "9"
+      },
+      "projected_residual": {
+        "numerator": "26",
+        "denominator": "9"
+      }
+    },
+    {
+      "case": 33,
+      "coefficients": [
+        {
+          "numerator": "2",
+          "denominator": "1"
+        },
+        {
+          "numerator": "3",
+          "denominator": "1"
+        },
+        {
+          "numerator": "3",
+          "denominator": "4"
+        },
+        {
+          "numerator": "5",
+          "denominator": "9"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-16",
+          "denominator": "3"
+        },
+        {
+          "numerator": "-4",
+          "denominator": "3"
+        },
+        {
+          "numerator": "-27",
+          "denominator": "2"
+        },
+        {
+          "numerator": "10",
+          "denominator": "7"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "158",
+        "denominator": "15"
+      },
+      "projected_residual": {
+        "numerator": "158",
+        "denominator": "15"
+      }
+    },
+    {
+      "case": 34,
+      "coefficients": [
+        {
+          "numerator": "2",
+          "denominator": "9"
+        },
+        {
+          "numerator": "5",
+          "denominator": "1"
+        },
+        {
+          "numerator": "8",
+          "denominator": "3"
+        },
+        {
+          "numerator": "4",
+          "denominator": "1"
+        },
+        {
+          "numerator": "1",
+          "denominator": "9"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-7",
+          "denominator": "5"
+        },
+        {
+          "numerator": "20",
+          "denominator": "9"
+        },
+        {
+          "numerator": "-29",
+          "denominator": "9"
+        },
+        {
+          "numerator": "3",
+          "denominator": "2"
+        },
+        {
+          "numerator": "24",
+          "denominator": "5"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "5329",
+        "denominator": "1125"
+      },
+      "projected_residual": {
+        "numerator": "5329",
+        "denominator": "1125"
+      }
+    },
+    {
+      "case": 35,
+      "coefficients": [
+        {
+          "numerator": "5",
+          "denominator": "1"
+        },
+        {
+          "numerator": "7",
+          "denominator": "1"
+        },
+        {
+          "numerator": "2",
+          "denominator": "3"
+        },
+        {
+          "numerator": "5",
+          "denominator": "1"
+        },
+        {
+          "numerator": "2",
+          "denominator": "5"
+        },
+        {
+          "numerator": "3",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-23",
+          "denominator": "2"
+        },
+        {
+          "numerator": "15",
+          "denominator": "7"
+        },
+        {
+          "numerator": "-29",
+          "denominator": "5"
+        },
+        {
+          "numerator": "-7",
+          "denominator": "3"
+        },
+        {
+          "numerator": "7",
+          "denominator": "9"
+        },
+        {
+          "numerator": "-27",
+          "denominator": "5"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "1277",
+        "denominator": "168"
+      },
+      "projected_residual": {
+        "numerator": "1277",
+        "denominator": "168"
+      }
+    },
+    {
+      "case": 36,
+      "coefficients": [
+        {
+          "numerator": "1",
+          "denominator": "2"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-19",
+          "denominator": "6"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "2",
+        "denominator": "3"
+      },
+      "projected_residual": {
+        "numerator": "2",
+        "denominator": "3"
+      }
+    },
+    {
+      "case": 37,
+      "coefficients": [
+        {
+          "numerator": "5",
+          "denominator": "8"
+        },
+        {
+          "numerator": "1",
+          "denominator": "2"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "15",
+          "denominator": "1"
+        },
+        {
+          "numerator": "11",
+          "denominator": "1"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "95",
+        "denominator": "8"
+      },
+      "projected_residual": {
+        "numerator": "95",
+        "denominator": "8"
+      }
+    },
+    {
+      "case": 38,
+      "coefficients": [
+        {
+          "numerator": "4",
+          "denominator": "5"
+        },
+        {
+          "numerator": "4",
+          "denominator": "3"
+        },
+        {
+          "numerator": "2",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-9",
+          "denominator": "2"
+        },
+        {
+          "numerator": "16",
+          "denominator": "7"
+        },
+        {
+          "numerator": "-26",
+          "denominator": "7"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "411",
+        "denominator": "112"
+      },
+      "projected_residual": {
+        "numerator": "411",
+        "denominator": "112"
+      }
+    },
+    {
+      "case": 39,
+      "coefficients": [
+        {
+          "numerator": "8",
+          "denominator": "3"
+        },
+        {
+          "numerator": "1",
+          "denominator": "9"
+        },
+        {
+          "numerator": "1",
+          "denominator": "4"
+        },
+        {
+          "numerator": "2",
+          "denominator": "3"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "7",
+          "denominator": "5"
+        },
+        {
+          "numerator": "-10",
+          "denominator": "3"
+        },
+        {
+          "numerator": "22",
+          "denominator": "3"
+        },
+        {
+          "numerator": "-29",
+          "denominator": "3"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "601",
+        "denominator": "75"
+      },
+      "projected_residual": {
+        "numerator": "601",
+        "denominator": "75"
+      }
+    },
+    {
+      "case": 40,
+      "coefficients": [
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-22",
+          "denominator": "7"
+        },
+        {
+          "numerator": "23",
+          "denominator": "5"
+        },
+        {
+          "numerator": "-7",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-17",
+          "denominator": "2"
+        },
+        {
+          "numerator": "-4",
+          "denominator": "1"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "17",
+        "denominator": "2"
+      },
+      "projected_residual": {
+        "numerator": "17",
+        "denominator": "2"
+      }
+    },
+    {
+      "case": 41,
+      "coefficients": [
+        {
+          "numerator": "1",
+          "denominator": "1000000000000000"
+        },
+        {
+          "numerator": "4",
+          "denominator": "7"
+        },
+        {
+          "numerator": "1",
+          "denominator": "1"
+        },
+        {
+          "numerator": "8",
+          "denominator": "3"
+        },
+        {
+          "numerator": "2",
+          "denominator": "1"
+        },
+        {
+          "numerator": "7",
+          "denominator": "9"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-13",
+          "denominator": "3"
+        },
+        {
+          "numerator": "2",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-13",
+          "denominator": "7"
+        },
+        {
+          "numerator": "27",
+          "denominator": "2"
+        },
+        {
+          "numerator": "-11",
+          "denominator": "9"
+        },
+        {
+          "numerator": "10",
+          "denominator": "1"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "1697",
+        "denominator": "225"
+      },
+      "projected_residual": {
+        "numerator": "1697",
+        "denominator": "225"
+      }
+    },
+    {
+      "case": 42,
+      "coefficients": [
+        {
+          "numerator": "3",
+          "denominator": "7"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-13",
+          "denominator": "2"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "61",
+        "denominator": "14"
+      },
+      "projected_residual": {
+        "numerator": "61",
+        "denominator": "14"
+      }
+    },
+    {
+      "case": 43,
+      "coefficients": [
+        {
+          "numerator": "1",
+          "denominator": "3"
+        },
+        {
+          "numerator": "1",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "3",
+          "denominator": "1"
+        },
+        {
+          "numerator": "10",
+          "denominator": "3"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "17",
+        "denominator": "12"
+      },
+      "projected_residual": {
+        "numerator": "17",
+        "denominator": "12"
+      }
+    },
+    {
+      "case": 44,
+      "coefficients": [
+        {
+          "numerator": "5",
+          "denominator": "2"
+        },
+        {
+          "numerator": "2",
+          "denominator": "1"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "5",
+          "denominator": "7"
+        },
+        {
+          "numerator": "-11",
+          "denominator": "8"
+        },
+        {
+          "numerator": "25",
+          "denominator": "1"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "25",
+        "denominator": "1"
+      },
+      "projected_residual": {
+        "numerator": "25",
+        "denominator": "1"
+      }
+    },
+    {
+      "case": 45,
+      "coefficients": [
+        {
+          "numerator": "5",
+          "denominator": "6"
+        },
+        {
+          "numerator": "1",
+          "denominator": "3"
+        },
+        {
+          "numerator": "5",
+          "denominator": "4"
+        },
+        {
+          "numerator": "1",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "5",
+          "denominator": "7"
+        },
+        {
+          "numerator": "-28",
+          "denominator": "3"
+        },
+        {
+          "numerator": "26",
+          "denominator": "9"
+        },
+        {
+          "numerator": "2",
+          "denominator": "1"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "1364",
+        "denominator": "171"
+      },
+      "projected_residual": {
+        "numerator": "1364",
+        "denominator": "171"
+      }
+    },
+    {
+      "case": 46,
+      "coefficients": [
+        {
+          "numerator": "1",
+          "denominator": "3"
+        },
+        {
+          "numerator": "5",
+          "denominator": "7"
+        },
+        {
+          "numerator": "7",
+          "denominator": "1"
+        },
+        {
+          "numerator": "1",
+          "denominator": "4"
+        },
+        {
+          "numerator": "8",
+          "denominator": "5"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-7",
+          "denominator": "2"
+        },
+        {
+          "numerator": "-8",
+          "denominator": "9"
+        },
+        {
+          "numerator": "2",
+          "denominator": "3"
+        },
+        {
+          "numerator": "-13",
+          "denominator": "1"
+        },
+        {
+          "numerator": "1",
+          "denominator": "1"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "1094",
+        "denominator": "87"
+      },
+      "projected_residual": {
+        "numerator": "1094",
+        "denominator": "87"
+      }
+    },
+    {
+      "case": 47,
+      "coefficients": [
+        {
+          "numerator": "5",
+          "denominator": "8"
+        },
+        {
+          "numerator": "4",
+          "denominator": "3"
+        },
+        {
+          "numerator": "1",
+          "denominator": "1"
+        },
+        {
+          "numerator": "3",
+          "denominator": "2"
+        },
+        {
+          "numerator": "4",
+          "denominator": "3"
+        },
+        {
+          "numerator": "4",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-22",
+          "denominator": "9"
+        },
+        {
+          "numerator": "10",
+          "denominator": "1"
+        },
+        {
+          "numerator": "3",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-14",
+          "denominator": "5"
+        },
+        {
+          "numerator": "23",
+          "denominator": "9"
+        },
+        {
+          "numerator": "-13",
+          "denominator": "3"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "103",
+        "denominator": "12"
+      },
+      "projected_residual": {
+        "numerator": "103",
+        "denominator": "12"
+      }
+    },
+    {
+      "case": 48,
+      "coefficients": [
+        {
+          "numerator": "0",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "5",
+          "denominator": "2"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "5",
+        "denominator": "2"
+      },
+      "projected_residual": {
+        "numerator": "5",
+        "denominator": "2"
+      }
+    },
+    {
+      "case": 49,
+      "coefficients": [
+        {
+          "numerator": "3",
+          "denominator": "5"
+        },
+        {
+          "numerator": "2",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-11",
+          "denominator": "4"
+        },
+        {
+          "numerator": "-19",
+          "denominator": "1"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "9",
+        "denominator": "1"
+      },
+      "projected_residual": {
+        "numerator": "9",
+        "denominator": "1"
+      }
+    },
+    {
+      "case": 50,
+      "coefficients": [
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "2",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-18",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-23",
+          "denominator": "9"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "18",
+        "denominator": "1"
+      },
+      "projected_residual": {
+        "numerator": "18",
+        "denominator": "1"
+      }
+    },
+    {
+      "case": 51,
+      "coefficients": [
+        {
+          "numerator": "1",
+          "denominator": "1000000000000000"
+        },
+        {
+          "numerator": "1",
+          "denominator": "1"
+        },
+        {
+          "numerator": "1",
+          "denominator": "6"
+        },
+        {
+          "numerator": "4",
+          "denominator": "9"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "11",
+          "denominator": "6"
+        },
+        {
+          "numerator": "29",
+          "denominator": "5"
+        },
+        {
+          "numerator": "1",
+          "denominator": "1"
+        },
+        {
+          "numerator": "5",
+          "denominator": "2"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "1099999999999997",
+        "denominator": "600000000000000"
+      },
+      "projected_residual": {
+        "numerator": "1099999999999997",
+        "denominator": "600000000000000"
+      }
+    },
+    {
+      "case": 52,
+      "coefficients": [
+        {
+          "numerator": "4",
+          "denominator": "1"
+        },
+        {
+          "numerator": "1",
+          "denominator": "4"
+        },
+        {
+          "numerator": "1",
+          "denominator": "3"
+        },
+        {
+          "numerator": "3",
+          "denominator": "5"
+        },
+        {
+          "numerator": "8",
+          "denominator": "7"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-27",
+          "denominator": "4"
+        },
+        {
+          "numerator": "-7",
+          "denominator": "6"
+        },
+        {
+          "numerator": "-11",
+          "denominator": "3"
+        },
+        {
+          "numerator": "-22",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-22",
+          "denominator": "5"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "19",
+        "denominator": "1"
+      },
+      "projected_residual": {
+        "numerator": "19",
+        "denominator": "1"
+      }
+    },
+    {
+      "case": 53,
+      "coefficients": [
+        {
+          "numerator": "1",
+          "denominator": "4"
+        },
+        {
+          "numerator": "2",
+          "denominator": "9"
+        },
+        {
+          "numerator": "1",
+          "denominator": "4"
+        },
+        {
+          "numerator": "2",
+          "denominator": "1"
+        },
+        {
+          "numerator": "1",
+          "denominator": "2"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "19",
+          "denominator": "8"
+        },
+        {
+          "numerator": "-29",
+          "denominator": "9"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-2",
+          "denominator": "3"
+        },
+        {
+          "numerator": "14",
+          "denominator": "5"
+        },
+        {
+          "numerator": "-15",
+          "denominator": "1"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "15",
+        "denominator": "1"
+      },
+      "projected_residual": {
+        "numerator": "15",
+        "denominator": "1"
+      }
+    },
+    {
+      "case": 54,
+      "coefficients": [
+        {
+          "numerator": "4",
+          "denominator": "3"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "9",
+          "denominator": "1"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "7",
+        "denominator": "3"
+      },
+      "projected_residual": {
+        "numerator": "7",
+        "denominator": "3"
+      }
+    },
+    {
+      "case": 55,
+      "coefficients": [
+        {
+          "numerator": "8",
+          "denominator": "7"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "7",
+          "denominator": "4"
+        },
+        {
+          "numerator": "25",
+          "denominator": "6"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "25",
+        "denominator": "6"
+      },
+      "projected_residual": {
+        "numerator": "25",
+        "denominator": "6"
+      }
+    },
+    {
+      "case": 56,
+      "coefficients": [
+        {
+          "numerator": "3",
+          "denominator": "7"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "1",
+          "denominator": "2"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "29",
+          "denominator": "4"
+        },
+        {
+          "numerator": "13",
+          "denominator": "5"
+        },
+        {
+          "numerator": "-2",
+          "denominator": "1"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "143",
+        "denominator": "28"
+      },
+      "projected_residual": {
+        "numerator": "143",
+        "denominator": "28"
+      }
+    },
+    {
+      "case": 57,
+      "coefficients": [
+        {
+          "numerator": "4",
+          "denominator": "1"
+        },
+        {
+          "numerator": "1",
+          "denominator": "6"
+        },
+        {
+          "numerator": "1",
+          "denominator": "3"
+        },
+        {
+          "numerator": "2",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "5",
+          "denominator": "3"
+        },
+        {
+          "numerator": "-8",
+          "denominator": "3"
+        },
+        {
+          "numerator": "11",
+          "denominator": "6"
+        },
+        {
+          "numerator": "9",
+          "denominator": "7"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "197",
+        "denominator": "75"
+      },
+      "projected_residual": {
+        "numerator": "197",
+        "denominator": "75"
+      }
+    },
+    {
+      "case": 58,
+      "coefficients": [
+        {
+          "numerator": "1",
+          "denominator": "7"
+        },
+        {
+          "numerator": "6",
+          "denominator": "1"
+        },
+        {
+          "numerator": "5",
+          "denominator": "7"
+        },
+        {
+          "numerator": "2",
+          "denominator": "3"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "16",
+          "denominator": "9"
+        },
+        {
+          "numerator": "13",
+          "denominator": "9"
+        },
+        {
+          "numerator": "4",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-14",
+          "denominator": "5"
+        },
+        {
+          "numerator": "11",
+          "denominator": "4"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "1447",
+        "denominator": "423"
+      },
+      "projected_residual": {
+        "numerator": "1447",
+        "denominator": "423"
+      }
+    },
+    {
+      "case": 59,
+      "coefficients": [
+        {
+          "numerator": "5",
+          "denominator": "9"
+        },
+        {
+          "numerator": "4",
+          "denominator": "3"
+        },
+        {
+          "numerator": "1",
+          "denominator": "9"
+        },
+        {
+          "numerator": "5",
+          "denominator": "3"
+        },
+        {
+          "numerator": "5",
+          "denominator": "6"
+        },
+        {
+          "numerator": "5",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-10",
+          "denominator": "3"
+        },
+        {
+          "numerator": "-1",
+          "denominator": "1"
+        },
+        {
+          "numerator": "8",
+          "denominator": "3"
+        },
+        {
+          "numerator": "13",
+          "denominator": "6"
+        },
+        {
+          "numerator": "-22",
+          "denominator": "9"
+        },
+        {
+          "numerator": "5",
+          "denominator": "1"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "7",
+        "denominator": "2"
+      },
+      "projected_residual": {
+        "numerator": "7",
+        "denominator": "2"
+      }
+    },
+    {
+      "case": 60,
+      "coefficients": [
+        {
+          "numerator": "0",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-3",
+          "denominator": "1"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "3",
+        "denominator": "1"
+      },
+      "projected_residual": {
+        "numerator": "3",
+        "denominator": "1"
+      }
+    },
+    {
+      "case": 61,
+      "coefficients": [
+        {
+          "numerator": "1",
+          "denominator": "1000000000000000"
+        },
+        {
+          "numerator": "2",
+          "denominator": "3"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-27",
+          "denominator": "2"
+        },
+        {
+          "numerator": "25",
+          "denominator": "1"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "65",
+        "denominator": "3"
+      },
+      "projected_residual": {
+        "numerator": "65",
+        "denominator": "3"
+      }
+    },
+    {
+      "case": 62,
+      "coefficients": [
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "2",
+          "denominator": "1"
+        },
+        {
+          "numerator": "3",
+          "denominator": "4"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "7",
+          "denominator": "2"
+        },
+        {
+          "numerator": "7",
+          "denominator": "1"
+        },
+        {
+          "numerator": "11",
+          "denominator": "1"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "29",
+        "denominator": "4"
+      },
+      "projected_residual": {
+        "numerator": "29",
+        "denominator": "4"
+      }
+    },
+    {
+      "case": 63,
+      "coefficients": [
+        {
+          "numerator": "1",
+          "denominator": "1"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "5",
+          "denominator": "9"
+        },
+        {
+          "numerator": "3",
+          "denominator": "4"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-5",
+          "denominator": "3"
+        },
+        {
+          "numerator": "-3",
+          "denominator": "1"
+        },
+        {
+          "numerator": "16",
+          "denominator": "3"
+        },
+        {
+          "numerator": "1",
+          "denominator": "2"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "169",
+        "denominator": "42"
+      },
+      "projected_residual": {
+        "numerator": "169",
+        "denominator": "42"
+      }
+    },
+    {
+      "case": 64,
+      "coefficients": [
+        {
+          "numerator": "5",
+          "denominator": "6"
+        },
+        {
+          "numerator": "1",
+          "denominator": "3"
+        },
+        {
+          "numerator": "1",
+          "denominator": "2"
+        },
+        {
+          "numerator": "2",
+          "denominator": "3"
+        },
+        {
+          "numerator": "2",
+          "denominator": "3"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-1",
+          "denominator": "1"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "3",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-10",
+          "denominator": "1"
+        },
+        {
+          "numerator": "29",
+          "denominator": "2"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "49",
+        "denominator": "4"
+      },
+      "projected_residual": {
+        "numerator": "49",
+        "denominator": "4"
+      }
+    },
+    {
+      "case": 65,
+      "coefficients": [
+        {
+          "numerator": "1",
+          "denominator": "1"
+        },
+        {
+          "numerator": "5",
+          "denominator": "7"
+        },
+        {
+          "numerator": "8",
+          "denominator": "9"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "2",
+          "denominator": "3"
+        },
+        {
+          "numerator": "4",
+          "denominator": "9"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-5",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-20",
+          "denominator": "1"
+        },
+        {
+          "numerator": "8",
+          "denominator": "9"
+        },
+        {
+          "numerator": "7",
+          "denominator": "2"
+        },
+        {
+          "numerator": "13",
+          "denominator": "9"
+        },
+        {
+          "numerator": "-1",
+          "denominator": "1"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "115",
+        "denominator": "7"
+      },
+      "projected_residual": {
+        "numerator": "115",
+        "denominator": "7"
+      }
+    },
+    {
+      "case": 66,
+      "coefficients": [
+        {
+          "numerator": "5",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-14",
+          "denominator": "1"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "0",
+        "denominator": "1"
+      },
+      "projected_residual": {
+        "numerator": "0",
+        "denominator": "1"
+      }
+    },
+    {
+      "case": 67,
+      "coefficients": [
+        {
+          "numerator": "8",
+          "denominator": "3"
+        },
+        {
+          "numerator": "1",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-15",
+          "denominator": "2"
+        },
+        {
+          "numerator": "3",
+          "denominator": "5"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "273",
+        "denominator": "110"
+      },
+      "projected_residual": {
+        "numerator": "273",
+        "denominator": "110"
+      }
+    },
+    {
+      "case": 68,
+      "coefficients": [
+        {
+          "numerator": "1",
+          "denominator": "6"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "11",
+          "denominator": "2"
+        },
+        {
+          "numerator": "11",
+          "denominator": "8"
+        },
+        {
+          "numerator": "23",
+          "denominator": "5"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "14",
+        "denominator": "3"
+      },
+      "projected_residual": {
+        "numerator": "14",
+        "denominator": "3"
+      }
+    },
+    {
+      "case": 69,
+      "coefficients": [
+        {
+          "numerator": "1",
+          "denominator": "3"
+        },
+        {
+          "numerator": "3",
+          "denominator": "7"
+        },
+        {
+          "numerator": "8",
+          "denominator": "3"
+        },
+        {
+          "numerator": "7",
+          "denominator": "6"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "16",
+          "denominator": "3"
+        },
+        {
+          "numerator": "7",
+          "denominator": "1"
+        },
+        {
+          "numerator": "9",
+          "denominator": "2"
+        },
+        {
+          "numerator": "14",
+          "denominator": "3"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "703",
+        "denominator": "130"
+      },
+      "projected_residual": {
+        "numerator": "703",
+        "denominator": "130"
+      }
+    },
+    {
+      "case": 70,
+      "coefficients": [
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-27",
+          "denominator": "4"
+        },
+        {
+          "numerator": "-5",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-29",
+          "denominator": "8"
+        },
+        {
+          "numerator": "-22",
+          "denominator": "3"
+        },
+        {
+          "numerator": "2",
+          "denominator": "3"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "22",
+        "denominator": "3"
+      },
+      "projected_residual": {
+        "numerator": "22",
+        "denominator": "3"
+      }
+    },
+    {
+      "case": 71,
+      "coefficients": [
+        {
+          "numerator": "1",
+          "denominator": "1000000000000000"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "4",
+          "denominator": "3"
+        },
+        {
+          "numerator": "1",
+          "denominator": "1"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "3",
+          "denominator": "2"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-7",
+          "denominator": "4"
+        },
+        {
+          "numerator": "-25",
+          "denominator": "4"
+        },
+        {
+          "numerator": "-2",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-1",
+          "denominator": "5"
+        },
+        {
+          "numerator": "-1",
+          "denominator": "2"
+        },
+        {
+          "numerator": "-21",
+          "denominator": "8"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "25",
+        "denominator": "4"
+      },
+      "projected_residual": {
+        "numerator": "25",
+        "denominator": "4"
+      }
+    },
+    {
+      "case": 72,
+      "coefficients": [
+        {
+          "numerator": "1",
+          "denominator": "7"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-13",
+          "denominator": "4"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "71",
+        "denominator": "28"
+      },
+      "projected_residual": {
+        "numerator": "71",
+        "denominator": "28"
+      }
+    },
+    {
+      "case": 73,
+      "coefficients": [
+        {
+          "numerator": "7",
+          "denominator": "5"
+        },
+        {
+          "numerator": "1",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-3",
+          "denominator": "4"
+        },
+        {
+          "numerator": "11",
+          "denominator": "4"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "23",
+        "denominator": "12"
+      },
+      "projected_residual": {
+        "numerator": "23",
+        "denominator": "12"
+      }
+    },
+    {
+      "case": 74,
+      "coefficients": [
+        {
+          "numerator": "3",
+          "denominator": "4"
+        },
+        {
+          "numerator": "3",
+          "denominator": "1"
+        },
+        {
+          "numerator": "4",
+          "denominator": "3"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "26",
+          "denominator": "5"
+        },
+        {
+          "numerator": "1",
+          "denominator": "4"
+        },
+        {
+          "numerator": "-1",
+          "denominator": "1"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "411",
+        "denominator": "100"
+      },
+      "projected_residual": {
+        "numerator": "411",
+        "denominator": "100"
+      }
+    },
+    {
+      "case": 75,
+      "coefficients": [
+        {
+          "numerator": "8",
+          "denominator": "9"
+        },
+        {
+          "numerator": "3",
+          "denominator": "2"
+        },
+        {
+          "numerator": "7",
+          "denominator": "2"
+        },
+        {
+          "numerator": "1",
+          "denominator": "5"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "3",
+          "denominator": "5"
+        },
+        {
+          "numerator": "11",
+          "denominator": "1"
+        },
+        {
+          "numerator": "2",
+          "denominator": "3"
+        },
+        {
+          "numerator": "-11",
+          "denominator": "2"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "15",
+        "denominator": "2"
+      },
+      "projected_residual": {
+        "numerator": "15",
+        "denominator": "2"
+      }
+    },
+    {
+      "case": 76,
+      "coefficients": [
+        {
+          "numerator": "2",
+          "denominator": "9"
+        },
+        {
+          "numerator": "8",
+          "denominator": "7"
+        },
+        {
+          "numerator": "1",
+          "denominator": "1"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "8",
+          "denominator": "5"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "6",
+          "denominator": "1"
+        },
+        {
+          "numerator": "8",
+          "denominator": "9"
+        },
+        {
+          "numerator": "-25",
+          "denominator": "3"
+        },
+        {
+          "numerator": "26",
+          "denominator": "9"
+        },
+        {
+          "numerator": "2",
+          "denominator": "9"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "212",
+        "denominator": "33"
+      },
+      "projected_residual": {
+        "numerator": "212",
+        "denominator": "33"
+      }
+    },
+    {
+      "case": 77,
+      "coefficients": [
+        {
+          "numerator": "2",
+          "denominator": "5"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "8",
+          "denominator": "9"
+        },
+        {
+          "numerator": "8",
+          "denominator": "5"
+        },
+        {
+          "numerator": "2",
+          "denominator": "5"
+        },
+        {
+          "numerator": "3",
+          "denominator": "8"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "25",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-1",
+          "denominator": "2"
+        },
+        {
+          "numerator": "29",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-6",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-26",
+          "denominator": "7"
+        },
+        {
+          "numerator": "-10",
+          "denominator": "1"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "221",
+        "denominator": "9"
+      },
+      "projected_residual": {
+        "numerator": "221",
+        "denominator": "9"
+      }
+    },
+    {
+      "case": 78,
+      "coefficients": [
+        {
+          "numerator": "1",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-6",
+          "denominator": "1"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "1",
+        "denominator": "1"
+      },
+      "projected_residual": {
+        "numerator": "1",
+        "denominator": "1"
+      }
+    },
+    {
+      "case": 79,
+      "coefficients": [
+        {
+          "numerator": "5",
+          "denominator": "3"
+        },
+        {
+          "numerator": "1",
+          "denominator": "2"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-17",
+          "denominator": "2"
+        },
+        {
+          "numerator": "3",
+          "denominator": "7"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "417",
+        "denominator": "182"
+      },
+      "projected_residual": {
+        "numerator": "417",
+        "denominator": "182"
+      }
+    },
+    {
+      "case": 80,
+      "coefficients": [
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "3",
+          "denominator": "2"
+        },
+        {
+          "numerator": "29",
+          "denominator": "7"
+        },
+        {
+          "numerator": "22",
+          "denominator": "3"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "22",
+        "denominator": "3"
+      },
+      "projected_residual": {
+        "numerator": "22",
+        "denominator": "3"
+      }
+    },
+    {
+      "case": 81,
+      "coefficients": [
+        {
+          "numerator": "1",
+          "denominator": "1000000000000000"
+        },
+        {
+          "numerator": "7",
+          "denominator": "5"
+        },
+        {
+          "numerator": "7",
+          "denominator": "1"
+        },
+        {
+          "numerator": "1",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "1",
+          "denominator": "2"
+        },
+        {
+          "numerator": "-25",
+          "denominator": "4"
+        },
+        {
+          "numerator": "-10",
+          "denominator": "3"
+        },
+        {
+          "numerator": "-16",
+          "denominator": "7"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "335",
+        "denominator": "72"
+      },
+      "projected_residual": {
+        "numerator": "335",
+        "denominator": "72"
+      }
+    },
+    {
+      "case": 82,
+      "coefficients": [
+        {
+          "numerator": "2",
+          "denominator": "7"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "2",
+          "denominator": "5"
+        },
+        {
+          "numerator": "2",
+          "denominator": "7"
+        },
+        {
+          "numerator": "2",
+          "denominator": "7"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-23",
+          "denominator": "3"
+        },
+        {
+          "numerator": "-12",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-7",
+          "denominator": "5"
+        },
+        {
+          "numerator": "-6",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-9",
+          "denominator": "2"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "12",
+        "denominator": "1"
+      },
+      "projected_residual": {
+        "numerator": "12",
+        "denominator": "1"
+      }
+    },
+    {
+      "case": 83,
+      "coefficients": [
+        {
+          "numerator": "7",
+          "denominator": "2"
+        },
+        {
+          "numerator": "7",
+          "denominator": "6"
+        },
+        {
+          "numerator": "2",
+          "denominator": "3"
+        },
+        {
+          "numerator": "1",
+          "denominator": "2"
+        },
+        {
+          "numerator": "4",
+          "denominator": "1"
+        },
+        {
+          "numerator": "6",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-10",
+          "denominator": "1"
+        },
+        {
+          "numerator": "27",
+          "denominator": "2"
+        },
+        {
+          "numerator": "-9",
+          "denominator": "5"
+        },
+        {
+          "numerator": "3",
+          "denominator": "4"
+        },
+        {
+          "numerator": "21",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-5",
+          "denominator": "2"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "227",
+        "denominator": "15"
+      },
+      "projected_residual": {
+        "numerator": "227",
+        "denominator": "15"
+      }
+    },
+    {
+      "case": 84,
+      "coefficients": [
+        {
+          "numerator": "8",
+          "denominator": "9"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-22",
+          "denominator": "5"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "0",
+        "denominator": "1"
+      },
+      "projected_residual": {
+        "numerator": "0",
+        "denominator": "1"
+      }
+    },
+    {
+      "case": 85,
+      "coefficients": [
+        {
+          "numerator": "1",
+          "denominator": "4"
+        },
+        {
+          "numerator": "2",
+          "denominator": "9"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-25",
+          "denominator": "2"
+        },
+        {
+          "numerator": "-29",
+          "denominator": "8"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "45",
+        "denominator": "4"
+      },
+      "projected_residual": {
+        "numerator": "45",
+        "denominator": "4"
+      }
+    },
+    {
+      "case": 86,
+      "coefficients": [
+        {
+          "numerator": "1",
+          "denominator": "1"
+        },
+        {
+          "numerator": "1",
+          "denominator": "7"
+        },
+        {
+          "numerator": "2",
+          "denominator": "3"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-10",
+          "denominator": "1"
+        },
+        {
+          "numerator": "1",
+          "denominator": "8"
+        },
+        {
+          "numerator": "5",
+          "denominator": "9"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "5",
+        "denominator": "1"
+      },
+      "projected_residual": {
+        "numerator": "5",
+        "denominator": "1"
+      }
+    },
+    {
+      "case": 87,
+      "coefficients": [
+        {
+          "numerator": "2",
+          "denominator": "1"
+        },
+        {
+          "numerator": "2",
+          "denominator": "3"
+        },
+        {
+          "numerator": "7",
+          "denominator": "1"
+        },
+        {
+          "numerator": "1",
+          "denominator": "8"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-15",
+          "denominator": "2"
+        },
+        {
+          "numerator": "14",
+          "denominator": "1"
+        },
+        {
+          "numerator": "10",
+          "denominator": "9"
+        },
+        {
+          "numerator": "2",
+          "denominator": "1"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "2626",
+        "denominator": "207"
+      },
+      "projected_residual": {
+        "numerator": "2626",
+        "denominator": "207"
+      }
+    },
+    {
+      "case": 88,
+      "coefficients": [
+        {
+          "numerator": "2",
+          "denominator": "1"
+        },
+        {
+          "numerator": "2",
+          "denominator": "3"
+        },
+        {
+          "numerator": "1",
+          "denominator": "1"
+        },
+        {
+          "numerator": "6",
+          "denominator": "5"
+        },
+        {
+          "numerator": "3",
+          "denominator": "2"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "21",
+          "denominator": "2"
+        },
+        {
+          "numerator": "-12",
+          "denominator": "5"
+        },
+        {
+          "numerator": "20",
+          "denominator": "3"
+        },
+        {
+          "numerator": "12",
+          "denominator": "5"
+        },
+        {
+          "numerator": "22",
+          "denominator": "1"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "29",
+        "denominator": "2"
+      },
+      "projected_residual": {
+        "numerator": "29",
+        "denominator": "2"
+      }
+    },
+    {
+      "case": 89,
+      "coefficients": [
+        {
+          "numerator": "6",
+          "denominator": "7"
+        },
+        {
+          "numerator": "5",
+          "denominator": "8"
+        },
+        {
+          "numerator": "1",
+          "denominator": "1"
+        },
+        {
+          "numerator": "4",
+          "denominator": "3"
+        },
+        {
+          "numerator": "1",
+          "denominator": "2"
+        },
+        {
+          "numerator": "2",
+          "denominator": "7"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "13",
+          "denominator": "1"
+        },
+        {
+          "numerator": "27",
+          "denominator": "8"
+        },
+        {
+          "numerator": "5",
+          "denominator": "1"
+        },
+        {
+          "numerator": "23",
+          "denominator": "9"
+        },
+        {
+          "numerator": "-10",
+          "denominator": "7"
+        },
+        {
+          "numerator": "-5",
+          "denominator": "3"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "61",
+        "denominator": "7"
+      },
+      "projected_residual": {
+        "numerator": "61",
+        "denominator": "7"
+      }
+    },
+    {
+      "case": 90,
+      "coefficients": [
+        {
+          "numerator": "0",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-19",
+          "denominator": "6"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "19",
+        "denominator": "6"
+      },
+      "projected_residual": {
+        "numerator": "19",
+        "denominator": "6"
+      }
+    },
+    {
+      "case": 91,
+      "coefficients": [
+        {
+          "numerator": "1",
+          "denominator": "1000000000000000"
+        },
+        {
+          "numerator": "7",
+          "denominator": "3"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "11",
+          "denominator": "8"
+        },
+        {
+          "numerator": "-2",
+          "denominator": "3"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "9625000000000002",
+        "denominator": "7000000000000003"
+      },
+      "projected_residual": {
+        "numerator": "9625000000000002",
+        "denominator": "7000000000000003"
+      }
+    },
+    {
+      "case": 92,
+      "coefficients": [
+        {
+          "numerator": "5",
+          "denominator": "1"
+        },
+        {
+          "numerator": "3",
+          "denominator": "1"
+        },
+        {
+          "numerator": "1",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-11",
+          "denominator": "5"
+        },
+        {
+          "numerator": "20",
+          "denominator": "7"
+        },
+        {
+          "numerator": "2",
+          "denominator": "1"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "731",
+        "denominator": "280"
+      },
+      "projected_residual": {
+        "numerator": "731",
+        "denominator": "280"
+      }
+    },
+    {
+      "case": 93,
+      "coefficients": [
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "5",
+          "denominator": "6"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "1",
+          "denominator": "1"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-23",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-9",
+          "denominator": "5"
+        },
+        {
+          "numerator": "-3",
+          "denominator": "1"
+        },
+        {
+          "numerator": "4",
+          "denominator": "1"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "23",
+        "denominator": "1"
+      },
+      "projected_residual": {
+        "numerator": "23",
+        "denominator": "1"
+      }
+    },
+    {
+      "case": 94,
+      "coefficients": [
+        {
+          "numerator": "1",
+          "denominator": "4"
+        },
+        {
+          "numerator": "4",
+          "denominator": "3"
+        },
+        {
+          "numerator": "1",
+          "denominator": "3"
+        },
+        {
+          "numerator": "7",
+          "denominator": "1"
+        },
+        {
+          "numerator": "1",
+          "denominator": "6"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "13",
+          "denominator": "4"
+        },
+        {
+          "numerator": "-17",
+          "denominator": "8"
+        },
+        {
+          "numerator": "-12",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-11",
+          "denominator": "3"
+        },
+        {
+          "numerator": "18",
+          "denominator": "1"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "53",
+        "denominator": "3"
+      },
+      "projected_residual": {
+        "numerator": "53",
+        "denominator": "3"
+      }
+    },
+    {
+      "case": 95,
+      "coefficients": [
+        {
+          "numerator": "4",
+          "denominator": "9"
+        },
+        {
+          "numerator": "2",
+          "denominator": "3"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "1",
+          "denominator": "2"
+        },
+        {
+          "numerator": "2",
+          "denominator": "3"
+        },
+        {
+          "numerator": "1",
+          "denominator": "9"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-4",
+          "denominator": "1"
+        },
+        {
+          "numerator": "25",
+          "denominator": "8"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-27",
+          "denominator": "1"
+        },
+        {
+          "numerator": "-2",
+          "denominator": "3"
+        },
+        {
+          "numerator": "24",
+          "denominator": "7"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "49",
+        "denominator": "2"
+      },
+      "projected_residual": {
+        "numerator": "49",
+        "denominator": "2"
+      }
+    },
+    {
+      "case": 96,
+      "coefficients": [
+        {
+          "numerator": "3",
+          "denominator": "2"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "24",
+          "denominator": "1"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "33",
+        "denominator": "2"
+      },
+      "projected_residual": {
+        "numerator": "33",
+        "denominator": "2"
+      }
+    },
+    {
+      "case": 97,
+      "coefficients": [
+        {
+          "numerator": "4",
+          "denominator": "1"
+        },
+        {
+          "numerator": "1",
+          "denominator": "5"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "7",
+          "denominator": "3"
+        },
+        {
+          "numerator": "-21",
+          "denominator": "8"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "47",
+        "denominator": "18"
+      },
+      "projected_residual": {
+        "numerator": "47",
+        "denominator": "18"
+      }
+    },
+    {
+      "case": 98,
+      "coefficients": [
+        {
+          "numerator": "7",
+          "denominator": "4"
+        },
+        {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        {
+          "numerator": "1",
+          "denominator": "5"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "17",
+          "denominator": "5"
+        },
+        {
+          "numerator": "7",
+          "denominator": "2"
+        },
+        {
+          "numerator": "-27",
+          "denominator": "2"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "25",
+        "denominator": "2"
+      },
+      "projected_residual": {
+        "numerator": "25",
+        "denominator": "2"
+      }
+    },
+    {
+      "case": 99,
+      "coefficients": [
+        {
+          "numerator": "1",
+          "denominator": "4"
+        },
+        {
+          "numerator": "2",
+          "denominator": "1"
+        },
+        {
+          "numerator": "2",
+          "denominator": "3"
+        },
+        {
+          "numerator": "1",
+          "denominator": "2"
+        }
+      ],
+      "targets": [
+        {
+          "numerator": "-11",
+          "denominator": "5"
+        },
+        {
+          "numerator": "23",
+          "denominator": "4"
+        },
+        {
+          "numerator": "-8",
+          "denominator": "1"
+        },
+        {
+          "numerator": "4",
+          "denominator": "1"
+        }
+      ],
+      "direct_residual": {
+        "numerator": "119",
+        "denominator": "16"
+      },
+      "projected_residual": {
+        "numerator": "119",
+        "denominator": "16"
+      }
+    }
+  ],
+  "cancellation_control": {
+    "threshold_first_margin": {
+      "numerator": "1",
+      "denominator": "2"
+    },
+    "separate_interval_margin": {
+      "numerator": "-1",
+      "denominator": "2"
+    },
+    "certified_residual_lower": {
+      "numerator": "2",
+      "denominator": "3"
+    },
+    "exact_residual": {
+      "numerator": "1",
+      "denominator": "1"
+    }
+  },
+  "scalar_width_complexity": [
+    {
+      "recurrence": {
+        "T": {
+          "numerator": "10",
+          "denominator": "1"
+        },
+        "ws": {
+          "numerator": "15488",
+          "denominator": "105"
+        },
+        "beam_momentum_width": {
+          "numerator": "55",
+          "denominator": "63"
+        },
+        "beam_tangent_width": {
+          "numerator": "275",
+          "denominator": "252"
+        },
+        "stages": [
+          {
+            "wB": {
+              "numerator": "1919",
+              "denominator": "1008"
+            },
+            "wh": {
+              "numerator": "122398483",
+              "denominator": "378000"
+            },
+            "wchi": {
+              "numerator": "122398483",
+              "denominator": "75600"
+            },
+            "wX": {
+              "numerator": "151148083",
+              "denominator": "141750"
+            },
+            "wZ": {
+              "numerator": "136773283",
+              "denominator": "70875"
+            },
+            "wd": {
+              "numerator": "122644183",
+              "denominator": "302400"
+            },
+            "wA": {
+              "numerator": "7523179108883",
+              "denominator": "362880000"
+            },
+            "wT": {
+              "numerator": "19949749",
+              "denominator": "2025"
+            },
+            "wg": {
+              "numerator": "1583",
+              "denominator": "420"
+            },
+            "wBtr": {
+              "numerator": "1074954798869",
+              "denominator": "41472000"
+            }
+          },
+          {
+            "wB": {
+              "numerator": "302480441",
+              "denominator": "226800"
+            },
+            "wh": {
+              "numerator": "6236413669",
+              "denominator": "3402000"
+            },
+            "wchi": {
+              "numerator": "61",
+              "denominator": "1"
+            },
+            "wX": {
+              "numerator": "6995578069",
+              "denominator": "3402000"
+            },
+            "wZ": {
+              "numerator": "8928950869",
+              "denominator": "10206000"
+            },
+            "wd": {
+              "numerator": "6238624969",
+              "denominator": "2721600"
+            },
+            "wA": {
+              "numerator": "2346273842957",
+              "denominator": "17010000"
+            },
+            "wT": {
+              "numerator": "1220325187",
+              "denominator": "8100"
+            },
+            "wg": {
+              "numerator": "302404841",
+              "denominator": "94500"
+            },
+            "wBtr": {
+              "numerator": "486673287433",
+              "denominator": "2721600"
+            }
+          },
+          {
+            "wB": {
+              "numerator": "6997789369",
+              "denominator": "2721600"
+            },
+            "wh": {
+              "numerator": "132093373337",
+              "denominator": "40824000"
+            },
+            "wchi": {
+              "numerator": "81",
+              "denominator": "1"
+            },
+            "wX": {
+              "numerator": "20210786591",
+              "denominator": "5832000"
+            },
+            "wZ": {
+              "numerator": "166853259737",
+              "denominator": "122472000"
+            },
+            "wd": {
+              "numerator": "132119908937",
+              "denominator": "32659200"
+            },
+            "wA": {
+              "numerator": "530135171170121",
+              "denominator": "61236000"
+            },
+            "wT": {
+              "numerator": "812238468829601",
+              "denominator": "3061800"
+            },
+            "wg": {
+              "numerator": "6996882169",
+              "denominator": "1134000"
+            },
+            "wBtr": {
+              "numerator": "2653698508947613",
+              "denominator": "244944000"
+            }
+          }
+        ],
+        "wK": {
+          "numerator": "59447119106464123",
+          "denominator": "2449440000"
+        },
+        "wH": {
+          "numerator": "17684053003800661",
+          "denominator": "279936000"
+        },
+        "wJ": {
+          "numerator": "5335508450329373",
+          "denominator": "38272500"
+        },
+        "wBeta": {
+          "numerator": "285576816390293209",
+          "denominator": "1088640000"
+        },
+        "C_F": {
+          "numerator": "544080106229851353661",
+          "denominator": "9797760000"
+        }
+      },
+      "C_F_display_only": 55531071002.94877,
+      "grid_bounds": [
+        {
+          "illustrative_gap": {
+            "numerator": "1",
+            "denominator": "1"
+          },
+          "exact_dyadic_level": 147,
+          "exact_leaf_count_expression": "2^2058",
+          "log10_leaf_count_display_only": 619.5197310764732
+        },
+        {
+          "illustrative_gap": {
+            "numerator": "1",
+            "denominator": "100000"
+          },
+          "exact_dyadic_level": 214,
+          "exact_leaf_count_expression": "2^2996",
+          "log10_leaf_count_display_only": 901.8858670092877
+        }
+      ]
+    },
+    {
+      "recurrence": {
+        "T": {
+          "numerator": "80",
+          "denominator": "1"
+        },
+        "ws": {
+          "numerator": "41096",
+          "denominator": "35"
+        },
+        "beam_momentum_width": {
+          "numerator": "55",
+          "denominator": "63"
+        },
+        "beam_tangent_width": {
+          "numerator": "275",
+          "denominator": "252"
+        },
+        "stages": [
+          {
+            "wB": {
+              "numerator": "1919",
+              "denominator": "1008"
+            },
+            "wh": {
+              "numerator": "970353283",
+              "denominator": "378000"
+            },
+            "wchi": {
+              "numerator": "970353283",
+              "denominator": "75600"
+            },
+            "wX": {
+              "numerator": "1199206633",
+              "denominator": "141750"
+            },
+            "wZ": {
+              "numerator": "1084779958",
+              "denominator": "70875"
+            },
+            "wd": {
+              "numerator": "970598983",
+              "denominator": "302400"
+            },
+            "wA": {
+              "numerator": "59638271553683",
+              "denominator": "362880000"
+            },
+            "wT": {
+              "numerator": "158237899",
+              "denominator": "2025"
+            },
+            "wg": {
+              "numerator": "1583",
+              "denominator": "420"
+            },
+            "wBtr": {
+              "numerator": "8519968005269",
+              "denominator": "41472000"
+            }
+          },
+          {
+            "wB": {
+              "numerator": "2398597541",
+              "denominator": "226800"
+            },
+            "wh": {
+              "numerator": "49501997569",
+              "denominator": "3402000"
+            },
+            "wchi": {
+              "numerator": "171",
+              "denominator": "1"
+            },
+            "wX": {
+              "numerator": "55188391969",
+              "denominator": "3402000"
+            },
+            "wZ": {
+              "numerator": "67724664769",
+              "denominator": "10206000"
+            },
+            "wd": {
+              "numerator": "49504208869",
+              "denominator": "2721600"
+            },
+            "wA": {
+              "numerator": "18188515034657",
+              "denominator": "17010000"
+            },
+            "wT": {
+              "numerator": "9316772887",
+              "denominator": "8100"
+            },
+            "wg": {
+              "numerator": "2398521941",
+              "denominator": "94500"
+            },
+            "wBtr": {
+              "numerator": "3775857870733",
+              "denominator": "2721600"
+            }
+          },
+          {
+            "wB": {
+              "numerator": "55190603269",
+              "denominator": "2721600"
+            },
+            "wh": {
+              "numerator": "1042950328037",
+              "denominator": "40824000"
+            },
+            "wchi": {
+              "numerator": "227",
+              "denominator": "1"
+            },
+            "wX": {
+              "numerator": "158849872691",
+              "denominator": "5832000"
+            },
+            "wZ": {
+              "numerator": "1268480766437",
+              "denominator": "122472000"
+            },
+            "wd": {
+              "numerator": "1042976863637",
+              "denominator": "32659200"
+            },
+            "wA": {
+              "numerator": "4110734119119221",
+              "denominator": "61236000"
+            },
+            "wT": {
+              "numerator": "6176141230146701",
+              "denominator": "3061800"
+            },
+            "wg": {
+              "numerator": "55189696069",
+              "denominator": "1134000"
+            },
+            "wBtr": {
+              "numerator": "20577512544297913",
+              "denominator": "244944000"
+            }
+          }
+        ],
+        "wK": {
+          "numerator": "460993638388787923",
+          "denominator": "2449440000"
+        },
+        "wH": {
+          "numerator": "137129963461087261",
+          "denominator": "279936000"
+        },
+        "wJ": {
+          "numerator": "41371044115450673",
+          "denominator": "38272500"
+        },
+        "wBeta": {
+          "numerator": "2214507797435068609",
+          "denominator": "1088640000"
+        },
+        "C_F": {
+          "numerator": "4140745639641910600261",
+          "denominator": "9797760000"
+        }
+      },
+      "C_F_display_only": 422621664507.1843,
+      "grid_bounds": [
+        {
+          "illustrative_gap": {
+            "numerator": "1",
+            "denominator": "1"
+          },
+          "exact_dyadic_level": 159,
+          "exact_leaf_count_expression": "2^2226",
+          "log10_leaf_count_display_only": 670.0927703480221
+        },
+        {
+          "illustrative_gap": {
+            "numerator": "1",
+            "denominator": "100000"
+          },
+          "exact_dyadic_level": 225,
+          "exact_leaf_count_expression": "2^3150",
+          "log10_leaf_count_display_only": 948.2444863415408
+        }
+      ]
+    }
+  ],
+  "source_hashes": {
+    "experiments/attack_global_exclusion_control.py": "ea10c695b1298873c1ec2fc11b56a577a743f538f40779a21382a2a2bf8ffe72",
+    "paper/ATTACK_GLOBAL_EXCLUSION_2026_09_17.md": "690b563785e12613759395591e07d467690f7619a831046dedfe723d26f2a14a"
+  },
+  "elapsed_seconds": 0.03231629999936558,
+  "optical_evaluations": 0,
+  "optical_inverse_decisions": 0,
+  "archived_records_read": 0,
+  "scope": "Exact synthetic affine algebra and conservative scalar modulus constants; no optical performance or actual residual-gap claim."
+}

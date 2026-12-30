@@ -1,0 +1,667 @@
+{
+  "status": "conditional_diagnostic",
+  "assumption": "UNPROVED_FACE_MONOTONICITY",
+  "monotonicity_proved": false,
+  "exclusion_certificate_allowed": false,
+  "step": {
+    "numerator": 1,
+    "denominator": 20
+  },
+  "bins": 140,
+  "branches": [
+    {
+      "beam_signs": [
+        -1,
+        -1
+      ],
+      "cone_excluded": 19816975,
+      "combined_conditional_excluded": 20874080,
+      "trigger_rows": 300
+    },
+    {
+      "beam_signs": [
+        -1,
+        1
+      ],
+      "cone_excluded": 13995888,
+      "combined_conditional_excluded": 20360600,
+      "trigger_rows": 100
+    },
+    {
+      "beam_signs": [
+        1,
+        -1
+      ],
+      "cone_excluded": 19432466,
+      "combined_conditional_excluded": 20856992,
+      "trigger_rows": 266
+    },
+    {
+      "beam_signs": [
+        1,
+        1
+      ],
+      "cone_excluded": 11386992,
+      "combined_conditional_excluded": 20343512,
+      "trigger_rows": 66
+    }
+  ],
+  "conditional_excluded_triples": 82435184,
+  "all_grid_sign_triples": 87808000,
+  "conditional_excluded_fraction": {
+    "numerator": 5152199,
+    "denominator": 5488000
+  },
+  "sign_only_excluded_triples": 64632321,
+  "sign_only_fraction": {
+    "numerator": 64632321,
+    "denominator": 87808000
+  },
+  "sign_reference_count": null,
+  "cube_sha256": "81d4397f63918ec24bc4293fc02001d310c0d6f68bfbd95e2e494fa0fa09ce90",
+  "record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "sign_certificate": {
+    "schema": "all_sample_signed_cone_contract.v1",
+    "record_binding": "80c0470d2038a2c93aa934e38505cd61d43dffcd229ee628e08bc2e42bc93b63",
+    "model": "independent_axis",
+    "clock": "ideal_k_over_20",
+    "sample_count": 200,
+    "eta": {
+      "numerator": 3022314549036573,
+      "denominator": 302231454903657293676544
+    },
+    "prior": [
+      [
+        {
+          "numerator": -7,
+          "denominator": 2
+        },
+        {
+          "numerator": 7,
+          "denominator": 2
+        }
+      ],
+      [
+        {
+          "numerator": -7,
+          "denominator": 2
+        },
+        {
+          "numerator": 7,
+          "denominator": 2
+        }
+      ],
+      [
+        {
+          "numerator": -7,
+          "denominator": 2
+        },
+        {
+          "numerator": 7,
+          "denominator": 2
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": 18,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": 18,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": 18,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": 18,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": 18,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -18,
+          "denominator": 1
+        },
+        {
+          "numerator": 18,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": 5854679515581645,
+          "denominator": 4503599627370496
+        },
+        {
+          "numerator": 8106479329266893,
+          "denominator": 4503599627370496
+        }
+      ],
+      [
+        {
+          "numerator": 5854679515581645,
+          "denominator": 4503599627370496
+        },
+        {
+          "numerator": 8106479329266893,
+          "denominator": 4503599627370496
+        }
+      ],
+      [
+        {
+          "numerator": 5854679515581645,
+          "denominator": 4503599627370496
+        },
+        {
+          "numerator": 8106479329266893,
+          "denominator": 4503599627370496
+        }
+      ],
+      [
+        {
+          "numerator": 50,
+          "denominator": 1
+        },
+        {
+          "numerator": 200,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": 2,
+          "denominator": 1
+        },
+        {
+          "numerator": 15,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -25,
+          "denominator": 1
+        },
+        {
+          "numerator": 25,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -25,
+          "denominator": 1
+        },
+        {
+          "numerator": 25,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -5,
+          "denominator": 1
+        },
+        {
+          "numerator": 5,
+          "denominator": 1
+        }
+      ],
+      [
+        {
+          "numerator": -5,
+          "denominator": 1
+        },
+        {
+          "numerator": 5,
+          "denominator": 1
+        }
+      ]
+    ],
+    "triggers": [
+      {
+        "axis": 0,
+        "beam_sign": -1,
+        "samples": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          30,
+          31,
+          32,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          164,
+          165,
+          166,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172,
+          173,
+          174,
+          175,
+          176,
+          177,
+          178,
+          179,
+          180,
+          181,
+          182,
+          183,
+          184,
+          185,
+          189,
+          190,
+          191,
+          192,
+          193,
+          194,
+          195,
+          196,
+          197,
+          198,
+          199
+        ],
+        "mask_hex": "0xffe3fffff0fe0000000007e0fffffcfff800000001c001fffe"
+      },
+      {
+        "axis": 0,
+        "beam_sign": 1,
+        "samples": [
+          19,
+          20,
+          25,
+          26,
+          27,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147
+        ],
+        "mask_hex": "0xffffffff0000000000003fff1fffc0e180000"
+      },
+      {
+        "axis": 1,
+        "beam_sign": -1,
+        "samples": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          148,
+          149,
+          150,
+          151,
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161,
+          162,
+          163,
+          164,
+          165,
+          166,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172,
+          173,
+          174,
+          175,
+          176,
+          177,
+          178,
+          179,
+          180,
+          181,
+          182,
+          183,
+          184,
+          185,
+          186,
+          187,
+          188,
+          189,
+          190,
+          191,
+          192,
+          193,
+          194,
+          195,
+          196,
+          197,
+          198,
+          199
+        ],
+        "mask_hex": "0xffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      {
+        "axis": 1,
+        "beam_sign": 1,
+        "samples": [],
+        "mask_hex": "0x0"
+      }
+    ],
+    "source_hashes": {
+      "experiments\\global_joint_exclusion_2026_11_01\\spectral\\sampled_sign_cones.py": "d94c0c542887fd86514440d8a0c4712a73aae559438879d854deda3cf0bb9f39",
+      "experiments\\global_joint_exclusion_2026_11_01\\spectral\\fourier_cell.py": "39ffe7cf3a0f68304d8b8f7c2d6e7f75a49449d3cad3f7b83de945a42425ce60",
+      "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+      "risley_lattice\\fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+      "paper\\REGULAR_SIGNED_CONE_2026_09_17.md": "944605be8d71dcb636d24a3ed41f0b5184ec431f36f36918775e401082e6f123",
+      "paper\\RAY_TRANSFER_ELIMINATION.md": "a72b821658350b3999bbb6dd6fbcc8ddc19649bea9b8ed65d00136e67c8daaca"
+    },
+    "all18_parameters_unknown": true,
+    "physical_order_retained": true,
+    "candidate_or_generator_read": false,
+    "global_recovery_proved": false
+  },
+  "source_sha256": "11dcbf7aa17d2a861169a08206c92cc244dfa85590790caedb8d85a97486b2bd",
+  "seconds": 0.38207880000118166,
+  "global_recovery_proved": false,
+  "no_actual_frontier_cells_removed": true
+}

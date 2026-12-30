@@ -1,0 +1,264 @@
+{
+  "status": "PASS",
+  "linear_profile": {
+    "per_axis_exact_fixed_point_noise_factors": [
+      {
+        "exact": "1",
+        "lower": 1.0,
+        "upper": 1.0
+      },
+      {
+        "exact": "2",
+        "lower": 2.0,
+        "upper": 2.0
+      }
+    ],
+    "normal_cone_ellipse_gains": [
+      {
+        "exact": "1",
+        "lower": 1.0,
+        "upper": 1.0
+      },
+      {
+        "exact": "1",
+        "lower": 1.0,
+        "upper": 1.0
+      }
+    ],
+    "distance_to_exact_fixed_point_upper": {
+      "exact": "0",
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "per_axis_full_record_residual_upper": [
+      {
+        "exact": "1/8",
+        "lower": 0.125,
+        "upper": 0.125
+      },
+      {
+        "exact": "1/4",
+        "lower": 0.25,
+        "upper": 0.25
+      }
+    ],
+    "maximum_full_record_residual_upper": {
+      "exact": "1/4",
+      "lower": 0.25,
+      "upper": 0.25
+    },
+    "feature_solution_interior_required": false,
+    "every_iterate_must_remain_in_K": true,
+    "true_free_coordinates_and_rotors_required": true,
+    "all_operator_and_derivative_bounds_are_supplied_premises": true,
+    "outer_seven_coordinate_search_solved": false,
+    "optical_record_evaluations": 0
+  },
+  "linear_rms_factor": {
+    "full_record_rms_noise_factor_upper": {
+      "exact": "1792728671193156477399422023279/1267650600228229401496703205376",
+      "lower": 1.414213562373095,
+      "upper": 1.4142135623730951
+    },
+    "squared_noise_factor_upper": {
+      "exact": "2",
+      "lower": 2.0,
+      "upper": 2.0
+    },
+    "route": "convex normal-cone quadratic: exact endpoint bound",
+    "record_and_feature_norms_must_be_the_declared_Hilbert_norms": true,
+    "right_inverse_must_be_minimum_norm": true,
+    "no_boundary_or_interior_assumption": true,
+    "outer_seven_coordinate_search_solved": false,
+    "optical_record_evaluations": 0
+  },
+  "orthogonal_linear_rms_factor": {
+    "full_record_rms_noise_factor_upper": {
+      "exact": "1",
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "squared_noise_factor_upper": {
+      "exact": "1",
+      "lower": 1.0,
+      "upper": 1.0
+    },
+    "route": "finite rational interval cover of all normal-cone directions",
+    "record_and_feature_norms_must_be_the_declared_Hilbert_norms": true,
+    "right_inverse_must_be_minimum_norm": true,
+    "no_boundary_or_interior_assumption": true,
+    "outer_seven_coordinate_search_solved": false,
+    "optical_record_evaluations": 0
+  },
+  "nonlinear_boundary_controls": [
+    {
+      "input_error": {
+        "exact": "1/8",
+        "lower": 0.125,
+        "upper": 0.125
+      },
+      "final_point": {
+        "exact": "606326077932747837869647237684545929399557597186957822712960850605986107471198441004552242301014935969386081617919/4925250774549309901534880012517951725634967408808180833493536675530715221437151326426783281860614455100828498788352",
+        "lower": 0.12310562561928236,
+        "upper": 0.12310562561928237
+      },
+      "bound": {
+        "per_axis_exact_fixed_point_noise_factors": [
+          {
+            "exact": "19178084623022532851793923873/18569100589280704123486863360",
+            "lower": 1.0327955589886444,
+            "upper": 1.0327955589886446
+          },
+          {
+            "exact": "7/3",
+            "lower": 2.333333333333333,
+            "upper": 2.3333333333333335
+          }
+        ],
+        "normal_cone_ellipse_gains": [
+          {
+            "exact": "19178084623022532851793923873/18569100589280704123486863360",
+            "lower": 1.0327955589886444,
+            "upper": 1.0327955589886446
+          },
+          {
+            "exact": "4/3",
+            "lower": 1.3333333333333333,
+            "upper": 1.3333333333333335
+          }
+        ],
+        "distance_to_exact_fixed_point_upper": {
+          "exact": "1/32768",
+          "lower": 3.0517578125e-05,
+          "upper": 3.0517578125e-05
+        },
+        "per_axis_full_record_residual_upper": [
+          {
+            "exact": "19183751462801976426050359073/148552804714245632987894906880",
+            "lower": 0.1291375918462368,
+            "upper": 0.12913759184623683
+          },
+          {
+            "exact": "28675/98304",
+            "lower": 0.29169718424479163,
+            "upper": 0.2916971842447917
+          }
+        ],
+        "maximum_full_record_residual_upper": {
+          "exact": "28675/98304",
+          "lower": 0.29169718424479163,
+          "upper": 0.2916971842447917
+        },
+        "feature_solution_interior_required": false,
+        "every_iterate_must_remain_in_K": true,
+        "true_free_coordinates_and_rotors_required": true,
+        "all_operator_and_derivative_bounds_are_supplied_premises": true,
+        "outer_seven_coordinate_search_solved": false,
+        "optical_record_evaluations": 0
+      }
+    },
+    {
+      "input_error": {
+        "exact": "2",
+        "lower": 2.0,
+        "upper": 2.0
+      },
+      "final_point": {
+        "exact": "1",
+        "lower": 1.0,
+        "upper": 1.0
+      },
+      "bound": {
+        "per_axis_exact_fixed_point_noise_factors": [
+          {
+            "exact": "19178084623022532851793923873/18569100589280704123486863360",
+            "lower": 1.0327955589886444,
+            "upper": 1.0327955589886446
+          },
+          {
+            "exact": "7/3",
+            "lower": 2.333333333333333,
+            "upper": 2.3333333333333335
+          }
+        ],
+        "normal_cone_ellipse_gains": [
+          {
+            "exact": "19178084623022532851793923873/18569100589280704123486863360",
+            "lower": 1.0327955589886444,
+            "upper": 1.0327955589886446
+          },
+          {
+            "exact": "4/3",
+            "lower": 1.3333333333333333,
+            "upper": 1.3333333333333335
+          }
+        ],
+        "distance_to_exact_fixed_point_upper": {
+          "exact": "1/32768",
+          "lower": 3.0517578125e-05,
+          "upper": 3.0517578125e-05
+        },
+        "per_axis_full_record_residual_upper": [
+          {
+            "exact": "19178438800508748075184951073/9284550294640352061743431680",
+            "lower": 2.065629264949945,
+            "upper": 2.0656292649499455
+          },
+          {
+            "exact": "458755/98304",
+            "lower": 4.666697184244791,
+            "upper": 4.666697184244792
+          }
+        ],
+        "maximum_full_record_residual_upper": {
+          "exact": "458755/98304",
+          "lower": 4.666697184244791,
+          "upper": 4.666697184244792
+        },
+        "feature_solution_interior_required": false,
+        "every_iterate_must_remain_in_K": true,
+        "true_free_coordinates_and_rotors_required": true,
+        "all_operator_and_derivative_bounds_are_supplied_premises": true,
+        "outer_seven_coordinate_search_solved": false,
+        "optical_record_evaluations": 0
+      }
+    }
+  ],
+  "physical_obstruction_native_speeds": [
+    {
+      "exact": "27/10",
+      "lower": 2.6999999999999997,
+      "upper": 2.7
+    },
+    {
+      "exact": "6/5",
+      "lower": 1.2,
+      "upper": 1.2000000000000002
+    },
+    {
+      "exact": "1/2",
+      "lower": 0.5,
+      "upper": 0.5
+    }
+  ],
+  "native_quarter_turn_permutation_exact": true,
+  "odd_half_turn_pairing_exact": true,
+  "native_constant_sine_orthogonality_exact": true,
+  "last_wedge_endpoint_amplitude_lower": {
+    "exact": "5/8",
+    "lower": 0.625,
+    "upper": 0.625
+  },
+  "outgoing_sine_uniform_upper": {
+    "exact": "5/788",
+    "lower": 0.006345177664974619,
+    "upper": 0.00634517766497462
+  },
+  "physical_profile_factor_two_obstruction_uses_no_record_values": true,
+  "outer_seven_coordinate_search_solved": false,
+  "optical_record_evaluations": 0,
+  "source_sha256": {
+    "risley_lattice/feature_profile_residual.py": "4a925e7c53dc4d71148fc85de43ea023884bdbc801c753700d788c651fd93468",
+    "experiments/feature_profile_residual_control.py": "80be387b0e58fdfc0b84efe083bfa8c161e3841ce989475f28fc68edbfaf27cd"
+  }
+}

@@ -1,0 +1,28 @@
+seed 20261230: 193 of 200 scans solved and exactly checked
+draws discarded because the ray did not pass at all exposures: 35
+missed scans (number, seconds): [(14, 302.9), (41, 320.5), (57, 317.7), (58, 323.2), (109, 310.1), (122, 334.9), (199, 310.4)]
+search time over all scans: median 15.3 s, 90th percentile 36.8 s, largest 334.9 s
+accepted speed proposal came from: {'lattice fft': 178, 'three largest peaks': 5, 'lattice pencil': 5, 'three strongest signed lines': 3, 'two wedges subtracted': 2}
+
+differences between accepted fits and generating setups (median, 90th percentile, largest)
+   bound_um              6.236        6.867          7.3
+   speed             1.382e-06    6.488e-06    9.642e-05
+   face_deg              0.382       0.9398         3.43
+   wedge_deg            0.6101        1.596        3.345
+   glass               0.02954      0.07094      0.09879
+   screen_mm            0.1179       0.6177        1.936
+   gap_mm              0.06244       0.2857        0.836
+   incident_deg       0.001431     0.006873      0.05995
+   offset_mm          0.004163       0.0194       0.0739
+
+fits off by more than 0.30 deg in a face tilt: 118; by more than 0.05 in an index: 47; both: 46; either: 119; of those with largest error below 5.5 um: 17
+fits whose rates differ from the generating rates by more than 0.01 in beam order: []
+
+generating setups put through the exact checker against their own scans: 193 YES, largest error 5.500 um; not confirmed: []
+
+largest difference in screen distance: scan 65
+   generating setup: screen 189.20099 mm, gap 11.82534 mm, exact check within 5.488 um
+   accepted fit:     screen 187.26507 mm, gap 12.66132 mm, exact check within 6.027 um
+   half the difference in screen distance: 0.9680 mm; their predictions differ by at most 1.871 um
+   rates generating [-0.225, 2.6828, 1.6654]  fit [-0.225, 2.6828, 1.6654]
+   indices generating [1.5209, 1.4756, 1.5107]  fit [1.45, 1.45, 1.5018]

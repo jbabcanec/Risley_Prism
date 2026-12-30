@@ -1,0 +1,82 @@
+==========================================================================================
+PASS-SCREEN PILOT: region certificate over a class box (independent-axis model, 200 samples at 20 Hz)
+==========================================================================================
+center: battery case 1 (seed 2026)  pair_sep=0.750 Hz  ax_min=4.66 deg  |N|min=0.229 Hz  TIR(record)=0.589  battery eta*_2=2.408e-04
+  x_c = N1=-2.24746, N2=0.979392, N3=-0.229121, ax1=-4.66198, ax2=-5.22298, ax3=10.4587, ay1=14.5852, ay2=-11.6153, ay3=5.50025, ng1=1.44915, ng2=1.78348, ng3=1.75993, d_W=145.381, gap=11.7855, bm_ax=0.757685, bm_ay=16.2948, bm_px=-0.516194, bm_py=-1.61188
+  l1C range 4.125e-04 .. 1.780e+01; scaled kappa 1.139e+05; Gershgorin lower bound on lambda_min(JsTJs) -2.312e+07 (true 5.078e-01)
+  box 0.5%: clipped=[]  pair_sep_min=0.680 (True)  |N|min=0.194 (True)  |ax|min=4.48 (True)
+  box 1%: clipped=[]  pair_sep_min=0.610 (True)  |N|min=0.159 (True)  |ax|min=4.30 (True)
+  box 2%: clipped=[]  pair_sep_min=0.470 (True)  |N|min=0.089 (False)  |ax|min=3.94 (True)
+  box 4%: clipped=['ng2']  pair_sep_min=0.190 (True)  |N|min=-0.051 (False)  |ax|min=3.22 (True)
+  region evaluations queued: 817
+  region evaluations done in 211s
+  uniform f=1e-08: evaluates=True closes=True eta_best=2.2464090239708715e-09 s=4.0 min beta_cell=0.03322460118804643 margin failures=0
+  uniform f=3e-08: evaluates=True closes=True eta_best=6.737493746074829e-09 s=4.0 min beta_cell=0.09993162991703314 margin failures=0
+  uniform f=1e-07: evaluates=True closes=True eta_best=2.2435688458536644e-08 s=4.0 min beta_cell=0.33611986658346016 margin failures=0
+  uniform f=3e-07: evaluates=True closes=True eta_best=6.703533871392096e-08 s=4.0 min beta_cell=1.0342227795211263 margin failures=0
+  uniform f=1e-06: evaluates=True closes=True eta_best=2.1753442312522463e-07 s=4.0 min beta_cell=3.7499440300705698 margin failures=0
+  uniform f=3e-06: evaluates=True closes=True eta_best=5.28302759920009e-07 s=4.0 min beta_cell=13.86350033732017 margin failures=0
+  uniform f=1e-05: evaluates=True closes=True eta_best=3.5220892432561266e-07 s=1.0 min beta_cell=77.52098474572534 margin failures=0
+  uniform f=3e-05: evaluates=True closes=False eta_best=None s=None min beta_cell=523.487514412707 margin failures=0
+  uniform f=0.0001: evaluates=True closes=False eta_best=None s=None min beta_cell=6277.550885238898 margin failures=0
+  uniform f=0.0003: evaluates=True closes=False eta_best=None s=None min beta_cell=144368.83313943297 margin failures=2
+  uniform f=0.001: evaluates=False closes=False eta_best=None s=None min beta_cell=None margin failures=5
+  uniform f=0.005: evaluates=False closes=False eta_best=None s=None min beta_cell=None margin failures=5
+  uniform f=0.01: evaluates=False closes=False eta_best=None s=None min beta_cell=None margin failures=5
+  uniform f=0.02: evaluates=False closes=False eta_best=None s=None min beta_cell=None margin failures=5
+  uniform f=0.04: evaluates=False closes=False eta_best=None s=None min beta_cell=None margin failures=5
+  sens sigma=0.0001 (dN=4.95e-08 Hz): closes=True eta_best=2.1999628761330488e-05 s=4.0  beta_cell by s: 0.25:0.005, 0.5:0.006, 1.0:0.008, 2.0:0.012, 4.0:0.021
+  sens sigma=0.0003 (dN=1.49e-07 Hz): closes=True eta_best=6.200409891667032e-05 s=4.0  beta_cell by s: 0.25:0.015, 0.5:0.019, 1.0:0.026, 2.0:0.042, 4.0:0.082
+  sens sigma=0.001 (dN=4.95e-07 Hz): closes=True eta_best=0.00012032242217795215 s=4.0  beta_cell by s: 0.25:0.064, 0.5:0.082, 1.0:0.121, 2.0:0.221, 4.0:0.5
+  sens sigma=0.002 (dN=9.90e-07 Hz): closes=True eta_best=8.500619306495426e-05 s=2.0  beta_cell by s: 0.25:0.168, 0.5:0.221, 1.0:0.346, 2.0:0.681, 4.0:1.705
+  sens sigma=0.003 (dN=1.49e-06 Hz): closes=True eta_best=6.375464479871568e-05 s=1.0  beta_cell by s: 0.25:0.312, 0.5:0.419, 1.0:0.681, 2.0:1.402, 4.0:3.724
+  sens sigma=0.005 (dN=2.48e-06 Hz): closes=True eta_best=2.3590868609454057e-05 s=0.25  beta_cell by s: 0.25:0.731, 0.5:1.007, 1.0:1.705, 2.0:3.724, 4.0:10.751
+  sens sigma=0.01 (dN=4.95e-06 Hz): closes=False eta_best=None s=None  beta_cell by s: 0.25:2.605, 0.5:3.724, 1.0:6.688, 2.0:16.098, 4.0:55.654
+  sens sigma=0.03 (dN=1.49e-05 Hz): closes=False eta_best=None s=None  beta_cell by s: 0.25:27.03, 0.5:42.35, 1.0:92.18, 2.0:372.389, 4.0:None
+  best cell sens:0.001 s=4.0: eta_best=1.203e-04 beta_lp=0.46447334865186996
+    eta=1.0e-07: closing s in [0.25, 0.5, 1.0, 2.0, 4.0]
+    eta=1.0e-06: closing s in [0.25, 0.5, 1.0, 2.0, 4.0]
+    eta=1.0e-05: closing s in [0.25, 0.5, 1.0, 2.0, 4.0]
+    eta=3.0e-05: closing s in [1.0, 2.0, 4.0]
+    eta=1.0e-04: closing s in [4.0]
+    eta=3.0e-04: closing s in []
+    eta=1.0e-03: closing s in []
+  widen N1    : base 7.07e-09 -> max closing half-width 3.536e-05 scaled (2.475e-04 native)
+  widen N2    : base 3.94e-09 -> max closing half-width 3.939e-05 scaled (2.758e-04 native)
+  widen N3    : base 2.32e-09 -> max closing half-width 4.634e-05 scaled (3.244e-04 native)
+  widen ax1   : base 1.09e-05 -> max closing half-width 2.172e-03 scaled (7.819e-02 native)
+  widen ax2   : base 6.65e-06 -> max closing half-width 3.327e-03 scaled (1.198e-01 native)
+  widen ax3   : base 4.78e-06 -> max closing half-width 4.776e-03 scaled (1.719e-01 native)
+  widen ay1   : base 2.75e-06 -> max closing half-width 1.377e-02 scaled (4.959e-01 native)
+  widen ay2   : base 1.54e-06 -> max closing half-width 1.544e-02 scaled (5.557e-01 native)
+  widen ay3   : base 8.76e-07 -> max closing half-width 1.752e-02 scaled (6.309e-01 native)
+  widen ng1   : base 7.60e-05 -> max closing half-width 7.597e-03 scaled (3.799e-03 native)
+  widen ng2   : base 7.54e-05 -> max closing half-width 1.508e-02 scaled (7.539e-03 native)
+  widen ng3   : base 4.29e-05 -> max closing half-width 2.147e-02 scaled (1.073e-02 native)
+  widen d_W   : base 1.34e-05 -> max closing half-width 4.000e-02 scaled (6.000e+00 native)
+  widen gap   : base 1.00e-04 -> max closing half-width 4.000e-02 scaled (5.200e-01 native)
+  widen bm_ax : base 9.00e-07 -> max closing half-width 8.999e-03 scaled (4.499e-01 native)
+  widen bm_ay : base 7.85e-07 -> max closing half-width 1.570e-03 scaled (7.852e-02 native)
+  widen bm_px : base 1.55e-05 -> max closing half-width 4.000e-02 scaled (4.000e-01 native)
+  widen bm_py : base 3.42e-05 -> max closing half-width 4.000e-02 scaled (4.000e-01 native)
+  point certificate at the center: eta*_2 = 2.3780e-04 (beta 0.811, 450s)
+  cell-count LOWER bound (eta_pos, floor 0.00e+00): 0.5% -> 10^8.0; 1% -> 10^10.4; 2% -> 10^13.9; 4% -> 10^17.4
+  cell-count LOWER bound (eta_ge_star_over_100, floor 2.38e-06): 0.5% -> 10^11.0; 1% -> 10^15.0; 2% -> 10^18.7; 4% -> 10^22.6
+  joint cell closes first at lambda=0.0625; cell-count estimates: 0.5% -> 10^22.6; 1% -> 10^28.0; 2% -> 10^33.3; 4% -> 10^38.6
+  torus sweep 0.5%: certified min tir=0.0026433326352440774 fwd=0.06874195884384758 graze=0.9254131219719482  leaves=13992 unresolved=0 violations=0  class TIR certified=True [39s]
+  torus sweep 1%: certified min tir=0.006968027162403966 fwd=0.059222914384400964 graze=0.9261533516432484  leaves=16904 unresolved=0 violations=0  class TIR certified=True [62s]
+  torus sweep 2%: certified min tir=2.3200227778019663e-05 fwd=0.002394437992191522 graze=0.9260232819008852  leaves=241632 unresolved=113024 violations=0  class TIR certified=False [915s]
+  torus sweep 4%: certified min tir=0.0001020188213458617 fwd=3.248320567916795e-05 graze=0.9266337757604751  leaves=3394173 unresolved=2731344 violations=0  class TIR certified=False [8861s]
+  readout measurement: 200 truths x 4 eta levels in 537s
+  readout eta=0.0e+00: runs=200 extract-fail=0 lattice-bad=19  max ratio to r0: all18 2.24e+06, spectral9 2.24e+06; inside r0: all18 0%, spectral9 0%
+      max |err| by coord: N1=3.27, N2=1.27, N3=0.404, ax1=22.2, ax2=22.7, ax3=28, ay1=32.7, ay2=29.7, ay3=23.5, ng1=0.103, ng2=0.236, ng3=0.212, d_W=21.1, gap=3.35, bm_ax=0.623, bm_ay=2.45, bm_px=0.566, bm_py=1.66
+  readout eta=1.0e-06: runs=4200 extract-fail=0 lattice-bad=422  max ratio to r0: all18 3.1e+06, spectral9 3.1e+06; inside r0: all18 0%, spectral9 0%
+      max |err| by coord: N1=4.54, N2=1.52, N3=0.687, ax1=22.3, ax2=22.8, ax3=28, ay1=32.7, ay2=29.7, ay3=23.7, ng1=0.103, ng2=0.236, ng3=0.212, d_W=21.1, gap=3.35, bm_ax=0.623, bm_ay=2.45, bm_px=0.566, bm_py=1.66
+  readout eta=1.0e-05: runs=4200 extract-fail=4 lattice-bad=429  max ratio to r0: all18 3.08e+06, spectral9 3.08e+06; inside r0: all18 0%, spectral9 0%
+      max |err| by coord: N1=4.5, N2=1.29, N3=0.687, ax1=22.3, ax2=22.8, ax3=28, ay1=32.8, ay2=29.8, ay3=23.7, ng1=0.103, ng2=0.236, ng3=0.212, d_W=21.1, gap=3.35, bm_ax=0.623, bm_ay=2.45, bm_px=0.566, bm_py=1.66
+  readout eta=1.0e-04: runs=4200 extract-fail=7 lattice-bad=455  max ratio to r0: all18 3.96e+06, spectral9 3.96e+06; inside r0: all18 0%, spectral9 0%
+      max |err| by coord: N1=4.51, N2=3.26, N3=0.687, ax1=22.3, ax2=22.9, ax3=28.1, ay1=32.8, ay2=29.8, ay3=23.7, ng1=0.103, ng2=0.236, ng3=0.212, d_W=21.1, gap=3.35, bm_ax=0.623, bm_ay=2.45, bm_px=0.566, bm_py=1.66
+  readout eta=1.2e-04: runs=4200 extract-fail=7 lattice-bad=449  max ratio to r0: all18 3.09e+06, spectral9 3.09e+06; inside r0: all18 0%, spectral9 0%
+      max |err| by coord: N1=4.52, N2=2, N3=0.687, ax1=22.3, ax2=22.9, ax3=28.1, ay1=32.8, ay2=29.8, ay3=23.6, ng1=0.103, ng2=0.236, ng3=0.212, d_W=21.1, gap=3.35, bm_ax=0.623, bm_ay=2.45, bm_px=0.566, bm_py=1.66
+VERDICT: {"point_eta_star2_center": 0.0002378048474651417, "task_box_0p5pct_evaluates": false, "task_box_0p5pct_closes": false, "task_box_0p5pct_eta": null, "largest_uniform_frac_closing": 1e-05, "largest_uniform_frac_evaluating": 0.0003, "best_cell_eta": 0.00012032242217795215, "best_cell_tag": "sens:0.001", "best_cell_over_point_eta_star": 0.5059712762818658, "within_two_orders_at_task_box": false, "within_two_orders_at_best_cell": true}
+total 10879s; results -> C:\Users\josep\Dropbox\Babcanec Works\Mathematics\Wedge\experiments\results\pass_screen_pilot_2026_10_23

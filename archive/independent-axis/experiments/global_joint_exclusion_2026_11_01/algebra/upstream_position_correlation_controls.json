@@ -1,0 +1,59 @@
+{
+  "status": "PASS_UPSTREAM_POSITION_CORRELATION",
+  "physical_first_prism_retention_checks": 48,
+  "reflection_branches_tested": [
+    -1,
+    1
+  ],
+  "independent_precisions": [
+    128,
+    192
+  ],
+  "obstruction": {
+    "air_point": [
+      "8450357360769755/18014398509481984",
+      "7908590355033097/9007199254740992",
+      "2802398412953261/4503599627370496",
+      "4051927539565509/2251799813685248",
+      "4052222449355333/2251799813685248"
+    ],
+    "independent_Q_gap_screen": [
+      "-181/20",
+      "550815987071139931/274877906944000000",
+      "50"
+    ],
+    "exact_output_interval": [
+      "132013854027436667601879689374831672389438622075024300054843/3138550867693340381917894711603833208051177722232017256448",
+      "264027708054873335203759378749663344778877244150048600115151/6277101735386680763835789423207666416102355444464034512896"
+    ],
+    "exact_partial_interval": [
+      "3412577478297097533960789808262040141613914037015047585932017/6277101735386680763835789423207666416102355444464034512896",
+      "3412577478297097533960789808262040141613914037015047586152489/6277101735386680763835789423207666416102355444464034512896"
+    ],
+    "new_correlated_Q_interval": [
+      "-13855153191706226092306709645683963250499924150755599922071/3138550867693340381917894711603833208051177722232017256448",
+      "28403458750335533717974418395244279628197736939039653154925/3138550867693340381917894711603833208051177722232017256448"
+    ],
+    "exceeds512_in_old_independent_Q_relaxation": true,
+    "new_upstream_correlation_rejects_point": true,
+    "original_native_counterexample_claimed": false
+  },
+  "tampering_rejected": [
+    "first_gain_interval",
+    "first_horizontal_increment_abs_upper",
+    "source_hashes",
+    "scope",
+    "promotion"
+  ],
+  "certificate_sha256": "6504bb111bf13d399330fd9fe1b1e75b86dec3835f776b9493911605b21e432d",
+  "point_controls_sha256": "3d8c1b83a0eb824591a1e163e300f7bec65dcdee842cc23f8f94233c217caaab",
+  "numerical_proposal_sha256": "a437c8b2c9a85590abcbafe5ded3de0d6054ba2dbfdd3f17f09d61016a23b625",
+  "source_hashes": {
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\check_upstream_position_correlation.py": "b8ff855305b0c023ec92783229bff24835ff1ce779d16fbb0ad915f0c9921e3f",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\upstream_position_correlation.py": "f88e1bbb6987be19533381ea9719ef13cf8503059b18ebf5b9229907e9c8b5ed",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\check_later_partial_upper_v2.py": "099fdaa2b9db7644f0ececed405714eedc8c73de3d81f7fc560c16f50bca5e13"
+  },
+  "seconds": 9.23359590000473,
+  "complete_partial_upper_proved_here": false,
+  "global_recovery_proved": false
+}

@@ -1,0 +1,18 @@
+{
+  "status": "LEAN_KERNEL_CHECKED_RECOVERY",
+  "prefix": "P2EdgeNineOperational",
+  "base": "P2EdgeNine",
+  "instance_sha256": "9f9fc81e7bac6f9eea528f014365658bf308499777363023301ca5276ab6d67b",
+  "final_source_sha256": "6bbe37979733557e3edcb3d163995e7a7b1c217765bc10ba384ce26e9cb4d928",
+  "facade_source_sha256": "7485b1b5a2fa0181407389694b976c5917fca29f273cd9cf50abca68246f8820",
+  "noise": "1/20000000",
+  "iterations": 20,
+  "target": "1/1000",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "every truth in the unchanged declared hardware box and every bounded noise vector",
+  "implementation_scope": "exact projected algorithm, reusing the fully checked optical and matrix bounds"
+}

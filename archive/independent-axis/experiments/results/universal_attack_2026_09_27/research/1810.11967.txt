@@ -1,0 +1,225 @@
+Interval Superposition Arithmetic for Guaranteed Parameter Estimation Report GitHub Issue × Title: Content selection saved. Describe the issue below: Description: Submit without GitHub Submit in GitHub arXiv is now an independent nonprofit! Learn more × Back to arXiv Why HTML? Report Issue Back to Abstract Download PDF Abstract 1 Introduction 2 Guaranteed parameter estimation 3 Interval superposition arithmetic 3.1 Interval superposition models 3.2 Arithmetic rules for interval superposition models 4 ISA-Based Set-inversion Algorithm 5 Numerical Examples 5.1 Bounding a nonlinear function: ISMs vs TMs 5.2 Guaranteed parameter estimation via ISMs 6 Conclusion References License: arXiv.org perpetual non-exclusive license arXiv:1810.11967v1 [math.NA] 29 Oct 2018 Interval Superposition Arithmetic for Guaranteed Parameter Estimation Junyan Su Yanlin Zha Kai Wang Mario E. Villanueva Radoslav Paulen Boris Houska Address: School of Information Science and Technology, ShanghaiTech
+University, 319 Yueyang Road, Shanghai 200031, China. ( {zhayl,wangk,meduardov, borish}@shanghaitech.edu.cn) Address: Faculty of Chemical and Food Technology, Slovak University
+of Technology in Bratislava, Radlinskeho 9, Bratislava, Slovakia.
+( radoslav.paulen@stuba.sk ) Abstract The problem of guaranteed parameter estimation (GPE) consists in enclosing the
+set of all possible parameter values, such that the model predictions match the
+corresponding measurements within prescribed error bounds. One of the bottlenecks
+in GPE algorithms is the construction of enclosures for the image-set of factorable
+functions. In this paper, we introduce a novel set-based computing method called
+interval superposition arithmetics (ISA) for the construction of enclosures of
+such image sets and its use in GPE algorithms. The main benefits of using
+ISA in the context of GPE lie in the improvement of enclosure accuracy and in the
+implied reduction of number set-membership tests of the set-inversion algorithm. keywords Set Arithmetics, Interval arithmetics, Guaranteed Parameter Estimation. 1 Introduction In science and engineering, the behavior of processes and systems is often
+described using a mathematical model. Mathematical model development often follows
+three steps: model structure specification, design (and realization) of experiments,
+and estimation of unknown model parameters ( Franceschini and Macchietto, 2008 ) . In the last step,
+parameters are sought for which the model outputs match available
+measurements ( Ljung, 1999 ) . One possible way of addressing the parameter estimation problem is the use of
+set-membership estimation ( Milanese and Vicino, 1991 ; Bai et al., 1995 ) , also called guaranteed parameter
+estimation (GPE). The GPE problem can be formulated as an identification of the
+set of all possible model parameter values which are not falsified by the plant
+measurements, within some prescribed error bounds. A set-inversion
+algorithm ( Jaulin and Walter, 1993 , e.g. SIVIA by) can be applied to find such set for
+nonlinear models. Here, the parameter set is successively partitioned into
+smaller boxes and using exclusion tests some of these boxes are eliminated, until
+a desired approximation is achieved. Since its advent, GPE has found various
+applications ( Marco et al., 2000 ; Jaulin et al., 2002 ; Lin and Stadtherr, 2007 ; Hast et al., 2015 ; Paulen et al., 2016 , see e.g.,) . The complexity of the search procedure in SIVIA is proportional to the tightness
+of the interval enclosures. Considerable effort has then been invested into
+developing different set-arithmetics ( Makino and Berz, 1996 ; Paulen et al., 2016 , such as Taylor models) to produce tighter enclosures of image-set of nonlinear factorable
+functions. These techniques usually require computing and storing quantities such
+as sensitivity information. Here, we propose an attempt to improve GPE algorithms using a novel non-convex
+set-arithmetic called Interval Superposition Arithmetic (ISA). This arithmetic
+operates over Interval Superposition models (ISM), representing a piecewise
+constant enclosure over a grid of the domain. Unlike a naive application of
+interval arithmetic (IA) over the grid, the computational and storage complexity of
+ISA is polynomial. Furthermore, it is able to exploit separable structures in the
+computational graph of a factorable function. Finally, unlike Taylor model
+arithmetics—which are based on local information—ISA is based on globally
+valid algebraic relations. As a result, ISMs are tighter than Taylor models—at
+least over large domains. The rest of the paper is organized as follows, Section 2 reviews GPE and set-inversion. Section 3 presents an
+overview of ISA. An algorithm for intersecting ISMs with an interval—which
+forms the basis for a set-inversion algorithm—is presented in
+Section 4 . It is important to notice that
+the intersection algorithm runs in polynomial time, but the complexity
+of computing an arbitrarily close approximation of the parameter set
+is exponential. The application of the proposed algorithm to a simple
+case study is shown in Section 5 . Section 6 concludes the paper. Notation The set of real valued compact interval
+vectors is denoted by 𝕀 n = { [ a , b ] ⊂ ℝ n | a , b ∈ ℝ n , a ≤ b } \mathbb{I}^{n}=\{[a,b]\subset\mathbb{R}^{n}\;|\;a,b\in\mathbb{R}^{n},\,a\leq b\} . Let I = [ a , b ] ∈ 𝕀 I=[a,b]\in\mathbb{I} and c ∈ ℝ c\in\mathbb{R} , c + I = I + c c+I=I+c we have [ a + c , b + c ] [a+c,b+c] . Similarly, c ​ I = I ​ c cI=Ic denotes [ c ​ a , c ​ b ] [ca,cb] if c ≥ 0 c\geq 0 ( [ c ​ b , c ​ a ] [cb,ca] if c < 0 c<0 ). The diameter of I I is denoted by diam ⁡ ( I ) = b − a \operatorname{diam}(I)=b-a . Interval operations are evaluated by
+IA ( Moore et al., 2009 ) , e.g., [ a , b ] + [ c , d ] \displaystyle[a,b]+[c,d] = [ a + b , c + d ] , \displaystyle=[a+b,c+d]\;, [ a , b ] ∗ [ c , d ] \displaystyle[a,b]*[c,d] = [ min ⁡ { a ​ c , a ​ d , b ​ c , b ​ d } , max ⁡ { a ​ c , a ​ d , b ​ c , b ​ d } ] \displaystyle=[\min\{ac,ad,bc,bd\},\max\{ac,ad,bc,bd\}] exp ⁡ ( [ a , b ] ) \displaystyle\exp([a,b]) = [ exp ⁡ ( a ) , exp ⁡ ( b ) ] \displaystyle=[\exp(a),\exp(b)] 2 Guaranteed parameter estimation We consider a system represented by the algebraic model y = f ⁡ ( x ) . y=f(x)\;. (1) Here, x ∈ ℝ n x x\in\mathbb{R}^{n_{x}} denotes unknown parameter while y ∈ ℝ n y y\in\mathbb{R}^{n_{y}} the (observed) output variables. The model is described by the, posibly nonlinear,
+function f : ℝ n x → ℝ n y f:\mathbb{R}^{n_{x}}\to\mathbb{R}^{n_{y}} . Given n m ∈ ℕ n_{m}\in\mathbb{N} measurements, y 1 m , … , y n m m ∈ ℝ n y y^{\rm m}_{1},\ldots,y^{\rm m}_{n_{m}}\in\mathbb{R}^{n_{y}} , the GPE paradigm works under the assumption that true system
+outputs y 1 ∘ , … , y N ∘ y^{\circ}_{1},\ldots,y^{\circ}_{N} can be observed only within some
+bounded measurement bounds. Thus, for each i ∈ { 1 , … , n m } i\in\{1,\ldots,n_{m}\} , we have y i ∘ ∈ y i m + [ − η i , η i ] = : Y i ∈ 𝕀 n y y^{\circ}_{i}\in y^{\rm m}_{i}+[-\eta_{i},\eta_{i}]=:Y_{i}\in\mathbb{I}^{n_{y}}\, (2) with η 1 , … , η n m ≥ 0 \eta_{1},\ldots,\eta_{n_{m}}\geq 0 . The aim of GPE is to compute the set X e := { x ∈ X 0 | ∀ i ∈ { 1 , … , N } : f ( x ) ∈ Y i } , X_{\rm e}:=\left\{x\in X_{0}\ |\ \forall i\in\{1,\ldots,N\}:f(x)\in Y_{i}\right\}\;, (3) i.e., the set of parameters (within some admissible domain X 0 ∈ 𝕀 n x X_{0}\in\mathbb{I}^{n_{x}} ) for which the model outputs are consistent with all the
+uncertain observations Y i Y_{i} . Computing ( 3 ) requires intersecting the preimage of Y i Y_{i} under f f , with the initial parameter domain, i.e., X e = ( ⋂ i = 1 n m f − 1 ​ ( Y i ) ) ∩ X 0 . X_{\rm e}=\left(\bigcap_{i=1}^{n_{m}}f^{-1}(Y_{i})\right)\cap X_{0}\;. (4) This problem is intractable, in all but the simplest of cases, and thus
+one has to settle for approximations of this set. State-of-the-art algorithms for
+set inversion provide inner ( 𝕏 int \mathbb{X}_{\rm int} ) and boundary
+( 𝕏 bnd \mathbb{X}_{\rm bnd} ) subpavings, i.e. lists of non overlapping interval
+vectors, satisfying ⋃ X ∈ 𝕏 int X ⊆ X e ⊆ ( ⋃ X ∈ 𝕏 int X ) ∪ ( ⋃ X ∈ 𝕏 bnd X ) . \bigcup_{X\in\mathbb{X}_{\rm int}}X\subseteq X_{\rm e}\subseteq\left(\bigcup_{X\in\mathbb{X}_{\rm int}}X\right)\cup\left(\bigcup_{X\in\mathbb{X}_{\rm bnd}}X\right)\;. (5) In a nutshell, these algorithms work by subdividing the parameter domain X 0 X_{0} into smaller boxes such that X 0 = ⋃ j X j X_{0}=\bigcup_{j}X_{j} . Set arithmetics
+are then used to construct enclosures of f f on X j X_{j} , i.e. sets Y ¯ j ⊂ ℝ n y \overline{Y}_{j}\subset\mathbb{R}^{n_{y}} satisfying Y ¯ j ⊇ { f ⁡ ( x ) | x ∈ X j } . \overline{Y}_{j}\supseteq\{f(x)\ |\ x\in X_{j}\}\;. (6) Using the information provided by the enclosure Y j Y_{j} , the following set
+membership tests can be performed to classify the parameter boxes X j X_{j} as
+interior or boundary boxes: 1. If Y ¯ j ⊆ Y i \overline{Y}_{j}\subseteq Y_{i} for all i ∈ { 1 , … , n m } i\in\{1,\ldots,n_{m}\} , X j ∈ 𝕏 int X_{j}\in\mathbb{X}_{\rm int} 2. Else, if Y i ∩ f ⁡ ( X ) = ∅ Y_{i}\cap f(X)=\emptyset for some i ∈ { 1 , … , n m } i\in\{1,\ldots,n_{m}\} , X j ∩ X e = ∅ X_{j}\cap X_{\rm e}=\emptyset 3. Else, X ∈ 𝕏 bnd X\in\mathbb{X}_{\rm bnd} . Figure 1 shows the result of the above process for the function f = x 1 3 + x 2 3 f=x_{1}^{3}+x_{2}^{3} over X 0 = [ − 3 , 3 ] 2 X_{0}=[-3,3]^{2} , with Y = [ − 2 , 2 ] Y=[-2,2] . The
+set X 0 X_{0} has been divided into N = 20 N=20 equidistant pieces along
+each coordinate, resulting in 400 interval vectors X j X_{j} . The plot shows the
+set ⋃ i = 1 N n x ( X j × Y ¯ j ) \bigcup_{i=1}^{N^{n_{x}}}\left(X_{j}\times\overline{Y}_{j}\right) ,
+and its projection onto the ( x 1 , x 2 ) (x_{1},x_{2}) -space. The red and blue boxes
+belong to 𝕏 int \mathbb{X}_{\rm int} and 𝕏 bnd \mathbb{X}_{\rm bnd} respectively. In practice, the domain X 0 X_{0} is subdivided iteratively by bisecting boundary
+boxes, starting with 𝕏 bnd = X 0 \mathbb{X}_{\rm bnd}=X_{0} and 𝕏 int = ∅ \mathbb{X}_{\rm int}=\emptyset .
+The bounding, set-membership, and bisection operations are
+repeated until a termination criterion, e.g. ∀ X ∈ 𝕏 bnd : diam ⁡ ( X ) ≤ ϵ , \forall X\in\mathbb{X}_{\rm bnd}:\quad\operatorname{diam}(X)\leq\epsilon\;, (7) for a user-defined tolerance ϵ > 0 \epsilon>0 , is met.
+0 y x 1 x 2 Figure 1: Graph of an enclosure of f = x 1 3 + x 2 3 f=x_{1}^{3}+x_{2}^{3} over X 0 = [ − 3 , 3 ] 2 X_{0}=[-3,3]^{2} (gridded using N = 20 N=20 subintervals at each coordinate). The
+sets 𝕏 bnd \mathbb{X}_{\rm bnd} (blue) and 𝕏 int \mathbb{X}_{\rm int} (red) were computed
+using Y = [ − 2 , 2 ] Y=[-2,2] . One of the bottlenecks of set inversion algorithms
+is the over-conservatism of existing set-arithmetics, particularly over large
+domains. Hence we propose to approach this problem within a novel
+set-arithmetics paradigm. 3 Interval superposition arithmetic Interval superposition arithmetic is a novel enclosure method for the image
+set of nonlinear factorable functions. It propagates nonconvex sets, called
+interval superposition models, through the computational graph of the function.
+Unlike Taylor ( Makino and Berz, 1996 ) and Chebyshev models ( Battles and Trefethen, 2004 ; Rajyaguru et al., 2017 ) ,
+ISA does not rely on local approximation methods, instead relying on global
+algebraic properties and partially separable structures within the function. 3.1 Interval superposition models Consider an interval domain X = [ x ¯ 1 , x ¯ 1 ] × … × [ x ¯ n x , x ¯ n x ] X=\left[\underline{x}_{1},\overline{x}_{1}\right]\times\ldots\times\left[\underline{x}_{n_{x}},\overline{x}_{n_{x}}\right] . Now,
+take a partition of X X into intervals of the form X i j = [ x ¯ i + ( j − 1 ) ​ h i , x ¯ i + j ​ h i ] with h i = x ¯ i − x ¯ i N , X_{i}^{j}=[\underline{x}_{i}+(j-1)h_{i},\underline{x}_{i}+jh_{i}]\quad\text{with}\quad h_{i}=\frac{\overline{x}_{i}-\underline{x}_{i}}{N}\;, (8) for all i ∈ { 1 , … , n x } i\in\{1,\ldots,n_{x}\} and all j ∈ { 1 , … , N } j\in\{1,\ldots,N\} , with N N being a
+user-specified integer.
+An interval superposition model of a real-valued function f : ℝ n x → ℝ f:\mathbb{R}^{n_{x}}\to\mathbb{R} on X X is an interval valued function Γ : X × 𝕀 n x × N × 𝕀 n x → 𝕀 \Gamma:X\times\mathbb{I}^{n_{x}\times N}\times\mathbb{I}^{n_{x}}\to\mathbb{I} , given
+by Γ ⁡ ( x , A , X ) = ∑ i = 1 n x ∑ j = 1 N A i j ​ φ i j ​ ( x ) , \Gamma(x,A,X)=\sum^{n_{x}}_{i=1}\sum^{N}_{j=1}A_{i}^{j}\varphi_{i}^{j}(x)\;, (9) with φ i j ​ ( x ) = { 1 if ​ x i ∈ X i j , 0 otherwise. \varphi_{i}^{j}(x)=\begin{cases}1&\text{if}\ x_{i}\in X_{i}^{j},\\
+0&\text{otherwise.}\end{cases} (10) Here, A i j = [ A ¯ j i , A ¯ j i ] A_{i}^{j}=\left[\underline{A}^{i}_{j},\overline{A}^{i}_{j}\right] are
+the components of a matrix A = ( A 1 1 … A 1 N ⋱ A n x 1 … A n x N ) ∈ 𝕀 n x × N , A=\begin{pmatrix}A^{1}_{1}&\ldots&A^{N}_{1}\\
+\vdots&\ddots&\vdots\\
+A^{1}_{n_{x}}&\ldots&A^{N}_{n_{x}}\end{pmatrix}\in\mathbb{I}^{n_{x}\times N}\;, (11) which, for a fixed X X , completely determines the enclosure function of f f .
+Note that ISMs for functions f : ℝ n x → ℝ n y f:\mathbb{R}^{n_{x}}\to\mathbb{R}^{n_{y}} are defined by stacking ISMs for each f i f_{i} .
+The matrix A A is constructed such that Γ ⁡ ( ⋅ , A , X ) \Gamma(\cdot,A,X) is a piecewise
+constant enclosure function of f f over X X , i.e. ∀ x ∈ 𝕏 : f ⁡ ( x ) ∈ Γ ⁡ ( x , A , X ) . \forall x\in\mathbb{X}:\quad f(x)\in\Gamma(x,A,X)\;. (12) The name interval superposition is motivated by the structure of the
+enclosure function: At any x ∈ X 1 j × … × X n x j x\in X^{j}_{1}\times\ldots\times X^{j}_{n_{x}} ,
+the interval Y ¯ = Γ ⁡ ( x , A , X ) \overline{Y}=\Gamma(x,A,X) is given by the Minkowski sum (or
+superposition) of n x n_{x} interval functions ∑ j = 1 N A i j ​ φ i j ​ ( x ) \sum^{N}_{j=1}A^{j}_{i}\varphi^{j}_{i}(x) .
+The separable structure of ISMs allows for a storage complexity of order 𝐎 ⁡ ( n x ​ N ) {\rm\bf O}(n_{x}N) , since
+only n x ​ N n_{x}N intervals need to be stored, in the matrix A A , to represent the N n x N^{n_{x}} pieces of the enclosure. In Figure 1 the graph of an
+ISM, over a partition of X X (with N = 20 N=20 ) is shown. Although this set consists
+of 400 400 interval vectors (shown in red, white and blue), only 40 intervals are
+stored in the matrix A A . This separability also allows for the global minima and maxima of Γ ⁡ ( ⋅ , A , X ) \Gamma(\cdot,A,X) over X X , λ ( A ) = ∑ i = 1 n x min j ∈ { 1 , … , N } ⁡ A ¯ i j ⏟ = : L ⁡ ( A i ) and μ ( A ) = ∑ i = 1 n x max j ∈ { 1 , … , N } ⁡ A ¯ i j ⏟ = : U ⁡ ( A i ) , \lambda(A)=\sum^{n_{x}}_{i=1}\underbrace{\min_{j\in\{1,\ldots,N\}}\underline{A}^{j}_{i}}_{=:L(A_{i})}\ \,\text{and}\ \,\mu(A)=\sum^{n_{x}}_{i=1}\underbrace{\max_{j\in\{1,\ldots,N\}}\overline{A}^{j}_{i}}_{=:U(A_{i})}\;, to be computed with a complexity of order 𝐎 ⁡ ( n x ​ N ) {\rm\bf O}(n_{x}N) . The interval [ λ ⁡ ( A ) , μ ⁡ ( A ) ] \left[\lambda(A),\mu(A)\right] denotes the range of ISM. 3.2 Arithmetic rules for interval superposition models Interval superposition arithmetics propagates ISMs through the
+computational graph of a factorable function, defined by
+a finite recursive composition of atom operations from a finite library ℒ = { exp , sin , + , ∗ , … } \mathcal{L}=\{\exp,\,\sin,\,+,\,*,\,\ldots\} . Consider the functions g , h : X → ℝ g,h:X\to\mathbb{R} , and a (possibly bivariate) atom
+operation α \alpha . Let the interval matrices A , B ∈ 𝕀 n x × N A,B\in\mathbb{I}^{n_{x}\times N} be the respective parameters for ISMs of g g and h h over X X . In ISA, a univariate
+composition rule is a map taking A A as an input and returning an interval matrix C ∈ 𝕀 n x × N C\in\mathbb{I}^{n_{x}\times N} parameterizin an ISM such that ∀ x ∈ 𝕏 : ( α ∘ g ) ​ ( x ) ∈ Γ ⁡ ( x , C , X ) . \forall x\in\mathbb{X}:\quad(\alpha\circ g)(x)\in\Gamma(x,C,X)\;. Here, α ∘ g \alpha\circ g denotes the composition of α \alpha and g g . Bivariate composition rules in ISA are defined analogously, with the map taking
+both A A and B B as inputs. Although such maps
+are specific for each atom operation α \alpha , the main steps are
+outlined in Algorithms 3.2 and 3.2 for
+univariate compositions and bivariate products respectively.
+The addition rule in interval superposition arithmetic is simple. An interval
+superposition model of g + h g+h on X X is parameterized by the matrix C = A + B C=A+B , with
+the sum computed componentwise using interval arithmetics. {algorithm} Composition rule of interval superposition arithmetic Input: Matrix A A parameterizing F h , X F_{h,X} and an atom
+operation α \alpha . Main Steps: 1. Choose, for all i ∈ { 1 , … , n x } i\in\{1,\ldots,n_{x}\} , central points a i ∈ ℝ a_{i}\in\mathbb{R} satisfying L ⁡ ( A i ) ≤ a i ≤ U ⁡ ( A i ) ​ and set ​ ω = ∑ i = 1 n x a i . L(A_{i})\,\leq\,a_{i}\,\leq\,U(A_{i})\hskip 8.50012pt\text{and set}\hskip 8.50012pt\omega=\sum_{i=1}^{n_{x}}a_{i}\;. 2. Choose a suitable remainder bound r α ​ ( A ) ≥ 0 r_{\alpha}(A)\geq 0 such that | ∑ i = 1 n x α ⁡ ( ω + δ i ) − ( n x − 1 ) ​ α ​ ( ω ) − α ⁡ ( ω + ∑ i = 1 n x δ i ) | ≤ r α ​ ( A ) \displaystyle\left|\sum_{i=1}^{n_{x}}\alpha(\omega+\delta_{i})-(n_{x}-1)\alpha(\omega)-\alpha\left(\omega+\sum_{i=1}^{n_{x}}\delta_{i}\right)\right|\;\leq\;r_{\alpha}(A) for all δ ∈ ℝ n x \delta\in\mathbb{R}^{n_{x}} with ∀ i ∈ { 1 , … , n x } , L ⁡ ( A i ) ≤ a i + δ i ≤ U ⁡ ( A i ) \forall i\in\{1,\ldots,n_{x}\},\;\;L(A_{i})\leq a_{i}+\delta_{i}\leq U(A_{i}) . 3. Compute the interval valued coefficients C i j = α ⁡ ( ω − a i + A i j ) − n x − 1 n x ​ α ​ ( ω ) . C_{i}^{j}=\alpha\left(\omega-a_{i}+A_{i}^{j}\right)-\frac{n_{x}-1}{n_{x}}\alpha(\omega)\;. for all i ∈ { 1 , … , n x } i\in\{1,\ldots,n_{x}\} and all j ∈ { 1 , … , N } j\in\{1,\ldots,N\} , where α ⁡ ( ω − a i + A i j ) \alpha\left(\omega-a_{i}+A_{i}^{j}\right) is evaluated in interval arithmetic. 4. Set C k j ← C k j + r α ​ ( A ) ⋅ [ − 1 , 1 ] C_{k}^{j}\leftarrow C_{k}^{j}+r_{\alpha}(A)\cdot[-1,1] for all j ∈ { 1 , … , N } j\in\{1,\ldots,N\} with k ∈ argmax i ∈ { 1 , … , n x } ∑ N j = 1 A ¯ i j − A ¯ i j k\in\operatorname*{argmax}_{i\in\{1,\ldots,n_{x}\}}\sum^{N}_{j=1}\overline{A}_{i}^{j}-\underline{A}_{i}^{j} . Output: Matrix C ∈ 𝕀 n x × N C\in\mathbb{I}^{n_{x}\times N} parameterizing Γ ⁡ ( ⋅ , C , X ) \Gamma(\cdot,C,X) for α ∘ g \alpha\circ g . {algorithm} Product rule of interval superposition arithmetic Input: Matrices A A and B B parameterizing F h , X F_{h,X} and F g , X F_{g,X} . Main Steps: 1. Compute the central points, ∀ i ∈ { 1 , … , n x } \forall i\in\{1,\ldots,n_{x}\} a i = U ⁡ ( A i ) + L ⁡ ( A i ) 2 ​ and ​ b i = U ⁡ ( B i ) + L ⁡ ( B i ) 2 a_{i}=\frac{\mathrm{U}\left(A_{i}\right)+\mathrm{L}\left(A_{i}\right)}{2}\hskip 8.50012pt\text{and}\hskip 8.50012ptb_{i}=\frac{\mathrm{U}\left(B_{i}\right)+\mathrm{L}\left(B_{i}\right)}{2}\, then set a = ∑ i = 1 n x a i , b = ∑ i = 1 n b i , c = ∑ i = 1 n x a i ​ b i , and ​ ω = a ​ b − c n x . a=\sum_{i=1}^{n_{x}}a_{i}\;,\;\;b=\sum_{i=1}^{n}b_{i}\;,\;\;c=\sum_{i=1}^{n_{x}}a_{i}b_{i}\;,\;\;\text{and}\;\;\omega=\frac{ab-c}{n_{x}}\;. 2. Compute ρ i ​ ( A ) = U ⁡ ( A i ) − L ⁡ ( A i ) 2 \rho_{i}(A)=\frac{U(A_{i})-L(A_{i})}{2} and ρ i ​ ( B ) = U ⁡ ( B i ) − L ⁡ ( B i ) 2 \rho_{i}(B)=\frac{U(B_{i})-L(B_{i})}{2} for all i ∈ { 1 , … , n x } i\in\{1,\ldots,n_{x}\} as well as the associated remainder bound R ⁡ ( A , B ) = ( ∑ i = 1 n x ρ i ​ ( A ) ) ​ ( ∑ i = 1 n x ρ i ​ ( B ) ) − ∑ i = 1 n x ρ i ​ ( A ) ​ ρ i ​ ( B ) . R(A,B)=\left(\sum_{i=1}^{n_{x}}\rho_{i}(A)\right)\left(\sum_{i=1}^{n_{x}}\rho_{i}(B)\right)-\sum_{i=1}^{n_{x}}\rho_{i}(A)\rho_{i}(B)\;. 3. Compute, for each i ∈ { 1 , … , n x } i\in\{1,\ldots,n_{x}\} and all j ∈ { 1 , … , N } j\in\{1,\ldots,N\} C i j = ( A i j + a − a i ) ​ ( B i j + b − b i ) − ( a − a i ) ​ ( b − b i ) − ω . C_{i}^{j}=\left(A_{i}^{j}+a-a_{i}\right)\left(B_{i}^{j}+b-b_{i}\right)-\left(a-a_{i}\right)\left(b-b_{i}\right)-\omega\;. 4. Set C k j ← C k j + R ⁡ ( A , B ) ⋅ [ − 1 , 1 ] C_{k}^{j}\leftarrow C_{k}^{j}+R(A,B)\cdot[-1,1] for all j ∈ { 1 , … , N } j\in\{1,\ldots,N\} with k ∈ argmax i ∈ { 1 , … , n x } ∑ N j = 1 A ¯ i j − A ¯ i j k\in\operatorname*{argmax}_{i\in\{1,\ldots,n_{x}\}}\sum^{N}_{j=1}\overline{A}_{i}^{j}-\underline{A}_{i}^{j} . Output: Matrix C ∈ 𝕀 n x × N C\in\mathbb{I}^{n_{x}\times N} parameterizing Γ ⁡ ( ⋅ , C , X ) \Gamma(\cdot,C,X) , for g ∗ h g*h . Theorem 1 Let Γ ⁡ ( x , A , X ) \Gamma(x,A,X) and be an ISM of g g on X X . If the matrix C ∈ 𝕀 n x × N C\in\mathbb{I}^{n_{x}\times N} is computed using Algorithm 3.2 ,
+then Γ ⁡ ( x , C , X ) \Gamma(x,C,X) is an ISM of α ∘ g \alpha\circ g on X X . {pf} For the first statement, let x ∈ X x\in X be an arbitrary point. Since Γ ⁡ ( x , A , X ) = ∑ i = 1 n x ∑ j = 1 N A i j ​ φ i j ​ ( x ) \Gamma(x,A,X)=\sum^{n_{x}}_{i=1}\sum^{N}_{j=1}A^{j}_{i}\varphi^{j}_{i}(x) is an ISM of g g ,
+there exists a sequence j 1 , … ​ j n x ∈ { 1 , … , N } j_{1},\ldots j_{n_{x}}\in\{1,\dots,N\} and points y i ∈ A i j i y_{i}\in A^{j_{i}}_{i} satisfying g ⁡ ( x ) = ∑ i = 1 n x y i g(x)=\sum^{n_{x}}_{i=1}y_{i} . Let δ i = y i − a i \delta_{i}=y_{i}-a_{i} , with ω \omega defined as in Algorithm 3.2 one can write α ⁡ ( g ⁡ ( x ) ) \displaystyle\alpha(g(x)) = α ⁡ ( ω + ∑ i = 1 n x δ i ) \displaystyle=\hphantom{{}+{}}\alpha\left(\omega+\sum^{n_{x}}_{i=1}\delta_{i}\right) = ∑ i = 1 n x ( α ⁡ ( ω + δ i ) − n x − 1 n x ​ α ​ ( ω ) ) \displaystyle=\hphantom{{}+{}}\sum^{n_{x}}_{i=1}\left(\alpha(\omega+\delta_{i})-\frac{n_{x}-1}{n_{x}}\alpha(\omega)\right) − OPEN ( ∑ i = 1 n x α ⁡ ( ω + δ i ) − ( n x − 1 ) ​ α ) ​ ω − α ⁡ ( ω + ∑ i = 1 n x δ i ) ) ⏟ r α ​ ( A ) ​ [ − 1 , 1 ] . \displaystyle-\underbrace{\left(\sum^{n_{x}}_{i=1}\alpha(\omega+\delta_{i})-(n_{x}-1)\alpha)\omega-\alpha\left(\omega+\sum^{n_{x}}_{i=1}\delta_{i}\right)\right)}_{r_{\alpha}(A)[-1,1]}\,. Since δ i ∈ A i j i − a i \delta_{i}\in A_{i}^{j_{i}}-a_{i} , we have α ⁡ ( ω − a i + A i j i ) \alpha\left(\omega-a_{i}+A^{j_{i}}_{i}\right) and α ⁡ ( g ⁡ ( x ) ) \displaystyle\alpha(g(x)) ∈ ∑ i = 1 n x ( α ⁡ ( ω − a i + A i j i ) − n x − 1 n x ​ α ​ ( ω ) ) + r α ​ ( A ) ​ [ − 1 , 1 ] \displaystyle\in\sum^{n_{x}}_{i=1}\left(\alpha\left(\omega-a_{i}+A^{j_{i}}_{i}\right)-\frac{n_{x}-1}{n_{x}}\alpha(\omega)\right)+r_{\alpha}(A)[-1,1] = ∑ i = 1 n x C i j i , \displaystyle=\sum^{n_{x}}_{i=1}C_{i}^{j_{i}}\;, which implies the statement of the theorem.  ∎ Theorem 2 Let Γ ⁡ ( x , A , X ) \Gamma(x,A,X) and Γ ⁡ ( x , B , X ) \Gamma(x,B,X) be ISMs of g g and h h , respectively,
+on X X . If C ∈ 𝕀 n x × N C\in\mathbb{I}^{n_{x}\times N} is computed using
+Algorithm 3.2 , then Γ ⁡ ( x , C , X ) \Gamma(x,C,X) is an ISM of g ∗ h g*h on X X . A proof of Thm. 2 proceeds along the same lines as the proof of
+Thm. 1 and its omitted for the sake of brevity. The construction of remainder bounds and central points used in
+Algorithm 3.2 exploits globally valid algebraic properties,
+called addition theorems, of common univariate operations. As an example, for the
+exponential function, the addition theorems e ω + δ i = e ω ​ e δ i e^{\omega+\delta_{i}}=e^{\omega}e^{\delta_{i}} and e ω + ∑ i = 1 n x δ i = e ω ​ ∏ i = 1 n x e δ i e^{\omega+\sum^{n_{x}}_{i=1}\delta_{i}}=e^{\omega}\prod^{n_{x}}_{i=1}e^{\delta_{i}} ,
+hold globally over the real numbers. Letting t i = e δ i − 1 t_{i}=e^{\delta_{i}}-1 , r α ​ ( A ) r_{\alpha}(A) can be constructed by bounding
+the left-hand side of the expression in Step 2) of Algorithm 3.2 .
+This yields the expression e ω ​ | ∑ i = 1 n x t i + 1 − ∏ i = 1 n x ( 1 + t i ) | ≤ e ω ​ ( ∏ i = 1 n x ( 1 + s i ) − ∑ i = 1 n x s i − 1 ) e^{\omega}\left|\sum^{n_{x}}_{i=1}t_{i}+1-\prod^{n_{x}}_{i=1}(1+t_{i})\right|\leq e^{\omega}\left(\prod^{n_{x}}_{i=1}(1+s_{i})-\sum^{n_{x}}_{i=1}s_{i}-1\right) with s i = max ⁡ { e U ⁡ ( A i ) − a i − 1 , 1 − e L ⁡ ( A i ) − a 1 } s_{i}=\max\left\{e^{U(A_{i})-a_{i}}-1,1-e^{L(A_{i})-a_{1}}\right\} . Choosing a i = log ⁡ ( 1 2 ​ ( e U ⁡ ( A i ) + e L ⁡ ( A i ) ) ) a_{i}=\log\left(\frac{1}{2}\left(e^{U(A_{i})}+e^{L(A_{i})}\right)\right) ,
+minimizes s i = e U ⁡ ( A i ) − e L ⁡ ( A i ) e U ⁡ ( A i ) + e L ⁡ ( A i ) . s_{i}=\frac{e^{U(A_{i})}-e^{L(A_{i})}}{e^{U(A_{i})}+e^{L(A_{i})}}\;. The technical derivations for the remainder bounds r α ​ ( A ) r_{\alpha}(A) and the central
+points a i a_{i} for other atom operations can be found in ( Zha et al., 2016 ) . The final ingredient for an arithmetic of interval superposition models is the
+construction of a (trivial) ISM for the input variables x i x_{i} . As each variable
+is independent of the rest, the coefficients can be set as A k j = 0 A^{j}_{k}=0 for
+all k ≠ i k\neq i and all j ∈ { 1 , … , N } j\in\{1,\ldots,N\} . The i i th row of A A is then
+initialized as A i j = X i j A^{j}_{i}=X^{j}_{i} for each j ∈ { 1 , … , N } j\in\{1,\ldots,N\} . Notice that composition rules in ISA have a computational
+complexity of 𝐎 ⁡ ( n x ​ N ) {\rm\bf O}(n_{x}N) .
+Unfortunately, global statements regarding the model accuracy can only be
+given whenever f f is separable, i.e. f ⁡ ( x ) = ∑ n x f j ​ ( x j ) f(x)=\sum^{n_{x}}f_{j}(x_{j}) for some factorable functions f 1 , … , f n x f_{1},\ldots,f_{n_{x}} .
+In this case, the error is of order 𝐎 ⁡ ( 1 N ) {\rm\bf O}\left(\frac{1}{N}\right) over all
+bounded domains X ⊂ 𝕀 n x X\subset\mathbb{I}^{n_{x}} . 4 ISA-Based Set-inversion Algorithm This section proposes a novel search strategy based on ISA for addresing GPE. It
+has as its core computing the intersection of an ISM with an interval. Consider an ISM, of the function f f over X X , parameterized by A ∈ 𝕀 n x × N A\in\mathbb{I}^{n_{x}\times N} . The direct way of computing the intersection
+between this ISM and Y = [ y ¯ , y ¯ ] Y=[\underline{y},\overline{y}] is to compute the value of
+the ISM at each interval X j 1 × … × X j N X_{j_{1}}\times\ldots\times X_{j_{N}} in the partition
+of X X . This requires computing all possible superpositions of coefficients A j i A^{i}_{j} . Such approach, while straightforward, is unfortunately not efficient
+since its computational complexity is 𝐎 ⁡ ( N n x ) {\rm\bf O}\left(N^{n_{x}}\right) . As it turns out, computing an over approximation of the desired intersection can
+be done by testing only certain selected combinations. The proposed approach,
+requires sorting the components A i j = [ A ¯ i j , A ¯ i j ] A^{j}_{i}=[\underline{A}^{j}_{i},\overline{A}^{j}_{i}] of the rows A i A_{i} of the matrix A A in both decreasing
+and increasing orders. The corresponding permutations are denoted by the functions π ¯ i , π ¯ i : { 1 , … , N } → { 1 , … , N } \overline{\pi}_{i},\underline{\pi}_{i}:\{1,\ldots,N\}\to\{1,\ldots,N\} satisfying A ¯ i π ¯ i ​ ( 1 ) ≥ A ¯ i π ¯ i ​ ( 2 ) ≥ … ≥ A ¯ i π ¯ i ​ ( N ) \overline{A}^{\overline{\pi}_{i}(1)}_{i}\geq\overline{A}^{\overline{\pi}_{i}(2)}_{i}\geq\ldots\geq\overline{A}^{\overline{\pi}_{i}(N)}_{i} and A ¯ i π ¯ i ​ ( 1 ) ≤ A ¯ i π ¯ i ​ ( 2 ) ≤ … ≤ A ¯ i π ¯ i ​ ( N ) . \underline{A}^{\underline{\pi}_{i}(1)}_{i}\leq\underline{A}^{\underline{\pi}_{i}(2)}_{i}\leq\ldots\leq\underline{A}^{\underline{\pi}_{i}(N)}_{i}\;. In the following, we use the shorthand Π ¯ = ( π ¯ 1 , … , π ¯ n x ) \overline{\Pi}=(\overline{\pi}_{1},\ldots,\overline{\pi}_{n_{x}}) and Π ¯ = ( π ¯ 1 , … , π ¯ n x ) \underline{\Pi}=(\underline{\pi}_{1},\ldots,\underline{\pi}_{n_{x}}) . The main pre-processing step for computing a set
+inversion is outlined in Algorithm 4 . {algorithm} Intersection of a superposition model with an interval Input: Parameters A A and X X of the input model and an interval Y Y Main Step: 1. Sort each A i A_{i} to obtain the permutations Π ¯ \underline{\Pi} and Π ¯ \overline{\Pi} . 2. Choose a finite number n J n_{J} of intervals J ¯ k = [ 0 , j ¯ k ] \underline{J}_{k}=[0,\underline{j}_{k}] with index vectors j ¯ k ∈ { 1 , … , N } n x \underline{j}_{k}\in\{1,\ldots,N\}^{n_{x}} such that ∀ k ∈ { 1 , … , n J } , ∑ i = 1 n x A ¯ i π ¯ i ​ ( ( j ¯ k ) i ) ≤ y ¯ \forall k\in\{1,\dots,n_{J}\},\hskip 8.50012pt\sum_{i=1}^{n_{x}}\underline{A}_{i}^{{\underline{\pi}}_{i}((\underline{j}_{k})_{i})}\leq\underline{y} 3. Choose a finite number n J n_{J} of intervals J ¯ k = [ 0 , j ¯ k ] \overline{J}_{k}=[0,\overline{j}_{k}] with index vectors j ¯ k ∈ { 1 , … , N } n x \overline{j}_{k}\in\{1,\ldots,N\}^{n_{x}} such that ∀ k ∈ { 1 , … , n J } , ∑ i = 1 n x A ¯ i π ¯ i ​ ( ( j ¯ k ) i ) ≥ y ¯ \forall k\in\{1,\dots,n_{J}\},\hskip 8.50012pt\sum_{i=1}^{n_{x}}\overline{A}_{i}^{{\overline{\pi}}_{i}((\overline{j}_{k})_{i})}\geq\overline{y} Output: Permutations Π ¯ , Π ¯ \underline{\Pi},\overline{\Pi} and intervals J ¯ = ( J ¯ 1 , … , J ¯ n J ) \underline{J}=(\underline{J}_{1},\ldots,\underline{J}_{n_{J}}) , J ¯ = ( J ¯ 1 , … , J ¯ n J ) \overline{J}=(\overline{J}_{1},\ldots,\overline{J}_{n_{J}}) . Theorem 3 Let Π ¯ , Π ¯ \underline{\Pi},\overline{\Pi} and J ¯ = ( J ¯ 1 , … , J ¯ n J ) \underline{J}=(\underline{J}_{1},\ldots,\underline{J}_{n_{J}}) , J ¯ = ( J ¯ 1 , … , J ¯ n J ) \overline{J}=(\overline{J}_{1},\ldots,\overline{J}_{n_{J}}) be computed by Algorithm 4 . Define Ξ ¯ = ⋃ k ∈ { 1 , … , n J } ⋃ j ∈ J ¯ k Ξ 1 π ¯ 1 ​ ( j 1 ) × … × Ξ n x π ¯ n x ​ ( j n x ) \underline{\Xi}=\bigcup_{k\in\{1,\ldots,n_{J}\}}\bigcup_{j\in\underline{J}_{k}}\Xi_{1}^{{\underline{\pi}}_{1}(j_{1})}\times\ldots\times\Xi_{n_{x}}^{{\underline{\pi}}_{n_{x}}(j_{n_{x}})} (13) and Ξ ¯ = ⋃ k ∈ { 1 , … , n J } ⋃ j ∈ J ¯ k Ξ 1 π ¯ 1 ​ ( j 1 ) × … × Ξ n x π ¯ n x ​ ( j n x ) \overline{\Xi}=\bigcup_{k\in\{1,\ldots,n_{J}\}}\bigcup_{j\in\overline{J}_{k}}\Xi_{1}^{{\overline{\pi}}_{1}(j_{1})}\times\ldots\times\Xi_{n_{x}}^{{\overline{\pi}}_{n_{x}}(j_{n_{x}})} (14) with Ξ i j = [ x ¯ i + ( j − 1 ) ​ h i , x ¯ i + j ​ h i ] \Xi_{i}^{j}=[\underline{x}_{i}+(j-1)h_{i},\underline{x}_{i}+jh_{i}] and h i = x ¯ i − x ¯ i N h_{i}=\frac{\overline{x}_{i}-\underline{x}_{i}}{N} . Then, X ∖ ( Ξ ¯ ∪ Ξ ¯ ) ⊇ 𝕏 int ∪ 𝕏 bnd . X\setminus\left(\underline{\Xi}\cup\overline{\Xi}\right)\supseteq\mathbb{X}_{\mathrm{int}}\cup\mathbb{X}_{\mathrm{bnd}}\;. (15) {pf} By construction, the function f f takes values larger than y ¯ \overline{y} on all interval boxes Ξ 1 π ¯ 1 ​ ( j 1 ) × … × Ξ n x π ¯ n x ​ ( j n x ) \Xi_{1}^{{\underline{\pi}}_{1}(j_{1})}\times\ldots\times\Xi_{n_{x}}^{{\underline{\pi}}_{n_{x}}(j_{n_{x}})} for any j ∈ J ¯ k j\in\overline{J}_{k} . Similarly, f f takes smaller values than y ¯ \underline{y} on all intervals Ξ 1 π ¯ 1 ​ ( j 1 ) × … × Ξ n x π ¯ n x ​ ( j n x ) \Xi_{1}^{{\overline{\pi}}_{1}(j_{1})}\times\ldots\times\Xi_{n_{x}}^{{\overline{\pi}}_{n_{x}}(j_{n_{x}})} for any j ∈ J ¯ k j\in\underline{J}_{k} . Consequently, the union of all of these boxes cannot possibly contain a point of 𝕏 int ∪ 𝕏 bnd \mathbb{X}_{\mathrm{int}}\cup\mathbb{X}_{\mathrm{bnd}} , which is the statement of the theorem.  ∎ Theorem 3 provides a constructive procedure for finding the desired outer approximation of the set 𝕏 int ∪ 𝕏 bnd \mathbb{X}_{\mathrm{int}}\cup\mathbb{X}_{\mathrm{bnd}} . Notice that the computational complexity of Algorithm 4 is of order O ⁡ ( n x ​ N ​ log ⁡ ( N ) ) O(n_{x}N\log(N)) , because we need to sort the intervals along all coordinate directions. The associated storage complexity is of order O ⁡ ( n x ​ N ) O(n_{x}N) . Finally, we have to keep in mind, however, that computing and storing the sets Ξ ¯ \underline{\Xi} and Ξ ¯ \overline{\Xi} is expensive in general, as these sets may be composed of an exponentially large amount of sub-intervals. Nevertheless, it is not necessary to store these sets explicitly as long as we store the permutation matrices Π ¯ \underline{\Pi} and Π ¯ \overline{\Pi} as well as the boxes J ¯ \underline{J} and J ¯ \overline{J} , which uniquely represent the set X ∖ ( Ξ ¯ ∪ Ξ ¯ ) X\setminus\left(\underline{\Xi}\cup\overline{\Xi}\right) . Notice that there are various heuristics possible for refining the above procedure.
+However, the corresponding methods are analogous to the implementation in SIVIA
+and based on state-of-the-art branching techniques. Thus, the proposed technique
+based on Algorithm 3 can be embedded in an exhaustive search procedure, if one
+wishes to approximate the set 𝕏 int ∪ 𝕏 bnd \mathbb{X}_{\mathrm{int}}\cup\mathbb{X}_{\mathrm{bnd}} with any given accuracy. 5 Numerical Examples This section illustrates some of the benefits of ISA as a bounding method for
+the range of factorable functions, as well as its application to GPE.
+Algorithms 1, 2, and a set-inversion algorithm based on Algorithm 3 were
+implemented in the programming language Julia . For comparison, a basic
+SIVIA algorithm was also implemented in Julia . The termination for both
+algorithms was based on ( 7 ). All results
+were obtained on an Intel Xeon CPU X5660 with 2.80GHz and 16GB RAM. 5.1 Bounding a nonlinear function: ISMs vs TMs Consider the nonlinear factorable function f ⁡ ( x ) = e sin ⁡ ( x 1 ) + sin ⁡ ( x 2 ) ​ cos ⁡ ( x 2 ) f(x)=e^{\sin(x_{1})+\sin(x_{2})\cos(x_{2})} over the domain X = [ 0 , 1 ] × [ 0 , x ¯ 2 ] X=[0,1]\times[0,\overline{x}_{2}] . Here, x ¯ 2 ∈ [ 0.1 , 20 ] \overline{x}_{2}\in[0.1,20] denotes a parameter which controlling the diameter
+of the domain. In order to measure the quality of an arithmetic, we used the
+Hausdorff distance between the range of f f , f ⁡ ( X ) = f ⁡ ( x ) | x ∈ X f(X)={f(x)|x\in X} , and an
+enclosure set Y ¯ ⊇ f ⁡ ( X ) \overline{Y}\supseteq f(X) . This distance is given by d H ​ ( f ⁡ ( X ) , Y ¯ ) = max y ∈ Y ¯ ⁡ min x ∈ f ⁡ ( X ) ​ ‖ x − y ‖ ∞ . d_{\rm H}(f(X),\overline{Y})=\max_{y\in\overline{Y}}\min_{x\in f(X)}||x-y||_{\infty}\;. Figure 2 shows the overestimation of enclosures
+in the form of Taylor models of orders 1 and 2 as well as interval superposition
+models with N = 1 N=1 , N = 10 N=10 , and N = 100 N=100 as a function of the domain parameter x ¯ 2 \overline{x}_{2} . Although the Hausdorff distance between f ⁡ ( X ) f(X) and Y ¯ \overline{Y} does not increase monotonically with x ¯ 2 \overline{x}_{2} , the rough
+trend observed on the plot is that the overestimation increases with the
+size of the domain. Furthermore, the plot shows that interval superposition models
+outperform Taylor models over large domains. One aspect that is not shown in the
+figure is that over small domains, e.g. over [ 0 , 10 − 1 ] 2 [0,10^{-1}]^{2} , enclosures based on
+Taylor models outperform those constructed using interval superposition
+arithmetics. ⁢ d H ( ⁢ f ( X ) , ¯ Y ) ¯ x 2 = N 1 = N 10 = N 100 TM1 TM2 1 5 10 15 20 10 - 2 10 - 1 1 10 1 10 2 10 3 Figure 2: Overestimation of enclosure
+sets with respect to the domain size. The plot compares enclosures based on TMs of
+orders 1 (solid red) and 2 (dotted red) as well as ISMs with N = 1 N=1 (solid black), N = 10 N=10 (dotted black), and N = 100 N=100 (dashed black). 5.2 Guaranteed parameter estimation via ISMs We consider a reaction system given : z 1 ˙ ​ ( t ) \displaystyle\dot{z_{1}}(t) = − ( x 1 + x 3 ) z 1 ( t ) + x 2 z 2 ( t ) , \displaystyle=-(x_{1}+x_{3})z_{1}(t)+x_{2}z_{2}(t),\quad z 1 ​ ( 0 ) = 1 , \displaystyle z_{1}(0)=1, (16) z 2 ˙ ​ ( t ) \displaystyle\dot{z_{2}}(t) = x 1 ​ z 1 ​ ( t ) − x 2 ​ z 2 ​ ( t ) , \displaystyle=x_{1}z_{1}(t)-x_{2}z_{2}(t), z 2 ​ ( 0 ) = 0 , \displaystyle z_{2}(0)=0\;, with y ​ ( t ) = z 2 ​ ( 2 ) y(t)=z_{2}(2) ( Paulen et al., 2016 ) . The output variable, can be
+represented as the factorable function y ⁡ ( t ) = e − t ​ ρ 2 ​ x 1 ​ ( e t ​ σ 2 − e − t ​ σ 2 ) σ y(t)=\frac{e^{\frac{-t\rho}{2}}x_{1}(e^{\frac{t\sigma}{2}}-e^{\frac{-t\sigma}{2}})}{\sigma} with σ = x 1 2 + x 2 2 + x 3 2 + 2 ​ x 1 ​ p 2 + 2 ​ x 1 ​ x 3 − 2 ​ x 2 ​ x 3 \sigma=\sqrt{x_{1}^{2}+x_{2}^{2}+x_{3}^{2}+2x_{1}p_{2}+2x_{1}x_{3}-2x_{2}x_{3}} as well
+as ρ = x 1 + x 2 + x 3 \rho=x_{1}+x_{2}+x_{3} . In the following, we fix x 3 = 0.35 x_{3}=0.35 and consider n m = 15 n_{m}=15 measurements corresponding to the time instants t i = 1 , 2 , … , 15 t_{i}=1,2,\ldots,15 .
+Process measurements were obtained by simulating ( 16 ) with x = ( 0.6 , 0.15 , 0.35 ) T x=(0.6,0.15,0.35)^{T} , rounding to the second significant digit. Measurement
+errors of ± 10 − 3 \pm 10^{-3} were added to these values. The performance of the proposed GPE algorithm using ISA was tested against a
+standard SIVIA. We have interval superposition models with N = 2 , 10 , 20 N=2,\,10,\,20 .
+Figure 3 shows a summary of the results of the GPE algorithm
+using ISMs with N = 2 N=2 . The left plot, shows an approximation of the set X e X_{e} .
+The plot shows the inner partition (in red) for ϵ = 10 − 5 \epsilon=10^{-5} and the
+boundary partitions for ϵ = 10 − 4 \epsilon=10^{-4} (light blue) and ϵ − 10 − 5 \epsilon-10^{-5} (dark blue). The central and right plots show, respectively, a comparison of the
+number of iterations and CPU time against the tolerance ϵ \epsilon —for SIVIA
+(solid red line) and ISM-based set-inversion with N = 2 N=2 (solid black line), N = 10 N=10 (dotted black line), and N = 20 N=20 (dashed black line). In terms of the
+number of iterations and number of boundary boxes (not shown), ISM-based
+set-inversion (for all N N ) outperforms SIVIA. This is due to the fact that
+ISA is able to detect and exploit structures in the factorable function to
+remove redundant boxes. On the contrary, with respect to the CPU time, SIVIA
+outperforms the proposed algorithm. This can be traced back to the fact that
+the the cost per iteration is larger for ISA. Furthermore, the implementation
+is still at prototype stage and requires further refinement in terms of computing
+remainder bounds and memory management in the algorithms. x 1 0.598 0.600 0.602 x 2 0.1485 0.1495 0.1505 0.1515 ϵ 10 - 5 10 - 4 10 - 3 10 - 2 10 - 1 Iterations 10 0 10 1 10 2 10 3 10 4 10 5 ϵ 10 - 5 10 - 4 10 - 3 10 - 2 10 - 1 CPU Time 10 - 2 10 - 1 10 0 10 1 10 2 10 3 Figure 3: Results for the GPE problem. Left: Parameter
+inner partition (in red) for ϵ = 10 − 5 \epsilon=10^{-5} and the boundary partitions for ϵ = 10 − 4 \epsilon=10^{-4} (light blue) and ϵ − 10 − 5 \epsilon-10^{-5} (dark blue). Center:
+Number of iterations vs. diameter of boundary partition. Right: CPU time vs. diameter
+of boundary partition. Center and right plots show results for SIVIA
+(solid red line) and ISM-based set-inversion with N = 2 N=2 (solid black line), N = 10 N=10 (dotted black line), and N = 20 N=20 (dashed black line). 6 Conclusion This paper presented Interval superposition arithmetics, a novel set-arithmetic
+for computing enclosures of the image set of factorable functions and its use in
+guaranteed parameter estimation. The main advantage of ISA is its polynomial
+storage and computational complexity. The core routine behind the
+proposed GPE method is the intersection of an interval superposition model and
+an interval. Although the proposed intersection routine has a computational
+complexity of order O ⁡ ( n x ​ N ​ log ⁡ ( N ) ) O(n_{x}N\log(N)) , computing an arbitrarily accurate
+approximation of the parameter set requires exponential run time. Our numerical
+examples illustrate the advantages of ISA over other set arithmetics when
+constructing enclosures for factorable functions—particularly over large domains.
+We have also shown how the proposed technique can be used to solve a GPE problem.
+Although the number of iterations is reduced when using ISA, the overal CPU time
+is larger than SIVIA. This suggest that, although ISA can improve certain aspects
+of GPE algorithms, there is still much room for improvement. Improved ISA-based
+algorithms for constructing approximations of inverse-image sets in polynomial
+run-time will be investigated in future work. Acknowledgments This work was supported by: National Science Foundation China (NSFC), Grant 61473185;
+ShanghaiTech University, Grant F-0203-14-012; and Slovak Research and
+Development Agency, project APVV SK-CN-2015-0016 “CN-SK cooperation:
+Verified Estimation and Control of Chemical Processes”. RP also acknowledges:
+Slovak Research and Development Agency, project APVV 15-0007; and European
+Commission, grant agreement 790017 (GuEst). References Bai et al. (1995) Bai, E.W., Tempo, R., and Cho, H. (1995). Membership set estimators: size, optimal inputs, complexity and
+relations with least squares. IEEE Transactions on Circuits and Systems I: Fundamental Theory
+and Applications , 42(5), 266–277. 10.1109/81.386160 . Battles and Trefethen (2004) Battles, Z. and Trefethen, L.N. (2004). An extension of matlab to continuous functions and operators. SIAM Journal on Scientific Computing , 25(5), 1743–1770. Franceschini and Macchietto (2008) Franceschini, G. and Macchietto, S. (2008). Model-based design of experiments for parameter precision: State of
+the art. Chem. Eng. Sci. , 63(19), 4846–4872. Hast et al. (2015) Hast, D., Findeisen, R., and Streif, S. (2015). Detection and isolation of parametric faults in hydraulic pumps using
+a set-based approach and quantitative-qualitative fault specifications. Control Engineering Practice , 40, 61 – 70. http://dx.doi.org/10.1016/j.conengprac.2015.01.003 . Jaulin et al. (2002) Jaulin, L., Kieffer, M., Walter, E., and Meizel, D. (2002). Guaranteed robust nonlinear estimation with application to robot
+localization. Trans. Sys. Man Cyber Part C , 32(4), 374–381. Jaulin and Walter (1993) Jaulin, L. and Walter, E. (1993). Set inversion via interval analysis for nonlinear bounded-error
+estimation. Automatica , 29(4), 1053–1064. Lin and Stadtherr (2007) Lin, Y. and Stadtherr, M.A. (2007). Validated solutions of initial value problems for parametric ODEs. Applied Numerical Mathematics , 57(10), 1145–1162. Ljung (1999) Ljung, L. (1999). System Identification (2nd Ed.): Theory for the User . Prentice Hall PTR, Upper Saddle River, NJ, USA. Makino and Berz (1996) Makino, K. and Berz, M. (1996). Remainder Differential Algebras and Their Applications ,
+chapter 5, 63–75. SIAM. Marco et al. (2000) Marco, M.D., Garulli, A., Lacroix, S., and Vicino, A. (2000). A set theoretic approach to the simultaneous localization and map
+building problem. In Proc. of the 39th IEEE Conf. on Decision and Control ,
+833–838. Milanese and Vicino (1991) Milanese, M. and Vicino, A. (1991). Optimal estimation theory for dynamic systems with set membership
+uncertainty. Automatica , 27(6), 997–1009. http://dx.doi.org/10.1016/0005-1098(91)90134-N . Moore et al. (2009) Moore, R.E., Kearfott, R.B., and Cloud, M.J. (2009). Introduction to interval analysis , volume 110. Siam. Paulen et al. (2016) Paulen, R., Villanueva, M.E., and Chachuat, B. (2016). Guaranteed parameter estimation of non-linear dynamic systems using
+high-order bounding techniques with domain and cpu-time reduction strategies. IMA Journal of Mathematical Control and Information , 33(3),
+563–587. 10.1093/imamci/dnu055 . Rajyaguru et al. (2017) Rajyaguru, J., Villanueva, M.E., Houska, B., and Chachuat, B. (2017). Chebyshev model arithmetic for factorable functions. Journal of Global Optimization , 68(2), 413–438. Zha et al. (2016) Zha, Y., Villanueva, M.E., and Houska, B. (2016). Interval superposition arithmetic. arXiv preprint arXiv:1610.05862v2 . Experimental support, please view the build logs for errors. Generated by L A T E xml . Instructions for reporting errors We are continuing to improve HTML versions of papers, and your feedback helps enhance accessibility and mobile
+      support. To report errors in the HTML that will help us improve conversion and rendering, choose any of the
+      methods listed below: Click the "Report Issue" ( ) button, located in the page header. Tip: You can select the relevant text first, to include it in your report. Our team has already identified the following issues . We appreciate your time reviewing and reporting rendering errors we
+      may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability
+      should not be a barrier to accessing research. Thank you for your continued support in championing open access for
+      all. Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a list of packages that need conversion , and welcome developer contributions . We gratefully acknowledge support from
+        our major funders , member institutions , ,
+        and all contributors. About · Help · Contact · Subscribe · Copyright · Privacy · Accessibility · Operational Status (opens in new tab) Major funding support from

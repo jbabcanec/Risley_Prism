@@ -1,0 +1,85 @@
+{
+  "status": "PASS",
+  "selected_index_parity": [
+    {
+      "indices": [
+        0
+      ],
+      "prefix": "feasible_",
+      "all_emitted_parts_and_original_metadata_equal": true,
+      "smtlib_sha256": "6535556616118c3388e62da74bfad4ba98558a22a63ccc64a959c035349c032c"
+    },
+    {
+      "indices": [
+        1,
+        19
+      ],
+      "prefix": "left_",
+      "all_emitted_parts_and_original_metadata_equal": true,
+      "smtlib_sha256": "47b60e7ae3453f01099550dac71cb9efe2763353c5c834757390864df9c8e8f0"
+    },
+    {
+      "indices": [
+        0,
+        199
+      ],
+      "prefix": "right_",
+      "all_emitted_parts_and_original_metadata_equal": true,
+      "smtlib_sha256": "65abc14b799e0fbcd541d47cc34847fd8253f91f7d661f04671559f9f729a89d"
+    }
+  ],
+  "full_record_query_parity": [
+    {
+      "stage": "ambiguity_outer",
+      "sample_count": 200,
+      "compilation_seconds": 0.7810000000172295,
+      "smtlib_bytes": 8524350,
+      "query_sha256": "746bf2eae99f1dd460e3171c6e5e48f3bd615c3f8922c847fc91094c428af835",
+      "byte_identical_to_preoptimization_emission": true,
+      "input_binding_identical": true
+    },
+    {
+      "stage": "ambiguity_inner",
+      "sample_count": 200,
+      "compilation_seconds": 0.8120000000344589,
+      "smtlib_bytes": 8524330,
+      "query_sha256": "f22eacc4e71e64d9e265539f78576874380ed9992496b7ef6408eb1589442bbe",
+      "byte_identical_to_preoptimization_emission": true,
+      "input_binding_identical": true
+    },
+    {
+      "stage": "ambiguity_exact",
+      "sample_count": 200,
+      "compilation_seconds": 0.8900000000139698,
+      "smtlib_bytes": 8556043,
+      "query_sha256": "ae1b83dca0830d33ef27cd4d7fc75bfd5980362b3bed75e6e479fe72a906515e",
+      "byte_identical_to_preoptimization_emission": true,
+      "input_binding_identical": true
+    },
+    {
+      "stage": "feasibility",
+      "sample_count": 200,
+      "compilation_seconds": 0.5,
+      "smtlib_bytes": 4911047,
+      "query_sha256": "dde2ae48964cd1660d293fa072da72f274c4a8f34bcdbcdb168d165f7609e97e",
+      "byte_identical_to_preoptimization_emission": true,
+      "input_binding_identical": true
+    }
+  ],
+  "no_cache": true,
+  "caller_mutation_isolated": true,
+  "changed_frozen_helper_rejected": true,
+  "only_unused_quantified_body_omitted": true,
+  "mathematical_constraints_changed": false,
+  "solver_invocations": 0,
+  "candidate_or_truth_read": false,
+  "record_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "adapter_source_sha256": "15c8aef8977a6fb5dc93cad0e55162e9c5d07025754aaccc26583f802be77617",
+  "query_source_sha256": "d85b5e0a6b90ba3dacf4b45867bdb6d165354fe63e5f6615a37117dfc5eca994",
+  "frozen_helper_hashes": {
+    "risley_lattice/exact_smt_graph.py": "8dc49da4319524bca7f94097e69b4fc53e7ac9b65d9fe456c18ba6128b1b4930",
+    "risley_lattice/exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8"
+  },
+  "test_source_sha256": "e8de5dcff554493dbb6056560e0c5dee22db51d1b8365ce2afd9c3b5dc351bef",
+  "seconds": 3.594000000040978
+}

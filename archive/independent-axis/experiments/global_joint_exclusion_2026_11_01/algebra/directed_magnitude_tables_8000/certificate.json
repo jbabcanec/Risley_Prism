@@ -1,0 +1,554 @@
+{
+  "schema": "exact_directed_magnitude_8000_tables.v1",
+  "model": "independent_axis",
+  "clock": "ideal_k_over_20",
+  "record_binding": "b2bab4f3670832c2430aa52d04cd54393ddb191ff104b667be42129683f509bc",
+  "record_file_sha256": "da33d510b57f1dfde1d446942517ed7cc9e345d63e77da4830b936f817ddd2c5",
+  "original_prior": [
+    [
+      {
+        "numerator": -7,
+        "denominator": 2
+      },
+      {
+        "numerator": 7,
+        "denominator": 2
+      }
+    ],
+    [
+      {
+        "numerator": -7,
+        "denominator": 2
+      },
+      {
+        "numerator": 7,
+        "denominator": 2
+      }
+    ],
+    [
+      {
+        "numerator": -7,
+        "denominator": 2
+      },
+      {
+        "numerator": 7,
+        "denominator": 2
+      }
+    ],
+    [
+      {
+        "numerator": -18,
+        "denominator": 1
+      },
+      {
+        "numerator": 18,
+        "denominator": 1
+      }
+    ],
+    [
+      {
+        "numerator": -18,
+        "denominator": 1
+      },
+      {
+        "numerator": 18,
+        "denominator": 1
+      }
+    ],
+    [
+      {
+        "numerator": -18,
+        "denominator": 1
+      },
+      {
+        "numerator": 18,
+        "denominator": 1
+      }
+    ],
+    [
+      {
+        "numerator": -18,
+        "denominator": 1
+      },
+      {
+        "numerator": 18,
+        "denominator": 1
+      }
+    ],
+    [
+      {
+        "numerator": -18,
+        "denominator": 1
+      },
+      {
+        "numerator": 18,
+        "denominator": 1
+      }
+    ],
+    [
+      {
+        "numerator": -18,
+        "denominator": 1
+      },
+      {
+        "numerator": 18,
+        "denominator": 1
+      }
+    ],
+    [
+      {
+        "numerator": 5854679515581645,
+        "denominator": 4503599627370496
+      },
+      {
+        "numerator": 8106479329266893,
+        "denominator": 4503599627370496
+      }
+    ],
+    [
+      {
+        "numerator": 5854679515581645,
+        "denominator": 4503599627370496
+      },
+      {
+        "numerator": 8106479329266893,
+        "denominator": 4503599627370496
+      }
+    ],
+    [
+      {
+        "numerator": 5854679515581645,
+        "denominator": 4503599627370496
+      },
+      {
+        "numerator": 8106479329266893,
+        "denominator": 4503599627370496
+      }
+    ],
+    [
+      {
+        "numerator": 50,
+        "denominator": 1
+      },
+      {
+        "numerator": 200,
+        "denominator": 1
+      }
+    ],
+    [
+      {
+        "numerator": 2,
+        "denominator": 1
+      },
+      {
+        "numerator": 15,
+        "denominator": 1
+      }
+    ],
+    [
+      {
+        "numerator": -25,
+        "denominator": 1
+      },
+      {
+        "numerator": 25,
+        "denominator": 1
+      }
+    ],
+    [
+      {
+        "numerator": -25,
+        "denominator": 1
+      },
+      {
+        "numerator": 25,
+        "denominator": 1
+      }
+    ],
+    [
+      {
+        "numerator": -5,
+        "denominator": 1
+      },
+      {
+        "numerator": 5,
+        "denominator": 1
+      }
+    ],
+    [
+      {
+        "numerator": -5,
+        "denominator": 1
+      },
+      {
+        "numerator": 5,
+        "denominator": 1
+      }
+    ]
+  ],
+  "source_hashes": {
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\directed_magnitude_fixed_tables.py": "5818b310368ce3329a2959bbbdd3865560cc94a447cebb4e11fcb833c395ca65",
+    "risley_lattice\\validated_arithmetic.py": "423ccff9eca7457d62076fa84c9479672f72a81e806ccfbe3f09248415347df3",
+    "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+    "experiments\\global_joint_exclusion_2026_11_01\\algebra\\directed_magnitude_fixed_tables_8000.py": "5e774c3668c7f00d93928cd1a2a44138c64dcdd4ae69b61c01eb6cc58f24e370"
+  },
+  "fixed_scale": 1073741824,
+  "sine_turn_period": 8000,
+  "generation_precision_bits": 128,
+  "sine_layout": {
+    "path": "sin8000_i64le.bin",
+    "rows": 8000,
+    "columns": [
+      "lower",
+      "upper"
+    ],
+    "dtype": "signed_int64_little_endian",
+    "header_bytes": 0,
+    "sha256": "a386c8b1e43f4886b8da21b4db4c5dd1d9f7ce0bc5f2501c3d068b069250e212"
+  },
+  "row_layout": {
+    "path": "experiments\\global_joint_exclusion_2026_11_01\\algebra\\directed_magnitude_tables\\rows_i64le.bin",
+    "relative_to": "workspace_root",
+    "rows": 22750,
+    "columns": [
+      "axis",
+      "k",
+      "l",
+      "observed_sign",
+      "observed_difference_lower_fixed"
+    ],
+    "dtype": "signed_int64_little_endian",
+    "header_bytes": 0,
+    "sha256": "9fe0c81bae2b15845de60de9861067344f32053b7ef297c93a6ef49ac9454107"
+  },
+  "original4000_certificate_sha256": "d30084878a2f6f3fe1d9c7ae117255feb5b553651e75daf85064456a2b180b8d",
+  "observation_rows_reused_byte_for_byte": true,
+  "wedge_sine_index": 400,
+  "wedge_sine_upper_fixed": 331804472,
+  "speed_bin_n_range": [
+    -700,
+    699
+  ],
+  "speed_bin_native_interval": "[n/200,(n+1)/200]",
+  "mean_angle_full_phase_offsets": [
+    -400,
+    400
+  ],
+  "mean_angle_half_phase_offsets": [
+    [
+      -400,
+      0
+    ],
+    [
+      0,
+      400
+    ]
+  ],
+  "quarter_turn_indices": [
+    2000,
+    6000
+  ],
+  "Y_cosine_shift": 2000,
+  "qualified_samples_by_axis": [
+    {
+      "axis": 0,
+      "samples": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199
+      ]
+    },
+    {
+      "axis": 1,
+      "samples": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        42,
+        43,
+        44,
+        45,
+        86,
+        87,
+        88,
+        89,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197
+      ]
+    }
+  ],
+  "output_strip_abs_upper": {
+    "numerator": 12712472393356214437168669,
+    "denominator": 302231454903657293676544
+  },
+  "eta": {
+    "numerator": 3022314549036573,
+    "denominator": 302231454903657293676544
+  },
+  "speed_child_rule": "For old bin[n/100,(n+1)/100], child b=0,1 is[(2n+b)/200,(2n+b+1)/200]",
+  "original_closed_speed_boxes_covered_by_eight_children": true,
+  "optical_caps_must_be_checked_by_consumer": true,
+  "refined_scan_run": false,
+  "actual_exclusions_proved": false,
+  "global_recovery_proved": false
+}

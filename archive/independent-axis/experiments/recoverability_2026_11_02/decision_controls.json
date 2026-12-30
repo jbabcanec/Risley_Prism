@@ -1,0 +1,239 @@
+{
+  "status": "PASS",
+  "checks": {
+    "truth_table_sat_sat": true,
+    "truth_table_sat_unsat": true,
+    "truth_table_sat_unknown": true,
+    "truth_table_unsat_sat": true,
+    "truth_table_unsat_unsat": true,
+    "truth_table_unsat_unknown": true,
+    "truth_table_unknown_sat": true,
+    "truth_table_unknown_unsat": true,
+    "truth_table_unknown_unknown": true,
+    "rational_direction_inner_sat_sat": true,
+    "rational_direction_inner_sat_unsat": true,
+    "rational_direction_inner_sat_unknown": true,
+    "rational_direction_inner_unsat_sat": true,
+    "rational_direction_inner_unsat_unsat": true,
+    "rational_direction_inner_unsat_unknown": true,
+    "rational_direction_inner_unknown_sat": true,
+    "rational_direction_inner_unknown_unsat": true,
+    "rational_direction_inner_unknown_unknown": true,
+    "rational_direction_outer_sat_sat": true,
+    "rational_direction_outer_sat_unsat": true,
+    "rational_direction_outer_sat_unknown": true,
+    "rational_direction_outer_unsat_sat": true,
+    "rational_direction_outer_unsat_unsat": true,
+    "rational_direction_outer_unsat_unknown": true,
+    "rational_direction_outer_unknown_sat": true,
+    "rational_direction_outer_unknown_unsat": true,
+    "rational_direction_outer_unknown_unknown": true,
+    "conflicting_inner_and_outer_evidence_rejected": true,
+    "invalid_truth_table_backend_status": true,
+    "actual_analytic_flat_negative": true,
+    "actual_flat_uses_complete_original_prior": true,
+    "actual_flat_has_no_solver_stages_or_fit": true,
+    "actual_flat_threshold_is_closed_zero": true,
+    "actual_twice_target_equality_not_impossible": true,
+    "outer_unsat_and_feasible_status": true,
+    "outer_unsat_and_feasible_no_reconstruction": true,
+    "outer_unsat_and_feasible_bounded_exact_protocol": true,
+    "outer_unsat_and_feasible_honest_unknown": true,
+    "inner_sat_does_not_wait_for_consistency_status": true,
+    "inner_sat_does_not_wait_for_consistency_no_reconstruction": true,
+    "inner_sat_does_not_wait_for_consistency_bounded_exact_protocol": true,
+    "inner_sat_does_not_wait_for_consistency_honest_unknown": true,
+    "exact_sat_after_inconclusive_cuts_status": true,
+    "exact_sat_after_inconclusive_cuts_no_reconstruction": true,
+    "exact_sat_after_inconclusive_cuts_bounded_exact_protocol": true,
+    "exact_sat_after_inconclusive_cuts_honest_unknown": true,
+    "pair_safe_but_empty_status": true,
+    "pair_safe_but_empty_no_reconstruction": true,
+    "pair_safe_but_empty_bounded_exact_protocol": true,
+    "pair_safe_but_empty_honest_unknown": true,
+    "pair_safe_but_consistency_unknown_status": true,
+    "pair_safe_but_consistency_unknown_no_reconstruction": true,
+    "pair_safe_but_consistency_unknown_bounded_exact_protocol": true,
+    "pair_safe_but_consistency_unknown_honest_unknown": true,
+    "all_pair_queries_unknown_but_inconsistent_status": true,
+    "all_pair_queries_unknown_but_inconsistent_no_reconstruction": true,
+    "all_pair_queries_unknown_but_inconsistent_bounded_exact_protocol": true,
+    "all_pair_queries_unknown_but_inconsistent_honest_unknown": true,
+    "outer_sat_inner_unsat_do_not_decide_status": true,
+    "outer_sat_inner_unsat_do_not_decide_no_reconstruction": true,
+    "outer_sat_inner_unsat_do_not_decide_bounded_exact_protocol": true,
+    "outer_sat_inner_unsat_do_not_decide_honest_unknown": true,
+    "exact_only_ambiguity_status": true,
+    "exact_only_ambiguity_no_reconstruction": true,
+    "exact_only_ambiguity_bounded_exact_protocol": true,
+    "exact_only_ambiguity_honest_unknown": true,
+    "exact_only_safe_status": true,
+    "exact_only_safe_no_reconstruction": true,
+    "exact_only_safe_bounded_exact_protocol": true,
+    "exact_only_safe_honest_unknown": true,
+    "exact_only_timeout_status": true,
+    "exact_only_timeout_no_reconstruction": true,
+    "exact_only_timeout_bounded_exact_protocol": true,
+    "exact_only_timeout_honest_unknown": true,
+    "strict_separation_and_closed_accuracy_metadata": true,
+    "authentic_exact_sat_protocol_accepted": true,
+    "stale_query_sat_rejected": true,
+    "nonexact_sat_rejected": true,
+    "nonzero_accuracy_sat_rejected": true,
+    "quantified_sat_rejected": true,
+    "unchecked_sat_model_rejected": true,
+    "unknown_is_not_promoted_by_stale_flags": true,
+    "wrong_model_scope_rejected": true,
+    "narrowed_prior_scope_rejected": true,
+    "missing_observations_scope_rejected": true,
+    "calibrated_unknowns_rejected": true,
+    "nonstrict_separation_rejected": true,
+    "wrong_separator_direction_rejected": true,
+    "changed_tolerance_rejected": true,
+    "changed_record_binding_rejected": true,
+    "stale_query_text_hash_rejected": true,
+    "negative_eta_rejected": true,
+    "boolean_eta_rejected": true,
+    "zero_tolerance_rejected": true,
+    "invalid_budget_rejected": true,
+    "candidate_not_an_input_rejected": true,
+    "local_box_not_an_input_rejected": true
+  },
+  "check_count": 97,
+  "protocol_scenarios": [
+    {
+      "name": "outer_unsat_and_feasible",
+      "backend_statuses": [
+        "unsat",
+        "sat"
+      ],
+      "expected": "RECOVERABLE",
+      "actual": "RECOVERABLE",
+      "calls": 2,
+      "mocked": true
+    },
+    {
+      "name": "inner_sat_does_not_wait_for_consistency",
+      "backend_statuses": [
+        "sat",
+        "sat"
+      ],
+      "expected": "NOT_RECOVERABLE",
+      "actual": "NOT_RECOVERABLE",
+      "calls": 2,
+      "mocked": true
+    },
+    {
+      "name": "exact_sat_after_inconclusive_cuts",
+      "backend_statuses": [
+        "unknown",
+        "unsat",
+        "sat"
+      ],
+      "expected": "NOT_RECOVERABLE",
+      "actual": "NOT_RECOVERABLE",
+      "calls": 3,
+      "mocked": true
+    },
+    {
+      "name": "pair_safe_but_empty",
+      "backend_statuses": [
+        "unsat",
+        "unsat"
+      ],
+      "expected": "INCONSISTENT",
+      "actual": "INCONSISTENT",
+      "calls": 2,
+      "mocked": true
+    },
+    {
+      "name": "pair_safe_but_consistency_unknown",
+      "backend_statuses": [
+        "unsat",
+        "unknown"
+      ],
+      "expected": "UNRESOLVED",
+      "actual": "UNRESOLVED",
+      "calls": 2,
+      "mocked": true
+    },
+    {
+      "name": "all_pair_queries_unknown_but_inconsistent",
+      "backend_statuses": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unsat"
+      ],
+      "expected": "INCONSISTENT",
+      "actual": "INCONSISTENT",
+      "calls": 4,
+      "mocked": true
+    },
+    {
+      "name": "outer_sat_inner_unsat_do_not_decide",
+      "backend_statuses": [
+        "sat",
+        "unsat",
+        "unknown",
+        "sat"
+      ],
+      "expected": "UNRESOLVED",
+      "actual": "UNRESOLVED",
+      "calls": 4,
+      "mocked": true
+    },
+    {
+      "name": "exact_only_ambiguity",
+      "backend_statuses": [
+        "sat"
+      ],
+      "expected": "NOT_RECOVERABLE",
+      "actual": "NOT_RECOVERABLE",
+      "calls": 1,
+      "mocked": true
+    },
+    {
+      "name": "exact_only_safe",
+      "backend_statuses": [
+        "unsat",
+        "sat"
+      ],
+      "expected": "RECOVERABLE",
+      "actual": "RECOVERABLE",
+      "calls": 2,
+      "mocked": true
+    },
+    {
+      "name": "exact_only_timeout",
+      "backend_statuses": [
+        "unknown",
+        "unknown"
+      ],
+      "expected": "UNRESOLVED",
+      "actual": "UNRESOLVED",
+      "calls": 2,
+      "mocked": true
+    }
+  ],
+  "actual_analytic_control": {
+    "status": "NOT_RECOVERABLE",
+    "sample_count": 200,
+    "eta": [
+      0,
+      1
+    ],
+    "stages": 0
+  },
+  "scope": "decision truth table, protocol rejection and exact flat-family theorem; no general optical recovery claim",
+  "numerical_reconstruction_calls": 0,
+  "truth_or_generation_helpers_read": false,
+  "mocked_backend_used_only_for_protocol": true,
+  "source_hashes": {
+    "risley_lattice/recoverability.py": "79a6ce5965d884ecd1e3a6a748d7d21650b5c674fc01ac3505a379d905ff0dae",
+    "risley_lattice/recoverability_query.py": "c1170f90729e4a4d981e16111cc54ac82309d4f03da50f8d4216606497887090",
+    "risley_lattice/recoverability_backend.py": "78992b1ba39fdc1b70213449fee2add975f92f2009b3963eeb8262f448e942c0",
+    "risley_lattice/noise_regime.py": "f6422a32ec059f72aff47ae087374eabf7e3516cb96800786b519a5a5044aef9",
+    "experiments/recoverability_2026_11_02/check_decision.py": "ee4f5424e1a84e763a9c13fe068708202227a1b264d4d94cb5fb9ae5e4bc435e"
+  }
+}

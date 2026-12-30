@@ -1,0 +1,538 @@
+{
+  "status": "PASS",
+  "checks": {
+    "sharp_error_floor_75": true,
+    "point001_has_no_uniform_guarantee": true,
+    "not_an_individual_record_verdict": true,
+    "A_inside_original_prior": true,
+    "A_zero_wedges_beam_source": true,
+    "A_strict_physical_indices_and_lengths": true,
+    "A_interface_0": true,
+    "A_interface_1": true,
+    "A_interface_2": true,
+    "B_inside_original_prior": true,
+    "B_zero_wedges_beam_source": true,
+    "B_strict_physical_indices_and_lengths": true,
+    "B_interface_0": true,
+    "B_interface_1": true,
+    "B_interface_2": true,
+    "distance_separation_150": true,
+    "matching_global_upper_75": true,
+    "closed_accuracy_edge_is_not_impossible": true,
+    "strictly_below_75_impossible": true,
+    "no_measurement_noise_needed": true
+  },
+  "check_count": 20,
+  "theorem": {
+    "schema": "original_prior_uniform_accuracy_floor.v1",
+    "scope": "worst case over all physical original-prior systems and all allowed observations",
+    "model": "independent_axis",
+    "original_broad_prior": true,
+    "unknown_coordinates": 18,
+    "native_names": [
+      "N1",
+      "N2",
+      "N3",
+      "ax1",
+      "ax2",
+      "ax3",
+      "ay1",
+      "ay2",
+      "ay3",
+      "ng1",
+      "ng2",
+      "ng3",
+      "d_W",
+      "gap",
+      "bm_ax",
+      "bm_ay",
+      "bm_px",
+      "bm_py"
+    ],
+    "observations_read": false,
+    "per_record_decision": null,
+    "status": "NO_UNIFORM_GUARANTEE",
+    "every_case_recoverable_to_target": false,
+    "target_exact": [
+      [
+        1,
+        1000
+      ],
+      [
+        1,
+        1000
+      ],
+      [
+        1,
+        1000
+      ],
+      [
+        1,
+        1000
+      ],
+      [
+        1,
+        1000
+      ],
+      [
+        1,
+        1000
+      ],
+      [
+        1,
+        1000
+      ],
+      [
+        1,
+        1000
+      ],
+      [
+        1,
+        1000
+      ],
+      [
+        1,
+        1000
+      ],
+      [
+        1,
+        1000
+      ],
+      [
+        1,
+        1000
+      ],
+      [
+        1,
+        1000
+      ],
+      [
+        1,
+        1000
+      ],
+      [
+        1,
+        1000
+      ],
+      [
+        1,
+        1000
+      ],
+      [
+        1,
+        1000
+      ],
+      [
+        1,
+        1000
+      ]
+    ],
+    "minimax_maximum_native_error_exact": [
+      75,
+      1
+    ],
+    "minimax_bound_is_sharp": true,
+    "lower_bound_argument": "Two identical zero records have screen distances 50 and 200; triangle inequality forces error >=75 for one.",
+    "upper_bound_argument": "The original prior midpoint has every native-coordinate error <=75 for every allowed system.",
+    "coordinate_minimax_lower_bounds_exact": [
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        18,
+        1
+      ],
+      [
+        18,
+        1
+      ],
+      [
+        18,
+        1
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        75,
+        1
+      ],
+      [
+        13,
+        2
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "prior_midpoint_error_upper_bounds_exact": [
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        18,
+        1
+      ],
+      [
+        18,
+        1
+      ],
+      [
+        18,
+        1
+      ],
+      [
+        18,
+        1
+      ],
+      [
+        18,
+        1
+      ],
+      [
+        18,
+        1
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        75,
+        1
+      ],
+      [
+        13,
+        2
+      ],
+      [
+        25,
+        1
+      ],
+      [
+        25,
+        1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "prior_midpoint_exact": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        6980579422424269,
+        4503599627370496
+      ],
+      [
+        6980579422424269,
+        4503599627370496
+      ],
+      [
+        6980579422424269,
+        4503599627370496
+      ],
+      [
+        125,
+        1
+      ],
+      [
+        17,
+        2
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "witness_A_exact": [
+      [
+        -7,
+        2
+      ],
+      [
+        -7,
+        2
+      ],
+      [
+        -7,
+        2
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        -18,
+        1
+      ],
+      [
+        -18,
+        1
+      ],
+      [
+        -18,
+        1
+      ],
+      [
+        5854679515581645,
+        4503599627370496
+      ],
+      [
+        5854679515581645,
+        4503599627370496
+      ],
+      [
+        5854679515581645,
+        4503599627370496
+      ],
+      [
+        50,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "witness_B_exact": [
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        18,
+        1
+      ],
+      [
+        18,
+        1
+      ],
+      [
+        18,
+        1
+      ],
+      [
+        8106479329266893,
+        4503599627370496
+      ],
+      [
+        8106479329266893,
+        4503599627370496
+      ],
+      [
+        8106479329266893,
+        4503599627370496
+      ],
+      [
+        200,
+        1
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "witness_output_exact": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "witnesses_are_prior_members_not_prior_restrictions": true,
+    "witness_physics": {
+      "all_wedges_zero": true,
+      "incident_ray_normal": true,
+      "source_on_axis": true,
+      "all_glass_indices_greater_than_one": true,
+      "every_propagation_length_positive": true,
+      "ray_unchanged_at_every_interface": true,
+      "output_zero_at_every_real_time": true
+    },
+    "valid_with_zero_measurement_error": true,
+    "valid_at_every_nonnegative_noise_allowance": true,
+    "independent_of_sampling_times_and_count": true,
+    "uniform_positive_separation_margin_at_target_exists": false,
+    "positive_uniform_noise_guarantee_at_point001": false,
+    "conclusion_does_not_classify_other_records": true,
+    "compatible_output_contract": "Upper bound uses an unrestricted estimator; the lower bound obstructs every estimator, including compatible-output ones.",
+    "source_sha256": "b4faf0732fb8e5ff5800f324280386e548d54e60f4b21d70278f9a06b71161d6"
+  },
+  "no_inverse_or_solver_runs": true,
+  "test_source_sha256": "b409b96453f3be2f592c9f4480e18e669bca6db0940af74444369f5a4342c8db"
+}

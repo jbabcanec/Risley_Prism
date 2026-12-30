@@ -1,0 +1,28 @@
+Blind search: accepted 199 of 200  unsolved indices [144]
+largest disagreement between recomputed and stored differences 0.0
+Table 3, blind columns: recomputed median, P90, max | printed
+  speed   1.278e-06 1.203e-05 1.7606   |  (1.28e-06, 1.2e-05, 1.761)
+  wedge   0.04358 0.1422 0.60491   |  (0.0436, 0.1422, 0.6049)
+  start   0.002715 0.02352 161.34   |  (0.00272, 0.0235, 161.34)
+  glass   0.004776 0.05111 0.09348   |  (0.00478, 0.0511, 0.0935)
+  screen  0.1094 1.497 32.484   |  (0.109, 1.497, 32.484)
+  gap     0.05389 0.7022 8.516   |  (0.0539, 0.702, 8.516)
+  tilt    0.00133 0.007684 0.060826   |  (0.00133, 0.00768, 0.0608)
+  offset  0.003696 0.02403 0.70357   |  (0.0037, 0.024, 0.704)
+search seconds over all 200: median 4.3 P90 20.519999999999992 max 300.5
+first accepted triple by reader: {'lattice fft': 152, 'three strongest signed lines': 10, 'three largest peaks': 21, 'two wedges subtracted': 4, 'line triples': 1, 'lattice pencil': 10, 'pair plus a combination': 1}
+Section 5.3: wedge > 0.30 deg: 6  index > 0.05: 23  both: 4  union: 25  union with residual < 5.5 um: 13
+Index-constrained: accepted 100 of 100
+Table 3, constrained median: recomputed | printed
+  speed   1.187e-06   |  1.19e-06
+  wedge   0.005347   |  0.00535
+  start   0.002109   |  0.00211
+  glass   1e-07   |  1e-07
+  screen  0.06882   |  0.0688
+  gap     0.04683   |  0.0468
+  tilt    0.0008204   |  0.00082
+  offset  0.002818   |  0.00282
+constrained search seconds: median 6.05
+Section 7.5: records with a rotor above 100 Hz after x40: 129  largest magnitude 139.30077455199478
+  of those, fitted: 129  all three rates within 0.01 Hz: 128  worst record 191 error 70.42401092061199
+  fast records that were not solved: []

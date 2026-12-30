@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "source_sha256": "2aeeb3d927a9a3fb1123c2ce23d12a4137c4ba0470b6ba67d2043dbcc0767b32",
+  "graph_sha256": "8ccde58d166787971c5454a8a16b777ce279b8dd0833e898f3dce9b682626879",
+  "control_source_sha256": "1ebf4d985a0821f847f1f7d4f2c467d5e1b1f955c4da815f7fd7c1ad83e2c99a",
+  "exact_rotation_polynomial_identities": 3,
+  "exact_serialized_phase_polynomial_identities": 36,
+  "trigonometric_controls": {
+    "exact_precision_bits": 192,
+    "point_cases": 937,
+    "identities_per_point": 3,
+    "maximum_residual_interval_width": "219/6277101735386680763835789423207666416102355444464034512896",
+    "candidate_used_only_as_retained_point": true
+  },
+  "original18_prior_and_target_headers_identical": true,
+  "tampering_rejected": [
+    "wrong_delta",
+    "wrong_anchor",
+    "changed_rotor_bytes",
+    "wrong_prior_claim",
+    "global_promotion",
+    "changed_source"
+  ],
+  "mathematical_scope": "Cosine/sine addition and unit-circle identities for the original native rotor; no additional calibration or phase restriction",
+  "global_recovery_proved": false,
+  "seconds": 50.964420399977826
+}

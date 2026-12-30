@@ -1,0 +1,58 @@
+{
+  "status": "NUMERICAL_FIT",
+  "search": "local direction refinement and conditional length fit",
+  "max_error_mm": 6.608047442568932e-13,
+  "parameters": [
+    105.00000000000003,
+    -147.0,
+    71.0,
+    0.13000000000002437,
+    0.16999999999998738,
+    0.11000000000000275,
+    0.19999999999999613,
+    0.6999999999999987,
+    1.300000000000001,
+    1.4699999999999105,
+    1.510000000000054,
+    1.5300000000000016,
+    114.00000000000168,
+    8.300000000030701,
+    0.015999999999999542,
+    -0.02099999999999818,
+    0.41731468146874906,
+    -0.7227269211058887
+  ],
+  "launch_distance": 0.0,
+  "representative_mm": {
+    "bx": 0.41731468146874906,
+    "by": -0.7227269211058887,
+    "g": 8.300000000030701,
+    "d": 114.00000000000168,
+    "h1": 0.10905153436873447,
+    "h2": 4.599999999962616,
+    "h3": 2.399999999940491
+  },
+  "minimum_axial_travel_mm": 4.425276919073351e-07,
+  "unique_claimed": false,
+  "equivalent_settings": {
+    "w_mm": [
+      0.4185015160030167,
+      -0.7242847375101227
+    ],
+    "first_glass_slope": [
+      0.010883244707540115,
+      -0.014285139711712594
+    ],
+    "launch_slope": [
+      0.016001365473157496,
+      -0.0210030875446422
+    ],
+    "reported_plane_mm_upstream": 0.0,
+    "offset_rule": "b = w - h1 * first_glass_slope - launch_distance * launch_slope",
+    "h1_lower_mm": 0.10905109184104256,
+    "h1_lower_inclusive": false,
+    "h1_upper_mm": null,
+    "h1_upper_inclusive": false,
+    "scope": "Vary h1 and the offset at these directions and other lengths. Further solutions may exist."
+  }
+}

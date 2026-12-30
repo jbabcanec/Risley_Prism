@@ -1,0 +1,137 @@
+{
+  "passed": true,
+  "complete": true,
+  "report_sha256": "5f9fe5d4575bf076ea6101a2cc8b2f4672db10c15982540fb0786efaf58d41cc",
+  "lp_sha256": "8a85e9857549ab9dcaaf34f8eeadace89491e3a4d7bda147c70df3b27a2225c7",
+  "lp_hash_matches_report": true,
+  "source_record_hashes_match": {
+    "risley_lattice/reduced_transfer_graph.py": true,
+    "risley_lattice/polynomial_lp.py": true,
+    "risley_lattice/highs_proposals.py": true,
+    "risley_lattice/moment_cuts.py": true,
+    "risley_lattice/poly_dual.py": true,
+    "experiments/reduced_transfer_bounds.py": true
+  },
+  "source_sha256": {
+    "risley_lattice/reduced_transfer_graph.py": "7f49f2405f753d6d844625aceced39d50f50af57ff120e13424a8d2e61822d22",
+    "risley_lattice/polynomial_lp.py": "6a1f75318f308a1eee5227d69f64f50264c752c285d54f16bfa0dee12cac0cfb",
+    "risley_lattice/highs_proposals.py": "cbe0202b4ab528f3c9f6368ab87c4be90c4c28377f37bac47eb1a53b52c77ee6",
+    "risley_lattice/moment_cuts.py": "602a941c3432b1c2b6c82e2c7f0c3e79e5be1e9581b570de306cf76b2753f20c",
+    "risley_lattice/poly_dual.py": "78702e7026a3a4e91b4f84c7273378eb86b5a8b63068fc93a1c5393a65e92a35",
+    "experiments/reduced_transfer_bounds.py": "54f0bd5c47023595e26c980710c0d97ca31140e65d63575d3a9d869b93639c24"
+  },
+  "proof_note_sha256": {
+    "paper/RAY_TRANSFER_ELIMINATION.md": "a72b821658350b3999bbb6dd6fbcc8ddc19649bea9b8ed65d00136e67c8daaca",
+    "paper/PRISM_ELIMINATION.md": "bfaaf083b68d78d601e28460ebe5cecca4217ab506b29054436eb48e9d00d3df",
+    "paper/GLOBAL_OPTICAL_MARGINS.md": "f64e3f4e2d4616143d23229f9a0ab1ce0a93e542d26713903846a5fa3c8c90ba"
+  },
+  "exact_replay_method": "Independent standard-library Fraction sparse sums: r=c-Aeq^T lambda+Aub^T mu, bound=lambda.beq-mu.bub+sum min(r_j*l_j,r_j*u_j); signed equality multipliers, nonnegative inequality multipliers, exact binary64 multiplier interpretation.",
+  "lp_solves": 0,
+  "optical_model_evaluations": 0,
+  "imported_model_or_solver_modules": false,
+  "lp_dimensions": {
+    "variables": 6910,
+    "equalities": 1337,
+    "inequalities": 27894
+  },
+  "certificates_replayed": 3,
+  "certificate_replays": [
+    {
+      "record_index": 0,
+      "inequality_prefix": 27798,
+      "normalized_bound": {
+        "numerator": "-1",
+        "denominator": "1"
+      },
+      "physical_energy_bound": {
+        "numerator": "0",
+        "denominator": "1"
+      },
+      "proposal_status": "HighsModelStatus.kOptimal",
+      "exact_replay_matched": true,
+      "nonzero_equality_multipliers": 0,
+      "nonzero_inequality_multipliers": 0
+    },
+    {
+      "record_index": 1,
+      "inequality_prefix": 27846,
+      "normalized_bound": {
+        "numerator": "-1",
+        "denominator": "1"
+      },
+      "physical_energy_bound": {
+        "numerator": "0",
+        "denominator": "1"
+      },
+      "proposal_status": "HighsModelStatus.kOptimal",
+      "exact_replay_matched": true,
+      "nonzero_equality_multipliers": 0,
+      "nonzero_inequality_multipliers": 0
+    },
+    {
+      "record_index": 2,
+      "inequality_prefix": 27894,
+      "normalized_bound": {
+        "numerator": "-1",
+        "denominator": "1"
+      },
+      "physical_energy_bound": {
+        "numerator": "0",
+        "denominator": "1"
+      },
+      "proposal_status": "HighsModelStatus.kOptimal",
+      "exact_replay_matched": true,
+      "nonzero_equality_multipliers": 0,
+      "nonzero_inequality_multipliers": 0
+    }
+  ],
+  "rank_one_cuts_independently_reconstructed": 96,
+  "rank_one_cut_proof": "Negative nonconstant coefficients of (v0+sum_i vi*z_i)^2 <= v0^2, with every product mapped to its saved lifted coordinate; exact witnesses and appended LP rows both matched.",
+  "mathematical_containment_review": {
+    "passed": true,
+    "branch_guard": "E=Qt-Vu >=0 retained; original E>0 branch explicitly enlarged",
+    "positive_denominators": "B>=4/5, D>=7/15 and t>=delta_i>0",
+    "shared_invariant": "D^2-E^2=(1+a_i^2)(n_i^2-1), shared across both axes and all samples",
+    "gain_identity": "Q(D-E)=(1+a_i^2)(B-t)",
+    "normal_gap": "D-E=(R^2/Q)(B-t)>=B-t>=24/85 since Q>=1 and R^2>=Q^2",
+    "gain_cap": "0<=A<=min(2,1+1/(3*delta_in)); sign-consistent proof uses C>=24/85",
+    "gain_caps": [
+      {
+        "numerator": "11",
+        "denominator": "8"
+      },
+      {
+        "numerator": "2",
+        "denominator": "1"
+      },
+      {
+        "numerator": "2",
+        "denominator": "1"
+      }
+    ],
+    "composite_gain_cap": {
+      "numerator": "11",
+      "denominator": "2"
+    },
+    "transfer_consistency": "A*x_in=Bcoef*B uses the incoming horizontal component",
+    "observation_identity": "Y=K*(source+6*beam_tangent)+3H+gap*J+d_W*T3; K=A3*A2*A1, H=A3*(A2*B1+B2)+B3, J=A3*(A2*T1+T2)",
+    "affine_unknowns_fixed": 0,
+    "original_physical_unknowns": 18,
+    "exact_grid": [
+      1,
+      20
+    ],
+    "all_auxiliaries_finitely_bounded": true,
+    "full_model_equivalence_machine_checked": false
+  },
+  "highs_sign_review": "Lower equality multipliers=row_dual; upper=-row_dual; both use mu=max(0,-inequality_row_dual). Any finite such multipliers prove the corrected bound regardless of HiGHS status.",
+  "observations_and_eta_match_excursion_study": true,
+  "analytic_excursion_cut_was_supplied": false,
+  "physical_energy_lower_bound": {
+    "numerator": "0",
+    "denominator": "1"
+  },
+  "positive_energy_bound_obtained": false,
+  "scope": "All three saved certificates and 96 appended square cuts verify exactly. They prove only nonnegative wedge energy, already in the prior. Numerical optimal status is not proof of relaxation optimality; no claim that stronger cuts, higher order, branching or another certificate cannot improve the bound. Containment is for the original full18 physical prior in the declared exact sampled per-axis model, with explicitly enlarged rational angular bounds and closed transmitted branch. No feasibility, uniqueness, blind recovery or population classification is inferred.",
+  "seconds": 0.4380000000091968
+}

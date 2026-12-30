@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "exact_control_count": 46,
+  "checks": [
+    "natural_interval_fixed_point_loses_joint_correlation",
+    "joint_LP_exact_shared_hardware_tightening",
+    "all_twenty_coordinates_and_eighteen_shared_indices_retained",
+    "unrelated_coordinates_and_original_singletons_unchanged",
+    "new_singletons_eliminated_on_next_round",
+    "input_box_unchanged",
+    "accepted_bound_rebound_to_actual_LP",
+    "exact_shared_witness_satisfies_lifted_LP",
+    "accepted_bound_rebound_to_actual_LP",
+    "exact_shared_witness_satisfies_lifted_LP",
+    "accepted_bound_rebound_to_actual_LP",
+    "exact_shared_witness_satisfies_lifted_LP",
+    "accepted_bound_rebound_to_actual_LP",
+    "exact_shared_witness_satisfies_lifted_LP",
+    "local_cut_uses_shared_correlation",
+    "local_cut_not_persisted",
+    "opposite_local_cut_survivor_hull_retains_parent",
+    "LP_exclusion_requires_negative_verified_zero_upper",
+    "local_exclusion_does_not_mutate_base_network",
+    "all_singletons_exactly_substituted_without_optimizer",
+    "constant_bad_equality",
+    "constant_bad_equality_corrupt_constant_proof_rejected",
+    "constant_bad_inequality",
+    "constant_bad_inequality_corrupt_constant_proof_rejected",
+    "constant_bad_strict_boundary",
+    "constant_bad_strict_boundary_corrupt_constant_proof_rejected",
+    "constant_bad_nonzero_boundary",
+    "constant_bad_nonzero_boundary_corrupt_constant_proof_rejected",
+    "zero_singleton_product_excludes_without_division",
+    "nonconstant_strict_guard_relaxed_only_outward",
+    "strict_singleton_boundary_not_reintroduced",
+    "legitimate_proposal_accepted",
+    "corrupt_or_foreign_witness_0_rejected",
+    "corrupt_or_foreign_witness_1_rejected",
+    "corrupt_or_foreign_witness_2_rejected",
+    "corrupt_or_foreign_witness_3_rejected",
+    "corrupt_or_foreign_witness_4_rejected",
+    "corrupt_or_foreign_witness_5_rejected",
+    "corrupt_or_foreign_witness_6_rejected",
+    "poor_duals_residual_corrected_and_numerical_status_ignored",
+    "proposer_mutation_isolated_and_foreign_context_rejected",
+    "malformed_proposal_unresolved",
+    "proposal_exception_unresolved",
+    "zero_proposal_budget_preserves_box",
+    "zero_round_budget_preserves_box",
+    "existing_modules_unchanged"
+  ],
+  "correlation_control": {
+    "natural_hardware_interval": [
+      "0",
+      "1"
+    ],
+    "verified_LP_hardware_interval": [
+      "1/2",
+      "1/2"
+    ],
+    "retained_coordinates": 20,
+    "retained_shared_coordinates": 18,
+    "singleton_multiplier": 3
+  },
+  "proposal_status_is_not_a_proof": true,
+  "nonempty_means_unresolved": true,
+  "local_cuts_are_call_scoped": true,
+  "frozen_source_sha256": {
+    "risley_lattice/polynomial_lp.py": "6a1f75318f308a1eee5227d69f64f50264c752c285d54f16bfa0dee12cac0cfb",
+    "risley_lattice/poly_dual.py": "78702e7026a3a4e91b4f84c7273378eb86b5a8b63068fc93a1c5393a65e92a35",
+    "risley_lattice/polynomial_contractors.py": "ad2f8a8bc0ca4c126fb08d381f664b6990d46ce647714fe1df99176bd590b14d"
+  },
+  "optical_record_evaluations": 0,
+  "full18_recovery_supplied": false,
+  "source_sha256": {
+    "experiments\\verified_lp_contractor_2026_09_27_control.py": "77a5b7ff40c5fe408b08d0329c198483103781543f8126bf9ecbd21e5f2e6946",
+    "risley_lattice\\verified_lp_contractor_2026_09_27.py": "cf1d7f6caa6cd145427a3eaba7ff7a0fc498f4e7b78c07cff555fceea33c21f2"
+  }
+}

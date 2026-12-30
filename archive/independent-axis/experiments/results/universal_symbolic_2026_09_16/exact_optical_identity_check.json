@@ -1,0 +1,127 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "orthogonal_two_component_identity",
+      "passed": true,
+      "residual_zero": true,
+      "residual_terms": 0,
+      "residual_degree": 0
+    },
+    {
+      "name": "homogeneous_norm_modulo_root_relations",
+      "passed": true,
+      "residual_zero": true,
+      "residual_terms": 0,
+      "residual_degree": 0
+    },
+    {
+      "name": "flat_entry_norm_modulo_B_relation",
+      "passed": true,
+      "residual_zero": true,
+      "residual_terms": 0,
+      "residual_degree": 0
+    },
+    {
+      "name": "outgoing_normal_component_modulo_Q_relation",
+      "passed": true,
+      "residual_zero": true,
+      "residual_terms": 0,
+      "residual_degree": 0
+    },
+    {
+      "name": "tilted_intersection_line_identity",
+      "passed": true,
+      "residual_zero": true,
+      "residual_terms": 0,
+      "residual_degree": 0
+    },
+    {
+      "name": "exact_transfer_including_scale_r",
+      "passed": true,
+      "residual_zero": true,
+      "residual_terms": 0,
+      "residual_degree": 0
+    },
+    {
+      "name": "reject_missing_scale_r_mutant",
+      "passed": true,
+      "residual_zero": false,
+      "residual_terms": 4,
+      "residual_degree": 5
+    },
+    {
+      "name": "three_stage_affine_numerator",
+      "passed": true,
+      "residual_zero": true,
+      "residual_terms": 0,
+      "residual_degree": 0
+    },
+    {
+      "name": "three_stage_affine_denominator",
+      "passed": true,
+      "residual_zero": true,
+      "residual_terms": 0,
+      "residual_degree": 0
+    },
+    {
+      "name": "signed_denominator_observation_identity",
+      "passed": true,
+      "residual_zero": true,
+      "residual_terms": 0,
+      "residual_degree": 0
+    },
+    {
+      "name": "observation_band_invariant_under_common_sign_flip",
+      "passed": true,
+      "residual_zero": true,
+      "residual_terms": 0,
+      "residual_degree": 0
+    },
+    {
+      "name": "zero_wedge_parallel_plate_transfer",
+      "passed": true,
+      "residual_zero": true,
+      "residual_terms": 0,
+      "residual_degree": 0
+    }
+  ],
+  "exact_checks": 12,
+  "method": "Sparse free polynomials with exact Fraction coefficients; no values substituted",
+  "seconds": 0.010991399991326034,
+  "source_hashes": {
+    "risley_lattice/exact_optical_predicate.py": "c0f9ced2d0af7706d983365f4de673ae2ef20d08ef864c0d873494dc36bc100c",
+    "risley_lattice/algebraic_graph.py": "900bbeff4c091fe035cb865296faa3db96ce4acbf8bd402cd18477255113550e",
+    "risley_lattice/fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+    "paper/EXPLICIT_OPTICAL_RELATION.md": "9881d65ee6876dd2e3ab74b1fe51791d9637a45995169c8b76c3995a6df987f2",
+    "experiments/exact_optical_identity_check.py": "58314d9f65a67fca3b04d731bed0e602c5979bd041f72326fdb4d7d4dafcb0e1"
+  },
+  "implementation_read_only_review": {
+    "passed": true,
+    "checks": [
+      "Initial H=1+b^2, conceptual initial Z=1, no beam-normalization radical",
+      "Q, B and E declared in triangular order with strict positive radicand guards",
+      "All refractive indices constrained positive",
+      "Forward outgoing Znew strictly positive; next incoming forward condition inherited",
+      "D nonzero, with either sign retained in the generic instantaneous relation",
+      "Position recurrence uses the essential r factor and the OLD numerator/denominator",
+      "Final denominator explicitly nonzero",
+      "Squared observation band valid for either denominator sign when eta>=0",
+      "X and Y swap primary/secondary rotor components and preserve shared physical variables",
+      "Nine radical declarations per axis for three prisms; eighteen per two-axis sample",
+      "No positive path-length guard added beyond the mathematical fmodel conditions"
+    ]
+  },
+  "scope": [
+    "Algebraic identities and independent source review only; not an end-to-end compiler proof",
+    "Root existence/signs and inequality equivalence rely on the separately retained strict guards",
+    "The exact original prior and sampled rotor substitution must be conjoined separately",
+    "Does not certify a completed radical-free predicate, inverse solution or global identifiability",
+    "The mathematical fmodel excludes canonical-core floating clamps and does not enforce between-sample physics"
+  ],
+  "optical_forward_evaluations": 0,
+  "inverse_optimizer_calls": 0,
+  "archive_records_read": 0,
+  "polynomial_point_evaluations": 0,
+  "sign_compiler_invocations": 0
+}

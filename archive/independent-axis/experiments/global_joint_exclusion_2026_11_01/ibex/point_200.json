@@ -1,0 +1,46 @@
+{
+  "returncode": -6,
+  "stdout": "",
+  "stderr": "expression_graph_ready 0.316964\nterminate called after throwing an instance of 'std::bad_alloc'\n  what():  std::bad_alloc\n",
+  "result": null,
+  "status": "error",
+  "wall_seconds": 3.133653990999999,
+  "command": [
+    "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/binaries/b54f3f2c032eee068388d990c4a0bd856ee1ff1b1baa86ac216bbd71ee243f55",
+    "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/graph_200.tsv",
+    "point",
+    "3",
+    "15.0",
+    "128",
+    "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/point_200.cover.jsonl"
+  ],
+  "graph_sha256": "b26c5bd3edcc91bfc28f8dcee4438be99a479470cb7e5894e867799386778ecb",
+  "binary_sha256": "b54f3f2c032eee068388d990c4a0bd856ee1ff1b1baa86ac216bbd71ee243f55",
+  "source_sha256": "a92a08aec05cacab42d7614b996f8f5f05f655bb6124eb1d9d63aa7337f8cc85",
+  "build_manifest": {
+    "command": [
+      "g++",
+      "-std=c++17",
+      "-O1",
+      "-frounding-math",
+      "-ffloat-store",
+      "-msse3",
+      "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/direct.cpp",
+      "-o",
+      "/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_joint_exclusion_2026_11_01/ibex/direct",
+      "-I/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_exclusion_continue_2026_11_01/runtime/unpacked/opt/libibex/2.7.4/include",
+      "-I/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_exclusion_continue_2026_11_01/runtime/unpacked/opt/libibex/2.7.4/include/ibex",
+      "-I/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_exclusion_continue_2026_11_01/runtime/unpacked/opt/libibex/2.7.4/include/ibex/3rd",
+      "-L/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_exclusion_continue_2026_11_01/runtime/unpacked/opt/libibex/2.7.4/lib",
+      "-Wl,-rpath-link,/mnt/c/Users/josep/Dropbox/Babcanec Works/Mathematics/Wedge/experiments/global_exclusion_continue_2026_11_01/runtime/unpacked/usr/lib/x86_64-linux-gnu",
+      "-libex"
+    ],
+    "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+    "source_sha256": "a92a08aec05cacab42d7614b996f8f5f05f655bb6124eb1d9d63aa7337f8cc85",
+    "binary_sha256": "b54f3f2c032eee068388d990c4a0bd856ee1ff1b1baa86ac216bbd71ee243f55",
+    "ibex_library_sha256": "fa8aa654be5a6caa9d30fcb29257b213b7e624af0be4e01aa08fe480f8a748d5",
+    "dependency_manifest_sha256": "f5a6056812bbef21a9740a6dda45297bd291bbdd50cf1188850d4b9f96040d01"
+  },
+  "global_recovery_proved": false,
+  "trust_scope": "Trusted IBEX interval/HC4 arithmetic; covering log is not an independent arithmetic proof"
+}

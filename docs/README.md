@@ -1,0 +1,9 @@
+# Notes and reference material
+
+[The optical model](model.md) · [How the solver works](method.md) · [The proofs](proofs.md)
+
+[Research diary](../DIARY.md) · [Timeline](timeline.md) · [October handoff](handoff.md) · [Reference list](references/REFERENCES.md)
+
+The [study index](../research/full18/DECEMBER.md) covers the December work. For earlier models, [the collected history](history/README.md) groups 492 documents into 21 topics. Its index links each original source to the December 3 version on GitHub.
+
+[Earlier overview](archive/README-2026-12-24.md) · [Historical commands](archive/LEGACY.md) · [Data inventories](../LOCAL_ONLY.md)

@@ -1,0 +1,3678 @@
+{
+  "query_sha256": "8f591c0d10f6fa3684673a864d9927469e76bb72bbeef4d9058ef5bc9e551a38",
+  "input_binding": {
+    "model": "independent_axis",
+    "clock": "ideal_k_over_20",
+    "observations": [
+      [
+        0,
+        [
+          [
+            2736435304230079,
+            562949953421312
+          ],
+          [
+            7619117874758449,
+            140737488355328
+          ]
+        ]
+      ]
+    ],
+    "full_record_sha256": "f73a2ac14ee3ab211e06db0ddf72d26c848ece2416f61aa5f52450f6f13d6148",
+    "eta": [
+      3022314549036573,
+      302231454903657293676544
+    ],
+    "candidate_native": [
+      [
+        -5060821705031679,
+        2251799813685248
+      ],
+      [
+        4410789410635771,
+        4503599627370496
+      ],
+      [
+        -8254959355166709,
+        36028797018963968
+      ],
+      [
+        -2624461845038401,
+        562949953421312
+      ],
+      [
+        -2940273810210803,
+        562949953421312
+      ],
+      [
+        5887699948925139,
+        562949953421312
+      ],
+      [
+        8210725755417737,
+        562949953421312
+      ],
+      [
+        -6538824272313491,
+        562949953421312
+      ],
+      [
+        1548183775740025,
+        281474976710656
+      ],
+      [
+        3263198818362221,
+        2251799813685248
+      ],
+      [
+        4016042429278253,
+        2251799813685248
+      ],
+      [
+        7925997958390153,
+        4503599627370496
+      ],
+      [
+        5115125904174769,
+        35184372088832
+      ],
+      [
+        6634656401241109,
+        562949953421312
+      ],
+      [
+        6824622502736401,
+        9007199254740992
+      ],
+      [
+        143330246656009,
+        8796093022208
+      ],
+      [
+        -4649465843634181,
+        9007199254740992
+      ],
+      [
+        -3629621161524735,
+        2251799813685248
+      ]
+    ],
+    "native_tolerance": [
+      1,
+      1000
+    ],
+    "selected_side": null,
+    "dag_encoding": "equality",
+    "margin_bounds": true,
+    "pi_enclosure": [
+      [
+        7595904947272677161575987,
+        2417851639229258349412352
+      ],
+      [
+        15191809894545354323151975,
+        4835703278458516698824704
+      ]
+    ],
+    "pi_taylor_terms": 32,
+    "degree_aux_bounds": [
+      [
+        10549867982323162724411,
+        604462909807314587353088
+      ],
+      [
+        84398943858585301795289,
+        4835703278458516698824704
+      ]
+    ],
+    "degree_relation": "180*degree_aux=pi_aux"
+  },
+  "source_hashes": {
+    "experiments\\global_exclusion_continue_2026_11_01\\dreal\\native_smt.py": "a15bda3919d094d7fd2946f4f10fae371a686f7fb5053514304112165ec26cda",
+    "risley_lattice\\exact_native_accuracy.py": "2ae1759e065f9a25e4ff87a70b0d5a9949540228029c9d703f694d438164d190",
+    "risley_lattice\\exact_prior.py": "6ac43d580fb9058d4d777f12ed2c7e625b1699b0e0feb821256aff0c5b007be8",
+    "risley_lattice\\fmodel.py": "82b00a83a83aaf7e6570d46dd0e711506d956755c3ae9a34e0e4a6f093adeeed",
+    "risley_lattice\\optical_margin_sharpening_2026_09_27.py": "d9d10709644ec87b8a4df9035f4b05f4d51de6ef7c32a08d2c5b121afde4f6c4",
+    "risley_lattice\\output_transmission_refinement_2026_09_27.py": "b3c5aaa217414fd8691f7b33a0e8061aa19968cbe1c173af1417e5ff29fc8886",
+    "risley_lattice\\output_transmission_margins_2026_09_27.py": "58bd0cbdd3db9d3155b2ec5681378a4ed36ccde3ec12b75301e28c50fd41337c"
+  },
+  "physical_unknowns": 18,
+  "physical_parameters_fixed": 18,
+  "full_original_prior": true,
+  "free_nonphysical_variables": [
+    "pi_aux",
+    "degree_aux"
+  ],
+  "degree_aux_exactly_determined_by_pi": true,
+  "optical_auxiliaries_are_exact_definitions": true,
+  "dag_encoding": "nullary_definitions_parsed_as_equality_auxiliaries",
+  "dreal_optical_equality_auxiliary_count": 268,
+  "numeric_constant_encoding": "exact finite decimals enclosed by pinned dReal StringToInterval",
+  "outputs": {
+    "0": [
+      "e162",
+      "e267"
+    ]
+  },
+  "native_exterior_sides": [
+    {
+      "coordinate": 0,
+      "direction": "lower",
+      "threshold": [
+        -632884188105670531,
+        281474976710656000
+      ]
+    },
+    {
+      "coordinate": 0,
+      "direction": "upper",
+      "threshold": [
+        -632321238152249219,
+        281474976710656000
+      ]
+    },
+    {
+      "coordinate": 1,
+      "direction": "lower",
+      "threshold": [
+        550785726376050063,
+        562949953421312000
+      ]
+    },
+    {
+      "coordinate": 1,
+      "direction": "upper",
+      "threshold": [
+        551911626282892687,
+        562949953421312000
+      ]
+    },
+    {
+      "coordinate": 2,
+      "direction": "lower",
+      "threshold": [
+        -1036373519023209121,
+        4503599627370496000
+      ]
+    },
+    {
+      "coordinate": 2,
+      "direction": "upper",
+      "threshold": [
+        -1027366319768468129,
+        4503599627370496000
+      ]
+    },
+    {
+      "coordinate": 3,
+      "direction": "lower",
+      "threshold": [
+        -328128099373977789,
+        70368744177664000
+      ]
+    },
+    {
+      "coordinate": 3,
+      "direction": "upper",
+      "threshold": [
+        -327987361885622461,
+        70368744177664000
+      ]
+    },
+    {
+      "coordinate": 4,
+      "direction": "lower",
+      "threshold": [
+        -367604595020528039,
+        70368744177664000
+      ]
+    },
+    {
+      "coordinate": 4,
+      "direction": "upper",
+      "threshold": [
+        -367463857532172711,
+        70368744177664000
+      ]
+    },
+    {
+      "coordinate": 5,
+      "direction": "lower",
+      "threshold": [
+        735892124871464711,
+        70368744177664000
+      ]
+    },
+    {
+      "coordinate": 5,
+      "direction": "upper",
+      "threshold": [
+        736032862359820039,
+        70368744177664000
+      ]
+    },
+    {
+      "coordinate": 6,
+      "direction": "lower",
+      "threshold": [
+        1026270350683039461,
+        70368744177664000
+      ]
+    },
+    {
+      "coordinate": 6,
+      "direction": "upper",
+      "threshold": [
+        1026411088171394789,
+        70368744177664000
+      ]
+    },
+    {
+      "coordinate": 7,
+      "direction": "lower",
+      "threshold": [
+        -817423402783364039,
+        70368744177664000
+      ]
+    },
+    {
+      "coordinate": 7,
+      "direction": "upper",
+      "threshold": [
+        -817282665295008711,
+        70368744177664000
+      ]
+    },
+    {
+      "coordinate": 8,
+      "direction": "lower",
+      "threshold": [
+        193487787595414293,
+        35184372088832000
+      ]
+    },
+    {
+      "coordinate": 8,
+      "direction": "upper",
+      "threshold": [
+        193558156339591957,
+        35184372088832000
+      ]
+    },
+    {
+      "coordinate": 9,
+      "direction": "lower",
+      "threshold": [
+        407618377318566969,
+        281474976710656000
+      ]
+    },
+    {
+      "coordinate": 9,
+      "direction": "upper",
+      "threshold": [
+        408181327271988281,
+        281474976710656000
+      ]
+    },
+    {
+      "coordinate": 10,
+      "direction": "lower",
+      "threshold": [
+        501723828683070969,
+        281474976710656000
+      ]
+    },
+    {
+      "coordinate": 10,
+      "direction": "upper",
+      "threshold": [
+        502286778636492281,
+        281474976710656000
+      ]
+    },
+    {
+      "coordinate": 11,
+      "direction": "lower",
+      "threshold": [
+        990186794845347813,
+        562949953421312000
+      ]
+    },
+    {
+      "coordinate": 11,
+      "direction": "upper",
+      "threshold": [
+        991312694752190437,
+        562949953421312000
+      ]
+    },
+    {
+      "coordinate": 12,
+      "direction": "lower",
+      "threshold": [
+        639386339975335021,
+        4398046511104000
+      ]
+    },
+    {
+      "coordinate": 12,
+      "direction": "upper",
+      "threshold": [
+        639395136068357229,
+        4398046511104000
+      ]
+    },
+    {
+      "coordinate": 13,
+      "direction": "lower",
+      "threshold": [
+        829261681410960961,
+        70368744177664000
+      ]
+    },
+    {
+      "coordinate": 13,
+      "direction": "upper",
+      "threshold": [
+        829402418899316289,
+        70368744177664000
+      ]
+    },
+    {
+      "coordinate": 14,
+      "direction": "lower",
+      "threshold": [
+        851951912935207501,
+        1125899906842624000
+      ]
+    },
+    {
+      "coordinate": 14,
+      "direction": "upper",
+      "threshold": [
+        854203712748892749,
+        1125899906842624000
+      ]
+    },
+    {
+      "coordinate": 15,
+      "direction": "lower",
+      "threshold": [
+        17915181320373349,
+        1099511627776000
+      ]
+    },
+    {
+      "coordinate": 15,
+      "direction": "upper",
+      "threshold": [
+        17917380343628901,
+        1099511627776000
+      ]
+    },
+    {
+      "coordinate": 16,
+      "direction": "lower",
+      "threshold": [
+        -582309130361115249,
+        1125899906842624000
+      ]
+    },
+    {
+      "coordinate": 16,
+      "direction": "upper",
+      "threshold": [
+        -580057330547430001,
+        1125899906842624000
+      ]
+    },
+    {
+      "coordinate": 17,
+      "direction": "lower",
+      "threshold": [
+        -453984120167302531,
+        281474976710656000
+      ]
+    },
+    {
+      "coordinate": 17,
+      "direction": "upper",
+      "threshold": [
+        -453421170213881219,
+        281474976710656000
+      ]
+    }
+  ],
+  "node_enclosures": [
+    {
+      "name": "e0",
+      "lower": [
+        57952155664616982739,
+        18446744073709551616
+      ],
+      "upper": [
+        14488038916154245685,
+        4611686018427387904
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e1",
+      "lower": [
+        -2897607783230849137,
+        9223372036854775808
+      ],
+      "upper": [
+        2897607783230849137,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e2",
+      "lower": [
+        28976077832308491369,
+        18446744073709551616
+      ],
+      "upper": [
+        14488038916154245685,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e3",
+      "lower": [
+        -14488038916154245685,
+        9223372036854775808
+      ],
+      "upper": [
+        -28976077832308491369,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e4",
+      "lower": [
+        -3074457345618258603,
+        9223372036854775808
+      ],
+      "upper": [
+        3074457345618258603,
+        9223372036854775808
+      ],
+      "additional_theorem": "original_wedge_outer_cap"
+    },
+    {
+      "name": "e5",
+      "lower": [
+        -2049638230412172403,
+        18446744073709551616
+      ],
+      "upper": [
+        2049638230412172403,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e6",
+      "lower": [
+        16397105843297379213,
+        18446744073709551616
+      ],
+      "upper": [
+        20496382304121724019,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e7",
+      "lower": [
+        1,
+        1
+      ],
+      "upper": [
+        4861143890594596571,
+        4611686018427387904
+      ],
+      "additional_theorem": "normal_norm_outer_cap"
+    },
+    {
+      "name": "e8",
+      "lower": [
+        3896874685571143045,
+        2305843009213693952
+      ],
+      "upper": [
+        59767450798818950185,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e9",
+      "lower": [
+        -2897607783230849137,
+        9223372036854775808
+      ],
+      "upper": [
+        2897607783230849137,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e10",
+      "lower": [
+        -3074457345618258603,
+        9223372036854775808
+      ],
+      "upper": [
+        3074457345618258603,
+        9223372036854775808
+      ],
+      "additional_theorem": "original_wedge_outer_cap"
+    },
+    {
+      "name": "e11",
+      "lower": [
+        -2049638230412172403,
+        18446744073709551616
+      ],
+      "upper": [
+        2049638230412172403,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e12",
+      "lower": [
+        16397105843297379213,
+        18446744073709551616
+      ],
+      "upper": [
+        20496382304121724019,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e13",
+      "lower": [
+        1,
+        1
+      ],
+      "upper": [
+        4861143890594596571,
+        4611686018427387904
+      ],
+      "additional_theorem": "normal_norm_outer_cap"
+    },
+    {
+      "name": "e14",
+      "lower": [
+        3896874685571143045,
+        2305843009213693952
+      ],
+      "upper": [
+        59767450798818950185,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e15",
+      "lower": [
+        -2897607783230849137,
+        9223372036854775808
+      ],
+      "upper": [
+        2897607783230849137,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e16",
+      "lower": [
+        -3074457345618258603,
+        9223372036854775808
+      ],
+      "upper": [
+        3074457345618258603,
+        9223372036854775808
+      ],
+      "additional_theorem": "original_wedge_outer_cap"
+    },
+    {
+      "name": "e17",
+      "lower": [
+        -2049638230412172403,
+        18446744073709551616
+      ],
+      "upper": [
+        2049638230412172403,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e18",
+      "lower": [
+        16397105843297379213,
+        18446744073709551616
+      ],
+      "upper": [
+        20496382304121724019,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e19",
+      "lower": [
+        1,
+        1
+      ],
+      "upper": [
+        4861143890594596571,
+        4611686018427387904
+      ],
+      "additional_theorem": "normal_norm_outer_cap"
+    },
+    {
+      "name": "e20",
+      "lower": [
+        3896874685571143045,
+        2305843009213693952
+      ],
+      "upper": [
+        59767450798818950185,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e21",
+      "lower": [
+        -1006113813621822617,
+        2305843009213693952
+      ],
+      "upper": [
+        1006113813621822617,
+        2305843009213693952
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e22",
+      "lower": [
+        -1,
+        2
+      ],
+      "upper": [
+        1,
+        2
+      ],
+      "additional_theorem": "original_beam_outer_cap"
+    },
+    {
+      "name": "e23",
+      "lower": [
+        -1,
+        4
+      ],
+      "upper": [
+        1,
+        4
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e24",
+      "lower": [
+        3,
+        4
+      ],
+      "upper": [
+        5,
+        4
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e25",
+      "lower": [
+        1,
+        1
+      ],
+      "upper": [
+        10312043428088987147,
+        9223372036854775808
+      ],
+      "additional_theorem": "beam_norm_outer_cap"
+    },
+    {
+      "name": "e26",
+      "lower": [
+        -4125614312085141219,
+        9223372036854775808
+      ],
+      "upper": [
+        4125614312085141219,
+        9223372036854775808
+      ],
+      "additional_theorem": "beam_unit_horizontal_outer_cap"
+    },
+    {
+      "name": "e27",
+      "lower": [
+        -3,
+        1
+      ],
+      "upper": [
+        3,
+        1
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e28",
+      "lower": [
+        -8,
+        1
+      ],
+      "upper": [
+        8,
+        1
+      ],
+      "additional_theorem": "initial_position_cap"
+    },
+    {
+      "name": "e29",
+      "lower": [
+        -1006113813621822617,
+        2305843009213693952
+      ],
+      "upper": [
+        1006113813621822617,
+        2305843009213693952
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e30",
+      "lower": [
+        -1,
+        2
+      ],
+      "upper": [
+        1,
+        2
+      ],
+      "additional_theorem": "original_beam_outer_cap"
+    },
+    {
+      "name": "e31",
+      "lower": [
+        -1,
+        4
+      ],
+      "upper": [
+        1,
+        4
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e32",
+      "lower": [
+        3,
+        4
+      ],
+      "upper": [
+        5,
+        4
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e33",
+      "lower": [
+        1,
+        1
+      ],
+      "upper": [
+        10312043428088987147,
+        9223372036854775808
+      ],
+      "additional_theorem": "beam_norm_outer_cap"
+    },
+    {
+      "name": "e34",
+      "lower": [
+        -4125614312085141219,
+        9223372036854775808
+      ],
+      "upper": [
+        4125614312085141219,
+        9223372036854775808
+      ],
+      "additional_theorem": "beam_unit_horizontal_outer_cap"
+    },
+    {
+      "name": "e35",
+      "lower": [
+        -3,
+        1
+      ],
+      "upper": [
+        3,
+        1
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e36",
+      "lower": [
+        -8,
+        1
+      ],
+      "upper": [
+        8,
+        1
+      ],
+      "additional_theorem": "initial_position_cap"
+    },
+    {
+      "name": "e37",
+      "lower": [
+        0,
+        1
+      ],
+      "upper": [
+        0,
+        1
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e38",
+      "lower": [
+        -2897607783230849137,
+        9223372036854775808
+      ],
+      "upper": [
+        2897607783230849137,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e39",
+      "lower": [
+        -2897607783230849137,
+        9223372036854775808
+      ],
+      "upper": [
+        2897607783230849137,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e40",
+      "lower": [
+        -1,
+        1
+      ],
+      "upper": [
+        1,
+        1
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e41",
+      "lower": [
+        -3074457345618258603,
+        9223372036854775808
+      ],
+      "upper": [
+        3074457345618258603,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e42",
+      "lower": [
+        -1,
+        1
+      ],
+      "upper": [
+        1,
+        1
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e43",
+      "lower": [
+        -3074457345618258603,
+        9223372036854775808
+      ],
+      "upper": [
+        3074457345618258603,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e44",
+      "lower": [
+        0,
+        1
+      ],
+      "upper": [
+        0,
+        1
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e45",
+      "lower": [
+        -2897607783230849137,
+        9223372036854775808
+      ],
+      "upper": [
+        2897607783230849137,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e46",
+      "lower": [
+        -2897607783230849137,
+        9223372036854775808
+      ],
+      "upper": [
+        2897607783230849137,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e47",
+      "lower": [
+        -1,
+        1
+      ],
+      "upper": [
+        1,
+        1
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e48",
+      "lower": [
+        -3074457345618258603,
+        9223372036854775808
+      ],
+      "upper": [
+        3074457345618258603,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e49",
+      "lower": [
+        -1,
+        1
+      ],
+      "upper": [
+        1,
+        1
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e50",
+      "lower": [
+        -3074457345618258603,
+        9223372036854775808
+      ],
+      "upper": [
+        3074457345618258603,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e51",
+      "lower": [
+        0,
+        1
+      ],
+      "upper": [
+        0,
+        1
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e52",
+      "lower": [
+        -2897607783230849137,
+        9223372036854775808
+      ],
+      "upper": [
+        2897607783230849137,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e53",
+      "lower": [
+        -2897607783230849137,
+        9223372036854775808
+      ],
+      "upper": [
+        2897607783230849137,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e54",
+      "lower": [
+        -1,
+        1
+      ],
+      "upper": [
+        1,
+        1
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e55",
+      "lower": [
+        -3074457345618258603,
+        9223372036854775808
+      ],
+      "upper": [
+        3074457345618258603,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e56",
+      "lower": [
+        -1,
+        1
+      ],
+      "upper": [
+        1,
+        1
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e57",
+      "lower": [
+        -3074457345618258603,
+        9223372036854775808
+      ],
+      "upper": [
+        3074457345618258603,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e58",
+      "lower": [
+        -2049638230412172403,
+        18446744073709551616
+      ],
+      "upper": [
+        2049638230412172403,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e59",
+      "lower": [
+        16397105843297379213,
+        18446744073709551616
+      ],
+      "upper": [
+        20496382304121724019,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e60",
+      "lower": [
+        1,
+        1
+      ],
+      "upper": [
+        4861143890594596571,
+        4611686018427387904
+      ],
+      "additional_theorem": "effective_normal_outer_cap"
+    },
+    {
+      "name": "e61",
+      "lower": [
+        -3690774563591367335,
+        18446744073709551616
+      ],
+      "upper": [
+        3690774563591367335,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e62",
+      "lower": [
+        27484222920977777025,
+        18446744073709551616
+      ],
+      "upper": [
+        3966139085150644845,
+        1152921504606846976
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e63",
+      "lower": [
+        11258268364718206415,
+        9223372036854775808
+      ],
+      "upper": [
+        33222586076750902461,
+        18446744073709551616
+      ],
+      "additional_theorem": "entry_root_original_prior"
+    },
+    {
+      "name": "e64",
+      "lower": [
+        -4348779324525926093,
+        9223372036854775808
+      ],
+      "upper": [
+        4348779324525926093,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e65",
+      "lower": [
+        -11074195358916967489,
+        18446744073709551616
+      ],
+      "upper": [
+        11074195358916967489,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e66",
+      "lower": [
+        -19771754007968819675,
+        18446744073709551616
+      ],
+      "upper": [
+        19771754007968819675,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e67",
+      "lower": [
+        -1,
+        1
+      ],
+      "upper": [
+        1,
+        1
+      ],
+      "additional_theorem": "strict_exit_root_domain"
+    },
+    {
+      "name": "e68",
+      "lower": [
+        -1,
+        1
+      ],
+      "upper": [
+        1,
+        1
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e69",
+      "lower": [
+        0,
+        1
+      ],
+      "upper": [
+        2,
+        1
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e70",
+      "lower": [
+        1862159472843665637,
+        9223372036854775808
+      ],
+      "upper": [
+        1,
+        1
+      ],
+      "additional_theorem": "normalized_exit_root_prior_and_observation_margin"
+    },
+    {
+      "name": "e71",
+      "lower": [
+        -4861143890594596571,
+        4611686018427387904
+      ],
+      "upper": [
+        4861143890594596571,
+        4611686018427387904
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e72",
+      "lower": [
+        -3074457345618258603,
+        9223372036854775808
+      ],
+      "upper": [
+        3074457345618258603,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e73",
+      "lower": [
+        -12796745126807451745,
+        9223372036854775808
+      ],
+      "upper": [
+        12796745126807451745,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e74",
+      "lower": [
+        -7932099951695107195,
+        9223372036854775808
+      ],
+      "upper": [
+        7932099951695107195,
+        9223372036854775808
+      ],
+      "additional_theorem": "outgoing_unit_horizontal_original_prior"
+    },
+    {
+      "name": "e75",
+      "lower": [
+        -3074457345618258603,
+        9223372036854775808
+      ],
+      "upper": [
+        3074457345618258603,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e76",
+      "lower": [
+        1862159472843665637,
+        9223372036854775808
+      ],
+      "upper": [
+        4861143890594596571,
+        4611686018427387904
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e77",
+      "lower": [
+        -606148936387296483,
+        4611686018427387904
+      ],
+      "upper": [
+        12796745126807451745,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e78",
+      "lower": [
+        2351959869397967831,
+        4611686018427387904
+      ],
+      "upper": [
+        1,
+        1
+      ],
+      "additional_theorem": "outgoing_unit_vertical_original_prior"
+    },
+    {
+      "name": "e79",
+      "lower": [
+        11258268364718206415,
+        9223372036854775808
+      ],
+      "upper": [
+        35019680587843473699,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e80",
+      "lower": [
+        -2750409541390094147,
+        18446744073709551616
+      ],
+      "upper": [
+        2750409541390094147,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e81",
+      "lower": [
+        19766127188046318683,
+        18446744073709551616
+      ],
+      "upper": [
+        35048813740048148071,
+        18446744073709551616
+      ],
+      "additional_theorem": "intersection_original_prior"
+    },
+    {
+      "name": "e82",
+      "lower": [
+        -33222586076750902461,
+        2305843009213693952
+      ],
+      "upper": [
+        33222586076750902461,
+        2305843009213693952
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e83",
+      "lower": [
+        -12376842936255423657,
+        9223372036854775808
+      ],
+      "upper": [
+        12376842936255423657,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e84",
+      "lower": [
+        -145267187243259033501,
+        9223372036854775808
+      ],
+      "upper": [
+        145267187243259033501,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e85",
+      "lower": [
+        -76562530162475836535,
+        4611686018427387904
+      ],
+      "upper": [
+        76562530162475836535,
+        4611686018427387904
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e86",
+      "lower": [
+        -192373188197256752567,
+        18446744073709551616
+      ],
+      "upper": [
+        192373188197256752567,
+        18446744073709551616
+      ],
+      "additional_theorem": "tilted_exit_position_from_glass_slope"
+    },
+    {
+      "name": "e87",
+      "lower": [
+        -3074457345618258603,
+        9223372036854775808
+      ],
+      "upper": [
+        3074457345618258603,
+        9223372036854775808
+      ],
+      "additional_theorem": "effective_face_slope_outer_cap"
+    },
+    {
+      "name": "e88",
+      "lower": [
+        -64124396065752250863,
+        18446744073709551616
+      ],
+      "upper": [
+        64124396065752250863,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e89",
+      "lower": [
+        -27230907918333147631,
+        18446744073709551616
+      ],
+      "upper": [
+        340825557171395525103,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e90",
+      "lower": [
+        -31106274320372969393,
+        18446744073709551616
+      ],
+      "upper": [
+        31106274320372969393,
+        18446744073709551616
+      ],
+      "additional_theorem": "outgoing_slope_original_prior"
+    },
+    {
+      "name": "e91",
+      "lower": [
+        -35920340584240214657,
+        1152921504606846976
+      ],
+      "upper": [
+        35920340584240214657,
+        1152921504606846976
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e92",
+      "lower": [
+        -2435,
+        64
+      ],
+      "upper": [
+        2435,
+        64
+      ],
+      "additional_theorem": "next_flat_position_original_prior"
+    },
+    {
+      "name": "e93",
+      "lower": [
+        -2049638230412172403,
+        18446744073709551616
+      ],
+      "upper": [
+        2049638230412172403,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e94",
+      "lower": [
+        16397105843297379213,
+        18446744073709551616
+      ],
+      "upper": [
+        20496382304121724019,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e95",
+      "lower": [
+        1,
+        1
+      ],
+      "upper": [
+        4861143890594596571,
+        4611686018427387904
+      ],
+      "additional_theorem": "effective_normal_outer_cap"
+    },
+    {
+      "name": "e96",
+      "lower": [
+        -1705401489614448047,
+        2305843009213693952
+      ],
+      "upper": [
+        1705401489614448047,
+        2305843009213693952
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e97",
+      "lower": [
+        1095736597978347499,
+        1152921504606846976
+      ],
+      "upper": [
+        73410662715734534561,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e98",
+      "lower": [
+        17983446875436865341,
+        18446744073709551616
+      ],
+      "upper": [
+        33222586076750902461,
+        18446744073709551616
+      ],
+      "additional_theorem": "entry_root_original_prior"
+    },
+    {
+      "name": "e99",
+      "lower": [
+        -16722334983645412205,
+        18446744073709551616
+      ],
+      "upper": [
+        16722334983645412205,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e100",
+      "lower": [
+        -11074195358916967489,
+        18446744073709551616
+      ],
+      "upper": [
+        11074195358916967489,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e101",
+      "lower": [
+        -13898265171281189847,
+        9223372036854775808
+      ],
+      "upper": [
+        13898265171281189847,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e102",
+      "lower": [
+        -1,
+        1
+      ],
+      "upper": [
+        1,
+        1
+      ],
+      "additional_theorem": "strict_exit_root_domain"
+    },
+    {
+      "name": "e103",
+      "lower": [
+        -1,
+        1
+      ],
+      "upper": [
+        1,
+        1
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e104",
+      "lower": [
+        0,
+        1
+      ],
+      "upper": [
+        2,
+        1
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e105",
+      "lower": [
+        407200203162676073,
+        9223372036854775808
+      ],
+      "upper": [
+        1,
+        1
+      ],
+      "additional_theorem": "normalized_exit_root_prior_and_observation_margin"
+    },
+    {
+      "name": "e106",
+      "lower": [
+        -4861143890594596571,
+        4611686018427387904
+      ],
+      "upper": [
+        4861143890594596571,
+        4611686018427387904
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e107",
+      "lower": [
+        -3074457345618258603,
+        9223372036854775808
+      ],
+      "upper": [
+        3074457345618258603,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e108",
+      "lower": [
+        -12796745126807451745,
+        9223372036854775808
+      ],
+      "upper": [
+        12796745126807451745,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e109",
+      "lower": [
+        -4593008690052756983,
+        4611686018427387904
+      ],
+      "upper": [
+        4593008690052756983,
+        4611686018427387904
+      ],
+      "additional_theorem": "outgoing_unit_horizontal_original_prior"
+    },
+    {
+      "name": "e110",
+      "lower": [
+        -3074457345618258603,
+        9223372036854775808
+      ],
+      "upper": [
+        3074457345618258603,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e111",
+      "lower": [
+        407200203162676073,
+        9223372036854775808
+      ],
+      "upper": [
+        4861143890594596571,
+        4611686018427387904
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e112",
+      "lower": [
+        -1333628571227791265,
+        4611686018427387904
+      ],
+      "upper": [
+        12796745126807451745,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e113",
+      "lower": [
+        1660206966633859645,
+        18446744073709551616
+      ],
+      "upper": [
+        1,
+        1
+      ],
+      "additional_theorem": "outgoing_unit_vertical_original_prior"
+    },
+    {
+      "name": "e114",
+      "lower": [
+        17983446875436865341,
+        18446744073709551616
+      ],
+      "upper": [
+        35019680587843473699,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e115",
+      "lower": [
+        -2644033317231702399,
+        9223372036854775808
+      ],
+      "upper": [
+        2644033317231702399,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e116",
+      "lower": [
+        15310797581178927841,
+        18446744073709551616
+      ],
+      "upper": [
+        35048813740048148071,
+        18446744073709551616
+      ],
+      "additional_theorem": "intersection_original_prior"
+    },
+    {
+      "name": "e117",
+      "lower": [
+        -1264015579638881992071,
+        18446744073709551616
+      ],
+      "upper": [
+        1264015579638881992071,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e118",
+      "lower": [
+        -23796299855085321585,
+        9223372036854775808
+      ],
+      "upper": [
+        23796299855085321585,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e119",
+      "lower": [
+        -1311608179349052635241,
+        18446744073709551616
+      ],
+      "upper": [
+        1311608179349052635241,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e120",
+      "lower": [
+        -345639103704135849993,
+        4611686018427387904
+      ],
+      "upper": [
+        345639103704135849993,
+        4611686018427387904
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e121",
+      "lower": [
+        -1073781678469191265719,
+        18446744073709551616
+      ],
+      "upper": [
+        1073781678469191265719,
+        18446744073709551616
+      ],
+      "additional_theorem": "tilted_exit_position_from_glass_slope"
+    },
+    {
+      "name": "e122",
+      "lower": [
+        -3074457345618258603,
+        9223372036854775808
+      ],
+      "upper": [
+        3074457345618258603,
+        9223372036854775808
+      ],
+      "additional_theorem": "effective_face_slope_outer_cap"
+    },
+    {
+      "name": "e123",
+      "lower": [
+        -89481806539099272153,
+        4611686018427387904
+      ],
+      "upper": [
+        89481806539099272153,
+        4611686018427387904
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e124",
+      "lower": [
+        -80258434502244496345,
+        4611686018427387904
+      ],
+      "upper": [
+        158657096815510090713,
+        4611686018427387904
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e125",
+      "lower": [
+        -102066859778950155205,
+        9223372036854775808
+      ],
+      "upper": [
+        102066859778950155205,
+        9223372036854775808
+      ],
+      "additional_theorem": "outgoing_slope_original_prior"
+    },
+    {
+      "name": "e126",
+      "lower": [
+        -7022868247706989995029,
+        18446744073709551616
+      ],
+      "upper": [
+        7022868247706989995029,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e127",
+      "lower": [
+        -4565453866092653340263,
+        18446744073709551616
+      ],
+      "upper": [
+        4565453866092653340263,
+        18446744073709551616
+      ],
+      "additional_theorem": "next_flat_position_original_prior"
+    },
+    {
+      "name": "e128",
+      "lower": [
+        -2049638230412172403,
+        18446744073709551616
+      ],
+      "upper": [
+        2049638230412172403,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e129",
+      "lower": [
+        16397105843297379213,
+        18446744073709551616
+      ],
+      "upper": [
+        20496382304121724019,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e130",
+      "lower": [
+        1,
+        1
+      ],
+      "upper": [
+        4861143890594596571,
+        4611686018427387904
+      ],
+      "additional_theorem": "effective_normal_outer_cap"
+    },
+    {
+      "name": "e131",
+      "lower": [
+        -18297628019432173269,
+        18446744073709551616
+      ],
+      "upper": [
+        18297628019432173269,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e132",
+      "lower": [
+        12877369465136971091,
+        18446744073709551616
+      ],
+      "upper": [
+        39032539409125561727,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e133",
+      "lower": [
+        15412512412516778243,
+        18446744073709551616
+      ],
+      "upper": [
+        33222586076750902461,
+        18446744073709551616
+      ],
+      "additional_theorem": "entry_root_original_prior"
+    },
+    {
+      "name": "e134",
+      "lower": [
+        -4841456257837688455,
+        4611686018427387904
+      ],
+      "upper": [
+        4841456257837688455,
+        4611686018427387904
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e135",
+      "lower": [
+        -11074195358916967489,
+        18446744073709551616
+      ],
+      "upper": [
+        11074195358916967489,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e136",
+      "lower": [
+        -30440020390267721309,
+        18446744073709551616
+      ],
+      "upper": [
+        30440020390267721309,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e137",
+      "lower": [
+        -1,
+        1
+      ],
+      "upper": [
+        1,
+        1
+      ],
+      "additional_theorem": "strict_exit_root_domain"
+    },
+    {
+      "name": "e138",
+      "lower": [
+        -1,
+        1
+      ],
+      "upper": [
+        1,
+        1
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e139",
+      "lower": [
+        0,
+        1
+      ],
+      "upper": [
+        2,
+        1
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e140",
+      "lower": [
+        760373976283414283,
+        9223372036854775808
+      ],
+      "upper": [
+        1,
+        1
+      ],
+      "additional_theorem": "normalized_exit_root_prior_and_observation_margin"
+    },
+    {
+      "name": "e141",
+      "lower": [
+        -4861143890594596571,
+        4611686018427387904
+      ],
+      "upper": [
+        4861143890594596571,
+        4611686018427387904
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e142",
+      "lower": [
+        -3074457345618258603,
+        9223372036854775808
+      ],
+      "upper": [
+        3074457345618258603,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e143",
+      "lower": [
+        -12796745126807451745,
+        9223372036854775808
+      ],
+      "upper": [
+        12796745126807451745,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e144",
+      "lower": [
+        -18446676835327402945,
+        18446744073709551616
+      ],
+      "upper": [
+        18446676835327402945,
+        18446744073709551616
+      ],
+      "additional_theorem": "outgoing_unit_horizontal_original_prior"
+    },
+    {
+      "name": "e145",
+      "lower": [
+        -3074457345618258603,
+        9223372036854775808
+      ],
+      "upper": [
+        3074457345618258603,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e146",
+      "lower": [
+        760373976283414283,
+        9223372036854775808
+      ],
+      "upper": [
+        4861143890594596571,
+        4611686018427387904
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e147",
+      "lower": [
+        -72315105291713885,
+        288230376151711744
+      ],
+      "upper": [
+        12796745126807451745,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e148",
+      "lower": [
+        49806208999015789,
+        18446744073709551616
+      ],
+      "upper": [
+        1,
+        1
+      ],
+      "additional_theorem": "outgoing_unit_vertical_original_prior"
+    },
+    {
+      "name": "e149",
+      "lower": [
+        15412512412516778243,
+        18446744073709551616
+      ],
+      "upper": [
+        35019680587843473699,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e150",
+      "lower": [
+        -191375362085531541,
+        576460752303423488
+      ],
+      "upper": [
+        191375362085531541,
+        576460752303423488
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e151",
+      "lower": [
+        15310797581178927841,
+        18446744073709551616
+      ],
+      "upper": [
+        35048813740048148071,
+        18446744073709551616
+      ],
+      "additional_theorem": "intersection_original_prior"
+    },
+    {
+      "name": "e152",
+      "lower": [
+        -8222382412832868665959,
+        18446744073709551616
+      ],
+      "upper": [
+        8222382412832868665959,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e153",
+      "lower": [
+        -13779026070158270949,
+        4611686018427387904
+      ],
+      "upper": [
+        13779026070158270949,
+        4611686018427387904
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e154",
+      "lower": [
+        -8277498517113501749755,
+        18446744073709551616
+      ],
+      "upper": [
+        8277498517113501749755,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e155",
+      "lower": [
+        -4362624773790818990015,
+        9223372036854775808
+      ],
+      "upper": [
+        4362624773790818990015,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e156",
+      "lower": [
+        -3859885120631673105067,
+        9223372036854775808
+      ],
+      "upper": [
+        3859885120631673105067,
+        9223372036854775808
+      ],
+      "additional_theorem": "tilted_exit_position_from_glass_slope"
+    },
+    {
+      "name": "e157",
+      "lower": [
+        -3074457345618258603,
+        9223372036854775808
+      ],
+      "upper": [
+        3074457345618258603,
+        9223372036854775808
+      ],
+      "additional_theorem": "effective_face_slope_outer_cap"
+    },
+    {
+      "name": "e158",
+      "lower": [
+        -643314186771945517581,
+        4611686018427387904
+      ],
+      "upper": [
+        643314186771945517581,
+        4611686018427387904
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e159",
+      "lower": [
+        -412729885850576122381,
+        4611686018427387904
+      ],
+      "upper": [
+        1565651390457423098381,
+        4611686018427387904
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e160",
+      "lower": [
+        -6832102531602741881303,
+        18446744073709551616
+      ],
+      "upper": [
+        6832102531602741881303,
+        18446744073709551616
+      ],
+      "additional_theorem": "outgoing_slope_original_prior"
+    },
+    {
+      "name": "e161",
+      "lower": [
+        -72483596465653004283227,
+        576460752303423488
+      ],
+      "upper": [
+        72483596465653004283227,
+        576460752303423488
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e162",
+      "lower": [
+        44833755932271893967,
+        9223372036854775808
+      ],
+      "upper": [
+        44833756116739334705,
+        9223372036854775808
+      ],
+      "additional_theorem": "actual_observation_band"
+    },
+    {
+      "name": "e163",
+      "lower": [
+        -2049638230412172403,
+        18446744073709551616
+      ],
+      "upper": [
+        2049638230412172403,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e164",
+      "lower": [
+        16397105843297379213,
+        18446744073709551616
+      ],
+      "upper": [
+        20496382304121724019,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e165",
+      "lower": [
+        1,
+        1
+      ],
+      "upper": [
+        4861143890594596571,
+        4611686018427387904
+      ],
+      "additional_theorem": "effective_normal_outer_cap"
+    },
+    {
+      "name": "e166",
+      "lower": [
+        -3690774563591367335,
+        18446744073709551616
+      ],
+      "upper": [
+        3690774563591367335,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e167",
+      "lower": [
+        27484222920977777025,
+        18446744073709551616
+      ],
+      "upper": [
+        3966139085150644845,
+        1152921504606846976
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e168",
+      "lower": [
+        11258268364718206415,
+        9223372036854775808
+      ],
+      "upper": [
+        33222586076750902461,
+        18446744073709551616
+      ],
+      "additional_theorem": "entry_root_original_prior"
+    },
+    {
+      "name": "e169",
+      "lower": [
+        -4348779324525926093,
+        9223372036854775808
+      ],
+      "upper": [
+        4348779324525926093,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e170",
+      "lower": [
+        -11074195358916967489,
+        18446744073709551616
+      ],
+      "upper": [
+        11074195358916967489,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e171",
+      "lower": [
+        -19771754007968819675,
+        18446744073709551616
+      ],
+      "upper": [
+        19771754007968819675,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e172",
+      "lower": [
+        -1,
+        1
+      ],
+      "upper": [
+        1,
+        1
+      ],
+      "additional_theorem": "strict_exit_root_domain"
+    },
+    {
+      "name": "e173",
+      "lower": [
+        -1,
+        1
+      ],
+      "upper": [
+        1,
+        1
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e174",
+      "lower": [
+        0,
+        1
+      ],
+      "upper": [
+        2,
+        1
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e175",
+      "lower": [
+        1862159472843665637,
+        9223372036854775808
+      ],
+      "upper": [
+        1,
+        1
+      ],
+      "additional_theorem": "normalized_exit_root_prior_and_observation_margin"
+    },
+    {
+      "name": "e176",
+      "lower": [
+        -4861143890594596571,
+        4611686018427387904
+      ],
+      "upper": [
+        4861143890594596571,
+        4611686018427387904
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e177",
+      "lower": [
+        -3074457345618258603,
+        9223372036854775808
+      ],
+      "upper": [
+        3074457345618258603,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e178",
+      "lower": [
+        -12796745126807451745,
+        9223372036854775808
+      ],
+      "upper": [
+        12796745126807451745,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e179",
+      "lower": [
+        -7932099951695107195,
+        9223372036854775808
+      ],
+      "upper": [
+        7932099951695107195,
+        9223372036854775808
+      ],
+      "additional_theorem": "outgoing_unit_horizontal_original_prior"
+    },
+    {
+      "name": "e180",
+      "lower": [
+        -3074457345618258603,
+        9223372036854775808
+      ],
+      "upper": [
+        3074457345618258603,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e181",
+      "lower": [
+        1862159472843665637,
+        9223372036854775808
+      ],
+      "upper": [
+        4861143890594596571,
+        4611686018427387904
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e182",
+      "lower": [
+        -606148936387296483,
+        4611686018427387904
+      ],
+      "upper": [
+        12796745126807451745,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e183",
+      "lower": [
+        2351959869397967831,
+        4611686018427387904
+      ],
+      "upper": [
+        1,
+        1
+      ],
+      "additional_theorem": "outgoing_unit_vertical_original_prior"
+    },
+    {
+      "name": "e184",
+      "lower": [
+        11258268364718206415,
+        9223372036854775808
+      ],
+      "upper": [
+        35019680587843473699,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e185",
+      "lower": [
+        -2750409541390094147,
+        18446744073709551616
+      ],
+      "upper": [
+        2750409541390094147,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e186",
+      "lower": [
+        19766127188046318683,
+        18446744073709551616
+      ],
+      "upper": [
+        35048813740048148071,
+        18446744073709551616
+      ],
+      "additional_theorem": "intersection_original_prior"
+    },
+    {
+      "name": "e187",
+      "lower": [
+        -33222586076750902461,
+        2305843009213693952
+      ],
+      "upper": [
+        33222586076750902461,
+        2305843009213693952
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e188",
+      "lower": [
+        -12376842936255423657,
+        9223372036854775808
+      ],
+      "upper": [
+        12376842936255423657,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e189",
+      "lower": [
+        -145267187243259033501,
+        9223372036854775808
+      ],
+      "upper": [
+        145267187243259033501,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e190",
+      "lower": [
+        -76562530162475836535,
+        4611686018427387904
+      ],
+      "upper": [
+        76562530162475836535,
+        4611686018427387904
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e191",
+      "lower": [
+        -192373188197256752567,
+        18446744073709551616
+      ],
+      "upper": [
+        192373188197256752567,
+        18446744073709551616
+      ],
+      "additional_theorem": "tilted_exit_position_from_glass_slope"
+    },
+    {
+      "name": "e192",
+      "lower": [
+        -3074457345618258603,
+        9223372036854775808
+      ],
+      "upper": [
+        3074457345618258603,
+        9223372036854775808
+      ],
+      "additional_theorem": "effective_face_slope_outer_cap"
+    },
+    {
+      "name": "e193",
+      "lower": [
+        -64124396065752250863,
+        18446744073709551616
+      ],
+      "upper": [
+        64124396065752250863,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e194",
+      "lower": [
+        -27230907918333147631,
+        18446744073709551616
+      ],
+      "upper": [
+        340825557171395525103,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e195",
+      "lower": [
+        -31106274320372969393,
+        18446744073709551616
+      ],
+      "upper": [
+        31106274320372969393,
+        18446744073709551616
+      ],
+      "additional_theorem": "outgoing_slope_original_prior"
+    },
+    {
+      "name": "e196",
+      "lower": [
+        -35920340584240214657,
+        1152921504606846976
+      ],
+      "upper": [
+        35920340584240214657,
+        1152921504606846976
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e197",
+      "lower": [
+        -2435,
+        64
+      ],
+      "upper": [
+        2435,
+        64
+      ],
+      "additional_theorem": "next_flat_position_original_prior"
+    },
+    {
+      "name": "e198",
+      "lower": [
+        -2049638230412172403,
+        18446744073709551616
+      ],
+      "upper": [
+        2049638230412172403,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e199",
+      "lower": [
+        16397105843297379213,
+        18446744073709551616
+      ],
+      "upper": [
+        20496382304121724019,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e200",
+      "lower": [
+        1,
+        1
+      ],
+      "upper": [
+        4861143890594596571,
+        4611686018427387904
+      ],
+      "additional_theorem": "effective_normal_outer_cap"
+    },
+    {
+      "name": "e201",
+      "lower": [
+        -1705401489614448047,
+        2305843009213693952
+      ],
+      "upper": [
+        1705401489614448047,
+        2305843009213693952
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e202",
+      "lower": [
+        1095736597978347499,
+        1152921504606846976
+      ],
+      "upper": [
+        73410662715734534561,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e203",
+      "lower": [
+        17983446875436865341,
+        18446744073709551616
+      ],
+      "upper": [
+        33222586076750902461,
+        18446744073709551616
+      ],
+      "additional_theorem": "entry_root_original_prior"
+    },
+    {
+      "name": "e204",
+      "lower": [
+        -16722334983645412205,
+        18446744073709551616
+      ],
+      "upper": [
+        16722334983645412205,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e205",
+      "lower": [
+        -11074195358916967489,
+        18446744073709551616
+      ],
+      "upper": [
+        11074195358916967489,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e206",
+      "lower": [
+        -13898265171281189847,
+        9223372036854775808
+      ],
+      "upper": [
+        13898265171281189847,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e207",
+      "lower": [
+        -1,
+        1
+      ],
+      "upper": [
+        1,
+        1
+      ],
+      "additional_theorem": "strict_exit_root_domain"
+    },
+    {
+      "name": "e208",
+      "lower": [
+        -1,
+        1
+      ],
+      "upper": [
+        1,
+        1
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e209",
+      "lower": [
+        0,
+        1
+      ],
+      "upper": [
+        2,
+        1
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e210",
+      "lower": [
+        0,
+        1
+      ],
+      "upper": [
+        1,
+        1
+      ],
+      "additional_theorem": "normalized_exit_root_prior_and_observation_margin"
+    },
+    {
+      "name": "e211",
+      "lower": [
+        -4861143890594596571,
+        4611686018427387904
+      ],
+      "upper": [
+        4861143890594596571,
+        4611686018427387904
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e212",
+      "lower": [
+        -3074457345618258603,
+        9223372036854775808
+      ],
+      "upper": [
+        3074457345618258603,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e213",
+      "lower": [
+        -12796745126807451745,
+        9223372036854775808
+      ],
+      "upper": [
+        12796745126807451745,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e214",
+      "lower": [
+        -4593008690052756983,
+        4611686018427387904
+      ],
+      "upper": [
+        4593008690052756983,
+        4611686018427387904
+      ],
+      "additional_theorem": "outgoing_unit_horizontal_original_prior"
+    },
+    {
+      "name": "e215",
+      "lower": [
+        -3074457345618258603,
+        9223372036854775808
+      ],
+      "upper": [
+        3074457345618258603,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e216",
+      "lower": [
+        0,
+        1
+      ],
+      "upper": [
+        4861143890594596571,
+        4611686018427387904
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e217",
+      "lower": [
+        -3074457345618258603,
+        9223372036854775808
+      ],
+      "upper": [
+        12796745126807451745,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e218",
+      "lower": [
+        1660206966633859645,
+        18446744073709551616
+      ],
+      "upper": [
+        1,
+        1
+      ],
+      "additional_theorem": "outgoing_unit_vertical_original_prior"
+    },
+    {
+      "name": "e219",
+      "lower": [
+        17983446875436865341,
+        18446744073709551616
+      ],
+      "upper": [
+        35019680587843473699,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e220",
+      "lower": [
+        -2644033317231702399,
+        9223372036854775808
+      ],
+      "upper": [
+        2644033317231702399,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e221",
+      "lower": [
+        15310797581178927841,
+        18446744073709551616
+      ],
+      "upper": [
+        35048813740048148071,
+        18446744073709551616
+      ],
+      "additional_theorem": "intersection_original_prior"
+    },
+    {
+      "name": "e222",
+      "lower": [
+        -1264015579638881992071,
+        18446744073709551616
+      ],
+      "upper": [
+        1264015579638881992071,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e223",
+      "lower": [
+        -23796299855085321585,
+        9223372036854775808
+      ],
+      "upper": [
+        23796299855085321585,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e224",
+      "lower": [
+        -1311608179349052635241,
+        18446744073709551616
+      ],
+      "upper": [
+        1311608179349052635241,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e225",
+      "lower": [
+        -345639103704135849993,
+        4611686018427387904
+      ],
+      "upper": [
+        345639103704135849993,
+        4611686018427387904
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e226",
+      "lower": [
+        -1073781678469191265719,
+        18446744073709551616
+      ],
+      "upper": [
+        1073781678469191265719,
+        18446744073709551616
+      ],
+      "additional_theorem": "tilted_exit_position_from_glass_slope"
+    },
+    {
+      "name": "e227",
+      "lower": [
+        -3074457345618258603,
+        9223372036854775808
+      ],
+      "upper": [
+        3074457345618258603,
+        9223372036854775808
+      ],
+      "additional_theorem": "effective_face_slope_outer_cap"
+    },
+    {
+      "name": "e228",
+      "lower": [
+        -89481806539099272153,
+        4611686018427387904
+      ],
+      "upper": [
+        89481806539099272153,
+        4611686018427387904
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e229",
+      "lower": [
+        -80258434502244496345,
+        4611686018427387904
+      ],
+      "upper": [
+        158657096815510090713,
+        4611686018427387904
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e230",
+      "lower": [
+        -102066859778950155205,
+        9223372036854775808
+      ],
+      "upper": [
+        102066859778950155205,
+        9223372036854775808
+      ],
+      "additional_theorem": "outgoing_slope_original_prior"
+    },
+    {
+      "name": "e231",
+      "lower": [
+        -7022868247706989995029,
+        18446744073709551616
+      ],
+      "upper": [
+        7022868247706989995029,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e232",
+      "lower": [
+        -4565453866092653340263,
+        18446744073709551616
+      ],
+      "upper": [
+        4565453866092653340263,
+        18446744073709551616
+      ],
+      "additional_theorem": "next_flat_position_original_prior"
+    },
+    {
+      "name": "e233",
+      "lower": [
+        -2049638230412172403,
+        18446744073709551616
+      ],
+      "upper": [
+        2049638230412172403,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e234",
+      "lower": [
+        16397105843297379213,
+        18446744073709551616
+      ],
+      "upper": [
+        20496382304121724019,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e235",
+      "lower": [
+        1,
+        1
+      ],
+      "upper": [
+        4861143890594596571,
+        4611686018427387904
+      ],
+      "additional_theorem": "effective_normal_outer_cap"
+    },
+    {
+      "name": "e236",
+      "lower": [
+        -18297628019432173269,
+        18446744073709551616
+      ],
+      "upper": [
+        18297628019432173269,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e237",
+      "lower": [
+        12877369465136971091,
+        18446744073709551616
+      ],
+      "upper": [
+        39032539409125561727,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e238",
+      "lower": [
+        15412512412516778243,
+        18446744073709551616
+      ],
+      "upper": [
+        33222586076750902461,
+        18446744073709551616
+      ],
+      "additional_theorem": "entry_root_original_prior"
+    },
+    {
+      "name": "e239",
+      "lower": [
+        -4841456257837688455,
+        4611686018427387904
+      ],
+      "upper": [
+        4841456257837688455,
+        4611686018427387904
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e240",
+      "lower": [
+        -11074195358916967489,
+        18446744073709551616
+      ],
+      "upper": [
+        11074195358916967489,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e241",
+      "lower": [
+        -30440020390267721309,
+        18446744073709551616
+      ],
+      "upper": [
+        30440020390267721309,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e242",
+      "lower": [
+        -1,
+        1
+      ],
+      "upper": [
+        1,
+        1
+      ],
+      "additional_theorem": "strict_exit_root_domain"
+    },
+    {
+      "name": "e243",
+      "lower": [
+        -1,
+        1
+      ],
+      "upper": [
+        1,
+        1
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e244",
+      "lower": [
+        0,
+        1
+      ],
+      "upper": [
+        2,
+        1
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e245",
+      "lower": [
+        57668777856515537,
+        1152921504606846976
+      ],
+      "upper": [
+        1,
+        1
+      ],
+      "additional_theorem": "normalized_exit_root_prior_and_observation_margin"
+    },
+    {
+      "name": "e246",
+      "lower": [
+        -4861143890594596571,
+        4611686018427387904
+      ],
+      "upper": [
+        4861143890594596571,
+        4611686018427387904
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e247",
+      "lower": [
+        -3074457345618258603,
+        9223372036854775808
+      ],
+      "upper": [
+        3074457345618258603,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e248",
+      "lower": [
+        -12796745126807451745,
+        9223372036854775808
+      ],
+      "upper": [
+        12796745126807451745,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e249",
+      "lower": [
+        -18446676835327402945,
+        18446744073709551616
+      ],
+      "upper": [
+        18446676835327402945,
+        18446744073709551616
+      ],
+      "additional_theorem": "outgoing_unit_horizontal_original_prior"
+    },
+    {
+      "name": "e250",
+      "lower": [
+        -3074457345618258603,
+        9223372036854775808
+      ],
+      "upper": [
+        3074457345618258603,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e251",
+      "lower": [
+        57668777856515537,
+        1152921504606846976
+      ],
+      "upper": [
+        4861143890594596571,
+        4611686018427387904
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e252",
+      "lower": [
+        -2613107122766134307,
+        9223372036854775808
+      ],
+      "upper": [
+        12796745126807451745,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e253",
+      "lower": [
+        49806208999015789,
+        18446744073709551616
+      ],
+      "upper": [
+        1,
+        1
+      ],
+      "additional_theorem": "outgoing_unit_vertical_original_prior"
+    },
+    {
+      "name": "e254",
+      "lower": [
+        15412512412516778243,
+        18446744073709551616
+      ],
+      "upper": [
+        35019680587843473699,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e255",
+      "lower": [
+        -191375362085531541,
+        576460752303423488
+      ],
+      "upper": [
+        191375362085531541,
+        576460752303423488
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e256",
+      "lower": [
+        15310797581178927841,
+        18446744073709551616
+      ],
+      "upper": [
+        35048813740048148071,
+        18446744073709551616
+      ],
+      "additional_theorem": "intersection_original_prior"
+    },
+    {
+      "name": "e257",
+      "lower": [
+        -8222382412832868665959,
+        18446744073709551616
+      ],
+      "upper": [
+        8222382412832868665959,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e258",
+      "lower": [
+        -13779026070158270949,
+        4611686018427387904
+      ],
+      "upper": [
+        13779026070158270949,
+        4611686018427387904
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e259",
+      "lower": [
+        -8277498517113501749755,
+        18446744073709551616
+      ],
+      "upper": [
+        8277498517113501749755,
+        18446744073709551616
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e260",
+      "lower": [
+        -4362624773790818990015,
+        9223372036854775808
+      ],
+      "upper": [
+        4362624773790818990015,
+        9223372036854775808
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e261",
+      "lower": [
+        -3859885120631673105067,
+        9223372036854775808
+      ],
+      "upper": [
+        3859885120631673105067,
+        9223372036854775808
+      ],
+      "additional_theorem": "tilted_exit_position_from_glass_slope"
+    },
+    {
+      "name": "e262",
+      "lower": [
+        -3074457345618258603,
+        9223372036854775808
+      ],
+      "upper": [
+        3074457345618258603,
+        9223372036854775808
+      ],
+      "additional_theorem": "effective_face_slope_outer_cap"
+    },
+    {
+      "name": "e263",
+      "lower": [
+        -643314186771945517581,
+        4611686018427387904
+      ],
+      "upper": [
+        643314186771945517581,
+        4611686018427387904
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e264",
+      "lower": [
+        -412729885850576122381,
+        4611686018427387904
+      ],
+      "upper": [
+        1565651390457423098381,
+        4611686018427387904
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e265",
+      "lower": [
+        -6832102531602741881303,
+        18446744073709551616
+      ],
+      "upper": [
+        6832102531602741881303,
+        18446744073709551616
+      ],
+      "additional_theorem": "outgoing_slope_original_prior"
+    },
+    {
+      "name": "e266",
+      "lower": [
+        -72483596465653004283227,
+        576460752303423488
+      ],
+      "upper": [
+        72483596465653004283227,
+        576460752303423488
+      ],
+      "additional_theorem": null
+    },
+    {
+      "name": "e267",
+      "lower": [
+        499326508947935993295,
+        9223372036854775808
+      ],
+      "upper": [
+        499326509132403434033,
+        9223372036854775808
+      ],
+      "additional_theorem": "actual_observation_band"
+    }
+  ],
+  "node_enclosure_scope": "Necessary original-prior bounds; exact rational interval arithmetic rounded outward to dyadic64",
+  "empty_selected_exterior": false,
+  "global_recovery_proved": false,
+  "sqrt_domains_explicit": true,
+  "nonzero_intersection_signs_retained": false,
+  "positive_intersection_bound_derived_from_original_prior": true,
+  "interpretation": "Expected delta-SAT control only; independent interval point validation supplies actual compatibility",
+  "kind": "fixed_blind_candidate_compatibility_control",
+  "candidate_exterior_assertion_removed": true,
+  "canonical_smt2_sha256": "f852a89e3503c5e24c756f940ebd429f775c8288288b2b1c71f28f5a7d8ca1a5",
+  "serialized_line_endings": "CRLF",
+  "metadata_revision_reason": "Clarify that V4 positive intersection bounds are original-prior consequences; bind final source while preserving every SMT query byte.",
+  "previous_metadata_sha256": "87735b711902c1b8176893a972a91ef450825972b471e460fde320c3bce3995a"
+}
