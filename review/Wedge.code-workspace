@@ -1,0 +1,25 @@
+{
+  "folders": [
+    {
+      "path": "..",
+      "name": "Wedge"
+    }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/__pycache__": true,
+      ".codex-deps": true
+    },
+    "search.exclude": {
+      "archive/**": true,
+      "**/.lake": true,
+      "**/*.zip": true,
+      "**/*.bundle": true,
+      "**/__pycache__": true
+    },
+    "files.watcherExclude": {
+      "**/archive/**": true,
+      "**/.codex-deps/**": true
+    }
+  }
+}

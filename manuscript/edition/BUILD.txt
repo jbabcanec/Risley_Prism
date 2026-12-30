@@ -1,0 +1,24 @@
+Identifying three rotating Risley prisms from one screen
+J. Babcanec, B. Campbell and E. Latash
+Private coauthor draft, December 25, 2026
+
+Compile main.tex twice with XeLaTeX in the directory containing figures/.
+An Overleaf project can be created from this archive using XeLaTeX as the
+compiler and main.tex as the main document. The bibliography is inline.
+No code execution, network access or extra data is needed to typeset the paper.
+
+xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error main.tex
+xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error main.tex
+
+There are 48 numbered equations, 5 tables, 10 figures and 10 plates.
+Figure 6 uses a vector PDF. The other 19 assets are PNGs.
+All illustrations are supplied. To regenerate Figure 9 separately, install
+Python with NumPy and Matplotlib and run the following in the archive root.
+
+python -B checks/plot_alias.py figures/fig09_alias.png
+
+The four Thorlabs marker sets, drawing error bounds, and high-speed
+checks are in data/. The zip is a typesetting package. The full proof
+development, experiment archives and audit replays remain in Wedge.
+The editable Word and LaTeX files are separate. Reconcile future edits
+before issuing a new version. No external release or submission was made.

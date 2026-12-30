@@ -4,7 +4,7 @@ Read [AGENTS.md](AGENTS.md) for the model, research log and preservation rules. 
 
 ## Find the edition
 
-In the private Wedge checkout, open `review/README.md`, then `manuscript/edition/main.tex`. Compare its tables and figures with `Risley_Working.docx` and `Risley_Paper.pdf` in that folder. The [archive](archive/README.md) separates the frozen edition from historical projects. A checkout without the private files supports only the public part of this review.
+The newest edition is [manuscript/edition_2026_12_29](manuscript/edition_2026_12_29/README.md). The questions below were written for the December 25 edition: open [review/README.md](review/README.md), then `manuscript/edition/main.tex`, and compare its tables and figures with `Risley_Working.docx` and `Risley_Paper.pdf` in that folder. Theorems 1 and 2 there are Theorems 3 and 4 of the newest edition. The [archive](archive/README.md) holds the historical projects.
 
 ## Reproduce before interpreting
 
@@ -12,11 +12,11 @@ Run from the root with Python 3.11 and Git. Use the applicable command. Each lon
 
 ```sh
 python -B tools/review.py
-python -B tools/review.py --local
+python -B tools/review.py --numerics
 python -B tools/review.py --local --numerics
 ```
 
-The local checks compare both manuscript inventories and source archives. The five numerical checks use NumPy, SciPy and mpmath. The timed proof check validates saved evidence and regenerates the fold certificate. For a new compilation follow the [pinned Lean build](research/full18/finite_2026_12_24/README.md). Record which checks actually ran.
+The first command checks the frozen sources and the files of the December 25 edition. The five numerical checks use NumPy, SciPy and mpmath. `--local` adds the December 24 draft and the large outputs, which are only in the authors' folder. The timed proof check validates saved evidence and regenerates the fold certificate. For a new compilation follow the [pinned Lean build](research/full18/finite_2026_12_24/README.md). Record which checks actually ran.
 
 ## Questions to try to falsify
 

@@ -11,7 +11,7 @@ The optical model has no built-in length and no built-in time. Multiplying every
 | [convert_results.py](convert_results.py) | Sections 5, 6 and 7.5 from the stored results. No run is repeated. Logs `convert_experiment.log`, `convert_scans.log`, data `drawing_percent.json`, `thorlabs_radius.json` |
 | [small_checks.py](small_checks.py) | Scale invariance of the model at three thicknesses and frame rates (agreement to 1e-39), rank for rates 1/5, 2/5, -1/5 (13 of 24), the 282 matrices of Figure 8 against an independent ray trace (8e-15), the numbers of Figure 9. Log `small_checks.log` |
 
-The figures and plates are drawn by `make_figures.py` and `relabel_plates.py` in `manuscript/edition_2026_12_29/`, which is private until the paper is submitted.
+The figures and plates are drawn by `make_figures.py` and `relabel_plates.py` in the folder of the [December 29 edition](../../../manuscript/edition_2026_12_29/README.md).
 
 ## Consequences of the change of units
 

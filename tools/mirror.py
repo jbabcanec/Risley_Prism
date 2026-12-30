@@ -1,23 +1,26 @@
-"""Keep the public GitHub repository equal to this folder.
+"""Keep the public GitHub repository equal to this folder, and say what is not on it.
 
     python -B tools/mirror.py CLONE                        list the differences
     python -B tools/mirror.py CLONE --commit "Message"     record them in CLONE as one commit
+    python -B tools/mirror.py CLONE --kept                 also list every file that is only here
 
 CLONE is a clone of the repository outside this folder. This folder is the reference: files that
 are new or changed here go into the clone, and files that are gone here leave it. What .gitignore
-lists stays here. The archive is closed, so its public files are compared by name only, because
-reading them would download them from Dropbox. Nothing here is changed and nothing is pushed.
+lists stays here. Every run ends with the number of those files and the reasons. The archive is
+closed, so its public files are compared by name only, because reading them would download them
+from Dropbox. Nothing here is changed and nothing is pushed.
 """
 import argparse
+from collections import Counter
 import hashlib
 import os
 from pathlib import Path
 import subprocess
 import sys
 
-from audit_repository import NOTES, ROOT, private
+from audit_repository import ROOT, private, reason
 
-PROGRAMS = {".git", ".claude", ".codex-deps", "__pycache__"}
+EXACT = ("research/full18/", "manuscript/")     # hash lists cover files in these folders
 TEXT = {".md", ".py", ".txt", ".tsv", ".csv", ".json", ".sha256", ".gitignore"}
 ONLINE_ONLY = 0x1000 | 0x40000 | 0x400000       # Windows marks files that are not on this disk
 
@@ -40,17 +43,19 @@ def tree(clone, commit):
 
 
 def files_here():
-    """Every file of this folder outside the archive, and whether it is only online."""
+    """Every file of this folder: its size, and whether its content may be read without a download."""
     found, folders = {}, [ROOT]
     while folders:
         for item in os.scandir(folders.pop()):
             path = Path(item.path).relative_to(ROOT).as_posix()
             if item.is_dir(follow_symlinks=False):
-                if item.name not in PROGRAMS and path != "archive":
+                if path != ".git":
                     folders.append(item.path)
             elif item.is_file(follow_symlinks=False):
-                found[path] = bool(getattr(item.stat(follow_symlinks=False), "st_file_attributes", 0) & ONLINE_ONLY)
-    found["archive/README.md"] = False
+                about = item.stat(follow_symlinks=False)
+                closed = path.startswith("archive/") and path != "archive/README.md"
+                online = getattr(about, "st_file_attributes", 0) & ONLINE_ONLY
+                found[path] = (about.st_size, not closed and not online)
     return found
 
 
@@ -64,11 +69,9 @@ def ignored(clone, paths):
 
 
 def content(path):
-    """What GitHub gets. Study files keep their exact bytes. Other text files get plain line ends."""
-    if path in NOTES:
-        return NOTES[path].encode()
+    """What GitHub gets. Studies and the paper keep their exact bytes. Other text files get plain line ends."""
     data = (ROOT / path).read_bytes()
-    if not path.startswith("research/full18/") and (Path(path).suffix or Path(path).name) in TEXT:
+    if not path.startswith(EXACT) and (Path(path).suffix or Path(path).name) in TEXT:
         data = data.replace(b"\r\n", b"\n")
     return data
 
@@ -78,26 +81,42 @@ def blob(data):
 
 
 def compare(clone, public):
-    """Returns {path: blob} of the new and of the changed files, and the paths that are gone here."""
+    """Returns {path: blob} of the new and of the changed files, the paths that are gone here, and
+    {path: size} of the files that are only here."""
     here = files_here()
     hidden = ignored(clone, here)
     new, changed = {}, {}
-    for path, online in sorted(here.items()):
+    for path, (_, readable) in sorted(here.items()):
         if path in public:
-            if not online:
+            if readable:
                 name = blob(content(path))
                 if name != public[path][1]:
                     changed[path] = name
-        elif path in NOTES or path not in hidden:
+        elif path not in hidden:
             new[path] = blob(content(path))
-    gone = [p for p in public if p not in here and not (p.startswith("archive/") and (ROOT / p).exists())]
+    gone = [p for p in public if p not in here]
+    kept = {p: here[p][0] for p in hidden if p not in public}
     result = (public.keys() | new.keys()) - set(gone)
     wrong = sorted(p for p in result if private(p))
     if wrong:
         raise ValueError("These files may not be public: " + ", ".join(wrong[:10]))
     if len({p.casefold() for p in result}) != len(result):
         raise ValueError("Two file names differ only in upper and lower case")
-    return new, changed, gone
+    return new, changed, gone, kept
+
+
+def say_kept(kept, every):
+    """What GitHub does not have, by reason."""
+    number, size = Counter(), Counter()
+    for path, length in kept.items():
+        number[reason(path)] += 1
+        size[reason(path)] += length
+    print(f"\nOnly in this folder, not on GitHub: {len(kept):,} files, {sum(kept.values()) / 1e9:.2f} GB.")
+    for why in sorted(number, key=size.get, reverse=True):
+        print(f"{number[why]:>7,} files {size[why] / 1e6:>10,.1f} MB  {why}")
+    if every:
+        for path in sorted(kept, key=lambda p: (reason(p), p)):
+            print(f"{reason(path)}\t{kept[path]}\t{path}")
 
 
 def record(clone, public, new, changed, gone, message):
@@ -132,6 +151,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("clone", type=Path)
     parser.add_argument("--commit", metavar="MESSAGE")
+    parser.add_argument("--kept", action="store_true")
     args = parser.parse_args()
     clone = args.clone.resolve(strict=True)
     if clone == ROOT or ROOT in clone.parents or not (clone / ".git").is_dir():
@@ -139,16 +159,17 @@ def main():
     if git(clone, "status", "--porcelain"):
         parser.error("The clone has changes of its own. Commit or remove them first.")
     public = tree(clone, "HEAD")
-    new, changed, gone = compare(clone, public)
+    new, changed, gone, kept = compare(clone, public)
     for label, paths in (("new here", new), ("changed here", changed), ("gone here", gone)):
         for path in sorted(paths):
             print(f"{label:<13} {path}")
     if not (new or changed or gone):
-        print(f"Equal: {len(public):,} files.")
+        print(f"GitHub has {len(public):,} files, all of them as in this folder.")
     elif args.commit:
         print("Committed", record(clone, public, new, changed, gone, args.commit + "\n"))
     else:
         print(f"{len(new)} new, {len(changed)} changed, {len(gone)} gone. Nothing was changed.")
+    say_kept(kept, args.kept)
     return 0
 
 

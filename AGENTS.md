@@ -12,5 +12,5 @@ Start with [research/full18/README.md](research/full18/README.md), [REPORT.md](r
 
 - Consult [SOURCE_SNAPSHOT.json](research/full18/SOURCE_SNAPSHOT.json) before editing imported sources. Keep hash-bound inputs and historical outputs byte-for-byte at their recorded paths. Put new experiments in separate dated directories and log the model, parameters, commands, outcomes and failures.
 - Keep Lean builds and `.lake` outside Dropbox. Use the pinned Mathlib version in the relevant study. The older `archive/independent-axis/formal/` build lives at `C:/Users/josep/lean/risley`. Keep those two copies synchronized if modifying that older layer.
-- Follow [LOCAL_ONLY.md](LOCAL_ONLY.md). Keep manuscripts, collaborator material, private references, scratch and recovery data out of public Git. Opening an online-only file downloads it. Prefer targeted checks to recursive archive reads.
+- Follow [LOCAL_ONLY.md](LOCAL_ONLY.md). The paper has been public since December 30, 2026. Keep the older drafts, collaborator material, copyrighted references, scratch and recovery data out of public Git. Opening an online-only file downloads it. Prefer targeted checks to recursive archive reads.
 - Run `python -B tools/review.py` from the root for the public checks. A verified log is evidence of a prior run. State explicitly when you rebuild Lean or repeat an experiment.

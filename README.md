@@ -7,20 +7,23 @@
 
 A laser passes through three spinning glass wedges and draws a pattern on a screen. This project runs that backwards: from the spots alone it finds the prisms, in the order the beam meets them.
 
+**The paper:** [Unique identification of three-element Risley prism scanners from a single untimed scan](manuscript/edition_2026_12_29/main.pdf), by J. Babcanec (Benedict College), B. Campbell (Robert Morris University) and E. Latash (Georgia State University). Draft of December 30, 2026, 59 pages, with the [full proofs](manuscript/edition_2026_12_29/supplement.pdf) on 30 more. Not yet submitted and not peer reviewed. [Abstract and citation](manuscript/README.md).
+
 Both faces of every prism may be tilted. That makes 24 unknowns: three speeds, twelve face slopes, three glass indices, the gap, the screen distance and the incoming beam. The only inputs are the spots, one per exposure, measured in prism thicknesses. The three prisms are taken to be equally thick. No other length or time enters, so nothing here depends on the size of a setup.
 
 ## What is here
 
 | Folder | Contents |
 |---|---|
+| [manuscript](manuscript/) | The paper: PDF, proofs, LaTeX source, figures and the edition of December 25 |
 | [research](research/full18/) | The current work: [solver](research/full18/solver24_2026_12_30/), [proofs](docs/proofs.md) and one dated folder per study |
 | [docs](docs/) | [Model](docs/model.md), [method](docs/method.md), [proofs](docs/proofs.md), [timeline](docs/timeline.md) and the collected notes |
 | [risley_lattice](risley_lattice/) | The arithmetic package that several studies use |
 | [tools](tools/) | The review command |
 | [archive](archive/) | Earlier models, experiments and galleries |
-| [manuscript](manuscript/), [review](review/) | The paper and its review. Not public until the paper is submitted |
+| [review](review/) | How to check the paper |
 
-[Research diary](DIARY.md) · [What stays private](LOCAL_ONLY.md)
+[Research diary](DIARY.md) · [What is not on GitHub](LOCAL_ONLY.md)
 
 ## Try it
 
@@ -74,4 +77,4 @@ The first two lines have written proofs ([consecutive exposures](research/full18
 - Both ends of every range are proved to fit. That no setup lies outside a range is not proved.
 - The theorems are about exact spots. With errors, the ranges say what a scan fixes.
 
-J. Babcanec (Benedict College) and B. Campbell (Robert Morris University). Questions and corrections are welcome as [issues](https://github.com/jbabcanec/Risley_Prism/issues).
+Questions and corrections are welcome as [issues](https://github.com/jbabcanec/Risley_Prism/issues).

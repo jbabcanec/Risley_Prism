@@ -4,7 +4,7 @@
 
 ## Working set
 
-Use `research/full18/` for the coupled model and `tools/` for checks. `manuscript/` and `review/` hold the paper, which is private until it is submitted. GitHub has the same folders. [What stays private](../LOCAL_ONLY.md) lists the differences. Open the editor workspace for a scoped search. The archive keeps the earlier models together. Opening their data may download it from Dropbox.
+Use `research/full18/` for the coupled model and `tools/` for checks. [`manuscript/`](../manuscript/README.md) holds the paper and `review/` says how to check it. GitHub has the same folders. [What is not on GitHub](../LOCAL_ONLY.md) lists the differences. Open the editor workspace for a scoped search. The archive keeps the earlier models together. Opening their data may download it from Dropbox.
 
 ## Contents of the folders
 
@@ -19,7 +19,7 @@ The [path map](storage/paths.tsv) gives the original and current locations.
 | `risley_lattice/` | The frequency lattice package (speeds, angles, `solve9`, `solve18`) and the validated arithmetic and certificate modules built on it. |
 | `archive/independent-axis/formal/` | Earlier Lean 4 proofs of certificate logic, model algebra and generated certificate instances. The build lives outside Dropbox (see `archive/independent-axis/formal/README.md`). |
 | `tools/` | [Review command](../tools/review.py), [evidence audit](../tools/audit_repository.py) and [archive input reconstruction](../tools/prepare_scan_bundle.py). |
-| `archive/optics-drafts/`, `archive/frozen-paper/` | Earlier drafts of the paper. Private. |
+| `archive/optics-drafts/`, `archive/frozen-paper/` | Earlier drafts of the paper. Not on GitHub. |
 | `archive/independent-axis/paper/` | The earlier Inverse Problems manuscript (`main.tex`), figures, notes, theory drafts (`P2_THEORY_2026_09_28/`) and the baseline scripts the paper compares against. |
 | `archive/independent-axis/reverse_problem_v2/` | The canonical forward model `core.py` used by the earlier solvers. |
 | `archive/independent-axis/forward_problem/`, `archive/first-inverse/` | Legacy forward model and gallery. Different physics from the paper; kept for history. |
@@ -89,7 +89,7 @@ runs the coupled feasibility solver.
 | December 23, 2026 | Two active wedges suffice for all twelve decoded drawings under the stated model. The lower bound holds through 5% in the comparison class. See the [proof scope](../research/full18/end_to_end_2026_12_23/README.md). |
 | December 24, 2026 | Indexed the studies, separated review outputs from proof inputs and checked the frozen sources. |
 | December 29, 2026 | Both faces of every prism may be tilted, which makes 24 unknowns. [Written proof](../research/full18/audit_2026_12_29/general_wedge_proof.md) that 23 consecutive exact positions determine almost every setup. A [blind search](../research/full18/recover24_2026_12_29/README.md) found verified fits for 193 of 200 simulated scans with errors. |
-| December 30, 2026 | [Written proof](../research/full18/unknown_times_2026_12_30/unknown_times.md) that 23 exact positions also determine almost every setup when their times and their order are unknown, up to an affine change of time. [Results in pure numbers](../research/full18/units_2026_12_30/README.md). [Direct solver](../research/full18/solver24_2026_12_30/README.md) for all 24 unknowns, tested on a few setups. |
+| December 30, 2026 | [Written proof](../research/full18/unknown_times_2026_12_30/unknown_times.md) that 23 exact positions also determine almost every setup when their times and their order are unknown, up to an affine change of time. [Results in pure numbers](../research/full18/units_2026_12_30/README.md). [Direct solver](../research/full18/solver24_2026_12_30/README.md) for all 24 unknowns, tested on a few setups. The [paper](../manuscript/README.md) goes on GitHub. |
 
 ## Status
 

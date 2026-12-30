@@ -1,0 +1,110 @@
+% Figure 1 for "Identifying three rotating Risley prisms from one screen".
+% Run XeLaTeX on this file. The native page is about 5.56 in wide.
+% The ray shown here illustrates one meridional section. The independent
+% vertex thickness labels h_1, h_2, h_3 describe the three prisms in order.
+% No physical dimension is prescribed by the drawing.
+\RequirePackage{fix-cm}
+\documentclass[tikz,border=0pt]{standalone}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\definecolor{ink}{HTML}{173854}
+\definecolor{glass}{HTML}{DDF0ED}
+\definecolor{edge}{HTML}{00796D}
+\definecolor{beam}{HTML}{BF4921}
+\definecolor{slate}{HTML}{506B80}
+\definecolor{ruleline}{HTML}{A6BECA}
+\definecolor{vertex}{HTML}{8ABBB2}
+\begin{document}
+\begin{tikzpicture}[x=.21bp,y=-.21bp,text=ink,
+ every node/.style={inner sep=0pt,outer sep=0pt,font=\fontsize{9.55bp}{10.3bp}\selectfont},
+ title/.style={anchor=west,font=\bfseries\fontsize{9.6bp}{10bp}\selectfont},
+ wedge/.style={draw=edge,fill=glass,line width=.9bp},
+ datum/.style={draw=vertex,dash pattern=on 1.3bp off 1.05bp,line width=.54bp},
+ axis/.style={draw=slate,dash pattern=on 2.6bp off 1.8bp,line width=.58bp},
+ ray/.style={draw=beam,line width=1.38bp,line join=round,line cap=round},
+ tick/.style={draw=ruleline,line width=.49bp},
+ guide/.style={draw=ink,line width=.5bp,line cap=round}]
+\path[use as bounding box] (0,0) rectangle (1905,1505);
+\newcommand{\dimline}[3]{%
+ \draw[guide] (#1,#3)--(#2,#3);
+ \draw[guide] (#1+14,#3-6)--(#1,#3)--(#1+14,#3+6);
+ \draw[guide] (#2-14,#3-6)--(#2,#3)--(#2-14,#3+6);}
+\newcommand{\spot}[3]{\filldraw[fill=beam,draw=white,line width=.43bp] (#1,#2) circle[radius=#3bp];}
+% A. System and nominal axial dimensions
+\node[title,text=edge] at (26,40) {A};
+\node[title] at (120,40) {Three wedges and one screen};
+\draw[wedge] (329.25,182)--(484.275,182)--(402.975,453)--(329.25,453)--cycle;
+\draw[wedge] (634.25,182)--(717.46,182)--(779.79,453)--(634.25,453)--cycle;
+\draw[wedge] (939.25,182)--(1067.175,182)--(1040.075,453)--(939.25,453)--cycle;
+\foreach \a in {443.625,748.625,1053.625} \draw[datum] (\a,182)--(\a,453);
+\foreach \a/\i in {386.4/1,691.4/2,996.4/3} \node[text=edge] at (\a,137) {$n_{\i}$};
+\draw[axis] (47,317.5)--(1884,317.5);
+\draw[slate,line width=.55bp] (1870,311.5)--(1885,317.5)--(1870,323.5);
+\node[text=slate] at (1870,284) {$z$};
+\node at (1808,133) {Screen};
+\draw[draw=ink,line width=1.8bp,line cap=round] (1816.125,180)--(1816.125,453);
+\node[text=beam] at (1600,192) {Spot};
+\draw[draw=beam,line width=.56bp] (1670,193)--(1795,214);
+\node at (185,252) {Launch plane};
+\draw[tick] (100.5,296)--(100.5,405);
+\draw[guide] (171,284)--(108,351);
+\node at (238,434) {$p_0$};
+\draw[guide] (268,427)--(318,395);
+\draw[tick] (54,393.75)--(100.5,393.75);
+\draw[guide] (54,317.5)--(54,393.75);
+\draw[guide] (48,331)--(54,317.5)--(60,331) (48,380)--(54,393.75)--(60,380);
+\node at (24,355) {$b$};
+\foreach \a in {329.25,443.625,634.25,748.625,939.25,1053.625,1816.125} \draw[tick] (\a,457)--(\a,510);
+\draw[tick] (100.5,405)--(100.5,510);
+\dimline{100.5}{329.25}{495}
+\dimline{329.25}{443.625}{495}
+\dimline{443.625}{634.25}{495}
+\dimline{634.25}{748.625}{495}
+\dimline{748.625}{939.25}{495}
+\dimline{939.25}{1053.625}{495}
+\dimline{1053.625}{1816.125}{495}
+\foreach \a/\lab in {214.9/L_0,386.4/h_1,538.9/g,691.4/h_2,843.9/g,996.4/h_3,1434.9/d} \node at (\a,545) {$\lab$};
+\draw[ray] (100.5,393.75)--(329.25,386.88544)--(423.37414,385.00286)--(634.25,345.28582)--(751.70162,330.87662)--(939.25,318.17590)--(1054.07515,312.99854)--(1816.125,222.35629);
+\spot{100.5}{393.75}{2.22}
+\spot{1816.125}{222.35629}{2.22}
+\foreach \a/\b in {329.25/386.88544,423.37414/385.00286,634.25/345.28582,751.70162/330.87662,939.25/318.17590,1054.07515/312.99854} \spot{\a}{\b}{1.54}
+\draw[ruleline!55!white,line width=.49bp] (30,604)--(1875,604);
+% B. True first exit height and following air interval
+\node[title,text=edge] at (26,663) {B};
+\node[title] at (120,663) {Refraction at the first tilted exit};
+\draw[wedge] (394.5,738)--(914.85,738)--(709.95,1421)--(394.5,1421)--cycle;
+\draw[datum] (901.5,738)--(901.5,1421);
+\draw[edge,line width=.93bp] (1746.5,734)--(1746.5,1421);
+\draw[axis] (36,782.5)--(1828,782.5);
+\node[text=slate] at (195,837) {Air};
+\node[text=edge] at (617,837) {Glass};
+\node[text=slate] at (1371,837) {Air};
+\node[text=edge] at (978,858) {$u$};
+\draw[edge,line width=.52bp] (884,860)--(953,860);
+\node[text=edge,rotate=90] at (1802,1200) {Next entrance};
+\node[text=beam] at (180,1040) {$q$};
+\node[text=beam] at (518,1041) {$(q,H)$};
+\node[text=beam] at (1455,899) {$(Q,Z)$};
+\node[text=beam] at (1440,1061) {$v=Q/Z$};
+\draw[axis,line width=.67bp] (507.73226,990.52581)--(1321.73226,1234.72581);
+\node[text=slate] at (1454,1241) {Exit normal};
+\draw[tick,densely dashed] (394.5,1163)--(394.5,1349) (811.73226,1163)--(811.73226,1349) (1746.5,990)--(1746.5,1349);
+\draw[ray] (36,1100.8291)--(394.5,1090.07087)--(811.73226,1081.72581)--(1746.5,905.66863);
+\spot{394.5}{1090.07087}{1.83}
+\spot{811.73226}{1081.72581}{1.83}
+\spot{1746.5}{905.66863}{1.83}
+\node at (367,1128) {$p$};
+\node at (838,1128) {$x$};
+\node at (1719,949) {$y$};
+\draw[ink,line width=.77bp] plot[domain=178.85418:196.69924,samples=15] ({811.73226+145*cos(\x)},{1081.72581+145*sin(\x)});
+\draw[ink,line width=.77bp] plot[domain=-10.66632:16.69924,samples=24] ({811.73226+196*cos(\x)},{1081.72581+196*sin(\x)});
+\node at (614,952) {$\theta_i$};
+\draw[guide] (625,980)--(653,1059);
+\node at (1055,1093) {$\theta_t$};
+\dimline{394.5}{811.73226}{1330}
+\dimline{811.73226}{1746.5}{1330}
+\node at (603,1379) {$h_1+ux$};
+\node at (1279,1379) {$g-ux$};
+\end{tikzpicture}
+\end{document}
+

@@ -52,12 +52,10 @@ def run_checked(command):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--local", action="store_true",
-                        help="include the authors' private index, paper editions and local inventory")
+                        help="include what only the authors' folder has: the December 24 draft and the large outputs")
     parser.add_argument("--numerics", action="store_true",
-                        help="also replay five private checks with NumPy, SciPy and mpmath (requires --local)")
+                        help="also replay the five numerical checks of the December 25 edition (NumPy, SciPy, mpmath)")
     args = parser.parse_args()
-    if args.numerics and not args.local:
-        parser.error("--numerics requires --local")
 
     print("Checking recorded Lean evidence, fold regeneration and a saved solver receipt. "
           "No Lean rebuild or new solution search.", flush=True)
@@ -71,9 +69,9 @@ def main():
 
     print("\nPASS on all requested checks.")
     if not args.local:
-        print("Private files were skipped. Run with --local in the authors' checkout to include them.")
-    elif not args.numerics:
-        print("Numerical replays were skipped. Run with --local --numerics to include them.")
+        print("Files that are not on GitHub were skipped. Run with --local in the authors' folder to include them.")
+    if not args.numerics:
+        print("Numerical replays were skipped. Run with --numerics to include them.")
     return 0
 
 

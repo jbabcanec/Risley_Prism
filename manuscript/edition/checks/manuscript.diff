@@ -1,0 +1,455 @@
+--- current/main.tex
++++ working/main.tex
+@@ -1,3 +1,4 @@
+-% Compile main.tex twice with XeLaTeX, or use Tectonic. References are inline.
++% Compile main.tex twice with XeLaTeX. References are inline.
++\RequirePackage{fix-cm}
+ \documentclass[11pt]{article}
+ \usepackage[paperwidth=6.6in,paperheight=9.6in,left=.54in,right=.54in,top=.65in,bottom=.65in,headheight=15pt,headsep=12pt,footskip=22pt]{geometry}
+@@ -47,13 +48,13 @@
+ {\small \textsuperscript{3} Center for Translational Research in Neuroscience and Data Science, Georgia State University, USA\par}\end{center}
+ 
+-{\small \textbf{Abstract.} We study whether the motion of a laser spot on one calibrated screen determines the three rotating prisms that deflected the beam. Under the vector form of Snell's law, 17 exact positions sampled at a known uniform rate generically determine all 18 parameters and the order of the prisms. The result holds for signed rotor rates up to 17.5\% of the sampling frequency in magnitude, or \(\pm\)350 Hz at 2,000 samples/s. With freely chosen exposure times, ten positions suffice. Nine give local identification but admit two regular solutions on an open set of records. Under bounded coordinate error, the search found verified fits for 199 of 200 simulated records. For one record, two compatible screen distances differed by 32.48 mm. We also compared computed paths with twelve published two-prism scans. At a two-way tolerance of 5\% of the scan radius, separate constant-speed fits reproduced nine drawings and a single programmable pair reproduced all twelve. Across four Thorlabs scans, a shared optical fit gave a root-mean-square distance of 24.40 \(\mu\)m from measured positions to the fitted curves.\par}
++{\small \textbf{Abstract.} Can a moving spot on one calibrated screen identify the three rotating prisms that produced it? For a finite-thickness model governed by vector Snell refraction, 17 exact positions on a known uniform time grid generically determine all 18 parameters in beam order. Our reference rate bound allows signed rotor rates up to 350 Hz in magnitude at 2,000 samples/s. When the exposure times can be chosen in advance, the sharp generic minimum is ten. Any nine distinct times give generic local identification, yet an open set of records admits at least two regular solutions. With a tolerance of 10 \(\mu\)m per coordinate, a search found verified fits for 199 of 200 simulated records. Two fits to one record differed in screen distance by 32.48 mm. We also tested whether computed paths could reproduce twelve published two-prism drawings. At a two-way tolerance of 5\% of scan radius, separate constant-speed fits met the criterion for nine drawings and one programmable pair met it for all twelve. For four Thorlabs scans, a shared optical fit gave a root-mean-square distance of 24.40 \(\mu\)m from the plotted markers to the curves.\par}
+ 
+ \head{1. Introduction}
+ 
+-Adding three rotating deflection vectors gives the same result in any order. In a physical scanner, the first wedge changes both the position and the direction at which the ray enters the second. We ask whether a single screen records enough of this interaction to recover the optical train in beam order.
+-
+-We first determine how many timed positions suffice to identify the 18 unknowns. We then ask how far two admissible scanners can differ when both fit the same noisy record. Finally, we examine published scans without exposure times, for which the observable is the geometry of the trace. \hyperref[plate:1]{Plates 1--6} compare the twelve drawings with computed paths. \hyperref[plate:7]{Plates 7--10} show the four calibrated Thorlabs scans in detail.
+-
+-% Editorial note for B. Campbell. Ben will complete the experimental motivation and the opening discussion of applications.
++A model that adds three rotating deflection vectors predicts the same spot for every ordering of the prisms. A finite wedge changes both the position and the direction at which the ray enters its successor. Can a single screen resolve these interactions well enough to recover the optical train in beam order?
++
++We distinguish three questions. How many exact timed positions identify the scanner? How far apart can two scanners be if both fit the same noisy record? And what can a published drawing establish when the exposure times are unavailable? The first question concerns uniqueness, the second concerns uncertainty and the third concerns reproduction of a trace. \hyperref[plate:1]{Plates 1--6} compare twelve drawings with computed paths. \hyperref[plate:7]{Plates 7--10} show the four calibrated Thorlabs scans in detail.
++
++
+ 
+ \head{2. Previous work}
+@@ -78,5 +79,5 @@
+ \subhead{2.1 Measurements used in prism calibration}
+ 
+-Li and coauthors identify deviations that affect pointing accuracy [LiChPeWaJiFuRe2017]. Song and coauthors use encoder information and calibration positions to correct steering [SoGaWuWaHu2022]. Kwon and coauthors use a planar scene to calibrate a commercial scanner [KwLeShSeSu2025]. The distinction matters. If an encoder supplies the orientation of a prism, the inverse calculation can condition on that orientation. Here its phase, speed, amplitude and axial position all affect the same observed spot.
++Li and coauthors identify deviations that affect pointing accuracy [LiChPeWaJiFuRe2017]. Song and coauthors use encoder information and calibration positions to correct steering [SoGaWuWaHu2022]. Kwon and coauthors use a planar scene to calibrate a commercial scanner [KwLeShSeSu2025]. An encoder can supply the orientation of a prism independently. In our experiment the same spot must constrain all three phases, rates, wedge angles and indices, the common gap, the screen distance and the incident ray.
+ 
+ The closest comparison in time-resolved calibration is the two-prism Livox model [BrWiHo2021]. It reports roughly 30,000 filtered estimates using timed angular observations and substantial design information, including equal nominal wedges. Luo and coauthors consider 16 error sources in an imaging system calibrated with targets [LoYaHuHuWa2026]. Neither the length of a record nor the number of terms in a correction model establishes uniqueness of a physical reconstruction.
+@@ -92,5 +93,5 @@
+ \subhead{3.1 Geometry and sampling}
+ 
+-We index the prisms in the order in which the ray meets them. Each has a flat entrance normal to the nominal axis, a rotating planar exit and an axial thickness of 3 mm. The source plane lies 6 mm before the first entrance. The screen origin and axes are known. We take the refractive index of air to be one and use millimeters throughout. At every exposure the ray must traverse all six interfaces in order. The model assumes instantaneous exposures and neglects aperture clipping and dispersion.
++We index prisms in beam order. Each has a flat entrance normal to the nominal axis, a rotating planar exit and an axial thickness of 3 mm. The source plane lies 6 mm before the first entrance. We measure both equal gaps and the final screen distance along the axis from the preceding exit vertex. The screen is normal to the axis, with known origin, scale and axes. Air has index one. Lengths are in millimeters. We freeze all six faces at each exposure time and require forward traversal at that instant. The model omits light transit time, aperture clipping and dispersion. It imposes no mechanical clearance test or transmission condition between exposures.
+ 
+ \begin{table}[!htbp]
+@@ -118,9 +119,9 @@
+ \end{equation}
+ 
+-We measure the phase from the positive horizontal axis toward the thick side of the wedge. A negative wedge angle represents the same face as its positive magnitude with the phase shifted by 180\(^{\circ}\). The convention in Table 2 removes this duplication. At zero wedge angle the phase and rate of that element are unobservable.
++The angle increases from the positive horizontal axis toward the positive vertical axis and points to the thick side. We represent phase modulo one turn by $0\le\phi_j<2\pi$. Reversing a signed wedge angle and adding 180\(^{\circ}\) to the phase gives the same plane. A flat wedge has no observable phase or rate. At index one even a tilted face leaves the direction unchanged, although its location still enters the travel tests.
+ 
+ \begin{figure}[!htbp]
+ \centering\includegraphics[width=\linewidth,height=.71\textheight,keepaspectratio]{figures/fig01_geometry.png}
+-\caption{The path through an ordered train in a meridional section. Dashed lines mark nominal exit planes. The first exit shifts the axial glass and air lengths by equal and opposite amounts. With nominal gap 5 mm, screen distance 20 mm, slopes (0.30, \(-\)0.23, 0.10) and indices (1.50, 1.52, 1.50), the traced intercept is 2.496 mm. This example illustrates the model.}\label{fig:1}
++\caption{Ray path in a meridional section. Dashed vertical lines mark nominal exit planes in panel A. The displacement of the exit shifts the axial glass and air lengths by opposite amounts. With source offset \(-\)2 mm, launch tilt 0.030 rad, gap 5 mm, screen distance 20 mm, signed slopes (0.30, \(-\)0.23, 0.10) and indices (1.50, 1.52, 1.50), the intercept is 2.496 mm. The orthogonal components vanish.}\label{fig:1}
+ \end{figure}
+ 
+@@ -144,5 +145,5 @@
+ \end{equation}
+ 
+-The outgoing momentum dotted with the forward normal $(-u,1)$ is $P-D\lambda$. The positive sign of this quantity selects the transmitted root. Rationalizing that root avoids subtracting nearly equal numbers when the glass index approaches one,
++The outgoing momentum dotted with the forward normal $(-u,1)$ is $P-D\lambda$. Positive transmission selects $\lambda=(P-E)/D$. Rationalization avoids cancellation near index one and gives
+ 
+ \begin{equation}\label{eq:4}
+@@ -156,5 +157,5 @@
+ \end{equation}
+ 
+-The next stage receives $(y,Q)$. The final $y$ is the observed screen point. We require $H,P,E,Z>0$, $3+u\cdot p>0$ and $\ell-u\cdot x>0$. These tests distinguish a physically traversed solution from an extraneous solution of the squared equations.
++The next stage receives $(y,Q)$ and the last stage returns the screen point. At every crossing require $n,\ell>0$, $1-q^2>0$, $H,P,E,Z>0$, $3+u\cdot p>0$ and $\ell-u\cdot x>0$. In particular, $3+u\cdot x=H(3+u\cdot p)/P$ is positive. These strict tests exclude grazing, total internal reflection and backward travel. Squaring the refraction equations alone would admit spurious branches.
+ 
+ \subhead{3.3 Exact elimination of four geometric parameters}
+@@ -172,9 +173,9 @@
+ \end{equation}
+ 
+-For example, the two gaps contribute $B_k=M_3M_2v_1+M_3v_2$, whereas $C_k=v_3$. All travel tests left over at this step are linear inequalities in the same four variables. Thus one small linear feasibility problem tests every allowed source offset and spacing at fixed nonlinear settings. This reduction survives at a rank loss because it keeps the whole feasible set.
++For example, the two gaps contribute $B_k=M_3M_2v_1+M_3v_2$, whereas $C_k=v_3$. All travel tests left over at this step are linear inequalities in the same four variables. Thus one small linear feasibility problem tests every allowed source offset and spacing at fixed nonlinear settings. This reduction survives at a rank loss because it keeps the whole feasible set. In a bounded box, maximize a common slack on the strict rows while retaining the closed data inequalities. Feasibility requires a positive attainable slack.
+ 
+ \subhead{3.4 Spectral initialization and optical refinement}
+ 
+-For small wedges at nearly axial incidence, a flat stack transports a launch tilt over an effective length $B_0=6+2g+d+\sum_i3/n_i$. Stage $j$ adds a deflection of approximately $(n_j-1)\alpha_j e_{\theta_j}$. Its remaining lever arm is $L_j=d+(3-j)g+\sum_{i>j}3/n_i$. In complex screen coordinates the first-order trace becomes
++For small wedges and near-axial incidence, a flat stack carries the launch tilt over an effective length $B_0=6+2g+d+\sum_i3/n_i$. Identify transverse vectors with complex numbers and put $z_0=b+B_0s_0$ to first order. Stage $j$ contributes deflection $(n_j-1)\alpha_j e_{\theta_j}$ with lever arm $L_j=d+(3-j)g+\sum_{i>j}3/n_i$. The first-order trace is
+ 
+ \begin{equation}\label{eq:8}
+@@ -192,5 +193,5 @@
+ \begin{figure}[!htbp]
+ \centering\includegraphics[width=\linewidth,height=.71\textheight,keepaspectratio]{figures/fig02_weak_rotor.png}
+-\caption{Simulated record 20. The middle wedge is only 0.0113\(^{\circ}\). Its rate, marked by the dashed line, has no distinct peak in the original trace. Subtraction exposes a 17.61 \(\mu\)m peak at +0.433 Hz. The vertical scales are logarithmic above and linear below. The generating rate is shown only for comparison.}\label{fig:2}
++\caption{Simulated record 20. The middle wedge is only 0.0113\(^{\circ}\). Its rate, marked by the dashed line, has no distinct peak in the original trace. After subtraction, a Hann-windowed transform normalized by the sum of the window weights reveals a 17.61 \(\mu\)m peak at +0.433 Hz. The vertical scales are logarithmic above and linear below. The generating rate is shown only for comparison.}\label{fig:2}
+ \end{figure}
+ 
+@@ -209,15 +210,15 @@
+ \textbf{Existence.} One admissible point proves that this set is nonempty. The checker encodes a proposed setting in rational coordinates for slopes and rotations. It encloses every arithmetic and square-root operation with outward rounding. Acceptance requires strictly positive lower bounds for the physical tests and upper bounds within tolerance for every coordinate residual.
+ 
+-\textbf{Exclusion.} An impossibility result must eliminate the entire set. On a common clock, write the initial rotation and one-step advance as unit-circle pairs. Recursion produces every later rotation by multiplication. Wedge and launch slopes have bounded algebraic charts over the ranges in Table 2. Retain positive root variables and clear only positive denominators. The result is a finite system of polynomial equalities and inequalities for algebraic input data. Real quantifier elimination can decide feasibility, including equality at a closed tolerance boundary. The cost can be prohibitive.
+-
+-\textbf{Minimum wedge count.} For a specified model with successively more active elements, the minimum is the first count with a verified fit and complete exclusions for every smaller count. In a three-slot representation an absent element has index one and zero slope, and its axial length still contributes air propagation. A glass plate with zero slope can change the intercept. It cannot simply be deleted. An unfinished search leaves the count unresolved.
++\textbf{Exclusion.} Impossibility requires eliminating the entire set. For integer ticks on a common clock, represent each initial rotation and one-step advance by unit-circle pairs and generate the sampled rotations by multiplication. The rate bound in Table 2 gives an arc with algebraic endpoints. Wedge and launch slopes also have algebraic bounds. Keep the positive root variables and clear positive denominators. For algebraic data and tolerance the resulting polynomial constraints admit a decision by real quantifier elimination, even at equality. This in-principle procedure can be costly and does not directly cover arbitrary real exposure times.
++
++\textbf{Minimum wedge count.} Call a slot active if its slope is nonzero and its index exceeds one. For specified nested models, the minimum count requires a verified fit at that count and complete exclusions at all smaller counts. An absent slot represented by index one and zero slope still contributes its axial length in air. A flat glass plate can shift the intercept. The choice of smaller model therefore matters. An unfinished search leaves the count unresolved.
+ 
+ For a generic exact record from three active wedges, Theorem 1 also excludes any admissible explanation with an inactive slot. A nonzero error allowance changes the feasible set and requires a new test of the smaller models.
+ 
+-The distinction also applies to accuracy. The range of a coordinate among compatible scanners determines the best worst-case error in that coordinate. For a bounded scalar range, its midpoint achieves half the diameter, and the triangle inequality shows that no scalar estimate can improve on it. Midpoints chosen separately need not describe one admissible scanner.
++For a real-valued parameter with a nonempty bounded compatible range, the midpoint of the infimum and supremum minimizes worst-case absolute error. The error is half the diameter by the triangle inequality and approximation to the two endpoints. Coordinatewise midpoints need not form an admissible scanner. A circular phase requires a separate choice of distance.
+ 
+ \subhead{4.2 Identification from 17 equally spaced positions}
+ 
+-\textbf{Theorem 1.} Fix a known sampling frequency $s>0$ and observe the screen at $t_k=k/s$ seconds for $k=0,\ldots,16$. A generic exact record determines all 18 parameters in Table 2, including the physical order of the prisms, among all admissible scanners at that sampling frequency. The exceptional records lie in a relatively closed subset of dimension at most 17 in the 18-dimensional record image. Its preimage also has dimension at most 17.
++\textbf{Theorem 1.} Fix a known sampling frequency $s>0$ and observe the screen at $t_k=k/s$ seconds for $k=0,\ldots,16$. A generic exact record determines all 18 parameters in Table 2, in beam order, among all admissible scanners at that sampling frequency. The record image has Hausdorff dimension 18. A relatively closed exceptional subset of dimension at most 17 contains all ambiguous records. Its full preimage also has dimension at most 17.
+ 
+ Genericity concerns the generating record. A competing scanner may be singular or lie on a boundary of Table 2. The rate bound fixes the largest angular advance per sample at 7/40 of a turn. Multiplying every rate and the sampling frequency by the same positive factor preserves the face orientations at all 17 exposures and hence every ray intersection. Section 7.5 distinguishes this sufficient bound from the threshold for sampling ambiguity.
+@@ -233,11 +234,11 @@
+ That count identifies the phase tangent space from the geometry of the record image. A second smooth family giving the same records must preserve this space. This is why 34 scalar readings are useful. A 33-dimensional rank test fits into 17 pairs. The row count alone gives no lower bound of 17 on other possible proofs or acquisition schemes.
+ 
+-\textbf{Identification of the last prism.} Fix the first two rotors and turn the last. The final point lies on a line whose center is fixed and whose direction depends rationally on the last rotation. The remaining dependence on a square root moves the point along that line. Switching the algebraic sign of the root produces a second point on the same line. If a competing description mixed an earlier rotor into this motion, the earlier refraction would also change the line direction. Appendix A makes this obstruction precise, then works from the last surface back to the first.
++\textbf{Identification of the last prism.} Fix the first two rotors and turn the last. At each orientation the final point lies on a line through a common fixed center. The line direction depends rationally on that rotation. Changing the algebraic sign of the last square root moves the point along the line. A rival description that mixes an earlier rotor into this motion must preserve this entire family of lines. Appendix A uses this constraint to identify the last surface and then works back to the first.
+ 
+ \subhead{4.3 Nine, ten and seventeen exposures}
+ 
+-\textbf{Theorem 2.} Fix a finite positive bound on the magnitudes of the rotor rates before choosing the exposure times. Keep the other bounds in Table 2. Ten two-coordinate exposures are necessary and sufficient for generic global identification when their times may be chosen in advance. Any nine distinct times give generic local identification but also admit an open set of records with two regular physical solutions. For those nine times, all but finitely many choices of a tenth time in a fixed bounded interval give generic global identification.
+-
+-Fewer than nine exposures yield fewer than 18 scalar observations. At nine exposures the map can be locally invertible at two different scanners that produce identical data. Figure 3 shows the fold responsible for this ambiguity. A suitable tenth exposure separates the remaining candidates. The proof leaves open whether ten consecutive ticks at the reference rate of 20 samples/s suffice.
++\textbf{Theorem 2.} Fix a finite positive bound on the magnitudes of the rotor rates and retain the other bounds of Table 2. Any nine distinct fixed times give local identification on a dense open set of interior scanners. Every record in a nonempty open set nevertheless has at least two distinct regular physical solutions. In any fixed bounded closed interval of positive length, all but finitely many choices of a tenth time give generic global identification. Thus ten is the minimum when the schedule can be chosen in advance.
++
++The finite excluded set may depend on the interval, the first nine times and the rate bound. For each remaining time the image has Hausdorff dimension 18. Ambiguous records and the scanners producing them each form sets of dimension at most 17. The exceptional scanners form a meagre set that may depend on the schedule. Singular competitors are allowed. Figure 3 illustrates the nine-position ambiguity. Whether ten consecutive ticks at 20 samples/s suffice remains open.
+ 
+ \begin{figure}[!htbp]
+@@ -246,5 +247,5 @@
+ \end{figure}
+ 
+-\textbf{Verification scope.} For 17 exposures at 20 samples/s, the Lean development checks the generic ranks 18 and 33 and local identification from the first nine positions in signed angular coordinates with indices above one. Appendix A gives the mathematical arguments for the full parameter range in Table 2, global identification, singular competitors and the choice of exposure times. Exact arithmetic scripts check the limiting determinants and fold. The numerical enclosures use a separate implementation. The global uniqueness theorems have not been verified end to end in Lean.
++\textbf{Verification scope.} Lean checks both global theorems for the ordered three-prism model, including optical rigidity, singular competitors, the nine-position obstruction and the finite set of exceptional tenth times. The formal statements are \texttt{theorem\_one} and \texttt{theorem\_two} in the namespace \texttt{Wedge.Publication}. Appendix A explains the argument. Separate numerical calculations check the fits. The theorems give neither a runtime bound for the search nor a uniform accuracy guarantee under noise.
+ 
+ \head{5. Modal analysis and numerical experiments}
+@@ -252,7 +253,7 @@
+ \subhead{5.1 Sampling protocol and error model}
+ 
+-The search receives 200 positions at $t_k=k/20$ s, starting at zero. These are longer records than the exact identification theorem requires. The extra observations help distinguish nearby spectral lines and reduce the influence of rounding. The generating scanner and the inverse calculation use the same six-interface model.
+-
+-We drew the parameters independently and uniformly over intervals narrower than those in Table 2. The rate range was \(\pm\)3.499 Hz. We sampled signed wedge angles over \(\pm\)17.99\(^{\circ}\) and azimuths over \(\pm\)90\(^{\circ}\), converting negative angles to positive magnitudes by adding 180\(^{\circ}\) to the azimuth. The index range was 1.4501 to 1.5499, the screen distance 50 to 200 mm, the gap 2 to 15 mm, the launch tilts \(\pm\)1.999\(^{\circ}\) and the offsets \(\pm\)5 mm. We discarded one inadmissible draw. The search allowed the full phase circle and used index, distance and gap bounds of [1.45, 1.55], [50, 200] and [2, 15], respectively, with launch tilts limited to \(\pm\)2\(^{\circ}\).
++The search receives 200 positions at $t_k=k/20$ s, starting at zero. These are longer records than the exact identification theorem requires. The extra observations help distinguish nearby spectral lines and reduce the influence of rounding. The generator and the inverse calculation use the same six-interface model. The search receives no generating settings in the blind experiment.
++
++We drew the parameters independently and uniformly within the following ranges. The rate range was \(\pm\)3.499 Hz. We sampled signed wedge angles over \(\pm\)17.99\(^{\circ}\) and azimuths over \(\pm\)90\(^{\circ}\), converting negative angles to positive magnitudes by adding 180\(^{\circ}\) to the azimuth and reducing modulo one turn. The index range was 1.4501 to 1.5499, the screen distance 50 to 200 mm, the gap 2 to 15 mm, the launch tilts \(\pm\)1.999\(^{\circ}\) and the offsets \(\pm\)5 mm. We discarded one inadmissible draw. The search allowed the full phase circle and used index, distance and gap bounds of [1.45, 1.55], [50, 200] and [2, 15], respectively, with launch tilts limited to \(\pm\)2\(^{\circ}\).
+ 
+ We round each scalar position to the nearest micrometer and add an independent integer error drawn uniformly from \(-\)5 through +5 \(\mu\)m. The permitted discrepancy in a fit is 10 \(\mu\)m for each of the 400 coordinates. That allowance is larger than the 5.5 \(\mu\)m ceiling of the data generator. A successful fit establishes compatibility under the stated allowance.
+@@ -264,11 +265,11 @@
+ The first accepted triple came from Fourier combinations in 152 cases and a matrix pencil with combination checks in ten. Peak selection accounted for 31, two-wedge subtraction for four and other line combinations for two. The counts depend on search order. They measure how the implemented search reached its first solution.
+ 
+-An independent set of 100 draws supplied the three glass indices to within $10^{-7}$. All 100 passed. The median search time was 6.05 s. Because the draws differ, this comparison cannot isolate the causal effect of knowing the indices.
+-
+-{\small Reproducibility. The blind and index-constrained seeds were 20261210 and 20261211. We re-encoded archived decimal settings in rational charts and rechecked all 299 fits with a 96-bit outward-rounded tracer. The timings belong to the original searches. Initial-direction errors use the shorter circular difference.\par}
++An independent set of 100 draws used a nominal search window of \(\pm\)$10^{-7}$ around each true refractive index. All 100 passed. The median search time was 6.05 s. Because the draws differ, this comparison cannot isolate the effect of supplying the indices.
++
++{\small \textbf{Reproducibility.} The blind and index-constrained seeds were 20261210 and 20261211. Replaying the archived search requires the index interval [1.45, 1.55]. The records use signed wedge slopes, phases in turns and launch slopes. We re-encoded the archived settings in rational charts and checked all 299 fits by 96-bit outward rounding. Timings refer to the original searches. Phase errors use the shorter circular difference.\par}
+ 
+ \begin{table}[!htbp]
+ \centering
+-\caption{Errors in accepted fits. Each entry for a parameter group uses the largest component error in physical order. The first row is a verified upper bound. The other rows compare to the generator.}
++\caption{Errors for accepted fits. The first row summarizes verified coordinate bounds, rounded for display. Each remaining row compares the fit with its generator using the largest component error in beam order.}
+ \vspace{4pt}\setlength{\tabcolsep}{2.2pt}\renewcommand{\arraystretch}{1.20}
+ \fontsize{8.45}{10}\selectfont
+@@ -319,5 +320,5 @@
+ Thorlabs reports four beam-profiler scans using a 635 nm laser, two PS810-A wedges on PRM1Z8 mounts and a BS106-VIS profiler [Th2017, pp. 15--18, Fig. 10]. The publication gives plotted markers without synchronized exposure times. We therefore compare geometric sets. Assigning an assumed clock would add information absent from the experiment.
+ 
+-We calibrated both axes of each plot against 15 ticks at 0.5 mm spacing, read all 3,166 marker centers including startup, then rounded to 0.0001 mm. Removing exact duplicates within each panel left 1,721 positions. An independent extraction of the vector marks reproduced the rounded coordinates.
++We calibrated both axes of each plot against 15 ticks at 0.5 mm spacing, read all 3,166 printed marker centers, then rounded to 0.0001 mm. Removing exact duplicates within each panel left 1,721 positions. An independent extraction of the vector marks reproduced the rounded coordinates.
+ 
+ \begin{figure}[!htbp]
+@@ -326,7 +327,7 @@
+ \end{figure}
+ 
+-The four reconstructions in Figure~\ref{fig:6} share two wedges, initial phases, launch conditions and detector translation. Only the signed turn pair and the time scale could vary between panels. We tested both motor orders and minimized a joint nearest-point objective with a smaller penalty for the reverse distance. We then bounded the error along each fitted curve. These bounds apply to the selected settings and do not establish global optimality.
+-
+-The fitted wedge tangents were approximately 0.030244 and 0.037632 with indices near 1.50. The common fitted distance and gap were 74.934 and 8.995 mm. Thorlabs mounted the flat faces toward each other. Our convention uses a flat entrance on each active element and an inactive third slot. The fitted dimensions are effective parameters for reproducing the drawings.
++The four reconstructions in Figure~\ref{fig:6} share two wedges, initial phases, launch conditions and detector translation. The signed turn pair varies across panels. The outline cannot determine the period. We tested both motor orders, minimized a joint nearest-point objective with a smaller reverse-distance penalty and bounded the error along each selected curve. This procedure supplies feasible fits without establishing their global optimality.
++
++The fitted wedge tangents were approximately 0.030244 and 0.037632 with indices near 1.50. The common fitted distance and gap were 74.934 and 8.995 mm. Thorlabs mounted the flat faces toward each other. Our model has two flat entrances and an inactive third slot. Its fitted dimensions describe an effective geometry for these plots. They cannot be read as measurements of the Thorlabs assembly.
+ 
+ \clearpage
+@@ -343,5 +344,5 @@
+ \begin{table}[!htbp]
+ \centering
+-\caption{Distances in \(\mu\)m for one shared optical fit. Forward means marker to curve. Reverse means curve to nearest marker. Each distinct center has unit weight in the pooled RMS.}
++\caption{Numerical distances in \(\mu\)m for one shared optical fit. Forward measures marker to curve and reverse measures curve to nearest marker. Each distinct center has unit weight in the pooled RMS. Here and in Table 5 the signed ratio divides the faster rate by the slower, ordered by magnitude.}
+ \vspace{4pt}\setlength{\tabcolsep}{2.2pt}\renewcommand{\arraystretch}{1.20}
+ \fontsize{8.45}{10}\selectfont
+@@ -351,5 +352,5 @@
+ {T2} & {+10} & {1,438} & {716} & {24.63} & {122.74} & {162.83} \\
+ {T3} & {\(-\)2} & {144} & {144} & {22.69} & {103.75} & {177.25} \\
+-{T4} & {\(-\)10} & {1,440} & {717} & {24.34} & {116.86} & {162.69} \\
++{T4} & {\(-\)10} & {1,440} & {717} & {24.34} & {116.87} & {162.69} \\
+ {Pooled} & {All} & {3,166} & {1,721} & {24.40} & {122.74} & {200.39} \\
+ \bottomrule\end{tabular}
+@@ -363,5 +364,5 @@
+ \end{figure}
+ 
+-\textbf{Numerical precision.} We bounded the distance between each trajectory segment and its chord using curvature bounds or local intervals. A uniform chord error of $\eta$ changes the distance to any fixed point by at most $\eta$, by the triangle inequality. The same estimate holds for the reverse maximum. With unchanged fitted settings, a 96-bit calculation narrowed the earlier pooled enclosure of 24.252--24.552 \(\mu\)m to 24.3987--24.4004 \(\mu\)m. A separate vector ray trace with 131,072 phases per panel and local refinement gave 24.399539 \(\mu\)m. The extra digits check the calculation. The published drawing itself has a half-grid scale of about 1.2 \(\mu\)m.
++\textbf{Numerical precision.} We bounded the distance between each trajectory segment and its chord using curvature bounds or local intervals. A uniform chord error of $\eta$ changes the distance to any fixed point by at most $\eta$, by the triangle inequality. The same estimate holds for the reverse maximum. With unchanged fitted settings, a 96-bit calculation narrowed the earlier pooled enclosure of 24.252--24.552 \(\mu\)m to 24.3987--24.4004 \(\mu\)m. A separate vector ray trace with 131,072 phases per panel and local refinement gave 24.399539 \(\mu\)m. The T3 and T4 forward maxima lie in 103.7448--103.7465 and 116.8635--116.8652 \(\mu\)m, respectively. Table 4 reports rounded estimates. The extra digits check numerical agreement. The published drawing itself has a half-grid scale of about 1.2 \(\mu\)m.
+ 
+ \textbf{Prediction across panels.} A retrospective check refitted three panels at a time and held the optics, phases and registration fixed on the fourth. Among 184 primitive turn pairs with largest magnitude at most 12, up to simultaneous reversal, one per fold passed a two-way cutoff of 201 \(\mu\)m. These pairs recovered the four signed ratios. The pooled held-out forward RMS was enclosed in 26.1862--26.4861 \(\mu\)m. The cutoff was chosen after examining the data. This tests transfer within that finite set of rates.
+@@ -377,13 +378,13 @@
+ For each panel, take the greater of the two directed maximum distances in Section 6.2 and divide it by the original outer radius. We use the original radius even when the optical path is translated. A 5\% pass means that every target pixel is approached within that allowance and that the complete continuous trajectory stays within the same allowance of the target. A small average error alone would not ensure either condition.
+ 
+-\textbf{Constant rates.} The initial search recovered the published signed ratio on 11 of 12 panels. In a retrospective analysis, increasing the candidate list from four to sixteen and ranking by two-way distance recovered the remaining ratio of \(-\)8 on D4. We fitted the optics, order and registration separately for each panel. Nine fits met the 5\% criterion. The lower bounds for D3, D4 and T4 exceeded 7.07\%, 7.31\% and 7.22\% of radius, respectively. Even the smallest lower bound across the twelve fits exceeded 3.53 pixels. These bounds exclude the fitted paths at the stated tolerances. Other constant-speed settings remain possible.
++\textbf{Constant rates.} With the published labels available for comparison, the initial search matched the published signed ratio on 11 of 12 panels. In a retrospective analysis, increasing the candidate list from four to sixteen and ranking by two-way distance recovered the remaining ratio of \(-\)8 on D4. We fitted the optics, order and registration separately for each panel. Nine fits met the 5\% criterion. The lower bounds for D3, D4 and T4 exceeded 7.07\%, 7.31\% and 7.22\% of radius, respectively. Even the smallest lower bound across the twelve fits exceeded 3.53 pixels. These bounds exclude the fitted paths at the stated tolerances. Other constant-speed settings remain possible.
+ 
+ \subhead{6.4 Reproduction with a single programmable pair}
+ 
+-\textbf{Control model.} We next fix the optics and vary only the motor programs, period and registration. Both active rotors turn forward at the same mean rate. Their instantaneous rates may differ from that mean by up to 20\%. The resulting change in relative phase allows the pair to reproduce a drawing originally made with counter-rotating wedges. This experiment addresses the minimum number of active wedges needed to reproduce each drawing.
+-
+-The centered, axial design has an inert first slot, two active indices of 1.55, wedge tangents 0.30 and 0.32222, 3 mm axial thicknesses, 4 mm gaps and a screen distance of 200 mm. The motion is periodic, with a smoothed speed schedule. Only T1 needs a nonzero translation. The proof allows a free period and imposes no separate acceleration or aperture limit. These paths are computed reproductions of published experiments. We have not driven this design on a physical bench.
+-
+-All twelve programs satisfy a 4.5\% tolerance. The largest certified upper bound is 4.3884\% on T3. The result does not make every fit closer. On nine of the twelve panels the separately fitted constant-speed solution has a smaller upper bound. The advantage is that a single fixed optical pair covers the full set.
++\textbf{Control model.} We now fix the optics and vary the programs, period and registration. The two active rotors turn forward at the same mean rate. On every nonzero time interval the change in each unwrapped angle divided by elapsed time lies between 80\% and 120\% of that mean. This bounds instantaneous speed wherever the derivative exists. Relative phase can vary enough to reproduce a drawing originally made with counter-rotating wedges.
++
++The centered axial design has an inert first slot, two active indices of 1.55, wedge tangents 0.30 and 0.32222, 3 mm axial thicknesses, 4 mm gaps and a screen distance of 200 mm. The programs are periodic. Only the T1 construction uses a nonzero translation. We allow a free period and impose no acceleration or aperture limit. We have not tested this design on an optical bench.
++
++All twelve programs satisfy a 4.5\% tolerance. A separate interval calculation gives a largest upper bound of 4.3884\% on T3. For nine panels the separately fitted constant-speed solution has a smaller upper bound. The programmed design uses a single fixed pair across all twelve targets.
+ 
+ \begin{table}[!htbp]
+@@ -409,9 +410,9 @@
+ \end{table}
+ 
+-\textbf{Minimum count.} With centered axial launch, one rotating wedge traces a circle or part of one. For the lower bound we also allow off-axis launch. We restrict the competing instruments to the bounds in Table 2 with index at most 1.55 and each launch tilt at most 2\(^{\circ}\) in magnitude. In this class the trace of a single active wedge admits a supporting line at every point. For each panel, four original points exclude a one-active trace at 5\% under any fixed translation. The two-active programs achieve 4.5\%. Monotonicity therefore gives a minimum of two active wedges throughout the closed interval from 4.5\% to 5\% for all twelve panels.
+-
+-\textbf{Verification of the programs.} A separate Lean proof covers the optical recursion, the motor constraints, coverage of the targets and containment between successive knots. The twelve numerical decisions rely on the Lean compiler and runtime. An independent interval calculation bounds the continuous trajectories. The 1,191,936 positions sampled for display play no role in these bounds.
+-
+-\textbf{What changes the score?} With the original mean turn ratios and smooth speed corrections, ten unaltered panels pass. On D3 the two-way error falls from a constant-speed upper bound of 11.392 pixels to an interval of 7.8960--7.9011 pixels, just within the 8.011-pixel allowance. D4 includes axis ink, and T4 contains a connector between repeated sweeps. Changing those two extractions gives 11 of 12 passes at constant speed and 12 of 12 with smooth speed corrections. We retain the two original extractions in Table 5 and in every comparison plate.
++\textbf{Minimum count.} For this comparison we retain the static bounds of Table 2 with each index at most 1.55 and each launch tilt at most 2\(^{\circ}\) in magnitude. We count active wedges as in Section 4.1 and allow a fixed translation per panel. Under centered axial launch a single rotating wedge traces a circle or an arc. Even with the allowed off-axis launch, its locus admits a supporting line at every point. Four points per panel exclude such a trace at 5\% for any rotation schedule. A stationary spot is also excluded. The programmed pair attains 4.5\%. Hence the minimum is two throughout the closed tolerance interval from 4.5\% to 5\% in this class.
++
++\textbf{Verification of the programs.} A separate Lean development verifies the optical recursion, the motor constraints, target coverage and containment between knots at 4.5\% for the encoded masks. Its twelve numerical decisions rely on the Lean compiler and runtime. Independent interval enclosures give the tighter bounds in Table 5. The 1,191,936 positions sampled for display play no role in either certificate.
++
++\textbf{What changes the score?} Refitting the optics with the original mean turn ratios and smooth speed corrections gives ten passes on unaltered panels. On D3 the joint refit uses an eight-term timing correction. The two-way error falls from a constant-speed upper bound of 11.392 pixels to an interval of 7.8960--7.9011 pixels, just within the 8.011-pixel allowance. D4 includes axis ink, and T4 contains a connector between repeated sweeps. Changing those two extractions gives 11 of 12 passes at constant speed and 12 of 12 with smooth speed corrections. We retain the two original extractions in Table 5 and in every comparison plate.
+ 
+ Plates 1--6 compare the published traces with the two kinds of reproduction. Plates 7--10 return to the calibrated spot centers and magnify the largest local discrepancies.
+@@ -439,5 +440,5 @@
+ For an isolated rotor, comparing unwrapped phases at epochs separated by $T_0$ gives a rate error at most $\arcsin(\rho/A)/(\pi T_0)$ when the same bound applies at both epochs. A wrong turn count invalidates this calculation. Nearby lines and incomplete subtraction add systematic feature errors.
+ 
+-For example, two uniformly sampled complex tones separated by $\Delta N$ have normalized inner-product magnitude
++For two complex tones with frequency separation $\Delta N$ sampled at $m$ consecutive ticks of spacing $\Delta t$, the normalized inner-product magnitude is
+ 
+ \begin{equation}\label{eq:15}
+@@ -455,5 +456,5 @@
+ \end{equation}
+ 
+-Then $\|Lv\|_2$ is the linearized RMS change in scalar spot coordinates in \(\mu\)m. By definition $\|Lv\|_2\ge c\|v\|_2$. Inverting a small displacement on a regular branch therefore costs at most $1/c$ to first order. The least responsive right singular vector attains this factor in the linearization.
++Here $c$ is the minimum of $\|Lv\|_2$ over unit vectors in the 18-dimensional parameter space, including zero whenever the map has a kernel. The linearized RMS response in \(\mu\)m satisfies $\|Lv\|_2\ge c\|v\|_2$. For $c>0$ the largest first-order inverse amplification on the branch is $1/c$, attained in a least responsive direction.
+ 
+ \textbf{Finite errors.} Suppose the derivative of $G$ is Lipschitz with constant $K>0$ throughout a physical ball. Integrating along a line gives a Taylor remainder at most $K\|v\|_2^2/2$. If both settings fit the same observations within RMS error $\epsilon$ in \(\mu\)m, their separation in observation space is at most $2\epsilon$. Writing $r=\|v\|_2$ gives
+@@ -486,5 +487,5 @@
+ \end{figure}
+ 
+-For this sweep the rates are (1.3, \(-\)1.9, 0.7) Hz, angles (12\(^{\circ}\), 9\(^{\circ}\), A), phases (10\(^{\circ}\), \(-\)13\(^{\circ}\), 6\(^{\circ}\)) and indices (1.475, 1.525, 1.500). We fix the distance at 125 mm, gap at 8 mm, tilts at (1\(^{\circ}\), \(-\)1.5\(^{\circ}\)) and offsets at (2, \(-\)3) mm. A complex-step derivative check of the 282 matrices gave a maximum relative discrepancy below $4.5\times10^{-9}$.
++We sample at $t_k=k/20$ seconds from tick zero. The rates are (1.3, \(-\)1.9, 0.7) Hz, angles (12\(^{\circ}\), 9\(^{\circ}\), A), phases (10\(^{\circ}\), \(-\)13\(^{\circ}\), 6\(^{\circ}\)) and indices (1.475, 1.525, 1.500). Distance is 125 mm, gap 8 mm, tilts (1\(^{\circ}\), \(-\)1.5\(^{\circ}\)) and offsets (2, \(-\)3) mm. We swept A from 0.000001\(^{\circ}\) to 10\(^{\circ}\). Complex-step derivatives of the slope recursion and an independent vector ray trace agreed to relative Frobenius error below $10^{-13}$ across all 282 matrices.
+ 
+ At 10\(^{\circ}\) the 17-position value of $c$ is 0.0498 \(\mu\)m per scaled unit. At 0.01\(^{\circ}\) it is 0.000122. The weakest direction can change identity during the sweep. At 0.001\(^{\circ}\) its absolute component along the third index is 0.9995. At 0.0001\(^{\circ}\) its component along the third phase is 0.9997. Differentiating $u_3$ with respect to phase or speed always leaves a factor of $\tan\alpha_3$. Both columns vanish exactly at zero wedge. A small singular value alone cannot count prisms.
+@@ -508,9 +509,9 @@
+ \end{equation}
+ 
+-For 17 generic exact positions, the ordered optics and the three step rotations follow from the circle-coordinate construction in Appendix A. The measurements fix $N_j\Delta t$ modulo one turn. Even rate ratios need the turns between samples to be unwrapped. A bound of less than half a turn in either direction selects the principal increment. No clock estimate is needed to test feasibility in the step variables.
+-
+-\textbf{Unordered samples on a uniform grid.} Suppose at least 18 generic exact positions occupy consecutive ticks in an unknown order. The argument in the supplementary note on unordered samples reduces a competing tick assignment to an affine function of the original ticks. An affine bijection of a finite consecutive set onto itself either preserves or reverses its order. This is a sufficient sample count under the hypotheses of that argument.
+-
+-\textbf{Independently unknown exposure times.} With a nonzero first rate, take the unwrapped angle $s$ of the first wedge as the path parameter. Eliminate time from the other two phase laws,
++For a known order and uniform but unknown spacing, take one tick as the unit of time. With the magnitude of each advance strictly below half a turn, the 17-position result of Section 7.5 generically identifies the ordered optics and step rotations. The observations constrain the products $N_j\Delta t$. Converting to hertz requires a clock. Without a turn bound, even ratios can depend on the integer lifts.
++
++\textbf{Unordered samples.} Reversing the order of a uniform record and transforming the rates and phases by Eq. (20) preserves the set of spots. An affine permutation of consecutive ticks can only preserve or reverse their order. Proving that every competing assignment is affine would require a separate argument.
++
++\textbf{Independently unknown exposure times.} For a nonzero first rate, use its unwrapped angle $s$ as a path parameter, locally reusing the sampling symbol. Eliminating time gives
+ 
+ \begin{equation}\label{eq:22}
+@@ -518,13 +519,13 @@
+ \end{equation}
+ 
+-This leaves 12 static quantities, two relative phases and two ratios. For 17 positions there are 33 continuous unknowns including the 17 unobserved angle values, against 34 scalar observations. Counting alone does not prove uniqueness. The additional argument separates isolated intersections from a common arc. For two distinct 16-parameter traces with only isolated intersections, the matched records have dimension at most 32. The common-arc argument treats the remaining possibility.
+-
+-Under the additional hypotheses in the supplementary notes on untimed observations, the argument gives the static optics, relative times and rate ratios up to the affine change in Eq. (20), including possible reversal. Genericity here is joint in the scanner and the exposure times. The exceptional set is a countable union of lower-dimensional sets. Neither extension implies uniqueness for every periodic drawing or fixed schedule. The supplementary proofs have not been independently verified.
+-
+-\textbf{Photographs and finite error.} The experimental drawings in Section 6 are treated as geometric sets, with no assigned clock. The signed ratios in Table 5 come from a restricted search over closed two-rotor curves and a separate phase calculation. Both matched all twelve labels retrospectively. They do not certify unique speed ratios for arbitrary photographs. If positive error, strictly feasible targets and unlimited waiting are allowed, phase trajectories with rationally independent rates can visit neighborhoods of the targets in sequence. Many different rates can then fit the same data. Such a visit test does not constrain excursions between visits. Our continuous two-way drawing test does.
++The description uses 12 static quantities, two relative phases and two rate ratios. Seventeen unknown angles at the observations bring the count to 33 continuous unknowns against 34 scalar data. This count gives no uniqueness theorem. In particular, it does not exclude different traces through the same finite set of spots.
++
++Theorems 1 and 2 assume known times. Neither theorem resolves arbitrary permutations, independently unknown times or recovery from an outline. These problems require additional hypotheses about the observations.
++
++\textbf{Photographs and finite error.} The experimental drawings in Section 6 are treated as geometric sets, with no assigned clock. The signed ratios in Table 5 come from a restricted search over closed two-rotor curves and a separate phase calculation. Both matched all twelve published labels in retrospective comparisons. They do not certify unique speed ratios for arbitrary photographs. If positive error, strictly feasible targets and unlimited waiting are allowed, phase trajectories with rationally independent rates can visit neighborhoods of the targets in sequence. Many different rates can then fit the same data. Such a visit test does not constrain excursions between visits. Our continuous two-way drawing test does.
+ 
+ \subhead{7.5 Sampling frequency and high rotor rates}
+ 
+-Suppose two sets of rotor rates give the same face orientations at every exposure. Taking differences from the first exposure eliminates the initial phases and yields the exact alias condition
++Fix the optical train and match the exit slopes at the first exposure. For a nonflat wedge, matching that slope at every exposure is then equivalent to the following rate condition. A flat wedge imposes no such restriction.
+ 
+ \begin{equation}\label{eq:23}
+@@ -532,12 +533,12 @@
+ \end{equation}
+ 
+-Write the sampling frequency as $f_s$ on a uniform grid. Equation (23) permits integer multiples of $f_s$ to be added independently to each rate. For a prescribed rate limit, the interval $[-B,B]$ is free of these rate aliases if $f_s>2B$. This is an orientation condition. It does not require that the nonlinear optical signal be band limited.
++For at least two consecutive ticks at frequency $f_s$, the allowed shifts are precisely the integer multiples of $f_s$ for each nonflat wedge. A closed rate interval $[-B,B]$ is free of these aliases exactly when $f_s>2B$. At equality its endpoints coincide in step angle. This argument concerns face orientations and requires no bandwidth assumption on the nonlinear signal.
+ 
+ \begin{figure}[!htbp]
+ \centering\includegraphics[width=\linewidth,height=.71\textheight,keepaspectratio]{figures/fig09_alias.png}
+-\caption{A high-speed ambiguity. At 20 Hz a change from 2 to 102 Hz adds five complete turns between measurements. The horizontal positions agree on the sampling grid. At 52.5 ms the extra quarter-turn separates the horizontal predictions by 8.303 mm. One additional observation distinguishes this pair. A difference of 400 Hz remains invisible on this particular enlarged grid.}\label{fig:9}
+-\end{figure}
+-
+-The Livox system studied by Brazeal and coauthors [BrWiHo2021] has a reported speed of 7,294 rpm, approximately 121.6 Hz. To apply Table 2 at a known sampling frequency $f_s=s$, express each rate on the reference clock of 20 samples/s. The phase advance is unchanged because
++\caption{Rate aliasing at 20 samples/s, outside the design bound. Use the settings of Figure 8 with A equal to 10\(^{\circ}\) and change the first rate from 2 to 102 Hz. Five extra turns per tick leave the sampled positions unchanged. At 52.5 ms the difference is 5.25 turns and the horizontal coordinates differ by 21.997 mm. A 400 Hz difference would still add exactly 21 turns there.}\label{fig:9}
++\end{figure}
++
++Brazeal and coauthors [BrWiHo2021] use a nominal motor speed of 7,294 rpm, approximately 121.6 Hz, in their Livox model. To apply Table 2 at sampling frequency $f_s=s$, express each rate on the reference clock of 20 samples/s. The sampled phase is unchanged because
+ 
+ \begin{equation}\label{eq:24}
+@@ -547,5 +548,5 @@
+ Every sampled ray then meets the same six interfaces at the same angles and positions. The reference bound of 3.5 Hz is equivalent to $|N_j|\leq B(s)=7s/40$ Hz. At 800 samples/s a rotor at 120 Hz advances 0.15 turn per exposure and maps to 3 Hz on the reference clock. The 17 positions span 20 ms. At 2,000 samples/s the sufficient interval is \(\pm\)350 Hz and the 17 positions span 8 ms.
+ 
+-The factor 7/40 comes from rescaling the reference experiment. It is conservative. The distinct-time argument in Appendix A.6 separates the optical parameters from the remaining integer-turn aliases. On a uniform grid a sampling frequency strictly greater than twice the maximum rotor magnitude excludes those aliases. Neither condition guarantees good conditioning in noise or accounts for motion during an exposure.
++The factor 7/40 specifies the reference experiment. For 17 consecutive uniform ticks the proof in Appendix A.5 extends generic identification to the open range $|N_j|<s/2$ for every rotor. The rotation determines a unique signed advance on that interval. Thus at 2,000 samples/s the extended result covers magnitudes strictly below 1,000 Hz. It gives no uniform noise margin and assumes instantaneous exposures.
+ 
+ \textbf{Time and turn count.} An untimed trace retains the scale ambiguity in Eq. (20) at every speed. Even with a known sampling interval, unobserved whole turns can change a rate ratio. An independent rate measurement, an a priori bound on the turn count or a suitably chosen off-grid observation can distinguish particular alternatives.
+@@ -572,7 +573,7 @@
+ \end{equation}
+ 
+-At 120 Hz a 10 \(\mu\)s timing error alone corresponds to 0.432\(^{\circ}\) of phase. A finite exposure records an average. For a single complex tone, averaging symmetrically for duration $T_e$ multiplies its amplitude by $\sin(\pi NT_e)/(\pi NT_e)$. Each mixed optical frequency has its own attenuation.
+-
+-Closed-loop tracking has been demonstrated in prism systems [XiLiXiYuZhMaWe2022]. For an illustrative first-order servo with time constant $\tau$ and ramp command $\phi+\Omega t$, solving $\tau\dot\theta+\theta=\phi+\Omega t$ gives
++At 120 Hz a 10 \(\mu\)s timing error corresponds to 0.432\(^{\circ}\) of phase. For a constant-intensity spot and a uniformly weighted centroid over a symmetric exposure of duration $T_e$, a complex tone acquires the real factor $\sin(\pi NT_e)/(\pi NT_e)$, defined as one at zero. The tone amplitude scales by its absolute value. Each mixed frequency has its own factor.
++
++Xia and coauthors [XiLiXiYuZhMaWe2022] demonstrate closed-loop tracking with Risley prisms. For a first-order servo with time constant $\tau$ and command $\phi+\Omega t$, solving $\tau\dot\theta+\theta=\phi+\Omega t$ gives
+ 
+ \begin{equation}\label{eq:26}
+@@ -584,7 +585,7 @@
+ \head{8. Final remarks}
+ 
+-Successive refractions leave information about prism order in the spot trajectory. The 17-position result identifies the ordered train from exact timed data. The two compatible scanners in Section 5 show how much of that information can be lost within a few micrometers of coordinate error. For experimental calibration, the remaining question is how tightly the measurements constrain each physical parameter. A small residual alone cannot answer it.
+-
+-% Editorial note for B. Campbell. Ben will complete the discussion of instrument design, experimental priorities and conclusions.
++Sequential refraction carries information about beam order. Seventeen consecutive timed positions generically determine the ordered train, and a freely chosen schedule reduces the sharp count to ten. These are exact-data results. Two scanners compatible with one noisy record differed in screen distance by 32.48 mm. For calibration, that separation matters more than the residual of the better fit. An experimental test should record synchronized spot positions and independent reference settings, then compare the certified parameter ranges with those settings. Reproducing a drawing answers a different question about the path that the instrument can trace.
++
++
+ 
+ \clearpage
+@@ -668,5 +669,5 @@
+ \subhead{A.3  How a second solution would have to act}
+ 
+-Use algebraic circle coordinates for the phases and advances. On the component selected by physical rays the full graph has irreducible complex closure by analytic continuation on the connected domain. The graph is algebraic over the 18 parameters, and rank 18 gives an image of dimension 18. Thus projection to the image is generically finite and separable. The projections to parameters and observations are locally invertible on their respective smooth sheets over dense open sets. The derivative identities extend there by implicit differentiation, using local logarithms for the angles.
++Use $p_0,q_0$, the three wedge tangents, the indices and the two spacings as hardware coordinates. Represent phases and advances on unit circles. On the connected signed domain a product of two analytic functions vanishes identically only if one factor does. Thus the ideal of polynomial identities of the physical graph is prime and its complex closure is irreducible. The ray variables are algebraic over the 18 parameters. Rank 18 gives the same dimension for the record image, so the extension of function fields is finite and, in characteristic zero, separable. Away from the branch and singular loci, local inverse sheets over the smooth image allow implicit differentiation. For angles use local logarithms.
+ 
+ Take two sheets over a common open set of records. They induce a local change of parameter coordinates. Their tangent images agree, so the intrinsic phase space above maps to itself. Applying $T$ to its columns and using injectivity of the alternate Jacobian shows that the speed variations transform by the same invertible matrix $C$. Therefore $h'$ depends only on $h$, $\phi'$ is independent of $\omega$ and $\omega'$ independent of $\phi$. The common derivative $C$ depends only on $h$. Integration gives
+@@ -676,5 +677,5 @@
+ \end{equation}
+ 
+-Fix all coordinates except $z=\exp(i\phi_i)$ on a generic slice. Each new phase multiplier has the form $b_* z^{C_{ji}}$ and is algebraic over $\mathbb C(z)$. In a polynomial relation distinct powers are independent by differentiation in $\log z$. Two exponents $m+lC_{ji}$ must coincide for distinct integer pairs, forcing $C_{ji}\in\mathbb Q$. Continuity makes $C$ constant. At each observed tick, varying the initial phases on this family now gives the optical identity $f_h(\theta)=f_{G(h)}(C\theta+\delta+k\sigma)$ on an open angle patch. This argument uses a family of competing solutions. It does not extrapolate one observed trajectory.
++Fix all but $z=\exp(i\phi_i)$ on a generic slice. Each transformed multiplier is $b_* z^{C_{ji}}$ and algebraic over $\mathbb C(z)$. Clear denominators in its polynomial relation before specializing the other variables. The finite exponent support is fixed and at least one coefficient survives generically. Distinct powers are linearly independent by differentiation in $\log z$. Two exponents $m+lC_{ji}$ must therefore agree for distinct integer pairs. This confines each entry of $C$ to a fixed finite set of rationals. Continuity makes it constant on the patch. At tick $k$ the identity becomes $f_h(\theta)=f_{G(h)}(C\theta+\delta+k\sigma)$ on an open angle patch. We vary a family of solutions here, without extrapolating an individual trajectory.
+ 
+ \subhead{A.4  Optical rigidity and physical order}
+@@ -688,5 +689,5 @@
+ If only the current angle moves, the incoming state is fixed. Then $E^2$ has four simple nonzero zeros in the rotor variable. Indeed, each equation $a e_\theta\cdot q=H\pm\sqrt{D(n^2-1)}$ gives two distinct roots generically. A repeated root would require the square of that level to equal $a^2 q^2$, which fails already at $a=0$ for $q^2\ne1$. The zeros stay simple on every nonconstant power cover. An odd-order zero excludes a rational square.
+ 
+-If an earlier angle moves, $A=q^2$ is nonconstant on the slice. At flat wedges the coefficient of the earlier slope $a_l$ in its directional derivative is
++If an earlier rotor moves, the incoming square $A=q^2$ is generically nonconstant. To test this, take the transmitted analytic branch near flat wedges. In the angular derivative of $A$, the coefficient of the earlier slope $a_l$ is
+ 
+ \begin{equation}\label{eq:36}
+@@ -694,5 +695,5 @@
+ \end{equation}
+ 
+-For a moving rotor this is generically nonzero. On the smooth projective curve of the upstream algebraic functions, $A$ has only finitely many branch values. The independent level $n^2$ therefore gives simple zeros of $H^2=n^2-A$. Even after adjoining $H$, the exit square root is still quadratic. Put $W_0=q\cdot e_\theta$, $\nu=n^2-1$. As a polynomial in the fresh variable $a$,
++For a moving rotor this coefficient is generically nonzero. The resulting nonvanishing of the derivative as a function-field element passes to every conjugate sheet by injectivity. On the smooth projective curve of upstream algebraic functions, $A$ has finitely many branch values. The independent level $n^2$ gives simple zeros of $H^2=n^2-A$. Even after adjoining $H$, the exit radical remains quadratic. Put $W_0=q\cdot e_\theta$ and $\nu=n^2-1$. As a polynomial in the fresh variable $a$,
+ 
+ \begin{equation}\label{eq:37}
+@@ -728,5 +729,5 @@
+ \minihead{Recovering the first two wedges and the distances}
+ 
+-Move only the alternate second angle within the upstream block. If the first true angle moved, conjugating $E_2$ in $q'_2=\tau q_2$ would force parallelism of $u_2,u'_2$. The remaining determinant identity $[\tau q_1-q'_1,u_2]=0$ then forces $[u_1,u_2]=0$ by conjugating $E_1$. This identifies the second axis.
++Move only the alternate second angle in the upstream block. Eliminate its exit coefficient first to obtain $[\tau q_2-q'_1,u'_2]=0$. Here $q'_1$ is fixed and $u'_2$ is rational on the cover. If the true first angle moved, conjugating $E_2$ and subtracting would give $[u_2,u'_2]=0$. The same identity then reduces to $[\tau q_1-q'_1,u_2]=0$. Conjugating $E_1$ forces $[u_1,u_2]=0$, contrary to generic independence. Thus the second axis is identified.
+ 
+ Proceed with $j=2,1$. The premise $q'_j=\tau q_j$ implies $Z'_j=\delta_j Z_j$. With earlier angles frozen, the angular relation becomes
+@@ -744,5 +745,5 @@
+ \end{equation}
+ 
+-Only $M^{-1}v=r+(H-Z)(r+u)/E$ varies with the current angle. Its coefficient vanishes. For $j=3,2$ the position difference is in the upstream field, since both scanners use the same earlier matrices and signed slopes. Moving an earlier rotor puts $r_j=q_{j-1}/H_j$ outside this field by the square-root test. Hence $\sigma_j=1$, the entrance points agree, and $d'=d$, $g'=g$. The same nonzero gap at stage one forces $\sigma_1=1$ and $p'_0=p_0$. Thus the ordered faces and the initial internal slope agree. The common complex sign of the direction cosines does not affect them.
++Indeed $\det M=HE/(ZP)$ is nonzero. Only $M^{-1}v=r+(H-Z)(r+u)/E$ varies with the current angle, so its coefficient vanishes. For $j=3,2$ the position difference lies in the upstream field because both descriptions use the same earlier matrices and signed slopes. Moving an earlier rotor puts $r_j=q_{j-1}/H_j$ outside this field by the square-root test. Hence $\sigma_j=1$, the entrance points agree and $d'=d$, $g'=g$. The shared nonzero gap then forces $\sigma_1=1$ and $p'_0=p_0$. The ordered faces and first internal slope agree. A common complex sign of the direction cosines leaves them unchanged.
+ 
+ \subhead{A.5  Extending the conclusion to singular competitors}
+@@ -750,5 +751,5 @@
+ The preceding argument identifies the squared indices, distances, first entrance point, first internal slope and ordered face vectors on every generic sheet. Each such quantity belongs to the finite separable extension of the record field. All its conjugates agree, so its minimal polynomial has degree one. It is therefore a rational function of the measurements. After clearing its denominator, the resulting polynomial identity holds on the connected graph of Appendix A.2 and extends by continuity to the admissible boundary, including index one. At any record for which the denominators are nonzero these identities constrain every competitor, even a singular one.
+ 
+-In the algebraic charts, the product of the readout denominators and the squared face magnitudes is generically nonzero. Its zero set on the 18-dimensional record image is relatively closed and has dimension at most 17. The pullback is also a proper zero set on the connected physical graph. Restriction to the parameter bounds and inclusion of the lower-dimensional boundary faces preserve the dimension estimate.
++Form a polynomial in the record coordinates by multiplying all readout denominators and the cleared numerators for the squared face magnitudes and index contrasts $n_j^2-1$. The product is nonzero generically. Its zero set is relatively closed in the record image. On the connected physical interior the pullback is a nontrivial analytic function, so its zero set has Hausdorff dimension at most 17. Prior faces and phase seams have dimension at most 17. Local Lipschitz continuity of the physical record map carries this upper bound to the exceptional records. Rank 18 on a regular patch gives the matching dimension 18 for the full image.
+ 
+ The physical positive index and the slope $r_1$ give the incoming beam slope and source position by
+@@ -758,5 +759,5 @@
+ \end{equation}
+ 
+-Each nonzero initial face fixes the wedge magnitude and thick-side azimuth. The dot product and determinant of two successive face vectors, divided by the squared face magnitude, give the cosine and sine of the angular step. Two corresponding rates can differ only by an integer multiple of the sampling frequency. Their difference has magnitude at most $2B(s)=7s/20<s$, so this integer is zero.
++Each nonzero initial face fixes the wedge magnitude and thick-side azimuth. The dot product and determinant of two successive face vectors, divided by the squared face magnitude, give the cosine and sine of the angular step. Two corresponding rates can differ only by an integer multiple of the sampling frequency. Their difference has magnitude at most $2B(s)=7s/20<s$, so this integer is zero. More generally, the signed connected-domain argument and rank witness hold on $|N_j|<s/2$. The difference is then strictly less than $s$ and the same readout is unique. The two endpoints cannot both be admitted.
+ 
+ \subhead{A.6  Irregular times and the tenth exposure}
+@@ -764,11 +765,11 @@
+ \minihead{Arbitrary distinct times}
+ 
+-Use $T$ with entries $t_i$ and angular velocities $\Omega=2\pi N$. In the limiting columns of Appendix A.2 choose $A_j=(1,j/10)$, $\Omega=s\lambda$, $\lambda=(1,5,25)$, retaining $b$ and $\xi$. With $z=st$, define $B(z)=[U(z),zU(z),z^2P(z)]$. Its coefficient matrix using powers $0,\ldots,16$ for the horizontal row then $0,\ldots,15$ for the vertical row has determinant 23 modulo 1009. In the sample determinant, repeated Taylor degrees in the same coordinate group vanish. The first possible term is $s^{256}$ times this nonzero determinant times the two Vandermonde products on all 17 and the first 16 times respectively. Undoing column scaling divides by $s^{21}$. Thus the augmented rank witness works for any seventeen distinct times. For $[U(z),zP(z)]$ use powers 0 through 8 for both coordinates. The corresponding determinant is 32 modulo 1009 and the leading term is $s^{72}$ times this coefficient determinant and the square of the nine-time Vandermonde. These computations are reproducible by the recurrences $c_l=-\lambda_j s_{l-1}/l$, $s_l=\lambda_j c_{l-1}/l$ for cosine and sine, beginning with $(1,0)$, and polynomial convolution for products.
+-
+-For arbitrary real times use the real physical graph. Bounded parameters and finite times make it definable with restricted analytic functions. Remove the images of rank defects and prior faces, each of dimension at most 17. If pairs differing in their sampled faces or static quantities project to an 18-dimensional family of records, a smooth stratum of pairs has dimension at least 18. Its tangent vectors satisfy $Jv=J'v'$, so each scanner projection has injective derivative. Both projections are local diffeomorphisms on an 18-dimensional stratum. This supplies the change of variables of Appendix A.3. Freeze both hardware and speed. The phase-only maps are algebraic in circle charts with fixed phase advances. Inverting a nonsingular three-coordinate phase minor gives the same rational-exponent argument. Appendix A.4 rules out such a stratum. Taking relative closure of the exceptions preserves dimension. The remaining aliases satisfy $(N'_j-N_j)(t_i-t_1)\in\mathbb Z$ for all $i$, with matching orientation at $t_1$.
++For nine distinct times $t_i$, take $A_j=(1,j/10)$, $b=(1,0)$ and the same $\xi$ as in Appendix A.2. Set $\Omega=2\pi N=\kappa\lambda$ with $\lambda=(1,5,25)$ and write $z=\kappa t$. In the limiting matrix $[U(z),zP(z)]$, take coefficients of orders zero through eight for each coordinate, horizontal rows first. Their determinant is 32 modulo 1009. To reproduce it, start the cosine and sine series at $(1,0)$, iterate $c_l=-\lambda_j s_{l-1}/l$, $s_l=\lambda_j c_{l-1}/l$, and convolve products. Repeated degrees in either coordinate group annihilate the sample determinant. The leading term is therefore $\kappa^{72}$ times the coefficient determinant and the square of the nine-time Vandermonde. It is nonzero. The scaling of the three velocity columns is invertible for positive $\kappa$.
++
++Choose the frequency scale small enough for the fixed cap, then take a sufficiently small positive wedge scale. This gives an admissible full-rank point for any nine distinct times. The contraction in Appendix A.2 works for any finite schedule, so the regular points are open and dense. Critical points and prior boundaries have dimension at most 17. Their images have the same upper bound and pulling those images back through the regular inverse charts preserves it. Off this exceptional set all nine-position rivals are regular and isolated.
+ 
+ \minihead{The fold at nine exposures}
+ 
+-The rank calculation gives a generically discrete and hence finite definable fiber. To see why a remote second solution can persist, take two small scales $s,\epsilon>0$ and use the preceding $A_j,\lambda$ and $b_0=(1,0)$. Introduce the eighteen coordinates $(\beta,\alpha,\eta,\xi,e)$ by
++To see how isolated solutions can coexist, take small positive scales $\kappa,\epsilon$ and $b_0=(1,0)$. In this calculation $\epsilon$ controls wedge size. The symbols $\beta,\alpha$ denote local offsets, independent of the launch and wedge notation in Table 2. Introduce eighteen coordinates $(\beta,\alpha,\eta,\xi,e)$ by the following change of variables, locally invertible for positive scales.
+ 
+ \begin{equation}\label{eq:43}
+@@ -777,5 +778,5 @@
+ 
+ \begin{equation}\label{eq:44}
+-\fitmath{\Omega_j=s(\lambda_j+\epsilon\eta_j),}
++\fitmath{\Omega_j=\kappa(\lambda_j+\epsilon\eta_j),}
+ \end{equation}
+ 
+@@ -794,5 +795,5 @@
+ \end{equation}
+ 
+-Apply the inverse nine-time Vandermonde to each coordinate and divide coefficient row $l$ by $s^l$. At $s=0$ this extends analytically to the first nine Taylor coefficients in each coordinate. Call this limiting map $F_0$, ordered horizontal rows first and all horizontal amplitude components before vertical ones. At $\beta=\alpha=\eta=0$, $\xi$ as above, $e=(u,0)$, let $J_0=D F_0$. Its determinant $p=au^2+bu+c$ has degree at most two. The $u$-dependent parts lie in the span of three columns for $e_x/(n_jL_j)$, already containing the $e_x$ derivative. Evaluating at $0,1,-1$ gives $-0.189<b/a<-0.188$ and $0.0037<c/a<0.0038$, so both roots are positive and simple. The rank at each root is 17, since a lower rank would make every cofactor vanish and force the determinant derivative to be zero.
++Apply the inverse nine-time Vandermonde separately to both coordinates. In row $l$ the result is $\kappa^l$ times the Taylor coefficient plus an analytic remainder divisible by $\kappa^9$. Division by $\kappa^l$ thus extends analytically to zero for $0\le l\le8$, jointly with the wedge scale. Call the double limit $F_0$, with horizontal rows first and horizontal amplitude components before vertical ones. At $\beta=\alpha=\eta=0$, the preceding $\xi$ and $e=(u,0)$, let $J_0=D F_0$. Its determinant $p=au^2+bu+c$ has degree at most two. The variable parts lie in a three-dimensional span already containing the fixed derivative with respect to the first component of $e$. Multilinearity kills terms of higher degree. Values at $0,1,-1$ give $-0.189<b/a<-0.188$ and $0.0037<c/a<0.0038$. Both roots are simple and positive. Rank there is 17, since otherwise all cofactors and the determinant derivative would vanish.
+ 
+ Use zero-based indices and set $v=\operatorname{adj}(J_0)e_8$, $w^\top=e_{16}^\top\operatorname{adj}(J_0)$, $Q=w^\top D^2F_0[v,v]$. Rational coefficient arithmetic gives
+@@ -802,13 +803,13 @@
+ \end{equation}
+ 
+-Hence $p,Q$ are coprime over the rationals. The kernel is transverse to the singular set. The simple determinant zero persists under both small positive scales by the implicit function theorem, and transversality persists by continuity. The scanner remains strictly physical. The limiting phase angles are $\arctan(j/10)$, all below 18\(^{\circ}\), and the chosen indices and spacings lie in the interior of Table 2. For small positive scales the speeds and wedge angles are also interior. In coordinates from seventeen independent outputs and a complementary coordinate, the map has the form $(y,t)\mapsto(y,f(y,t))$ with $f_t=0$ and $f_{tt}\ne0$ at the fold. On one side there are two regular inverse branches. This ambiguity occupies an open set of actual physical records.
++The leading coefficient is a unit modulo 1019. Multiplication by $Q$ modulo the monic polynomial $p/a$ has determinant congruent to $229\cdot469$, nonzero modulo 1019. Thus $p$ and $Q$ are coprime over the rationals. At either root the displayed right and left null vectors are nonzero and the second derivative pairs nontrivially with them. The kernel is transverse to the singular locus. The simple zero persists for small positive scales by the implicit function theorem, and transversality persists by continuity. The phases approach $\arctan(j/10)$. All bounds and ray tests are strict for sufficiently small positive scales. Using seventeen independent outputs and one complementary coordinate gives the local form $(y,t)\mapsto(y,f(y,t))$ with $f_t=0$ and $f_{tt}\ne0$. On one side two regular inverse branches cover an open set of records and give open sets of ambiguous scanners. Any schedule with at most nine distinct times can be completed to nine and then restricted, including repetitions.
+ 
+ \minihead{Separating the remaining candidates}
+ 
+-Let the prescribed positive rate limit be fixed. Choose an auxiliary sampling frequency equal to 40/7 times that limit, so the rate interval agrees with Table 2. This auxiliary clock is used only in the proof. The seventeen-tick graph of Appendices A.3--A.5 permits every combination of algebraic roots at generic hardware, even when the physical ray would fail between observations. In the free coordinates $p_0,q_0,a_j,n_j^2,g,d$ and phase and step multipliers $w_j,v_j$, the shared $H_1$ and the five roots $E_{1k},H_{2k},E_{2k},H_{3k},E_{3k}$ per tick give degree $2^{1+5m}$ at $m$ distinct ticks. Indeed, at a new stage the different incoming squares $q_k^2$ give separate simple zeros of $n_j^2-q_k^2$ in the fresh squared index. At stage one this root is shared. The four zeros of each exit radicand in the phase multiplier are shifted by $v_j^{-k}$ and disjoint because the new step multiplier is independent. A simple zero absent from every other factor excludes a square in any product containing that factor. Thus the square classes within each block are independent. Changing one exit root changes that tick's outgoing square $1-Z^2$ and fixes the others, proving the distinctness required at the next stage. This product degree makes the generic root algebra a field, which is why all root choices satisfy the rational readout identities.
+-
+-Remove from the first-nine data the images of the lower-dimensional defects where some auxiliary lift has an undefined division or readout. For two remaining distinct candidates the sets of complex spots for all root choices must be disjoint at some auxiliary tick. Otherwise one could combine a common spot at every tick and Appendix A.5 would force identical scanners. Choose a scalar linear form separating these two finite sets at that tick. For variable time multiply the cross-multiplied projected differences over every pair of the 32 root choices on each side. Taking successive quadratic norms removes the radicals. This produces an analytic trigonometric polynomial of time, nonzero at the separating tick. Thus any physical coincidence is among finitely many zeros in a compact interval.
+-
+-The family of distinct candidate pairs has dimension at most 18 by finiteness over the first scanner. Adding a coincidence time preserves that bound since each pair has finitely many such times. In the restricted analytic structure the set of times with an 18-dimensional pair fiber is zero-dimensional and hence finite. For every other time the exceptional scanners form a set of dimension at most 17. This proves the asserted order of quantifiers. Fewer than nine pairs fail by dimension, and the fold excludes nine. Ten is therefore the minimum with designable times.
++Here is a dimension argument for the last step. Fix the cap, the nine times and a compact interval of candidate times. All rotation arguments are bounded. Restricted sine and cosine, the algebraic ray equations and the strict physical tests therefore give definable sets in the restricted analytic structure. We use cell decomposition and the dimension theorem for fibers [DrMi1996]. In particular, a zero-dimensional definable set is finite, so the isolated nine-position fibers above are finite. On these sets dimension agrees with Hausdorff dimension by smooth cell decomposition.
++
++Consider distinct interior regular pairs with equal nine-position data. Locally each member determines the other by the inverse function theorem, so each projection is a local diffeomorphism from an 18-dimensional manifold. Adjoin the times when both scanners transmit and give the same additional spot. This incidence set has dimension at most 18. Indeed, dimension 19 would give an open patch of pairs sharing every spot on an open time interval. Place 17 consecutive uniform ticks inside it, choosing the frequency large enough to cover the cap in Table 2. Shift the first tick to zero by advancing each initial phase. This invertible change on phase circles preserves distinctness and open sets. Shrink the patch to avoid phase seams. The first projection would give an open set of ambiguous scanners for Theorem 1, a contradiction.
++
++By the fiber dimension theorem, times with an 18-dimensional incidence fiber form a set of dimension at most zero, hence a finite set. At every other time both scanner projections and their ten-position images have dimension at most 17. Restore the discarded nine-position exceptional set, whose dimension and image dimension are at most 17 by the inverse-chart argument. Definability makes these lower-dimensional sets nowhere dense in the scanner interior. Near an axial ray there is a transmitting regular patch, so the ten-position image has dimension 18. This proves the stated quantifiers. The formal proof obtains finiteness by local analytic isolation and compactness. Together with the fold this gives the sharp minimum of ten.
+ 
+ \clearpage
+@@ -843,4 +844,6 @@
+ 
+ {\small\raggedright \textbf{[BrGeMiVa2021]} P. Breiding, F. Gesmundo, M. Micha{\l}ek and N. Vannieuwenhoven. \textquotedblleft{}Algebraic compressed sensing.\textquotedblright{} Preprint (2021), Theorem 1.1. \href{https://arxiv.org/abs/2108.13208}{arXiv 2108.13208}\par}
++
++{\small\raggedright \textbf{[DrMi1996]} L. van den Dries and C. Miller. \textquotedblleft{}Geometric categories and o-minimal structures.\textquotedblright{} Duke Mathematical Journal 84, 497--540 (1996). \href{https://doi.org/10.1215/S0012-7094-96-08416-1}{10.1215/S0012-7094-96-08416-1}\par}
+ 
+ \clearpage\phantomsection\label{plate:1}\addcontentsline{toc}{section}{Plate 1. D1--D4   Constant-speed fits}
+@@ -892,5 +895,5 @@
+ {\large\color{Navy}\textbf{Plate 10. T4   Calibrated spot centers}\par}
+ \begin{center}\includegraphics[width=.985\linewidth,height=.822\textheight,keepaspectratio]{figures/plate10_T4.png}\end{center}
+-{\small Thorlabs [Th2017]. The same fitted optics are used in all four panels. The point RMS is 24.34 \(\mu\)m. The green segment spans the largest center-to-curve distance, approximately 116.86 \(\mu\)m. The scale bar is 100 \(\mu\)m.\par}
++{\small Thorlabs [Th2017]. The same fitted optics are used in all four panels. The point RMS is 24.34 \(\mu\)m. The green segment spans the largest center-to-curve distance, approximately 116.87 \(\mu\)m. The scale bar is 100 \(\mu\)m.\par}
+ 
+ \end{document}

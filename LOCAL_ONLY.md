@@ -1,18 +1,17 @@
-# What stays private
+# What is not on GitHub
 
-This folder and the [GitHub repository](https://github.com/jbabcanec/Risley_Prism) have the same layout and the same files. GitHub is public, so these stay on the authors' machines:
+The [GitHub repository](https://github.com/jbabcanec/Risley_Prism) is public. It has the same folders and files as the authors' folder, except for 5,667 files (16 GB) in these groups:
 
-| Kept here only | Why |
-|---|---|
-| `manuscript/`, `review/`, `archive/frozen-paper/`, `archive/optics-drafts/` and the audit of the paper in `research/full18/audit_2026_12_29/README.md` | The paper and its review, until it is submitted. On GitHub the first two folders hold a short note |
-| `docs/references/References/` and nine copied figures in `research/full18/realistic_shape_2026_12_22/` | Copyrighted works of others. The citations are in [REFERENCES.md](docs/references/REFERENCES.md) |
-| `archive/independent-axis/experiments/results/lisa_2026_*/` | Shared with us privately |
-| `archive/recovery/`, `archive/scratch/`, `archive/python-cache/` | Backups and scratch |
-| Large and generated data | Too big for Git. The main lists, with sizes and hashes, are [large-files.tsv](docs/storage/large-files.tsv) (647 files, 11.25 GB) and [LOCAL_OUTPUTS.tsv](research/full18/LOCAL_OUTPUTS.tsv) (12 files) |
-| Trained weights, data sets, build output and copied packages in `archive/` | Generated or not ours. About 700 files, 3.6 GB. Never on GitHub |
-| `.claude/`, `.codex-deps/`, `desktop.ini` | Settings of the programs on this computer |
+| Only in the authors' folder | Files | Size | Why |
+|---|---:|---:|---|
+| Raw results, training data, trained networks and build output in `archive/independent-axis/` and `research/full18/` | 784 | 15.0 GB | Too big for Git, or made by the code that is on GitHub. [large-files.tsv](docs/storage/large-files.tsv) (647 files, 11.25 GB) and [LOCAL_OUTPUTS.tsv](research/full18/LOCAL_OUTPUTS.tsv) (12 files) list sizes and hashes |
+| `archive/recovery/`, `archive/scratch/`, `archive/python-cache/` | 204 | 0.34 GB | Backups of the project and scratch files |
+| `.codex-deps/`, `.claude/`, `__pycache__/`, `desktop.ini`, Windows shortcuts and one copied Linux package | 4,424 | 0.26 GB | Programs, their caches and their settings |
+| `archive/independent-axis/experiments/results/lisa_2026_*/` | 159 | 0.22 GB | Shared with us privately |
+| `archive/frozen-paper/`, `archive/optics-drafts/` | 64 | 0.13 GB | Older drafts of the paper, December 1 to 24. The [current paper](manuscript/README.md) replaces them. Two files contain a copy of a published figure |
+| `docs/references/References/` and nine copied figures in `research/full18/realistic_shape_2026_12_22/` | 32 | 0.04 GB | Copyrighted works of others. The citations are in [REFERENCES.md](docs/references/REFERENCES.md) |
 
-[.gitignore](.gitignore) contains these rules, and [tools/mirror.py](tools/mirror.py) follows them.
+The paper has been on GitHub since December 30, 2026. [.gitignore](.gitignore) contains the rules above. [tools/mirror.py](tools/mirror.py) follows them and prints these counts every time it runs.
 
 ## Keeping GitHub equal to this folder
 
@@ -21,7 +20,7 @@ python -B tools/mirror.py PATH_TO_CLONE
 python -B tools/mirror.py PATH_TO_CLONE --commit "What changed"
 ```
 
-The first command lists the differences between this folder and a separate clone of the repository. The second also records them in the clone as one commit. Neither changes this folder and neither publishes anything. That takes a `git push` in the clone.
+The first command lists the differences between this folder and a separate clone of the repository, and counts the files that are only here. With `--kept` it also prints each of their names. The second also records them in the clone as one commit. Neither changes this folder and neither publishes anything. That takes a `git push` in the clone.
 
 **Do not run `git add`, `git clean`, `git restore` or `git pull` in this folder.** Its own Git index is older than the layout and shows the files moved on December 24 as missing.
 

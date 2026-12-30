@@ -26,33 +26,38 @@ FULL = ROOT / "research/full18"
 NUMERICS = ("independent_snell", "check_optical_limits", "interval_replay",
             "replay_vector", "alias_retest")
 
-# What may not be public. LOCAL_ONLY.md gives the reasons and .gitignore has the same rules.
-NOTE = ("# %s\n\nThis folder holds %s. It is private until the paper is submitted. "
-        "[What stays private](../LOCAL_ONLY.md) lists everything that is not on GitHub.\n\n"
-        "The [current work](../README.md) and the [proofs](../docs/proofs.md) are public.\n")
-NOTES = {"manuscript/README.md": NOTE % ("Manuscript", "the paper"),
-         "review/README.md": NOTE % ("Review", "the review of the paper")}
+# What may not be public, by reason. LOCAL_ONLY.md says more and .gitignore has the same rules.
 OLD = "archive/independent-axis/"
 FIGURES = "research/full18/realistic_shape_2026_12_22/"
-PRIVATE = (
-    "manuscript/", "review/", "archive/frozen-paper/", "archive/optics-drafts/",
-    "research/full18/audit_2026_12_29/README.md",
-    "archive/recovery/", "archive/scratch/", "archive/python-cache/",
-    "docs/references/References/",
-    FIGURES + "Field_Tests.html", *(f"{FIGURES}external/S{i}.png" for i in range(1, 5)),
-    *(f"{FIGURES}profile_data/panel{i}.png" for i in range(1, 5)),
-    OLD + "experiments/results/lisa_2026_",
-    OLD + "experiments/global_exclusion_continue_2026_11_01/runtime/",
-    ".claude/", ".codex-deps/",
-    # the same material under its names from before December 24
-    "00_START_HERE/", "paper_optics/", "resources/References/", "tmp/", "local_recovery/",
-    "experiments/results/lisa_2026_", "experiments/global_exclusion_continue_2026_11_01/runtime/",
-)
+REASONS = {
+    "older drafts of the paper": ("archive/frozen-paper/", "archive/optics-drafts/", "paper_optics/"),
+    "copyrighted works of others": (
+        "docs/references/References/", "resources/References/",
+        FIGURES + "Field_Tests.html", *(f"{FIGURES}external/S{i}.png" for i in range(1, 5)),
+        *(f"{FIGURES}profile_data/panel{i}.png" for i in range(1, 5))),
+    "shared with us privately": (OLD + "experiments/results/lisa_2026_", "experiments/results/lisa_2026_"),
+    "backups and scratch": ("archive/recovery/", "archive/scratch/", "archive/python-cache/",
+                            "00_START_HERE/", "tmp/", "local_recovery/"),
+    "programs and their settings": (
+        ".claude/", ".codex-deps/", OLD + "experiments/global_exclusion_continue_2026_11_01/runtime/",
+        "experiments/global_exclusion_continue_2026_11_01/runtime/"),
+}
+PRIVATE = tuple(start for starts in REASONS.values() for start in starts)
 
 
 def private(path):
-    """True for a path that may not be public. GitHub has a note under the two names in NOTES."""
-    return path.startswith(PRIVATE) and path not in NOTES
+    """True for a path that may not be public."""
+    return path.startswith(PRIVATE) or path.endswith((".lnk", "desktop.ini"))
+
+
+def reason(path):
+    """Why a file that .gitignore keeps here is not on GitHub."""
+    for why, starts in REASONS.items():
+        if path.startswith(starts):
+            return why
+    if path.endswith((".lnk", "desktop.ini", ".pyc")) or "/.claude/" in path:
+        return "programs and their settings"
+    return "large or generated data"
 
 
 def git(*args, data=None):
@@ -231,11 +236,7 @@ def audit(args):
     for path in sorted(index):
         if path in expected or private(path):
             errors.append(f"Private or large file indexed: {path}")
-    for path in sorted(index & NOTES.keys()):
-        if git("show", ":" + path).decode() != NOTES[path]:
-            errors.append(f"Private guide indexed: {path}")
-    probes = expected | {"review/README.md", "manuscript/README.md", "manuscript/edition/main.tex",
-                         "research/full18/audit_2026_12_29/README.md", FIGURES + "Field_Tests.html",
+    probes = expected | {"manuscript/Read the PDF.lnk", FIGURES + "Field_Tests.html",
                          FIGURES + "external/S1.png", FIGURES + "profile_data/panel1.png",
                          "archive/frozen-paper/main.tex", "tmp/review.bundle", "local_recovery/backup.zip",
                          "experiments/results/lisa_2026_12_24/private.csv",
@@ -250,15 +251,11 @@ def audit(args):
     ignored = {s.decode() for s in result.stdout.split(b"\0") if s}
     errors.extend(f"Missing ignore rule: {p}" for p in sorted(probes - ignored))
     report["ignore_checks"] = {"ignored": len(ignored), "expected": len(probes)}
+    report["working_paper"] = working_paper(errors)
     if args.local:
         report["large_outputs"] = inventory(large, ROOT, args.hash_large, errors)
         report["review_outputs"] = inventory(local, ROOT, True, errors)
         report["paper"] = paper(errors)
-        report["working_paper"] = working_paper(errors)
-        start = ROOT / "review/README.md"
-        report["private_index"] = start.is_file() and bool(start.read_text(encoding="utf-8-sig").strip())
-        if not report["private_index"]:
-            errors.append("Missing or empty private review index at review/README.md")
     report["errors"] = errors
     if args.json:
         print(json.dumps(report, indent=2))
@@ -274,7 +271,7 @@ def audit(args):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--local", action="store_true", help="require the authors' local outputs and paper")
+    parser.add_argument("--local", action="store_true", help="require the authors' local outputs and older drafts")
     parser.add_argument("--hash-large", action="store_true", help="read all historical outputs (11.25 GB)")
     parser.add_argument("--json", action="store_true")
     options = parser.parse_args()

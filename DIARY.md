@@ -13699,6 +13699,12 @@ The theorem is now Theorem 2 of the manuscript, with its steps in an appendix an
 
 ## 2026-12-30 - GitHub has the layout of this folder
 
-The moves of December 24 had never reached GitHub, so its main branch still showed the old folders. It now has the same folders and files as this one. [LOCAL_ONLY.md](LOCAL_ONLY.md) lists what stays private, and `tools/mirror.py` lists and records later differences. Links in this diary that lead into `manuscript/`, `review/` and `archive/recovery/` open only on the authors' machines.
+The moves of December 24 had never reached GitHub, so its main branch still showed the old folders. It now has the same folders and files as this one. [LOCAL_ONLY.md](LOCAL_ONLY.md) lists what is not there, and `tools/mirror.py` lists and records later differences. Links in this diary that lead into `archive/recovery/` open only on the authors' machines.
 
 `python -B tools/review.py --local` passed after the change: 964 frozen sources, 178 package inputs, both manuscript inventories, the saved Lean evidence, the regenerated fold certificate and one solver receipt. No Lean build and no search was repeated.
+
+## 2026-12-30 - The paper is public
+
+J. Babcanec decided that the paper is not kept off GitHub until submission, so that the results have a public date. The [manuscript folder](manuscript/README.md) now has the newest edition, *Unique identification of three-element Risley prism scanners from a single untimed scan*, with its proofs and sources, and the December 25 edition with its data and checks. The [review folder](review/README.md) and the [audit of December 29](research/full18/audit_2026_12_29/README.md) are public too. The paper has not been submitted and has not been peer reviewed.
+
+Still not on GitHub: the older drafts, copyrighted works of others, data shared with us privately, backups and scratch, and large or generated data. [LOCAL_ONLY.md](LOCAL_ONLY.md) gives the numbers.
