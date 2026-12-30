@@ -71,7 +71,7 @@ The proofs are written out in the [supplement](manuscript/edition_2026_12_30/sup
 
 ## What a scan with errors shows
 
-- The speeds, the bending by each prism and the order of the prisms come out well. In a test with 200 simulated scans the search found a verified setup for 193, with a median error of 0.06 percent in the bending.
+- The speeds, the bending by each prism and the order of the prisms come out well. In a test with 200 simulated scans a slower [blind search](research/full24/recover24_2026_12_29/README.md) found a verified setup for 193, with a median error of 0.06 percent in the bending.
 - The wedge angle and the glass index come out poorly, because a scan shows mainly their combined effect. It helps to send the laser in at an angle and off the axis, or to take the index from the glass catalogue.
 - The fitted scanners still point correctly, also at prism angles that did not occur in the scan. In that test this held whenever every prism, and every pair relative to each other, had made at least half a turn.
 - One model with catalogue prisms and six fitted numbers describes four measured scans of a bench with two prisms. The root-mean-square distance is 0.9 percent of the scan radius.
@@ -79,7 +79,7 @@ The proofs are written out in the [supplement](manuscript/edition_2026_12_30/sup
 ## Limits
 
 - The solver is for three prisms. It needs the spots in order and equally spaced in time. The theorem for unknown times comes without a solver.
-- The solver has been tested on a few setups, not on a large random set.
+- The solver has been tested on a few setups, not on a large random set. The test with 200 scans used the blind search.
 - It starts from the three largest circles in the pattern. A prism so weak that its circle is smaller than the fine structure made by the other two is misread.
 - Both ends of every range are proved to fit. That no setup lies outside a range is not proved.
 - The theorems are about exact spots. With errors, the ranges say what a scan fixes.
