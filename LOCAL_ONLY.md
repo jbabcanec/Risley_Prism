@@ -4,12 +4,12 @@ The [GitHub repository](https://github.com/jbabcanec/Risley_Prism) is public. It
 
 | Only in the authors' folder | Files | Size | Why |
 |---|---:|---:|---|
-| Raw results, training data, trained networks and build output in `archive/independent-axis/` and `research/full18/` | 784 | 15.0 GB | Too big for Git, or made by the code that is on GitHub. [large-files.tsv](docs/storage/large-files.tsv) (647 files, 11.25 GB) and [LOCAL_OUTPUTS.tsv](research/full18/LOCAL_OUTPUTS.tsv) (12 files) list sizes and hashes |
+| Raw results, training data, trained networks and build output in `archive/independent-axis/` and `archive/full18/` | 784 | 15.0 GB | Too big for Git, or made by the code that is on GitHub. [large-files.tsv](docs/storage/large-files.tsv) (647 files, 11.25 GB) and [LOCAL_OUTPUTS.tsv](archive/full18/research/full18/LOCAL_OUTPUTS.tsv) (12 files) list sizes and hashes |
 | `archive/recovery/`, `archive/scratch/`, `archive/python-cache/` | 204 | 0.34 GB | Backups of the project and scratch files |
 | `.codex-deps/`, `.claude/`, `__pycache__/`, `desktop.ini`, Windows shortcuts and one copied Linux package | 4,424 | 0.26 GB | Programs, their caches and their settings |
 | `archive/independent-axis/experiments/results/lisa_2026_*/` | 159 | 0.22 GB | Shared with us privately |
 | `archive/frozen-paper/`, `archive/optics-drafts/` | 64 | 0.13 GB | Older drafts of the paper, December 1 to 24. The [current paper](manuscript/README.md) replaces them. Two files contain a copy of a published figure |
-| `docs/references/References/` and nine copied figures in `research/full18/realistic_shape_2026_12_22/` | 32 | 0.04 GB | Copyrighted works of others. The citations are in [REFERENCES.md](docs/references/REFERENCES.md) |
+| `docs/references/References/` and nine copied figures in `archive/full18/research/full18/realistic_shape_2026_12_22/` | 32 | 0.04 GB | Copyrighted works of others. The citations are in [REFERENCES.md](docs/references/REFERENCES.md) |
 
 The paper has been on GitHub since December 30, 2026. [.gitignore](.gitignore) contains the rules above. [tools/mirror.py](tools/mirror.py) follows them and prints these counts every time it runs.
 
@@ -26,4 +26,4 @@ The first command lists the differences between this folder and a separate clone
 
 ## Generated files
 
-The list of large files uses the path names from before December 24. The 643 entries that begin with `experiments/` are now under `archive/independent-axis/`. Four entries in `research/` did not move. `python -B tools/audit_repository.py --local --hash-large` reads all of them and may download them from Dropbox first.
+Both lists use the path names of the time when they were written. Names that begin with `experiments/` are now under `archive/independent-axis/`. Names that begin with `research/` are under `archive/full18/`. `python -B tools/audit_repository.py --local --hash-large` reads all of them and may download them from Dropbox first.

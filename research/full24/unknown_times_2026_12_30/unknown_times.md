@@ -6,7 +6,7 @@ December 30, 2026. Written proof. It has not been checked in Lean or by anyone o
 
 Theorem A is Theorem 2 of the manuscript. Corollary B and Proposition C are the statements about arcs and about 21 positions that follow it there. Proposition D completes the proof of Theorem 1 of the manuscript.
 
-This note extends an argument of December 13 ([untimed_exact.md](../clock_invariance_2026_12_13/untimed_exact.md), [arcs.md](../clock_invariance_2026_12_13/arcs.md)), which covers prisms with square entrance faces and requires 17 spots. The additional ingredient for general wedges is the Rigidity Theorem of the note [general_wedge_proof.md](../audit_2026_12_29/general_wedge_proof.md), called the *general note* below. Its model, notation and Theorem 8.1 are used as they stand.
+This note extends an argument of December 13 ([untimed_exact.md](../../../archive/full18/research/full18/clock_invariance_2026_12_13/untimed_exact.md), [arcs.md](../../../archive/full18/research/full18/clock_invariance_2026_12_13/arcs.md)), which covers prisms with square entrance faces and requires 17 spots. The additional ingredient for general wedges is the Rigidity Theorem of the note [general_wedge_proof.md](../audit_2026_12_29/general_wedge_proof.md), called the *general note* below. Its model, notation and Theorem 8.1 are used as they stand.
 
 ## 0. Statements
 
@@ -161,7 +161,7 @@ Two further checks are not used in the proof. They test its predictions at one s
 
 ## 8. Scope and limitations
 
-1. The results concern exact spots and include no error bound. With errors and unbounded time intervals between spots the compatible rates are dense, so the rates are not determined ([free_times.md](../clock_invariance_2026_12_13/free_times.md)).
+1. The results concern exact spots and include no error bound. With errors and unbounded time intervals between spots the compatible rates are dense, so the rates are not determined ([free_times.md](../../../archive/full18/research/full18/clock_invariance_2026_12_13/free_times.md)).
 2. The proof is not constructive. The solver of [direct24_2026_12_30](../direct24_2026_12_30/README.md) requires spots in known order and equally spaced in time.
 3. Patterns that close exactly, with rates in integer ratios, belong to the exceptional set.
 4. The times are in general position. Equally spaced times are a special case that Theorem A does not cover. For consecutive exposures in known order the general note applies, with the same times for the competing setup.

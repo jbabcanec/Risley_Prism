@@ -14,7 +14,7 @@ from matplotlib.collections import LineCollection
 from matplotlib.patches import Polygon
 
 HERE = Path(__file__).resolve().parent
-SOLVER = HERE.parents[1] / "research/full18/solver24_2026_12_30"
+SOLVER = HERE.parents[1] / "research/full24/solver24_2026_12_30"
 sys.path.insert(0, str(SOLVER))
 from risley.model import spots                            # noqa: E402
 

@@ -29,7 +29,7 @@ A ray carries the momentum $(q,Z)$: its direction times the index of the medium.
 P=Z-s\cdot q,\qquad D=1+s\cdot s,\qquad E=\sqrt{P^2+D\,(m'^2-m^2)},\qquad \mu=\frac{m'^2-m^2}{P+E}.
 ```
 
-The refracted ray has momentum $(q-\mu s,\ Z+\mu)$. The light passes if $P$, the number under the root and the new $Z$ are positive and the ray moves forward between faces. [`risley/model.py`](../research/full18/solver24_2026_12_30/risley/model.py) is this law applied six times.
+The refracted ray has momentum $(q-\mu s,\ Z+\mu)$. The light passes if $P$, the number under the root and the new $Z$ are positive and the ray moves forward between faces. [`risley/model.py`](../research/full24/solver24_2026_12_30/risley/model.py) is this law applied six times.
 
 ## Effects not modeled
 

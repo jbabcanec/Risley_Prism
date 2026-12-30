@@ -1,7 +1,7 @@
 """Typeset the two proof notes as supplement.tex.
 
 Run from this folder: python -B make_supplement.py
-Master copies, both under research/full18:
+Master copies, both under research/full24:
     Note 1  audit_2026_12_29/general_wedge_proof.md        Theorem 1 of the paper
     Note 2  unknown_times_2026_12_30/unknown_times.md      Theorem 2, and the last step of Theorem 1
 The converter handles exactly the markdown the notes use: two heading levels, bold, italics,
@@ -13,7 +13,7 @@ import re
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-FULL = HERE.parents[1] / "research" / "full18"
+FULL = HERE.parents[1] / "research" / "full24"
 OUT = HERE / "supplement.tex"
 
 GENERAL = "[general_wedge_proof.md](../audit_2026_12_29/general_wedge_proof.md)"
@@ -260,7 +260,7 @@ def main():
 
 {\small\raggedright L. van den Dries and C. Miller. \textquotedblleft{}Geometric categories and o-minimal structures.\textquotedblright{} Duke Mathematical Journal 84, 497--540 (1996). \href{https://doi.org/10.1215/S0012-7094-96-08416-1}{10.1215/S0012-7094-96-08416-1}\par}
 
-{\small\raggedright The scripts, logs and earlier notes named here are under \texttt{research/full18} of the project archive. Note 1 uses the folders \texttt{audit\_2026\_12\_29} and \texttt{units\_2026\_12\_30}. Note 2 uses \texttt{units\_2026\_12\_30}, \texttt{unknown\_times\_2026\_12\_30}, \texttt{clock\_invariance\_2026\_12\_13} and \texttt{direct24\_2026\_12\_30}.\par}
+{\small\raggedright The scripts, logs and earlier notes named here are in the repository \url{https://github.com/jbabcanec/Risley_Prism}. Note 1 uses the folders \texttt{audit\_2026\_12\_29} and \texttt{units\_2026\_12\_30} under \texttt{research/full24}. Note 2 uses \texttt{units\_2026\_12\_30}, \texttt{unknown\_times\_2026\_12\_30} and \texttt{direct24\_2026\_12\_30} there, and \texttt{clock\_invariance\_2026\_12\_13} under \texttt{archive/full18/research/full18}.\par}
 """
     OUT.write_text(PREAMBLE + "\n" + body + "\n" + refs + "\n\\end{document}\n", encoding="utf-8")
     print("wrote", OUT, len(body), "characters")

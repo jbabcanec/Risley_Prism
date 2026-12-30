@@ -4,7 +4,7 @@
 
 ## Working set
 
-Use `research/full18/` for the coupled model and `tools/` for checks. [`manuscript/`](../manuscript/README.md) holds the paper and `review/` says how to check it. GitHub has the same folders. [What is not on GitHub](../LOCAL_ONLY.md) lists the differences. Open the editor workspace for a scoped search. The archive keeps the earlier models together. Opening their data may download it from Dropbox.
+Use `research/full24/` for the current model and `tools/` for checks. [`manuscript/`](../manuscript/README.md) holds the paper and `review/` says how to check it. GitHub has the same folders. [What is not on GitHub](../LOCAL_ONLY.md) lists the differences. Open the editor workspace for a scoped search. The archive keeps the earlier models together. Opening their data may download it from Dropbox.
 
 ## Contents of the folders
 
@@ -12,11 +12,9 @@ The [path map](storage/paths.tsv) gives the original and current locations.
 
 | Folder | What it holds |
 |---|---|
-| [Timed identification and sample counts](../research/full18/finite_2026_12_24/README.md) | Lean proofs of optical rigidity, generic global identification from 17 positions, the sharp minimum of ten and finite exceptional times. Includes the verification evidence and replay commands. |
-| [Coupled feasibility solver](../research/full18/realizability_2026_12_22/engine/README.md) | [Command line](../research/full18/solve_scan.py), exact witness replay, whole-prior rejection, controlled timings and 162 mm disk proof. |
-| `research/full18/` | Current work on the coupled vector Snell model with all 18 numbers unknown. Its `README.md` and `REPORT.md` are the guide. One dated folder per study, listed below. |
+| [`research/full24/`](../research/full24/README.md) | Current work: three prisms with both faces tilted, 24 unknowns. One dated folder per study, listed below. |
+| [`archive/full18/`](../archive/full18/README.md) | Closed: first faces square to the axis, 18 unknowns. Holds the [Lean proofs](../archive/full18/research/full18/finite_2026_12_24/README.md) of the timing theorems, the [feasibility solver](../archive/full18/research/full18/realizability_2026_12_22/engine/README.md) with its [command line](../archive/full18/research/full18/solve_scan.py), the [report](../archive/full18/research/full18/REPORT.md) of October 3 and the package [`risley_lattice`](../archive/full18/risley_lattice/README.md) (speeds, angles, `solve9`, `solve18`, validated arithmetic). |
 | `archive/independent-axis/experiments/` | Reproducible batteries and studies for the frequency lattice method and the September to November 2026 closure work. Dated folders hold one study each; `results/` holds their outputs. |
-| `risley_lattice/` | The frequency lattice package (speeds, angles, `solve9`, `solve18`) and the validated arithmetic and certificate modules built on it. |
 | `archive/independent-axis/formal/` | Earlier Lean 4 proofs of certificate logic, model algebra and generated certificate instances. The build lives outside Dropbox (see `archive/independent-axis/formal/README.md`). |
 | `tools/` | [Review command](../tools/review.py), [evidence audit](../tools/audit_repository.py) and [archive input reconstruction](../tools/prepare_scan_bundle.py). |
 | `archive/optics-drafts/`, `archive/frozen-paper/` | Earlier drafts of the paper. Not on GitHub. |
@@ -26,7 +24,18 @@ The [path map](storage/paths.tsv) gives the original and current locations.
 | `docs/references/` | Reference list (`REFERENCES.md`), the MATLAB model and early notes. |
 | `archive/galleries/` | Example galleries. |
 
-### `research/full18/`, by date
+### `research/full24/`, by date
+
+| Folder | Study |
+|---|---|
+| [`audit_2026_12_29`](../research/full24/audit_2026_12_29/general_wedge_proof.md) | Prisms with two tilted faces: written proof for 23 consecutive exposures, with its certificates and checks |
+| [`recover24_2026_12_29`](../research/full24/recover24_2026_12_29/README.md) | Blind search for all 24 unknowns, run once on 200 random scans |
+| [`direct24_2026_12_30`](../research/full24/direct24_2026_12_30/README.md) | Which combinations of the 24 numbers a scan shows, and a direct solver built on them |
+| [`solver24_2026_12_30`](../research/full24/solver24_2026_12_30/README.md) | That solver as a package with examples and tests |
+| [`units_2026_12_30`](../research/full24/units_2026_12_30/README.md) | The results and certificates in pure numbers |
+| [`unknown_times_2026_12_30`](../research/full24/unknown_times_2026_12_30/README.md) | Written proof for 23 spots at unknown times and in unknown order |
+
+### `archive/full18/research/full18/`, by date
 
 | Folder | Study |
 |---|---|
@@ -41,21 +50,15 @@ The [path map](storage/paths.tsv) gives the original and current locations.
 | `blind_full_prior_2026_12_01` | Blind recovery of all 18 numbers over realistic ranges; the real scans |
 | `proof_search_2026_12_03` | Proof search on the measured limaçon scan, fixed test in `TARGET.md`; still open |
 | `two_screen_2026_12_03` | A second scan with the detector moved back: model check and a measurement plan |
-| [`passive_uniqueness_2026_12_13`](../research/full18/passive_uniqueness_2026_12_13/README.md) | Generic one-screen identification, rational optical reconstruction, clock dependence and sample counts |
-| [`positive_majorant_2026_12_13`](../research/full18/positive_majorant_2026_12_13/README.md) | Uniform angular spectrum and speed exclusions over the December prior |
-| [`clock_invariance_2026_12_13`](../research/full18/clock_invariance_2026_12_13/README.md) | Solvability and uniqueness when times, clock rate or point order are missing |
-| [December 24 proof chain](../research/full18/finite_2026_12_24/README.md) | Global verification, optical rigidity, alignment and finite exceptional times |
-| [`geometry_2026_12_25`](../research/full18/geometry_2026_12_25/README.md) | Timed inversion with unknown prism thicknesses |
-| [`audit_2026_12_29`](../research/full18/audit_2026_12_29/general_wedge_proof.md) | Prisms with two tilted faces: written proof for 23 consecutive exposures, with its certificates and checks |
-| [`recover24_2026_12_29`](../research/full18/recover24_2026_12_29/README.md) | Blind search for all 24 unknowns, run once on 200 random scans |
-| [`direct24_2026_12_30`](../research/full18/direct24_2026_12_30/README.md) | Which combinations of the 24 numbers a scan shows, and a direct solver built on them |
-| [`solver24_2026_12_30`](../research/full18/solver24_2026_12_30/README.md) | That solver as a package with examples and tests |
-| [`units_2026_12_30`](../research/full18/units_2026_12_30/README.md) | The results and certificates in pure numbers |
-| [`unknown_times_2026_12_30`](../research/full18/unknown_times_2026_12_30/README.md) | Written proof for 23 spots at unknown times and in unknown order |
+| [`passive_uniqueness_2026_12_13`](../archive/full18/research/full18/passive_uniqueness_2026_12_13/README.md) | Generic one-screen identification, rational optical reconstruction, clock dependence and sample counts |
+| [`positive_majorant_2026_12_13`](../archive/full18/research/full18/positive_majorant_2026_12_13/README.md) | Uniform angular spectrum and speed exclusions over the December prior |
+| [`clock_invariance_2026_12_13`](../archive/full18/research/full18/clock_invariance_2026_12_13/README.md) | Solvability and uniqueness when times, clock rate or point order are missing |
+| [December 24 proof chain](../archive/full18/research/full18/finite_2026_12_24/README.md) | Global verification, optical rigidity, alignment and finite exceptional times |
+| [`geometry_2026_12_25`](../archive/full18/research/full18/geometry_2026_12_25/README.md) | Timed inversion with unknown prism thicknesses |
 
-See the [December study index](../research/full18/DECEMBER.md) for the initial 14 studies,
+See the [December study index](../archive/full18/research/full18/DECEMBER.md) for the initial 14 studies,
 including the December 22 geometry and feasibility work and the December 23
-wedge-count proofs. The [command-line entry point](../research/full18/solve_scan.py)
+wedge-count proofs. The [command-line entry point](../archive/full18/research/full18/solve_scan.py)
 runs the coupled feasibility solver.
 
 ### `archive/independent-axis/experiments/`, dated folders
@@ -86,13 +89,13 @@ runs the coupled feasibility solver.
 | December 3, 2026 | Proof search on the limaçon (still open). Model check of a second scan at a second detector distance: it pins the screen distance, not glass against wedge angle for 4 degree wedges. |
 | December 13, 2026 | A proof of generic global identification from seventeen exact positions on the original clock, with a sharp minimum of ten exposures for a designed schedule. Separate uniform spectral and cancellation bounds cover the December ranges. |
 | December 22, 2026 | Feasibility engine, blind and unordered scans, and tests of the effect of the observation window. |
-| December 23, 2026 | Two active wedges suffice for all twelve decoded drawings under the stated model. The lower bound holds through 5% in the comparison class. See the [proof scope](../research/full18/end_to_end_2026_12_23/README.md). |
+| December 23, 2026 | Two active wedges suffice for all twelve decoded drawings under the stated model. The lower bound holds through 5% in the comparison class. See the [proof scope](../archive/full18/research/full18/end_to_end_2026_12_23/README.md). |
 | December 24, 2026 | Indexed the studies, separated review outputs from proof inputs and checked the frozen sources. |
-| December 29, 2026 | Both faces of every prism may be tilted, which makes 24 unknowns. [Written proof](../research/full18/audit_2026_12_29/general_wedge_proof.md) that 23 consecutive exact positions determine almost every setup. A [blind search](../research/full18/recover24_2026_12_29/README.md) found verified fits for 193 of 200 simulated scans with errors. |
-| December 30, 2026 | [Written proof](../research/full18/unknown_times_2026_12_30/unknown_times.md) that 23 exact positions also determine almost every setup when their times and their order are unknown, up to an affine change of time. [Results in pure numbers](../research/full18/units_2026_12_30/README.md). [Direct solver](../research/full18/solver24_2026_12_30/README.md) for all 24 unknowns, tested on a few setups. The [paper](../manuscript/README.md) goes on GitHub. |
+| December 29, 2026 | Both faces of every prism may be tilted, which makes 24 unknowns. [Written proof](../research/full24/audit_2026_12_29/general_wedge_proof.md) that 23 consecutive exact positions determine almost every setup. A [blind search](../research/full24/recover24_2026_12_29/README.md) found verified fits for 193 of 200 simulated scans with errors. |
+| December 30, 2026 | [Written proof](../research/full24/unknown_times_2026_12_30/unknown_times.md) that 23 exact positions also determine almost every setup when their times and their order are unknown, up to an affine change of time. [Results in pure numbers](../research/full24/units_2026_12_30/README.md). [Direct solver](../research/full24/solver24_2026_12_30/README.md) for all 24 unknowns, tested on a few setups. The [paper](../manuscript/README.md) goes on GitHub. The studies with 18 unknowns move to the archive. |
 
 ## Status
 
-For three prisms with both faces tilted, 23 exact positions on one calibrated screen determine almost every setup, at consecutive exposures or at unknown times. In the second case an affine change of time remains undetermined. When the entrance faces are perpendicular to the axis, 17 consecutive exposures suffice, and ten is the smallest number when the times can be chosen ([timed theorems](../research/full18/finite_2026_12_24/README.md), checked by Lean). The smallest number of consecutive exposures remains open in both cases. The [guide to the proofs](proofs.md) gives the exact conditions.
+For three prisms with both faces tilted, 23 exact positions on one calibrated screen determine almost every setup, at consecutive exposures or at unknown times. In the second case an affine change of time remains undetermined. When the entrance faces are perpendicular to the axis, 17 consecutive exposures suffice, and ten is the smallest number when the times can be chosen ([timed theorems](../archive/full18/research/full18/finite_2026_12_24/README.md), checked by Lean). The smallest number of consecutive exposures remains open in both cases. The [guide to the proofs](proofs.md) gives the exact conditions.
 
-The [compatible-set inverse](../research/full18/REPORT.md) is constructive in principle. A practical complete search across the full prior remains open. Noise can leave widely separated scanner settings compatible with the same record. Programmable reproduction has its own [decoded-mask evidence](../research/full18/end_to_end_2026_12_23/README.md).
+The [compatible-set inverse](../archive/full18/research/full18/REPORT.md) is constructive in principle. A practical complete search across the full prior remains open. Noise can leave widely separated scanner settings compatible with the same record. Programmable reproduction has its own [decoded-mask evidence](../archive/full18/research/full18/end_to_end_2026_12_23/README.md).

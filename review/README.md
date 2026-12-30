@@ -1,6 +1,6 @@
 # Checking the paper
 
-The newest edition is that of [December 29](../manuscript/edition_2026_12_29/README.md). Its page lists every change, the status of each statement and what was not done. The [audit](../research/full18/audit_2026_12_29/README.md) gives the reasons and the evidence.
+The newest edition is that of [December 29](../manuscript/edition_2026_12_29/README.md). Its page lists every change, the status of each statement and what was not done. The [audit](../research/full24/audit_2026_12_29/README.md) gives the reasons and the evidence.
 
 The rest of this page is about the [December 25 edition](../manuscript/README.md#edition-of-december-25-2026), *Identifying three rotating Risley prisms from one screen*. Theorem and table numbers here are those of that edition. The [revision notes](Manuscript-review.md) explain what changed in it on December 25 and what its proofs cover.
 
@@ -12,15 +12,15 @@ Start at [CLAUDE.md](../CLAUDE.md), which lists the questions to try to falsify.
 python -B tools/review.py --numerics
 ```
 
-It checks the preserved sources, the files of the December 25 edition, the recorded Lean evidence and one solver receipt, and reruns five numerical checks on the saved data. It leaves the original blind timeout in the denominator. For a fresh Lean compilation use the [separate build instructions](../research/full18/finite_2026_12_24/README.md).
+It checks the preserved sources, the files of the December 25 edition, the recorded Lean evidence and one solver receipt, and reruns five numerical checks on the saved data. It leaves the original blind timeout in the denominator. For a fresh Lean compilation use the [separate build instructions](../archive/full18/research/full18/finite_2026_12_24/README.md).
 
 | Check | Start from the source | Compare against |
 |---|---|---|
-| Physics and the 18 parameters | [Table 2](../research/full18/alignment_2026_12_24/TableTwo.lean) · [Optical rigidity](../research/full18/rigidity_2026_12_24/FlowRigidity.lean) | [Independent ray trace](../manuscript/edition/checks/independent_snell.py) |
-| 17 consecutive positions | [Theorem 1](../research/full18/alignment_2026_12_24/TheoremOne.lean) | [Half-rate bound](../research/full18/rigidity_2026_12_24/WideClock.lean) · [Aliasing example](../manuscript/edition/checks/alias_retest.py) |
-| Ten designable positions | [Theorem 2](../research/full18/finite_2026_12_24/VerifiedTiming.lean) | [Quantifiers and proof routes](../manuscript/edition/Verification.md) |
+| Physics and the 18 parameters | [Table 2](../archive/full18/research/full18/alignment_2026_12_24/TableTwo.lean) · [Optical rigidity](../archive/full18/research/full18/rigidity_2026_12_24/FlowRigidity.lean) | [Independent ray trace](../manuscript/edition/checks/independent_snell.py) |
+| 17 consecutive positions | [Theorem 1](../archive/full18/research/full18/alignment_2026_12_24/TheoremOne.lean) | [Half-rate bound](../archive/full18/research/full18/rigidity_2026_12_24/WideClock.lean) · [Aliasing example](../manuscript/edition/checks/alias_retest.py) |
+| Ten designable positions | [Theorem 2](../archive/full18/research/full18/finite_2026_12_24/VerifiedTiming.lean) | [Quantifiers and proof routes](../manuscript/edition/Verification.md) |
 | Numerical claims | [Input tables](../manuscript/edition/data/) · [Scripts and logs](../manuscript/edition/checks/) | [Prior audit](../manuscript/edition/Audit.md) · [Changes through December 24](../manuscript/edition/checks/manuscript.diff) |
-| Existence and reproduction | [Solver](../research/full18/solve_scan.py) · [Example receipt](../research/full18/realizability_2026_12_22/engine/example_receipt.json) | [Twelve decoded drawings](../research/full18/end_to_end_2026_12_23/README.md) |
+| Existence and reproduction | [Solver](../archive/full18/research/full18/solve_scan.py) · [Example receipt](../archive/full18/research/full18/realizability_2026_12_22/engine/example_receipt.json) | [Twelve decoded drawings](../archive/full18/research/full18/end_to_end_2026_12_23/README.md) |
 
 ## Editing
 

@@ -4,7 +4,7 @@ A scan does not show the 24 numbers of a setup one by one. It shows certain comb
 
 ## Three layers
 
-One spinning wedge draws a circle. Three wedges draw three circles added together, plus fine structure, because each prism receives a beam the earlier ones have already bent. Taking the pattern apart into its frequencies shows both. This is the scan in [examples/exact.csv](../research/full18/solver24_2026_12_30/examples/exact.csv):
+One spinning wedge draws a circle. Three wedges draw three circles added together, plus fine structure, because each prism receives a beam the earlier ones have already bent. Taking the pattern apart into its frequencies shows both. This is the scan in [examples/exact.csv](../research/full24/solver24_2026_12_30/examples/exact.csv):
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/layers-dark.png">
@@ -29,7 +29,7 @@ and through $1/n$, but only in terms that are multiplied by the direction the be
 
 So more glass with less wedge draws almost the same pattern. In the example scan each glass can be set to 1.45 or to 1.55, in any combination, and the other 21 numbers can be adjusted until no coordinate is off by more than 0.0013 thicknesses. The errors in `noisy.csv` are larger than that.
 
-**What to do on a bench.** Send the laser in at an angle and off the axis. [examples/noisy_tilted_laser.csv](../research/full18/solver24_2026_12_30/examples/noisy_tilted_laser.csv) is the same three prisms with the same errors and the laser tilted by 10 degrees and moved off the axis by 8/3 thicknesses:
+**What to do on a bench.** Send the laser in at an angle and off the axis. [examples/noisy_tilted_laser.csv](../research/full24/solver24_2026_12_30/examples/noisy_tilted_laser.csv) is the same three prisms with the same errors and the laser tilted by 10 degrees and moved off the axis by 8/3 thicknesses:
 
 | Glass | True value | Laser near the axis | Laser tilted |
 |---|---:|---:|---:|
@@ -52,4 +52,4 @@ Each step solves one linear least-squares problem, the way a calculator finds a 
 
 ## Spots with errors
 
-If every coordinate is known to within a tolerance, the answer is the whole set of setups that stay within it. [`risley/ranges.py`](../research/full18/solver24_2026_12_30/risley/ranges.py) walks to both ends of that set for each number, one linear program per step. Each end is an explicit setup, and [`risley/check.py`](../research/full18/solver24_2026_12_30/risley/check.py) proves with interval arithmetic that it fits. The true range is therefore at least as wide as the one printed. That it is not wider is not proved.
+If every coordinate is known to within a tolerance, the answer is the whole set of setups that stay within it. [`risley/ranges.py`](../research/full24/solver24_2026_12_30/risley/ranges.py) walks to both ends of that set for each number, one linear program per step. Each end is an explicit setup, and [`risley/check.py`](../research/full24/solver24_2026_12_30/risley/check.py) proves with interval arithmetic that it fits. The true range is therefore at least as wide as the one printed. That it is not wider is not proved.

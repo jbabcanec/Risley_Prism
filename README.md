@@ -16,11 +16,10 @@ Both faces of every prism may be tilted. That makes 24 unknowns: three speeds, t
 | Folder | Contents |
 |---|---|
 | [manuscript](manuscript/) | The paper: PDF, proofs, LaTeX source, figures and the edition of December 25 |
-| [research](research/full18/) | The current work: [solver](research/full18/solver24_2026_12_30/), [proofs](docs/proofs.md) and one dated folder per study |
+| [research](research/full24/) | The current work on all 24 unknowns: [solver](research/full24/solver24_2026_12_30/), [proofs](docs/proofs.md) and one dated folder per study |
 | [docs](docs/) | [Model](docs/model.md), [method](docs/method.md), [proofs](docs/proofs.md), [timeline](docs/timeline.md) and the collected notes |
-| [risley_lattice](risley_lattice/) | The arithmetic package that several studies use |
 | [tools](tools/) | The review command |
-| [archive](archive/) | Earlier models, experiments and galleries |
+| [archive](archive/) | Closed work: the case of [18 unknowns](archive/full18/), earlier models, experiments and galleries |
 | [review](review/) | How to check the paper |
 
 [Research diary](DIARY.md) · [What is not on GitHub](LOCAL_ONLY.md)
@@ -30,8 +29,8 @@ Both faces of every prism may be tilted. That makes 24 unknowns: three speeds, t
 ```sh
 git clone --depth 1 --filter=blob:none --sparse https://github.com/jbabcanec/Risley_Prism.git
 cd Risley_Prism
-git sparse-checkout set research/full18/solver24_2026_12_30
-cd research/full18/solver24_2026_12_30
+git sparse-checkout set research/full24/solver24_2026_12_30
+cd research/full24/solver24_2026_12_30
 pip install -r requirements.txt
 python -m risley examples/exact.csv
 ```
@@ -53,7 +52,7 @@ All 24 numbers come back in about a second. A separate interval calculation then
   exact check: every coordinate within 1.1e-13
 ```
 
-Real spots carry errors, and then many setups fit. The answer becomes a range for each number. The [solver guide](research/full18/solver24_2026_12_30/) shows how, and how to use your own spots.
+Real spots carry errors, and then many setups fit. The answer becomes a range for each number. The [solver guide](research/full24/solver24_2026_12_30/) shows how, and how to use your own spots.
 
 ## What is proved
 
@@ -65,7 +64,7 @@ Real spots carry errors, and then many setups fit. The answer becomes a range fo
 | First faces square to the axis (18 unknowns) | 10, at suitably chosen times | Yes, for almost every setup. No smaller number works |
 | First faces square to the axis (18 unknowns) | 9, at any times | No. Some patterns are drawn by two different setups |
 
-The first two lines have written proofs ([consecutive exposures](research/full18/audit_2026_12_29/general_wedge_proof.md), [unknown times](research/full18/unknown_times_2026_12_30/unknown_times.md)) whose computed steps are certified by interval arithmetic. The other three are checked by the [Lean](https://lean-lang.org) proof assistant. At consecutive exposures no prism may turn half a turn or more from one exposure to the next.
+The first two lines have written proofs ([consecutive exposures](research/full24/audit_2026_12_29/general_wedge_proof.md), [unknown times](research/full24/unknown_times_2026_12_30/unknown_times.md)) whose computed steps are certified by interval arithmetic. The other three are checked by the [Lean](https://lean-lang.org) proof assistant. At consecutive exposures no prism may turn half a turn or more from one exposure to the next.
 
 "Almost every" has an exact meaning: the setups left out form a set of lower dimension, like a line on a sheet of paper, or a countable collection of such sets. A beam that runs exactly along the rotation axis is one of them. The [guide to the proofs](docs/proofs.md) gives the exact conditions and shows how to check them.
 

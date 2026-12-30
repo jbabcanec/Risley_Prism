@@ -55,8 +55,8 @@ def pack(sources):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1],
-                        help="checkout root (defaults to the parent of tools/)")
+    parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1] / "archive/full18",
+                        help="folder that holds research/full18 (defaults to archive/full18)")
     parser.add_argument("--check", action="store_true",
                         help="verify checkout sources without writing an archive")
     args = parser.parse_args()

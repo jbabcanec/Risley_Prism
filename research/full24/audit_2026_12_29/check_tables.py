@@ -11,8 +11,8 @@ from pathlib import Path
 
 import numpy as np
 
-ROOT = Path(__file__).resolve().parents[1]
-STUDY = ROOT / "blind_full_prior_2026_12_01"
+ROOT = Path(__file__).resolve().parents[3]
+STUDY = ROOT / "archive" / "full18" / "research" / "full18" / "blind_full_prior_2026_12_01"
 
 
 def errors(row):

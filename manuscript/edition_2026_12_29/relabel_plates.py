@@ -2,7 +2,7 @@
 
 The curves are not touched. Input: the December 25 plates in manuscript/edition/figures. The labels
 under the panels are painted over and written again in the same font, size, color and place. The
-percentages come from research/full18/units_2026_12_30/drawing_percent.json, rounded up, because
+percentages come from research/full24/units_2026_12_30/drawing_percent.json, rounded up, because
 they are upper bounds.
 
     python -B relabel_plates.py
@@ -15,7 +15,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 HERE = Path(__file__).resolve().parent
 OLD = HERE.parent / "edition" / "figures"
-PERCENT = json.loads((HERE.parents[1] / "research" / "full18" / "units_2026_12_30" / "drawing_percent.json").read_text(encoding="utf-8"))
+PERCENT = json.loads((HERE.parents[1] / "research" / "full24" / "units_2026_12_30" / "drawing_percent.json").read_text(encoding="utf-8"))
 FONT = {False: "C:/Windows/Fonts/times.ttf", True: "C:/Windows/Fonts/timesbd.ttf"}
 
 

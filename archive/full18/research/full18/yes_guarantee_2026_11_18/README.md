@@ -1,6 +1,6 @@
 # Finding a compatible scanner over a full-turn stock range
 
-A timed workpiece gives a position and an inclusive tolerance at each exposure. The solver returns an executable scanner description in native angle coordinates. One scanner must pass every original observation and all six sampled face apertures. It can differ from the hardware that made the pattern. The fast search can miss. The complete command decides the same physical question, including exact contact, with unbounded practical running time. [Manuscript source](manuscript.tex) · [PDF](../../../archive/galleries/pdf/stock-scanner-feasibility.pdf)
+A timed workpiece gives a position and an inclusive tolerance at each exposure. The solver returns an executable scanner description in native angle coordinates. One scanner must pass every original observation and all six sampled face apertures. It can differ from the hardware that made the pattern. The fast search can miss. The complete command decides the same physical question, including exact contact, with unbounded practical running time. [Manuscript source](manuscript.tex) · [PDF](../../../../galleries/pdf/stock-scanner-feasibility.pdf)
 
 ## What the range covers
 

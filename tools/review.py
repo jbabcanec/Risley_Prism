@@ -7,7 +7,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import sys
 
-from audit_repository import NUMERICS, ROOT
+from audit_repository import NUMERICS, OLD18, ROOT
 
 
 # The saved records are UTF-8. Windows would otherwise read and print them in its own code page.
@@ -15,7 +15,7 @@ UTF8 = {**os.environ, "PYTHONUTF8": "1"}
 
 
 def checks(local, numerics):
-    full = "research/full18"
+    full = "archive/full18/research/full18"
     example = f"{full}/realizability_2026_12_22/engine"
     yield ["tools/audit_repository.py"] + (["--local"] if local else [])
     yield ["-S", "tools/prepare_scan_bundle.py", "--check"]
@@ -31,22 +31,25 @@ def checks(local, numerics):
 
 
 def run_checked(command):
-    if not command[0].endswith("/independent_snell.py"):
+    if not command[0].startswith("manuscript/"):
         return subprocess.run([sys.executable, "-B", *command], cwd=ROOT, env=UTF8).returncode
-    # Restore the three recorded relative input names for this one immutable script.
-    study = Path("research/full18/blind_full_prior_2026_12_01")
+    # The programs of the December 25 edition may not be edited. They look for research/full18 in the
+    # folder they are started from, and one of them for paper_optics/working.
+    command = [str(ROOT / part) if (ROOT / part).exists() else part for part in command]
+    if not command[0].endswith("independent_snell.py"):
+        return subprocess.run([sys.executable, "-B", *command], cwd=OLD18, env=UTF8).returncode
+    study = "research/full18/blind_full_prior_2026_12_01"
+    sources = {
+        f"{study}/realistic_results_20261210.json": OLD18 / study / "realistic_results_20261210.json",
+        f"{study}/realistic_known_glass_results_20261211.json":
+            OLD18 / study / "realistic_known_glass_results_20261211.json",
+        "paper_optics/working/data/800Hz/new120.json": ROOT / "manuscript/edition/data/800Hz/new120.json",
+    }
     with TemporaryDirectory(prefix="wedge-") as temp:
-        base = Path(temp)
-        files = [
-            study / "realistic_results_20261210.json",
-            study / "realistic_known_glass_results_20261211.json",
-            Path("paper_optics/working/data/800Hz/new120.json"),
-        ]
-        for name in files:
-            source = ROOT / str(name.as_posix()).replace("paper_optics/working/", "manuscript/edition/")
-            (base / name).parent.mkdir(parents=True, exist_ok=True)
-            shutil.copyfile(source, base / name)
-        return subprocess.run([sys.executable, "-B", ROOT / command[0]], cwd=base, env=UTF8).returncode
+        for name, source in sources.items():
+            (Path(temp) / name).parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(source, Path(temp) / name)
+        return subprocess.run([sys.executable, "-B", *command], cwd=temp, env=UTF8).returncode
 
 
 def main():

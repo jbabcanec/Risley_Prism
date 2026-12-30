@@ -12,20 +12,7 @@ The [October report](REPORT.md) describes the coupled vector-Snell inverse for
 all 18 parameters in principle. Efficient full-prior recovery remains open.
 The older independent-axis batteries have different forward equations.
 
-## Prisms with two tilted faces
-
-The studies above keep the first face of every prism square to the axis, which leaves 18 unknowns. These allow any two faces, which makes 24.
-
-| December | Study | Purpose |
-|---|---|---|
-| 29 | [General wedges](audit_2026_12_29/general_wedge_proof.md) | Written proof that 23 consecutive exposures determine almost every setup, with certificates and checks |
-| 29 | [Blind search](recover24_2026_12_29/README.md) | Search for all 24 unknowns, run once on 200 random scans |
-| 30 | [Direct solver](direct24_2026_12_30/README.md) | Which combinations of the 24 numbers a scan shows, and a solver built on them |
-| 30 | [Solver package](solver24_2026_12_30/README.md) | The direct solver with examples, ranges, an exact check and tests |
-| 30 | [Pure numbers](units_2026_12_30/README.md) | Results and certificates in prism thicknesses and exposures |
-| 30 | [Identification without exposure times](unknown_times_2026_12_30/README.md) | Written proof that 23 spots at unknown times and in unknown order determine almost every setup, up to an affine change of time |
-
-The [variable-geometry study](geometry_2026_12_25/README.md) of December 25 fits unknown thicknesses with square first faces.
+The studies of December 29 and 30 let both faces of every prism be tilted, which makes 24 unknowns. They are in [research/full24](../../../../research/full24/README.md).
 
 ## Evidence inventory
 
@@ -71,13 +58,13 @@ python -B research/full18/finite_2026_12_24/verify_finite.py
 
 ## Reproduce the checks
 
-Run these commands from the repository root. The audit and first two checks
+Run these commands from the folder [archive/full18](../../README.md). The audit and first two checks
 leave the research data unchanged. The solver needs the dependencies in the
 [engine guide](realizability_2026_12_22/engine/README.md).
 
 ```sh
-python -B tools/audit_repository.py
-python -B -S tools/prepare_scan_bundle.py --check
+python -B ../../tools/audit_repository.py
+python -B -S ../../tools/prepare_scan_bundle.py --check
 python -B research/full18/solve_scan.py --help
 ```
 
@@ -89,7 +76,7 @@ are absent, so that intermediate ZIP has a different digest. Run subsequent
 packagers only in the fresh checkout because they write their named outputs.
 
 ```sh
-python -B -S tools/prepare_scan_bundle.py
+python -B -S ../../tools/prepare_scan_bundle.py
 python -B research/full18/robust_replication_2026_12_23/bundle.py
 python -B research/full18/count_frontier_2026_12_23/bundle.py --build
 python -B research/full18/next_2026_12_23/bundle.py --build-only

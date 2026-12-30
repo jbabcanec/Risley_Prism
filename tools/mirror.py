@@ -6,9 +6,9 @@
 
 CLONE is a clone of the repository outside this folder. This folder is the reference: files that
 are new or changed here go into the clone, and files that are gone here leave it. What .gitignore
-lists stays here. Every run ends with the number of those files and the reasons. The archive is
-closed, so its public files are compared by name only, because reading them would download them
-from Dropbox. Nothing here is changed and nothing is pushed.
+lists stays here. Every run ends with the number of those files and the reasons. The public files
+of the older collections in archive/ are compared by name only, because reading them would download
+them from Dropbox. Nothing here is changed and nothing is pushed.
 """
 import argparse
 from collections import Counter
@@ -20,7 +20,7 @@ import sys
 
 from audit_repository import ROOT, private, reason
 
-EXACT = ("research/full18/", "manuscript/")     # hash lists cover files in these folders
+EXACT = ("research/", "archive/full18/research/", "manuscript/")     # hash lists cover files in these folders
 TEXT = {".md", ".py", ".txt", ".tsv", ".csv", ".json", ".sha256", ".gitignore"}
 ONLINE_ONLY = 0x1000 | 0x40000 | 0x400000       # Windows marks files that are not on this disk
 
@@ -53,7 +53,7 @@ def files_here():
                     folders.append(item.path)
             elif item.is_file(follow_symlinks=False):
                 about = item.stat(follow_symlinks=False)
-                closed = path.startswith("archive/") and path != "archive/README.md"
+                closed = path.startswith("archive/") and not path.startswith(("archive/README.md", "archive/full18/"))
                 online = getattr(about, "st_file_attributes", 0) & ONLINE_ONLY
                 found[path] = (about.st_size, not closed and not online)
     return found

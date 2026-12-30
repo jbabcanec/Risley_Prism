@@ -13,7 +13,7 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import Polygon
 
 ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT / "research" / "full18" / "audit_2026_12_29"))
+sys.path.insert(0, str(ROOT / "research" / "full24" / "audit_2026_12_29"))
 from wedge import spot_wedges  # noqa: E402
 
 plt.rcParams.update({"font.family": "Times New Roman", "mathtext.fontset": "stix", "font.size": 9})

@@ -1,23 +1,10 @@
-# Three rotating prisms, one screen
+# Coupled vector Snell inverse, 18 unknowns
 
-**December 30, 2026.** Both faces of every prism may now be tilted, which makes 24 unknowns. Lengths are measured in prism thicknesses and time in exposures.
-
-| Start here | |
-|---|---|
-| [Solver](solver24_2026_12_30/README.md) | Finds all 24 numbers from the spots. Runs in a second |
-| [Written proof](audit_2026_12_29/general_wedge_proof.md) | 23 consecutive exposures determine almost every setup |
-| [Without times](unknown_times_2026_12_30/README.md) | 23 spots at unknown times and in unknown order determine almost every setup, up to an affine change of time |
-| [Guide to all proofs](../../docs/proofs.md) | What is proved, by what means, and how to check it |
-| [Third-order theory](direct24_2026_12_30/cubic_theory.md) | The theory behind the solver |
-| [Study index](DECEMBER.md) | Every December study in order |
-
-The rest of this page describes the earlier model, in which the first face of every prism is square to the axis.
-
-## Coupled vector Snell inverse · 18 unknowns
+**Closed on December 30, 2026.** In these studies the first face of every prism is square to the axis. The current work lets both faces of every prism be tilted, which makes 24 unknowns. It is in [research/full24](../../../../research/full24/README.md). Start the commands of these studies from the folder [archive/full18](../../README.md).
 
 **December 25, 2026.** The [variable-geometry solver](geometry_2026_12_25/README.md) starts at the first entrance and fits unknown thicknesses, offsets, gap and screen distance. It returns a numerical fit or an unresolved result. A free first thickness and the incident offset can yield the same record. The original proof and receipt workflow retains its reference geometry.
 
-**December 24, 2026.** The [timed theorems](finite_2026_12_24/README.md), [feasibility engine](realizability_2026_12_22/engine/README.md) and [drawing results](end_to_end_2026_12_23/README.md) address different observations. Use the [current review instructions](../../CLAUDE.md) to reproduce the checks.
+**December 24, 2026.** The [timed theorems](finite_2026_12_24/README.md), [feasibility engine](realizability_2026_12_22/engine/README.md) and [drawing results](end_to_end_2026_12_23/README.md) address different observations. Use the [current review instructions](../../../../CLAUDE.md) to reproduce the checks.
 
 The [October 3 report, revision 13](REPORT.md), imported October 6, gives the complete mathematical inverse in principle. Efficient computation over the full prior remains open. The historical ranges and benchmarks below belong to their dated studies. For the uniform theorem use [Table 2](alignment_2026_12_24/TableTwo.lean) with $B(s)=7s/40$ Hz at $s$ samples per second.
 

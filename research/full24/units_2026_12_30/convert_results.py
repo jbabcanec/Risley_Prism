@@ -15,9 +15,10 @@ from pathlib import Path
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
-FULL18 = HERE.parent
-ROOT = FULL18.parent.parent
-R24 = FULL18 / "recover24_2026_12_29"
+ROOT = HERE.parents[2]
+R24 = HERE.parent / "recover24_2026_12_29"
+OLD18 = ROOT / "archive" / "full18"                       # the closed studies with 18 unknowns
+FULL18 = OLD18 / "research" / "full18"
 DATA = ROOT / "manuscript" / "edition" / "data"
 H, S = 3.0, 20.0
 
@@ -91,7 +92,7 @@ def experiment():
 
 
 def scans():
-    sys.path.insert(0, str(ROOT))
+    sys.path.insert(0, str(OLD18))
     from research.full18.geometric_inverse_2026_12_22.shape import snell
     rows = load(FULL18 / "geometric_inverse_2026_12_22" / "common.json")["rows"]
     print("Thorlabs scans, shared fit. Radius = largest distance of the fitted curve from its mean point")

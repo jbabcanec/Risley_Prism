@@ -1,11 +1,11 @@
 # Wedge research handoff
 
-**December 24, 2026.** Start with the [current results](../README.md), [review instructions](../CLAUDE.md) and [December evidence](../research/full18/DECEMBER.md). The earlier handoff below records the project as of October 6. Its status language and file names refer to that date.
+**December 24, 2026.** Start with the [current results](../README.md), [review instructions](../CLAUDE.md) and [December evidence](../archive/full18/research/full18/DECEMBER.md). The earlier handoff below records the project as of October 6. Its status language and file names refer to that date.
 
 ## Historical status on October 6, 2026
 
-The current research is [the exact full18 package](../research/full18/README.md),
-including [report revision 13, October 3](../research/full18/REPORT.md).
+The current research is [the exact full18 package](../archive/full18/research/full18/README.md),
+including [report revision 13, October 3](../archive/full18/research/full18/REPORT.md).
 It was previously saved outside this repository in the October 2 research
 workspace and is now published alongside the project.
 
@@ -2056,7 +2056,7 @@ input/output contract and limitations.
 
 ### Sparse exact optical equations
 
-[exact_smt_graph.py](../risley_lattice/exact_smt_graph.py) exports polynomial real
+[exact_smt_graph.py](../archive/full18/risley_lattice/exact_smt_graph.py) exports polynomial real
 constraints preserving positive-root branches, intersection guards and the
 exact original prior. It retains all18 physical unknowns and adds **30 trace
 auxiliaries per sample**. For symbolic index `k=1`, the graph has 55 real
@@ -2070,7 +2070,7 @@ is not claimed to identify eighteen parameters.
 
 ### Exact native-coordinate accuracy
 
-[exact_native_accuracy.py](../risley_lattice/exact_native_accuracy.py) encodes all
+[exact_native_accuracy.py](../archive/full18/risley_lattice/exact_native_accuracy.py) encodes all
 eighteen error comparisons. Transformed angular coordinates use the tangent
 difference identity. A rational-multiple-of-pi tolerance defines its exact
 tangent by `Imag((1+i*T)^q)=0` and a rigorous rational isolating interval.
@@ -2084,13 +2084,13 @@ encoding control; the archive acceptance criterion was not changed.
 
 ### Exact-real backend and full18 query construction
 
-[exact_real_backend.py](../risley_lattice/exact_real_backend.py) uses isolated
+[exact_real_backend.py](../archive/full18/risley_lattice/exact_real_backend.py) uses isolated
 Z3 5.1.0.0 workers for polynomial real arithmetic. It provides exact
 rational/algebraic model values and bounded execution. Resource failures are
 UNKNOWN. SAT/UNSAT are **trusted Z3 results**, not independently replayable
 proof certificates. A proof-enabled probe did not produce a usable proof.
 
-[exact_recovery_queries.py](../risley_lattice/exact_recovery_queries.py) builds:
+[exact_recovery_queries.py](../archive/full18/risley_lattice/exact_recovery_queries.py) builds:
 
 1. Existence of a physically compatible system.
 2. Existence of a compatible estimate such that every compatible physical
@@ -2116,7 +2116,7 @@ resolution has been established.
 
 ### An actual, modest algebraic reduction
 
-[exact_threshold_axis.py](../risley_lattice/exact_threshold_axis.py) and
+[exact_threshold_axis.py](../archive/full18/risley_lattice/exact_threshold_axis.py) and
 [STRUCTURED_THRESHOLD_ELIMINATION.md](../archive/independent-axis/paper/STRUCTURED_THRESHOLD_ELIMINATION.md)
 eliminate the third prism's exit square root from the threshold expression.
 The physical requirement that its radicand is strictly positive remains.

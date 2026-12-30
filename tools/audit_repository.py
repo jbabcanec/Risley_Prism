@@ -22,13 +22,14 @@ import zipfile
 
 
 ROOT = Path(__file__).resolve().parents[1]
-FULL = ROOT / "research/full18"
+OLD18 = ROOT / "archive/full18"        # the closed studies. Their records name files relative to this folder
+FULL = OLD18 / "research/full18"
 NUMERICS = ("independent_snell", "check_optical_limits", "interval_replay",
             "replay_vector", "alias_retest")
 
 # What may not be public, by reason. LOCAL_ONLY.md says more and .gitignore has the same rules.
 OLD = "archive/independent-axis/"
-FIGURES = "research/full18/realistic_shape_2026_12_22/"
+FIGURES = "archive/full18/research/full18/realistic_shape_2026_12_22/"
 REASONS = {
     "older drafts of the paper": ("archive/frozen-paper/", "archive/optics-drafts/", "paper_optics/"),
     "copyrighted works of others": (
@@ -39,10 +40,19 @@ REASONS = {
     "backups and scratch": ("archive/recovery/", "archive/scratch/", "archive/python-cache/",
                             "00_START_HERE/", "tmp/", "local_recovery/"),
     "programs and their settings": (
-        ".claude/", ".codex-deps/", OLD + "experiments/global_exclusion_continue_2026_11_01/runtime/",
+        ".claude/", ".codex-deps/", "archive/full18/.codex-deps/", OLD + "experiments/global_exclusion_continue_2026_11_01/runtime/",
         "experiments/global_exclusion_continue_2026_11_01/runtime/"),
 }
 PRIVATE = tuple(start for starts in REASONS.values() for start in starts)
+
+
+def today(path):
+    """Where a file is now whose name was recorded before December 24 or December 30, 2026."""
+    if path.startswith("experiments/"):
+        return OLD + path
+    if path.startswith("research/full18/"):
+        return "archive/full18/" + path
+    return path
 
 
 def private(path):
@@ -225,16 +235,16 @@ def audit(args):
     frozen = json.loads((FULL / "SOURCE_SNAPSHOT.json").read_text(encoding="utf-8-sig"))["files"]
     report["frozen"] = inventory(frozen, FULL, True, errors)
     for row in frozen:
-        if "research/full18/" + row["path"] not in index:
+        name = "research/full18/" + row["path"]        # the index of the authors' folder has the old names
+        if name not in index and today(name) not in index:
             errors.append("Frozen source missing from Git index: " + row["path"])
     large = tab_rows(ROOT / "docs/storage/large-files.tsv")
-    for row in large:
-        if row["path"].startswith("experiments/"):
-            row["path"] = "archive/independent-axis/" + row["path"]
     local = tab_rows(FULL / "LOCAL_OUTPUTS.tsv")
+    for row in large + local:
+        row["path"] = today(row["path"])
     expected = {row["path"] for row in large + local}
     for path in sorted(index):
-        if path in expected or private(path):
+        if today(path) in expected or private(today(path)):
             errors.append(f"Private or large file indexed: {path}")
     probes = expected | {"manuscript/Read the PDF.lnk", FIGURES + "Field_Tests.html",
                          FIGURES + "external/S1.png", FIGURES + "profile_data/panel1.png",

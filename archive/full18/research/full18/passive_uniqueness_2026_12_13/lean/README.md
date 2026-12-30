@@ -31,7 +31,7 @@ The proof uses an analytic family of three-prism scanners and requires no measur
 
 The [full run log](verification.txt) records 240 axiom reports across 51 Lean inputs. The [source manifest](verification.json) records the exit status. The manifest also binds the input hashes, proof sources, checker and proposed matrix generator to that run. Neither file is a proof of the outstanding hypotheses.
 
-Run from the repository root with Python 3.10 or later, Lean 4.33.0 and the Mathlib revision in [the pinned manifest](../../../../archive/independent-axis/formal/lake-manifest.json). For a complete run, pass the root of a built Lake project with the pinned Mathlib. Compiled outputs go to a temporary directory outside Dropbox.
+Run from the repository root with Python 3.10 or later, Lean 4.33.0 and the Mathlib revision in [the pinned manifest](../../../../../independent-axis/formal/lake-manifest.json). For a complete run, pass the root of a built Lake project with the pinned Mathlib. Compiled outputs go to a temporary directory outside Dropbox.
 
 ~~~powershell
 python -B research/full18/passive_uniqueness_2026_12_13/lean/check.py --mathlib-root "$HOME/lean/risley"

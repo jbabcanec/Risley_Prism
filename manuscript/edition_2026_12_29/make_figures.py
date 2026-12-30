@@ -23,12 +23,14 @@ from matplotlib.patches import Rectangle
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
-FULL18 = ROOT / "research" / "full18"
-UNITS = FULL18 / "units_2026_12_30"
-RUN = FULL18 / "recover24_2026_12_29"
+FULL24 = ROOT / "research" / "full24"
+OLD18 = ROOT / "archive" / "full18"
+FULL18 = OLD18 / "research" / "full18"
+UNITS = FULL24 / "units_2026_12_30"
+RUN = FULL24 / "recover24_2026_12_29"
 DATA = ROOT / "manuscript" / "edition" / "data"
 OUT = HERE / "figures"
-for folder in (UNITS, RUN, ROOT):
+for folder in (UNITS, RUN, OLD18):
     sys.path.insert(0, str(folder))
 
 INK, TEAL, ORANGE, SLATE, GRID, RULE = "#173854", "#00796D", "#BF4921", "#506B80", "#E3ECF0", "#A6BECA"
