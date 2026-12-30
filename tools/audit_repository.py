@@ -43,7 +43,6 @@ PRIVATE = (
     *(f"{FIGURES}profile_data/panel{i}.png" for i in range(1, 5)),
     OLD + "experiments/results/lisa_2026_",
     OLD + "experiments/global_exclusion_continue_2026_11_01/runtime/",
-    "research/full18/unknown_times_2026_12_30/",
     ".claude/", ".codex-deps/",
     # the same material under its names from before December 24
     "00_START_HERE/", "paper_optics/", "resources/References/", "tmp/", "local_recovery/",

@@ -51,6 +51,7 @@ The [path map](storage/paths.tsv) gives the original and current locations.
 | [`direct24_2026_12_30`](../research/full18/direct24_2026_12_30/README.md) | Which combinations of the 24 numbers a scan shows, and a direct solver built on them |
 | [`solver24_2026_12_30`](../research/full18/solver24_2026_12_30/README.md) | That solver as a package with examples and tests |
 | [`units_2026_12_30`](../research/full18/units_2026_12_30/README.md) | The results and certificates in pure numbers |
+| [`unknown_times_2026_12_30`](../research/full18/unknown_times_2026_12_30/README.md) | Written proof for 23 spots at unknown times and in unknown order |
 
 See the [December study index](../research/full18/DECEMBER.md) for the initial 14 studies,
 including the December 22 geometry and feasibility work and the December 23

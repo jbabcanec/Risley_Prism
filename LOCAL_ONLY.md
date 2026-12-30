@@ -10,7 +10,6 @@ This folder and the [GitHub repository](https://github.com/jbabcanec/Risley_Pris
 | `archive/recovery/`, `archive/scratch/`, `archive/python-cache/` | Backups and scratch |
 | Large and generated data | Too big for Git. The main lists, with sizes and hashes, are [large-files.tsv](docs/storage/large-files.tsv) (647 files, 11.25 GB) and [LOCAL_OUTPUTS.tsv](research/full18/LOCAL_OUTPUTS.tsv) (12 files) |
 | Trained weights, data sets, build output and copied packages in `archive/` | Generated or not ours. About 700 files, 3.6 GB. Never on GitHub |
-| `research/full18/unknown_times_2026_12_30/` | The proof is being corrected after its first review |
 | `.claude/`, `.codex-deps/`, `desktop.ini` | Settings of the programs on this computer |
 
 [.gitignore](.gitignore) contains these rules, and [tools/mirror.py](tools/mirror.py) follows them.

@@ -13691,6 +13691,10 @@ The [blind search for all 24 unknowns](research/full18/recover24_2026_12_29/READ
 
 All [results and certificates](research/full18/units_2026_12_30/README.md) are now stated in prism thicknesses and exposures.
 
+## 2026-12-30 - Spots without times
+
+[Twenty-three exact spots](research/full18/unknown_times_2026_12_30/README.md) at unknown times and in unknown order determine almost every setup of three general wedges, for almost every choice of the times. Only the speed and the direction of the clock stay unknown. Twenty-one spots are not enough and 22 are open. The proof is written, with one new interval certificate. A separate AI review replayed the computations and found no serious error. Its seven small corrections are in the text. The same note removes the restriction of the December 29 theorem to one connected family of setups.
+
 ## 2026-12-30 - GitHub has the layout of this folder
 
 The moves of December 24 had never reached GitHub, so its main branch still showed the old folders. It now has the same folders and files as this one. [LOCAL_ONLY.md](LOCAL_ONLY.md) lists what stays private, and `tools/mirror.py` lists and records later differences. Links in this diary that lead into `manuscript/`, `review/` and `archive/recovery/` open only on the authors' machines.

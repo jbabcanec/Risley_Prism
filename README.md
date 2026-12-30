@@ -57,16 +57,18 @@ Real spots carry errors, and then many setups fit. The answer becomes a range fo
 | Three prisms | Exact spots | Do they determine the setup? |
 |---|---|---|
 | Any wedges, both faces tilted (24 unknowns) | 23, at consecutive exposures | Yes, for almost every setup |
+| Any wedges, both faces tilted (24 unknowns) | 23, at unknown times and in unknown order | Yes, for almost every setup and choice of times. Only the speed and direction of the clock stay unknown |
 | First faces square to the axis (18 unknowns) | 17, at consecutive exposures | Yes, for almost every setup |
 | First faces square to the axis (18 unknowns) | 10, at suitably chosen times | Yes, for almost every setup. No smaller number works |
 | First faces square to the axis (18 unknowns) | 9, at any times | No. Some patterns are drawn by two different setups |
 
-The first line has a [written proof](research/full18/audit_2026_12_29/general_wedge_proof.md) whose computed steps are certified by interval arithmetic. The other three are checked by the [Lean](https://lean-lang.org) proof assistant. At consecutive exposures no prism may turn half a turn or more from one exposure to the next.
+The first two lines have written proofs ([consecutive exposures](research/full18/audit_2026_12_29/general_wedge_proof.md), [unknown times](research/full18/unknown_times_2026_12_30/unknown_times.md)) whose computed steps are certified by interval arithmetic. The other three are checked by the [Lean](https://lean-lang.org) proof assistant. At consecutive exposures no prism may turn half a turn or more from one exposure to the next.
 
-"Almost every" has an exact meaning: the setups left out form a set of lower dimension, like a line on a sheet of paper. A beam that runs exactly along the rotation axis is one of them. The [guide to the proofs](docs/proofs.md) gives the exact conditions and shows how to check them.
+"Almost every" has an exact meaning: the setups left out form a set of lower dimension, like a line on a sheet of paper, or a countable collection of such sets. A beam that runs exactly along the rotation axis is one of them. The [guide to the proofs](docs/proofs.md) gives the exact conditions and shows how to check them.
 
 ## Limits
 
+- The solver needs the spots in order and equally spaced in time. The theorem for unknown times comes without a solver.
 - The solver has been tested on a few setups, not on a large random set.
 - It starts from the three largest circles in the pattern. A prism so weak that its circle is smaller than the fine structure made by the other two is misread.
 - Both ends of every range are proved to fit. That no setup lies outside a range is not proved.

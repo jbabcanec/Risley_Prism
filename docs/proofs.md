@@ -6,9 +6,11 @@ All statements are about exact spots and three prisms of equal, known thickness.
 
 Both faces of every prism may be tilted in any direction. There are 24 unknowns.
 
-**23 consecutive exposures.** Take speeds below half a turn per exposure. In the connected family of setups that contains the [example scan](../research/full18/solver24_2026_12_30/examples/exact.csv), every setup outside a set of dimension at most 23 is the only one with its record. The comparison is with all setups, inside that family or not.
+**23 consecutive exposures.** Take speeds below half a turn per exposure. Every setup outside a set of dimension at most 23 is the only one with its record. The [written proof](../research/full18/audit_2026_12_29/general_wedge_proof.md) treats the connected family of setups that contains the [example scan](../research/full18/solver24_2026_12_30/examples/exact.csv). Proposition D of the [second note](../research/full18/unknown_times_2026_12_30/unknown_times.md) extends it to all setups.
 
-This has a [written proof](../research/full18/audit_2026_12_29/general_wedge_proof.md). Its computed steps are certified by interval arithmetic, with the logs beside the [certificates in pure numbers](../research/full18/units_2026_12_30/README.md). It has not been checked by Lean.
+**23 spots without times.** Take 23 spots made at unknown times and in unknown order. For almost every setup and almost every choice of the times they determine the setup, the order and the relative times. Only the speed and the direction of the clock stay unknown. With 21 spots this is false. Whether 22 are enough is open. Equally spaced times are a special case that this statement does not cover. [Written proof](../research/full18/unknown_times_2026_12_30/unknown_times.md).
+
+The computed steps of both proofs are certified by interval arithmetic, with the logs beside the [certificates in pure numbers](../research/full18/units_2026_12_30/README.md). Neither proof has been checked by Lean or by anyone outside the project.
 
 ## First faces square to the axis
 
@@ -36,6 +38,7 @@ Now hold the first two prisms and turn the last one. At every angle the spot lie
 | Statement | Basis |
 |---|---|
 | 23 consecutive exposures determine almost every setup of three general wedges | Written proof with certified computed steps. Not checked by Lean |
+| 23 spots at unknown times determine almost every setup of three general wedges, up to a change of clock | Written proof with certified computed steps. Not checked by Lean |
 | 17 consecutive or 10 chosen exposures determine almost every setup with square first faces, and 9 do not | Proved, and checked by Lean from the definitions |
 | A setup found by the solver redraws the scan within the tolerance | Proved for that setup by interval arithmetic |
 | No other setup redraws it | Not proved for a particular scan. With errors it is usually false |

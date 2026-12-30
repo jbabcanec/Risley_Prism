@@ -23,6 +23,7 @@ The studies above keep the first face of every prism square to the axis, which l
 | 30 | [Direct solver](direct24_2026_12_30/README.md) | Which combinations of the 24 numbers a scan shows, and a solver built on them |
 | 30 | [Solver package](solver24_2026_12_30/README.md) | The direct solver with examples, ranges, an exact check and tests |
 | 30 | [Pure numbers](units_2026_12_30/README.md) | Results and certificates in prism thicknesses and exposures |
+| 30 | [Spots without times](unknown_times_2026_12_30/README.md) | Written proof that 23 spots at unknown times and in unknown order determine almost every setup, up to a change of clock |
 
 The [variable-geometry study](geometry_2026_12_25/README.md) of December 25 fits unknown thicknesses with square first faces.
 
