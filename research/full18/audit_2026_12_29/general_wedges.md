@@ -22,7 +22,7 @@ The glass thickness at $x$ is $h_j+R(\theta_j)(\sigma^b_j-\sigma^a_j)\cdot x$. T
 
 Every face obeys one law. A plane $z=c+s\cdot x$ separates index $m_a$ from $m_b$. With incoming optical momentum $(q,Z)$,
 
-$$P=Z-s\cdot q,\quad D=1+s\cdot s,\quad E=\sqrt{P^2+D\Delta},\quad \Delta=m_b^2-m_a^2,\quad \mu=\frac{\Delta}{P+E},\quad (q,Z)\mapsto(q-\mu s,\;Z+\mu).$$
+$$P=Z-s\cdot q,\quad D=1+s\cdot s,\quad E=\sqrt{P^2+D\Delta},\quad \Delta=m_b^2-m_a^2,\quad \mu=\frac{\Delta}{P+E},\quad (q,Z)\mapsto(q-\mu s,\ Z+\mu).$$
 
 **Unknowns.** Three rates, twelve face slopes, three indices, gap, screen distance and the incident ray: 24, with prescribed thicknesses and one common gap. The manuscript's 18 are the subfamily $\sigma^a_1=\sigma^a_2=\sigma^a_3=0$ with that fact assumed known. Wedges whose two tilts lie in one plane have 21.
 
@@ -55,17 +55,17 @@ Write a transverse vector in the coordinates $v_\pm=v_x\pm iv_y$, so that $u\cdo
 **Lemma A (a face at infinity).** Let a ray with momentum $(q,Z)$, $q_-\ne0$, $Z\neq0$, meet such a face. On the root with $E/P\to1$, as $\zeta\to\infty$:
 
 1. the hit point tends to the point of the ray where $x_-=0$, whatever the slope and the position of the face;
-2. the momentum tends to $(q_++\Delta/q_-,\;q_-,\;Z)$.
+2. the momentum tends to $(q_++\Delta/q_-,\ q_-,\ Z)$.
 
-*Proof.* $P=Z-\tfrac12(\sigma_+\zeta q_-+\sigma_-q_+/\zeta)=-\tfrac12\sigma_+q_-\zeta\,(1+O(1/\zeta))$. On the stated root $\mu=\Delta/(P+E)=\Delta/(2P)\,(1+O(P^{-2}))$, so $\mu s_+\to-\Delta/q_-$, $\mu s_-\to0$ and $\mu\to0$. This is item 2. For item 1, the ray $x^0+\tau r$ with $r=q/Z$ meets the plane where $\tau(1-s\cdot r)=c-z^0+s\cdot x^0$. Both $s\cdot r$ and $s\cdot x^0$ are dominated by their $\zeta$ terms, so $\tau\to-x^0_-/r_-$. ∎
+*Proof.* $P=Z-\tfrac12(\sigma_+\zeta q_-+\sigma_-q_+/\zeta)=-\tfrac12\sigma_+q_-\zeta\thinspace(1+O(1/\zeta))$. On the stated root $\mu=\Delta/(P+E)=\Delta/(2P)\thinspace(1+O(P^{-2}))$, so $\mu s_+\to-\Delta/q_-$, $\mu s_-\to0$ and $\mu\to0$. This is item 2. For item 1, the ray $x^0+\tau r$ with $r=q/Z$ meets the plane where $\tau(1-s\cdot r)=c-z^0+s\cdot x^0$. Both $s\cdot r$ and $s\cdot x^0$ are dominated by their $\zeta$ terms, so $\tau\to-x^0_-/r_-$. ∎
 
 **Corollary (a prism at infinity is air).** A prism has $\Delta=+\nu$ at its entrance and $-\nu$ at its exit, $\nu=n^2-1$. After the entrance the ray starts from a point with $x_-=0$ and has the same $q_-$ and $Z$ as before, so it meets the exit face at the same point, and there $q_+$ returns to its original value. The outgoing ray tends to the incoming ray. The spot therefore tends to the spot of the chain with that prism removed, with error $O(1/\zeta)$. The same holds for $\zeta\to0$ with the roles of $+$ and $-$ exchanged, and for several prisms sent away together.
 
-**Check** ([check_infinity.log](check_infinity.log), 80 digits, random general wedges). Distance to the spot of the reduced chain at $T=-\operatorname{Im}\theta=12,18,24$: 16.5, 0.041, 0.00010 for prism 1; 18.8, 0.047, 0.00012 for prism 2; 12.7, 0.032, 0.000079 for prism 3. Each step of 6 in $T$ divides the error by $e^6$. Two prisms sent away together at different rates reach the chain without both.
+**Check** ([check_infinity.log](check_infinity.log), 80 digits, random general wedges). Distance to the spot of the reduced chain at $T=-\mathop{\mathrm{Im}}\theta=12,18,24$: 16.5, 0.041, 0.00010 for prism 1; 18.8, 0.047, 0.00012 for prism 2; 12.7, 0.032, 0.000079 for prism 3. Each step of 6 in $T$ divides the error by $e^6$. Two prisms sent away together at different rates reach the chain without both.
 
 **The other roots of the last prism** ([check_lastprism.log](check_lastprism.log)). For the last prism the three other choices of roots do not stay bounded. With $\ell$ the axial distance from the point $x_-=0$ of the incoming ray to the screen,
 
-$$y_+/\zeta\to-\sigma^b_+\,\ell\ \text{ on }(+,-),\qquad y_+/\zeta\to-\sigma^a_+\,\ell\ \text{ on }(-,+),$$
+$$y_+/\zeta\to-\sigma^b_+\thinspace\ell\ \text{ on }(+,-),\qquad y_+/\zeta\to-\sigma^a_+\thinspace\ell\ \text{ on }(-,+),$$
 
 and a third nonzero constant on $(-,-)$. The two formulas agree with the computed values to 12 digits. They are derived the same way as Lemma A and are stated here without a written proof. For a prism that is not last the other roots can stay bounded (limits near 327 and 576 mm in the test), so the stripping has to start at the screen.
 

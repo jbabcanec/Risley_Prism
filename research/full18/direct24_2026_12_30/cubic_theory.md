@@ -21,13 +21,13 @@ Vectors in the plane are complex numbers. A bar is the complex conjugate and $u\
 
 **Direction.** To third order prism $j$ changes the direction by
 
-$$q_j+\frac{q_j}{2n_j}|Q_j|^2+\tfrac12q_j\kappa_j\bar Q_j+\tfrac12\sigma_jQ_j+(\text{a constant})\,e^{i\theta_j},\qquad \sigma_j=\rho_j|\beta_j|^2-\frac{\rho_j}{n_j}|\alpha_j|^2-\frac{\rho_j^2}{n_j}\bar\alpha_j\beta_j .$$
+$$q_j+\frac{q_j}{2n_j}|Q_j|^2+\tfrac12q_j\kappa_j\bar Q_j+\tfrac12\sigma_jQ_j+(\text{a constant})\thinspace e^{i\theta_j},\qquad \sigma_j=\rho_j|\beta_j|^2-\frac{\rho_j}{n_j}|\alpha_j|^2-\frac{\rho_j^2}{n_j}\bar\alpha_j\beta_j .$$
 
 **Sideways shift.** The faces are tilted, so the beam meets them a little before or after the vertex plane. This moves the beam by
 
 $$-\frac1{n_j}(q_j\cdot X_j)Q_j-\tfrac12q_j\kappa_j\bar X_j-\tfrac12\bar\sigma_jX_j .$$
 
-Both follow from Snell's law at the two faces: at a face with slope $s$ between indices $m_a$ and $m_b$ the direction changes by $-(m_b-m_a)s\,[1+|q|^2/(2m_am_b)+s\cdot q/m_b+|s|^2(m_a-m_b)/(2m_b)]$, and the crossing height is $s\cdot X$ to leading order. [check_theory.py](check_theory.py) confirms both formulas symbolically (difference 0).
+Both follow from Snell's law at the two faces: at a face with slope $s$ between indices $m_a$ and $m_b$ the direction changes by $-(m_b-m_a)s\thinspace[1+|q|^2/(2m_am_b)+s\cdot q/m_b+|s|^2(m_a-m_b)/(2m_b)]$, and the crossing height is $s\cdot X$ to leading order. [check_theory.py](check_theory.py) confirms both formulas symbolically (difference 0).
 
 The point is what does not appear. The two face slopes and the index are five numbers. They enter through $q_j$, $\kappa_j$, $1/n_j$ and $\sigma_j$. The $\sigma_j$ terms do not depend on $\theta_j$, so they only shift the center and the main circles of the earlier prisms. So the smaller lines see $q_j$, $\kappa_j$, and $1/n_j$ multiplied by $Q_j$.
 
@@ -35,7 +35,7 @@ The point is what does not appear. The two face slopes and the index are five nu
 
 Adding the three prisms and the slope $Q(1+|Q|^2/2)$ of the ray in air, the part of the spot beyond center and main circles is
 
-$$\sum_jD_j\Big[\frac{q_j}{2n_j}|Q_j|^2+\tfrac12q_j\kappa_j\bar Q_j\Big]-\sum_j\Big[\frac1{n_j}(q_j\cdot X_j)Q_j+\tfrac12q_j\kappa_j\bar X_j\Big]+\tfrac12\sum_{\text{air gaps}}\ell\,|Q|^2Q ,$$
+$$\sum_jD_j\Big[\frac{q_j}{2n_j}|Q_j|^2+\tfrac12q_j\kappa_j\bar Q_j\Big]-\sum_j\Big[\frac1{n_j}(q_j\cdot X_j)Q_j+\tfrac12q_j\kappa_j\bar X_j\Big]+\tfrac12\sum_{\text{air gaps}}\ell\thinspace|Q|^2Q ,$$
 
 with the glass thickness left out of the small terms. Each product is a line of the spectrum. [cubic.py](cubic.py) compares the lines with a three-angle Fourier transform of the exact trace. With the thickness kept, the difference shrinks 34 to 37 times when all slopes are halved, as a fifth-order remainder should (32 in the limit). The short formula above agrees with the full third-order one to about 2 percent for lines above 20 um.
 
@@ -63,7 +63,7 @@ Divide the first by $A_i^2\bar A_j$. The result is a positive real number close 
 
 **4. Look-alikes in closed form.** Change the index from $n$ to $n'$ and keep bend and shape:
 
-$$\omega'=\omega\,\frac{n-1}{n'-1},\qquad \alpha'=\frac{\kappa-\omega'}{1+1/n'} .$$
+$$\omega'=\omega\thinspace\frac{n-1}{n'-1},\qquad \alpha'=\frac{\kappa-\omega'}{1+1/n'} .$$
 
 This reproduces the refitted wedge angles of Table 7 of the manuscript to 0.06 degrees and the face tilts to 0.4 degrees, for index shifts up to 0.2.
 
