@@ -137,7 +137,7 @@ w_j=b_j-a_j,\quad \delta_j=(n_j-1)w_j,\quad \kappa_j=b_j+a_j/n_j .
 \end{equation}
 The length of the wedge $w_j$ is close to the tangent of the wedge angle. The deviation $\delta_j$ is the change of the direction of the beam to first order. For a given wedge, the shape $\kappa_j$ states how it is divided between the two faces.
 
-Table~\ref{tab:unknowns} lists the $6m+6$ unknowns. One complete set of their values is called a setup. The \emph{reference setup} in the table is an example with three prisms that we chose by hand. It is not a real scanner, and its values have no special meaning. We use it for two purposes. The lines and the sensitivities in Sections~\ref{sec:lines}, \ref{sec:simulations}, and~\ref{sec:errors} are computed for it, and their numerical values would differ for another setup. In the proofs it is the one setup at which certain quantities are shown to be different from zero. Section~\ref{sec:outline} explains why one such setup is sufficient.
+Table~\ref{tab:unknowns} lists the $6m+6$ unknowns and the values that they can have. One complete set of values is called a setup. The theorems of Section~\ref{sec:theory} hold for indices above one, for positive distances, and for every tilt of the faces and of the beam at which the ray passes. The rates are limited only by the camera. Between two equally spaced exposures a prism must turn by less than half a turn, so 1000 exposures per second allow rates up to 500~Hz in either direction. The last column gives the ranges from which the 200 setups of the blind test in Section~\ref{sec:blind} were drawn. One setup within these ranges is used as an example, for the scan in Fig.~\ref{fig:lines} and the sensitivities in Section~\ref{sec:errors}. Its values are listed in Section~9 of Note~1 in Supplement~1.
 
 A scan consists of positions $y_k$ at known times $t_k$,
 \begin{equation}\label{eq:data}
@@ -147,29 +147,25 @@ where $F(t)$ is the position computed from the setup. The errors are bounded. No
 
 \begin{table}[t]
 \centering
-\caption{Unknowns of a scanner with $m$ prisms, and their values in the reference setup, an example chosen for the calculations}\label{tab:unknowns}
-\small\setlength{\tabcolsep}{3pt}
-\begin{tabular}{@{}llcl@{}}
+\caption{Unknowns of a scanner with $m$ prisms and the values that they can have}\label{tab:unknowns}
+\small\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}llccc@{}}
 \toprule
-Quantity & & No. & Reference setup\\
+Quantity & & No. & Theorems & Blind test\\
 \midrule
-Rate, turns per exposure & $N_j$ & $m$ & $0.065,\ -0.095,\ 0.035$\\
-Entrance slope & $a_j$ & $2m$ & $0.020+0.035\ii,$\\
- & & & $-0.030+0.015\ii,$\\
- & & & $0.025-0.020\ii$\\
-Exit slope & $b_j$ & $2m$ & $0.205+0.080\ii,$\\
- & & & $0.110-0.120\ii,$\\
- & & & $0.150+0.095\ii$\\
-Index & $n_j$ & $m$ & $1.475,\ 1.525,\ 1.500$\\
-Screen distance & $d$ & 1 & $125/3$\\
-Gap & $g$ & 1 & $8/3$\\
-Slope of the beam & $s_0$ & 2 & $0.0175-0.0262\ii$\\
-Position of the beam & $p_0$ & 2 & $2/3-\ii$\\
+Rotation rate\textsuperscript{\itshape a} & $N_j$ & $m$ & $\pm500$ Hz\textsuperscript{\itshape b} & $\pm175$ Hz\\
+Entrance face, tilt & $a_j$ & $2m$ & any\textsuperscript{\itshape c} & $0^\circ$ to $18^\circ$\\
+Exit face, tilt & $b_j$ & $2m$ & any\textsuperscript{\itshape c} & $0^\circ$ to $18^\circ$\\
+Index & $n_j$ & $m$ & above 1 & 1.45 to 1.55\\
+Screen distance\textsuperscript{\itshape a} & $d$ & 1 & above 0 & 50 to 200 mm\\
+Gap\textsuperscript{\itshape a} & $g$ & 1 & above 0 & 2 to 15 mm\\
+Beam, direction & $s_0$ & 2 & any\textsuperscript{\itshape c} & $\pm2^\circ$ in $x$ and $y$\\
+Beam, position\textsuperscript{\itshape a} & $p_0$ & 2 & any\textsuperscript{\itshape c} & $\pm5$ mm in $x$ and $y$\\
 \midrule
-Sum & & $6m+6$ & $L_0=2$ is given\\
+Sum & & $6m+6$ & & \\
 \bottomrule
 \end{tabular}
-\tablenote{Lengths in units of the prism thickness. The three wedge angles are $10.7^\circ$, $11.1^\circ$, and $9.6^\circ$, and the beam is tilted by $1.8^\circ$.}
+\tablenote{\textsuperscript{\itshape a}For 1000 exposures per second and prisms 3~mm thick. The rates scale with the exposure rate, and the lengths with the thickness. \textsuperscript{\itshape b}Half a turn per exposure. With an exposure off the regular grid the rates are not limited (Theorem~1). \textsuperscript{\itshape c}If the ray passes all faces.}
 \end{table}
 
 The thickness, the exposure times, and the reference plane are known. The screen is perpendicular to the axis, and its scale and the point where the axis meets it are known. The glass is homogeneous, the index of air is one, the gaps are equal, and the prisms share one axis. Tilted bearings, dispersion, and the width of the beam are not modeled.
@@ -178,7 +174,7 @@ The thickness, the exposure times, and the reference plane are known. The screen
 
 \begin{figure*}[t]
 \centering\includegraphics[width=\textwidth]{figures/fig2.pdf}
-\caption{Lines of a scan. (a) Scan of the reference setup, 200 exposures. The path between the exposures is drawn in light blue. (b) Spectrum of one simulated scan of this setup with position errors of at most $\varepsilon=0.00183$ in each coordinate. Circles mark the center and the three circles of Eq.~(\ref{eq:first}). Diamonds mark the smaller lines computed with Eq.~(\ref{eq:third}). The dashed level $\sqrt2\,\varepsilon$ is the largest amplitude that the errors can produce.}\label{fig:lines}
+\caption{Lines of a scan. (a) Example scan with 200 exposures. The path between the exposures is drawn in light blue. (b) Spectrum of one simulated scan of this setup with position errors of at most $\varepsilon=0.00183$ in each coordinate. Circles mark the center and the three circles of Eq.~(\ref{eq:first}). Diamonds mark the smaller lines computed with Eq.~(\ref{eq:third}). The dashed level $\sqrt2\,\varepsilon$ is the largest amplitude that the errors can produce.}\label{fig:lines}
 \end{figure*}
 
 To first order in the slopes, prism $j$ changes the direction of the beam by the rotating vector $\delta_j\ee^{\ii\theta_j}$. This change acts over the distance $D_j=d+\sum_{i>j}(g+1/n_i)$ to the screen, to which a later prism contributes its reduced thickness $1/n_i$. The spot is
@@ -200,7 +196,7 @@ of direction and position, besides terms that only correct the center and the ci
 \end{align}
 Here $\delta_j$ and $\kappa_j$ include the factor $\ee^{\ii\theta_j}$. The last sum is the difference between the tangent and the sine of the direction. It runs over the air paths behind the first prism, with their length $\ell=g$ or $d$ and the direction $S$ of the beam on them.
 
-Equation~(\ref{eq:third}) adds lines at the rates $N_i\pm N_j$, $2N_j$, $2N_i-N_j$, $N_i+N_j-N_l$, and $-N_j$. Figure~\ref{fig:lines} shows them for the reference setup. Table~\ref{tab:parts} lists which unknowns appear in which part of the scan. The indices are contained only in the weakest part. When $n_j$ changes at fixed deviation and shape, only the factors $1/n_j$ in Eq.~(\ref{eq:third}) and the reduced thickness of the glass change. A scan thus shows the product $\delta_j=(n_j-1)w_j$ much more clearly than its factors. This is the optical reason for the correlation found in Ref.~\cite{Brazeal2021}.
+Equation~(\ref{eq:third}) adds lines at the rates $N_i\pm N_j$, $2N_j$, $2N_i-N_j$, $N_i+N_j-N_l$, and $-N_j$. Figure~\ref{fig:lines} shows them for the example scan. Table~\ref{tab:parts} lists which unknowns appear in which part of the scan. The indices are contained only in the weakest part. When $n_j$ changes at fixed deviation and shape, only the factors $1/n_j$ in Eq.~(\ref{eq:third}) and the reduced thickness of the glass change. A scan thus shows the product $\delta_j=(n_j-1)w_j$ much more clearly than its factors. This is the optical reason for the correlation found in Ref.~\cite{Brazeal2021}.
 
 \begin{table}[t]
 \centering
@@ -227,7 +223,7 @@ The smaller lines also show the order of the prisms. If prism $i$ comes before p
 \begin{equation}\label{eq:order}
 Z_{2i-j}=\frac12\,\delta_i^2\bar\delta_j\Bigl(D_j-\frac{\ell_{ij}}{n_j}\Bigr),
 \end{equation}
-where $\ell_{ij}$ is the distance between the two prisms, with the reduced thickness of a prism between them. The ratio $Z_{2i-j}/(A_i^2\bar A_j)$ is then close to the positive number $1/(2D_i^2)$ for any wedges. The line at $2N_j-N_i$ contains the shape of prism $j$ and gives a different ratio. In the reference setup the ratio, in units of $1/(2D_1^2)$, is 0.97 to 1.17 when the earlier prism is doubled and 2.4 to 3.6 when the later one is.
+where $\ell_{ij}$ is the distance between the two prisms, with the reduced thickness of a prism between them. The ratio $Z_{2i-j}/(A_i^2\bar A_j)$ is then close to the positive number $1/(2D_i^2)$ for any wedges. The line at $2N_j-N_i$ contains the shape of prism $j$ and gives a different ratio. In the example scan the ratio, in units of $1/(2D_1^2)$, is 0.97 to 1.17 when the earlier prism is doubled and 2.4 to 3.6 when the later one is.
 
 \subsection{Recovery and verification}\label{sec:recovery}
 
@@ -277,7 +273,7 @@ Enough at consecutive exposures\textsuperscript{\itshape a} & 17 & 23\\
 
 \subsection{Outline of the proof}\label{sec:outline}
 
-\minihead{Counting.} The $3m+3$ positions give as many equations as there are unknowns. The equations can be solved locally if the determinant of the derivatives of the positions with respect to the unknowns is not zero. For the first $3m+3$ coefficients of the power series of the spot in time we verified this in interval arithmetic at the reference setup, and for $m=2$ at its first two prisms with a closer screen. It then holds for the positions at any $3m+3$ times if the rates of this setup are reduced sufficiently. The determinant is built from the unknowns by algebraic operations and exponentials. If an expression of this kind is not zero at one setup, it is zero only on a set of measure zero. One example is therefore sufficient, and any other example with a nonzero determinant would serve as well. A second setup with the same $3m+3$ positions, if there is one, is therefore isolated and changes smoothly with the first.
+\minihead{Counting.} The $3m+3$ positions give as many equations as there are unknowns. The equations can be solved locally if the determinant of the derivatives of the positions with respect to the unknowns is not zero. For the first $3m+3$ coefficients of the power series of the spot in time we verified this in interval arithmetic at one setup with three prisms and at one with two. It then holds for the positions at any $3m+3$ times if the rates of this setup are reduced sufficiently. The determinant is built from the unknowns by algebraic operations and exponentials. If an expression of this kind is not zero at one setup, it is zero only on a set of measure zero. One example is therefore sufficient, and any other example with a nonzero determinant would serve as well. A second setup with the same $3m+3$ positions, if there is one, is therefore isolated and changes smoothly with the first.
 
 \minihead{One more position.} Suppose that second setups agreed with the first at a further time as well, and that this happened for an open set of setups at uncountably many times. Then two different scanners would trace a common piece of path. If this is impossible, one further position excludes the second setup at all but countably many times.
 
@@ -303,13 +299,13 @@ Exceptional setups exist, and some of them are common in practice, such as a bea
 \section{Simulations}\label{sec:simulations}
 \subsection{Modal analysis of a scan}
 
-We computed the lines of the reference setup from the exact ray trace by a Fourier transform over the three rotor angles. The error level used in all simulations is $\varepsilon=0.00183$ in each coordinate. For prisms 3~mm thick this is 5.5~\textmu m. The errors can produce a line of at most $\sqrt2\,\varepsilon=0.0026$. The scan has 25 lines above this level. These are the center, the three circles with radii between 3.7 and 4.8, and 21 smaller lines between 0.0053 and 0.055. All of them occur in Eqs.~(\ref{eq:first}) and (\ref{eq:third}). No line of higher order exceeds the level. Equation~(\ref{eq:third}) gives the 21 smaller amplitudes with relative errors between 10\% and 34\%, with a median of 18\%. The median error falls to 4\% when all slopes are halved, because the next terms are of fifth order.
+We computed the lines of the example scan (Fig.~\ref{fig:lines}) from the exact ray trace by a Fourier transform over the three rotor angles. The error level used in all simulations is $\varepsilon=0.00183$ in each coordinate. For prisms 3~mm thick this is 5.5~\textmu m. The errors can produce a line of at most $\sqrt2\,\varepsilon=0.0026$. The scan has 25 lines above this level. These are the center, the three circles with radii between 3.7 and 4.8, and 21 smaller lines between 0.0053 and 0.055. All of them occur in Eqs.~(\ref{eq:first}) and (\ref{eq:third}). No line of higher order exceeds the level. Equation~(\ref{eq:third}) gives the 21 smaller amplitudes with relative errors between 10\% and 34\%, with a median of 18\%. The median error falls to 4\% when all slopes are halved, because the next terms are of fifth order.
 
 The indices have almost no effect on the lines. When one index moves from its value to either end of the range 1.45 to 1.55 while the deviation and the shape of the prism are kept, no smaller line changes by more than $5.9\times10^{-5}$, $2.7\times10^{-4}$, and $4.9\times10^{-4}$ for the first, second, and third prism. These changes are 5 to 44 times below the error level. A scan of this setup shows the first two rows of Table~\ref{tab:parts} but not the third.
 
 \subsection{Exact positions}
 
-From exact positions both programs return all 24 unknowns. The layered solution did so for three chosen setups, one of them with every face tilted by $17^\circ$, in at most 11 steps with errors below $10^{-12}$. The search from the spectrum did so for the two setups on which it was tried.
+From exact positions both programs return all 24 unknowns. The layered solution did so for three chosen setups, one of them with every face tilted by $17^\circ$, in at most 11 steps with errors below $10^{-12}$. It also did so for these setups with rates of 455, $-320$, and 130~Hz at 1000 exposures per second, with errors below $10^{-10}$. The search from the spectrum did so for the two setups on which it was tried.
 
 \subsection{Blind test with errors}\label{sec:blind}
 
@@ -318,7 +314,7 @@ From exact positions both programs return all 24 unknowns. The layered solution 
 \caption{Fitted and true prisms in the blind test, 579 prisms in 193 scans. (a) Size of the deviation. (b) Index. The points at 1.45 and 1.55 lie at the limits of the search. (c) Share of the prisms whose relative error is below the value on the horizontal axis, for the deviation $\delta_j$ and for the wedge $w_j$.}\label{fig:blind}
 \end{figure*}
 
-The search from the spectrum was tested once on 200 random setups. The 24 unknowns were drawn uniformly: rates up to 0.175 turns per exposure in either sense, both faces of every prism tilted by up to $18^\circ$ toward any direction, indices from 1.45 to 1.55, gaps from 0.67 to 5, screen distances from 17 to 67, and a beam tilted by up to $2^\circ$ and displaced by up to 1.67 along each coordinate. Setups whose ray did not pass at all 200 exposures were discarded. The positions were rounded to a grid of $1/3000$ and displaced by up to five grid steps in each coordinate, so that $\varepsilon=0.00183$. The program received the positions, the times, the limits of the ranges, and a tolerance of $1/300$. The test was run with one fixed seed, and the program was not changed afterwards.
+The search from the spectrum was tested once on 200 random setups. The 24 unknowns were drawn uniformly from the ranges in Table~\ref{tab:unknowns}: rates up to 0.175 turns per exposure in either sense, both faces of every prism tilted by up to $18^\circ$ toward any direction, indices from 1.45 to 1.55, gaps from 0.67 to 5, screen distances from 17 to 67, and a beam tilted by up to $2^\circ$ and displaced by up to 1.67 along each coordinate. Setups whose ray did not pass at all 200 exposures were discarded. The positions were rounded to a grid of $1/3000$ and displaced by up to five grid steps in each coordinate, so that $\varepsilon=0.00183$. The program received the positions, the times, the limits of the ranges, and a tolerance of $1/300$. The test was run with one fixed seed, and the program was not changed afterwards.
 
 An accepted setup was found for 193 of the 200 scans, with a median computing time of 15~s on one processor core. In the other seven scans the search reached its time limit of 300~s. The rates and the order of the prisms were correct in all 193 cases. Table~\ref{tab:blind} compares the fitted with the true setups. Rates, deviations, and the direction of the beam are recovered accurately. The faces, the wedges, and the indices are not. The median relative error is $6.4\times10^{-4}$ for the deviation and $1.4\times10^{-2}$ for the wedge (Fig.~\ref{fig:blind}). Many fitted indices end at the limits of the search. This agrees with Table~\ref{tab:parts}.
 
@@ -388,7 +384,7 @@ The lines are the features from which a setup is read, so we begin with their er
 \begin{equation}\label{eq:lineerror}
 |\Delta\hat Z|\le\sqrt2\,\varepsilon,\qquad |\Delta\arg\hat Z|\le\arcsin\frac{\sqrt2\,\varepsilon}{|\hat Z|},
 \end{equation}
-where the second bound requires $|\hat Z|>\sqrt2\,\varepsilon$. For the circles of the reference setup the relative error is $5.4\times10^{-4}$ to $7.1\times10^{-4}$. These are worst cases. They do not decrease with the number of exposures, because the worst errors rotate with the line. The error of a rate does decrease. The phases of a circle in two parts of the scan that are $T$ exposures apart give its rate with an error of at most $\arcsin(\sqrt2\,\varepsilon/|A_j|)/(\pi T)$, which is $2.2\times10^{-6}$ turns per exposure for $T=100$. Other lines add a systematic error unless they are included in the fit.
+where the second bound requires $|\hat Z|>\sqrt2\,\varepsilon$. For the circles of the example scan the relative error is $5.4\times10^{-4}$ to $7.1\times10^{-4}$. These are worst cases. They do not decrease with the number of exposures, because the worst errors rotate with the line. The error of a rate does decrease. The phases of a circle in two parts of the scan that are $T$ exposures apart give its rate with an error of at most $\arcsin(\sqrt2\,\varepsilon/|A_j|)/(\pi T)$, which is $2.2\times10^{-6}$ turns per exposure for $T=100$. Other lines add a systematic error unless they are included in the fit.
 
 \subsection{Amplification of position errors}\label{sec:amplification}
 
@@ -396,13 +392,13 @@ Let $J$ be the matrix of the derivatives of the $2M$ coordinates with respect to
 \begin{equation}\label{eq:c}
 c=\min_{|v|=1}\frac{|Jv|}{\sqrt{2M}}
 \end{equation}
-its smallest singular value in the RMS norm. To first order an RMS error $\varepsilon$ changes the unknowns by up to $\varepsilon/c$ in the least favorable direction. In this sense the error is a function of $1/c$. For the reference setup with 200 exposures $1/c=2.9\times10^3$, and the least favorable direction combines the screen distance, the gap, and the first index. The 24 singular values form four groups that agree with Table~\ref{tab:parts}. Three lie between 1880 and 2450 and belong to the rates, eight lie between 10.8 and 37.8, ten between 0.0046 and 0.20, and three between 0.00034 and 0.0030. More exposures help up to a point. The value of $1/c$ is $1.6\times10^5$ for 13 consecutive exposures, $1.6\times10^4$ for 23, $4.4\times10^3$ for 46, and $2.9\times10^3$ for both 200 and 800.
+its smallest singular value in the RMS norm. To first order an RMS error $\varepsilon$ changes the unknowns by up to $\varepsilon/c$ in the least favorable direction. In this sense the error is a function of $1/c$. For the example scan with 200 exposures $1/c=2.9\times10^3$, and the least favorable direction combines the screen distance, the gap, and the first index. The 24 singular values form four groups that agree with Table~\ref{tab:parts}. Three lie between 1880 and 2450 and belong to the rates, eight lie between 10.8 and 37.8, ten between 0.0046 and 0.20, and three between 0.00034 and 0.0030. More exposures help up to a point. The value of $1/c$ is $1.6\times10^5$ for 13 consecutive exposures, $1.6\times10^4$ for 23, $4.4\times10^3$ for 46, and $2.9\times10^3$ for both 200 and 800.
 
 The number $1/c$ depends on the units of the unknowns and describes only one direction. For a single quantity $u$ we use the largest first-order change that is compatible with a unit change of every coordinate,
 \begin{equation}\label{eq:rho}
 \rho(u)=\max\bigl\{\nabla u\cdot v:\ |(Jv)_i|\le1\ \text{for all}\ i\bigr\},
 \end{equation}
-which is a linear program. Two setups that both reproduce a scan within $\varepsilon$ differ in $u$ by at most $2\rho(u)\varepsilon$ to first order. Table~\ref{tab:amplification} gives $\rho$ for three beams. With the reference beam and $\varepsilon=0.00183$, the product $\rho\varepsilon$ is 1.5 for the first index. The scan then contains no usable information on this index. Exactly traced setups confirm the first-order values. If an index is moved to 1.45 or 1.55 and the other 23 unknowns are adjusted, the smallest change of the positions that we found agrees with $|\Delta n_j|/\rho(n_j)$ within 6\% for all indices and beams. For the reference beam the first index can be raised from 1.475 to 1.55 without a change of more than $8.5\times10^{-5}$ in any coordinate, which is 5\% of $\varepsilon$. The relative error of the deviation is smaller than that of the wedge by a factor of 130 for the first prism, 34 for the second, and 6 for the third.
+which is a linear program. Two setups that both reproduce a scan within $\varepsilon$ differ in $u$ by at most $2\rho(u)\varepsilon$ to first order. Table~\ref{tab:amplification} gives $\rho$ for three beams. With the first beam and $\varepsilon=0.00183$, the product $\rho\varepsilon$ is 1.5 for the first index. The scan then contains no usable information on this index. Exactly traced setups confirm the first-order values. If an index is moved to 1.45 or 1.55 and the other 23 unknowns are adjusted, the smallest change of the positions that we found agrees with $|\Delta n_j|/\rho(n_j)$ within 6\% for all indices and beams. For the first beam the first index can be raised from 1.475 to 1.55 without a change of more than $8.5\times10^{-5}$ in any coordinate, which is 5\% of $\varepsilon$. The relative error of the deviation is smaller than that of the wedge by a factor of 130 for the first prism, 34 for the second, and 6 for the third.
 
 \begin{table}[t]
 \centering
@@ -429,7 +425,7 @@ Slope of the beam & 0.40 & 0.38 & 0.39\\
 Position of the beam & 25 & 26 & 28\\
 \bottomrule
 \end{tabular}
-\tablenote{All unknowns except the beam are those of the reference setup.}
+\tablenote{The first beam is that of the example scan. All other unknowns are those of the example scan in every column.}
 \end{table}
 
 \subsection{Improving wedge and index}\label{sec:tilt}
@@ -445,13 +441,13 @@ Position of the beam & 25 & 26 & 28\\
 \end{equation}
 The beam must be both tilted and displaced. The usual alignment along the axis is the worst choice for the index. Figure~\ref{fig:tilt}(a) compares this formula with the exact linear program. For tilts of $2^\circ$ and more the exact value is 0.66 to 0.92 times the formula. For smaller tilts other terms contribute, and the formula is too large. The later prisms receive a beam that the first prism has already deflected. The accuracy of their indices depends mainly on the tilt [Fig.~\ref{fig:tilt}(b)].
 
-Explicit setups confirm this. For three simulated scans with errors up to $\varepsilon$ we computed how far each index can move while a setup still reproduces every coordinate within $\varepsilon$. With the reference beam the first index can take every value from 1.45 to 1.55. With a beam tilted by $10^\circ$ and displaced by $8/3$, setups were found from 1.456 to 1.503 for $n_1=1.475$, from 1.518 to 1.537 for $n_2=1.525$, and from 1.492 to 1.509 for $n_3=1.500$. All end points passed the interval check, so the true ranges are at least this wide.
+Explicit setups confirm this. For three simulated scans with errors up to $\varepsilon$ we computed how far each index can move while a setup still reproduces every coordinate within $\varepsilon$. With the beam of the example scan the first index can take every value from 1.45 to 1.55. With a beam tilted by $10^\circ$ and displaced by $8/3$, setups were found from 1.456 to 1.503 for $n_1=1.475$, from 1.518 to 1.537 for $n_2=1.525$, and from 1.492 to 1.509 for $n_3=1.500$. All end points passed the interval check, so the true ranges are at least this wide.
 
 \minihead{Separate measurements.} If the beam cannot be tilted, some unknowns must be measured separately. Table~\ref{tab:known} shows which of them help. Known distances alone do not separate wedge and index. Known indices make the wedge as accurate as the deviation. The deviation then still contains the error of the distances, because a circle gives only the product $\delta_jD_j$. If the indices and the distances are known, the amplification for the second and the third prism is close to $1/|A_j|$, the value for an isolated circle. For the first prism it is larger, because the shape of this prism also enters $A_1$ and is visible only through the tilt of the beam. With the beam of $10^\circ$ the value is 0.23. Errors of the given values are passed on to the wedges. An index wrong by $10^{-3}$ changes the wedge of its prism by 0.2\%, and a screen distance wrong by 0.1\% changes all wedges by nearly 0.1\%.
 
 \begin{table}[t]
 \centering
-\caption{Amplification $\rho$ for the relative deviation and the relative wedge when some quantities are known from other measurements, reference beam}\label{tab:known}
+\caption{Amplification $\rho$ for the relative deviation and the relative wedge when some quantities are known from other measurements, example scan}\label{tab:known}
 \small\setlength{\tabcolsep}{4pt}
 \begin{tabular}{@{}lcccccc@{}}
 \toprule
@@ -477,7 +473,7 @@ At high rates the spot moves during an exposure. If the camera returns the mean 
 \begin{equation}\label{eq:blur}
 \frac{\sin(\pi\nu T)}{\pi\nu T}.
 \end{equation}
-In the reference setup the circles change by less than $\varepsilon$ as long as no prism turns by more than 0.015 turns, or $5.5^\circ$, during the exposure. At 100 turns per second this limits the duration to 0.15~ms. For longer exposures the factor can be included in the model.
+In the example scan the circles change by less than $\varepsilon$ as long as no prism turns by more than 0.015 turns, or $5.5^\circ$, during the exposure. At 100 turns per second this limits the duration to 0.15~ms. For longer exposures the factor can be included in the model.
 
 \subsection{Conditions to avoid}\label{sec:conditions}
 
@@ -487,7 +483,7 @@ We computed the rank of the derivative of 23 positions (17 for two prisms) at sp
 \item For a first prism that does not rotate five of 24 are lost, and six of 18.
 \item For a flat window perpendicular to the axis in place of the first or the third prism two and one are lost.
 \end{itemize}
-The rank is full when the second or third prism does not rotate, when the rates are equal or in the ratios $1:-2:3$, and for three identical catalogue wedges with a beam off the axis. No setup near these gives the same positions. A distant one is not excluded. Equal rates should still be avoided, because the smallest singular value is then more than $10^7$ times smaller than in the reference setup.
+The rank is full when the second or third prism does not rotate, when the rates are equal or in the ratios $1:-2:3$, and for three identical catalogue wedges with a beam off the axis. No setup near these gives the same positions. A distant one is not excluded. Equal rates should still be avoided, because the smallest singular value is then more than $10^7$ times smaller than for the example scan.
 
 \begin{figure}[t]
 \centering\includegraphics[width=\columnwidth]{figures/fig7.pdf}
@@ -502,7 +498,7 @@ In ten fits the difference exceeds the tolerance of $1/300$ at some angles (Fig.
 
 \subsection{Timing, start-up, and motor control}\label{sec:motors}
 
-The spot of the reference setup moves by up to 5.5 thicknesses per exposure interval. An error of $3.3\times10^{-4}$ of the interval in an exposure time therefore moves it by $\varepsilon$, and so does an error of $0.022^\circ$ in the angle of one prism. These are the requirements on the clock and on the encoders at this error level.
+The spot of the example scan moves by up to 5.5 thicknesses per exposure interval. An error of $3.3\times10^{-4}$ of the interval in an exposure time therefore moves it by $\varepsilon$, and so does an error of $0.022^\circ$ in the angle of one prism. These are the requirements on the clock and on the encoders at this error level.
 
 The model assumes constant rates. In the measured scans of Section~\ref{sec:measured} the motors start from rest. If the markers are equally spaced in time, the step of the slower prism grows during the first 13 to 18 markers before it reaches its steady value of $4.4^\circ$. Such exposures must be left out or modeled.
 
@@ -510,7 +506,7 @@ A motor under feedback control follows its command with a delay. For a first-ord
 \begin{equation}\label{eq:servo}
 \theta(t)=\theta(0)+2\pi N\bigl[t-\tau\bigl(1-\ee^{-t/\tau}\bigr)\bigr]
 \end{equation}
-after a start from rest. The constant lag $2\pi N\tau$ only changes the start angle, which is unknown anyway. The transient decays. For a time constant of one exposure interval the spots of the reference setup are within $\varepsilon$ of the steady scan after 8 time constants. A small ripple of the angle with the amplitude $\psi$ (in radians) and the rate $r$ adds lines of the amplitude $|A_j|\psi/2$ at the rates $N_j\pm r$. Lines in a measured spectrum that do not occur in Eq.~(\ref{eq:third}) thus indicate imperfect control.
+after a start from rest. The constant lag $2\pi N\tau$ only changes the start angle, which is unknown anyway. The transient decays. For a time constant of one exposure interval the spots of the example scan are within $\varepsilon$ of the steady scan after 8 time constants. A small ripple of the angle with the amplitude $\psi$ (in radians) and the rate $r$ adds lines of the amplitude $|A_j|\psi/2$ at the rates $N_j\pm r$. Lines in a measured spectrum that do not occur in Eq.~(\ref{eq:third}) thus indicate imperfect control.
 
 Constant rates do not lead to chaotic motion. The rotor angles advance uniformly, and two scans that start at neighboring angles keep the same angular distance at all times. Scans that look irregular have rates without a common period.
 

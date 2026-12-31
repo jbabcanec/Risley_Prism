@@ -60,6 +60,10 @@ The theory says the glass of a prism shows only through the direction the beam h
 
 Apertures are not modeled. Whether 10 degrees and 8 mm fit through real mounts was not checked.
 
+## Speeds above 100 Hz
+
+[run_speed.py](run_speed.py), [run_speed.log](run_speed.log). The solver uses turns per exposure, so the range in Hz depends on the camera: at equally spaced exposures every speed below half the frame rate can be read, in either direction. With 1000 frames per second that is -500 to 500 Hz. The three setups with the speeds 455, -320 and 130 Hz were solved from exact spots in 0.2 to 0.3 s, with speed errors below 1e-13 Hz and errors of the other 21 numbers below 1e-10. With spot errors of up to 5.5 um the speeds came back within 1e-4 Hz. A speed of 620 Hz comes back as -380 Hz, because it gives the same spots.
+
 ## Exceptional setups
 
 [exceptions.py](exceptions.py), logs `exceptions_part*.log`. The table counts how many of the 24 numbers 23 exact spots fix locally. 24 means no other setup close by gives the same spots. It does not rule out a distant one.
