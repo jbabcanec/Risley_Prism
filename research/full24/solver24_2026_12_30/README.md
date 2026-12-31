@@ -27,6 +27,21 @@ python -m risley examples/noisy.csv --tolerance 0.00165 --ranges
 
 Glass was allowed between 1.45 and 1.55, so this scan says nothing about the glass of the first prism. [How it works](../../../docs/method.md) explains why, and what to change on the bench to see it.
 
+## What the values can be
+
+The solver sets no limit on any of the 24 values, except that it reads the speeds below half a turn per exposure. That is half the frame rate, so 500 Hz with 1000 frames per second. It starts from glass 1.5, a gap of 2.8 and a screen 67 thicknesses away, and it may not arrive at values far from these. In the [study behind it](../direct24_2026_12_30/README.md) it has been run for these values:
+
+| Value | Run so far |
+|---|---|
+| Speed | -0.32 to 0.455 turns per exposure |
+| Tilt of a face | up to 17 degrees |
+| Glass index | 1.46 to 1.54 |
+| Gap | 1 to 2.7 thicknesses |
+| Screen distance | 42 to 62 thicknesses |
+| Laser | tilted by up to 10 degrees, up to 2.7 thicknesses off the axis |
+
+The [proof](../../../docs/proofs.md) that the spots determine the setup has no upper limit on any value.
+
 ## Your own spots
 
 One `x,y` per line, in the order of the exposures. Lengths are in prism thicknesses. For a file in millimeters with 3 mm prisms and 20 exposures per second:

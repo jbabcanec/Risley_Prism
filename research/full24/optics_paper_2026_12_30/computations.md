@@ -181,7 +181,8 @@ The table lists the two setups of Fig. 3 of the paper. The numbers of the first 
 
 | Result in the paper | Program | Record |
 |---|---|---|
-| Table 1, Fig. 1 | [trace.py](trace.py) | [trace.log](trace.log) |
+| Table 1, last column | [realistic24.py](../recover24_2026_12_29/realistic24.py) | Section 3 |
+| Fig. 1 | [trace.py](trace.py) | [trace.log](trace.log) |
 | Fig. 2, Section 5A | [lines.py](lines.py), [index_lines.py](index_lines.py) | [lines.log](lines.log), [index_lines.log](index_lines.log) |
 | Eqs. (6) to (8), errors of Eq. (7) | [third_order.py](third_order.py) | [third_order.log](third_order.log) |
 | Fig. 3, Section 4D | [shared_positions.py](shared_positions.py) | [shared_positions.log](shared_positions.log) |

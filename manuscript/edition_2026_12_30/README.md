@@ -77,6 +77,7 @@ The proofs were checked by separate AI reviews, whose corrections are in the tex
 
 | Section | Program | Record |
 |---|---|---|
+| 3A, Table 1 | Middle column: conditions of the theorems in Notes 1 to 3. Last column: [realistic24.py](../../research/full24/recover24_2026_12_29/realistic24.py) | Section 3 of Note 5 |
 | 3B, Fig. 2, 5A | [lines.py](../../research/full24/optics_paper_2026_12_30/lines.py), [index_lines.py](../../research/full24/optics_paper_2026_12_30/index_lines.py), [third_order.py](../../research/full24/optics_paper_2026_12_30/third_order.py) | [lines.log](../../research/full24/optics_paper_2026_12_30/lines.log), [index_lines.log](../../research/full24/optics_paper_2026_12_30/index_lines.log), [third_order.log](../../research/full24/optics_paper_2026_12_30/third_order.log) |
 | 4 | [certify.py](../../research/full24/timed_positions_2026_12_30/certify.py), [certificates.py](../../research/full24/units_2026_12_30/certificates.py), [shared_positions.py](../../research/full24/optics_paper_2026_12_30/shared_positions.py) | `certify_*.log`, `certificate_*.log`, [shared_positions.log](../../research/full24/optics_paper_2026_12_30/shared_positions.log) |
 | 5B | [run_exact.py](../../research/full24/direct24_2026_12_30/run_exact.py), [run_speed.py](../../research/full24/direct24_2026_12_30/run_speed.py), [one_scan.py](../../research/full24/recover24_2026_12_29/one_scan.py) | [run_exact.log](../../research/full24/direct24_2026_12_30/run_exact.log), [run_speed.log](../../research/full24/direct24_2026_12_30/run_speed.log), [one_scan_exact.log](../../research/full24/recover24_2026_12_29/one_scan_exact.log), [one_scan_crooked_exact.log](../../research/full24/recover24_2026_12_29/one_scan_crooked_exact.log) |
@@ -93,6 +94,7 @@ The earlier trial with 18 unknowns in Section 4A is described in [monotone-searc
 ## Limits
 
 - The theorems are about exact positions and known, equal thicknesses. Unequal thicknesses are covered for almost all values by Theorem 1(a) and Theorem 2.
+- The theorems set no upper limit on any of the unknowns. The programs have been run only for the narrower values in the last column of Table 1, and the layered solution also for rates up to 0.455 turns per exposure and for a beam tilted by 10 degrees.
 - The theorems hold for almost every setup. A beam exactly on the axis and a first prism at rest are exceptions.
 - For a scan with errors there is no proof that no other setup fits. Usually others do, and Section 7 says in which quantities they differ.
 - We found no published scan of a three-prism scanner with measured positions. All results for three prisms with errors are simulations.

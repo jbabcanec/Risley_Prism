@@ -8,16 +8,18 @@ Multiply every length of a setup by the same factor and no ray changes direction
 
 ## The 24 unknowns
 
-| Numbers | Meaning |
-|---:|---|
-| 3 | speed of each prism, with its sense of rotation |
-| 6 | slope of each entrance face at time zero, as a vector |
-| 6 | slope of each exit face at time zero, as a vector |
-| 3 | glass index of each prism |
-| 1 | air gap between neighboring prisms |
-| 1 | distance from the last prism to the screen |
-| 2 | slope of the incoming beam |
-| 2 | position of the incoming beam, two thicknesses before the first prism |
+| Numbers | Meaning | Values in the proofs |
+|---:|---|---|
+| 3 | speed of each prism, with its sense of rotation | any. Below half a turn per exposure if the exposures are equally spaced |
+| 6 | slope of each entrance face at time zero, as a vector | any |
+| 6 | slope of each exit face at time zero, as a vector | any |
+| 3 | glass index of each prism | any above 1 |
+| 1 | air gap between neighboring prisms | any above 0 |
+| 1 | distance from the last prism to the screen | any above 0 |
+| 2 | slope of the incoming beam | any |
+| 2 | position of the incoming beam, two thicknesses before the first prism | any |
+
+The only condition is that the light passes all six faces. The [proofs](proofs.md) cover almost every combination of these values.
 
 A face with slope $s$ is the plane $z=c+s\cdot(x,y)$, and $s$ turns with its prism. The starting angle of a prism is contained in its slope vectors. The three thicknesses are equal and given, and so is the calibration of the screen.
 

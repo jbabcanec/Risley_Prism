@@ -71,7 +71,7 @@
 \noindent\hfil\begin{minipage}{6.3in}
 \rule{\linewidth}{0.4pt}\par\vspace{5pt}
 \small\noindent\textbf{Abstract.}
-Scanners with rotating wedge prisms are calibrated by fitting a model to measured spot positions, usually without testing whether a different scanner would produce the same data. We study this question with exact refraction for two and three prisms whose two faces are tilted by unknown amounts in unknown directions, which gives 18 and 24 unknowns. We prove that for three prisms 13 exact positions at suitable known times determine almost every scanner, that 12 do not, and that 23 consecutive exposures suffice below half a turn per exposure. A third-order expansion shows which spectral lines of a scan contain which unknowns. With measurement errors the deviation of each prism remains accurate, but wedge and index are poorly separated unless the beam enters tilted and displaced. A search reproduced 193 of 200 simulated scans within the tolerance. One model with six fitted numbers describes four published two-prism scans with an RMS distance of 0.9\% of the scan radius.
+Scanners with rotating wedge prisms are calibrated by fitting a model to measured spot positions, usually without testing whether a different scanner would produce the same data. We study this question with exact refraction for two and three prisms whose two faces are tilted by unknown amounts in unknown directions, which gives 18 and 24 unknowns. We prove that for three prisms 13 exact positions at suitable known times determine almost every scanner, whatever its rates, tilts, indices, and distances, and that 12 do not. At consecutive exposures 23 positions suffice if every prism turns by less than half a turn per exposure. A third-order expansion shows which spectral lines of a scan contain which unknowns. With measurement errors the deviation of each prism remains accurate, but wedge and index are poorly separated unless the beam enters tilted and displaced. A search reproduced 193 of 200 simulated scans within the tolerance. One model with six fitted numbers describes four published two-prism scans with an RMS distance of 0.9\% of the scan radius.
 \par\vspace{5pt}\rule{\linewidth}{0.4pt}
 \end{minipage}\hfil
 \vspace{16pt}
@@ -137,7 +137,7 @@ w_j=b_j-a_j,\quad \delta_j=(n_j-1)w_j,\quad \kappa_j=b_j+a_j/n_j .
 \end{equation}
 The length of the wedge $w_j$ is close to the tangent of the wedge angle. The deviation $\delta_j$ is the change of the direction of the beam to first order. For a given wedge, the shape $\kappa_j$ states how it is divided between the two faces.
 
-Table~\ref{tab:unknowns} lists the $6m+6$ unknowns and the values that they can have. One complete set of values is called a setup. The theorems of Section~\ref{sec:theory} hold for indices above one, for positive distances, and for every tilt of the faces and of the beam at which the ray passes. The rates are limited only by the camera. Between two equally spaced exposures a prism must turn by less than half a turn, so 1000 exposures per second allow rates up to 500~Hz in either direction. The last column gives the ranges from which the 200 setups of the blind test in Section~\ref{sec:blind} were drawn. One setup within these ranges is used as an example, for the scan in Fig.~\ref{fig:lines} and the sensitivities in Section~\ref{sec:errors}. Its values are listed in Section~9 of Note~1 in Supplement~1.
+Table~\ref{tab:unknowns} lists the $6m+6$ unknowns and the values that they can have. One complete set of values is called a setup. The theorems of Section~\ref{sec:theory} set no upper limit on any unknown. The rates, the slopes of the faces, and the slope and position of the beam can have any values at which the ray passes, the indices any values above one, and the distances any positive values. Only equally spaced exposures limit the rates, because a prism must then turn by less than half a turn from one exposure to the next. At 1000 exposures per second the rates must stay below 500~Hz in either direction. The last column gives the narrower ranges from which the 200 setups of the blind test in Section~\ref{sec:blind} were drawn. One setup within these ranges is used as an example, for the scan in Fig.~\ref{fig:lines} and the sensitivities in Section~\ref{sec:errors}. Its values are listed in Section~9 of Note~1 in Supplement~1.
 
 A scan consists of positions $y_k$ at known times $t_k$,
 \begin{equation}\label{eq:data}
@@ -149,23 +149,23 @@ where $F(t)$ is the position computed from the setup. The errors are bounded. No
 \centering
 \caption{Unknowns of a scanner with $m$ prisms and the values that they can have}\label{tab:unknowns}
 \small\setlength{\tabcolsep}{3.5pt}
-\begin{tabular}{@{}llccc@{}}
+\begin{tabular}{@{}lclc@{}}
 \toprule
-Quantity & & No. & Theorems & Blind test\\
+Quantity & No. & Theorems\textsuperscript{\itshape a} & Blind test\textsuperscript{\itshape b}\\
 \midrule
-Rotation rate\textsuperscript{\itshape a} & $N_j$ & $m$ & $\pm500$ Hz\textsuperscript{\itshape b} & $\pm175$ Hz\\
-Entrance face, tilt & $a_j$ & $2m$ & any\textsuperscript{\itshape c} & $0^\circ$ to $18^\circ$\\
-Exit face, tilt & $b_j$ & $2m$ & any\textsuperscript{\itshape c} & $0^\circ$ to $18^\circ$\\
-Index & $n_j$ & $m$ & above 1 & 1.45 to 1.55\\
-Screen distance\textsuperscript{\itshape a} & $d$ & 1 & above 0 & 50 to 200 mm\\
-Gap\textsuperscript{\itshape a} & $g$ & 1 & above 0 & 2 to 15 mm\\
-Beam, direction & $s_0$ & 2 & any\textsuperscript{\itshape c} & $\pm2^\circ$ in $x$ and $y$\\
-Beam, position\textsuperscript{\itshape a} & $p_0$ & 2 & any\textsuperscript{\itshape c} & $\pm5$ mm in $x$ and $y$\\
+Rotation rate & $m$ & any, $|N_j|<\infty$\textsuperscript{\itshape c} & $\pm175$ Hz\\
+Entrance face, slope & $2m$ & any, $|a_j|<\infty$ & $0^\circ$ to $18^\circ$\\
+Exit face, slope & $2m$ & any, $|b_j|<\infty$ & $0^\circ$ to $18^\circ$\\
+Index & $m$ & any, $1<n_j<\infty$ & 1.45 to 1.55\\
+Screen distance & 1 & any, $0<d<\infty$ & 50 to 200 mm\\
+Gap & 1 & any, $0<g<\infty$ & 2 to 15 mm\\
+Beam, slope & 2 & any, $|s_0|<\infty$ & $\pm2^\circ$ in $x$ and $y$\\
+Beam, position & 2 & any, $|p_0|<\infty$ & $\pm5$ mm in $x$ and $y$\\
 \midrule
-Sum & & $6m+6$ & & \\
+Sum & $6m+6$ & & \\
 \bottomrule
 \end{tabular}
-\tablenote{\textsuperscript{\itshape a}For 1000 exposures per second and prisms 3~mm thick. The rates scale with the exposure rate, and the lengths with the thickness. \textsuperscript{\itshape b}Half a turn per exposure. With an exposure off the regular grid the rates are not limited (Theorem~1). \textsuperscript{\itshape c}If the ray passes all faces.}
+\tablenote{\textsuperscript{\itshape a}Almost every combination at which the ray passes all faces. \textsuperscript{\itshape b}For 1000 exposures per second and prisms 3~mm thick. The rates scale with the exposure rate, and the lengths with the thickness. \textsuperscript{\itshape c}At suitable exposure times (Theorem~1). At equally spaced exposures $|N_j|<1/2$ turn per exposure (Theorem~2), which is 500~Hz at 1000 exposures per second.}
 \end{table}
 
 The thickness, the exposure times, and the reference plane are known. The screen is perpendicular to the axis, and its scale and the point where the axis meets it are known. The glass is homogeneous, the index of air is one, the gaps are equal, and the prisms share one axis. Tilted bearings, dispersion, and the width of the beam are not modeled.
@@ -227,7 +227,7 @@ where $\ell_{ij}$ is the distance between the two prisms, with the reduced thick
 
 \subsection{Recovery and verification}\label{sec:recovery}
 
-Two programs compute a setup from the positions, the times, a tolerance, and wide limits for the unknowns. They receive neither starting values nor the order of the prisms.
+Two programs compute a setup from the positions, the times, a tolerance, and limits for the unknowns. They receive neither starting values nor the order of the prisms.
 
 \minihead{Search from the spectrum.} The spectrum of the scan gives proposals for the three signed rates. For each proposal the amplitudes of the circles give the wedges once values of the indices and distances are assumed. Five assumptions for these values, the six orders of the prisms, and two divisions of the wedges between the faces give 60 starting points. From each, a damped least-squares fit with the exact ray trace adjusts all 24 unknowns. The best fits are continued, and linear programs then reduce the largest coordinate error. This is a search over starting points. It can fail, and a failure does not show that no setup exists.
 
@@ -240,17 +240,17 @@ Two programs compute a setup from the positions, the times, a tolerance, and wid
 
 A global certificate for a scan with errors is one of two results: a setup that reproduces all positions within the tolerance, or a proof that no setup in the stated class does. The interval check gives the first. We do not have a practical method for the second. It would have to exclude every setup in a region of 24 dimensions, including setups far from any fit. An earlier trial with 18 unknowns, in which the region was divided into boxes and each box was tested with rigorous bounds, was stopped without a result.
 
-For exact positions the question whether a second setup exists can be answered in general. The two theorems of this section concern the setups of Table~\ref{tab:unknowns} with two tilted faces for every prism, indices greater than one, and positive gap and screen distance. They hold for \emph{almost every} setup. This means that the exceptions form a set of measure zero: a setup drawn from any continuous distribution is covered with probability one.
+For exact positions the question whether a second setup exists can be answered in general. The two theorems of this section concern all setups of Table~\ref{tab:unknowns}, with two tilted faces for every prism, any index above one, any positive gap and screen distance, and any beam. They hold for \emph{almost every} setup. This means that the exceptions form a set of measure zero: a setup drawn from any continuous distribution is covered with probability one.
 
 \subsection{Number of positions}\label{sec:theorems}
 
 A position consists of two real numbers, so at least $3m+3$ positions are needed for $6m+6$ unknowns. Equal numbers of equations and unknowns do not exclude a second solution, as the equation $x^2=4$ shows. Theorem~1 states that a second setup can exist for $3m+3$ positions and that one further position excludes it.
 
 \thm{Theorem 1 (chosen times)}{Let $m=2$ or $3$, and choose any $3m+3$ different exposure times.
-{\upshape(a)} For every further time outside a countable set, the $3m+4$ positions determine almost every setup whose ray passes at these times: no other setup with indices of at least one gives the same positions. The rates are not restricted.
+{\upshape(a)} For every further time outside a countable set, the $3m+4$ positions determine almost every setup whose ray passes at these times: no other setup with indices of at least one gives the same positions. The unknowns have no upper limits, and this includes the rates.
 {\upshape(b)} The $3m+3$ positions alone are not enough. There is an open set of setups, with rates as small as desired, for each of which a second setup with a different first index gives the same $3m+3$ positions.}
 
-\thm{Theorem 2 (consecutive exposures)}{Let every prism turn by less than half a turn from one exposure to the next. Then $17$ consecutive positions determine almost every setup with two prisms, and $23$ determine almost every setup with three, among all setups with indices greater than one that satisfy the same limit on the rates.}
+\thm{Theorem 2 (consecutive exposures)}{Let every prism turn by less than half a turn from one exposure to the next. Then $17$ consecutive positions determine almost every setup with two prisms, and $23$ determine almost every setup with three, among all setups with indices greater than one that satisfy the same limit on the rates. The other unknowns have no upper limits.}
 
 The countable set in Theorem~1 depends only on $m$ and the other times. It contains every time that lies on a common regular grid with them, because additional whole turns between the exposures then leave the positions unchanged. A last exposure at a random time avoids the set with probability one. Table~\ref{tab:counts} summarizes the numbers. For consecutive exposures at least 10 and 13 positions are needed as well. The smallest sufficient number is not known.
 
@@ -314,7 +314,7 @@ From exact positions both programs return all 24 unknowns. The layered solution 
 \caption{Fitted and true prisms in the blind test, 579 prisms in 193 scans. (a) Size of the deviation. (b) Index. The points at 1.45 and 1.55 lie at the limits of the search. (c) Share of the prisms whose relative error is below the value on the horizontal axis, for the deviation $\delta_j$ and for the wedge $w_j$.}\label{fig:blind}
 \end{figure*}
 
-The search from the spectrum was tested once on 200 random setups. The 24 unknowns were drawn uniformly from the ranges in Table~\ref{tab:unknowns}: rates up to 0.175 turns per exposure in either sense, both faces of every prism tilted by up to $18^\circ$ toward any direction, indices from 1.45 to 1.55, gaps from 0.67 to 5, screen distances from 17 to 67, and a beam tilted by up to $2^\circ$ and displaced by up to 1.67 along each coordinate. Setups whose ray did not pass at all 200 exposures were discarded. The positions were rounded to a grid of $1/3000$ and displaced by up to five grid steps in each coordinate, so that $\varepsilon=0.00183$. The program received the positions, the times, the limits of the ranges, and a tolerance of $1/300$. The test was run with one fixed seed, and the program was not changed afterwards.
+The search from the spectrum was tested once on 200 random setups. The 24 unknowns were drawn uniformly from the ranges in the last column of Table~\ref{tab:unknowns}: rates up to 0.175 turns per exposure in either sense, both faces of every prism tilted by up to $18^\circ$ toward any direction, indices from 1.45 to 1.55, gaps from 0.67 to 5, screen distances from 17 to 67, and a beam tilted by up to $2^\circ$ and displaced by up to 1.67 along each coordinate. Setups whose ray did not pass at all 200 exposures were discarded. The positions were rounded to a grid of $1/3000$ and displaced by up to five grid steps in each coordinate, so that $\varepsilon=0.00183$. The program received the positions, the times, the limits of the ranges, and a tolerance of $1/300$. The test was run with one fixed seed, and the program was not changed afterwards.
 
 An accepted setup was found for 193 of the 200 scans, with a median computing time of 15~s on one processor core. In the other seven scans the search reached its time limit of 300~s. The rates and the order of the prisms were correct in all 193 cases. Table~\ref{tab:blind} compares the fitted with the true setups. Rates, deviations, and the direction of the beam are recovered accurately. The faces, the wedges, and the indices are not. The median relative error is $6.4\times10^{-4}$ for the deviation and $1.4\times10^{-2}$ for the wedge (Fig.~\ref{fig:blind}). Many fitted indices end at the limits of the search. This agrees with Table~\ref{tab:parts}.
 
@@ -467,7 +467,7 @@ Indices, $d$, $g$ & 1.1 & 0.21 & 0.27 & 1.1 & 0.21 & 0.27\\
 
 Only the rotor angles at the exposures matter. If all rates are multiplied and all times divided by the same factor, no spot changes. Statements about rates are therefore statements about turns per exposure. When the times are recorded, a common factor of the rates changes the positions and is determined by the scan. The exception is aliasing. Rates that differ by a whole number of turns per exposure give the same positions at equally spaced exposures. Consecutive exposures thus determine the rates only below half a turn per exposure. A prism that rotates at 100 turns per second requires more than 200 exposures per second.
 
-One displaced exposure relaxes this limit. If the last exposure is displaced by the fraction $p/q$ of an interval, in lowest terms, the rates that cannot be distinguished differ by multiples of $q$ turns per exposure, and the limit rises to $q/2$. With a displacement of $3/10$ the limit is five turns per exposure, which is 100 turns per second at 20 exposures per second.
+One displaced exposure relaxes this limit. If the last exposure is displaced by the fraction $p/q$ of an interval, in lowest terms, the rates that cannot be distinguished differ by multiples of $q$ turns per exposure, and the limit rises to $q/2$. With a displacement of $3/10$ the limit is five turns per exposure, which is 100 turns per second at 20 exposures per second. For every displacement outside the countable set of Theorem~1 the rates have no limit.
 
 At high rates the spot moves during an exposure. If the camera returns the mean position over a duration $T$, a line at the rate $\nu$ is multiplied by
 \begin{equation}\label{eq:blur}
@@ -518,7 +518,7 @@ The scans of Section~\ref{sec:measured} are an example. Without times they could
 
 \section{Conclusions}
 
-A single scan with known exposure times determines a scanner with three rotating wedges of general form, except for a set of setups of measure zero. For exact positions the smallest number is 13 for three prisms and 10 for two when the times can be chosen, and 23 and 17 consecutive exposures suffice. With errors the unknowns are not equally accessible. The center and the circles of a scan give the rates and the deviations, the third-order lines give the order of the prisms, the shapes, and the distances, and the indices are visible only in small changes of these lines. This explains why calibrations cannot separate wedge and index, and why fitted scanners point correctly although their indices are wrong.
+A single scan with known exposure times determines a scanner with three rotating wedges of general form, except for a set of setups of measure zero. For exact positions the smallest number is 13 for three prisms and 10 for two when the times can be chosen. None of the unknowns then has an upper limit. If the exposures are consecutive, 23 and 17 positions suffice, and only the rates are limited, to less than half a turn per exposure. With errors the unknowns are not equally accessible. The center and the circles of a scan give the rates and the deviations, the third-order lines give the order of the prisms, the shapes, and the distances, and the indices are visible only in small changes of these lines. This explains why calibrations cannot separate wedge and index, and why fitted scanners point correctly although their indices are wrong.
 
 For experiments we recommend the following.
 \begin{enumerate}
@@ -528,7 +528,7 @@ For experiments we recommend the following.
 \item Otherwise rely on the fitted deviations and on predicted positions, and not on separate values of wedge and index.
 \end{enumerate}
 
-Several points remain open. The theorems concern exact positions and known, equal thicknesses. A proof that no setup reproduces a given scan with errors is not available. The layered solution has been tried on three setups only. Measured scans of a three-prism scanner with recorded times are needed, and a tilt of the bearings should then be added to the model.
+Several points remain open. The theorems concern exact positions and known, equal thicknesses. A proof that no setup reproduces a given scan with errors is not available. The layered solution has been tried on three setups only, and neither program has been run for indices, tilts of the faces, or distances outside the ranges of the blind test. Measured scans of a three-prism scanner with recorded times are needed, and a tilt of the bearings should then be added to the model.
 
 \medskip
 {\small

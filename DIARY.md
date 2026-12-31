@@ -13738,3 +13738,9 @@ The [new computations](research/full24/optics_paper_2026_12_30/README.md) are th
 No search was run on new random scans. The seven scans of the blind test without an accepted fit were not looked at.
 
 Still open: a funding statement and a statement on conflicts of interest from the authors, a measured scan of a scanner with three prisms, and a check of the proofs by someone outside the project.
+
+## 2026-12-31 - Values that the unknowns can have
+
+Table 1 of the [paper](manuscript/edition_2026_12_30/README.md) now gives, for every unknown, the values that the theorems cover beside the ranges of the blind test. The theorems set no upper limit on any unknown. The rates are limited to half a turn per exposure only when the exposures are equally spaced. The programs have been run only for narrower values, which the [solver guide](research/full24/solver24_2026_12_30/README.md) lists.
+
+The solver printed the arctangent of the slope difference as the wedge angle. It now prints the angle between the two faces. For the first prism of the example this is 10.71 degrees instead of 10.78. No recovered number changed.

@@ -43,7 +43,7 @@ All 24 numbers come back in about a second. A separate interval calculation then
 200 spots, 17 steps
   in beam order                   prism 1     prism 2     prism 3
   speed (turns per exposure)    0.0650000  -0.0950000   0.0350000
-  wedge (degrees)                 10.7798     11.0059      9.6399
+  wedge (degrees)                 10.7121     11.0614      9.6271
   entrance tilt (degrees)          2.3084      1.9210      1.8337
   exit tilt (degrees)             12.4105      9.2460     10.0681
   glass index                    1.475000    1.525000    1.500000
@@ -56,7 +56,7 @@ Real spots carry errors, and then many setups fit. The answer becomes a range fo
 
 ## What is proved
 
-How many exact spots determine almost every setup, when both faces of every wedge may be tilted by any amount in any direction:
+The table lists how many exact spots determine almost every setup. No value has an upper limit. The speeds, the tilts of all faces, the distances and the beam can be anything at which the light gets through, and the glass index can be anything above 1.
 
 | | Two wedges, 18 unknowns | Three wedges, 24 unknowns |
 |---|---:|---:|
@@ -79,7 +79,7 @@ The proofs are written out in the [supplement](manuscript/edition_2026_12_30/sup
 ## Limits
 
 - The solver is for three prisms. It needs the spots in order and equally spaced in time. The theorem for unknown times comes without a solver.
-- The solver has been tested on a few setups, not on a large random set. The test with 200 scans used the blind search.
+- The solver has been tested on a few setups, not on a large random set. The test with 200 scans used the blind search. Both were run only for glass from 1.45 to 1.55, faces tilted by up to 18 degrees, gaps of 2/3 to 5 thicknesses and screens 17 to 67 thicknesses away.
 - It starts from the three largest circles in the pattern. A prism so weak that its circle is smaller than the fine structure made by the other two is misread.
 - Both ends of every range are proved to fit. That no setup lies outside a range is not proved.
 - The theorems are about exact spots. With errors, the ranges say what a scan fixes.

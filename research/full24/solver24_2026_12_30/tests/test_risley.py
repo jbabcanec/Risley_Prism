@@ -8,7 +8,7 @@ from pathlib import Path
 
 import numpy as np
 
-from risley.__main__ import main, read
+from risley.__main__ import angle_between, main, read
 from risley.check import check
 from risley.model import light_passes, spots
 from risley.ranges import HEADLINE, ranges
@@ -94,6 +94,17 @@ class NoisyScan(unittest.TestCase):
             true = item(TRUTH) if callable(item) else TRUTH[item]
             self.assertTrue(low <= true <= high, "%s: %g is not in %g to %g" % (name, true, low, high))
             self.assertTrue(check(a, rows, tolerance) and check(b, rows, tolerance), name)
+
+
+class WedgeAngle(unittest.TestCase):
+    def test_against_the_unit_normals_of_the_faces(self):
+        for x in some_setups(12):
+            for j in range(3):
+                a, b = x[3 + 2 * j: 5 + 2 * j], x[9 + 2 * j: 11 + 2 * j]
+                u, v = np.r_[-a, 1] / np.sqrt(1 + a @ a), np.r_[-b, 1] / np.sqrt(1 + b @ b)
+                self.assertAlmostEqual(angle_between(a, b), 2 * np.degrees(np.arcsin(np.linalg.norm(u - v) / 2)), places=10)
+        plate = angle_between((0.1, 0.2), (0.1, 0.2))
+        self.assertEqual(plate, 0)
 
 
 class CommandLine(unittest.TestCase):

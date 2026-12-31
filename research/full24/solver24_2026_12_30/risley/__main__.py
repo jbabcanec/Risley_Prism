@@ -33,6 +33,12 @@ def read(path, unit):
     return rows
 
 
+def angle_between(a, b):
+    """Angle in degrees between two faces with the slopes a and b, that is, between (-a, 1) and (-b, 1)."""
+    across = np.sqrt((b[0] - a[0]) ** 2 + (b[1] - a[1]) ** 2 + (a[0] * b[1] - a[1] * b[0]) ** 2)
+    return np.degrees(np.arctan2(across, 1 + a[0] * b[0] + a[1] * b[1]))
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(prog="python -m risley", description="Find three rotating wedge prisms from the spots they draw.")
     p.add_argument("spots", help="CSV file, one x,y per exposure")
@@ -56,7 +62,7 @@ def main(argv=None):
     print("%d spots, %d steps" % (len(points), len(s.steps) - 1))
     print("  %-27s%12s%12s%12s" % ("in beam order", "prism 1", "prism 2", "prism 3"))
     line("speed (turns per %s)" % ("second" if a.rate else "exposure"), x[0:3] * turn, "%12.7f")
-    line("wedge (degrees)", [tilt(x[9 + 2 * j] - x[3 + 2 * j], x[10 + 2 * j] - x[4 + 2 * j]) for j in range(3)], "%12.4f")
+    line("wedge (degrees)", [angle_between(x[3 + 2 * j: 5 + 2 * j], x[9 + 2 * j: 11 + 2 * j]) for j in range(3)], "%12.4f")
     line("entrance tilt (degrees)", [tilt(x[3 + 2 * j], x[4 + 2 * j]) for j in range(3)], "%12.4f")
     line("exit tilt (degrees)", [tilt(x[9 + 2 * j], x[10 + 2 * j]) for j in range(3)], "%12.4f")
     line("glass index", x[15:18], "%12.6f")

@@ -4,7 +4,7 @@ All statements are about exact spots and prisms of equal, known thickness. The l
 
 ## Both faces tilted
 
-Both faces of every prism may be tilted by any amount in any direction. Two prisms then have 18 unknowns and three have 24. These are the statements of the [paper](../manuscript/README.md).
+Both faces of every prism may be tilted by any amount in any direction. The glass index can have any value above 1, the distances any positive values, and the beam any slope and position. Two prisms then have 18 unknowns and three have 24. These are the statements of the [paper](../manuscript/README.md).
 
 **Chosen times.** Take any 9 different times for two prisms, or any 12 for three. For every further time outside a countable set, the 10 or 13 spots determine almost every setup. The speeds are not limited. The first 9 or 12 spots alone are not enough: there is an open set of setups, each with a second setup that draws the same spots. [Written proof](../research/full24/timed_positions_2026_12_30/timed_positions.md), Theorem E.
 
