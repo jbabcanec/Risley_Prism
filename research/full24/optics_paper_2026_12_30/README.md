@@ -10,7 +10,7 @@ No search was run on new random scans. The evaluation of the blind test reads th
 
 [trace.py](trace.py) traces a ray through two or three rotating prisms whose two faces are both tilted. A setup is a list of $6m+6$ pure numbers for $m$ prisms: rates in turns per exposure, entrance and exit slopes at time zero, indices, screen distance and gap in prism thicknesses, slope and offset of the incident beam. The offset is given on a plane two thicknesses before the first vertex. Derivatives are taken with a complex step. The program agrees with the two earlier ray traces of the project to $1.5\times10^{-13}$ thicknesses ([trace.log](trace.log)).
 
-The reference setup is the one of the proofs: rates 0.065, -0.095, 0.035, wedges of 10.8, 11.0 and 9.6 degrees, indices 1.475, 1.525, 1.500, screen at 41.67, gap 2.67, beam tilted by 1.8 degrees and displaced by 1.2.
+The reference setup is the one of the proofs: rates 0.065, -0.095, 0.035, wedges of 10.7, 11.1 and 9.6 degrees, indices 1.475, 1.525, 1.500, screen at 41.67, gap 2.67, beam tilted by 1.8 degrees and displaced by 1.2.
 
 ## Commands
 
