@@ -137,7 +137,9 @@ w_j=b_j-a_j,\quad \delta_j=(n_j-1)w_j,\quad \kappa_j=b_j+a_j/n_j .
 \end{equation}
 The length of the wedge $w_j$ is close to the tangent of the wedge angle. The deviation $\delta_j$ is the change of the direction of the beam to first order. For a given wedge, the shape $\kappa_j$ states how it is divided between the two faces.
 
-Table~\ref{tab:unknowns} lists the $6m+6$ unknowns. One complete set of their values is called a setup. A scan consists of positions $y_k$ at known times $t_k$,
+Table~\ref{tab:unknowns} lists the $6m+6$ unknowns. One complete set of their values is called a setup. The \emph{reference setup} in the table is an example with three prisms that we chose by hand. It is not a real scanner, and its values have no special meaning. We use it for two purposes. The lines and the sensitivities in Sections~\ref{sec:lines}, \ref{sec:simulations}, and~\ref{sec:errors} are computed for it, and their numerical values would differ for another setup. In the proofs it is the one setup at which certain quantities are shown to be different from zero. Section~\ref{sec:outline} explains why one such setup is sufficient.
+
+A scan consists of positions $y_k$ at known times $t_k$,
 \begin{equation}\label{eq:data}
 y_k=F(t_k)+e_k,\qquad |\mathrm{Re}\,e_k|\le\varepsilon,\quad |\mathrm{Im}\,e_k|\le\varepsilon,
 \end{equation}
@@ -145,7 +147,7 @@ where $F(t)$ is the position computed from the setup. The errors are bounded. No
 
 \begin{table}[t]
 \centering
-\caption{Unknowns of a scanner with $m$ prisms and their values in the reference setup}\label{tab:unknowns}
+\caption{Unknowns of a scanner with $m$ prisms, and their values in the reference setup, an example chosen for the calculations}\label{tab:unknowns}
 \small\setlength{\tabcolsep}{3pt}
 \begin{tabular}{@{}llcl@{}}
 \toprule
@@ -246,6 +248,8 @@ For exact positions the question whether a second setup exists can be answered i
 
 \subsection{Number of positions}\label{sec:theorems}
 
+A position consists of two real numbers, so at least $3m+3$ positions are needed for $6m+6$ unknowns. Equal numbers of equations and unknowns do not exclude a second solution, as the equation $x^2=4$ shows. Theorem~1 states that a second setup can exist for $3m+3$ positions and that one further position excludes it.
+
 \thm{Theorem 1 (chosen times)}{Let $m=2$ or $3$, and choose any $3m+3$ different exposure times.
 {\upshape(a)} For every further time outside a countable set, the $3m+4$ positions determine almost every setup whose ray passes at these times: no other setup with indices of at least one gives the same positions. The rates are not restricted.
 {\upshape(b)} The $3m+3$ positions alone are not enough. There is an open set of setups, with rates as small as desired, for each of which a second setup with a different first index gives the same $3m+3$ positions.}
@@ -271,9 +275,9 @@ Enough at consecutive exposures\textsuperscript{\itshape a} & 17 & 23\\
 \tablenote{\textsuperscript{\itshape a}Less than half a turn of every prism per exposure.}
 \end{table}
 
-\subsection{Outline of the proof}
+\subsection{Outline of the proof}\label{sec:outline}
 
-\minihead{Counting.} The $3m+3$ positions give as many equations as there are unknowns. We verified in interval arithmetic that, at one reference setup, the first $3m+3$ coefficients of the power series of the spot in time have an invertible derivative with respect to the unknowns. The same then holds for the positions at any $3m+3$ times if the rates are small. Because the spot is built from algebraic operations and exponentials, it holds at almost every setup. A second setup with the same $3m+3$ positions, if there is one, is therefore isolated and changes smoothly with the first.
+\minihead{Counting.} The $3m+3$ positions give as many equations as there are unknowns. The equations can be solved locally if the determinant of the derivatives of the positions with respect to the unknowns is not zero. For the first $3m+3$ coefficients of the power series of the spot in time we verified this in interval arithmetic at the reference setup, and for $m=2$ at its first two prisms with a closer screen. It then holds for the positions at any $3m+3$ times if the rates of this setup are reduced sufficiently. The determinant is built from the unknowns by algebraic operations and exponentials. If an expression of this kind is not zero at one setup, it is zero only on a set of measure zero. One example is therefore sufficient, and any other example with a nonzero determinant would serve as well. A second setup with the same $3m+3$ positions, if there is one, is therefore isolated and changes smoothly with the first.
 
 \minihead{One more position.} Suppose that second setups agreed with the first at a further time as well, and that this happened for an open set of setups at uncountably many times. Then two different scanners would trace a common piece of path. If this is impossible, one further position excludes the second setup at all but countably many times.
 
